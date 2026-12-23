@@ -1,5992 +1,1212 @@
 <h1>Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</h1>
 
+<p><strong>Bidang:</strong> 02. TEKNIK MESIN<br>
+<strong>Cabang:</strong> 02. Kontrol Mekatronika dan Robotika<br>
+<strong>Rumpun:</strong> PLC, SCADA, dan Otomasi Pabrik<br>
+<strong>Buku:</strong> 20</p>
+
 <h2>Daftar Bab Buku 20</h2>
 
-<p><strong>Batas Cakupan:</strong> Komunikasi industri: hierarki jaringan (cell/area, fieldbus, sensorbus); serial versus Ethernet; protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT tingkat pengantar, HART (sebagai lanskap jaringan — gateway/multiplexer; konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dan Robotika)), OPC UA; Modbus register mapping dan fungsi (03/06/16); segmentasi jaringan, VLAN dan gateway tingkat pengantar; integrasi alat lapangan pintar (slave address, baud rate); troubleshooting komunikasi dasar (timeout, CRC, node address). TIDAK membahas Ethernet fisik mendalam dan keamanan jaringan pabrik (milik Buku 22 (Kontrol Mekatronika dan Robotika) — keamanan), tidak membahas kelistrikan RF dan kabel mendalam (di luar cakupan seri ini), dan tidak membahas DCS kelas besar (milik Buku 21 (Kontrol Mekatronika dan Robotika))</p>
+<p><strong>Batas Cakupan:</strong> Komunikasi industri: hierarki jaringan (cell/area, fieldbus, sensorbus); serial versus Ethernet; protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT tingkat pengantar, HART (sebagai lanskap jaringan - gateway/multiplexer; konfigurasi perangkat HART ada di Buku 44 Kontrol Mekatronika dan Robotika), OPC UA; Modbus register mapping dan fungsi (03/06/16); segmentasi jaringan, VLAN dan gateway tingkat pengantar; integrasi alat lapangan pintar (slave address, baud rate); troubleshooting komunikasi dasar (timeout, CRC, node address). <strong>TIDAK</strong> membahas Ethernet fisik mendalam dan keamanan jaringan pabrik (milik Buku 22 Kontrol Mekatronika dan Robotika), tidak membahas kelistrikan RF dan kabel mendalam (di luar cakupan seri ini), dan tidak membahas DCS kelas besar (milik Buku 21 Kontrol Mekatronika dan Robotika).</p>
+
+<p><strong>Rujukan Standar dan Buku Teks Utama:</strong><br>
+1. Modbus Organization (2012). <em>MODBUS Application Protocol Specification V1.1b3</em> (TCP port 502; IEC 61158).<br>
+2. IEC 62541-1:2025 / EN IEC 62541-1:2026, <em>OPC Unified Architecture - Part 1: Overview and concepts</em>.<br>
+3. IEC 61158 &amp; IEC 61784, <em>Industrial communication networks - Fieldbus specifications</em> (PROFINET, EtherNet/IP, EtherCAT, Modbus TCP).<br>
+4. Petruzella, F. D. (2023). <em>Programmable Logic Controllers</em> (ed. ke-6). McGraw-Hill LLC (Bab 2, 13 &amp; 14).<br>
+5. Bolton, W. (2015). <em>Programmable Logic Controllers</em> (ed. ke-6). Newnes / Elsevier (Bab 8).<br>
+6. John, K.-H., &amp; Tiegelkamp, M. (2010). <em>IEC 61131-3: Programming Industrial Automation Systems</em> (ed. ke-2). Springer.</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Hierarki Jaringan Industri dan Lanskap Komunikasi</h2></summary>
+<p><strong>Catatan:</strong> Dasar</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Piramida Otomasi dan Tingkatan Jaringan Pabrik</h3></summary>
+  <p><strong>Catatan:</strong> Konsep</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; dimensi hitung terkait: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem interlock dan relai keselamatan terpisah dari logika proses biasa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memetakan hubungan antara sensorbus, fieldbus, cell/area network, dan lapisan MES/ERP.</p>
+  <h4>Poin bahasan</h4><p>Karakteristik latensi, ukuran paket, dan determinisme tiap lapisan; perbedaan jaringan OT vs jaringan IT.</p>
+  <h4>Definisi &amp; notasi</h4><p>Automation Pyramid: arsitektur bertingkat yang memisahkan komunikasi kontrol real-time di lantai produksi dari trafik pelaporan perusahaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kebutuhan waktu respons: sensor/aktuator (1-10 ms), PLC-ke-PLC (10-100 ms), SCADA/HMI (100-1000 ms), MES/ERP (detik-menit).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sensor jarak melapor lewat IO-Link ke master, diteruskan via PROFINET ke PLC, lalu data produksi naik via OPC UA ke SCADA. Latihan: klasifikasikan 5 perangkat pabrik ke lapisan piramida.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan DCS kilang skala besar (milik Buku 21).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan kesiapan integrasi Buku 18 dan Buku 19 ke lapisan jaringan. Sumber: Bolton (2015), ed. ke-6, Bab 8; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Serial vs Industrial Ethernet</h3></summary>
+  <p><strong>Catatan:</strong> Perbandingan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: HMI menampilkan proses dan alarm; historian menyimpan data historis; dimensi hitung terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem interlock dan relai keselamatan terpisah dari logika proses biasa diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan karakteristik teknis jalur komunikasi serial RS-485/RS-232 terhadap Ethernet industri.</p>
+  <h4>Poin bahasan</h4><p>Kecepatan baud vs Mbps/Gbps; topologi daisy-chain vs star/ring; jarak kabel; kebutuhan switch industri dan diagnosa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Industrial Ethernet: adaptasi standar IEEE 802.3 dengan konektor tahan getar, proteksi EMC, dan mekanisme deterministik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Throughput kasar RS-485 (19,2 kbps) ~ 1,9 KB/s vs Ethernet 100 Mbps ~ 12,5 MB/s (lebih dari 6000x lebih cepat).</p>
+  <h4>Contoh &amp; latihan</h4><p>Panel baru memakai Ethernet industri untuk menghubungkan 12 VFD, sementara satu meteran daya lama tetap memakai RS-485 Modbus RTU. Latihan: sebutkan 3 alasan pabrik bermigrasi dari serial ke Ethernet.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kelistrikan RF atau fisika kabel serat optik mendalam.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pemilihan antara Modbus RTU (Bab 3) dan protokol Ethernet (Bab 4-7). Sumber: Petruzella (2023), ed. ke-6, Bab 14; Modbus Specification V1.1b3.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Determinisme dan Kebutuhan Real-Time</h3></summary>
+  <p><strong>Catatan:</strong> Konsep</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; kerangka kerja terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA dengan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami alasan jaringan kontrol mesin menuntut kepastian waktu tiba paket dibanding sekadar bandwidth tinggi.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan real-time keras (hard RT), lunak (soft RT), dan non-real-time; konsep jitter dan siklus update.</p>
+  <h4>Definisi &amp; notasi</h4><p>Determinisme Jaringan: jaminan bahwa pesan kontrol selalu tiba dalam batas waktu maksimum yang diketahui secara konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jitter = t_tiba_max - t_tiba_min; makin kecil jitter, makin stabil sinkronisasi gerakan atau kontrol tertutup.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengunduh file laporan besar pada jaringan non-tersegmentasi tidak boleh menunda paket perintah katup 4 ms. Latihan: bandingkan toleransi jitter pada aplikasi email vs sinkronisasi servo.</p>
+  <h4>Batas Cakupan</h4><p>Bukan analisis antrean stokastik teori jaringan komputer.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan motivasi lahirnya PROFINET RT/IRT dan EtherCAT di Bab 5-6. Sumber: IEC 61158; Bolton (2015), ed. ke-6, Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Model Klien/Server, Master/Slave, dan Pub/Sub</h3></summary>
+  <p><strong>Catatan:</strong> Arsitektur</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; kerangka kerja terkait: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem HMI menampilkan proses dan alarm; historian menyimpan data historis diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem interlock dan relai keselamatan terpisah dari logika proses biasa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membedakan pola pertukaran pesan yang dipakai Modbus, PROFINET/EtherNet-IP, dan OPC UA.</p>
+  <h4>Poin bahasan</h4><p>Polling berurutan (Master/Slave); permintaan-respons (Client/Server); distribusi data berbasis langganan (Pub/Sub).</p>
+  <h4>Definisi &amp; notasi</h4><p>Polling Cycle: mekanisme di mana satu master bertanya secara bergiliran ke setiap slave dalam daftar alamat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Total waktu poll = sum(t_kirim + t_proses_slave + t_terima) untuk seluruh n slave aktif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Modbus RTU melakukan polling 10 sensor dengan waktu 50 ms per sensor -&gt; satu putaran penuh butuh 500 ms. Latihan: hitung waktu satu putaran poll untuk 8 VFD jika tiap transaksi butuh 35 ms.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas arsitektur broker MQTT cloud tingkat lanjut.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan cara kerja protokol Bab 3 sampai Bab 7. Sumber: Modbus Specification V1.1b3; IEC 62541-1:2025.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Batas Cakupan Buku 20 dan Peta Protokol</h3></summary>
+  <p><strong>Catatan:</strong> Orientasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; kerangka kerja terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menempatkan peran tiap protokol utama (Modbus, PROFINET, EtherNet/IP, EtherCAT, HART, OPC UA) secara adil.</p>
+  <h4>Poin bahasan</h4><p>Peta ekosistem vendor (Siemens/PROFINET, Rockwell/EtherNet-IP, Beckhoff/EtherCAT, multi-vendor/Modbus &amp;amp; OPC UA); batasan keamanan siber (Buku 22).</p>
+  <h4>Definisi &amp; notasi</h4><p>Interoperabilitas: kemampuan perangkat dari merek berbeda bertukar data bermakna menggunakan standar terbuka bersama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan protokol fieldbus real-time di dalam mesin dan OPC UA atau gateway untuk integrasi lintas merek ke SCADA/MES.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sel mesin memakai EtherCAT internal lalu mengekspos ringkasan status melalui server OPC UA ke SCADA pabrik. Latihan: pasangkan 4 protokol utama dengan ekosistem utamanya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas keamanan jaringan pabrik mendalam (milik Buku 22) atau DCS kelas besar (Buku 21).</p>
+  <h4>Keterkaitan</h4><p>Mengunci ruang lingkup seluruh bab Buku 20. Sumber: IEC 62541-1:2025; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; dimensi hitung terkait: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem siklus scan PLC: baca input, eksekusi logika, tulis output sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA untuk dipakai pada bab berikutnya, "Pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address)". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA dengan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 2: Pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui pengertian troubleshooting komunikasi dasar (timeout, CRC, node address) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar troubleshooting komunikasi dasar (timeout, CRC, node address); Penerapan troubleshooting komunikasi dasar (timeout, CRC, node address) pada kasus nyata; Batas keabsahan dan kegagalan model troubleshooting komunikasi dasar (timeout, CRC, node address). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Lapisan Serial RS-485 dan Integrasi Alat Lapangan Pintar</h2></summary>
+<p><strong>Catatan:</strong> Serial Fieldbus</p>
   <details>
-  <summary><h3>A. Pengertian troubleshooting komunikasi dasar (timeout, CRC, node address) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Prinsip Sinyal Diferensial RS-485 Half-Duplex</h3></summary>
+  <p><strong>Catatan:</strong> Fisika Dasar</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok troubleshooting komunikasi dasar (timeout tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian troubleshooting komunikasi dasar (timeout dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok node address) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; kerangka kerja terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti troubleshooting komunikasi dasar (timeout, CRC, node address) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: interlock dan relai keselamatan terpisah dari logika proses biasa. Pembaca dikenalkan pada kosakata pokoknya — troubleshooting komunikasi dasar (timeout; node address) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur troubleshooting komunikasi dasar (timeout, CRC, node address) diringkas oleh pakem kelompok berikut: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi troubleshooting komunikasi dasar (timeout, CRC, node address) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus troubleshooting komunikasi dasar (timeout dari awal sampai akhir: rumusan soal, penerapan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan pada troubleshooting komunikasi dasar (timeout, CRC, node address), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data troubleshooting komunikasi dasar (timeout yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang troubleshooting komunikasi dasar (timeout, CRC, node address) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, troubleshooting komunikasi dasar (timeout, CRC, node address) meletakkan bekal bagi seluruh rangkaian pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar troubleshooting komunikasi dasar (timeout, CRC, node address)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil troubleshooting komunikasi dasar (timeout, CRC, node address) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami alasan RS-485 2-kawat jauh lebih tahan gangguan dibanding RS-232 untuk lantai pabrik.</p>
+  <h4>Poin bahasan</h4><p>Sinyal diferensial (A/B atau D+/D-); komunikasi half-duplex; jarak efektif hingga 1200 m pada baud rendah; batas 32 unit load standar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Differential Signaling: informasi biner dibaca dari selisih tegangan antara kabel D+ dan D- sehingga gangguan elektromagnetik terhapus bersama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rentang tegangan diferensial valid sekitar +/- 1,5 V hingga +/- 6 V; hindari polaritas terbalik antar perangkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menarik jalur RS-485 sejauh 300 m dari panel PLC ke deretan meteran energi di gardu listrik tanpa repeater. Latihan: jelaskan perbedaan perilaku half-duplex vs full-duplex.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan PCB transceiver RS-485.</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat fisik bagi Modbus RTU di Bab 3. Sumber: Bolton (2015), ed. ke-6, Bab 8; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar troubleshooting komunikasi dasar (timeout, CRC, node address)</h3></summary>
-
+  <summary><h3>B. Topologi Daisy-Chain, Terminasi, dan Biasing</h3></summary>
+  <p><strong>Catatan:</strong> Instalasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil troubleshooting komunikasi dasar (timeout dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok hubungan dasar troubleshooting komunikasi dasar (timeout pada subbab ini</li>
-    <li>Pokok node address) pada subbab ini</li>
-    <li>Kerangka: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; kerangka kerja terkait: interlock dan relai keselamatan terpisah dari logika proses biasa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: troubleshooting komunikasi dasar (timeout, CRC, node address) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Istilah penyusunnya — troubleshooting komunikasi dasar (timeout; node address) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada troubleshooting komunikasi dasar (timeout, CRC, node address) bertumpu pada pakem kelompok ini: siklus scan PLC: baca input, eksekusi logika, tulis output. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal troubleshooting komunikasi dasar (timeout, CRC, node address) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address) diambil kasus yang memuat troubleshooting komunikasi dasar (timeout, lalu troubleshooting komunikasi dasar (timeout, CRC, node address) dikerjakan mengikuti pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data troubleshooting komunikasi dasar (timeout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga troubleshooting komunikasi dasar (timeout, CRC, node address) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address). Ruang subbab sebelumnya ("Pengertian troubleshooting komunikasi dasar (timeout, CRC, node address) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan troubleshooting komunikasi dasar (timeout, CRC, node address) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian troubleshooting komunikasi dasar (timeout, CRC, node address) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan troubleshooting komunikasi dasar (timeout, CRC, node address) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address) dengan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada troubleshooting komunikasi dasar (timeout, CRC, node address), kekeliruan khas pembaca adalah tertukar antara troubleshooting komunikasi dasar (timeout dan node address), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Merancang pengkabelan RS-485 yang stabil tanpa pantulan sinyal (reflections).</p>
+  <h4>Poin bahasan</h4><p>Aturan daisy-chain (hindari star/stub panjang); resistor terminasi 120 Ohm hanya di dua ujung bus; bias pull-up/pull-down.</p>
+  <h4>Definisi &amp; notasi</h4><p>Termination Resistor: resistor 120 Ohm yang dipasang paralel pada dua perangkat paling ujung untuk menyerap energi sinyal dan mencegah pantulan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan baku: jumlah resistor terminasi 120 Ohm dalam satu segmen bus RS-485 selalu tepat 2 buah (ujung awal dan ujung akhir).</p>
+  <h4>Contoh &amp; latihan</h4><p>Mematikan switch terminasi bawaan pada perangkat tengah dan menyalakannya hanya di PLC dan slave terakhir langsung menghentikan error CRC. Latihan: identifikasi 2 kesalahan topologi bus RS-485.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain EMC panel tegangan tinggi.</p>
+  <h4>Keterkaitan</h4><p>Mencegah gangguan fisik yang sering dikira bug perangkat lunak di Bab 15. Sumber: Modbus Specification V1.1b3; Bolton (2015), ed. ke-6, Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Memasang terminasi 120 Ohm di setiap perangkat atau membuat percabangan bintang panjang yang menyebabkan sinyal memantul.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan troubleshooting komunikasi dasar (timeout, CRC, node address) pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Konfigurasi Baud Rate, Parity, dan Stop Bit</h3></summary>
+  <p><strong>Catatan:</strong> Parameter</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address). Pada akhir subbab, pembaca sanggup membedakan troubleshooting komunikasi dasar (timeout dari node address) dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan troubleshooting komunikasi dasar (timeout dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok node address) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: interlock dan relai keselamatan terpisah dari logika proses biasa; dimensi hitung terkait: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah troubleshooting komunikasi dasar (timeout, CRC, node address), dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: siklus scan PLC: baca input, eksekusi logika, tulis output. Unsur istilah yang menyusunnya (troubleshooting komunikasi dasar (timeout; node address)) diurai lebih dulu, sebab kekeliruan pada pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks troubleshooting komunikasi dasar (timeout, CRC, node address).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada troubleshooting komunikasi dasar (timeout, CRC, node address), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address) yang memuat troubleshooting komunikasi dasar (timeout: diketahui dan ditanyakan ditulis lebih dulu, pakem HMI menampilkan proses dan alarm; historian menyimpan data historis diterapkan pada troubleshooting komunikasi dasar (timeout, CRC, node address) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada troubleshooting komunikasi dasar (timeout diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada troubleshooting komunikasi dasar (timeout, CRC, node address), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar troubleshooting komunikasi dasar (timeout, CRC, node address)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar troubleshooting komunikasi dasar (timeout, CRC, node address)" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model troubleshooting komunikasi dasar (timeout, CRC, node address)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada troubleshooting komunikasi dasar (timeout, CRC, node address) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyelaraskan parameter komunikasi serial di seluruh node dalam satu bus RS-485.</p>
+  <h4>Poin bahasan</h4><p>Baud rate umum (9600, 19200, 38400, 115200 bps); format 8N1 vs 8E1 (standar Modbus default 8E1 atau 8N2); konsekuensi satu node salah setting.</p>
+  <h4>Definisi &amp; notasi</h4><p>Serial Framing (8E1): 1 start bit, 8 data bit, 1 even parity bit, dan 1 stop bit (total 11 bit per karakter).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Waktu kirim 1 byte (11 bit) pada 9600 bps = 11 / 9600 = 1,146 ms; pada 19200 bps = 0,573 ms.</p>
+  <h4>Contoh &amp; latihan</h4><p>Seluruh 6 VFD disetel ke 19200 bps, 8E1 agar waktu frame tepat 0,573 ms/byte dan tidak ada error framing. Latihan: hitung waktu kirim pesan 20 byte pada 9600 bps dan 38400 bps.</p>
+  <h4>Batas Cakupan</h4><p>Hanya mencakup parameter konfigurasi level integrasi.</p>
+  <h4>Keterkaitan</h4><p>Menentukan perhitungan timeout di Bab 3 dan Bab 15. Sumber: Modbus Specification V1.1b3.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model troubleshooting komunikasi dasar (timeout, CRC, node address)</h3></summary>
-
+  <summary><h3>D. Pengalamatan Node (Slave Address / Unit ID)</h3></summary>
+  <p><strong>Catatan:</strong> Konfigurasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address). Pada akhir subbab, pembaca sanggup membedakan troubleshooting komunikasi dasar (timeout dari node address) dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok kegagalan model troubleshooting komunikasi dasar (timeout pada subbab ini</li>
-    <li>Pokok node address) pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; dimensi hitung terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah troubleshooting komunikasi dasar (timeout, CRC, node address), dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — troubleshooting komunikasi dasar (timeout; node address) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: HMI menampilkan proses dan alarm; historian menyimpan data historis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks troubleshooting komunikasi dasar (timeout, CRC, node address).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada troubleshooting komunikasi dasar (timeout, CRC, node address), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address) yang memuat troubleshooting komunikasi dasar (timeout: diketahui dan ditanyakan ditulis lebih dulu, pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan diterapkan pada troubleshooting komunikasi dasar (timeout, CRC, node address) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada troubleshooting komunikasi dasar (timeout diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada troubleshooting komunikasi dasar (timeout, CRC, node address), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan troubleshooting komunikasi dasar (timeout, CRC, node address) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan troubleshooting komunikasi dasar (timeout, CRC, node address) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait troubleshooting komunikasi dasar (timeout, CRC, node address)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengelola alamat unik setiap alat lapangan pintar dalam satu jaringan serial.</p>
+  <h4>Poin bahasan</h4><p>Rentang alamat valid Modbus RTU (1..247); alamat 0 untuk broadcast (tanpa respons); dokumentasi tabel alamat di panel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Slave Address: nomor identitas unik 1-byte yang membedakan perangkat tujuan pada bus bersama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan mutlak: tidak boleh ada dua perangkat aktif memiliki Slave Address yang sama dalam satu segmen RS-485.</p>
+  <h4>Contoh &amp; latihan</h4><p>Meteran daya diberi alamat 1..4, sensor suhu RS-485 alamat 10..12, dan VFD alamat 20..23 untuk kemudahan baca teknisi. Latihan: buat peta pengalamatan bus untuk 8 perangkat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penugasan alamat dinamis DHCP Ethernet.</p>
+  <h4>Keterkaitan</h4><p>Langsung dipakai pada header transaksi Modbus RTU Bab 3A. Sumber: Modbus Specification V1.1b3.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait troubleshooting komunikasi dasar (timeout, CRC, node address)</h3></summary>
-
+  <summary><h3>E. Penanganan Jeda Antar Frame dan Polling Timeout</h3></summary>
+  <p><strong>Catatan:</strong> Waktu</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil troubleshooting komunikasi dasar (timeout dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait troubleshooting komunikasi dasar (timeout dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok node address) pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; dimensi hitung terkait: data akurasi di bawah 95% membuat keluaran perencanaan kacau</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti troubleshooting komunikasi dasar (timeout, CRC, node address) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: interlock dan relai keselamatan terpisah dari logika proses biasa. Pembaca dikenalkan pada kosakata pokoknya — troubleshooting komunikasi dasar (timeout; node address) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur troubleshooting komunikasi dasar (timeout, CRC, node address) diringkas oleh pakem kelompok berikut: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi troubleshooting komunikasi dasar (timeout, CRC, node address) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus troubleshooting komunikasi dasar (timeout dari awal sampai akhir: rumusan soal, penerapan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis pada troubleshooting komunikasi dasar (timeout, CRC, node address), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data troubleshooting komunikasi dasar (timeout yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang troubleshooting komunikasi dasar (timeout, CRC, node address) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model troubleshooting komunikasi dasar (timeout, CRC, node address)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model troubleshooting komunikasi dasar (timeout, CRC, node address)" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang troubleshooting komunikasi dasar (timeout, CRC, node address)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil troubleshooting komunikasi dasar (timeout, CRC, node address) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengatur waktu tunggu balasan dan jeda diam bus agar transmisi antar slave tidak bertabrakan.</p>
+  <h4>Poin bahasan</h4><p>Jeda diam 3,5 karakter (t3.5) pada Modbus RTU; pemilihan turnaround delay; retry counter untuk node sibuk.</p>
+  <h4>Definisi &amp; notasi</h4><p>Inter-Frame Delay (t3.5): selang waktu hening minimum sepanjang 3,5 karakter yang menandai akhir satu frame dan awal frame berikutnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk baud &amp;lt;= 19200 bps, t3.5 = 3,5 x (11 / baud); untuk baud &amp;gt; 19200 bps gunakan nilai tetap 1,75 ms.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada 9600 bps, t3.5 sekitar 4,01 ms sehingga master memberi jeda minimal 5 ms sebelum memanggil slave berikutnya. Latihan: hitung t3.5 pada 19200 bps.</p>
+  <h4>Batas Cakupan</h4><p>Implementasi mikrodetik tepat ditangani oleh hardware/driver komunikasi PLC.</p>
+  <h4>Keterkaitan</h4><p>Menutup fondasi serial sebelum masuk detail protokol Modbus Bab 3. Sumber: Modbus Specification V1.1b3.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang troubleshooting komunikasi dasar (timeout, CRC, node address)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok troubleshooting komunikasi dasar (timeout tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang troubleshooting komunikasi dasar (timeout dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok node address) pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; dimensi hitung terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: troubleshooting komunikasi dasar (timeout, CRC, node address) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Istilah penyusunnya — troubleshooting komunikasi dasar (timeout; node address) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada troubleshooting komunikasi dasar (timeout, CRC, node address) bertumpu pada pakem kelompok ini: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal troubleshooting komunikasi dasar (timeout, CRC, node address) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address) diambil kasus yang memuat troubleshooting komunikasi dasar (timeout, lalu troubleshooting komunikasi dasar (timeout, CRC, node address) dikerjakan mengikuti pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data troubleshooting komunikasi dasar (timeout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga troubleshooting komunikasi dasar (timeout, CRC, node address) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait troubleshooting komunikasi dasar (timeout, CRC, node address)" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16)". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: troubleshooting komunikasi dasar (timeout, CRC, node address) dengan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 3: Sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui mekanisme modbus register mapping dan fungsi (03/06/16) langkah demi langkah; Penerapan modbus register mapping dan fungsi (03/06/16) pada kasus nyata; Salah tafsir yang lazim mengenai modbus register mapping dan fungsi (03/06/16); Pertanyaan terbuka terkait modbus register mapping dan fungsi (03/06/16). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Modbus RTU dan Modbus TCP/IP</h2></summary>
+<p><strong>Catatan:</strong> Protokol Modbus</p>
   <details>
-  <summary><h3>A. Mekanisme modbus register mapping dan fungsi (03/06/16) langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Struktur Frame Modbus RTU vs Modbus TCP (MBAP)</h3></summary>
+  <p><strong>Catatan:</strong> Arsitektur</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modbus register mapping dan fungsi (03/06/16) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok modbus register mapping tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme modbus register mapping dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16)</li>
-    <li>Pokok fungsi (03/06/16) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; kerangka kerja terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti modbus register mapping dan fungsi (03/06/16) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — modbus register mapping; fungsi (03/06/16) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur modbus register mapping dan fungsi (03/06/16) diringkas oleh pakem kelompok berikut: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi modbus register mapping dan fungsi (03/06/16) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus modbus register mapping dari awal sampai akhir: rumusan soal, penerapan pakem siklus scan PLC: baca input, eksekusi logika, tulis output pada modbus register mapping dan fungsi (03/06/16), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data modbus register mapping yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang modbus register mapping dan fungsi (03/06/16) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan modbus register mapping dan fungsi (03/06/16) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, modbus register mapping dan fungsi (03/06/16) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Ke depan, hasilnya diteruskan ke "Penerapan modbus register mapping dan fungsi (03/06/16) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil modbus register mapping dan fungsi (03/06/16) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada modbus register mapping dan fungsi (03/06/16) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan susunan byte frame serial RTU dan frame Ethernet TCP pada protokol Modbus.</p>
+  <h4>Poin bahasan</h4><p>PDU maks 253 byte; RTU ADU maks 256 byte (1 byte Addr + PDU + 2 byte CRC-16); TCP ADU maks 260 byte (7 byte MBAP + PDU); port TCP 502.</p>
+  <h4>Definisi &amp; notasi</h4><p>MBAP Header: header 7-byte pada Modbus TCP berisi Transaction ID, Protocol ID, Length, dan Unit ID yang menggantikan alamat serial dan CRC.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Modbus TCP ADU = 7 (MBAP) + 253 (PDU) = 260 byte maksimum; tidak memakai CRC-16 karena integritas dijaga TCP/Ethernet.</p>
+  <h4>Contoh &amp; latihan</h4><p>Server Modbus TCP mendengarkan di port 502; saat mem-bridging ke serial RS-485 lewat gateway, byte Unit ID meneruskan alamat slave RTU tujuan. Latihan: identifikasi 4 field di dalam MBAP header.</p>
+  <h4>Batas Cakupan</h4><p>Modbus Security (TLS port 802) dibahas ringkas di cakupan keamanan Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan standar resmi Modbus sebagai bagian dari IEC 61158. Sumber: Modbus Application Protocol Specification V1.1b3; Cedalo Modbus TCP Guide.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan modbus register mapping dan fungsi (03/06/16) pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Model Data Empat Tabel dan Pengalamatan Register</h3></summary>
+  <p><strong>Catatan:</strong> Pemetaan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modbus register mapping dan fungsi (03/06/16) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Pada akhir subbab, pembaca sanggup membedakan modbus register mapping dari fungsi (03/06/16) dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan modbus register mapping dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16)</li>
-    <li>Pokok fungsi (03/06/16) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; kerangka kerja terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah modbus register mapping dan fungsi (03/06/16), dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — modbus register mapping; fungsi (03/06/16) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks modbus register mapping dan fungsi (03/06/16).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada modbus register mapping dan fungsi (03/06/16), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16) yang memuat modbus register mapping: diketahui dan ditanyakan ditulis lebih dulu, pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau diterapkan pada modbus register mapping dan fungsi (03/06/16) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada modbus register mapping diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada modbus register mapping dan fungsi (03/06/16), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Ruang subbab sebelumnya ("Mekanisme modbus register mapping dan fungsi (03/06/16) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai modbus register mapping dan fungsi (03/06/16)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme modbus register mapping dan fungsi (03/06/16) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, modbus register mapping dan fungsi (03/06/16) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai modbus register mapping dan fungsi (03/06/16)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem HMI menampilkan proses dan alarm; historian menyimpan data historis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada modbus register mapping dan fungsi (03/06/16) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami perbedaan Coil, Discrete Input, Input Register, dan Holding Register beserta offset alamatnya.</p>
+  <h4>Poin bahasan</h4><p>Coils (0xxxx, RW 1-bit); Discrete Inputs (1xxxx, RO 1-bit); Input Registers (3xxxx, RO 16-bit); Holding Registers (4xxxx, RW 16-bit).</p>
+  <h4>Definisi &amp; notasi</h4><p>Holding Register: ruang memori 16-bit baca/tulis paling umum untuk setpoint, status, kecepatan VFD, dan hasil pengukuran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konvensi 1-based (40001) di manual vendor biasanya setara offset PDU 0-based (0x0000) di paket Modbus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Manual VFD mencantumkan referensi frekuensi di Holding Register 40002 -&gt; pada instruksi PLC berbasis offset 0, alamat yang diisi adalah 1 (atau 40002 tergantung IDE). Latihan: konversi 4 alamat 1-based ke offset 0-based.</p>
+  <h4>Batas Cakupan</h4><p>Selalu periksa apakah driver PLC memakai alamat 0-based atau 1-based.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kesalahan off-by-one yang paling sering terjadi saat pemetaan register. Sumber: Modbus Specification V1.1b3.</p>
+  <h4>Kesalahan umum</h4><p>Salah memasukkan alamat 40001 pada driver yang mengharapkan offset 0 sehingga membaca register sebelah atau memicu exception 02.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai modbus register mapping dan fungsi (03/06/16)</h3></summary>
-
+  <summary><h3>C. Kode Fungsi Utama: FC03, FC06, dan FC16 (Plus FC01/02/04)</h3></summary>
+  <p><strong>Catatan:</strong> Implementasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modbus register mapping dan fungsi (03/06/16) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Pada akhir subbab, pembaca sanggup membedakan modbus register mapping dari fungsi (03/06/16) dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai modbus register mapping dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16)</li>
-    <li>Pokok fungsi (03/06/16) pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti modbus register mapping dan fungsi (03/06/16) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — modbus register mapping; fungsi (03/06/16) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur modbus register mapping dan fungsi (03/06/16) diringkas oleh pakem kelompok berikut: HMI menampilkan proses dan alarm; historian menyimpan data historis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi modbus register mapping dan fungsi (03/06/16) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus modbus register mapping dari awal sampai akhir: rumusan soal, penerapan pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC pada modbus register mapping dan fungsi (03/06/16), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data modbus register mapping yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang modbus register mapping dan fungsi (03/06/16) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan modbus register mapping dan fungsi (03/06/16) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait modbus register mapping dan fungsi (03/06/16)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan modbus register mapping dan fungsi (03/06/16) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, modbus register mapping dan fungsi (03/06/16) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait modbus register mapping dan fungsi (03/06/16)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil modbus register mapping dan fungsi (03/06/16) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada modbus register mapping dan fungsi (03/06/16) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memilih kode fungsi Modbus yang tepat untuk membaca atau menulis bit maupun blok register.</p>
+  <h4>Poin bahasan</h4><p>FC03 (Read Holding Registers); FC06 (Write Single Register); FC16 (Write Multiple Registers); FC01/02/04/05 untuk bit dan input register.</p>
+  <h4>Definisi &amp; notasi</h4><p>Function Code (FC): 1 byte perintah dalam PDU yang memberitahu server aksi baca/tulis apa yang harus dijalankan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>FC03 dapat membaca hingga 125 register 16-bit (250 byte data) dalam satu transaksi; FC16 menulis hingga 123 register sekaligus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk mengirim pasangan 32-bit float (2 register) secara atomik ke VFD, gunakan FC16 (bukan dua kali FC06 terpisah). Latihan: pilih kode fungsi yang tepat untuk 4 skenario baca/tulis.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas fungsi diagnostik vendor khusus di atas kode 65.</p>
+  <h4>Keterkaitan</h4><p>Mengoptimalkan jumlah transaksi dan konsistensi data multi-register. Sumber: Modbus Specification V1.1b3.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait modbus register mapping dan fungsi (03/06/16)</h3></summary>
-
+  <summary><h3>D. Endianness, Tipe Data 32-Bit (INT32/FLOAT), dan Word Swap</h3></summary>
+  <p><strong>Catatan:</strong> Format Data</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modbus register mapping dan fungsi (03/06/16) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai modbus register mapping — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait modbus register mapping dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16)</li>
-    <li>Pokok fungsi (03/06/16) pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti modbus register mapping dan fungsi (03/06/16) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — modbus register mapping; fungsi (03/06/16) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur modbus register mapping dan fungsi (03/06/16) diringkas oleh pakem kelompok berikut: HMI menampilkan proses dan alarm; historian menyimpan data historis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi modbus register mapping dan fungsi (03/06/16) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus modbus register mapping dari awal sampai akhir: rumusan soal, penerapan pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC pada modbus register mapping dan fungsi (03/06/16), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data modbus register mapping yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang modbus register mapping dan fungsi (03/06/16) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai modbus register mapping dan fungsi (03/06/16)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang modbus register mapping dan fungsi (03/06/16)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai modbus register mapping dan fungsi (03/06/16)" sebagai bekal masuk; tanpa bekal itu, modbus register mapping dan fungsi (03/06/16) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang modbus register mapping dan fungsi (03/06/16)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil modbus register mapping dan fungsi (03/06/16) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menafsirkan nilai 32-bit (REAL/DINT) yang tersebar pada dua register 16-bit tanpa nilai acak.</p>
+  <h4>Poin bahasan</h4><p>Big-endian byte order pada Modbus; variasi urutan word (ABCD, CDAB, BADC, DCBA) antar merek sensor; skala bilangan bulat (mis. x10).</p>
+  <h4>Definisi &amp; notasi</h4><p>Word Swap (CDAB): pertukaran posisi register tinggi dan register rendah ketika dua perangkat memakai urutan word 32-bit berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika nilai suhu float terbaca 1.2e+32 padahal seharusnya 25,4 C, uji pertukaran word (ABCD ke CDAB).</p>
+  <h4>Contoh &amp; latihan</h4><p>Power meter mengirim daya aktif sebagai IEEE 754 float 32-bit dalam format CDAB pada register 40100-40101. Latihan: gabungkan dua register HEX 0x41CB dan 0x3333 menjadi nilai float perkiraan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup aritmatika floating-point tingkat bit IEEE 754 penuh.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kunci keberhasilan integrasi meteran energi dan sensor pintar. Sumber: Modbus Specification V1.1b3; John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang modbus register mapping dan fungsi (03/06/16)</h3></summary>
-
+  <summary><h3>E. Kode Exception Modbus dan Mekanisme Validasi CRC-16</h3></summary>
+  <p><strong>Catatan:</strong> Diagnostik</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modbus register mapping dan fungsi (03/06/16) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai modbus register mapping — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang modbus register mapping dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16)</li>
-    <li>Pokok fungsi (03/06/16) pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; kerangka kerja terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah modbus register mapping dan fungsi (03/06/16), dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — modbus register mapping; fungsi (03/06/16) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: HMI menampilkan proses dan alarm; historian menyimpan data historis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks modbus register mapping dan fungsi (03/06/16).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada modbus register mapping dan fungsi (03/06/16), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16) yang memuat modbus register mapping: diketahui dan ditanyakan ditulis lebih dulu, pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC diterapkan pada modbus register mapping dan fungsi (03/06/16) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada modbus register mapping diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada modbus register mapping dan fungsi (03/06/16), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait modbus register mapping dan fungsi (03/06/16)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam modbus register mapping dan fungsi (03/06/16)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait modbus register mapping dan fungsi (03/06/16)" sebagai bekal masuk; tanpa bekal itu, modbus register mapping dan fungsi (03/06/16) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam modbus register mapping dan fungsi (03/06/16)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membaca respons error standar Modbus untuk mempercepat pelacakan masalah pemetaan.</p>
+  <h4>Poin bahasan</h4><p>Exception flag (FC + 0x80); kode 01 (Illegal Function), 02 (Illegal Data Address), 03 (Illegal Data Value), 04 (Server Failure); peran CRC-16.</p>
+  <h4>Definisi &amp; notasi</h4><p>Exception Code: kode balasan khusus ketika frame Modbus diterima utuh tetapi permintaan tidak dapat dipenuhi server.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika balasan FC03 menjadi 0x83 diikuti byte 0x02, artinya permintaan ditolak karena alamat register tidak ada di server.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengurangi jumlah register yang diminta dari 10 menjadi 6 langsung menghilangkan exception `0x02` pada perangkat yang hanya memiliki 6 register berurutan. Latihan: terjemahkan 4 balasan exception ke penyebab praktis.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan tabel polinomial CRC-16 ditangani otomatis oleh firmware komunikasi PLC.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar troubleshooting cepat di Bab 15. Sumber: Modbus Specification V1.1b3.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam modbus register mapping dan fungsi (03/06/16)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modbus register mapping dan fungsi (03/06/16) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai modbus register mapping — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam modbus register mapping dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16)</li>
-    <li>Pokok fungsi (03/06/16) pada subbab ini</li>
-    <li>Kerangka: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; dimensi hitung terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: modbus register mapping dan fungsi (03/06/16) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — modbus register mapping; fungsi (03/06/16) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada modbus register mapping dan fungsi (03/06/16) bertumpu pada pakem kelompok ini: interlock dan relai keselamatan terpisah dari logika proses biasa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal modbus register mapping dan fungsi (03/06/16) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16) diambil kasus yang memuat modbus register mapping, lalu modbus register mapping dan fungsi (03/06/16) dikerjakan mengikuti pakem siklus scan PLC: baca input, eksekusi logika, tulis output sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data modbus register mapping dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga modbus register mapping dan fungsi (03/06/16) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang modbus register mapping dan fungsi (03/06/16)") dan subbab berikutnya ("Sintesis sementara mengenai modbus register mapping dan fungsi (03/06/16)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang modbus register mapping dan fungsi (03/06/16)" sebagai bekal masuk; tanpa bekal itu, modbus register mapping dan fungsi (03/06/16) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai modbus register mapping dan fungsi (03/06/16)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16) dengan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai modbus register mapping dan fungsi (03/06/16)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modbus register mapping dan fungsi (03/06/16) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai modbus register mapping — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai modbus register mapping dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16)</li>
-    <li>Pokok fungsi (03/06/16) pada subbab ini</li>
-    <li>Kerangka: HMI menampilkan proses dan alarm; historian menyimpan data historis; kerangka kerja terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: modbus register mapping dan fungsi (03/06/16) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — modbus register mapping; fungsi (03/06/16) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada modbus register mapping dan fungsi (03/06/16) bertumpu pada pakem kelompok ini: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal modbus register mapping dan fungsi (03/06/16) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16) diambil kasus yang memuat modbus register mapping, lalu modbus register mapping dan fungsi (03/06/16) dikerjakan mengikuti pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data modbus register mapping dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga modbus register mapping dan fungsi (03/06/16) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam modbus register mapping dan fungsi (03/06/16)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam modbus register mapping dan fungsi (03/06/16)" sebagai bekal masuk; tanpa bekal itu, modbus register mapping dan fungsi (03/06/16) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang modbus register mapping dan fungsi (03/06/16) dengan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 4: Bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui pengertian troubleshooting komunikasi dasar (timeout, CRC, node address) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar troubleshooting komunikasi dasar (timeout, CRC, node address); Mekanisme troubleshooting komunikasi dasar (timeout, CRC, node address) langkah demi langkah; Bukti, data, dan contoh pendukung troubleshooting komunikasi dasar (timeout, CRC, node address). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Praktik Register Mapping dan Driver Modbus di PLC</h2></summary>
+<p><strong>Catatan:</strong> Implementasi</p>
   <details>
-  <summary><h3>A. Pengertian troubleshooting komunikasi dasar (timeout, CRC, node address) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Merancang Tabel Peta Register (Register Map Document)</h3></summary>
+  <p><strong>Catatan:</strong> Dokumentasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil troubleshooting komunikasi dasar (timeout dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian troubleshooting komunikasi dasar (timeout dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok node address) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: HMI menampilkan proses dan alarm; historian menyimpan data historis; kerangka kerja terkait: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: troubleshooting komunikasi dasar (timeout, CRC, node address) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — data akurasi di bawah 95% membuat keluaran perencanaan kacau. Istilah penyusunnya — troubleshooting komunikasi dasar (timeout; node address) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada troubleshooting komunikasi dasar (timeout, CRC, node address) bertumpu pada pakem kelompok ini: HMI menampilkan proses dan alarm; historian menyimpan data historis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal troubleshooting komunikasi dasar (timeout, CRC, node address) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address) diambil kasus yang memuat troubleshooting komunikasi dasar (timeout, lalu troubleshooting komunikasi dasar (timeout, CRC, node address) dikerjakan mengikuti pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data troubleshooting komunikasi dasar (timeout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga troubleshooting komunikasi dasar (timeout, CRC, node address) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, troubleshooting komunikasi dasar (timeout, CRC, node address) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar troubleshooting komunikasi dasar (timeout, CRC, node address)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address) dengan pakem siklus scan PLC: baca input, eksekusi logika, tulis output; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun dokumen pemetaan register yang jelas sebelum mulai menulis kode komunikasi.</p>
+  <h4>Poin bahasan</h4><p>Kolom wajib (Alamat, FC, Tipe Data, Endianness, Skala/Satuan, Arah R/W, Rentang Valid, Deskripsi); pemisahan blok baca dan blok tulis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Register Map: kontrak teknis tertulis antara perangkat lapangan (slave/server) dan program PLC (master/client).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kelompokkan register yang dibaca bersamaan secara berurutan agar dapat diambil dalam satu transaksi FC03.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengelompokkan 12 register status VFD di 40100-40111 memangkas jumlah transaksi serial dari 12 menjadi hanya 1 transaksi. Latihan: susun tabel register map untuk satu flow meter pintar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas protokol manajemen aset FDT/DTM.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan disiplin dokumentasi Buku 18 Bab 9 pada antarmuka jaringan. Sumber: Modbus Specification V1.1b3; PLCopen Coding Guidelines v1.0.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar troubleshooting komunikasi dasar (timeout, CRC, node address)</h3></summary>
-
+  <summary><h3>B. Penjadwalan State Machine Polling di PLC</h3></summary>
+  <p><strong>Catatan:</strong> Arsitektur</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai troubleshooting komunikasi dasar (timeout — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok hubungan dasar troubleshooting komunikasi dasar (timeout pada subbab ini</li>
-    <li>Pokok node address) pada subbab ini</li>
-    <li>Kerangka: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; kerangka kerja terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti troubleshooting komunikasi dasar (timeout, CRC, node address) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: HMI menampilkan proses dan alarm; historian menyimpan data historis. Unsur istilah yang menyusunnya (troubleshooting komunikasi dasar (timeout; node address)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur troubleshooting komunikasi dasar (timeout, CRC, node address) diringkas oleh pakem kelompok berikut: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi troubleshooting komunikasi dasar (timeout, CRC, node address) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus troubleshooting komunikasi dasar (timeout dari awal sampai akhir: rumusan soal, penerapan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan pada troubleshooting komunikasi dasar (timeout, CRC, node address), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data troubleshooting komunikasi dasar (timeout yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang troubleshooting komunikasi dasar (timeout, CRC, node address) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Ruang subbab sebelumnya ("Pengertian troubleshooting komunikasi dasar (timeout, CRC, node address) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme troubleshooting komunikasi dasar (timeout, CRC, node address) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian troubleshooting komunikasi dasar (timeout, CRC, node address) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme troubleshooting komunikasi dasar (timeout, CRC, node address) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil troubleshooting komunikasi dasar (timeout, CRC, node address) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada troubleshooting komunikasi dasar (timeout, CRC, node address) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengelola banyak permintaan Modbus RTU/TCP berurutan tanpa saling menimpa koneksi.</p>
+  <h4>Poin bahasan</h4><p>State machine sekuensial (IDLE -&gt; SEND -&gt; WAIT_DONE -&gt; NEXT_SLAVE -&gt; ERROR_DELAY); flag DONE/BUSY/ERROR; larangan trigger paralel di serial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sequential Polling Engine: pola FSM yang memastikan hanya satu transaksi serial berjalan pada satu waktu hingga selesai atau timeout.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pindah state hanya ketika `bDone OR bError`; tambahkan delay kecil sebelum mengulang perangkat yang sedang offline.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika Slave 3 sedang mati, polling engine menandainya offline setelah 3 kali gagal lalu tetap melayani Slave 1, 2, dan 4 dengan normal. Latihan: gambar diagram FSM 5 state untuk 4 perangkat.</p>
+  <h4>Batas Cakupan</h4><p>Berbeda dengan protokol siklik otomatis seperti PROFINET IO yang ditangani hardware.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan prinsip FSM dan modularitas POU dari Buku 18. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme troubleshooting komunikasi dasar (timeout, CRC, node address) langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Optimasi Blok Baca (Grouping) dan Jeda Komunikasi</h3></summary>
+  <p><strong>Catatan:</strong> Performa</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Pada akhir subbab, pembaca sanggup membedakan troubleshooting komunikasi dasar (timeout dari node address) dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme troubleshooting komunikasi dasar (timeout dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok node address) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; kerangka kerja terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti troubleshooting komunikasi dasar (timeout, CRC, node address) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: HMI menampilkan proses dan alarm; historian menyimpan data historis. Unsur istilah yang menyusunnya (troubleshooting komunikasi dasar (timeout; node address)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur troubleshooting komunikasi dasar (timeout, CRC, node address) diringkas oleh pakem kelompok berikut: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi troubleshooting komunikasi dasar (timeout, CRC, node address) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus troubleshooting komunikasi dasar (timeout dari awal sampai akhir: rumusan soal, penerapan pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat pada troubleshooting komunikasi dasar (timeout, CRC, node address), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data troubleshooting komunikasi dasar (timeout yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang troubleshooting komunikasi dasar (timeout, CRC, node address) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar troubleshooting komunikasi dasar (timeout, CRC, node address)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar troubleshooting komunikasi dasar (timeout, CRC, node address)" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung troubleshooting komunikasi dasar (timeout, CRC, node address)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil troubleshooting komunikasi dasar (timeout, CRC, node address) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada troubleshooting komunikasi dasar (timeout, CRC, node address) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mempercepat waktu pembaruan data tanpa membebani CPU slave atau bandwidth bus.</p>
+  <h4>Poin bahasan</h4><p>Menggabungkan register berdekatan; batasan gap kosong yang masih efisien; pemisahan polling cepat (status) vs lambat (parameter/energi).</p>
+  <h4>Definisi &amp; notasi</h4><p>Polling Tiering: membagi variabel ke kelas cepat (setiap 200 ms) dan kelas lambat (setiap 5 s) sesuai kebutuhan proses.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konsumsi waktu = jumlah blok x waktu transaksi rata-rata; selalu lebih efisien membaca 1 blok berisi 20 register dibanding 10 blok terpisah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Data arus motor dibaca tiap 500 ms sementara kWh kumulatif cukup dibaca tiap 10 detik. Latihan: hitung penghematan waktu siklus untuk 3 kelas polling.</p>
+  <h4>Batas Cakupan</h4><p>Hindari melewati batas 125 register per transaksi FC03.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori poll cycle Bab 1D dengan kode nyata. Sumber: Modbus Specification V1.1b3.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung troubleshooting komunikasi dasar (timeout, CRC, node address)</h3></summary>
-
+  <summary><h3>D. Menulis Perintah Aman (Write on Change &amp;amp; Heartbeat)</h3></summary>
+  <p><strong>Catatan:</strong> Keandalan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Pada akhir subbab, pembaca sanggup membedakan troubleshooting komunikasi dasar (timeout dari node address) dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung troubleshooting komunikasi dasar (timeout pada subbab ini</li>
-    <li>Kerangka: interlock dan relai keselamatan terpisah dari logika proses biasa; kerangka kerja terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti troubleshooting komunikasi dasar (timeout, CRC, node address) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Istilah penyusunnya — troubleshooting komunikasi dasar (timeout; node address) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur troubleshooting komunikasi dasar (timeout, CRC, node address) diringkas oleh pakem kelompok berikut: HMI menampilkan proses dan alarm; historian menyimpan data historis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi troubleshooting komunikasi dasar (timeout, CRC, node address) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus troubleshooting komunikasi dasar (timeout dari awal sampai akhir: rumusan soal, penerapan pakem interlock dan relai keselamatan terpisah dari logika proses biasa pada troubleshooting komunikasi dasar (timeout, CRC, node address), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data troubleshooting komunikasi dasar (timeout yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang troubleshooting komunikasi dasar (timeout, CRC, node address) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme troubleshooting komunikasi dasar (timeout, CRC, node address) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme troubleshooting komunikasi dasar (timeout, CRC, node address) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model troubleshooting komunikasi dasar (timeout, CRC, node address)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil troubleshooting komunikasi dasar (timeout, CRC, node address) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mencegah keausan EEPROM perangkat lapangan akibat penulisan register setpoint berulang tiap siklus.</p>
+  <h4>Poin bahasan</h4><p>Pola write-on-change (kirim hanya saat nilai berubah); heartbeat watchdog bit; konfirmasi baca balik (read-back verify).</p>
+  <h4>Definisi &amp; notasi</h4><p>EEPROM Wear Protection: beberapa perangkat lapangan menyimpan setpoint ke memori non-volatile sehingga menulis terus-menerus tiap detik dapat merusak chip.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Trigger tulis hanya jika `|rSP_baru - rSP_terkirim| &amp;gt; epsilon` atau ada perintah eksplisit operator.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menulis setpoint frekuensi VFD hanya saat berubah memangkas operasi tulis dari 86.400 kali/hari menjadi hanya belasan kali. Latihan: tulis kondisi pemicu `bWriteReq` dalam ST.</p>
+  <h4>Batas Cakupan</h4><p>Catatan: baca datasheet perangkat untuk mengetahui register mana yang disimpan ke EEPROM.</p>
+  <h4>Keterkaitan</h4><p>Melindungi keandalan perangkat keras lapangan jangka panjang. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menghubungkan blok FC06/FC16 langsung ke clock pulse 100 ms tanpa logika write-on-change.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model troubleshooting komunikasi dasar (timeout, CRC, node address)</h3></summary>
-
+  <summary><h3>E. Penanganan Timeout, Stale Data, dan Bit Kualitas</h3></summary>
+  <p><strong>Catatan:</strong> Keandalan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Pada akhir subbab, pembaca sanggup membedakan troubleshooting komunikasi dasar (timeout dari node address) dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok kegagalan model troubleshooting komunikasi dasar (timeout pada subbab ini</li>
-    <li>Pokok node address) pada subbab ini</li>
-    <li>Kerangka: interlock dan relai keselamatan terpisah dari logika proses biasa; dimensi hitung terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti troubleshooting komunikasi dasar (timeout, CRC, node address) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: HMI menampilkan proses dan alarm; historian menyimpan data historis. Istilah penyusunnya — troubleshooting komunikasi dasar (timeout; node address) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur troubleshooting komunikasi dasar (timeout, CRC, node address) diringkas oleh pakem kelompok berikut: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi troubleshooting komunikasi dasar (timeout, CRC, node address) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus troubleshooting komunikasi dasar (timeout dari awal sampai akhir: rumusan soal, penerapan pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC pada troubleshooting komunikasi dasar (timeout, CRC, node address), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data troubleshooting komunikasi dasar (timeout yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang troubleshooting komunikasi dasar (timeout, CRC, node address) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung troubleshooting komunikasi dasar (timeout, CRC, node address)") dan subbab berikutnya ("Pertanyaan terbuka terkait troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung troubleshooting komunikasi dasar (timeout, CRC, node address)" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait troubleshooting komunikasi dasar (timeout, CRC, node address)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem interlock dan relai keselamatan terpisah dari logika proses biasa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil troubleshooting komunikasi dasar (timeout, CRC, node address) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menandai data komunikasi yang sudah basi agar logika kontrol tidak bereaksi pada angka lama.</p>
+  <h4>Poin bahasan</h4><p>Penghitung kegagalan berturut-turut; timer komunikasi putus (stale timer); bit kualitas `bCommOK` per perangkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Stale Data: nilai lama yang masih tertahan di memori PLC setelah komunikasi dengan sensor atau slave terputus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika `iFailCount &amp;gt;= 3` maka `bCommOK := FALSE` dan paksa perangkat masuk mode aman atau tahan nilai sesuai spesifikasi proses.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat kabel RS-485 ke meteran tekanan terlepas, dalam 1,5 s `bCommOK` turun ke FALSE dan HMI menampilkan ikon abu-abu `COMM LOST`. Latihan: hubungkan `bCommOK` ke izin Auto blok PID Buku 19.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan interlock keselamatan keras terpisah.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan diagnostik komunikasi dengan fail-safe Buku 19 Bab 12A. Sumber: NAMUR NE 43; Petruzella (2023), ed. ke-6, Bab 13.</p>
   </details>
-
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait troubleshooting komunikasi dasar (timeout, CRC, node address)</h3></summary>
-
+  <summary><h3>F. Uji Mandiri dengan Simulator Modbus Sebelum Komisioning</h3></summary>
+  <p><strong>Catatan:</strong> Pengujian</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Pada akhir subbab, pembaca sanggup membedakan troubleshooting komunikasi dasar (timeout dari node address) dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait troubleshooting komunikasi dasar (timeout dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok node address) pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; kerangka kerja terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: troubleshooting komunikasi dasar (timeout, CRC, node address) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — HMI menampilkan proses dan alarm; historian menyimpan data historis. Pembaca dikenalkan pada kosakata pokoknya — troubleshooting komunikasi dasar (timeout; node address) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada troubleshooting komunikasi dasar (timeout, CRC, node address) bertumpu pada pakem kelompok ini: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal troubleshooting komunikasi dasar (timeout, CRC, node address) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address) diambil kasus yang memuat troubleshooting komunikasi dasar (timeout, lalu troubleshooting komunikasi dasar (timeout, CRC, node address) dikerjakan mengikuti pakem siklus scan PLC: baca input, eksekusi logika, tulis output sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data troubleshooting komunikasi dasar (timeout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga troubleshooting komunikasi dasar (timeout, CRC, node address) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model troubleshooting komunikasi dasar (timeout, CRC, node address)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model troubleshooting komunikasi dasar (timeout, CRC, node address)" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan troubleshooting komunikasi dasar (timeout, CRC, node address)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address) dengan pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi logika mapping, word swap, dan exception handling di laptop memakai simulator sebelum ke panel.</p>
+  <h4>Poin bahasan</h4><p>Pengujian dengan server Modbus simulasi; injeksi exception 02 dan timeout buatan; pengecekan ulang nilai skala dan tanda negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pre-FAT Protocol Check: validasi menyeluruh alamat register dan format data di meja kerja untuk memangkas waktu komisioning di pabrik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji minimal 4 titik nilai (nol, positif kecil, negatif bila signed, dan nilai maksimum) pada setiap register kritis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji simulasi mengungkap bahwa format float perangkat menggunakan CDAB sebelum PLC tiba di lapangan. Latihan: buat checklist uji 5 butir untuk driver Modbus TCP baru.</p>
+  <h4>Batas Cakupan</h4><p>Simulator tidak menangkap masalah kabel fisik RS-485 atau interferensi EMC.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan prinsip uji awal Buku 18 Bab 11 pada komunikasi industri. Sumber: Cedalo Modbus TCP Guide; Modbus Specification V1.1b3.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan troubleshooting komunikasi dasar (timeout, CRC, node address)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai troubleshooting komunikasi dasar (timeout — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan troubleshooting komunikasi dasar (timeout dalam bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok node address) pada subbab ini</li>
-    <li>Kerangka: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; kerangka kerja terkait: interlock dan relai keselamatan terpisah dari logika proses biasa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: troubleshooting komunikasi dasar (timeout, CRC, node address) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — data akurasi di bawah 95% membuat keluaran perencanaan kacau. Pembaca dikenalkan pada kosakata pokoknya — troubleshooting komunikasi dasar (timeout; node address) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada troubleshooting komunikasi dasar (timeout, CRC, node address) bertumpu pada pakem kelompok ini: HMI menampilkan proses dan alarm; historian menyimpan data historis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal troubleshooting komunikasi dasar (timeout, CRC, node address) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address) diambil kasus yang memuat troubleshooting komunikasi dasar (timeout, lalu troubleshooting komunikasi dasar (timeout, CRC, node address) dikerjakan mengikuti pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data troubleshooting komunikasi dasar (timeout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga troubleshooting komunikasi dasar (timeout, CRC, node address) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait troubleshooting komunikasi dasar (timeout, CRC, node address)" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address) untuk dipakai pada bab berikutnya, "Pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai troubleshooting komunikasi dasar (timeout, CRC, node address) dengan pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada troubleshooting komunikasi dasar (timeout, CRC, node address), kekeliruan khas pembaca adalah tertukar antara troubleshooting komunikasi dasar (timeout dan node address), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 5: Pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui pengertian konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dan kedudukannya dalam bab ini; Mekanisme konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika langkah demi langkah; Pertanyaan terbuka terkait konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika; Sejarah singkat pemahaman tentang konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: PROFINET IO pada Otomasi Pabrik</h2></summary>
+<p><strong>Catatan:</strong> Ethernet Real-Time</p>
   <details>
-  <summary><h3>A. Pengertian konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Arsitektur IO-Controller, IO-Device, dan IO-Supervisor</h3></summary>
+  <p><strong>Catatan:</strong> Konsep</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika secara tepat dalam rangkaian pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika. Pada akhir subbab, pembaca sanggup membedakan konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dalam pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; kerangka kerja terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika bertumpu pada pakem kelompok ini: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika diambil kasus yang memuat konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika, lalu konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dikerjakan mengikuti pakem siklus scan PLC: baca input, eksekusi logika, tulis output sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika meletakkan bekal bagi seluruh rangkaian pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika. Ke depan, hasilnya diteruskan ke "Mekanisme konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dengan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami peran tiga aktor utama dalam jaringan PROFINET IO.</p>
+  <h4>Poin bahasan</h4><p>IO-Controller (PLC); IO-Device (remote I/O, VFD, valve manifold); IO-Supervisor (laptop engineering/diagnostik); hubungan provider-consumer.</p>
+  <h4>Definisi &amp; notasi</h4><p>PROFINET IO: standar Ethernet industri real-time (IEC 61158/61784) untuk pertukaran data I/O siklik antara pengendali dan perangkat lapangan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Satu IO-Controller dapat mengelola puluhan IO-Device dengan periode update deterministik (mis. 1-4 ms).</p>
+  <h4>Contoh &amp; latihan</h4><p>PLC S7-1500 bertindak sebagai IO-Controller yang membaca modul remote ET 200SP dan mengendalikan 4 VFD sebagai IO-Device. Latihan: petakan peran 3 alat pada lini konveyor ke arsitektur PROFINET.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan PROFIsafe detail (keselamatan fungsional terpisah).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi ekosistem Ethernet real-time setelah Modbus Bab 3-4. Sumber: IEC 61158; Bolton (2015), ed. ke-6, Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Peran File GSDML, Nama Perangkat, dan Topologi</h3></summary>
+  <p><strong>Catatan:</strong> Konfigurasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika secara tepat dalam rangkaian pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika langkah demi langkah dalam pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; dimensi hitung terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika) diurai lebih dulu, sebab kekeliruan pada pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika diringkas oleh pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dari awal sampai akhir: rumusan soal, penerapan pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan pada konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem interlock dan relai keselamatan terpisah dari logika proses biasa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyiapkan identifikasi perangkat PROFINET agar komunikasi otomatis terbentuk saat perangkat diganti.</p>
+  <h4>Poin bahasan</h4><p>File deskripsi XML (GSDML); pentingnya `Device Name` (bukan sekadar IP); topologi ring MRP untuk toleransi putus kabel.</p>
+  <h4>Definisi &amp; notasi</h4><p>GSDML (Generic Station Description Markup Language): file XML dari vendor yang menjelaskan modul, slot, parameter, dan diagnostik suatu IO-Device.</p>
+  <h4>Rumus &amp; prosedur</h4><p>IO-Controller mengenali perangkat lewat `NameOfStation` (nama logis) lalu secara otomatis menetapkan alamat IP saat startup.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat modul remote I/O rusak diganti baru, switch yang mendukung LLDP/topology otomatis memberi nama dan konfigurasi tanpa perlu laptop. Latihan: jelaskan mengapa dua perangkat tidak boleh berbagi Device Name sama.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas konfigurasi switch managed tingkat enterprise.</p>
+  <h4>Keterkaitan</h4><p>Memperkenalkan konsep self-healing dasar di lantai pabrik. Sumber: IEC 61158; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika</h3></summary>
-
+  <summary><h3>C. Kelas Performa: NRT, RT, dan IRT</h3></summary>
+  <p><strong>Catatan:</strong> Performa</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika secara tepat dalam rangkaian pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dalam pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; kerangka kerja terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika) diurai lebih dulu, sebab kekeliruan pada pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika bertumpu pada pakem kelompok ini: interlock dan relai keselamatan terpisah dari logika proses biasa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika diambil kasus yang memuat konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika, lalu konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dikerjakan mengikuti pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika. Ruang subbab sebelumnya ("Mekanisme konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dengan pakem siklus scan PLC: baca input, eksekusi logika, tulis output; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memilih kelas komunikasi PROFINET sesuai kebutuhan waktu siklus aplikasi.</p>
+  <h4>Poin bahasan</h4><p>Non-Real-Time (TCP/IP untuk konfigurasi/web); Real-Time (RT, layer-2 langsung, ~1-10 ms); Isochronous Real-Time (IRT, sinkronisasi gerak &amp;lt; 1 ms).</p>
+  <h4>Definisi &amp; notasi</h4><p>RT (Real-Time): melewati tumpukan TCP/IP untuk data I/O siklik sehingga latensi jauh lebih rendah dan deterministik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan RT untuk I/O umum &amp;amp; VFD; gunakan IRT hanya untuk kontrol gerak tersinkronisasi tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lini pengisian botol memakai RT 4 ms untuk seluruh remote I/O dan katup, sementara sumbu sinkronisasi cam memakai IRT 1 ms. Latihan: pasangkan 4 aplikasi ke NRT, RT, atau IRT.</p>
+  <h4>Batas Cakupan</h4><p>Detail mekanisme TSN dan scheduling switch ASIC berada di luar cakupan pengantar.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan konsep determinisme Bab 1C ke implementasi nyata. Sumber: IEC 61158; Bolton (2015), ed. ke-6, Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika</h3></summary>
-
+  <summary><h3>D. Diagnostik Kanal, Alarm Perangkat, dan Modul Error</h3></summary>
+  <p><strong>Catatan:</strong> Diagnostik</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika secara tepat dalam rangkaian pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dalam pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; kerangka kerja terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika) diurai lebih dulu, sebab kekeliruan pada pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika bertumpu pada pakem kelompok ini: interlock dan relai keselamatan terpisah dari logika proses biasa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika diambil kasus yang memuat konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika, lalu konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dikerjakan mengikuti pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika") dan subbab berikutnya ("Sintesis sementara mengenai konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika" sebagai bekal masuk; tanpa bekal itu, konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dengan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memanfaatkan fitur diagnostik bawaan PROFINET untuk mendeteksi kabel putus atau modul lepas otomatis.</p>
+  <h4>Poin bahasan</h4><p>Bit diagnostik per modul/kanal; pembedaan fault komunikasi vs fault sinyal analog; pembacaan status via OB/FB diagnostik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Built-in Diagnostics: pelaporan otomatis oleh IO-Device ke IO-Controller saat terjadi putus kabel, short-circuit, atau kegagalan catu daya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Manfaatkan status diagnostik hardware terlebih dahulu sebelum menambah timer polling manual.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat salah satu konektor M12 sensor dicabut, LED `SF/BF` langsung menyala dan PLC menerima alamat modul beserta nomor kanal yang terganggu. Latihan: bandingkan diagnostik PROFINET vs Modbus RTU.</p>
+  <h4>Batas Cakupan</h4><p>API spesifik pembacaan record diagnostik bervariasi antar IDE.</p>
+  <h4>Keterkaitan</h4><p>Memudahkan troubleshooting jaringan industri di Bab 15. Sumber: IEC 61158; Petruzella (2023), ed. ke-6, Bab 13.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika</h3></summary>
-
+  <summary><h3>E. Ringkasan Praktik Baik Konfigurasi PROFINET</h3></summary>
+  <p><strong>Catatan:</strong> Praktik</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika secara tepat dalam rangkaian pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dalam pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika</li>
-    <li>Kerangka: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika) diurai lebih dulu, sebab kekeliruan pada pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika diringkas oleh pakem kelompok berikut: HMI menampilkan proses dan alarm; historian menyimpan data historis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dari awal sampai akhir: rumusan soal, penerapan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau pada konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika" sebagai bekal masuk; tanpa bekal itu, konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16)". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem siklus scan PLC: baca input, eksekusi logika, tulis output; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konfigurasi perangkat HART ada di Buku 44 (Kontrol Mekatronika sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan disiplin dasar penamaan, update time, dan watchdog time pada proyek baru.</p>
+  <h4>Poin bahasan</h4><p>Konvensi nama perangkat berbasis lokasi panel (mis. `p01-rio-01`); penyesuaian watchdog time 3x update time; larangan duplikat nama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Watchdog Time: batas waktu maksimum tanpa paket siklik valid sebelum IO-Controller menyatakan perangkat terputus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setel `Update Time` sesuai dinamika proses (mis. 4-8 ms untuk I/O umum) agar tidak membuang beban CPU pada 1 ms yang tak perlu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menaikkan update time sensor suhu lambat dari 1 ms ke 16 ms mengurangi utilisasi bandwidth segmen I/O secara drastis. Latihan: buat checklist 5 butir sebelum download konfigurasi PROFINET.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup keamanan siber PROFINET mendalam (milik Buku 22).</p>
+  <h4>Keterkaitan</h4><p>Menjadi pembanding langsung sebelum membahas EtherNet/IP Bab 6. Sumber: IEC 61158; PLCopen Coding Guidelines v1.0.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 6: Parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui besaran penentu dan hubungan dasar modbus register mapping dan fungsi (03/06/16); Mekanisme modbus register mapping dan fungsi (03/06/16) langkah demi langkah; Batas keabsahan dan kegagalan model modbus register mapping dan fungsi (03/06/16); Pertanyaan terbuka terkait modbus register mapping dan fungsi (03/06/16). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: EtherNet/IP dan Pengantar EtherCAT</h2></summary>
+<p><strong>Catatan:</strong> Ethernet Real-Time</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar modbus register mapping dan fungsi (03/06/16)</h3></summary>
-
+  <summary><h3>A. Arsitektur EtherNet/IP dan Protokol CIP</h3></summary>
+  <p><strong>Catatan:</strong> Konsep</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modbus register mapping dan fungsi (03/06/16) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok modbus register mapping tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16)</li>
-    <li>Pokok hubungan dasar modbus register mapping pada subbab ini</li>
-    <li>Pokok fungsi (03/06/16) pada subbab ini</li>
-    <li>Kerangka: interlock dan relai keselamatan terpisah dari logika proses biasa; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah modbus register mapping dan fungsi (03/06/16), dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — modbus register mapping; fungsi (03/06/16) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks modbus register mapping dan fungsi (03/06/16).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada modbus register mapping dan fungsi (03/06/16), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16) yang memuat modbus register mapping: diketahui dan ditanyakan ditulis lebih dulu, pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan diterapkan pada modbus register mapping dan fungsi (03/06/16) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada modbus register mapping diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada modbus register mapping dan fungsi (03/06/16), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16). Ruang subbab berikutnya ("Mekanisme modbus register mapping dan fungsi (03/06/16) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, modbus register mapping dan fungsi (03/06/16) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16). Ke depan, hasilnya diteruskan ke "Mekanisme modbus register mapping dan fungsi (03/06/16) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada modbus register mapping dan fungsi (03/06/16) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data akurasi di bawah 95% membuat keluaran perencanaan kacau); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami cara kerja EtherNet/IP yang menjalankan Common Industrial Protocol (CIP) di atas Ethernet standar.</p>
+  <h4>Poin bahasan</h4><p>Hubungan TCP/IP + UDP/IP; Explicit Messaging (TCP port 44818) vs Implicit/Cyclic I/O Messaging (UDP port 2222); file EDS.</p>
+  <h4>Definisi &amp; notasi</h4><p>CIP (Common Industrial Protocol): model objek bersama yang dipakai EtherNet/IP, DeviceNet, dan ControlNet untuk data, konfigurasi, dan kontrol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Explicit (TCP 44818) = permintaan konfigurasi/diagnostik sesekali; Implicit (UDP 2222) = data I/O siklik berkecepatan tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>PLC mengendalikan VFD lewat koneksi UDP 2222 dengan RPI (Requested Packet Interval) 10 ms sekaligus membaca kode error via TCP 44818. Latihan: bedakan fungsi TCP 44818 dan UDP 2222.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas CIP Safety atau CIP Security mendalam (Buku 22).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi ekosistem Ethernet utama bersama PROFINET Bab 5. Sumber: IEC 61158; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme modbus register mapping dan fungsi (03/06/16) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. RPI, File EDS, dan Manajemen Trafik Multicast</h3></summary>
+  <p><strong>Catatan:</strong> Konfigurasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modbus register mapping dan fungsi (03/06/16) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil modbus register mapping dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme modbus register mapping dalam parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16)</li>
-    <li>Pokok fungsi (03/06/16) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: HMI menampilkan proses dan alarm; historian menyimpan data historis; dimensi hitung terkait: interlock dan relai keselamatan terpisah dari logika proses biasa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti modbus register mapping dan fungsi (03/06/16) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (modbus register mapping; fungsi (03/06/16)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur modbus register mapping dan fungsi (03/06/16) diringkas oleh pakem kelompok berikut: HMI menampilkan proses dan alarm; historian menyimpan data historis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi modbus register mapping dan fungsi (03/06/16) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus modbus register mapping dari awal sampai akhir: rumusan soal, penerapan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan pada modbus register mapping dan fungsi (03/06/16), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data modbus register mapping yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang modbus register mapping dan fungsi (03/06/16) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar modbus register mapping dan fungsi (03/06/16)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model modbus register mapping dan fungsi (03/06/16)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar modbus register mapping dan fungsi (03/06/16)" sebagai bekal masuk; tanpa bekal itu, modbus register mapping dan fungsi (03/06/16) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model modbus register mapping dan fungsi (03/06/16)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem siklus scan PLC: baca input, eksekusi logika, tulis output; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil modbus register mapping dan fungsi (03/06/16) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada modbus register mapping dan fungsi (03/06/16) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengatur interval paket RPI dan memahami peran file deskripsi EDS pada EtherNet/IP.</p>
+  <h4>Poin bahasan</h4><p>Pemilihan RPI sesuai jenis perangkat; file EDS (Electronic Data Sheet); perbedaan Unicast vs Multicast (IGMP Snooping).</p>
+  <h4>Definisi &amp; notasi</h4><p>RPI (Requested Packet Interval): periode waktu yang diminta pengendali agar perangkat mengirimkan pembaruan data I/O secara berkala.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan mode Unicast bila tersedia atau aktifkan IGMP Snooping pada switch managed agar trafik multicast tidak membanjiri seluruh port.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tanpa IGMP Snooping, trafik multicast I/O membanjiri port HMI dan kamera inspeksi yang tidak memerlukannya. Latihan: hitung laju paket per detik jika RPI = 5 ms.</p>
+  <h4>Batas Cakupan</h4><p>Konfigurasi switch tingkat lanjut berada di luar cakupan Buku 20.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani ke pembahasan switch dan segmentasi Bab 9. Sumber: IEC 61158; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model modbus register mapping dan fungsi (03/06/16)</h3></summary>
-
+  <summary><h3>C. Prinsip Kerja EtherCAT (Processing on the Fly)</h3></summary>
+  <p><strong>Catatan:</strong> Konsep</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modbus register mapping dan fungsi (03/06/16) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok modbus register mapping tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16)</li>
-    <li>Pokok kegagalan model modbus register mapping pada subbab ini</li>
-    <li>Pokok fungsi (03/06/16) pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dimensi hitung terkait: interlock dan relai keselamatan terpisah dari logika proses biasa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah modbus register mapping dan fungsi (03/06/16), dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — modbus register mapping; fungsi (03/06/16) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: HMI menampilkan proses dan alarm; historian menyimpan data historis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks modbus register mapping dan fungsi (03/06/16).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada modbus register mapping dan fungsi (03/06/16), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16) yang memuat modbus register mapping: diketahui dan ditanyakan ditulis lebih dulu, pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC diterapkan pada modbus register mapping dan fungsi (03/06/16) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada modbus register mapping diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada modbus register mapping dan fungsi (03/06/16), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16). Ruang subbab sebelumnya ("Mekanisme modbus register mapping dan fungsi (03/06/16) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait modbus register mapping dan fungsi (03/06/16)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme modbus register mapping dan fungsi (03/06/16) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, modbus register mapping dan fungsi (03/06/16) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait modbus register mapping dan fungsi (03/06/16)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami alasan EtherCAT mencapai waktu siklus mikrodetik untuk kontrol gerak dan mesin cepat.</p>
+  <h4>Poin bahasan</h4><p>Satu frame Ethernet melintasi seluruh slave secara berantai; tiap slave membaca/menulis data saat frame lewat; file ESI XML.</p>
+  <h4>Definisi &amp; notasi</h4><p>Processing on the Fly: teknik di mana setiap node EtherCAT mengekstrak perintah dan menyisipkan data masukannya tepat ketika frame Ethernet mengalir melewati ASIC-nya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Karena tidak menunggu store-and-forward per switch, overhead frame sangat rendah dan waktu siklus bisa di bawah 1 ms.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mesin cetak dan robot multi-sumbu memanfaatkan EtherCAT untuk menjaga sinkronisasi posisi belasan motor servo. Latihan: bandingkan cara frame melewati node pada Ethernet bintang biasa vs EtherCAT.</p>
+  <h4>Batas Cakupan</h4><p>Tingkat pengantar; tidak membahas tuning Distributed Clocks mendalam.</p>
+  <h4>Keterkaitan</h4><p>Memberi wawasan lengkap atas tiga protokol Ethernet real-time terbesar di industri. Sumber: IEC 61158; Bolton (2015), ed. ke-6, Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait modbus register mapping dan fungsi (03/06/16)</h3></summary>
-
+  <summary><h3>D. Perbandingan Ringkas: Modbus TCP vs PROFINET vs EtherNet/IP vs EtherCAT</h3></summary>
+  <p><strong>Catatan:</strong> Perbandingan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modbus register mapping dan fungsi (03/06/16) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai modbus register mapping — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait modbus register mapping dalam parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16)</li>
-    <li>Pokok fungsi (03/06/16) pada subbab ini</li>
-    <li>Kerangka: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; kerangka kerja terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti modbus register mapping dan fungsi (03/06/16) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — modbus register mapping; fungsi (03/06/16) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur modbus register mapping dan fungsi (03/06/16) diringkas oleh pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi modbus register mapping dan fungsi (03/06/16) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus modbus register mapping dari awal sampai akhir: rumusan soal, penerapan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau pada modbus register mapping dan fungsi (03/06/16), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data modbus register mapping yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang modbus register mapping dan fungsi (03/06/16) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model modbus register mapping dan fungsi (03/06/16)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam modbus register mapping dan fungsi (03/06/16)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model modbus register mapping dan fungsi (03/06/16)" sebagai bekal masuk; tanpa bekal itu, modbus register mapping dan fungsi (03/06/16) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam modbus register mapping dan fungsi (03/06/16)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem interlock dan relai keselamatan terpisah dari logika proses biasa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil modbus register mapping dan fungsi (03/06/16) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memilih protokol yang tepat berdasarkan kebutuhan kecepatan, keterbukaan, dan ekosistem perangkat.</p>
+  <h4>Poin bahasan</h4><p>Aspek port/lapisan, file deskripsi (Register Map vs GSDML vs EDS vs ESI), waktu siklus tipikal, kemudahan integrasi multi-vendor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selection Matrix: panduan objektif memilih protokol berdasarkan kasus penggunaan nyata di pabrik, bukan sekadar tren.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan Modbus TCP untuk integrasi sederhana/meteran; PROFINET/EtherNet-IP untuk kontrol pabrik umum; EtherCAT untuk mesin sinkronisasi cepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu pabrik dapat memiliki EtherCAT di dalam mesin presisi, PROFINET antar panel lini, dan Modbus TCP ke panel genset. Latihan: pilih protokol terbaik untuk 4 skenario mesin baru.</p>
+  <h4>Batas Cakupan</h4><p>Pertimbangan biaya lisensi spesifik proyek harus dicek per vendor.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh fieldbus Ethernet Bab 3-6 sebelum masuk HART &amp;amp; OPC UA. Sumber: IEC 61158; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam modbus register mapping dan fungsi (03/06/16)</h3></summary>
-
+  <summary><h3>E. Strategi Gateway Lintas Protokol</h3></summary>
+  <p><strong>Catatan:</strong> Integrasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan modbus register mapping dan fungsi (03/06/16) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai modbus register mapping — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam modbus register mapping dalam parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16)</li>
-    <li>Pokok fungsi (03/06/16) pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; kerangka kerja terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: modbus register mapping dan fungsi (03/06/16) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — modbus register mapping; fungsi (03/06/16) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada modbus register mapping dan fungsi (03/06/16) bertumpu pada pakem kelompok ini: siklus scan PLC: baca input, eksekusi logika, tulis output. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal modbus register mapping dan fungsi (03/06/16) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16) diambil kasus yang memuat modbus register mapping, lalu modbus register mapping dan fungsi (03/06/16) dikerjakan mengikuti pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data modbus register mapping dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga modbus register mapping dan fungsi (03/06/16) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait modbus register mapping dan fungsi (03/06/16)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait modbus register mapping dan fungsi (03/06/16)" sebagai bekal masuk; tanpa bekal itu, modbus register mapping dan fungsi (03/06/16) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada modbus register mapping dan fungsi (03/06/16) dengan pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan perangkat lama atau berbeda ekosistem melalui gateway protokol terstandar.</p>
+  <h4>Poin bahasan</h4><p>Contoh gateway Modbus RTU ke TCP, Modbus TCP ke PROFINET, EtherCAT ke OPC UA; risiko latensi tambahan dan titik tunggal kegagalan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Protocol Gateway: perangkat penerjemah yang memetakan register/data dari satu protokol lapangan ke protokol lain.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu dokumentasikan peta pemetaan (mapping table) di kedua sisi gateway agar teknisi mudah melacak nilai jika terjadi anomali.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah gateway PROFINET-to-Modbus-TCP memungkinkan PLC utama membaca 6 meteran daya energi tanpa merubah panel gardu. Latihan: sebutkan 2 risiko utama jika memakai terlalu banyak gateway berlapis.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup konfigurasi edge compute berbasis kontainer.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan transisi menuju lanskap gateway HART Bab 7 dan segmentasi Bab 9. Sumber: Modbus Specification V1.1b3; IEC 61158.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 7: Sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui pengertian komunikasi industri: hierarki jaringan (cell/area, fieldbus dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar komunikasi industri: hierarki jaringan (cell/area, fieldbus; Batas keabsahan dan kegagalan model komunikasi industri: hierarki jaringan (cell/area, fieldbus; Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: HART dalam Lanskap Jaringan (Gateway dan Multiplexer)</h2></summary>
+<p><strong>Catatan:</strong> Field Instrument</p>
   <details>
-  <summary><h3>A. Pengertian komunikasi industri: hierarki jaringan (cell/area, fieldbus dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Konsep Tumpang Tindih Sinyal Digital pada 4-20 mA</h3></summary>
+  <p><strong>Catatan:</strong> Konsep</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil komunikasi industri: hierarki jaringan (cell/area dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian komunikasi industri: hierarki jaringan (cell/area dalam sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dimensi hitung terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti komunikasi industri: hierarki jaringan (cell/area, fieldbus sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Istilah penyusunnya — komunikasi industri: hierarki jaringan (cell/area; fieldbus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur komunikasi industri: hierarki jaringan (cell/area, fieldbus diringkas oleh pakem kelompok berikut: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi komunikasi industri: hierarki jaringan (cell/area, fieldbus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus komunikasi industri: hierarki jaringan (cell/area dari awal sampai akhir: rumusan soal, penerapan pakem siklus scan PLC: baca input, eksekusi logika, tulis output pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data komunikasi industri: hierarki jaringan (cell/area yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, komunikasi industri: hierarki jaringan (cell/area, fieldbus meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil komunikasi industri: hierarki jaringan (cell/area, fieldbus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami posisi HART sebagai jembatan antara instrumen analog 4-20 mA dan data diagnostik digital.</p>
+  <h4>Poin bahasan</h4><p>Modulasi FSK Bell 202 (1200 Hz dan 2200 Hz) di atas loop 4-20 mA; kompatibilitas mundur dengan kartu AI standar.</p>
+  <h4>Definisi &amp; notasi</h4><p>HART (Highway Addressable Remote Transducer): protokol hibrida analog-digital untuk membaca variabel sekunder dan status kesehatan transmitter tanpa kabel tambahan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sinyal digital FSK bernilai rata-rata nol sehingga tidak mengganggu pembacaan arus analog 4-20 mA yang masuk ke PLC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Transmitter tekanan HART tetap mengirim nilai utama lewat 4-20 mA ke PLC sekaligus mengirim suhu sel sensor lewat jalur digital ke multiplexer. Latihan: sebutkan 2 manfaat membaca data HART selain nilai PV.</p>
+  <h4>Batas Cakupan</h4><p>Konfigurasi perangkat HART secara mendalam ada di Buku 44.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan materi 4-20 mA Buku 19 ke ekosistem jaringan Buku 20. Sumber: Petruzella (2023), ed. ke-6, Bab 2; Bolton (2015), ed. ke-6, Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
+  <summary><h3>B. Peran HART Multiplexer dan Gateway</h3></summary>
+  <p><strong>Catatan:</strong> Arsitektur</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok komunikasi industri: hierarki jaringan (cell/area tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus</li>
-    <li>Pokok hubungan dasar komunikasi industri: hierarki jaringan (cell/area pada subbab ini</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Kerangka: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; dimensi hitung terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: komunikasi industri: hierarki jaringan (cell/area, fieldbus dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (komunikasi industri: hierarki jaringan (cell/area; fieldbus) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada komunikasi industri: hierarki jaringan (cell/area, fieldbus bertumpu pada pakem kelompok ini: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus diambil kasus yang memuat komunikasi industri: hierarki jaringan (cell/area, lalu komunikasi industri: hierarki jaringan (cell/area, fieldbus dikerjakan mengikuti pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data komunikasi industri: hierarki jaringan (cell/area dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga komunikasi industri: hierarki jaringan (cell/area, fieldbus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus. Ruang subbab sebelumnya ("Pengertian komunikasi industri: hierarki jaringan (cell/area, fieldbus dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian komunikasi industri: hierarki jaringan (cell/area, fieldbus dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, kekeliruan khas pembaca adalah tertukar antara komunikasi industri: hierarki jaringan (cell/area dan fieldbus, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menempatkan multiplexer/gateway HART untuk mengumpulkan diagnostik dari puluhan transmitter lapangan.</p>
+  <h4>Poin bahasan</h4><p>Jalur paralel ke sistem manajemen aset (AMS); gateway HART-to-Modbus TCP atau HART-to-PROFINET; isolasi beban loop.</p>
+  <h4>Definisi &amp; notasi</h4><p>HART Multiplexer: perangkat pemindai bergilir yang menumpang pada banyak loop 4-20 mA untuk menyalurkan data diagnostik ke workstation pemeliharaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Total resistansi loop HART wajib memenuhi minimum ~250 Ohm agar sinyal FSK dapat terbaca dengan jelas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Multiplexer 16-kanal membaca status 16 transmitter tangki lalu meneruskannya ke gateway Ethernet tanpa mengubah program kontrol PLC utama. Latihan: jelaskan perbedaan tugas multiplexer vs kartu AI HART langsung.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup panduan konfigurasi parameter perangkat HART (Buku 44).</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan arsitektur integrasi instrumen cerdas ke jaringan pabrik. Sumber: Petruzella (2023), ed. ke-6, Bab 2.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
+  <summary><h3>C. WirelessHART sebagai Opsi Perluasan Pemantauan</h3></summary>
+  <p><strong>Catatan:</strong> Konsep</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus. Pada akhir subbab, pembaca sanggup membedakan komunikasi industri: hierarki jaringan (cell/area dari fieldbus dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus</li>
-    <li>Pokok kegagalan model komunikasi industri: hierarki jaringan (cell/area pada subbab ini</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; kerangka kerja terkait: data akurasi di bawah 95% membuat keluaran perencanaan kacau</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: komunikasi industri: hierarki jaringan (cell/area, fieldbus dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — data akurasi di bawah 95% membuat keluaran perencanaan kacau. Unsur istilah yang menyusunnya (komunikasi industri: hierarki jaringan (cell/area; fieldbus) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada komunikasi industri: hierarki jaringan (cell/area, fieldbus bertumpu pada pakem kelompok ini: interlock dan relai keselamatan terpisah dari logika proses biasa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus diambil kasus yang memuat komunikasi industri: hierarki jaringan (cell/area, lalu komunikasi industri: hierarki jaringan (cell/area, fieldbus dikerjakan mengikuti pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data komunikasi industri: hierarki jaringan (cell/area dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga komunikasi industri: hierarki jaringan (cell/area, fieldbus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar komunikasi industri: hierarki jaringan (cell/area, fieldbus") dan subbab berikutnya ("Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar komunikasi industri: hierarki jaringan (cell/area, fieldbus" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali peran WirelessHART dalam jaringan pemantauan aset yang sulit dijangkau kabel.</p>
+  <h4>Poin bahasan</h4><p>Topologi mesh 2,4 GHz; penggunaan untuk pemantauan non-kritis (suhu bearing, level tangki jauh); gateway ke Modbus TCP/OPC UA.</p>
+  <h4>Definisi &amp; notasi</h4><p>WirelessHART Gateway: titik pengumpul data jaringan mesh nirkabel yang menerjemahkan pembacaan sensor ke protokol Ethernet pabrik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Utamakan kabel untuk loop kontrol kritis/keselamatan; pakai nirkabel terutama untuk pemantauan kondisi dan tren lambat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sensor getaran nirkabel pada pompa area utilitas mengirim status ke gateway yang dibaca SCADA melalui Modbus TCP. Latihan: sebutkan 2 alasan tidak menempatkan interlock darurat di jaringan nirkabel.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan RF atau analisis redaman antena.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi lanskap perangkat lapangan pintar pada piramida otomasi. Sumber: Bolton (2015), ed. ke-6, Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
+  <summary><h3>D. Menjaga Batas Tanggung Jawab PLC vs Asset Management</h3></summary>
+  <p><strong>Catatan:</strong> Tata Kelola</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil komunikasi industri: hierarki jaringan (cell/area dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area dalam sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; dimensi hitung terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah komunikasi industri: hierarki jaringan (cell/area, fieldbus, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: siklus scan PLC: baca input, eksekusi logika, tulis output. Pembaca dikenalkan pada kosakata pokoknya — komunikasi industri: hierarki jaringan (cell/area; fieldbus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks komunikasi industri: hierarki jaringan (cell/area, fieldbus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus yang memuat komunikasi industri: hierarki jaringan (cell/area: diketahui dan ditanyakan ditulis lebih dulu, pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan diterapkan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada komunikasi industri: hierarki jaringan (cell/area diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model komunikasi industri: hierarki jaringan (cell/area, fieldbus") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model komunikasi industri: hierarki jaringan (cell/area, fieldbus" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem interlock dan relai keselamatan terpisah dari logika proses biasa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada komunikasi industri: hierarki jaringan (cell/area, fieldbus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memisahkan lalu lintas data kontrol real-time dari data pemeliharaan instrumen.</p>
+  <h4>Poin bahasan</h4><p>PLC membaca PV kritis lewat 4-20 mA; sistem manajemen aset membaca diagnostik HART melalui jalur terpisah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Separation of Concerns: menjaga waktu siklus PLC tetap bersih dan cepat tanpa dibebani pembacaan string diagnostik panjang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Data yang dibutuhkan kontrol cepat masuk ke I/O siklik; data pemeliharaan berkala masuk lewat gateway/multiplexer.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kegagalan kecil pada PC manajemen aset tidak boleh menghentikan pembacaan 4-20 mA pada PLC produksi. Latihan: klasifikasikan 4 jenis data instrumen ke jalur kontrol atau jalur pemeliharaan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas arsitektur penuh DCS kilang (Buku 21).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan prinsip pemisahan jalur menuju OPC UA Bab 8. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
+  <summary><h3>E. Transisi dari Data Mentah Fieldbus ke Model Semantik</h3></summary>
+  <p><strong>Catatan:</strong> Ringkasan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok komunikasi industri: hierarki jaringan (cell/area tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan komunikasi industri: hierarki jaringan (cell/area dalam sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dimensi hitung terkait: data akurasi di bawah 95% membuat keluaran perencanaan kacau</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: komunikasi industri: hierarki jaringan (cell/area, fieldbus dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Istilah penyusunnya — komunikasi industri: hierarki jaringan (cell/area; fieldbus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada komunikasi industri: hierarki jaringan (cell/area, fieldbus bertumpu pada pakem kelompok ini: interlock dan relai keselamatan terpisah dari logika proses biasa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus diambil kasus yang memuat komunikasi industri: hierarki jaringan (cell/area, lalu komunikasi industri: hierarki jaringan (cell/area, fieldbus dikerjakan mengikuti pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data komunikasi industri: hierarki jaringan (cell/area dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga komunikasi industri: hierarki jaringan (cell/area, fieldbus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, kekeliruan khas pembaca adalah tertukar antara komunikasi industri: hierarki jaringan (cell/area dan fieldbus, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami keterbatasan register angka mentah (Modbus/HART) yang memotivasi penggunaan OPC UA.</p>
+  <h4>Poin bahasan</h4><p>Tidak adanya nama/satuan bawaan pada Modbus register; perlunya pemetaan manual; manfaat model informasi terstruktur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Semantic Gap: kesenjangan antara angka mentah seperti `40001 = 254` dan makna penuhnya seperti `Boiler2.OutletTemp = 25.4 degC`.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Semakin banyak lapisan SCADA/MES yang mengonsumsi data, semakin besar nilai model informasi semantik seperti OPC UA.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu server OPC UA di PLC menghilangkan kebutuhan menebak arti ratusan alamat register di sisi SCADA. Latihan: beri 2 contoh biaya pemeliharaan akibat semantic gap.</p>
+  <h4>Batas Cakupan</h4><p>Hanya pengantar konseptual sebelum Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung ke pembahasan OPC UA (IEC 62541) di Bab 8. Sumber: IEC 62541-1:2025; Atorcom OPC UA Guide.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok komunikasi industri: hierarki jaringan (cell/area tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam komunikasi industri: hierarki jaringan (cell/area dalam sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; dimensi hitung terkait: interlock dan relai keselamatan terpisah dari logika proses biasa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti komunikasi industri: hierarki jaringan (cell/area, fieldbus sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Istilah penyusunnya — komunikasi industri: hierarki jaringan (cell/area; fieldbus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur komunikasi industri: hierarki jaringan (cell/area, fieldbus diringkas oleh pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi komunikasi industri: hierarki jaringan (cell/area, fieldbus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus komunikasi industri: hierarki jaringan (cell/area dari awal sampai akhir: rumusan soal, penerapan pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data komunikasi industri: hierarki jaringan (cell/area yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan komunikasi industri: hierarki jaringan (cell/area, fieldbus") dan subbab berikutnya ("Sintesis sementara mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan komunikasi industri: hierarki jaringan (cell/area, fieldbus" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil komunikasi industri: hierarki jaringan (cell/area, fieldbus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok komunikasi industri: hierarki jaringan (cell/area tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai komunikasi industri: hierarki jaringan (cell/area dalam sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; kerangka kerja terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: komunikasi industri: hierarki jaringan (cell/area, fieldbus dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — siklus scan PLC: baca input, eksekusi logika, tulis output. Pembaca dikenalkan pada kosakata pokoknya — komunikasi industri: hierarki jaringan (cell/area; fieldbus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada komunikasi industri: hierarki jaringan (cell/area, fieldbus bertumpu pada pakem kelompok ini: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus diambil kasus yang memuat komunikasi industri: hierarki jaringan (cell/area, lalu komunikasi industri: hierarki jaringan (cell/area, fieldbus dikerjakan mengikuti pakem HMI menampilkan proses dan alarm; historian menyimpan data historis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data komunikasi industri: hierarki jaringan (cell/area dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga komunikasi industri: hierarki jaringan (cell/area, fieldbus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam komunikasi industri: hierarki jaringan (cell/area, fieldbus" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan pakem interlock dan relai keselamatan terpisah dari logika proses biasa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 8: Sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini; Mekanisme integrasi alat lapangan pintar (slave address, baud rate) langkah demi langkah; Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata; Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: OPC UA untuk Interoperabilitas Industri</h2></summary>
+<p><strong>Catatan:</strong> OPC UA</p>
   <details>
-  <summary><h3>A. Pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Evolusi dari OPC Classic ke OPC UA (IEC 62541)</h3></summary>
+  <p><strong>Catatan:</strong> Konsep</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Pada akhir subbab, pembaca sanggup membedakan integrasi alat lapangan pintar (slave address dari baud rate) dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian integrasi alat lapangan pintar (slave address dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; kerangka kerja terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi alat lapangan pintar (slave address, baud rate) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Istilah penyusunnya — integrasi alat lapangan pintar (slave address; baud rate) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi alat lapangan pintar (slave address, baud rate) bertumpu pada pakem kelompok ini: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi alat lapangan pintar (slave address, baud rate) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate) diambil kasus yang memuat integrasi alat lapangan pintar (slave address, lalu integrasi alat lapangan pintar (slave address, baud rate) dikerjakan mengikuti pakem HMI menampilkan proses dan alarm; historian menyimpan data historis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi alat lapangan pintar (slave address dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi alat lapangan pintar (slave address, baud rate) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab berikutnya ("Mekanisme integrasi alat lapangan pintar (slave address, baud rate) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, integrasi alat lapangan pintar (slave address, baud rate) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Ke depan, hasilnya diteruskan ke "Mekanisme integrasi alat lapangan pintar (slave address, baud rate) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate) dengan pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami alasan industri bermigrasi dari OPC DA berbasis Windows/DCOM ke OPC UA lintas platform.</p>
+  <h4>Poin bahasan</h4><p>Keterbatasan DCOM lama; sifat lintas OS (Linux/Windows/PLC embedded); independensi vendor; kesiapan Industri 4.0.</p>
+  <h4>Definisi &amp; notasi</h4><p>OPC UA (IEC 62541): standar terbuka untuk pertukaran data industri yang aman, andal, independen platform, dan bermodel semantik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Satu standar yang menyatukan PLC, SCADA, MES, dan aplikasi analitik tanpa bergantung pada teknologi DCOM Windows.</p>
+  <h4>Contoh &amp; latihan</h4><p>PLC modern dari berbagai merek dapat menjalankan server OPC UA bawaan yang langsung dibaca SCADA Linux maupun Windows. Latihan: sebutkan 3 kelemahan OPC Classic dibanding OPC UA.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail spesifikasi lengkap seluruh bagian IEC 62541-1..24.</p>
+  <h4>Keterkaitan</h4><p>Menjawab kebutuhan interoperabilitas dari Bab 7E. Sumber: IEC 62541-1:2025; Omron OPC UA Outline.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme integrasi alat lapangan pintar (slave address, baud rate) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. AddressSpace, Node, dan Model Informasi Semantik</h3></summary>
+  <p><strong>Catatan:</strong> Arsitektur</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Pada akhir subbab, pembaca sanggup membedakan integrasi alat lapangan pintar (slave address dari baud rate) dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme integrasi alat lapangan pintar (slave address dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; kerangka kerja terkait: data akurasi di bawah 95% membuat keluaran perencanaan kacau</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi alat lapangan pintar (slave address, baud rate) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (integrasi alat lapangan pintar (slave address; baud rate)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi alat lapangan pintar (slave address, baud rate) bertumpu pada pakem kelompok ini: HMI menampilkan proses dan alarm; historian menyimpan data historis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi alat lapangan pintar (slave address, baud rate) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate) diambil kasus yang memuat integrasi alat lapangan pintar (slave address, lalu integrasi alat lapangan pintar (slave address, baud rate) dikerjakan mengikuti pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi alat lapangan pintar (slave address dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi alat lapangan pintar (slave address, baud rate) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate) dengan pakem siklus scan PLC: baca input, eksekusi logika, tulis output; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi alat lapangan pintar (slave address, baud rate), kekeliruan khas pembaca adalah tertukar antara integrasi alat lapangan pintar (slave address dan baud rate), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami cara OPC UA menyusun data sebagai pohon objek lengkap dengan nama, tipe, dan satuan.</p>
+  <h4>Poin bahasan</h4><p>Objek, Variabel, Metode; BrowseName dan NodeId; hierarchical references; companion specifications (mis. PackML/UMATI).</p>
+  <h4>Definisi &amp; notasi</h4><p>AddressSpace: struktur pohon logis di dalam server OPC UA tempat setiap sensor, mesin, dan alarm direpresentasikan sebagai Node bermakna.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setiap Node menyimpan metadata lengkap (Value, DataType, EngineeringUnits, StatusCode, Timestamp).</p>
+  <h4>Contoh &amp; latihan</h4><p>Klien menelusuri pohon `Line01 -&gt; Tank02 -&gt; Level_PV` dan langsung melihat nilai `2.45`, satuan `m`, dan status `Good`. Latihan: rancang hierarki AddressSpace 3 level untuk stasiun pengisian botol.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pembuatan companion specification XML tingkat lanjut.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan UDT terstruktur dari Buku 18 Bab 5 agar AddressSpace rapi. Sumber: IEC 62541-1:2025; Atorcom OPC UA Guide.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Pola Client/Server (Subscription) vs PubSub</h3></summary>
+  <p><strong>Catatan:</strong> Komunikasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi alat lapangan pintar (slave address tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan integrasi alat lapangan pintar (slave address dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: HMI menampilkan proses dan alarm; historian menyimpan data historis; kerangka kerja terkait: interlock dan relai keselamatan terpisah dari logika proses biasa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi alat lapangan pintar (slave address, baud rate), dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (integrasi alat lapangan pintar (slave address; baud rate)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi alat lapangan pintar (slave address, baud rate).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi alat lapangan pintar (slave address, baud rate), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate) yang memuat integrasi alat lapangan pintar (slave address: diketahui dan ditanyakan ditulis lebih dulu, pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC diterapkan pada integrasi alat lapangan pintar (slave address, baud rate) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi alat lapangan pintar (slave address diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi alat lapangan pintar (slave address, baud rate), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Mekanisme integrasi alat lapangan pintar (slave address, baud rate) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme integrasi alat lapangan pintar (slave address, baud rate) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada integrasi alat lapangan pintar (slave address, baud rate) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memilih pola komunikasi OPC UA sesuai kebutuhan polling HMI, historian, atau distribusi massal.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan Read/Write permintaan tunggal vs Subscription (kirim saat berubah); konsep PubSub (IEC 62541-14) untuk banyak pelanggan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Subscription (Report by Exception): klien mendaftarkan Node yang diminati lalu server hanya mengirimkan pembaruan ketika nilainya berubah melewati deadband.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Subscription menghemat bandwidth jaringan drastis dibanding klien yang melakukan polling agresif setiap 100 ms.</p>
+  <h4>Contoh &amp; latihan</h4><p>SCADA berlangganan 500 tag suhu lambat dengan sampling interval 500 ms dan publishing interval 1000 ms. Latihan: bandingkan efisiensi polling vs subscription pada proses stabil.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup konfigurasi PubSub over TSN tingkat riset.</p>
+  <h4>Keterkaitan</h4><p>Memperluas pola komunikasi Bab 1D ke standar modern. Sumber: IEC 62541-1:2025; IEC 62541-14.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>D. Gambaran Umum Keamanan Bawaan OPC UA</h3></summary>
+  <p><strong>Catatan:</strong> Keamanan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi alat lapangan pintar (slave address dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok kegagalan model integrasi alat lapangan pintar (slave address pada subbab ini</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; kerangka kerja terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi alat lapangan pintar (slave address, baud rate) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (integrasi alat lapangan pintar (slave address; baud rate)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi alat lapangan pintar (slave address, baud rate) diringkas oleh pakem kelompok berikut: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi alat lapangan pintar (slave address, baud rate) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi alat lapangan pintar (slave address dari awal sampai akhir: rumusan soal, penerapan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis pada integrasi alat lapangan pintar (slave address, baud rate), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi alat lapangan pintar (slave address yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi alat lapangan pintar (slave address, baud rate) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem siklus scan PLC: baca input, eksekusi logika, tulis output; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi alat lapangan pintar (slave address, baud rate) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami konsep sertifikat X.509, enkripsi, dan autentikasi pengguna secara fungsional.</p>
+  <h4>Poin bahasan</h4><p>Kriptografi asimetris X.509 untuk jabat tangan; kebijakan keamanan (Basic256Sha256); peran username/password atau sertifikat; hindari mode `None` di produksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Trust List: daftar sertifikat klien/server yang secara eksplisit disetujui administrator untuk saling bertukar data.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan praktis: selalu gunakan enkripsi dan penandatanganan (`SignAndEncrypt`) untuk koneksi antar zona jaringan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Koneksi OPC UA antara PLC dan SCADA ditolak sampai sertifikat SCADA dipindahkan ke folder trusted pada PLC. Latihan: jelaskan risiko meninggalkan Security Policy pada mode `None`.</p>
+  <h4>Batas Cakupan</h4><p>Detail manajemen PKI dan keamanan jaringan pabrik menyeluruh ada di Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi aspek keamanan aplikasi tanpa menggantikan cakupan Buku 22. Sumber: IEC 62541-2; Atorcom OPC UA Guide.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>E. Merancang Integrasi PLC ke SCADA via OPC UA</h3></summary>
+  <p><strong>Catatan:</strong> Praktik</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi alat lapangan pintar (slave address dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan integrasi alat lapangan pintar (slave address dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; kerangka kerja terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi alat lapangan pintar (slave address, baud rate) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Istilah penyusunnya — integrasi alat lapangan pintar (slave address; baud rate) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi alat lapangan pintar (slave address, baud rate) diringkas oleh pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi alat lapangan pintar (slave address, baud rate) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi alat lapangan pintar (slave address dari awal sampai akhir: rumusan soal, penerapan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis pada integrasi alat lapangan pintar (slave address, baud rate), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi alat lapangan pintar (slave address yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi alat lapangan pintar (slave address, baud rate) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi alat lapangan pintar (slave address, baud rate) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada integrasi alat lapangan pintar (slave address, baud rate) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun batasan tag yang diekspos server OPC UA agar beban CPU PLC tetap terkendali.</p>
+  <h4>Poin bahasan</h4><p>Membuat interface server khusus (Server Interface); jangan mengekspos seluruh tag internal; pantau jumlah sesi dan node aktif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Curated Exposure: hanya menerbitkan UDT ringkasan (status, PV, alarm, command yang diizinkan) agar sistem luar tidak merusak memori internal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pisahkan data Read-Only (PV, Status, Alarm) dari Read-Write (Setpoint, Perintah) dengan hak akses berbeda.</p>
+  <h4>Contoh &amp; latihan</h4><p>PLC mengekspos `UDT_LineSummary` dari Buku 18 sebagai satu objek OPC UA terstruktur sehingga integrator SCADA tinggal menyeret satu node. Latihan: daftarkan 8 tag wajib yang diekspos untuk satu stasiun pompa.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan layar grafis SCADA.</p>
+  <h4>Keterkaitan</h4><p>Menutup pengenalan OPC UA sebelum masuk segmentasi jaringan Bab 9. Sumber: IEC 62541-1:2025; Omron OPC UA Outline.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi alat lapangan pintar (slave address tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam integrasi alat lapangan pintar (slave address dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; dimensi hitung terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi alat lapangan pintar (slave address, baud rate) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Pembaca dikenalkan pada kosakata pokoknya — integrasi alat lapangan pintar (slave address; baud rate) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi alat lapangan pintar (slave address, baud rate) bertumpu pada pakem kelompok ini: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi alat lapangan pintar (slave address, baud rate) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate) diambil kasus yang memuat integrasi alat lapangan pintar (slave address, lalu integrasi alat lapangan pintar (slave address, baud rate) dikerjakan mengikuti pakem siklus scan PLC: baca input, eksekusi logika, tulis output sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi alat lapangan pintar (slave address dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi alat lapangan pintar (slave address, baud rate) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate) untuk dipakai pada bab berikutnya, "Teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate)". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate) dengan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 9: Teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini; Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata; Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate); Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Segmentasi Jaringan, VLAN, dan Switch Industri</h2></summary>
+<p><strong>Catatan:</strong> Infrastruktur</p>
   <details>
-  <summary><h3>A. Pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pengalamatan IP, Subnet Mask, dan Gateway Default</h3></summary>
+  <p><strong>Catatan:</strong> Dasar</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Pada akhir subbab, pembaca sanggup membedakan integrasi alat lapangan pintar (slave address dari baud rate) dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian integrasi alat lapangan pintar (slave address dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; dimensi hitung terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi alat lapangan pintar (slave address, baud rate) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Pembaca dikenalkan pada kosakata pokoknya — integrasi alat lapangan pintar (slave address; baud rate) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi alat lapangan pintar (slave address, baud rate) diringkas oleh pakem kelompok berikut: siklus scan PLC: baca input, eksekusi logika, tulis output. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi alat lapangan pintar (slave address, baud rate) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi alat lapangan pintar (slave address dari awal sampai akhir: rumusan soal, penerapan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau pada integrasi alat lapangan pintar (slave address, baud rate), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi alat lapangan pintar (slave address yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi alat lapangan pintar (slave address, baud rate) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab berikutnya ("Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, integrasi alat lapangan pintar (slave address, baud rate) meletakkan bekal bagi seluruh rangkaian teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Ke depan, hasilnya diteruskan ke "Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi alat lapangan pintar (slave address, baud rate) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami cara kerja pengalamatan IPv4 pada jaringan mesin OT.</p>
+  <h4>Poin bahasan</h4><p>Konsep alamat IP unik, subnet mask (`/24` = `255.255.255.0`), dan default gateway untuk lintas subnet; larangan DHCP liar untuk perangkat I/O.</p>
+  <h4>Definisi &amp; notasi</h4><p>Static IP Addressing: penetapan alamat IP tetap pada PLC, HMI, VFD, dan gateway agar komunikasi selalu stabil setelah listrik padam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Subnet `192.168.10.0/24` memiliki 254 alamat host valid (`192.168.10.1` hingga `192.168.10.254`).</p>
+  <h4>Contoh &amp; latihan</h4><p>Seluruh perangkat kontrol lini 1 berada di `192.168.10.x/24`, sedangkan lini 2 berada di `192.168.20.x/24`. Latihan: tentukan apakah `192.168.10.15` dan `192.168.11.15` satu subnet pada `/24`.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas subnetting VLSM kompleks atau IPv6 korporat.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pemisahan zona di subbab 9B dan troubleshooting Bab 15. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Mengapa Jaringan Kontrol Wajib Dipisahkan dari Jaringan Kantor</h3></summary>
+  <p><strong>Catatan:</strong> Arsitektur</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi alat lapangan pintar (slave address tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan integrasi alat lapangan pintar (slave address dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; kerangka kerja terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi alat lapangan pintar (slave address, baud rate) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Pembaca dikenalkan pada kosakata pokoknya — integrasi alat lapangan pintar (slave address; baud rate) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi alat lapangan pintar (slave address, baud rate) bertumpu pada pakem kelompok ini: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi alat lapangan pintar (slave address, baud rate) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) diambil kasus yang memuat integrasi alat lapangan pintar (slave address, lalu integrasi alat lapangan pintar (slave address, baud rate) dikerjakan mengikuti pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi alat lapangan pintar (slave address dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi alat lapangan pintar (slave address, baud rate) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) dengan pakem siklus scan PLC: baca input, eksekusi logika, tulis output; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi alat lapangan pintar (slave address, baud rate), kekeliruan khas pembaca adalah tertukar antara integrasi alat lapangan pintar (slave address dan baud rate), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami risiko menggabungkan trafik produksi real-time dengan lalu lintas IT biasa (broadcast storm, virus, update OS).</p>
+  <h4>Poin bahasan</h4><p>Dampak broadcast storm pada PLC; stabilitas komunikasi mesin; pengurangan permukaan serangan siber secara dasar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Network Segmentation: pemisahan logis atau fisik jaringan pabrik ke dalam zona-zona fungsional (I/O mesin, SCADA/HMI, kantor IT).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jangan pernah mencolokkan kabel LAN kantor langsung ke switch fieldbus I/O tanpa firewall atau gateway terkontrol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat satu laptop kantor mengalami loop kabel dan memicu broadcast storm, jaringan mesin produksi tetap beroperasi tanpa terputus. Latihan: sebutkan 3 keuntungan segmentasi jaringan OT.</p>
+  <h4>Batas Cakupan</h4><p>Detail perancangan firewall zona/conduit IEC 62443 dibahas di Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan prinsip dasar isolasi sebelum konsep VLAN 9C. Sumber: NIST SP 800-82 (ringkasan); Cedalo Modbus TCP Guide.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>C. Konsep VLAN Tingkat Pengantar</h3></summary>
+  <p><strong>Catatan:</strong> Arsitektur</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi alat lapangan pintar (slave address tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok kegagalan model integrasi alat lapangan pintar (slave address pada subbab ini</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi alat lapangan pintar (slave address, baud rate) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Istilah penyusunnya — integrasi alat lapangan pintar (slave address; baud rate) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi alat lapangan pintar (slave address, baud rate) bertumpu pada pakem kelompok ini: interlock dan relai keselamatan terpisah dari logika proses biasa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi alat lapangan pintar (slave address, baud rate) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) diambil kasus yang memuat integrasi alat lapangan pintar (slave address, lalu integrasi alat lapangan pintar (slave address, baud rate) dikerjakan mengikuti pakem siklus scan PLC: baca input, eksekusi logika, tulis output sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi alat lapangan pintar (slave address dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi alat lapangan pintar (slave address, baud rate) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) dengan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami bagaimana VLAN membagi satu switch managed menjadi beberapa jaringan logis terpisah.</p>
+  <h4>Poin bahasan</h4><p>ID VLAN (mis. VLAN 10 Kontrol, VLAN 20 HMI/SCADA, VLAN 30 Kamera); port Access vs Trunk (802.1Q).</p>
+  <h4>Definisi &amp; notasi</h4><p>VLAN (Virtual Local Area Network): pengelompokan port switch secara logis sehingga trafik broadcast satu VLAN tidak merembes ke VLAN lain.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perangkat di VLAN berbeda hanya dapat berkomunikasi melalui router/firewall dengan aturan izin eksplisit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kamera inspeksi ber-bandwidth besar ditempatkan pada VLAN 30 agar tidak memperlambat paket kontrol PROFINET di VLAN 10. Latihan: rancang pembagian 3 VLAN untuk satu gedung produksi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas konfigurasi CLI switch vendor spesifik.</p>
+  <h4>Keterkaitan</h4><p>Mengatur lalu lintas multicast/broadcast dari Bab 6B secara rapi. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>D. Unmanaged vs Managed Switch di Panel Industri</h3></summary>
+  <p><strong>Catatan:</strong> Perangkat Keras</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi alat lapangan pintar (slave address dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; dimensi hitung terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi alat lapangan pintar (slave address, baud rate) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (integrasi alat lapangan pintar (slave address; baud rate)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi alat lapangan pintar (slave address, baud rate) bertumpu pada pakem kelompok ini: siklus scan PLC: baca input, eksekusi logika, tulis output. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi alat lapangan pintar (slave address, baud rate) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) diambil kasus yang memuat integrasi alat lapangan pintar (slave address, lalu integrasi alat lapangan pintar (slave address, baud rate) dikerjakan mengikuti pakem interlock dan relai keselamatan terpisah dari logika proses biasa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi alat lapangan pintar (slave address dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi alat lapangan pintar (slave address, baud rate) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)") dan subbab berikutnya ("Pertanyaan terbuka terkait integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) dengan pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi alat lapangan pintar (slave address, baud rate), kekeliruan khas pembaca adalah tertukar antara integrasi alat lapangan pintar (slave address dan baud rate), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memilih switch yang tepat sesuai tingkat kebutuhan diagnostik, redundansi, dan filter multicast.</p>
+  <h4>Poin bahasan</h4><p>Kelebihan/keterbatasan unmanaged switch; fitur wajib managed switch (IGMP Snooping, QoS, SNMP, redundansi ring RSTP/MRP, mirror port).</p>
+  <h4>Definisi &amp; notasi</h4><p>Managed Industrial Switch: switch yang dapat dikonfigurasi untuk memantau status port, memisahkan VLAN, dan memprioritaskan paket kontrol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu pilih switch berdaya 24 VDC dengan rating suhu industri (-10..60 C) dan pemasangan DIN-rail untuk panel kontrol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Switch managed memungkinkan teknisi melakukan `port mirroring` ke Wireshark saat mendiagnosis paket Modbus TCP yang hilang. Latihan: sebutkan 3 fitur managed switch yang tidak dimiliki unmanaged switch.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain switch core data center.</p>
+  <h4>Keterkaitan</h4><p>Mendukung keandalan topologi Ethernet Bab 5-6. Sumber: Bolton (2015), ed. ke-6, Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>E. Peran Gateway dan DMZ Ringkas antara OT dan IT</h3></summary>
+  <p><strong>Catatan:</strong> Integrasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi alat lapangan pintar (slave address — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait integrasi alat lapangan pintar (slave address dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; kerangka kerja terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi alat lapangan pintar (slave address, baud rate) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Istilah penyusunnya — integrasi alat lapangan pintar (slave address; baud rate) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi alat lapangan pintar (slave address, baud rate) bertumpu pada pakem kelompok ini: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi alat lapangan pintar (slave address, baud rate) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) diambil kasus yang memuat integrasi alat lapangan pintar (slave address, lalu integrasi alat lapangan pintar (slave address, baud rate) dikerjakan mengikuti pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi alat lapangan pintar (slave address dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi alat lapangan pintar (slave address, baud rate) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) dengan pakem interlock dan relai keselamatan terpisah dari logika proses biasa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami cara aman mengalirkan data produksi dari PLC ke server MES/cloud melalui lapisan perantara.</p>
+  <h4>Poin bahasan</h4><p>Posisi gateway OPC UA/MQTT di zona perantara; prinsip satu arah/terbatas; penghindaran port forwarding langsung ke PLC.</p>
+  <h4>Definisi &amp; notasi</h4><p>OT/IT Boundary: titik pertemuan terkendali di mana hanya data tertentu yang diizinkan keluar dari jaringan kontrol menuju sistem bisnis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Biarkan gateway membaca data PLC secara lokal lalu meneruskannya ke IT; jangan izinkan banyak aplikasi IT melakukan polling langsung ke PLC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gateway Edge mengumpulkan data dari 4 PLC melalui OPC UA dan meneruskannya ke server historian perusahaan. Latihan: gambar diagram sederhana alur PLC -&gt; Gateway -&gt; Historian.</p>
+  <h4>Batas Cakupan</h4><p>Perancangan arsitektur keamanan DMZ IEC 62443 mendalam ada di Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 9 sebelum studi kasus arsitektur jaringan pabrik Bab 10-14. Sumber: Cedalo Modbus TCP Guide; IEC 62541-1:2025.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi alat lapangan pintar (slave address — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang integrasi alat lapangan pintar (slave address dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; dimensi hitung terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi alat lapangan pintar (slave address, baud rate) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (integrasi alat lapangan pintar (slave address; baud rate)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi alat lapangan pintar (slave address, baud rate) bertumpu pada pakem kelompok ini: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi alat lapangan pintar (slave address, baud rate) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) diambil kasus yang memuat integrasi alat lapangan pintar (slave address, lalu integrasi alat lapangan pintar (slave address, baud rate) dikerjakan mengikuti pakem HMI menampilkan proses dan alarm; historian menyimpan data historis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi alat lapangan pintar (slave address dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi alat lapangan pintar (slave address, baud rate) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait integrasi alat lapangan pintar (slave address, baud rate)") dan subbab berikutnya ("Sintesis sementara mengenai integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) dengan pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi alat lapangan pintar (slave address dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai integrasi alat lapangan pintar (slave address dalam teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi alat lapangan pintar (slave address, baud rate) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Pembaca dikenalkan pada kosakata pokoknya — integrasi alat lapangan pintar (slave address; baud rate) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi alat lapangan pintar (slave address, baud rate) diringkas oleh pakem kelompok berikut: interlock dan relai keselamatan terpisah dari logika proses biasa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi alat lapangan pintar (slave address, baud rate) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi alat lapangan pintar (slave address dari awal sampai akhir: rumusan soal, penerapan pakem siklus scan PLC: baca input, eksekusi logika, tulis output pada integrasi alat lapangan pintar (slave address, baud rate), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi alat lapangan pintar (slave address yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi alat lapangan pintar (slave address, baud rate) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait integrasi alat lapangan pintar (slave address, baud rate) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi alat lapangan pintar (slave address, baud rate) sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 10: Perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui pengertian protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT; Penerapan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT pada kasus nyata; Salah tafsir yang lazim mengenai protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Studi Kasus 1: Jaringan Meteran Energi Modbus RTU ke TCP</h2></summary>
+<p><strong>Catatan:</strong> Studi Kasus</p>
   <details>
-  <summary><h3>A. Pengertian protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Arsitektur Sistem dan Daftar Alamat Meteran</h3></summary>
+  <p><strong>Catatan:</strong> Desain</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT secara tepat dalam rangkaian perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Pada akhir subbab, pembaca sanggup membedakan protokol utama: Modbus RTU/TCP dari PROFINET dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian protokol utama: Modbus RTU/TCP dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</li>
-    <li>Pokok PROFINET pada subbab ini</li>
-    <li>Pokok etherNet/IP pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — protokol utama: Modbus RTU/TCP; PROFINET; etherNet/IP — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT bertumpu pada pakem kelompok ini: siklus scan PLC: baca input, eksekusi logika, tulis output. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT diambil kasus yang memuat protokol utama: Modbus RTU/TCP, lalu protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dikerjakan mengikuti pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data protokol utama: Modbus RTU/TCP dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dengan pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Merancang integrasi 8 power meter RS-485 ke PLC utama melalui gateway Modbus RTU-to-TCP.</p>
+  <h4>Poin bahasan</h4><p>Topologi daisy-chain RS-485 (19200 bps, 8E1); Slave ID 1..8; terminasi 120 Ohm di ujung; IP statis gateway `192.168.10.50` port 502.</p>
+  <h4>Definisi &amp; notasi</h4><p>RTU-to-TCP Bridging: menerjemahkan frame Modbus TCP (menggunakan Unit ID) menjadi permintaan Modbus RTU serial pada jalur RS-485.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Waktu polling satu meteran ~ 45 ms; 8 meteran x 45 ms = 360 ms per putaran (aman untuk pembaruan 1 detik).</p>
+  <h4>Contoh &amp; latihan</h4><p>PLC memanggil gateway `192.168.10.50:502` secara berurutan dengan Unit ID 1 sampai 8 untuk membaca tegangan, arus, dan kW. Latihan: hitung waktu putaran bila jumlah meteran ditambah menjadi 16.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup instalasi CT/PT tegangan menengah gardu listrik.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan teori RS-485 Bab 2 dan Modbus Bab 3-4 secara utuh. Sumber: Modbus Specification V1.1b3.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</h3></summary>
-
+  <summary><h3>B. Pemetaan Register Daya, Arus, dan Tegangan (FLOAT32)</h3></summary>
+  <p><strong>Catatan:</strong> Implementasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT secara tepat dalam rangkaian perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil protokol utama: Modbus RTU/TCP dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</li>
-    <li>Pokok hubungan dasar protokol utama: Modbus RTU/TCP pada subbab ini</li>
-    <li>Pokok PROFINET pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; dimensi hitung terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — protokol utama: Modbus RTU/TCP; PROFINET; etherNet/IP — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT diringkas oleh pakem kelompok berikut: interlock dan relai keselamatan terpisah dari logika proses biasa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus protokol utama: Modbus RTU/TCP dari awal sampai akhir: rumusan soal, penerapan pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data protokol utama: Modbus RTU/TCP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Ruang subbab sebelumnya ("Pengertian protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interlock dan relai keselamatan terpisah dari logika proses biasa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun tabel pemetaan register blok berurutan beserta verifikasi word swap CDAB.</p>
+  <h4>Poin bahasan</h4><p>Pembacaan FC03 mulai alamat 40001 sebanyak 24 register (12 float); penanganan konversi skala kW/kWh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Block Read Efficiency: mengambil seluruh parameter satu meteran dalam satu panggilan FC03 alih-alih 12 panggilan terpisah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>24 register = 48 byte data (jauh di bawah batas PDU 253 byte).</p>
+  <h4>Contoh &amp; latihan</h4><p>Setelah pengujian byte-swap CDAB, nilai tegangan fasa terbaca tepat 220,4 V cocok dengan layar meteran fisik. Latihan: tulis baris register map untuk Tegangan, Arus, Faktor Daya, dan Energi Total.</p>
+  <h4>Batas Cakupan</h4><p>Alamat register aktual wajib dicek terhadap manual merek meteran.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan teknik Bab 3D dan 4A. Sumber: Modbus Specification V1.1b3.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Logika Polling Engine dan Deteksi Meteran Offline</h3></summary>
+  <p><strong>Catatan:</strong> Implementasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT secara tepat dalam rangkaian perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok protokol utama: Modbus RTU/TCP tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan protokol utama: Modbus RTU/TCP dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</li>
-    <li>Pokok PROFINET pada subbab ini</li>
-    <li>Pokok etherNet/IP pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; kerangka kerja terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (protokol utama: Modbus RTU/TCP; PROFINET; etherNet/IP) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT diringkas oleh pakem kelompok berikut: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus protokol utama: Modbus RTU/TCP dari awal sampai akhir: rumusan soal, penerapan pakem siklus scan PLC: baca input, eksekusi logika, tulis output pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data protokol utama: Modbus RTU/TCP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT") dan subbab berikutnya ("Salah tafsir yang lazim mengenai protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT" sebagai bekal masuk; tanpa bekal itu, protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengelola urutan Unit ID 1..8 dengan deteksi timeout agar satu meteran mati tidak menghentikan sisanya.</p>
+  <h4>Poin bahasan</h4><p>State machine sekuensial; timeout 500 ms; 3 kali retry; penandaan `bMeterCommOK[1..8]` dan nilai fallback.</p>
+  <h4>Definisi &amp; notasi</h4><p>Graceful Degradation: tetap menyajikan data meteran yang sehat meskipun satu unit sedang dimatikan untuk perawatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika `bMeterCommOK[i] = FALSE`, tahan nilai energi terakhir dan kirim status kualitas `Bad` ke SCADA.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ketika panel sub-distribusi nomor 5 dimatikan, meteran 1-4 dan 6-8 tetap terbarui normal setiap detik. Latihan: buat logika jeda tunggu 10 s untuk meteran yang sudah dinyatakan offline.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penyeimbangan beban otomatis gardu listrik.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan FSM polling Bab 4B dan stale-data guard Bab 4E. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</h3></summary>
-
+  <summary><h3>D. Verifikasi Kabel Fisik dan Uji Simulasi</h3></summary>
+  <p><strong>Catatan:</strong> Pengujian</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT secara tepat dalam rangkaian perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Pada akhir subbab, pembaca sanggup membedakan protokol utama: Modbus RTU/TCP dari PROFINET dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai protokol utama: Modbus RTU/TCP dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</li>
-    <li>Pokok PROFINET pada subbab ini</li>
-    <li>Pokok etherNet/IP pada subbab ini</li>
-    <li>Kerangka: HMI menampilkan proses dan alarm; historian menyimpan data historis; dimensi hitung terkait: data akurasi di bawah 95% membuat keluaran perencanaan kacau</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (protokol utama: Modbus RTU/TCP; PROFINET; etherNet/IP) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT yang memuat protokol utama: Modbus RTU/TCP: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus scan PLC: baca input, eksekusi logika, tulis output diterapkan pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada protokol utama: Modbus RTU/TCP diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem interlock dan relai keselamatan terpisah dari logika proses biasa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data akurasi di bawah 95% membuat keluaran perencanaan kacau); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memastikan Polaritas D+/D-, terminasi, dan checksum CRC-16 bersih tanpa packet loss.</p>
+  <h4>Poin bahasan</h4><p>Pengukuran resistansi bus mati (~60 Ohm dengan dua terminasi 120 Ohm paralel); pemantauan rasio error CRC (&amp;lt; 0,1%).</p>
+  <h4>Definisi &amp; notasi</h4><p>Termination Check: pada bus RS-485 yang tidak bertegangan, hambatan terukur antara D+ dan D- harus sekitar 60 Ohm (dua resistor 120 Ohm paralel).</p>
+  <h4>Rumus &amp; prosedur</h4><p>R_eq = (120 x 120) / (120 + 120) = 60 Ohm (indikasi tepat dua terminasi terpasang).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika multimeter membaca 40 Ohm, itu petunjuk kuat terdapat 3 resistor terminasi aktif yang salah posisi. Latihan: hitung hambatan terukur jika hanya 1 terminasi aktif.</p>
+  <h4>Batas Cakupan</h4><p>Pengukuran hambatan wajib dilakukan saat catu daya seluruh node mati.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan instalasi Bab 2B ke verifikasi lapangan Bab 15. Sumber: Bolton (2015), ed. ke-6, Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</h3></summary>
-
+  <summary><h3>E. Dokumentasi Serah Terima Jaringan Energi</h3></summary>
+  <p><strong>Catatan:</strong> Dokumentasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT secara tepat dalam rangkaian perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok protokol utama: Modbus RTU/TCP tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang protokol utama: Modbus RTU/TCP dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</li>
-    <li>Pokok PROFINET pada subbab ini</li>
-    <li>Pokok etherNet/IP pada subbab ini</li>
-    <li>Kerangka: interlock dan relai keselamatan terpisah dari logika proses biasa; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — protokol utama: Modbus RTU/TCP; PROFINET; etherNet/IP — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT yang memuat protokol utama: Modbus RTU/TCP: diketahui dan ditanyakan ditulis lebih dulu, pakem HMI menampilkan proses dan alarm; historian menyimpan data historis diterapkan pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada protokol utama: Modbus RTU/TCP diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT" sebagai bekal masuk; tanpa bekal itu, protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membundel peta alamat, foto posisi switch terminasi, register map, dan log uji ke dokumen rilis.</p>
+  <h4>Poin bahasan</h4><p>Tabel IP/Unit ID; skema topologi satu halaman; bukti tangkapan layar nilai meteran vs nilai HMI.</p>
+  <h4>Definisi &amp; notasi</h4><p>As-Built Network Sheet: catatan akurat kondisi akhir jaringan terpasang sebagai acuan cepat teknisi masa depan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setiap perubahan alamat IP atau penggantian meteran wajib langsung diperbarui pada lembar as-built.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lembar satu halaman ditempel di bagian dalam pintu panel gardu listrik. Latihan: sebutkan 5 elemen wajib lembar as-built jaringan RS-485.</p>
+  <h4>Batas Cakupan</h4><p>Bukan sistem audit ISO 50001 manajemen energi lengkap.</p>
+  <h4>Keterkaitan</h4><p>Menutup studi kasus pertama sebelum integrasi sel produksi Bab 11. Sumber: PLCopen Coding Guidelines v1.0.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT secara tepat dalam rangkaian perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai protokol utama: Modbus RTU/TCP — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan protokol utama: Modbus RTU/TCP dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</li>
-    <li>Pokok PROFINET pada subbab ini</li>
-    <li>Pokok etherNet/IP pada subbab ini</li>
-    <li>Kerangka: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — protokol utama: Modbus RTU/TCP; PROFINET; etherNet/IP — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT diringkas oleh pakem kelompok berikut: HMI menampilkan proses dan alarm; historian menyimpan data historis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus protokol utama: Modbus RTU/TCP dari awal sampai akhir: rumusan soal, penerapan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data protokol utama: Modbus RTU/TCP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT" sebagai bekal masuk; tanpa bekal itu, protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT untuk dipakai pada bab berikutnya, "Pendalaman: integrasi alat lapangan pintar (slave address, baud rate)". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 11: Pendalaman: integrasi alat lapangan pintar (slave address, baud rate)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui bukti, data, dan contoh pendukung integrasi alat lapangan pintar (slave address, baud rate); Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata; Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate); Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: integrasi alat lapangan pintar (slave address, baud rate) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Studi Kasus 2: Integrasi Sel Produksi Multi-Protokol</h2></summary>
+<p><strong>Catatan:</strong> Studi Kasus</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>A. Topologi Sel: PROFINET Internal + OPC UA ke SCADA</h3></summary>
+  <p><strong>Catatan:</strong> Desain</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian pendalaman: integrasi alat lapangan pintar (slave address, baud rate). Pada akhir subbab, pembaca sanggup membedakan integrasi alat lapangan pintar (slave address dari baud rate) dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: integrasi alat lapangan pintar (slave address, baud rate).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung integrasi alat lapangan pintar (slave address pada subbab ini</li>
-    <li>Kerangka: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; kerangka kerja terkait: interlock dan relai keselamatan terpisah dari logika proses biasa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi alat lapangan pintar (slave address, baud rate) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Istilah penyusunnya — integrasi alat lapangan pintar (slave address; baud rate) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: integrasi alat lapangan pintar (slave address, baud rate). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi alat lapangan pintar (slave address, baud rate) diringkas oleh pakem kelompok berikut: siklus scan PLC: baca input, eksekusi logika, tulis output. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi alat lapangan pintar (slave address, baud rate) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi alat lapangan pintar (slave address dari awal sampai akhir: rumusan soal, penerapan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan pada integrasi alat lapangan pintar (slave address, baud rate), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi alat lapangan pintar (slave address yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi alat lapangan pintar (slave address, baud rate) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab berikutnya ("Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, integrasi alat lapangan pintar (slave address, baud rate) meletakkan bekal bagi seluruh rangkaian pendalaman: integrasi alat lapangan pintar (slave address, baud rate). Ke depan, hasilnya diteruskan ke "Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi alat lapangan pintar (slave address, baud rate) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Merancang komunikasi satu sel produksi yang menggabungkan remote I/O, VFD, dan pelaporan SCADA.</p>
+  <h4>Poin bahasan</h4><p>VLAN 10 (PROFINET IO 4 ms untuk I/O &amp;amp; VFD); server OPC UA PLC pada port 4840; gateway terpisah ke historian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hybrid Plant Network: memakai protokol real-time deterministik untuk kontrol sel dan protokol semantik OPC UA untuk integrasi vertikal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pisahkan interface Ethernet X1 (I/O lapangan) dan X2 (SCADA/OPC UA) pada CPU PLC bila tersedia.</p>
+  <h4>Contoh &amp; latihan</h4><p>Port X1 melayani 6 perangkat PROFINET RT tanpa gangguan saat SCADA mengunduh data tren melalui port X2. Latihan: gambar diagram blok dual-port PLC untuk satu sel pengemasan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas redundansi server SCADA cluster penuh.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 5, Bab 8, dan Bab 9 dalam satu desain utuh. Sumber: IEC 61158; IEC 62541-1:2025.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Penamaan Perangkat, GSDML, dan Pemetaan Tag</h3></summary>
+  <p><strong>Catatan:</strong> Implementasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian pendalaman: integrasi alat lapangan pintar (slave address, baud rate). Pada akhir subbab, pembaca sanggup membedakan integrasi alat lapangan pintar (slave address dari baud rate) dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: integrasi alat lapangan pintar (slave address, baud rate).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan integrasi alat lapangan pintar (slave address dalam pendalaman: integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; dimensi hitung terkait: data akurasi di bawah 95% membuat keluaran perencanaan kacau</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi alat lapangan pintar (slave address, baud rate) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Pembaca dikenalkan pada kosakata pokoknya — integrasi alat lapangan pintar (slave address; baud rate) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: integrasi alat lapangan pintar (slave address, baud rate), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi alat lapangan pintar (slave address, baud rate) bertumpu pada pakem kelompok ini: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi alat lapangan pintar (slave address, baud rate) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: integrasi alat lapangan pintar (slave address, baud rate) diambil kasus yang memuat integrasi alat lapangan pintar (slave address, lalu integrasi alat lapangan pintar (slave address, baud rate) dikerjakan mengikuti pakem siklus scan PLC: baca input, eksekusi logika, tulis output sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi alat lapangan pintar (slave address dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi alat lapangan pintar (slave address, baud rate) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung integrasi alat lapangan pintar (slave address, baud rate)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: integrasi alat lapangan pintar (slave address, baud rate) dengan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi alat lapangan pintar (slave address, baud rate), kekeliruan khas pembaca adalah tertukar antara integrasi alat lapangan pintar (slave address dan baud rate), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyeragamkan Device Name, alamat IP, dan pemetaan UDT status/perintah ke SCADA.</p>
+  <h4>Poin bahasan</h4><p>Penamaan berbasis kode panel (`sel01-rio01`, `sel01-vfd01`); impor GSDML versi tepat; mapping UDT ke node OPC UA.</p>
+  <h4>Definisi &amp; notasi</h4><p>Consistent Naming Chain: satu kode peralatan yang konsisten dari label fisik panel, Device Name PROFINET, hingga Node OPC UA.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan huruf kecil dan tanda hubung untuk `NameOfStation` sesuai batasan standar DNS/PROFINET.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat alarm muncul pada `sel01-vfd02`, teknisi langsung tahu lokasi panel dan unit VFD mana yang harus diperiksa. Latihan: buat konvensi nama untuk 5 perangkat sel produksi.</p>
+  <h4>Batas Cakupan</h4><p>Hindari karakter khusus dan spasi pada Device Name.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan disiplin penamaan Buku 18 dan Bab 5B. Sumber: IEC 61158; PLCopen Coding Guidelines v1.0.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>C. Konfigurasi Keamanan Dasar dan Hak Akses OPC UA</h3></summary>
+  <p><strong>Catatan:</strong> Keamanan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian pendalaman: integrasi alat lapangan pintar (slave address, baud rate). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi alat lapangan pintar (slave address dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok kegagalan model integrasi alat lapangan pintar (slave address pada subbab ini</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: interlock dan relai keselamatan terpisah dari logika proses biasa; dimensi hitung terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi alat lapangan pintar (slave address, baud rate) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Istilah penyusunnya — integrasi alat lapangan pintar (slave address; baud rate) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: integrasi alat lapangan pintar (slave address, baud rate). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi alat lapangan pintar (slave address, baud rate) bertumpu pada pakem kelompok ini: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi alat lapangan pintar (slave address, baud rate) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: integrasi alat lapangan pintar (slave address, baud rate) diambil kasus yang memuat integrasi alat lapangan pintar (slave address, lalu integrasi alat lapangan pintar (slave address, baud rate) dikerjakan mengikuti pakem siklus scan PLC: baca input, eksekusi logika, tulis output sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi alat lapangan pintar (slave address dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi alat lapangan pintar (slave address, baud rate) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: integrasi alat lapangan pintar (slave address, baud rate) dengan pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengaktifkan autentikasi dan enkripsi dasar antara PLC dan SCADA sesuai batas cakupan pengantar.</p>
+  <h4>Poin bahasan</h4><p>Mode `SignAndEncrypt` (Basic256Sha256); pertukaran sertifikat X.509; akun Read-Only untuk historian vs Operator untuk HMI.</p>
+  <h4>Definisi &amp; notasi</h4><p>Least Privilege Access: historian hanya diberi izin baca (Read) agar tidak bisa mengubah setpoint mesin secara tidak sengaja.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tanggal/jam (NTP) pada PLC dan SCADA karena sertifikat X.509 peka terhadap masa berlaku waktu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sertifikat SCADA yang masa berlakunya habis atau jam PLC yang mundur ke tahun 1970 menyebabkan jabat tangan TLS gagal. Latihan: sebutkan 2 penyebab paling umum kegagalan sertifikat OPC UA.</p>
+  <h4>Batas Cakupan</h4><p>Strategi pertahanan mendalam IEC 62443 dibahas tuntas di Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 8D ke komisioning nyata. Sumber: IEC 62541-2; Atorcom OPC UA Guide.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>D. Integrasi Tambahan: Perangkat Lama via Gateway</h3></summary>
+  <p><strong>Catatan:</strong> Integrasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian pendalaman: integrasi alat lapangan pintar (slave address, baud rate). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi alat lapangan pintar (slave address tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address dalam pendalaman: integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; dimensi hitung terkait: interlock dan relai keselamatan terpisah dari logika proses biasa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi alat lapangan pintar (slave address, baud rate) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (integrasi alat lapangan pintar (slave address; baud rate)) diurai lebih dulu, sebab kekeliruan pada pendalaman: integrasi alat lapangan pintar (slave address, baud rate) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi alat lapangan pintar (slave address, baud rate) diringkas oleh pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi alat lapangan pintar (slave address, baud rate) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi alat lapangan pintar (slave address dari awal sampai akhir: rumusan soal, penerapan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis pada integrasi alat lapangan pintar (slave address, baud rate), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi alat lapangan pintar (slave address yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi alat lapangan pintar (slave address, baud rate) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: integrasi alat lapangan pintar (slave address, baud rate) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)") dan subbab berikutnya ("Sintesis sementara mengenai integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem interlock dan relai keselamatan terpisah dari logika proses biasa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi alat lapangan pintar (slave address, baud rate) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada integrasi alat lapangan pintar (slave address, baud rate) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: integrasi alat lapangan pintar (slave address, baud rate). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyambungkan satu unit timbangan serial RS-485 lama ke sel produksi PROFINET tanpa mengganti mesin.</p>
+  <h4>Poin bahasan</h4><p>Gateway Modbus RTU ke PROFINET IO; verifikasi mapping byte berat dan flag stabilitas; timeout monitoring.</p>
+  <h4>Definisi &amp; notasi</h4><p>Brownfield Modernization: mempertahankan mesin lama yang masih akurat secara mekanik dengan jembatan gateway modern.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sertakan bit `bGatewayOK` dan counter hidup (watchdog integer) agar PLC mendeteksi bila gateway membeku.</p>
+  <h4>Contoh &amp; latihan</h4><p>Timbangan lama mengirim berat bersih setiap 200 ms ke PLC sehingga pencatatan kualitas batch berjalan otomatis. Latihan: rancang daftar 4 sinyal minimum dari gateway timbangan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup retrofit keselamatan mekanik mesin lama.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan sinergi Bab 6E dengan arsitektur hibrida. Sumber: IEC 61158; Modbus Specification V1.1b3.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>E. Uji Beban dan Verifikasi Pemulihan Kabel Putus</h3></summary>
+  <p><strong>Catatan:</strong> Pengujian</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian pendalaman: integrasi alat lapangan pintar (slave address, baud rate). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi alat lapangan pintar (slave address — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai integrasi alat lapangan pintar (slave address dalam pendalaman: integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; kerangka kerja terkait: interlock dan relai keselamatan terpisah dari logika proses biasa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi alat lapangan pintar (slave address, baud rate) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (integrasi alat lapangan pintar (slave address; baud rate)) diurai lebih dulu, sebab kekeliruan pada pendalaman: integrasi alat lapangan pintar (slave address, baud rate) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi alat lapangan pintar (slave address, baud rate) diringkas oleh pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi alat lapangan pintar (slave address, baud rate) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi alat lapangan pintar (slave address dari awal sampai akhir: rumusan soal, penerapan pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat pada integrasi alat lapangan pintar (slave address, baud rate), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi alat lapangan pintar (slave address yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi alat lapangan pintar (slave address, baud rate) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: integrasi alat lapangan pintar (slave address, baud rate) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: integrasi alat lapangan pintar (slave address, baud rate) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar serial versus Ethernet". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem siklus scan PLC: baca input, eksekusi logika, tulis output; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi alat lapangan pintar (slave address, baud rate) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menguji ketahanan jaringan saat satu kabel dicabut atau switch di-restart.</p>
+  <h4>Poin bahasan</h4><p>Simulasi cabut kabel remote I/O; pengamatan waktu deteksi alarm dan safe-state; waktu pemulihan otomatis saat kabel dipasang kembali.</p>
+  <h4>Definisi &amp; notasi</h4><p>Recovery Verification: memastikan seluruh koneksi PROFINET dan langganan OPC UA kembali normal otomatis tanpa perlu restart CPU.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kriteria lulus: perangkat yang terputus memicu safe-state &amp;lt; watchdog time dan pulih otomatis &amp;lt; 10 s setelah kabel terpasang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengujian cabut-pasang kabel pada port X2 membuktikan SCADA otomatis melanjutkan subscription sementara kontrol PROFINET di X1 sama sekali tidak terganggu. Latihan: tulis checklist 5 skenario uji kegagalan jaringan.</p>
+  <h4>Batas Cakupan</h4><p>Bukan uji penetrasi keamanan siber.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan dasar pemeliharaan dan troubleshooting Bab 12-15. Sumber: IEC 61158; IEC 62541-1:2025.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 12: Pertanyaan terbuka seputar serial versus Ethernet</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui pengertian serial versus Ethernet dan kedudukannya dalam bab ini; Mekanisme serial versus Ethernet langkah demi langkah; Bukti, data, dan contoh pendukung serial versus Ethernet; Penerapan serial versus Ethernet pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar serial versus Ethernet sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Pengujian dan Pemantauan Kesehatan Jaringan</h2></summary>
+<p><strong>Catatan:</strong> Pemantauan</p>
   <details>
-  <summary><h3>A. Pengertian serial versus Ethernet dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Parameter Kualitas Komunikasi yang Wajib Dipantau</h3></summary>
+  <p><strong>Catatan:</strong> Metrik</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan serial versus Ethernet secara tepat dalam rangkaian pertanyaan terbuka seputar serial versus Ethernet. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil serial versus Ethernet dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian serial versus Ethernet dalam pertanyaan terbuka seputar serial versus Ethernet</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dimensi hitung terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah serial versus Ethernet, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — serial versus Ethernet — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar serial versus Ethernet, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interlock dan relai keselamatan terpisah dari logika proses biasa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks serial versus Ethernet.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada serial versus Ethernet, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar serial versus Ethernet yang memuat serial versus Ethernet: diketahui dan ditanyakan ditulis lebih dulu, pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan diterapkan pada serial versus Ethernet baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada serial versus Ethernet diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada serial versus Ethernet, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar serial versus Ethernet dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme serial versus Ethernet langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, serial versus Ethernet meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar serial versus Ethernet. Ke depan, hasilnya diteruskan ke "Mekanisme serial versus Ethernet langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem HMI menampilkan proses dan alarm; historian menyimpan data historis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenali metrik inti kesehatan jaringan serial dan Ethernet di lantai pabrik.</p>
+  <h4>Poin bahasan</h4><p>Rasio timeout/retry; jumlah error CRC/FCS; packet drop rate; waktu round-trip (RTT); utilisasi bandwidth port switch.</p>
+  <h4>Definisi &amp; notasi</h4><p>Link Health Baseline: catatan nilai normal metrik jaringan saat kondisi produksi lancar sebagai pembanding ketika masalah muncul.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rasio error CRC/FCS sehat sebaiknya jauh di bawah 0,01%; lonjakan tiba-tiba menandakan masalah fisik atau EMC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memantau kenaikan bertahap `iCrcErrors` selama seminggu membantu teknisi menemukan konektor RS-485 longgar sebelum mesin benar-benar berhenti. Latihan: daftarkan 4 metrik wajib untuk dipantau di HMI.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas platform SIEM/SOC enterprise (Buku 22).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi diagnostik per protokol Bab 3-8. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme serial versus Ethernet langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Heartbeat, Watchdog, dan Deteksi Koneksi Mati Antar PLC</h3></summary>
+  <p><strong>Catatan:</strong> Implementasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan serial versus Ethernet secara tepat dalam rangkaian pertanyaan terbuka seputar serial versus Ethernet. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai serial versus Ethernet — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme serial versus Ethernet langkah demi langkah dalam pertanyaan terbuka seputar serial versus Ethernet</li>
-    <li>Kerangka: HMI menampilkan proses dan alarm; historian menyimpan data historis; dimensi hitung terkait: data akurasi di bawah 95% membuat keluaran perencanaan kacau</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti serial versus Ethernet sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — serial versus Ethernet — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar serial versus Ethernet, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur serial versus Ethernet diringkas oleh pakem kelompok berikut: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi serial versus Ethernet pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus serial versus Ethernet dari awal sampai akhir: rumusan soal, penerapan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis pada serial versus Ethernet, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data serial versus Ethernet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang serial versus Ethernet dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar serial versus Ethernet. Ruang subbab sebelumnya ("Pengertian serial versus Ethernet dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung serial versus Ethernet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian serial versus Ethernet dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, serial versus Ethernet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung serial versus Ethernet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem interlock dan relai keselamatan terpisah dari logika proses biasa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil serial versus Ethernet sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada serial versus Ethernet rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar serial versus Ethernet. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membuat mekanisme deteksi putus komunikasi aktif antara dua PLC yang saling bertukar sinyal interlock.</p>
+  <h4>Poin bahasan</h4><p>Toggle bit 1 Hz atau incrementing counter (`0..65535`); timer timeout 3-5 detik; aksi aman jika counter berhenti berubah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Communication Watchdog: sinyal hidup yang terus berubah; jika nilainya diam melampaui batas waktu, penerima menyatakan pengirim offline.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika `iHeartbeatIn == iHeartbeatPrev` selama `T#3S` maka `bPeerAlive := FALSE`.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua PLC lini konveyor saling bertukar heartbeat agar konveyor masuk langsung berhenti jika PLC pengemas mati mendadak. Latihan: tulis 5 baris logika ST pendeteksi heartbeat macet.</p>
+  <h4>Batas Cakupan</h4><p>Bukan pengganti sinyal darurat hardwired E-Stop.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan teknik watchdog Buku 18 Bab 16B pada lintas mesin. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung serial versus Ethernet</h3></summary>
-
+  <summary><h3>C. Menggunakan Alat Bantu Uji Ringan (Ping, Telnet/Port Check, Modbus Poll)</h3></summary>
+  <p><strong>Catatan:</strong> Alat Bantu</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan serial versus Ethernet secara tepat dalam rangkaian pertanyaan terbuka seputar serial versus Ethernet. Pada akhir subbab, pembaca sanggup membedakan serial versus Ethernet dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar serial versus Ethernet.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar serial versus Ethernet</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung serial versus Ethernet pada subbab ini</li>
-    <li>Kerangka: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; dimensi hitung terkait: interlock dan relai keselamatan terpisah dari logika proses biasa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah serial versus Ethernet, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — serial versus Ethernet — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar serial versus Ethernet. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks serial versus Ethernet.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada serial versus Ethernet, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar serial versus Ethernet yang memuat serial versus Ethernet: diketahui dan ditanyakan ditulis lebih dulu, pakem HMI menampilkan proses dan alarm; historian menyimpan data historis diterapkan pada serial versus Ethernet baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada serial versus Ethernet diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada serial versus Ethernet, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar serial versus Ethernet dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme serial versus Ethernet langkah demi langkah") dan subbab berikutnya ("Penerapan serial versus Ethernet pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme serial versus Ethernet langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, serial versus Ethernet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan serial versus Ethernet pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memilih alat diagnostik sederhana di laptop teknisi untuk mengisolasi masalah konektivitas.</p>
+  <h4>Poin bahasan</h4><p>Ping (cek jangkauan IP/VLAN); uji port TCP (502, 4840, 44818); klien Modbus/OPC UA uji; pemindai jaringan lokal aman.</p>
+  <h4>Definisi &amp; notasi</h4><p>Layer-by-Layer Testing: menguji konektivitas dari bawah ke atas (Lampu LED Link -&gt; IP/Ping -&gt; Port TCP -&gt; Pesan Aplikasi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jangan pernah menjalankan pemindai port agresif pada jaringan I/O real-time saat produksi berlangsung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ping ke `192.168.10.50` berhasil namun uji port TCP 502 gagal -&gt; mengarah ke firewall lokal atau layanan Modbus TCP yang belum aktif. Latihan: urutkan 4 langkah uji saat SCADA gagal membaca PLC.</p>
+  <h4>Batas Cakupan</h4><p>Alat analisis paket mendalam diulas ringkas di Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Mempercepat troubleshooting lapangan sebelum membuka Wireshark. Sumber: Cedalo Modbus TCP Guide.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan serial versus Ethernet pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Dokumentasi IP Plan dan Topologi Fisik</h3></summary>
+  <p><strong>Catatan:</strong> Tata Kelola</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan serial versus Ethernet secara tepat dalam rangkaian pertanyaan terbuka seputar serial versus Ethernet. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai serial versus Ethernet — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan serial versus Ethernet pada kasus nyata dalam pertanyaan terbuka seputar serial versus Ethernet</li>
-    <li>Kerangka: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; dimensi hitung terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti serial versus Ethernet sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — serial versus Ethernet — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar serial versus Ethernet. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur serial versus Ethernet diringkas oleh pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi serial versus Ethernet pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus serial versus Ethernet dari awal sampai akhir: rumusan soal, penerapan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis pada serial versus Ethernet, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data serial versus Ethernet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang serial versus Ethernet dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar serial versus Ethernet. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung serial versus Ethernet") dan subbab berikutnya ("Sintesis sementara mengenai serial versus Ethernet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung serial versus Ethernet" sebagai bekal masuk; tanpa bekal itu, serial versus Ethernet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai serial versus Ethernet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil serial versus Ethernet sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada serial versus Ethernet rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar serial versus Ethernet. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memelihara catatan sentral seluruh alamat IP, VLAN, port switch, dan nama perangkat di pabrik.</p>
+  <h4>Poin bahasan</h4><p>Spreadsheet IP Plan (IP, Subnet, VLAN, MAC, Device Name, Lokasi Panel, Fungsi); label fisik pada kedua ujung kabel Ethernet.</p>
+  <h4>Definisi &amp; notasi</h4><p>Single Source of Truth (IP Plan): dokumen rujukan tunggal yang mencegah bentrok alamat IP saat perangkat baru ditambahkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan praktis: selalu periksa IP Plan sebelum menyambungkan perangkat baru ke switch pabrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Label `P01-SW1:P4 -&gt; P01-VFD2` di kedua ujung kabel menghemat waktu pencarian berjam-jam saat gangguan. Latihan: buat kerangka kolom tabel IP Plan 8 kolom.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perangkat lunak IPAM korporat otomatis.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan tata kelola rapi sejajar standar dokumentasi Buku 18. Sumber: PLCopen Coding Guidelines v1.0.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai serial versus Ethernet</h3></summary>
-
+  <summary><h3>E. Jadwal Pemeliharaan Preventif Jaringan Pabrik</h3></summary>
+  <p><strong>Catatan:</strong> Operasional</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan serial versus Ethernet secara tepat dalam rangkaian pertanyaan terbuka seputar serial versus Ethernet. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai serial versus Ethernet — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai serial versus Ethernet dalam pertanyaan terbuka seputar serial versus Ethernet</li>
-    <li>Kerangka: interlock dan relai keselamatan terpisah dari logika proses biasa; dimensi hitung terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah serial versus Ethernet, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — serial versus Ethernet — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar serial versus Ethernet, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks serial versus Ethernet.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada serial versus Ethernet, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar serial versus Ethernet yang memuat serial versus Ethernet: diketahui dan ditanyakan ditulis lebih dulu, pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC diterapkan pada serial versus Ethernet baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada serial versus Ethernet diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada serial versus Ethernet, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar serial versus Ethernet. Ruang subbab sebelumnya ("Penerapan serial versus Ethernet pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan serial versus Ethernet pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, serial versus Ethernet kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar serial versus Ethernet untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem siklus scan PLC: baca input, eksekusi logika, tulis output dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyusun rutinitas pemeriksaan sederhana untuk mencegah kegagalan jaringan tak terduga.</p>
+  <h4>Poin bahasan</h4><p>Cek LED error switch/modul; inspeksi konektor RJ45/M12 dari debu/getaran; verifikasi backup konfigurasi switch; tinjau masa berlaku sertifikat OPC UA.</p>
+  <h4>Definisi &amp; notasi</h4><p>Preventive Network Audit: pemeriksaan ringan triwulanan/tahunan guna menangkap degradasi kabel dan masa kedaluwarsa sertifikat lebih awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat pengingat 60 hari sebelum tanggal kedaluwarsa sertifikat OPC UA atau TLS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Backup konfigurasi switch managed disimpan bersama arsip proyek PLC di repositori Git/NAS 3-2-1. Latihan: susun daftar periksa pemeliharaan jaringan 6 butir.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas audit keamanan siber penetration test.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan prosedur backup Buku 18 Bab 12C ke infrastruktur jaringan. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 13: Contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui pengertian segmentasi jaringan, VLAN dan gateway tingkat pengantar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar segmentasi jaringan, VLAN dan gateway tingkat pengantar; Mekanisme segmentasi jaringan, VLAN dan gateway tingkat pengantar langkah demi langkah; Bukti, data, dan contoh pendukung segmentasi jaringan, VLAN dan gateway tingkat pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Integrasi Alat Lapangan Pintar</h2></summary>
+<p><strong>Catatan:</strong> Integrasi Perangkat</p>
   <details>
-  <summary><h3>A. Pengertian segmentasi jaringan, VLAN dan gateway tingkat pengantar dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Integrasi VFD melalui Fieldbus vs Kabel Analog/Diskret</h3></summary>
+  <p><strong>Catatan:</strong> Perbandingan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan segmentasi jaringan, VLAN dan gateway tingkat pengantar secara tepat dalam rangkaian contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil segmentasi jaringan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian segmentasi jaringan dalam contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar</li>
-    <li>Pokok VLAN pada subbab ini</li>
-    <li>Pokok gateway tingkat pengantar pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti segmentasi jaringan, VLAN dan gateway tingkat pengantar sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Pembaca dikenalkan pada kosakata pokoknya — segmentasi jaringan; VLAN; gateway tingkat pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur segmentasi jaringan, VLAN dan gateway tingkat pengantar diringkas oleh pakem kelompok berikut: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi segmentasi jaringan, VLAN dan gateway tingkat pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus segmentasi jaringan dari awal sampai akhir: rumusan soal, penerapan pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat pada segmentasi jaringan, VLAN dan gateway tingkat pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data segmentasi jaringan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang segmentasi jaringan, VLAN dan gateway tingkat pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar segmentasi jaringan, VLAN dan gateway tingkat pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, segmentasi jaringan, VLAN dan gateway tingkat pengantar meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar segmentasi jaringan, VLAN dan gateway tingkat pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil segmentasi jaringan, VLAN dan gateway tingkat pengantar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan keuntungan mengendalikan VFD lewat PROFINET/Modbus TCP vs sinyal keras 4-20 mA.</p>
+  <h4>Poin bahasan</h4><p>Data tambahan via fieldbus (arus, torsi, kode error, suhu heatsink); pengurangan kabel panel; catatan hardwired E-Stop/STO.</p>
+  <h4>Definisi &amp; notasi</h4><p>STO (Safe Torque Off): input keselamatan keras pada VFD yang tetap wajib dipasang terpisah dari kabel jaringan komunikasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kelebihan fieldbus: 1 kabel membawa perintah start, referensi kecepatan, dan puluhan parameter diagnostik sekaligus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat VFD trip akibat overload, PLC langsung menampilkan teks kode error asli di HMI alih-alih sekadar bit alarm umum. Latihan: sebutkan 3 parameter diagnostik VFD yang sulit didapat lewat kabel analog biasa.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup perancangan sistem pengereman regeneratif VFD.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi kendali analog Buku 19 dengan integrasi digital modern. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar segmentasi jaringan, VLAN dan gateway tingkat pengantar</h3></summary>
-
+  <summary><h3>B. Integrasi IO-Link pada Lapisan Sensorbus</h3></summary>
+  <p><strong>Catatan:</strong> Konsep</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan segmentasi jaringan, VLAN dan gateway tingkat pengantar secara tepat dalam rangkaian contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok segmentasi jaringan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar</li>
-    <li>Pokok hubungan dasar segmentasi jaringan pada subbab ini</li>
-    <li>Pokok VLAN pada subbab ini</li>
-    <li>Kerangka: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; kerangka kerja terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: segmentasi jaringan, VLAN dan gateway tingkat pengantar dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — HMI menampilkan proses dan alarm; historian menyimpan data historis. Unsur istilah yang menyusunnya (segmentasi jaringan; VLAN; gateway tingkat pengantar) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada segmentasi jaringan, VLAN dan gateway tingkat pengantar bertumpu pada pakem kelompok ini: interlock dan relai keselamatan terpisah dari logika proses biasa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal segmentasi jaringan, VLAN dan gateway tingkat pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar diambil kasus yang memuat segmentasi jaringan, lalu segmentasi jaringan, VLAN dan gateway tingkat pengantar dikerjakan mengikuti pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data segmentasi jaringan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga segmentasi jaringan, VLAN dan gateway tingkat pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar. Ruang subbab sebelumnya ("Pengertian segmentasi jaringan, VLAN dan gateway tingkat pengantar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme segmentasi jaringan, VLAN dan gateway tingkat pengantar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian segmentasi jaringan, VLAN dan gateway tingkat pengantar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, segmentasi jaringan, VLAN dan gateway tingkat pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme segmentasi jaringan, VLAN dan gateway tingkat pengantar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar dengan pakem siklus scan PLC: baca input, eksekusi logika, tulis output; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada segmentasi jaringan, VLAN dan gateway tingkat pengantar, kekeliruan khas pembaca adalah tertukar antara segmentasi jaringan dan VLAN, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami peran IO-Link sebagai penghubung pintar antara sensor/aktuator terakhir dan master Ethernet.</p>
+  <h4>Poin bahasan</h4><p>Komunikasi titik-ke-titik 3-kawat standar; file IODD; pertukaran parameter otomatis saat sensor rusak diganti; integrasi ke PROFINET/EtherNet-IP.</p>
+  <h4>Definisi &amp; notasi</h4><p>IO-Link: standar komunikasi digital jarak pendek (IEC 61131-9) yang mengubah sensor biner sederhana menjadi perangkat cerdas berdiagnostik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Satu master IO-Link 8-port terhubung ke PLC lewat 1 kabel Ethernet (PROFINET/EtherNet-IP/Modbus TCP).</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat sensor jarak diganti baru oleh teknisi malam, master IO-Link otomatis mengunduh ulang nilai ambang deteksi ke sensor tersebut. Latihan: jelaskan perbedaan IO-Link vs RS-485 multipoint.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan ASIC transceiver sensor.</p>
+  <h4>Keterkaitan</h4><p>Mengisi lapisan terbawah piramida otomasi dari Bab 1A. Sumber: IEC 61131-9; Bolton (2015), ed. ke-6, Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme segmentasi jaringan, VLAN dan gateway tingkat pengantar langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Pemetaan Data Meteran Energi dan Sensor Lingkungan</h3></summary>
+  <p><strong>Catatan:</strong> Praktik</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan segmentasi jaringan, VLAN dan gateway tingkat pengantar secara tepat dalam rangkaian contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar. Pada akhir subbab, pembaca sanggup membedakan segmentasi jaringan dari VLAN dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme segmentasi jaringan dalam contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar</li>
-    <li>Pokok VLAN pada subbab ini</li>
-    <li>Pokok gateway tingkat pengantar langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; kerangka kerja terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti segmentasi jaringan, VLAN dan gateway tingkat pengantar sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (segmentasi jaringan; VLAN; gateway tingkat pengantar) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur segmentasi jaringan, VLAN dan gateway tingkat pengantar diringkas oleh pakem kelompok berikut: siklus scan PLC: baca input, eksekusi logika, tulis output. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi segmentasi jaringan, VLAN dan gateway tingkat pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus segmentasi jaringan dari awal sampai akhir: rumusan soal, penerapan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan pada segmentasi jaringan, VLAN dan gateway tingkat pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data segmentasi jaringan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang segmentasi jaringan, VLAN dan gateway tingkat pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar segmentasi jaringan, VLAN dan gateway tingkat pengantar") dan subbab berikutnya ("Bukti, data, dan contoh pendukung segmentasi jaringan, VLAN dan gateway tingkat pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar segmentasi jaringan, VLAN dan gateway tingkat pengantar" sebagai bekal masuk; tanpa bekal itu, segmentasi jaringan, VLAN dan gateway tingkat pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung segmentasi jaringan, VLAN dan gateway tingkat pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil segmentasi jaringan, VLAN dan gateway tingkat pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada segmentasi jaringan, VLAN dan gateway tingkat pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem siklus scan PLC: baca input, eksekusi logika, tulis output, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan skala, tipe data, dan jeda polling seragam untuk perangkat utilitas pabrik.</p>
+  <h4>Poin bahasan</h4><p>Meteran listrik 3-fasa, sensor kualitas udara, flow meter pintar; penanganan overflow akumulator energi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Utility Telemetry: pengumpulan berkala besaran energi/air/udara tekan tanpa mengganggu waktu siklus kontrol mesin utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Polling data utilitas pada interval 2-10 detik sudah sangat memadai untuk tren efisiensi energi pabrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Integrasi 12 meteran daya melalui Modbus TCP memberikan rincian konsumsi kWh per lini produksi di dashboard SCADA. Latihan: buat daftar 6 parameter standar meteran energi untuk dilaporkan ke MES.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas sistem manajemen beban daya otomatis utilitas.</p>
+  <h4>Keterkaitan</h4><p>Memperluas studi kasus Bab 10 ke berbagai sensor utilitas. Sumber: Modbus Specification V1.1b3.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung segmentasi jaringan, VLAN dan gateway tingkat pengantar</h3></summary>
-
+  <summary><h3>D. Menjaga Keserasian Versi File Deskripsi (GSDML/EDS/ESI/IODD)</h3></summary>
+  <p><strong>Catatan:</strong> Tata Kelola</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan segmentasi jaringan, VLAN dan gateway tingkat pengantar secara tepat dalam rangkaian contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok segmentasi jaringan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung segmentasi jaringan pada subbab ini</li>
-    <li>Kerangka: HMI menampilkan proses dan alarm; historian menyimpan data historis; dimensi hitung terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti segmentasi jaringan, VLAN dan gateway tingkat pengantar sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Pembaca dikenalkan pada kosakata pokoknya — segmentasi jaringan; VLAN; gateway tingkat pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur segmentasi jaringan, VLAN dan gateway tingkat pengantar diringkas oleh pakem kelompok berikut: HMI menampilkan proses dan alarm; historian menyimpan data historis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi segmentasi jaringan, VLAN dan gateway tingkat pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus segmentasi jaringan dari awal sampai akhir: rumusan soal, penerapan pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat pada segmentasi jaringan, VLAN dan gateway tingkat pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data segmentasi jaringan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang segmentasi jaringan, VLAN dan gateway tingkat pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme segmentasi jaringan, VLAN dan gateway tingkat pengantar langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait segmentasi jaringan, VLAN dan gateway tingkat pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme segmentasi jaringan, VLAN dan gateway tingkat pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, segmentasi jaringan, VLAN dan gateway tingkat pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait segmentasi jaringan, VLAN dan gateway tingkat pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil segmentasi jaringan, VLAN dan gateway tingkat pengantar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghindari error kompilasi proyek ketika perangkat keras datang dengan revisi firmware baru.</p>
+  <h4>Poin bahasan</h4><p>Pengarsipan file deskripsi bersama proyek di Git; pencocokan versi firmware fisik vs katalog IDE; aturan pembaruan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Device Description Archive: menyimpan salinan GSDML, EDS, ESI, atau IODD tepat di dalam folder repositori proyek mesin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebelum memesan suku cadang pengganti, pastikan nomor katalog dan revisi firmware kompatibel dengan file deskripsi yang dipakai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengarsipkan file GSDML V2.35 bersama proyek PLC mencegah gagal buka proyek 5 tahun kemudian saat laptop baru digunakan. Latihan: daftarkan jenis file deskripsi untuk PROFINET, EtherNet/IP, EtherCAT, dan IO-Link.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup manajemen konfigurasi perangkat lunak IT skala korporat.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan tata kelola pustaka Buku 18 Bab 12-13 dengan perangkat jaringan. Sumber: PLCopen Coding Guidelines v1.0.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait segmentasi jaringan, VLAN dan gateway tingkat pengantar</h3></summary>
-
+  <summary><h3>E. Checklist Pemasangan Alat Lapangan Pintar Baru</h3></summary>
+  <p><strong>Catatan:</strong> Operasional</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan segmentasi jaringan, VLAN dan gateway tingkat pengantar secara tepat dalam rangkaian contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil segmentasi jaringan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait segmentasi jaringan dalam contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar</li>
-    <li>Pokok VLAN pada subbab ini</li>
-    <li>Pokok gateway tingkat pengantar pada subbab ini</li>
-    <li>Kerangka: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; kerangka kerja terkait: interlock dan relai keselamatan terpisah dari logika proses biasa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: segmentasi jaringan, VLAN dan gateway tingkat pengantar dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Pembaca dikenalkan pada kosakata pokoknya — segmentasi jaringan; VLAN; gateway tingkat pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada segmentasi jaringan, VLAN dan gateway tingkat pengantar bertumpu pada pakem kelompok ini: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal segmentasi jaringan, VLAN dan gateway tingkat pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar diambil kasus yang memuat segmentasi jaringan, lalu segmentasi jaringan, VLAN dan gateway tingkat pengantar dikerjakan mengikuti pakem HMI menampilkan proses dan alarm; historian menyimpan data historis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data segmentasi jaringan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga segmentasi jaringan, VLAN dan gateway tingkat pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung segmentasi jaringan, VLAN dan gateway tingkat pengantar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang segmentasi jaringan, VLAN dan gateway tingkat pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung segmentasi jaringan, VLAN dan gateway tingkat pengantar" sebagai bekal masuk; tanpa bekal itu, segmentasi jaringan, VLAN dan gateway tingkat pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang segmentasi jaringan, VLAN dan gateway tingkat pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar dengan pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun urutan verifikasi ringkas sebelum menyalakan komunikasi alat baru di lini produksi.</p>
+  <h4>Poin bahasan</h4><p>Cek catu daya; atur node address/IP/Device Name unik; verifikasi baud/parity atau GSDML; uji baca nilai nyata; simpan backup.</p>
+  <h4>Definisi &amp; notasi</h4><p>Device Onboarding Checklist: daftar periksa standar yang memangkas waktu komisioning perangkat jaringan baru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan 100% nilai pembacaan di HMI cocok dengan layar lokal perangkat (termasuk tanda negatif dan satuan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengikuti checklist 7 butir mencegah error klasik seperti duplikat IP dan tertukarnya byte-swap float. Latihan: sesuaikan checklist untuk penambahan 1 VFD baru di panel Anda.</p>
+  <h4>Batas Cakupan</h4><p>Bukan prosedur lock-out tag-out keselamatan kelistrikan.</p>
+  <h4>Keterkaitan</h4><p>Menutup bagian integrasi perangkat sebelum bahasan praktik migrasi Bab 14. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang segmentasi jaringan, VLAN dan gateway tingkat pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan segmentasi jaringan, VLAN dan gateway tingkat pengantar secara tepat dalam rangkaian contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil segmentasi jaringan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang segmentasi jaringan dalam contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar</li>
-    <li>Pokok VLAN pada subbab ini</li>
-    <li>Pokok gateway tingkat pengantar pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; dimensi hitung terkait: data akurasi di bawah 95% membuat keluaran perencanaan kacau</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah segmentasi jaringan, VLAN dan gateway tingkat pengantar, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Istilah penyusunnya — segmentasi jaringan; VLAN; gateway tingkat pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks segmentasi jaringan, VLAN dan gateway tingkat pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada segmentasi jaringan, VLAN dan gateway tingkat pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar yang memuat segmentasi jaringan: diketahui dan ditanyakan ditulis lebih dulu, pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan diterapkan pada segmentasi jaringan, VLAN dan gateway tingkat pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada segmentasi jaringan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada segmentasi jaringan, VLAN dan gateway tingkat pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait segmentasi jaringan, VLAN dan gateway tingkat pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait segmentasi jaringan, VLAN dan gateway tingkat pengantar" sebagai bekal masuk; tanpa bekal itu, segmentasi jaringan, VLAN dan gateway tingkat pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan segmentasi jaringan, VLAN dan gateway tingkat pengantar untuk dipakai pada bab berikutnya, "Keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 14: Keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui mekanisme komunikasi industri: hierarki jaringan (cell/area, fieldbus langkah demi langkah; Penerapan komunikasi industri: hierarki jaringan (cell/area, fieldbus pada kasus nyata; Batas keabsahan dan kegagalan model komunikasi industri: hierarki jaringan (cell/area, fieldbus; Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Praktik Baik Desain, Dokumentasi, dan Migrasi Jaringan</h2></summary>
+<p><strong>Catatan:</strong> Arsitektur</p>
   <details>
-  <summary><h3>A. Mekanisme komunikasi industri: hierarki jaringan (cell/area, fieldbus langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Merancang Anggaran Bandwidth dan Beban Koneksi</h3></summary>
+  <p><strong>Catatan:</strong> Perencanaan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok komunikasi industri: hierarki jaringan (cell/area tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme komunikasi industri: hierarki jaringan (cell/area dalam keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini</li>
-    <li>Pokok fieldbus langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dimensi hitung terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti komunikasi industri: hierarki jaringan (cell/area, fieldbus sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: siklus scan PLC: baca input, eksekusi logika, tulis output. Unsur istilah yang menyusunnya (komunikasi industri: hierarki jaringan (cell/area; fieldbus) diurai lebih dulu, sebab kekeliruan pada keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur komunikasi industri: hierarki jaringan (cell/area, fieldbus diringkas oleh pakem kelompok berikut: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi komunikasi industri: hierarki jaringan (cell/area, fieldbus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus komunikasi industri: hierarki jaringan (cell/area dari awal sampai akhir: rumusan soal, penerapan pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data komunikasi industri: hierarki jaringan (cell/area yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Penerapan komunikasi industri: hierarki jaringan (cell/area, fieldbus pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, komunikasi industri: hierarki jaringan (cell/area, fieldbus meletakkan bekal bagi seluruh rangkaian keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Penerapan komunikasi industri: hierarki jaringan (cell/area, fieldbus pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil komunikasi industri: hierarki jaringan (cell/area, fieldbus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada komunikasi industri: hierarki jaringan (cell/area, fieldbus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung secara sederhana jumlah perangkat dan kecepatan update agar CPU PLC tidak kewalahan.</p>
+  <h4>Poin bahasan</h4><p>Batas maksimum koneksi TCP/OPC UA CPU; total beban polling Modbus TCP; pemisahan laju update cepat vs lambat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Connection Budget: batas atas jumlah sesi komunikasi bersamaan (HMI, SCADA, OPC UA, Modbus TCP) yang mampu ditangani oleh satu CPU PLC.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sisakan minimal 25-30% cadangan kapasitas koneksi untuk laptop engineering dan pengembangan masa depan.</p>
+  <h4>Contoh &amp; latihan</h4><p>PLC kelas menengah yang memiliki batas 16 koneksi TCP tidak boleh diserbu 20 klien SCADA/MES langsung; gunakan gateway agregator. Latihan: hitung sisa cadangan koneksi pada proyek 10 klien dari batas 16.</p>
+  <h4>Batas Cakupan</h4><p>Angka batas koneksi spesifik wajib dicek pada datasheet CPU target.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pertimbangan beban CPU Buku 18-19 ke ranah jaringan. Sumber: IEC 61158; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan komunikasi industri: hierarki jaringan (cell/area, fieldbus pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Topologi Redundansi Ring Sederhana (MRP / RSTP)</h3></summary>
+  <p><strong>Catatan:</strong> Keandalan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok komunikasi industri: hierarki jaringan (cell/area tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan komunikasi industri: hierarki jaringan (cell/area dalam keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini</li>
-    <li>Pokok fieldbus pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; kerangka kerja terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: komunikasi industri: hierarki jaringan (cell/area, fieldbus dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — HMI menampilkan proses dan alarm; historian menyimpan data historis. Istilah penyusunnya — komunikasi industri: hierarki jaringan (cell/area; fieldbus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada komunikasi industri: hierarki jaringan (cell/area, fieldbus bertumpu pada pakem kelompok ini: interlock dan relai keselamatan terpisah dari logika proses biasa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini diambil kasus yang memuat komunikasi industri: hierarki jaringan (cell/area, lalu komunikasi industri: hierarki jaringan (cell/area, fieldbus dikerjakan mengikuti pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data komunikasi industri: hierarki jaringan (cell/area dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga komunikasi industri: hierarki jaringan (cell/area, fieldbus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme komunikasi industri: hierarki jaringan (cell/area, fieldbus langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme komunikasi industri: hierarki jaringan (cell/area, fieldbus langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini dengan pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, kekeliruan khas pembaca adalah tertukar antara komunikasi industri: hierarki jaringan (cell/area dan fieldbus, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami cara kerja topologi cincin untuk mencegah mesin mati saat satu kabel Ethernet putus.</p>
+  <h4>Poin bahasan</h4><p>Konsep Media Redundancy Protocol (MRP) pada PROFINET dan RSTP pada switch umum; peran Ring Manager; waktu pemulihan singkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ring Redundancy: penyusunan switch dalam lintasan tertutup yang memblokir satu jalur secara logis dan langsung membukanya jika kabel lain terputus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan mutlak: jangan pernah menutup loop fisik Ethernet tanpa mengaktifkan protokol anti-loop (MRP/RSTP), jika tidak jaringan akan langsung lumpuh akibat broadcast storm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ring MRP industri memulihkan jalur komunikasi dalam kurang dari 200 ms saat satu kabel antar panel tidak sengaja tertarik forklift. Latihan: sebutkan risiko fatal jika dua port unmanaged switch dihubungkan melingkar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup arsitektur redundansi HSR/PRP gardu listrik tegangan tinggi.</p>
+  <h4>Keterkaitan</h4><p>Meningkatkan keandalan topologi Ethernet Bab 5 dan Bab 9. Sumber: IEC 61158; Bolton (2015), ed. ke-6, Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
+  <summary><h3>C. Pemetaan Tag Lintas Protokol yang Bersih (Abstraction Layer)</h3></summary>
+  <p><strong>Catatan:</strong> Implementasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan komunikasi industri: hierarki jaringan (cell/area dari fieldbus dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model komunikasi industri: hierarki jaringan (cell/area pada subbab ini</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; dimensi hitung terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: komunikasi industri: hierarki jaringan (cell/area, fieldbus dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — siklus scan PLC: baca input, eksekusi logika, tulis output. Pembaca dikenalkan pada kosakata pokoknya — komunikasi industri: hierarki jaringan (cell/area; fieldbus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada komunikasi industri: hierarki jaringan (cell/area, fieldbus bertumpu pada pakem kelompok ini: interlock dan relai keselamatan terpisah dari logika proses biasa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini diambil kasus yang memuat komunikasi industri: hierarki jaringan (cell/area, lalu komunikasi industri: hierarki jaringan (cell/area, fieldbus dikerjakan mengikuti pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data komunikasi industri: hierarki jaringan (cell/area dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga komunikasi industri: hierarki jaringan (cell/area, fieldbus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan komunikasi industri: hierarki jaringan (cell/area, fieldbus pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan komunikasi industri: hierarki jaringan (cell/area, fieldbus pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini dengan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memisahkan struktur data protokol mentah dari logika kontrol inti menggunakan lapisan pemetaan.</p>
+  <h4>Poin bahasan</h4><p>POU khusus `PRG_CommMapping` untuk Modbus/PROFINET/OPC UA; menerjemahkan array register/word ke UDT bermakna.</p>
+  <h4>Definisi &amp; notasi</h4><p>Communication Abstraction: isolasi logika kontrol sehingga pergantian VFD merek A ke merek B cukup mengubah satu blok mapping.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Logika kontrol mesin hanya membaca/menulis `UDT_DriveCmd/Sts`, tidak pernah menyentuh register `%IW`/buffer Modbus langsung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ketika pabrik mengganti VFD Modbus RTU lama dengan VFD PROFINET baru, hanya `PRG_CommMapping` yang diperbarui sementara logika konveyor tetap utuh. Latihan: rancang struktur input/output blok adapter VFD.</p>
+  <h4>Batas Cakupan</h4><p>Menerapkan pola I/O abstraction yang telah diperkenalkan di Buku 18.</p>
+  <h4>Keterkaitan</h4><p>Menjaga keberlanjutan kode PLC jangka panjang. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3; PLCopen Coding Guidelines v1.0.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
+  <summary><h3>D. Strategi Migrasi Bertahap dari Serial Lama ke Ethernet</h3></summary>
+  <p><strong>Catatan:</strong> Transformasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok komunikasi industri: hierarki jaringan (cell/area tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area dalam keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Kerangka: interlock dan relai keselamatan terpisah dari logika proses biasa; kerangka kerja terkait: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: komunikasi industri: hierarki jaringan (cell/area, fieldbus dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Unsur istilah yang menyusunnya (komunikasi industri: hierarki jaringan (cell/area; fieldbus) diurai lebih dulu, sebab kekeliruan pada keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada komunikasi industri: hierarki jaringan (cell/area, fieldbus bertumpu pada pakem kelompok ini: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini diambil kasus yang memuat komunikasi industri: hierarki jaringan (cell/area, lalu komunikasi industri: hierarki jaringan (cell/area, fieldbus dikerjakan mengikuti pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data komunikasi industri: hierarki jaringan (cell/area dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga komunikasi industri: hierarki jaringan (cell/area, fieldbus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model komunikasi industri: hierarki jaringan (cell/area, fieldbus") dan subbab berikutnya ("Pertanyaan terbuka terkait komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model komunikasi industri: hierarki jaringan (cell/area, fieldbus" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini dengan pakem interlock dan relai keselamatan terpisah dari logika proses biasa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, kekeliruan khas pembaca adalah tertukar antara komunikasi industri: hierarki jaringan (cell/area dan fieldbus, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun rencana migrasi aman tanpa menghentikan produksi seluruh pabrik sekaligus.</p>
+  <h4>Poin bahasan</h4><p>Tahap 1: pasang gateway jembatan; Tahap 2: verifikasi data paralel; Tahap 3: ganti perangkat kritis bertahap saat jadwal shutdown.</p>
+  <h4>Definisi &amp; notasi</h4><p>Phased Network Migration: mengganti infrastruktur komunikasi lama per segmen kecil agar risiko downtime tetap minimal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu sediakan rencana rollback cepat (simpan kabel lama terlabel) selama jendela migrasi awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menggunakan gateway RS-485 ke TCP terlebih dahulu memungkinkan tim langsung mengumpulkan data energi sembari merencanakan penggantian meteran Ethernet bertahap. Latihan: susun jadwal migrasi 3 tahap untuk 1 lini tua.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup pengadaan perangkat atau analisis biaya finansial proyek.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan prinsip refaktor bertahap Buku 18 Bab 17B ke jaringan. Sumber: Modbus Specification V1.1b3; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
+  <summary><h3>E. Standar Dokumentasi Topologi dan Peta Koneksi</h3></summary>
+  <p><strong>Catatan:</strong> Dokumentasi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil komunikasi industri: hierarki jaringan (cell/area dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait komunikasi industri: hierarki jaringan (cell/area dalam keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Kerangka: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; kerangka kerja terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: komunikasi industri: hierarki jaringan (cell/area, fieldbus dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — data akurasi di bawah 95% membuat keluaran perencanaan kacau. Istilah penyusunnya — komunikasi industri: hierarki jaringan (cell/area; fieldbus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada komunikasi industri: hierarki jaringan (cell/area, fieldbus bertumpu pada pakem kelompok ini: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini diambil kasus yang memuat komunikasi industri: hierarki jaringan (cell/area, lalu komunikasi industri: hierarki jaringan (cell/area, fieldbus dikerjakan mengikuti pakem siklus scan PLC: baca input, eksekusi logika, tulis output sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data komunikasi industri: hierarki jaringan (cell/area dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga komunikasi industri: hierarki jaringan (cell/area, fieldbus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini dengan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun satu paket dokumen jaringan yang mudah dibaca oleh insinyur baru maupun teknisi shift.</p>
+  <h4>Poin bahasan</h4><p>Diagram topologi logis &amp;amp; fisik; IP Plan; daftar VLAN; tabel port TCP/UDP yang digunakan; salinan file deskripsi dan register map.</p>
+  <h4>Definisi &amp; notasi</h4><p>Network Documentation Pack: bundel dokumen referensi tunggal yang selalu disinkronkan dengan repositori kontrol versi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan simbol dan warna konsisten untuk membedakan kabel serial RS-485, Ethernet I/O, dan Ethernet SCADA/IT.</p>
+  <h4>Contoh &amp; latihan</h4><p>Paket dokumentasi jaringan membantu teknisi baru memahami rute komunikasi 4 panel dalam waktu kurang dari 10 menit. Latihan: buat daftar isi 6 dokumen wajib paket jaringan pabrik.</p>
+  <h4>Batas Cakupan</h4><p>Bukan standar ISO/IEC dokumentasi TI enterprise penuh.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan dokumentasi siap audit sebelum troubleshooting Bab 15. Sumber: PLCopen Coding Guidelines v1.0.</p>
   </details>
-
   <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
+  <summary><h3>F. Catatan Kesiapan Menuju Keamanan Jaringan (Transisi Buku 22)</h3></summary>
+  <p><strong>Catatan:</strong> Keamanan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil komunikasi industri: hierarki jaringan (cell/area dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan komunikasi industri: hierarki jaringan (cell/area dalam keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Kerangka: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; kerangka kerja terkait: interlock dan relai keselamatan terpisah dari logika proses biasa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah komunikasi industri: hierarki jaringan (cell/area, fieldbus, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: HMI menampilkan proses dan alarm; historian menyimpan data historis. Unsur istilah yang menyusunnya (komunikasi industri: hierarki jaringan (cell/area; fieldbus) diurai lebih dulu, sebab kekeliruan pada keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interlock dan relai keselamatan terpisah dari logika proses biasa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks komunikasi industri: hierarki jaringan (cell/area, fieldbus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini yang memuat komunikasi industri: hierarki jaringan (cell/area: diketahui dan ditanyakan ditulis lebih dulu, pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau diterapkan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada komunikasi industri: hierarki jaringan (cell/area diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait komunikasi industri: hierarki jaringan (cell/area, fieldbus" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address)". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem siklus scan PLC: baca input, eksekusi logika, tulis output dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada komunikasi industri: hierarki jaringan (cell/area, fieldbus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interlock dan relai keselamatan terpisah dari logika proses biasa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi langkah kebersihan keamanan paling dasar yang tidak melampaui batas cakupan Buku 20.</p>
+  <h4>Poin bahasan</h4><p>Ubah password default perangkat; nonaktifkan port/layanan tak terpakai (HTTP/Telnet); catat daftar port terbuka (502, 4840, 44818, 2222).</p>
+  <h4>Definisi &amp; notasi</h4><p>Basic Cyber Hygiene: praktik pengamanan minimum pada perangkat lapangan sebelum merancang arsitektur pertahanan siber penuh di Buku 22.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat daftar inventaris aset: setiap perangkat yang terhubung ke Ethernet wajib tercatat nama, IP, MAC, dan pemiliknya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menonaktifkan server web HTTP bawaan pada VFD yang tidak dipakai menutup celah akses tak diinginkan dengan usaha minimal. Latihan: susun daftar port TCP/UDP standar dari 4 protokol Buku 20.</p>
+  <h4>Batas Cakupan</h4><p>Keamanan siber mendalam IEC 62443 dan firewall industri dibahas penuh pada Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Menjaga transisi rapi antara Buku 20 dan Buku 22. Sumber: NIST SP 800-82 (ringkasan); IEC 62541-2.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 15: Contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui mekanisme troubleshooting komunikasi dasar (timeout, CRC, node address) langkah demi langkah; Salah tafsir yang lazim mengenai troubleshooting komunikasi dasar (timeout, CRC, node address); Sejarah singkat pemahaman tentang troubleshooting komunikasi dasar (timeout, CRC, node address); Teknik pengukuran yang terkait dengan troubleshooting komunikasi dasar (timeout, CRC, node address). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Troubleshooting Komunikasi Dasar</h2></summary>
+<p><strong>Catatan:</strong> Pemeliharaan</p>
   <details>
-  <summary><h3>A. Mekanisme troubleshooting komunikasi dasar (timeout, CRC, node address) langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Pendekatan Berlapis untuk Melacak Gangguan Komunikasi</h3></summary>
+  <p><strong>Catatan:</strong> Metodologi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok troubleshooting komunikasi dasar (timeout tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme troubleshooting komunikasi dasar (timeout dalam contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok node address) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; dimensi hitung terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti troubleshooting komunikasi dasar (timeout, CRC, node address) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Unsur istilah yang menyusunnya (troubleshooting komunikasi dasar (timeout; node address)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur troubleshooting komunikasi dasar (timeout, CRC, node address) diringkas oleh pakem kelompok berikut: siklus scan PLC: baca input, eksekusi logika, tulis output. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi troubleshooting komunikasi dasar (timeout, CRC, node address) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus troubleshooting komunikasi dasar (timeout dari awal sampai akhir: rumusan soal, penerapan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis pada troubleshooting komunikasi dasar (timeout, CRC, node address), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data troubleshooting komunikasi dasar (timeout yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang troubleshooting komunikasi dasar (timeout, CRC, node address) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, troubleshooting komunikasi dasar (timeout, CRC, node address) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address). Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil troubleshooting komunikasi dasar (timeout, CRC, node address) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada troubleshooting komunikasi dasar (timeout, CRC, node address) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem siklus scan PLC: baca input, eksekusi logika, tulis output, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menemukan akar masalah komunikasi dengan cepat memakai urutan pemeriksaan lapisan fisik hingga aplikasi.</p>
+  <h4>Poin bahasan</h4><p>Cek daya &amp;amp; LED Link/Activity; cek kabel/konektor; cek alamat IP/Subnet/VLAN; cek Node Address/Device Name; cek port &amp;amp; register/endianness.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bottom-Up Troubleshooting: menyelesaikan pemeriksaan lapisan fisik terlebih dahulu sebelum menghabiskan waktu mengutak-atik kode program.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lebih dari separuh gangguan komunikasi lapangan berasal dari kabel longgar, polaritas terbalik, atau kesalahan konfigurasi alamat dasar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Urutan cek sistematis menemukan kabel RJ45 berkarat di switch panel dalam 3 menit tanpa menyentuh program PLC. Latihan: susun diagram alur 5 langkah diagnosis saat status `NO RESPONSE` muncul.</p>
+  <h4>Batas Cakupan</h4><p>Wajib mematuhi prosedur keselamatan kerja di dekat panel listrik.</p>
+  <h4>Keterkaitan</h4><p>Merangkum pengalaman Bab 2-12 menjadi metode diagnosis praktis. Sumber: Petruzella (2023), ed. ke-6, Bab 13 &amp;amp; 14.</p>
   </details>
-
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)</h3></summary>
-
+  <summary><h3>B. Mengatasi Error Timeout dan Tidak Ada Balasan</h3></summary>
+  <p><strong>Catatan:</strong> Troubleshooting</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil troubleshooting komunikasi dasar (timeout dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai troubleshooting komunikasi dasar (timeout dalam contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok node address) pada subbab ini</li>
-    <li>Kerangka: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; kerangka kerja terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti troubleshooting komunikasi dasar (timeout, CRC, node address) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (troubleshooting komunikasi dasar (timeout; node address)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur troubleshooting komunikasi dasar (timeout, CRC, node address) diringkas oleh pakem kelompok berikut: HMI menampilkan proses dan alarm; historian menyimpan data historis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi troubleshooting komunikasi dasar (timeout, CRC, node address) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus troubleshooting komunikasi dasar (timeout dari awal sampai akhir: rumusan soal, penerapan pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC pada troubleshooting komunikasi dasar (timeout, CRC, node address), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data troubleshooting komunikasi dasar (timeout yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang troubleshooting komunikasi dasar (timeout, CRC, node address) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme troubleshooting komunikasi dasar (timeout, CRC, node address) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme troubleshooting komunikasi dasar (timeout, CRC, node address) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang troubleshooting komunikasi dasar (timeout, CRC, node address)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem interlock dan relai keselamatan terpisah dari logika proses biasa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil troubleshooting komunikasi dasar (timeout, CRC, node address) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada troubleshooting komunikasi dasar (timeout, CRC, node address) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi penyebab umum mengapa master/client tidak menerima jawaban dari perangkat tujuan.</p>
+  <h4>Poin bahasan</h4><p>Serial (polaritas D+/D- terbalik, baud/parity beda, slave ID salah, bus mati); Ethernet (salah subnet/VLAN, firewall blokir port 502/4840, perangkat sibuk).</p>
+  <h4>Definisi &amp; notasi</h4><p>Timeout Diagnosis: membedakan apakah pesan request tidak pernah sampai atau balasan dari server hilang/terlambat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika indikator TX berkedip tetapi RX diam total pada RS-485, curigai polaritas D+/D-, baud rate tidak cocok, atau alamat slave salah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menukar pasangan kabel A/B pada terminal RS-485 langsung menyalakan lampu RX dan menormalkan pembacaan power meter. Latihan: sebutkan 3 penyebab timeout pada Modbus TCP.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup penelusuran serat optik menggunakan OTDR.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan pengetahuan Bab 2 dan Bab 3A ke penyelesaian masalah nyata. Sumber: Modbus Specification V1.1b3; Cedalo Modbus TCP Guide.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang troubleshooting komunikasi dasar (timeout, CRC, node address)</h3></summary>
-
+  <summary><h3>C. Mengatasi Error CRC, Framing, dan Interferensi EMC</h3></summary>
+  <p><strong>Catatan:</strong> Troubleshooting</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address). Pada akhir subbab, pembaca sanggup membedakan troubleshooting komunikasi dasar (timeout dari node address) dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang troubleshooting komunikasi dasar (timeout dalam contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok node address) pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; dimensi hitung terkait: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: troubleshooting komunikasi dasar (timeout, CRC, node address) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Unsur istilah yang menyusunnya (troubleshooting komunikasi dasar (timeout; node address)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada troubleshooting komunikasi dasar (timeout, CRC, node address) bertumpu pada pakem kelompok ini: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal troubleshooting komunikasi dasar (timeout, CRC, node address) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address) diambil kasus yang memuat troubleshooting komunikasi dasar (timeout, lalu troubleshooting komunikasi dasar (timeout, CRC, node address) dikerjakan mengikuti pakem interlock dan relai keselamatan terpisah dari logika proses biasa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data troubleshooting komunikasi dasar (timeout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga troubleshooting komunikasi dasar (timeout, CRC, node address) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan troubleshooting komunikasi dasar (timeout, CRC, node address)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address) dengan pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menangani kerusakan paket data di jalur serial RS-485 atau kabel Ethernet industri.</p>
+  <h4>Poin bahasan</h4><p>Cek terminasi 120 Ohm (uji 60 Ohm bus mati); cek grounding shield satu sisi; pisahkan jalur kabel dari VFD/kontaktor; cek kualitas konektor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Corrupted Frame: paket data sampai di penerima namun gagal validasi CRC-16 karena distorsi listrik atau pantulan sinyal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika komunikasi berjalan mulus saat motor mati tetapi penuh error CRC saat VFD menyala, akar masalah hampir pasti EMC/grounding.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memindahkan jalur RS-485 menjauh 30 cm dari kabel keluaran inverter menghilangkan 100% error CRC saat motor berbeban penuh. Latihan: jelaskan arti pembacaan ohmmeter 120 Ohm vs 60 Ohm vs 40 Ohm pada bus RS-485.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis spektrum RF profesional.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan instalasi Bab 2B dan pengujian Bab 10D. Sumber: Bolton (2015), ed. ke-6, Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan troubleshooting komunikasi dasar (timeout, CRC, node address)</h3></summary>
-
+  <summary><h3>D. Mengatasi Bentrok Node Address, Duplikat IP, dan Salah Nama</h3></summary>
+  <p><strong>Catatan:</strong> Troubleshooting</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai troubleshooting komunikasi dasar (timeout — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan troubleshooting komunikasi dasar (timeout dalam contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok node address) pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; kerangka kerja terkait: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti troubleshooting komunikasi dasar (timeout, CRC, node address) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Unsur istilah yang menyusunnya (troubleshooting komunikasi dasar (timeout; node address)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur troubleshooting komunikasi dasar (timeout, CRC, node address) diringkas oleh pakem kelompok berikut: HMI menampilkan proses dan alarm; historian menyimpan data historis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi troubleshooting komunikasi dasar (timeout, CRC, node address) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus troubleshooting komunikasi dasar (timeout dari awal sampai akhir: rumusan soal, penerapan pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan pada troubleshooting komunikasi dasar (timeout, CRC, node address), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data troubleshooting komunikasi dasar (timeout yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang troubleshooting komunikasi dasar (timeout, CRC, node address) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang troubleshooting komunikasi dasar (timeout, CRC, node address)") dan subbab berikutnya ("Sintesis sementara mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang troubleshooting komunikasi dasar (timeout, CRC, node address)" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem siklus scan PLC: baca input, eksekusi logika, tulis output; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil troubleshooting komunikasi dasar (timeout, CRC, node address) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada troubleshooting komunikasi dasar (timeout, CRC, node address) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mendeteksi dan menyelesaikan konflik identitas perangkat di jaringan serial maupun Ethernet.</p>
+  <h4>Poin bahasan</h4><p>Gejala duplikat Slave ID (balasan acak/CRC rusak); gejala duplikat IP (koneksi putus-nyambung); gejala salah `Device Name` PROFINET.</p>
+  <h4>Definisi &amp; notasi</h4><p>Identity Conflict: kondisi dua perangkat aktif berbagi alamat sama sehingga keduanya saling menimpa balasan atau menolak paket.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji cepat: cabut satu perangkat yang dicurigai; bila perangkat lain langsung stabil atau IP masih membalas Ping, berarti ada duplikat alamat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Laptop teknisi yang disetel statis sama dengan IP HMI menyebabkan layar operator putus-nyambung setiap beberapa detik. Latihan: buat langkah verifikasi bebas konflik sebelum memasang perangkat baru.</p>
+  <h4>Batas Cakupan</h4><p>Gunakan selalu IP Plan Bab 12D sebagai acuan utama.</p>
+  <h4>Keterkaitan</h4><p>Menyelesaikan masalah paling sering saat perluasan lini produksi. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai troubleshooting komunikasi dasar (timeout, CRC, node address)</h3></summary>
-
+  <summary><h3>E. Pengantar Analisis Paket Sederhana (Capture &amp;amp; Filter)</h3></summary>
+  <p><strong>Catatan:</strong> Alat Bantu</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan troubleshooting komunikasi dasar (timeout, CRC, node address) secara tepat dalam rangkaian contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil troubleshooting komunikasi dasar (timeout dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai troubleshooting komunikasi dasar (timeout dalam contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address)</li>
-    <li>Pokok node address) pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dimensi hitung terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: troubleshooting komunikasi dasar (timeout, CRC, node address) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Pembaca dikenalkan pada kosakata pokoknya — troubleshooting komunikasi dasar (timeout; node address) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada troubleshooting komunikasi dasar (timeout, CRC, node address) bertumpu pada pakem kelompok ini: HMI menampilkan proses dan alarm; historian menyimpan data historis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal troubleshooting komunikasi dasar (timeout, CRC, node address) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address) diambil kasus yang memuat troubleshooting komunikasi dasar (timeout, lalu troubleshooting komunikasi dasar (timeout, CRC, node address) dikerjakan mengikuti pakem interlock dan relai keselamatan terpisah dari logika proses biasa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data troubleshooting komunikasi dasar (timeout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga troubleshooting komunikasi dasar (timeout, CRC, node address) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan troubleshooting komunikasi dasar (timeout, CRC, node address)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan troubleshooting komunikasi dasar (timeout, CRC, node address)" sebagai bekal masuk; tanpa bekal itu, troubleshooting komunikasi dasar (timeout, CRC, node address) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address) untuk dipakai pada bab berikutnya, "Integrasi alat lapangan pintar (slave address, baud rate)". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan troubleshooting komunikasi dasar (timeout, CRC, node address) dengan pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali cara membaca bukti pertukaran pesan menggunakan filter protokol sederhana (Wireshark).</p>
+  <h4>Poin bahasan</h4><p>Filter `modbus` (port 502), `opcua` (port 4840), `enip` (port 44818); membaca arah paket request/response, exception code, dan RST/retransmission.</p>
+  <h4>Definisi &amp; notasi</h4><p>Packet Capture Analysis: merekam jejak lalu lintas jaringan melalui port mirror switch untuk membuktikan secara objektif siapa yang mengirim error.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cukup fokus pada 3 hal: apakah SYN/ACK terbentuk, apakah Request terkirim benar, dan apa isi balasan (data atau exception).</p>
+  <h4>Contoh &amp; latihan</h4><p>Tangkapan Wireshark membuktikan PLC mengirim FC03 ke alamat yang benar namun server langsung membalas `Exception 0x02`, mengakhiri perdebatan antar vendor. Latihan: tulis filter Wireshark untuk memeriksa Modbus TCP ke IP `192.168.10.50`.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas forensik paket keamanan siber mendalam (Buku 22).</p>
+  <h4>Keterkaitan</h4><p>Menutup bagian troubleshooting lapangan dengan bukti teknis terukur. Sumber: Cedalo Modbus TCP Guide; Modbus Specification V1.1b3.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 16: Integrasi alat lapangan pintar (slave address, baud rate)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate); Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate); Perbandingan dengan pendekatan lain dalam integrasi alat lapangan pintar (slave address, baud rate). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan integrasi alat lapangan pintar (slave address, baud rate) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Pola Kesalahan Umum dan Antipattern Jaringan</h2></summary>
+<p><strong>Catatan:</strong> Audit Kualitas</p>
   <details>
-  <summary><h3>A. Pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Menggabungkan Seluruh Perangkat Pabrik dalam Satu Jaringan Datar</h3></summary>
+  <p><strong>Catatan:</strong> Antipattern</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian integrasi alat lapangan pintar (slave address, baud rate). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi alat lapangan pintar (slave address — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian integrasi alat lapangan pintar (slave address dalam integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; kerangka kerja terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi alat lapangan pintar (slave address, baud rate), dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (integrasi alat lapangan pintar (slave address; baud rate)) diurai lebih dulu, sebab kekeliruan pada integrasi alat lapangan pintar (slave address, baud rate) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi alat lapangan pintar (slave address, baud rate).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi alat lapangan pintar (slave address, baud rate), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang integrasi alat lapangan pintar (slave address, baud rate) yang memuat integrasi alat lapangan pintar (slave address: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus scan PLC: baca input, eksekusi logika, tulis output diterapkan pada integrasi alat lapangan pintar (slave address, baud rate) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi alat lapangan pintar (slave address diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi alat lapangan pintar (slave address, baud rate), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, integrasi alat lapangan pintar (slave address, baud rate) meletakkan bekal bagi seluruh rangkaian integrasi alat lapangan pintar (slave address, baud rate). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenali bahaya jaringan datar (flat network) tanpa segmentasi VLAN maupun pemisahan OT/IT.</p>
+  <h4>Poin bahasan</h4><p>Risiko broadcast storm; kesulitan melacak sumber error; dampak luas satu perangkat bermasalah; risiko keamanan dasar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Flat Network Risk: kondisi di mana kamera, printer kantor, PLC, dan remote I/O berada pada satu subnet besar yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pisahkan minimal menjadi zona I/O Kontrol, zona SCADA/HMI, dan zona IT kantor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memecah jaringan datar menjadi 3 VLAN segera menstabilkan waktu update PROFINET yang sebelumnya sering drop. Latihan: identifikasi 2 risiko jaringan datar di lini pengemasan.</p>
+  <h4>Batas Cakupan</h4><p>Solusi firewall detail berada di Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Mengingatkan kembali manfaat segmentasi Bab 9B. Sumber: NIST SP 800-82 (ringkasan); Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>B. Menulis Register Modbus Terus-Menerus Tanpa Guard</h3></summary>
+  <p><strong>Catatan:</strong> Antipattern</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian integrasi alat lapangan pintar (slave address, baud rate). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi alat lapangan pintar (slave address — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok kegagalan model integrasi alat lapangan pintar (slave address pada subbab ini</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; kerangka kerja terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi alat lapangan pintar (slave address, baud rate) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (integrasi alat lapangan pintar (slave address; baud rate)) diurai lebih dulu, sebab kekeliruan pada integrasi alat lapangan pintar (slave address, baud rate) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi alat lapangan pintar (slave address, baud rate) diringkas oleh pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi alat lapangan pintar (slave address, baud rate) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi alat lapangan pintar (slave address dari awal sampai akhir: rumusan soal, penerapan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis pada integrasi alat lapangan pintar (slave address, baud rate), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi alat lapangan pintar (slave address yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi alat lapangan pintar (slave address, baud rate) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi alat lapangan pintar (slave address, baud rate) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mencegah pemborosan bandwidth dan kerusakan memori perangkat lapangan akibat spam tulis.</p>
+  <h4>Poin bahasan</h4><p>Menulis setpoint tiap scan CPU; banjir trafik jaringan; potensi keausan EEPROM; konflik dengan perubahan lokal HMI.</p>
+  <h4>Definisi &amp; notasi</h4><p>Write Flooding: mengirim perintah tulis FC06/FC16 berulang kali padahal nilai setpoint tidak pernah berubah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu terapkan pola `write-on-change` atau pemicu tombol perintah dari operator.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengubah blok tulis Modbus dari trigger clock 50 ms menjadi write-on-change memangkas utilisasi bus hingga 80%. Latihan: jelaskan efek buruk write flooding pada VFD serial.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas protokol khusus yang memang menuntut refresh periodik.</p>
+  <h4>Keterkaitan</h4><p>Mempertegas praktik aman dari Bab 4D. Sumber: Modbus Specification V1.1b3.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>C. Mengabaikan Timeout, Stale Data, dan Kualitas Sinyal</h3></summary>
+  <p><strong>Catatan:</strong> Antipattern</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian integrasi alat lapangan pintar (slave address, baud rate). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi alat lapangan pintar (slave address dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address dalam integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: interlock dan relai keselamatan terpisah dari logika proses biasa; dimensi hitung terkait: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi alat lapangan pintar (slave address, baud rate) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Istilah penyusunnya — integrasi alat lapangan pintar (slave address; baud rate) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam integrasi alat lapangan pintar (slave address, baud rate). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi alat lapangan pintar (slave address, baud rate) diringkas oleh pakem kelompok berikut: interlock dan relai keselamatan terpisah dari logika proses biasa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi alat lapangan pintar (slave address, baud rate) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi alat lapangan pintar (slave address dari awal sampai akhir: rumusan soal, penerapan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau pada integrasi alat lapangan pintar (slave address, baud rate), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi alat lapangan pintar (slave address yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi alat lapangan pintar (slave address, baud rate) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini integrasi alat lapangan pintar (slave address, baud rate) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi alat lapangan pintar (slave address, baud rate) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada integrasi alat lapangan pintar (slave address, baud rate) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam integrasi alat lapangan pintar (slave address, baud rate). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interlock dan relai keselamatan terpisah dari logika proses biasa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyadari bahaya logika kontrol yang terus memproses angka terakhir meski komunikasi sudah mati.</p>
+  <h4>Poin bahasan</h4><p>Alarm palsu/terlambat; pompa tetap berputar dengan angka level basi; operator salah mengambil keputusan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Silent Freeze: kegagalan tersembunyi ketika angka HMI tampak normal padahal tidak pernah diperbarui sejak sejam lalu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Wajib sertakan `bCommOK` dan timestamp atau heartbeat di setiap blok komunikasi lintas perangkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tanpa deteksi stale data, nilai suhu terakhir 65 C membuat pengendali membiarkan pemanas menyala saat kabel sensor jaringan putus. Latihan: rancang aksi aman untuk 3 kasus stale data.</p>
+  <h4>Batas Cakupan</h4><p>Bukan pengganti perangkat proteksi keselamatan keras.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat keandalan integrasi dari Bab 4E dan Bab 12B. Sumber: NAMUR NE 43; Petruzella (2023), ed. ke-6, Bab 13.</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>D. Kesalahan Pengalamatan 0-Based vs 1-Based dan Word Swap</h3></summary>
+  <p><strong>Catatan:</strong> Antipattern</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian integrasi alat lapangan pintar (slave address, baud rate). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi alat lapangan pintar (slave address dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam integrasi alat lapangan pintar (slave address dalam integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: HMI menampilkan proses dan alarm; historian menyimpan data historis; dimensi hitung terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi alat lapangan pintar (slave address, baud rate), dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Istilah penyusunnya — integrasi alat lapangan pintar (slave address; baud rate) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam integrasi alat lapangan pintar (slave address, baud rate). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interlock dan relai keselamatan terpisah dari logika proses biasa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi alat lapangan pintar (slave address, baud rate).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi alat lapangan pintar (slave address, baud rate), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang integrasi alat lapangan pintar (slave address, baud rate) yang memuat integrasi alat lapangan pintar (slave address: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus scan PLC: baca input, eksekusi logika, tulis output diterapkan pada integrasi alat lapangan pintar (slave address, baud rate) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi alat lapangan pintar (slave address diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi alat lapangan pintar (slave address, baud rate), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)") dan subbab berikutnya ("Sintesis sementara mengenai integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mencegah bug pembacaan register yang selalu meleset satu alamat atau menghasilkan nilai float tak masuk akal.</p>
+  <h4>Poin bahasan</h4><p>Tabel perbandingan cepat 0-based PDU vs 1-based register; urutan word ABCD vs CDAB; uji titik referensi wajib.</p>
+  <h4>Definisi &amp; notasi</h4><p>Offset Confusion: kebingungan antara nomor tabel manusia (`40001`) dan offset paket aktual (`0`).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu catat kedua kolom (Nomor Manual Vendor dan Offset Driver PLC) pada tabel Register Map.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mencatat `40001 (offset 0)` pada lembar kerja mengakhiri kesalahpahaman antara tim elektrikal dan programmer SCADA. Latihan: verifikasi cara menguji apakah perangkat memakai CDAB.</p>
+  <h4>Batas Cakupan</h4><p>Periksa selalu manual produk terkait.</p>
+  <h4>Keterkaitan</h4><p>Mengulas kembali pelajaran kunci Bab 3B dan 3D. Sumber: Modbus Specification V1.1b3.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>E. Tidak Mendokumentasikan Perubahan Lapangan (Configuration Drift)</h3></summary>
+  <p><strong>Catatan:</strong> Antipattern</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian integrasi alat lapangan pintar (slave address, baud rate). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi alat lapangan pintar (slave address tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai integrasi alat lapangan pintar (slave address dalam integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi alat lapangan pintar (slave address, baud rate), dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Istilah penyusunnya — integrasi alat lapangan pintar (slave address; baud rate) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam integrasi alat lapangan pintar (slave address, baud rate). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: siklus scan PLC: baca input, eksekusi logika, tulis output. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi alat lapangan pintar (slave address, baud rate).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi alat lapangan pintar (slave address, baud rate), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang integrasi alat lapangan pintar (slave address, baud rate) yang memuat integrasi alat lapangan pintar (slave address: diketahui dan ditanyakan ditulis lebih dulu, pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC diterapkan pada integrasi alat lapangan pintar (slave address, baud rate) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi alat lapangan pintar (slave address diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi alat lapangan pintar (slave address, baud rate), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal integrasi alat lapangan pintar (slave address, baud rate) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate)". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghindari kondisi di mana IP, Slave ID, atau port switch aktual berbeda dari gambar desain.</p>
+  <h4>Poin bahasan</h4><p>Bahaya saat penggantian darurat shift malam; keharusan memperbarui IP Plan dan lembar as-built segera setelah perubahan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Network Drift: selisih antara topologi/alamat yang berjalan di lantai produksi dan dokumen yang tersimpan di arsip.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jadwalkan verifikasi silang dokumen jaringan minimal setiap kali ada penambahan mesin baru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tim pemeliharaan yang rajin memperbarui spreadsheet IP Plan memangkas waktu pemulihan gangguan hingga setengahnya. Latihan: tuliskan 3 aturan disiplin tim untuk menjaga dokumen tetap mutakhir.</p>
+  <h4>Batas Cakupan</h4><p>Bukan sistem manajemen aset IT otomatis.</p>
+  <h4>Keterkaitan</h4><p>Menutup evaluasi kesalahan umum sebelum rangkuman Bab 17-18. Sumber: PLCopen Coding Guidelines v1.0.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 17: Parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar integrasi alat lapangan pintar (slave address, baud rate); Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata; Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Referensi Cepat Perbandingan Protokol dan Port</h2></summary>
+<p><strong>Catatan:</strong> Referensi</p>
   <details>
-  <summary><h3>A. Pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tabel Ringkas Port TCP/UDP Standar Industri</h3></summary>
+  <p><strong>Catatan:</strong> Referensi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi alat lapangan pintar (slave address — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian integrasi alat lapangan pintar (slave address dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; kerangka kerja terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi alat lapangan pintar (slave address, baud rate) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Istilah penyusunnya — integrasi alat lapangan pintar (slave address; baud rate) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi alat lapangan pintar (slave address, baud rate) bertumpu pada pakem kelompok ini: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi alat lapangan pintar (slave address, baud rate) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) diambil kasus yang memuat integrasi alat lapangan pintar (slave address, lalu integrasi alat lapangan pintar (slave address, baud rate) dikerjakan mengikuti pakem siklus scan PLC: baca input, eksekusi logika, tulis output sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi alat lapangan pintar (slave address dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi alat lapangan pintar (slave address, baud rate) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, integrasi alat lapangan pintar (slave address, baud rate) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) dengan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan lembar contekan cepat nomor port jaringan untuk konfigurasi firewall dasar dan troubleshooting.</p>
+  <h4>Poin bahasan</h4><p>Modbus TCP (TCP 502; TLS 802); OPC UA (TCP 4840); EtherNet/IP Explicit (TCP 44818) &amp;amp; Implicit I/O (UDP 2222); PROFINET (Layer-2 RT/IRT + UDP 34964).</p>
+  <h4>Definisi &amp; notasi</h4><p>Well-Known OT Ports: nomor port baku yang digunakan oleh layanan protokol otomasi untuk bertukar data.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan daftar port ini saat menguji konektivitas lapisan transport atau menyusun aturan izin lintas VLAN.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat firewall antar VLAN memblokir akses SCADA ke PLC, teknisi langsung mengecek izin TCP 4840 (OPC UA) atau TCP 502 (Modbus TCP). Latihan: hafalkan 4 port utama protokol Buku 20.</p>
+  <h4>Batas Cakupan</h4><p>Daftar keamanan aturan firewall lengkap berada di Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Merangkum informasi port dari Bab 3, 5, 6, dan 8. Sumber: Modbus Specification V1.1b3; IEC 62541-1:2025; IEC 61158.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>B. Panduan Memilih Protokol untuk Proyek Baru</h3></summary>
+  <p><strong>Catatan:</strong> Keputusan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi alat lapangan pintar (slave address tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok hubungan dasar integrasi alat lapangan pintar (slave address pada subbab ini</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi alat lapangan pintar (slave address, baud rate) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (integrasi alat lapangan pintar (slave address; baud rate)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi alat lapangan pintar (slave address, baud rate) bertumpu pada pakem kelompok ini: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi alat lapangan pintar (slave address, baud rate) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) diambil kasus yang memuat integrasi alat lapangan pintar (slave address, lalu integrasi alat lapangan pintar (slave address, baud rate) dikerjakan mengikuti pakem siklus scan PLC: baca input, eksekusi logika, tulis output sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi alat lapangan pintar (slave address dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi alat lapangan pintar (slave address, baud rate) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian integrasi alat lapangan pintar (slave address, baud rate) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) dengan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi alat lapangan pintar (slave address, baud rate), kekeliruan khas pembaca adalah tertukar antara integrasi alat lapangan pintar (slave address dan baud rate), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun pohon keputusan sederhana berdasarkan jenis perangkat, kecepatan, dan ekosistem.</p>
+  <h4>Poin bahasan</h4><p>Integrasi meteran/perangkat sederhana -&gt; Modbus RTU/TCP; sel kontrol Siemens -&gt; PROFINET; sel kontrol Rockwell -&gt; EtherNet/IP; motion cepat -&gt; EtherCAT; PLC-ke-SCADA/MES -&gt; OPC UA.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pragmatic Selection: memilih protokol yang didukung secara native oleh perangkat yang dibeli agar menghindari tumpukan gateway tidak perlu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tanyakan 3 hal: (1) Apa ekosistem PLC utama? (2) Berapa waktu siklus minimum? (3) Siapa konsumen data di atasnya (SCADA/MES)?</p>
+  <h4>Contoh &amp; latihan</h4><p>Pabrik makanan dengan lini multi-merek memilih PROFINET di sel lokal dan OPC UA sebagai bahasa tunggal ke sistem MES pusat. Latihan: pilih arsitektur protokol untuk 2 kasus pabrik fiktif.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup negosiasi lisensi komersial vendor.</p>
+  <h4>Keterkaitan</h4><p>Membantu pengambilan keputusan arsitektur dari Bab 1-11. Sumber: IEC 61158; IEC 62541-1:2025.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Ringkasan File Deskripsi Perangkat Industri</h3></summary>
+  <p><strong>Catatan:</strong> Referensi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi alat lapangan pintar (slave address dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan integrasi alat lapangan pintar (slave address dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; kerangka kerja terkait: interlock dan relai keselamatan terpisah dari logika proses biasa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi alat lapangan pintar (slave address, baud rate) sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Istilah penyusunnya — integrasi alat lapangan pintar (slave address; baud rate) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi alat lapangan pintar (slave address, baud rate) diringkas oleh pakem kelompok berikut: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi alat lapangan pintar (slave address, baud rate) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi alat lapangan pintar (slave address dari awal sampai akhir: rumusan soal, penerapan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis pada integrasi alat lapangan pintar (slave address, baud rate), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi alat lapangan pintar (slave address yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi alat lapangan pintar (slave address, baud rate) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar integrasi alat lapangan pintar (slave address, baud rate)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi alat lapangan pintar (slave address, baud rate) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada integrasi alat lapangan pintar (slave address, baud rate) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan peran dan format file deskripsi perangkat antar ekosistem protokol.</p>
+  <h4>Poin bahasan</h4><p>Modbus (Register Map PDF/CSV); PROFINET (GSDML XML); EtherNet/IP (EDS); EtherCAT (ESI XML); IO-Link (IODD).</p>
+  <h4>Definisi &amp; notasi</h4><p>Device Profile File: dokumen elektronik terstandar yang memberitahu IDE PLC cara berkomunikasi dengan suatu perangkat lapangan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Simpan semua file deskripsi proyek dalam satu folder terversi `docs/device_profiles/`.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ketika tim menerima valve manifold baru, insinyur segera meminta file GSDML/EDS resmi sebelum jadwal pemasangan tiba. Latihan: pasangkan 5 protokol dengan nama file deskripsinya.</p>
+  <h4>Batas Cakupan</h4><p>Format internal XML spesifik dikelola otomatis oleh IDE.</p>
+  <h4>Keterkaitan</h4><p>Merangkum disiplin arsip dari Bab 4-6 dan 13D. Sumber: IEC 61158; IEC 61131-9.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>D. Ringkasan Batas Ukuran Paket dan Kapasitas Dasar</h3></summary>
+  <p><strong>Catatan:</strong> Referensi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi alat lapangan pintar (slave address tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: HMI menampilkan proses dan alarm; historian menyimpan data historis; dimensi hitung terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi alat lapangan pintar (slave address, baud rate) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Istilah penyusunnya — integrasi alat lapangan pintar (slave address; baud rate) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi alat lapangan pintar (slave address, baud rate) bertumpu pada pakem kelompok ini: HMI menampilkan proses dan alarm; historian menyimpan data historis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi alat lapangan pintar (slave address, baud rate) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) diambil kasus yang memuat integrasi alat lapangan pintar (slave address, lalu integrasi alat lapangan pintar (slave address, baud rate) dikerjakan mengikuti pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi alat lapangan pintar (slave address dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi alat lapangan pintar (slave address, baud rate) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan integrasi alat lapangan pintar (slave address, baud rate) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) dengan pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi alat lapangan pintar (slave address, baud rate), kekeliruan khas pembaca adalah tertukar antara integrasi alat lapangan pintar (slave address dan baud rate), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengingat batasan angka praktis pada transmisi pesan Modbus dan serial RS-485.</p>
+  <h4>Poin bahasan</h4><p>Modbus PDU maks 253 byte; RTU ADU maks 256 byte; TCP ADU maks 260 byte; FC03 maks 125 register; FC16 maks 123 register; RS-485 maks 1200 m (baud rendah).</p>
+  <h4>Definisi &amp; notasi</h4><p>Protocol Ceiling: batas teknis keras dalam spesifikasi standar yang tidak boleh dilampaui saat merancang blok baca/tulis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu bagi permintaan baca besar menjadi beberapa blok &amp;lt;= 120 register agar aman di seluruh implementasi server.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menghitung bahwa membaca 140 register sekaligus harus dipecah menjadi dua panggilan FC03 (70 + 70 register). Latihan: hitung total byte balasan FC03 untuk 10 register holding.</p>
+  <h4>Batas Cakupan</h4><p>Batas aktual perangkat murah terkadang lebih kecil dari batas maksimum standar.</p>
+  <h4>Keterkaitan</h4><p>Merangkum spesifikasi resmi Bab 2-3. Sumber: Modbus Application Protocol Specification V1.1b3.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Audit Cepat Desain Jaringan Sebelum Pengadaan</h3></summary>
+  <p><strong>Catatan:</strong> Tata Kelola</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi alat lapangan pintar (slave address tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait integrasi alat lapangan pintar (slave address dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; kerangka kerja terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi alat lapangan pintar (slave address, baud rate), dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (integrasi alat lapangan pintar (slave address; baud rate)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi alat lapangan pintar (slave address, baud rate).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi alat lapangan pintar (slave address, baud rate), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) yang memuat integrasi alat lapangan pintar (slave address: diketahui dan ditanyakan ditulis lebih dulu, pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat diterapkan pada integrasi alat lapangan pintar (slave address, baud rate) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi alat lapangan pintar (slave address diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi alat lapangan pintar (slave address, baud rate), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan seluruh keputusan komunikasi sudah matang sebelum membeli switch, kabel, dan gateway.</p>
+  <h4>Poin bahasan</h4><p>Verifikasi jumlah port switch + cadangan 25%; kesesuaian catu daya 24 VDC; rating industri/EMC; kompatibilitas protokol semua alat; kebutuhan IP Plan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Procurement Readiness Check: verifikasi teknis sederhana yang mencegah kekurangan port switch atau salah pesan gateway saat perakitan panel.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Target cadangan port switch minimal 20-25% per panel untuk kemudahan ekspansi dan port diagnostik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menambahkan 2 port cadangan pada tiap switch panel memudahkan teknisi menyambungkan laptop saat komisioning tanpa mencabut perangkat produksi. Latihan: audit daftar belanja jaringan 1 panel sederhana.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup estimasi harga atau pengadaan komersial.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan menuju penutup Buku 20 di Bab 18. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi alat lapangan pintar (slave address dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang integrasi alat lapangan pintar (slave address dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; dimensi hitung terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi alat lapangan pintar (slave address, baud rate), dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (integrasi alat lapangan pintar (slave address; baud rate)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: siklus scan PLC: baca input, eksekusi logika, tulis output. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi alat lapangan pintar (slave address, baud rate).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi alat lapangan pintar (slave address, baud rate), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) yang memuat integrasi alat lapangan pintar (slave address: diketahui dan ditanyakan ditulis lebih dulu, pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan diterapkan pada integrasi alat lapangan pintar (slave address, baud rate) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi alat lapangan pintar (slave address diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi alat lapangan pintar (slave address, baud rate), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait integrasi alat lapangan pintar (slave address, baud rate)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan integrasi alat lapangan pintar (slave address, baud rate)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem HMI menampilkan proses dan alarm; historian menyimpan data historis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan integrasi alat lapangan pintar (slave address, baud rate)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi alat lapangan pintar (slave address, baud rate) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Pada akhir subbab, pembaca sanggup membedakan integrasi alat lapangan pintar (slave address dari baud rate) dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan integrasi alat lapangan pintar (slave address dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate)</li>
-    <li>Pokok baud rate) pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; kerangka kerja terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi alat lapangan pintar (slave address, baud rate) dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Istilah penyusunnya — integrasi alat lapangan pintar (slave address; baud rate) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi alat lapangan pintar (slave address, baud rate) bertumpu pada pakem kelompok ini: siklus scan PLC: baca input, eksekusi logika, tulis output. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi alat lapangan pintar (slave address, baud rate) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) diambil kasus yang memuat integrasi alat lapangan pintar (slave address, lalu integrasi alat lapangan pintar (slave address, baud rate) dikerjakan mengikuti pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi alat lapangan pintar (slave address dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi alat lapangan pintar (slave address, baud rate) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang integrasi alat lapangan pintar (slave address, baud rate)" sebagai bekal masuk; tanpa bekal itu, integrasi alat lapangan pintar (slave address, baud rate) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang serial versus Ethernet". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada integrasi alat lapangan pintar (slave address, baud rate) dengan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi alat lapangan pintar (slave address, baud rate), kekeliruan khas pembaca adalah tertukar antara integrasi alat lapangan pintar (slave address dan baud rate), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 18: Salah tafsir yang lazim tentang serial versus Ethernet</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui besaran penentu dan hubungan dasar serial versus Ethernet; Mekanisme serial versus Ethernet langkah demi langkah; Bukti, data, dan contoh pendukung serial versus Ethernet; Penerapan serial versus Ethernet pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang serial versus Ethernet sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Penutup, Checklist Komisioning, dan Transisi ke Buku 21</h2></summary>
+<p><strong>Catatan:</strong> Penutup</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar serial versus Ethernet</h3></summary>
-
+  <summary><h3>A. Sintesis Ekosistem Bahasa Antar Mesin</h3></summary>
+  <p><strong>Catatan:</strong> Ringkasan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan serial versus Ethernet secara tepat dalam rangkaian salah tafsir yang lazim tentang serial versus Ethernet. Pada akhir subbab, pembaca sanggup membedakan serial versus Ethernet dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang serial versus Ethernet.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang serial versus Ethernet</li>
-    <li>Pokok hubungan dasar serial versus Ethernet pada subbab ini</li>
-    <li>Kerangka: interlock dan relai keselamatan terpisah dari logika proses biasa; dimensi hitung terkait: data akurasi di bawah 95% membuat keluaran perencanaan kacau</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti serial versus Ethernet sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (serial versus Ethernet) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang serial versus Ethernet umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur serial versus Ethernet diringkas oleh pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi serial versus Ethernet pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus serial versus Ethernet dari awal sampai akhir: rumusan soal, penerapan pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan pada serial versus Ethernet, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data serial versus Ethernet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang serial versus Ethernet dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang serial versus Ethernet. Ruang subbab berikutnya ("Mekanisme serial versus Ethernet langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, serial versus Ethernet meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang serial versus Ethernet. Ke depan, hasilnya diteruskan ke "Mekanisme serial versus Ethernet langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil serial versus Ethernet sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada serial versus Ethernet rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang serial versus Ethernet. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyatukan pemahaman serial RS-485, Modbus, Ethernet real-time, HART gateway, dan OPC UA dalam satu gambaran utuh.</p>
+  <h4>Poin bahasan</h4><p>Peran komplementer tiap lapisan (sensorbus, fieldbus, integrasi vertikal semantik); disiplin pemisahan jaringan dan pemantauan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cohesive OT Networking: arsitektur komunikasi yang sederhana, deterministik, terdokumentasi, dan siap dihubungkan ke sistem bisnis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kematangan Jaringan = Pemilihan Protokol Tepat + Topologi &amp;amp; Segmentasi Bersih + Diagnostik Watchdog + Dokumentasi Mutakhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Seluruh tim otomasi memahami mengapa pabrik memakai protokol berbeda di lapisan mesin vs lapisan SCADA/MES. Latihan: jelaskan peta komunikasi pabrik Anda dalam satu paragraf singkat.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan konseptual tanpa menambah standar baru.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh Bab 1 hingga Bab 17 Buku 20. Sumber: IEC 61158; IEC 62541-1:2025; Modbus Specification V1.1b3.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme serial versus Ethernet langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Checklist Komisioning Komunikasi Jaringan Pabrik</h3></summary>
+  <p><strong>Catatan:</strong> Tata Kelola</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan serial versus Ethernet secara tepat dalam rangkaian salah tafsir yang lazim tentang serial versus Ethernet. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai serial versus Ethernet — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme serial versus Ethernet langkah demi langkah dalam salah tafsir yang lazim tentang serial versus Ethernet</li>
-    <li>Kerangka: HMI menampilkan proses dan alarm; historian menyimpan data historis; dimensi hitung terkait: interlock dan relai keselamatan terpisah dari logika proses biasa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: serial versus Ethernet dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — serial versus Ethernet — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang serial versus Ethernet. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada serial versus Ethernet bertumpu pada pakem kelompok ini: HMI menampilkan proses dan alarm; historian menyimpan data historis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal serial versus Ethernet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang serial versus Ethernet diambil kasus yang memuat serial versus Ethernet, lalu serial versus Ethernet dikerjakan mengikuti pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data serial versus Ethernet dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga serial versus Ethernet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang serial versus Ethernet. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar serial versus Ethernet") dan subbab berikutnya ("Bukti, data, dan contoh pendukung serial versus Ethernet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar serial versus Ethernet" sebagai bekal masuk; tanpa bekal itu, serial versus Ethernet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung serial versus Ethernet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang serial versus Ethernet dengan pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada serial versus Ethernet, kekeliruan khas pembaca adalah tertukar antara serial versus Ethernet dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan daftar periksa biner final sebelum jaringan dinyatakan siap mendukung produksi penuh.</p>
+  <h4>Poin bahasan</h4><p>Cek fisik kabel &amp;amp; label; cek terminasi RS-485 (~60 Ohm) atau ring MRP; cek IP Plan bebas konflik; cek heartbeat/stale data; uji cabut kabel; arsip konfigurasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Network Acceptance Gate: daftar verifikasi wajib sebelum serah terima proyek otomasi dari kontraktor ke tim pemeliharaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>100% butir kritis (penamaan/IP unik, terminasi, timeout/safe-state, backup switch/gateway) wajib LULUS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Checklist 12 butir ditandatangani pada hari SAT lini pengisian untuk memastikan seluruh koneksi bersih dan teruji. Latihan: adaptasikan checklist untuk satu proyek Modbus TCP di pabrik Anda.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan sertifikasi keamanan siber pihak ketiga.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan standar kualitas seluruh bab Buku 20. Sumber: Petruzella (2023), ed. ke-6, Bab 13 &amp;amp; 14.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung serial versus Ethernet</h3></summary>
-
+  <summary><h3>C. Panduan Ringkas Serah Terima ke Teknisi Pemeliharaan</h3></summary>
+  <p><strong>Catatan:</strong> Operasional</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan serial versus Ethernet secara tepat dalam rangkaian salah tafsir yang lazim tentang serial versus Ethernet. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai serial versus Ethernet — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang serial versus Ethernet</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung serial versus Ethernet pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; kerangka kerja terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: serial versus Ethernet dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (serial versus Ethernet) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang serial versus Ethernet umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada serial versus Ethernet bertumpu pada pakem kelompok ini: siklus scan PLC: baca input, eksekusi logika, tulis output. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal serial versus Ethernet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang serial versus Ethernet diambil kasus yang memuat serial versus Ethernet, lalu serial versus Ethernet dikerjakan mengikuti pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data serial versus Ethernet dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga serial versus Ethernet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang serial versus Ethernet dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme serial versus Ethernet langkah demi langkah") dan subbab berikutnya ("Penerapan serial versus Ethernet pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme serial versus Ethernet langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, serial versus Ethernet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan serial versus Ethernet pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang serial versus Ethernet dengan pakem interlock dan relai keselamatan terpisah dari logika proses biasa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memudahkan teknisi lapangan mendiagnosis masalah jaringan umum dengan tenang dan terstruktur.</p>
+  <h4>Poin bahasan</h4><p>Lokasi IP Plan dan register map di panel; arti LED status switch/modul; prosedur penggantian cepat perangkat rusak; kontak eskalasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Quick-Response Card: lembar ringkas tahan air di pintu panel untuk memangkas waktu henti produksi saat gangguan komunikasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah standar: Cek LED -&gt; Cek Daya -&gt; Cek Kabel/Port -&gt; Cek Nama/IP -&gt; Catat Error Code sebelum restart.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kartu panduan satu halaman memandu teknisi mengganti modul remote I/O tanpa menebak alamat IP atau kabel mana yang harus dipasang. Latihan: buat draf 5 langkah kartu respons cepat panel Anda.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup pelatihan administrasi jaringan IT lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Menjaga manfaat jangka panjang dokumentasi Bab 12D dan 14E. Sumber: PLCopen Coding Guidelines v1.0.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan serial versus Ethernet pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Rekomendasi Latihan Laboratorium Mandiri</h3></summary>
+  <p><strong>Catatan:</strong> Pengembangan</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan serial versus Ethernet secara tepat dalam rangkaian salah tafsir yang lazim tentang serial versus Ethernet. Pada akhir subbab, pembaca sanggup membedakan serial versus Ethernet dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang serial versus Ethernet.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan serial versus Ethernet pada kasus nyata dalam salah tafsir yang lazim tentang serial versus Ethernet</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; kerangka kerja terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: serial versus Ethernet dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (serial versus Ethernet) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang serial versus Ethernet umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada serial versus Ethernet bertumpu pada pakem kelompok ini: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal serial versus Ethernet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang serial versus Ethernet diambil kasus yang memuat serial versus Ethernet, lalu serial versus Ethernet dikerjakan mengikuti pakem HMI menampilkan proses dan alarm; historian menyimpan data historis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data serial versus Ethernet dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga serial versus Ethernet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang serial versus Ethernet. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung serial versus Ethernet") dan subbab berikutnya ("Batas keabsahan dan kegagalan model serial versus Ethernet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung serial versus Ethernet" sebagai bekal masuk; tanpa bekal itu, serial versus Ethernet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model serial versus Ethernet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang serial versus Ethernet dengan pakem interlock dan relai keselamatan terpisah dari logika proses biasa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada serial versus Ethernet, kekeliruan khas pembaca adalah tertukar antara serial versus Ethernet dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memberikan ide eksperimen aman menggunakan simulator Modbus dan OPC UA gratis di PC.</p>
+  <h4>Poin bahasan</h4><p>Latihan membaca float CDAB antar dua simulator Modbus TCP; latihan browsing node dan subscription di klien OPC UA; latihan membaca exception 02 dengan Wireshark.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hands-on Protocol Lab: membangun intuisi praktis struktur frame dan error code langsung dari layar komputer tanpa risiko merusak mesin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Coba ubah satu alamat register di server simulasi untuk mengamati kemunculan `Exception 0x02` secara langsung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Eksperimen 1 jam memakai simulator Modbus TCP + Wireshark membuat konsep MBAP header dan byte order jauh lebih mudah dipahami. Latihan: selesaikan 3 eksperimen simulasi dasar.</p>
+  <h4>Batas Cakupan</h4><p>Bukan pengganti pelatihan keselamatan kelistrikan panel nyata.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan semangat uji awal dari Bab 4F dan Bab 15E. Sumber: Modbus Specification V1.1b3; Cedalo Modbus TCP Guide.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model serial versus Ethernet</h3></summary>
-
+  <summary><h3>E. Peta Transisi Menuju Buku 21 (DCS) dan Buku 22 (Keamanan OT)</h3></summary>
+  <p><strong>Catatan:</strong> Transisi</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan serial versus Ethernet secara tepat dalam rangkaian salah tafsir yang lazim tentang serial versus Ethernet. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil serial versus Ethernet dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang serial versus Ethernet</li>
-    <li>Pokok kegagalan model serial versus Ethernet pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti serial versus Ethernet sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — serial versus Ethernet — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang serial versus Ethernet. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur serial versus Ethernet diringkas oleh pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi serial versus Ethernet pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus serial versus Ethernet dari awal sampai akhir: rumusan soal, penerapan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau pada serial versus Ethernet, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data serial versus Ethernet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang serial versus Ethernet dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang serial versus Ethernet. Ruang subbab sebelumnya ("Penerapan serial versus Ethernet pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai serial versus Ethernet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan serial versus Ethernet pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, serial versus Ethernet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai serial versus Ethernet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil serial versus Ethernet sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengarahkan pembaca ke buku berikutnya dalam rumpun PLC, SCADA, dan Otomasi Pabrik.</p>
+  <h4>Poin bahasan</h4><p>Kaitan ke Buku 21 (DCS dan arsitektur sistem kontrol terdistribusi skala besar) serta Buku 22 (Ethernet fisik mendalam dan keamanan jaringan pabrik IEC 62443).</p>
+  <h4>Definisi &amp; notasi</h4><p>Curriculum Continuity: transisi mulus dari bahasa komunikasi dasar mesin menuju sistem kontrol pabrik besar dan pengamanannya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kuasai fondasi komunikasi dan segmentasi dasar di Buku 20 sebelum mendalami arsitektur pertahanan siber penuh di Buku 22.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pembaca yang ingin mengelola ribuan loop proses kilang diarahkan ke Buku 21; yang ingin merancang firewall zona/conduit dan keamanan OT diarahkan ke Buku 22. Latihan: tentukan topik lanjutan prioritas Anda.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas isi rinci Buku 21 maupun Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Menutup Buku 20 dan membuka jalan menuju Buku 21 dan Buku 22. Sumber: IEC 62541-1:2025; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai serial versus Ethernet</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan serial versus Ethernet secara tepat dalam rangkaian salah tafsir yang lazim tentang serial versus Ethernet. Pada akhir subbab, pembaca sanggup membedakan serial versus Ethernet dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang serial versus Ethernet.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai serial versus Ethernet dalam salah tafsir yang lazim tentang serial versus Ethernet</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; dimensi hitung terkait: data akurasi di bawah 95% membuat keluaran perencanaan kacau</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah serial versus Ethernet, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (serial versus Ethernet) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang serial versus Ethernet umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks serial versus Ethernet.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada serial versus Ethernet, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang serial versus Ethernet yang memuat serial versus Ethernet: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus scan PLC: baca input, eksekusi logika, tulis output diterapkan pada serial versus Ethernet baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada serial versus Ethernet diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada serial versus Ethernet, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang serial versus Ethernet dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model serial versus Ethernet") dan subbab berikutnya ("Pertanyaan terbuka terkait serial versus Ethernet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model serial versus Ethernet" sebagai bekal masuk; tanpa bekal itu, serial versus Ethernet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait serial versus Ethernet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem HMI menampilkan proses dan alarm; historian menyimpan data historis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada serial versus Ethernet ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Pertanyaan terbuka terkait serial versus Ethernet</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan serial versus Ethernet secara tepat dalam rangkaian salah tafsir yang lazim tentang serial versus Ethernet. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai serial versus Ethernet — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait serial versus Ethernet dalam salah tafsir yang lazim tentang serial versus Ethernet</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dimensi hitung terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: serial versus Ethernet dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — serial versus Ethernet — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang serial versus Ethernet. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada serial versus Ethernet bertumpu pada pakem kelompok ini: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal serial versus Ethernet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang serial versus Ethernet diambil kasus yang memuat serial versus Ethernet, lalu serial versus Ethernet dikerjakan mengikuti pakem interlock dan relai keselamatan terpisah dari logika proses biasa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data serial versus Ethernet dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga serial versus Ethernet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang serial versus Ethernet. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai serial versus Ethernet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai serial versus Ethernet" sebagai bekal masuk; tanpa bekal itu, serial versus Ethernet kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang serial versus Ethernet untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang serial versus Ethernet dengan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
-<details>
-<summary><h2>Bab 19: Sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui pengertian protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dan kedudukannya dalam bab ini; Mekanisme protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT langkah demi langkah; Bukti, data, dan contoh pendukung protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT; Batas keabsahan dan kegagalan model protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok protokol utama: Modbus RTU/TCP tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian protokol utama: Modbus RTU/TCP dalam sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</li>
-    <li>Pokok PROFINET pada subbab ini</li>
-    <li>Pokok etherNet/IP pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (protokol utama: Modbus RTU/TCP; PROFINET; etherNet/IP) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT diringkas oleh pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus protokol utama: Modbus RTU/TCP dari awal sampai akhir: rumusan soal, penerapan pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data protokol utama: Modbus RTU/TCP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Ruang subbab berikutnya ("Mekanisme protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Ke depan, hasilnya diteruskan ke "Mekanisme protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil protokol utama: Modbus RTU/TCP dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme protokol utama: Modbus RTU/TCP dalam sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</li>
-    <li>Pokok PROFINET pada subbab ini</li>
-    <li>Pokok etherNet/IP pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; kerangka kerja terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — protokol utama: Modbus RTU/TCP; PROFINET; etherNet/IP — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT diringkas oleh pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus protokol utama: Modbus RTU/TCP dari awal sampai akhir: rumusan soal, penerapan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data protokol utama: Modbus RTU/TCP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Ruang subbab sebelumnya ("Pengertian protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem interlock dan relai keselamatan terpisah dari logika proses biasa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil protokol utama: Modbus RTU/TCP dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung protokol utama: Modbus RTU/TCP pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; kerangka kerja terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — protokol utama: Modbus RTU/TCP; PROFINET; etherNet/IP — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT diringkas oleh pakem kelompok berikut: interlock dan relai keselamatan terpisah dari logika proses biasa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus protokol utama: Modbus RTU/TCP dari awal sampai akhir: rumusan soal, penerapan pakem HMI menampilkan proses dan alarm; historian menyimpan data historis pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data protokol utama: Modbus RTU/TCP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Ruang subbab sebelumnya ("Mekanisme protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil protokol utama: Modbus RTU/TCP dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</li>
-    <li>Pokok kegagalan model protokol utama: Modbus RTU/TCP pada subbab ini</li>
-    <li>Pokok PROFINET pada subbab ini</li>
-    <li>Kerangka: interlock dan relai keselamatan terpisah dari logika proses biasa; kerangka kerja terkait: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (protokol utama: Modbus RTU/TCP; PROFINET; etherNet/IP) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT yang memuat protokol utama: Modbus RTU/TCP: diketahui dan ditanyakan ditulis lebih dulu, pakem interlock dan relai keselamatan terpisah dari logika proses biasa diterapkan pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada protokol utama: Modbus RTU/TCP diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT") dan subbab berikutnya ("Pertanyaan terbuka terkait protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT" sebagai bekal masuk; tanpa bekal itu, protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai protokol utama: Modbus RTU/TCP — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait protokol utama: Modbus RTU/TCP dalam sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</li>
-    <li>Pokok PROFINET pada subbab ini</li>
-    <li>Pokok etherNet/IP pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; dimensi hitung terkait: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (protokol utama: Modbus RTU/TCP; PROFINET; etherNet/IP) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT diringkas oleh pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus protokol utama: Modbus RTU/TCP dari awal sampai akhir: rumusan soal, penerapan pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data protokol utama: Modbus RTU/TCP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT" sebagai bekal masuk; tanpa bekal itu, protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Pada akhir subbab, pembaca sanggup membedakan protokol utama: Modbus RTU/TCP dari PROFINET dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan protokol utama: Modbus RTU/TCP dalam sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT</li>
-    <li>Pokok PROFINET pada subbab ini</li>
-    <li>Pokok etherNet/IP pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; kerangka kerja terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — protokol utama: Modbus RTU/TCP; PROFINET; etherNet/IP — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: siklus scan PLC: baca input, eksekusi logika, tulis output. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT yang memuat protokol utama: Modbus RTU/TCP: diketahui dan ditanyakan ditulis lebih dulu, pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan diterapkan pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada protokol utama: Modbus RTU/TCP diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT" sebagai bekal masuk; tanpa bekal itu, protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT untuk dipakai pada bab berikutnya, "Pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada protokol utama: Modbus RTU/TCP, PROFINET, EtherNet/IP, EtherCAT ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (siklus scan PLC: baca input, eksekusi logika, tulis output); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui pengertian komunikasi industri: hierarki jaringan (cell/area, fieldbus dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar komunikasi industri: hierarki jaringan (cell/area, fieldbus; Mekanisme komunikasi industri: hierarki jaringan (cell/area, fieldbus langkah demi langkah; Bukti, data, dan contoh pendukung komunikasi industri: hierarki jaringan (cell/area, fieldbus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian komunikasi industri: hierarki jaringan (cell/area, fieldbus dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil komunikasi industri: hierarki jaringan (cell/area dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian komunikasi industri: hierarki jaringan (cell/area dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: interlock dan relai keselamatan terpisah dari logika proses biasa; dimensi hitung terkait: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah komunikasi industri: hierarki jaringan (cell/area, fieldbus, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: HMI menampilkan proses dan alarm; historian menyimpan data historis. Istilah penyusunnya — komunikasi industri: hierarki jaringan (cell/area; fieldbus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks komunikasi industri: hierarki jaringan (cell/area, fieldbus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus yang memuat komunikasi industri: hierarki jaringan (cell/area: diketahui dan ditanyakan ditulis lebih dulu, pakem Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat diterapkan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada komunikasi industri: hierarki jaringan (cell/area diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, komunikasi industri: hierarki jaringan (cell/area, fieldbus meletakkan bekal bagi seluruh rangkaian pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem siklus scan PLC: baca input, eksekusi logika, tulis output dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Pada akhir subbab, pembaca sanggup membedakan komunikasi industri: hierarki jaringan (cell/area dari fieldbus dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus</li>
-    <li>Pokok hubungan dasar komunikasi industri: hierarki jaringan (cell/area pada subbab ini</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; kerangka kerja terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah komunikasi industri: hierarki jaringan (cell/area, fieldbus, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Istilah penyusunnya — komunikasi industri: hierarki jaringan (cell/area; fieldbus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks komunikasi industri: hierarki jaringan (cell/area, fieldbus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus yang memuat komunikasi industri: hierarki jaringan (cell/area: diketahui dan ditanyakan ditulis lebih dulu, pakem interlock dan relai keselamatan terpisah dari logika proses biasa diterapkan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada komunikasi industri: hierarki jaringan (cell/area diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian komunikasi industri: hierarki jaringan (cell/area, fieldbus dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme komunikasi industri: hierarki jaringan (cell/area, fieldbus langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian komunikasi industri: hierarki jaringan (cell/area, fieldbus dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme komunikasi industri: hierarki jaringan (cell/area, fieldbus langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada komunikasi industri: hierarki jaringan (cell/area, fieldbus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data akurasi di bawah 95% membuat keluaran perencanaan kacau); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme komunikasi industri: hierarki jaringan (cell/area, fieldbus langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok komunikasi industri: hierarki jaringan (cell/area tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme komunikasi industri: hierarki jaringan (cell/area dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus</li>
-    <li>Pokok fieldbus langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; kerangka kerja terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti komunikasi industri: hierarki jaringan (cell/area, fieldbus sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: data akurasi di bawah 95% membuat keluaran perencanaan kacau. Unsur istilah yang menyusunnya (komunikasi industri: hierarki jaringan (cell/area; fieldbus) diurai lebih dulu, sebab kekeliruan pada pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur komunikasi industri: hierarki jaringan (cell/area, fieldbus diringkas oleh pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi komunikasi industri: hierarki jaringan (cell/area, fieldbus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus komunikasi industri: hierarki jaringan (cell/area dari awal sampai akhir: rumusan soal, penerapan pakem IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data komunikasi industri: hierarki jaringan (cell/area yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar komunikasi industri: hierarki jaringan (cell/area, fieldbus") dan subbab berikutnya ("Bukti, data, dan contoh pendukung komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar komunikasi industri: hierarki jaringan (cell/area, fieldbus" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil komunikasi industri: hierarki jaringan (cell/area, fieldbus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada komunikasi industri: hierarki jaringan (cell/area, fieldbus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil komunikasi industri: hierarki jaringan (cell/area dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung komunikasi industri: hierarki jaringan (cell/area pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti komunikasi industri: hierarki jaringan (cell/area, fieldbus sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: HMI menampilkan proses dan alarm; historian menyimpan data historis. Istilah penyusunnya — komunikasi industri: hierarki jaringan (cell/area; fieldbus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur komunikasi industri: hierarki jaringan (cell/area, fieldbus diringkas oleh pakem kelompok berikut: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi komunikasi industri: hierarki jaringan (cell/area, fieldbus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus komunikasi industri: hierarki jaringan (cell/area dari awal sampai akhir: rumusan soal, penerapan pakem interlock dan relai keselamatan terpisah dari logika proses biasa pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data komunikasi industri: hierarki jaringan (cell/area yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Ruang subbab sebelumnya ("Mekanisme komunikasi industri: hierarki jaringan (cell/area, fieldbus langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme komunikasi industri: hierarki jaringan (cell/area, fieldbus langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem siklus scan PLC: baca input, eksekusi logika, tulis output; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil komunikasi industri: hierarki jaringan (cell/area, fieldbus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Pada akhir subbab, pembaca sanggup membedakan komunikasi industri: hierarki jaringan (cell/area dari fieldbus dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Kerangka: interlock dan relai keselamatan terpisah dari logika proses biasa; dimensi hitung terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: komunikasi industri: hierarki jaringan (cell/area, fieldbus dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — data akurasi di bawah 95% membuat keluaran perencanaan kacau. Unsur istilah yang menyusunnya (komunikasi industri: hierarki jaringan (cell/area; fieldbus) diurai lebih dulu, sebab kekeliruan pada pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada komunikasi industri: hierarki jaringan (cell/area, fieldbus bertumpu pada pakem kelompok ini: HMI menampilkan proses dan alarm; historian menyimpan data historis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus diambil kasus yang memuat komunikasi industri: hierarki jaringan (cell/area, lalu komunikasi industri: hierarki jaringan (cell/area, fieldbus dikerjakan mengikuti pakem interlock dan relai keselamatan terpisah dari logika proses biasa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data komunikasi industri: hierarki jaringan (cell/area dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga komunikasi industri: hierarki jaringan (cell/area, fieldbus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung komunikasi industri: hierarki jaringan (cell/area, fieldbus") dan subbab berikutnya ("Sejarah singkat pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung komunikasi industri: hierarki jaringan (cell/area, fieldbus" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, kekeliruan khas pembaca adalah tertukar antara komunikasi industri: hierarki jaringan (cell/area dan fieldbus, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok komunikasi industri: hierarki jaringan (cell/area tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang komunikasi industri: hierarki jaringan (cell/area dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Kerangka: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan; dimensi hitung terkait: siklus scan PLC: baca input, eksekusi logika, tulis output</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah komunikasi industri: hierarki jaringan (cell/area, fieldbus, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan. Unsur istilah yang menyusunnya (komunikasi industri: hierarki jaringan (cell/area; fieldbus) diurai lebih dulu, sebab kekeliruan pada pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks komunikasi industri: hierarki jaringan (cell/area, fieldbus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus yang memuat komunikasi industri: hierarki jaringan (cell/area: diketahui dan ditanyakan ditulis lebih dulu, pakem interlock dan relai keselamatan terpisah dari logika proses biasa diterapkan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada komunikasi industri: hierarki jaringan (cell/area diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai komunikasi industri: hierarki jaringan (cell/area, fieldbus" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan komunikasi industri: hierarki jaringan (cell/area, fieldbus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan komunikasi industri: hierarki jaringan (cell/area, fieldbus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komunikasi industri: hierarki jaringan (cell/area, fieldbus secara tepat dalam rangkaian pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai komunikasi industri: hierarki jaringan (cell/area — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan komunikasi industri: hierarki jaringan (cell/area dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus</li>
-    <li>Pokok fieldbus pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; kerangka kerja terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: komunikasi industri: hierarki jaringan (cell/area, fieldbus dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — interlock dan relai keselamatan terpisah dari logika proses biasa. Pembaca dikenalkan pada kosakata pokoknya — komunikasi industri: hierarki jaringan (cell/area; fieldbus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada komunikasi industri: hierarki jaringan (cell/area, fieldbus bertumpu pada pakem kelompok ini: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus diambil kasus yang memuat komunikasi industri: hierarki jaringan (cell/area, lalu komunikasi industri: hierarki jaringan (cell/area, fieldbus dikerjakan mengikuti pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data komunikasi industri: hierarki jaringan (cell/area dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga komunikasi industri: hierarki jaringan (cell/area, fieldbus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang komunikasi industri: hierarki jaringan (cell/area, fieldbus" sebagai bekal masuk; tanpa bekal itu, komunikasi industri: hierarki jaringan (cell/area, fieldbus kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: komunikasi industri: hierarki jaringan (cell/area, fieldbus dengan pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada komunikasi industri: hierarki jaringan (cell/area, fieldbus, kekeliruan khas pembaca adalah tertukar antara komunikasi industri: hierarki jaringan (cell/area dan fieldbus, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok PLC, SCADA, dan Otomasi Pabrik). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; kerangka kerja terkait: data akurasi di bawah 95% membuat keluaran perencanaan kacau</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA dengan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: data akurasi di bawah 95% membuat keluaran perencanaan kacau; dimensi hitung terkait: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem interlock dan relai keselamatan terpisah dari logika proses biasa pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem HMI menampilkan proses dan alarm; historian menyimpan data historis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC; dimensi hitung terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok PLC, SCADA, dan Otomasi Pabrik — Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem interlock dan relai keselamatan terpisah dari logika proses biasa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA dengan pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: siklus scan PLC: baca input, eksekusi logika, tulis output; dimensi hitung terkait: PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem HMI menampilkan proses dan alarm; historian menyimpan data historis diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem interlock dan relai keselamatan terpisah dari logika proses biasa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: HMI menampilkan proses dan alarm; historian menyimpan data historis; kerangka kerja terkait: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem PLC mengendalikan real-time di lapangan; SCADA mengawasi keseluruhan pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem interlock dan relai keselamatan terpisah dari logika proses biasa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: HMI menampilkan proses dan alarm; historian menyimpan data historis; dimensi hitung terkait: SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem data akurasi di bawah 95% membuat keluaran perencanaan kacau; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat; dimensi hitung terkait: HMI menampilkan proses dan alarm; historian menyimpan data historis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok PLC, SCADA, dan Otomasi Pabrik: Modbus, Profinet, dan EtherNet/IP menjembatani antar perangkat. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: IEC 61131-3: lima bahasa LD, FBD, ST, IL, dan SFC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem SIL menurut IEC 61511 untuk sistem instrumentasi keselamatan pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: bahasa Antar Mesin: Modbus, PROFINET, EtherNet/IP, dan OPC UA. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok PLC, SCADA, dan Otomasi Pabrik. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem siklus scan PLC: baca input, eksekusi logika, tulis output; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
+<h2>Daftar Pustaka</h2>
+<ul>
+<li>Atorcom. <em>What is OPC UA? The industrial communication standard explained</em>. https://atorcom.fi/en/artikkelit/what-is-opc-ua</li>
+<li>Bolton, W. (2015). <em>Programmable Logic Controllers</em> (ed. ke-6). Newnes / Elsevier.</li>
+<li>Cedalo. <em>Modbus TCP: How It Works in Industrial Networks</em>. https://www.cedalo.com/blog/modbus-tcp</li>
+<li>IEC 61158 / IEC 61784. <em>Industrial communication networks - Fieldbus specifications</em>.</li>
+<li>IEC 62541-1:2025 / EN IEC 62541-1:2026. <em>OPC Unified Architecture - Overview and Concepts</em>. https://standards.iteh.ai/catalog/standards/clc/91745b4d-ccb0-4bd9-8974-a375116c3675/en-iec-62541-1-2026</li>
+<li>John, K.-H., &amp; Tiegelkamp, M. (2010). <em>IEC 61131-3: Programming Industrial Automation Systems</em> (ed. ke-2). Springer.</li>
+<li>Modbus Organization (2012). <em>MODBUS Application Protocol Specification V1.1b3</em>. https://www.modbus.org/file/secure/modbusprotocolspecification.pdf</li>
+<li>Omron. <em>Outline of OPC UA: The Industrial Interoperability Standard</em>. https://www.ia.omron.com/product/special/sysmac/nx1/opcua.html</li>
+<li>Petruzella, F. D. (2023). <em>Programmable Logic Controllers</em> (ed. ke-6). McGraw-Hill LLC.</li>
+<li>PLCopen. <em>PLCopen Logic / IEC 61131-3 &amp; Coding Guidelines v1.0</em>. https://www.plcopen.org/standards/logic/</li>
+</ul>
