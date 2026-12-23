@@ -1404,7 +1404,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Lupa memasang syarat titik ujung (*rel $A$*)</h3></summary>
+  <summary><h3>B. Lupa memasang syarat titik ujung (<em>rel $A$</em>)</h3></summary>
   <p><strong>Catatan:</strong> Menangani kebingungan antara homotopi bebas dan homotopi berdasar titik pangkal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -1460,7 +1460,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Uji $H(x,0)=f(x)$ dan $H(x,1)=g(x)$; 2) Uji titik tengah $t=1/2$ di kodomain $Y$; 3) Uji semua $a\in A$; 4) Pastikan kekontinuan serentak di $X\times I$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji $t=1/2$ langsung menangkap kesalahan $H(s,t)=(1-t)\gamma_1(s)+t\gamma_2(s)$ dengan $\gamma_1(s)=(1,\sin\pi s)$ dan $\gamma_2(s)=(-1,\sin\pi s)$ yang menembus $(0,1/2)$ pada anulus di $\mathbb{C}\setminus\{0\}$ karena $H(1/2,1/2)=0$; latihan: koreksi rumus itu agar tetap berada di $\mathbb{C}\setminus\{0\}$.</p>
+  <p>Contoh: uji $t=1/2$ langsung menangkap kesalahan $H(s,t)=(1-t)\gamma_1(s)+t\gamma_2(s)$ dengan $\gamma_1(s)=(2\cos\pi s,2\sin\pi s)$ dan $\gamma_2(s)=(2\cos\pi s,-2\sin\pi s)$ di $\mathbb{C}\setminus\{0\}$ karena $H(1/2,1/2)=\frac{1}{2}(0,2)+\frac{1}{2}(0,-2)=(0,0)\notin\mathbb{C}\setminus\{0\}$; latihan: koreksi rumus itu agar tetap berada di $\mathbb{C}\setminus\{0\}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Standar verifikasi ringkas sebelum menyerahkan bukti.</p>
   <h4>Keterkaitan</h4>
@@ -1844,7 +1844,7 @@
   <p><strong>Catatan:</strong> Merangkum seluruh temuan skenario dalam format yang mudah diaudit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuat daftar klasifikasi benda menurut tipe homotopi: <em>Titik</em>, *$S^1$<em>, </em>$\bigvee_k S^1$<em>, dan </em>$S^2$*.</p>
+  <p>Pembaca mampu membuat daftar klasifikasi benda menurut tipe homotopi: <em>Titik</em>, $S^1$, $\bigvee_k S^1$, dan $S^2$.</p>
   <h4>Poin bahasan</h4>
   <p>Menyertakan alasan singkat dan jumlah lubang untuk setiap benda. Pemodelan penyederhanaan bentuk mekanis dan huruf memakai ilustrasi [S1] Ch. 0 hlm. 1–2.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1979,7 +1979,7 @@
 
   <details>
   <summary><h3>F. Memeriksa apakah dua ruang yang ditaksir sama benar-benar berdimensi inti sama</h3></summary>
-  <p><strong>Catatan:</strong> Menyaring taksiran memakai batas dimensi <em>homotopy kerangka</em>.</p>
+  <p><strong>Catatan:</strong> Menyaring taksiran memakai batas dimensi <em>kerangka homotopi</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menolak taksiran ketika rongga berdimensi lebih tinggi diabaikan.</p>
