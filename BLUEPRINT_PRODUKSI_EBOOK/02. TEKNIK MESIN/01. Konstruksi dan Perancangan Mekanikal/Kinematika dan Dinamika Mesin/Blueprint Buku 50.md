@@ -108,7 +108,7 @@
   <h4>Poin bahasan</h4><p>Jari-jari rol R_r; perpindahan dari kontak luncur ke kontak gelinding; pemilihan ukuran rol.</p>
   <h4>Definisi &amp; notasi</h4><p>Pengikut rol mengganti gesekan luncur menjadi gesekan gelinding sehingga menurunkan kehilangan daya dan keausan permukaan cam secara drastis (Norton, 2020, Bab 8, §8.1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tetapkan R_r cukup besar agar kuat menahan beban bantalan namun tetap lebih kecil daripada jari-jari kelengkungan minimum kurva pitch cam.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah pengikut rol berdiameter 20 mm (R_r = 10 mm) mengikuti kurva pitch berjari-jari puncak 55 mm dan lembah 35 mm; karena R_r = 10 mm jauh lebih kecil dari 35 mm, profil cam tidak mengalami undercut! Latihan: Mengapa rol berdiameter terlalu besar justru bisa memotong profil cekung cam?</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah pengikut rol berdiameter 20 mm (R_r = 10 mm) memiliki jari-jari kelengkungan kurva pitch minimum di bagian cembung sebesar ρ_pitch,min = 25 mm; karena R_r = 10 mm lebih kecil daripada 25 mm, profil cam aman dari undercut! Latihan: Mengapa rol berdiameter terlalu besar justru bisa memotong profil cekung cam?</p>
   <h4>Batas Cakupan</h4><p>Aspek pemilihan bantalan katalog dibahas di rumpun Elemen Mesin.</p>
   <h4>Keterkaitan</h4><p>Digunakan intensif pada Bab 10 dan Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Mengira semakin besar diameter rol selalu semakin baik tanpa mengecek kelengkungan minimum kurva pitch.</p>
@@ -292,6 +292,19 @@
   <h4>Keterkaitan</h4><p>Menyiapkan perbandingan terhadap Bab 5 (parabolik).</p>
   <h4>Kesalahan umum</h4><p>Mencampur satuan milimeter untuk h dengan satuan m/s² pada percepatan.</p>
   </details>
+  <details>
+  <summary><h3>F. Analisis sensitivitas sudut gerak β terhadap puncak percepatan</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa seberapa cepat percepatan puncak turun ketika sudut gerak β diperlebar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memeriksa seberapa cepat percepatan puncak turun ketika sudut gerak β diperlebar.</p>
+  <h4>Poin bahasan</h4><p>Hubungan kuadratik a_max ∝ 1/β² untuk semua keluarga hukum gerak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada langkah angkatan h dan kecepatan sudut ω tetap, memperlebar sudut gerak β menurunkan percepatan puncak secara kuadratik karena durasi gerak memanjang (Norton, 2020, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan rasio (β_1/β_2)² untuk mengecek penurunan percepatan puncak sebelum memperbesar ukuran piringan cam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memperlebar β dari 60° menjadi 90° (rasio 1,5×) memangkas percepatan puncak menjadi (60/90)² = 44,4% — turun 55,6% tanpa mengubah hukum gerak! Latihan: Hitung penurunan persen a_max bila β diperlebar dari 90° ke 120°.</p>
+  <h4>Batas Cakupan</h4><p>Melengkapi perbandingan kurva s-v-a Bab 4 tanpa mengubah durasi siklus total.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar kompromi sudut diam dan percepatan pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengira memperlebar sudut gerak β sebesar 50% hanya menurunkan percepatan puncak sebesar 50%.</p>
+  </details>
 </details>
 
 <details>
@@ -431,6 +444,19 @@
   <h4>Batas Cakupan</h4><p>Latihan integratif sebelum polinomial Bab 7.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan Bab 7 (polinomial).</p>
   <h4>Kesalahan umum</h4><p>Lupa memeriksa bahwa bila β_turun lebih kecil dari β_naik, nilai a_max terbesar justru terjadi pada segmen turun!</p>
+  </details>
+  <details>
+  <summary><h3>F. Ringkasan cepat rasio C_v, C_a, dan C_j empat hukum gerak utama</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan koefisien puncak kecepatan, percepatan, dan sentakan dalam satu latihan perbandingan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyatukan koefisien puncak kecepatan, percepatan, dan sentakan dalam satu latihan perbandingan.</p>
+  <h4>Poin bahasan</h4><p>Parabolik (C_a = 4,0; C_j = ∞), SHM (C_a = 4,93; C_j = ∞), Sikloidal (C_a = 6,28; C_j = 39,48), Polinomial 3-4-5 (C_a = 5,77; C_j = 60,0).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penggunaan koefisien tak berdimensi C_v, C_a, dan C_j memudahkan desainer membandingkan keempat kurva gerak utama pada nilai h, β, dan ω identik (Uicker et al., 2017, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan C_a dengan h·(ω/β)² untuk memperoleh percepatan puncak dalam m/s² (atau mm/s²).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk h = 20 mm dan (ω/β) = 10 rad/s: parabolik menghasilkan a_max = 8,0 m/s², SHM 9,86 m/s², polinomial 3-4-5 11,54 m/s², dan sikloidal 12,56 m/s². Latihan: Hitung v_max keempat kurva tersebut dengan h = 20 mm dan ω/β = 10 rad/s.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan numerik ringkas tanpa mengulang penurunan integral.</p>
+  <h4>Keterkaitan</h4><p>Menutup kajian hukum gerak sebelum konstruksi profil Bab 8–10.</p>
+  <h4>Kesalahan umum</h4><p>Memilih gerak parabolik hanya karena C_a terkecil tanpa memperhatikan jerk tak terhingga di ujung.</p>
   </details>
 </details>
 
@@ -761,7 +787,7 @@
   <p><strong>Catatan:</strong> Unit 11.4 — D. Peran offset (eksentrisitas e) pada pengikut rol.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melihat bahwa menggeser sumbu pengikut sedikit sebesar e terhadap pusat cam dapat menurunkan α pada segmen naik (meski menaikkan pada segmen turun).</p>
-  <h4>Poin bahasan</h4><p>Rumus tan(α) = (ds/dθ − e) / √((R_p + s)² − e²); kompensasi naik vs turun.</p>
+  <h4>Poin bahasan</h4><p>Rumus tan(α) = (ds/dθ − e) / (s + √(R_p² − e²)); kompensasi naik vs turun.</p>
   <h4>Definisi &amp; notasi</h4><p>Penggunaan eksentrisitas (offset) e menggeser sudut tekan menurut tan(α) = (ds/dθ − e) / (s + √(R_p² − e²)), sehingga memperkecil α pada sisi naik saat beban dorong terbesar (Norton, 2020, Bab 8, §8.5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih arah offset e searah sisi naik (v positif) sehingga nilai pembilang berkurang selama fase dorong berat.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada mesin dengan gaya dorong naik sangat besar dan beban turun ringan, offset e = 8 mm dapat menurunkan α_max saat naik sebesar 8°–10° tanpa memperbesar ukuran cam! Latihan: Apa kerugian offset e bila mesin harus berputar dua arah (reversible)?</p>
@@ -781,6 +807,19 @@
   <h4>Batas Cakupan</h4><p>Latihan desain paling penting pada cam radial.</p>
   <h4>Keterkaitan</h4><p>Langsung digunakan kembali pada Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengurangkan s(β/2) = h/2 dari hasil pembagian (ds/dθ)/tan(30°).</p>
+  </details>
+  <details>
+  <summary><h3>F. Contoh perhitungan perbandingan sudut tekan α tanpa dan dengan offset e</h3></summary>
+  <p><strong>Catatan:</strong> Menjalankan satu hitungan berpasangan lengkap guna membuktikan manfaat dan batas offset pengikut rol.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjalankan satu hitungan berpasangan lengkap guna membuktikan manfaat dan batas offset pengikut rol.</p>
+  <h4>Poin bahasan</h4><p>Kondisi R_p = 45 mm, s = 12 mm, ds/dθ = 28 mm/rad pada e = 0 mm vs e = 10 mm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemberian offset e menggeser sumbu pengikut sehingga mengurangi sudut tekan di fase naik tetapi menambah sudut tekan di fase turun (Mabie dan Reinholtz, 1987, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi tan α = (ds/dθ − e)/(s + √(R_p² − e²)) untuk fase naik dan ganti tanda menjadi (ds/dθ + e) untuk fase turun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada fase naik dengan e = 10 mm: tan α_naik = (28 − 10)/(12 + √(2025 − 100)) = 18/55,87 = 0,322 (α = 17,9°, turun dari 26,2°). Pada fase turun simetris (|ds/dθ| = 28): tan α_turun = 38/55,87 = 0,680 (α = 34,2°!). Latihan: Cek apakah α_turun = 34,2° masih berada di bawah batas aman 30°.</p>
+  <h4>Batas Cakupan</h4><p>Memastikan pemeriksaan dua arah (naik dan turun) selalu dilakukan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Subbab 11.D dengan angka terverifikasi.</p>
+  <h4>Kesalahan umum</h4><p>Mengecek penurunan sudut tekan di langkah naik saja tanpa memeriksa kenaikan sudut tekan di langkah turun.</p>
   </details>
 </details>
 
@@ -1145,7 +1184,7 @@
   <h4>Poin bahasan</h4><p>R_p = R_b + R_r = 45 mm; R_max pitch = 69 mm; verifikasi Σ β = 360°.</p>
   <h4>Definisi &amp; notasi</h4><p>Langkah pertama perancangan grafis cam adalah menetapkan lingkaran prima R_p = R_b + R_r dan memastikan seluruh sudut fase berjumlah tepat 360° (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat semua data masukan dalam satu kotak spesifikasi dan hitung R_p serta R_p + h terlebih dahulu.</p>
-  <h4>Contoh &amp; latihan</h4><p>R_p = 35 + 10 = 45 mm; R_p + h = 45 + 24 = 69 mm; total sudut 120° + 60° + 120° + 60° = 360°! Latihan: Hitung diameter luar maksimum fisik cam pada puncak (ingat = R_b + h = 59 mm, bukan 69 mm!).</p>
+  <h4>Contoh &amp; latihan</h4><p>R_p = 35 + 10 = 45 mm; R_p + h = 45 + 24 = 69 mm; total sudut 120° + 60° + 120° + 60° = 360°! Latihan: Hitung jari-jari dan diameter luar maksimum fisik cam pada puncak (ingat jari-jari fisik = R_b + h = 59 mm, bukan 69 mm, sehingga diameternya = 118 mm!).</p>
   <h4>Batas Cakupan</h4><p>Spesifikasi dasar proyek Bab 17.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 3.A dan Bab 9.C.</p>
   <h4>Kesalahan umum</h4><p>Mencampuradukkan diameter luar kurva pitch (138 mm) dengan diameter luar cam fisik (118 mm).</p>
@@ -1201,6 +1240,19 @@
   <h4>Batas Cakupan</h4><p>Penutup proyek gambar Bab 17.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan dua bab pengayaan/penutup (Bab 18 dan Bab 19).</p>
   <h4>Kesalahan umum</h4><p>Menulis diameter luar cam sebagai 2 × 69 = 138 mm (tercampur dengan kurva pitch).</p>
+  </details>
+  <details>
+  <summary><h3>F. Verifikasi akhir gaya kontak dan keausan dasar proyek cam rol</h3></summary>
+  <p><strong>Catatan:</strong> Menutup studi kasus proyek cam rol dengan pemeriksaan cepat rasio daya tekan pegas terhadap torsi puncak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menutup studi kasus proyek cam rol dengan pemeriksaan cepat rasio daya tekan pegas terhadap torsi puncak.</p>
+  <h4>Poin bahasan</h4><p>Cek gaya normal maksimum F_n = F_v / cos α_max dan lebar muka roller b.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan akhir sudut tekan dan gaya normal memastikan pin roller serta permukaan kontak cam mampu memikul beban kerja tanpa kerusakan dini (Rattan, 2014, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung F_n = F_v / cos α_max; pastikan α_max berada di bawah 30° sehingga faktor pembesar 1/cos α_max tidak melebihi 1,155.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk gaya vertikal total F_v = 180 N dan α_max = 26° (cos 26° = 0,899), gaya normal kontak menjadi F_n = 180/0,899 = 200,2 N — komponen sampingnya F_h = 180·tan 26° = 87,8 N! Latihan: Hitung F_n dan F_h bila α_max membesar menjadi 45°.</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan gaya statik sederhana; tegangan Hertz kontak lengkap ada di Elemen Mesin.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan lembar verifikasi proyek Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Merancang batang pengikut hanya untuk gaya vertikal F_v dan melupakan komponen samping F_h = F_v·tan α.</p>
   </details>
 </details>
 
