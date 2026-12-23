@@ -8,6 +8,8 @@
 
 <p><strong>Pembaca Sasaran &amp; Prasyarat:</strong> Insinyur perancang mekanikal, koordinator proyek produk, insinyur manufaktur dan mutu, serta pemilik usaha teknik skala kecil–menengah yang ingin membangun kendali mutu desain dan perubahan secara disiplin. Pembaca diasumsikan sudah memahami dasar gambar teknik dan siklus perancangan produk umum.</p>
 
+<p><strong>Catatan Metodologis:</strong> Formulasi kuantitatif terapan dalam buku ini (seperti $GRI$, $CIS$, biaya <em>rework vs scrap</em>, jadwal mundur regulasi, dan $LTB$) merupakan model heuristik dan ekonomi teknik terapan untuk mendukung pengambilan keputusan, bukan rumus normatif yang tercantum harfiah di dalam standar ISO 9001:2015, ISO 10007:2017, maupun NASA/SP-2016-6105 Rev 2. Rujukan standar dipakai sebagai landasan prinsip tata kelola dan manajemen konfigurasi.</p>
+
 <h2>Daftar Bab Buku 69</h2>
 
 
@@ -268,7 +270,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) tetapkan bobot dimensi sebelum tinjauan dimulai; (2) beri skor objektif tiap dimensi berdasarkan bukti terverifikasi; (3) hitung $GRI$; (4) terapkan syarat ganda: $GRI \ge 80$ dan tidak ada dimensi keselamatan yang bernilai di bawah $80$ [S4][S5].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Paket CDR kotak roda gigi memiliki bobot $[0{,}25;\ 0{,}20;\ 0{,}20;\ 0{,}15;\ 0{,}10;\ 0{,}10]$ dan skor $[90;\ 80;\ 75;\ 85;\ 70;\ 60]$, sehingga $GRI = 79.2$ (terverifikasi Python). Baik skor rata-rata berbobot ($79.2$) maupun skor keselamatan/DFMEA ($75$) masih berada di bawah batas $80$, sehingga status ditahan bersyarat sampai mitigasi dan uji dilengkapi. Latihan: Hitung ulang $GRI$ bila skor dimensi keselamatan dinaikkan ke $90$ dan dimensi rencana uji ke $75$.</p>
+  <p>Contoh: Paket CDR kotak roda gigi memiliki bobot $[0{,}25;\ 0{,}20;\ 0{,}20;\ 0{,}15;\ 0{,}10;\ 0{,}10]$ dan skor $[90;\ 80;\ 75;\ 85;\ 70;\ 60]$, sehingga $GRI = 79{,}25$ (eksak; terverifikasi Python). Baik skor rata-rata berbobot ($79{,}25$) maupun skor keselamatan/DFMEA ($75$) masih berada di bawah batas $80$, sehingga status ditahan bersyarat sampai mitigasi dan uji dilengkapi. Latihan: Hitung ulang $GRI$ bila skor dimensi keselamatan dinaikkan ke $90$ dan dimensi rencana uji ke $75$.</p>
   <h4>Batas Cakupan</h4>
   <p>Skor $GRI$ adalah alat bantu keputusan internal, bukan sertifikasi standar eksternal atau jaminan bebas cacat.</p>
   <h4>Keterkaitan</h4>
@@ -399,7 +401,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $CIS = 0{,}35 x_s + 0{,}20 x_a + 0{,}20 x_p + 0{,}15 x_r + 0{,}10 x_k$ (keselamatan, antarmuka, perkakas, regulasi, stok). Aturan klasifikasi: jika $x_s \ge 4$ atau $x_r \ge 4$ otomatis Kelas I (Besar); selain itu $CIS \ge 3{,}5$ = Besar, $2{,}0 \le CIS &lt; 3{,}5$ = Sedang, dan $CIS &lt; 2{,}0$ = Kecil [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Revisi tebal pelat dudukan tanpa mengubah antarmuka baut memperoleh $[x_s,x_a,x_p,x_r,x_k]=[2,3,2,1,3]$ sehingga $CIS = 2.15$ (Kelas II/Sedang). Pengubahan penutup pengaman bilah memperoleh $[5,3,3,4,2]$ sehingga $CIS = 3.75$ dan $x_s=5$ (Kelas I/Besar). Latihan: Hitung $CIS$ untuk koreksi ejaan catatan perlakuan permukaan pada gambar poros.</p>
+  <p>Contoh: Revisi posisi jalur kabel dan klem rumah motor tanpa mengubah fungsi listrik memperoleh $[x_s,x_a,x_p,x_r,x_k]=[2,3,3,1,2]$ sehingga $CIS = 2{,}25$ (Kelas II/Sedang). Pengubahan penutup pengaman bilah memperoleh $[5,3,3,4,2]$ sehingga $CIS = 3,75$ dan $x_s=5$ (Kelas I/Besar). Latihan: Hitung $CIS$ untuk koreksi ejaan catatan perlakuan permukaan pada gambar poros.</p>
   <h4>Batas Cakupan</h4>
   <p>Bobot $CIS$ bersifat contoh dasar yang dapat disesuaikan perusahaan asalkan didokumentasikan dan konsisten.</p>
   <h4>Keterkaitan</h4>
@@ -1042,7 +1044,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemusnahan limbah kertas rahasia industri besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung langsung dengan verifikasi status rilis di Bab 7 dan audit paket rilis di Bab 18.</p>
+  <p>Terhubung langsung dengan verifikasi status rilis di Bab 7 dan audit paket rilis di Bab 19.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengirimkan gambar revisi baru tanpa menyebutkan secara eksplisit revisi mana yang kini dinyatakan tidak berlaku.</p>
   </details>
@@ -1105,7 +1107,7 @@
   <h4>Batas Cakupan</h4>
   <p>Audit acak ini melengkapi, bukan menggantikan, audit sistem mutu internal ISO 9001 tahunan.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaitkan disiplin penarikan gambar dengan audit kesiapan paket rilis di Bab 18.</p>
+  <p>Mengaitkan disiplin penarikan gambar dengan audit kesiapan paket rilis di Bab 19.</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya memeriksa daftar dokumen di komputer kantor tanpa pernah turun melihat kertas apa yang sebenarnya dipakai operator.</p>
   </details>
@@ -1457,7 +1459,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ambil secara acak satu dimensi atau pemilihan material kritis dari produk lama, lalu ukur waktu yang dibutuhkan untuk menjawab kelima pertanyaan di atas hanya dari dokumen resmi (tanpa bertanya kepada pembuat aslinya). Target sehat: seluruh bukti ditemukan dalam $&lt; 15$ menit [S1][S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada skenario pencarian 4 dokumen terkait (gambar revisi, RFC, notulen CCB, laporan uji) yang tersebar tanpa indeks, waktu pencarian rata-rata mencapai $4 \times 12 = 48$ menit; dengan register terindeks tunggal, waktu turun menjadi $6$ menit (percepatan $8.0\times$, terverifikasi Python). Latihan: Lakukan uji coba 10 menit pada satu berkas desain lama Anda sendiri untuk mencari alasan tertulis sebuah pilihan material.</p>
+  <p>Contoh: Pada skenario pencarian 4 dokumen terkait (gambar revisi, RFC, notulen CCB, laporan uji) yang tersebar tanpa indeks, waktu pencarian rata-rata mencapai $4 \times 12 = 48$ menit; dengan register terindeks tunggal, waktu turun menjadi $6$ menit (percepatan $8{,}0\times$, terverifikasi Python). Latihan: Lakukan uji coba 10 menit pada satu berkas desain lama Anda sendiri untuk mencari alasan tertulis sebuah pilihan material.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perangkat lunak pencarian teks otomatis berbasis AI atau indeks korporasi.</p>
   <h4>Keterkaitan</h4>
@@ -1539,13 +1541,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>Blind audit training</em>; kalibrasi ketajaman penilai; pembelajaran lintas generasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jalankan sesi latihan 60 menit: (1) berikan penilai baru salinan paket gambar & BOM lama saat masih di gerbang CDR; (2) minta ia menuliskan 5 risiko atau kekurangan bukti terbesar; (3) bandingkan temuannya dengan daftar RFC yang benar-benar terjadi dalam 6 bulan setelah produk rilis [S4].</p>
+  <p>Gunakan hasil audit jejak keputusan pada Bab 14 ini untuk memilih 3–5 butir kalibrasi wajib dalam daftar periksa penilai baru (konsistensi revisi, ketersediaan dasar beban, serta kelengkapan otorisasi). Serahkan pelaksanaan lokakarya simulasi buta dan rubrik penilaiannya kepada Bab 19 [S4].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Penilai baru berhasil menemukan 2 dari 3 sumber masalah masa lalu (kekurangan uji getaran dan konflik revisi BOM), dan tim mendiskusikan mengapa masalah ketiga (kerapuhan akibat suhu rendah) terlewat di daftar periksa lama. Latihan: Rancang lembar penilaian latihan 5 baris untuk membekali penilai gerbang baru di tim Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Sesi pelatihan internal rekayasa; bukan asesmen sertifikasi kompetensi formal.</p>
+  <p>Hanya membahas kriteria kalibrasi dan struktur daftar periksa ringkas tindak lanjut audit jejak; panduan lokakarya audit buta 60–90 menit beserta rubriknya diserahkan sepenuhnya ke Bab 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan audit jejak masa lalu (Bab 14) dengan latihan evaluasi pada Bab 18.</p>
+  <p>Menghubungkan audit jejak masa lalu (Bab 14) dengan latihan evaluasi pada Bab 19.</p>
   <h4>Kesalahan umum</h4>
   <p>Langsung memberi wewenang menandatangani gerbang rilis kepada insinyur baru tanpa pernah mengkalibrasi ketajamannya lewat studi kasus paket lama.</p>
   </details>
