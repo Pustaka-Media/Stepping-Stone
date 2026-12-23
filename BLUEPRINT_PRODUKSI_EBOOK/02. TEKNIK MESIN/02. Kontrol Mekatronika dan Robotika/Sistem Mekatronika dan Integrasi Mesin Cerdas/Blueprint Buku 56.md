@@ -2,3089 +2,1400 @@
 
 <h2>Daftar Bab Buku 56</h2>
 
-<p><strong>Batas Cakupan:</strong> Keandalan sistem mekatronik: perbedaan DFMEA komponen versus lintas-domain (mekanik + listrik + perangkat lunak); interface failure mode; prioritas RPN/AP; pengujian integrasi — hardware-in-the-loop (HIL) pengantar; stress screen; dokumentasi uji; ketertelusuran kebutuhan → desain → verifikasi; paduan dengan FMEA produk umum (analisis FMEA rinci milik rumpun Analisis Kegagalan Mesin dan FMEA di Rekayasa Terapan dan Keandalan); keselamatan fungsional interface (E-Stop chain) — analisis SIL (safety integrity level) lengkap ada di Buku 22 (Kontrol Mekatronika dan Robotika). MIL/SIL (software-in-the-loop) ada di Buku 50 (Kontrol Mekatronika dan Robotika); di sini HIL dan stress screen. TIDAK membahas FMEA proses dan analisis kegagalan mendalam (milik rumpun Analisis Kegagalan Mesin dan FMEA di Rekayasa Terapan dan Keandalan), tidak membahas standar functional safety detail (ISO 13849-1:2023 dan IEC 62061:2021 — milik Buku 22 di rumpun PLC, SCADA, dan Otomasi Pabrik), dan tidak membahas sertifikasi keselamatan produk (di luar cakupan seri ini).</p>
+<p><strong>Identitas Buku:</strong> Bidang 02. TEKNIK MESIN | Cabang: Kontrol Mekatronika dan Robotika | Rumpun: Sistem Mekatronika dan Integrasi Mesin Cerdas | Berkas: <code>Blueprint Buku 56.md</code> | Struktur: 19 bab, 99 subbab.</p>
 
-<details>
-<summary><h2>Bab 1: Peta Keandalan Sistem Mekatronika Lintas-Domain</h2></summary>
+<p><strong>Batas Cakupan:</strong> Keandalan sistem mekatronik lintas-domain (mekanik, listrik-elektronik, dan perangkat lunak); perbedaan DFMEA komponen versus DFMEA lintas-domain; identifikasi interface failure mode; prioritas risiko RPN versus Action Priority (AP) AIAG-VDA 2019; arsitektur fail-safe dan diagnostik dasar; keselamatan fungsional antarmuka (rantai E-Stop); strategi pengujian integrasi; pengantar Hardware-in-the-Loop (HIL) dan injeksi kesalahan; Environmental Stress Screening (ESS) dan pengantar HALT/HASS; ketahanan EMC/catu daya; dokumentasi bukti uji; serta ketertelusuran kebutuhan ke desain, DFMEA, dan verifikasi. MIL/SIL (software-in-the-loop) dibahas pada Buku 50; analisis SIL (Safety Integrity Level) dan standar functional safety rinci (ISO 13849-1, IEC 62061) dibahas pada Buku 22; sedangkan FMEA proses dan analisis kegagalan komponen mesin rinci berada di rumpun Analisis Kegagalan Mesin dan FMEA. Buku ini tidak mencakup sertifikasi keselamatan produk oleh pihak ketiga.</p>
 
-<p><strong>Catatan:</strong> Bab ini membedakan keandalan sistem mekatronik dari analisis komponen tunggal serta menempatkan DFMEA lintas-domain, HIL, dan stress screen dalam siklus pengembangan VDI 2206.</p>
-
-  <details>
-  <summary><h3>A. Mengapa kegagalan mekatronik dominan terjadi pada antarmuka</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengidentifikasi bagaimana interaksi mekanik, elektrik, dan perangkat lunak memunculkan mode gagal baru yang tidak terlihat di tingkat komponen.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Anatomi antarmuka daya, sinyal, termal, dan mekanik pada mesin cerdas serta perbedaan kegagalan lokal versus kegagalan interaksi.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keandalan sistem R_sys; mode gagal antarmuka (interface failure mode); domain mekanik (M), elektrik (E), dan perangkat lunak (SW).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gambar diagram blok sistem dengan memisahkan blok M, E, dan SW. 2. Tandai setiap garis penghubung sebagai antarmuka fisik atau logis. 3. Daftarkan potensi salah cocok tegangan, waktu tunda, atau getaran di tiap garis tersebut.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Penggerak servo lulus uji komponen tunggal, tetapi saat digabung dengan sabuk elastis dan loop posisi berkecepatan tinggi, resonansi mekanik 180 Hz memicu alarm arus lebih setiap 40 siklus.</p>
-  <p><strong>Latihan:</strong> Buat daftar empat antarmuka utama antara motor listrik, encoder optik, dan kontroler gerak beserta masing-masing satu potensi kegagalan interaksi.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada definisi tingkat sistem; tidak mengulas perhitungan kekuatan kelelahan logam atau kode program DSP.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Subbab pembuka ini menjadi dasar bagi seluruh pembahasan DFMEA lintas-domain dan pengujian integrasi. Rujukan: [S5] Bab 1; [S10] Bagian 3.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Hanya mengevaluasi datasheet masing-masing komponen secara terpisah lalu mengasumsikan gabungan sistem otomatis andal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Perbedaan DFMEA komponen versus DFMEA lintas-domain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membandingkan ruang lingkup, tim lintas disiplin, dan jenis penyebab gagal antara DFMEA komponen tunggal dan DFMEA sistem mekatronik.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>DFMEA komponen menguji cacat internal satu bagian, sedangkan DFMEA lintas-domain menelusuri rambatan error lintas M-E-SW.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Boundary diagram; Interface Matrix (I-Matrix); efek lokal versus efek tingkat sistem.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Susun tim minimal berisikan insinyur mekanik, elektrik, dan perangkat lunak. 2. Bangun matriks antarmuka N×N antar-subsistem. 3. Isi setiap sel antarmuka yang aktif sebagai calon baris DFMEA sistem.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> DFMEA komponen hanya mencatat pegas katup patah, sedangkan DFMEA lintas-domain menangkap kondisi tegangan pasokan turun 10% yang membuat katup lambat menutup 35 ms sehingga sensor memicu timeout false alarm.</p>
-  <p><strong>Latihan:</strong> Sebutkan dua mode gagal pada mesin pengemas otomatis yang mustahil terdeteksi bila tim mekanik dan tim perangkat lunak bekerja sendiri-sendiri.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan FMEA proses manufaktur (PFMEA) pada lantai produksi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan pemetaan antarmuka pada subbab sebelumnya untuk menyusun ruang lingkup DFMEA sistem. Rujukan: [S1] Bagian 2.2; [S2] Klausul 5.2.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyalin tabel DFMEA komponen dari pemasok ke dokumen sistem tanpa menambahkan interaksi antar-domain.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Posisi DFMEA dan pengujian integrasi pada V-Model VDI 2206</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memetakan hubungan antara dekomposisi desain sisi kiri V-Model dan verifikasi integrasi sisi kanan V-Model.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kaitan langsung kebutuhan sistem ke desain lintas-domain, uji HIL, dan uji stress screen sebelum produksi massal.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>V-Model VDI 2206; tahap perancangan sistem, perancangan spesifik domain, integrasi sistem, dan verifikasi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tempatkan DFMEA sistem tepat setelah arsitektur fungsi selesai. 2. Tautkan setiap item prioritas tinggi ke rencana uji integrasi pada sisi kanan V. 3. Jalankan ulang tinjauan DFMEA setiap kali desain berubah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Temuan risiko tinggi pada antarmuka pembacaan suhu di sisi kiri V langsung melahirkan kasus uji injeksi sensor putus pada rig HIL di sisi kanan V sebelum prototipe mekanik dirakit.</p>
-  <p><strong>Latihan:</strong> Petakan tiga aktivitas berikut ke sisi kiri atau sisi kanan V-Model: pembuatan boundary diagram, pengujian thermal cycling ESS, dan penentuan ambang batas alarm.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan difokuskan pada siklus verifikasi teknis; tidak membahas manajemen proyek Agile perangkat lunak.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan kerangka DFMEA dengan alur pengembangan standar VDI 2206. Rujukan: [S9] Bagian 4.2; [S10] Gambar 3.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Baru menulis DFMEA setelah prototipe fisik selesai dirakit sehingga perbaikan desain menjadi sangat mahal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Fondasi matematis keandalan: diagram blok seri dan paralel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung peluang keberhasilan misi sistem dari keandalan subsistem mekanik, elektrik, dan perangkat lunak.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Hubungan konfigurasi seri (satu gagal maka sistem gagal) dibandingkan konfigurasi redundansi paralel.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>R_seri = ∏ R_i; R_paralel = 1 − ∏ (1 − R_i); laju kegagalan λ; MTBF = 1/λ (pada asumsi λ konstan).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan apakah subsistem memiliki jalur cadangan. 2. Kalikan nilai R_i untuk semua blok seri. 3. Hitung peluang gagal bersama untuk blok paralel lalu kurangkan dari 1.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Jika subsistem mekanik R_mech = 0,992, elektrik R_elec = 0,988, dan perangkat lunak R_sw = 0,995 disusun seri, maka R_sys = 0,97520. Menambah satu sensor cadangan paralel (R_s = 0,980) menaikkan keandalan simpul sensor dari 0,980 menjadi 0,99960.</p>
-  <p><strong>Latihan:</strong> Hitung keandalan total suatu sistem seri jika subsistem aktuator (0,975) ditambahkan ke rangkaian seri pada contoh di atas.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi independensi kegagalan dan laju gagal konstan; tidak membahas kegagalan sebab bersama (CCF) mendalam.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memberikan dasar kuantitatif bagi penilaian risiko dan prioritas pengujian. Rujukan: [S4] Bab 6.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan langsung persentase keandalan atau mengabaikan fakta bahwa sensor paralel dapat gagal akibat catu daya yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kurva bak mandi (bathtub curve) dan sasaran uji keandalan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membedakan tiga fase umur hidup produk mekatronik agar strategi pengujian integrasi dan stress screen tepat sasaran.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kegagalan dini (infant mortality), laju gagal acak konstan, dan keausan (wear-out) pada komponen mekanik maupun elektronik.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Laju bahaya h(t); MTBF untuk sistem dapat diperbaiki; MTTF untuk komponen sekali pakai; B10 life.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan Environmental Stress Screening (ESS) untuk menyaring cacat dini sebelum pengiriman. 2. Gunakan DFMEA dan margin desain untuk menekan laju acak. 3. Gunakan uji umur dipercepat (ALT) untuk memetakan fase keausan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Sistem dengan laju gagal gabungan λ = 4,5 × 10^-5 gagal/jam memiliki MTBF = 22.222,2 jam. Pada operasi kontinu t = 1.000 jam, peluang bertahan tanpa gangguan adalah R(1.000) = e^(−λt) = 0,9560.</p>
-  <p><strong>Latihan:</strong> Jelaskan mengapa uji thermal cycling singkat (ESS) tidak cocok dipakai untuk memperkirakan umur keausan total bantalan mekanik selama 10 tahun.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas estimasi parameter statistik Weibull tiga-parameter secara mendalam.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan dari konsep keandalan dasar menuju analisis mode gagal pada bab berikutnya. Rujukan: [S4] Bab 2.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira MTBF 20.000 jam berarti setiap unit pasti beroperasi tanpa gagal sampai tepat 20.000 jam.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pemetaan pemangku kepentingan keandalan lintas tim</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menetapkan peran, hak keputusan, dan jalur eskalasi antara tim mekanik, elektrik, perangkat lunak, dan jaminan mutu sepanjang proyek mekatronika.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Tanggung jawab RACI untuk pemetaan batas antarmuka, kepemilikan baris DFMEA, persetujuan hasil uji HIL/ESS, dan keputusan kesiapan rilis.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>RACI (Responsible, Accountable, Consulted, Informed); moderator DFMEA; pemilik tindakan (action owner); gerbang rilis (release gate).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan satu penanggung jawab tunggal (Accountable) pada setiap paket kerja keandalan. 2. Pastikan seluruh tiga disiplin (M, E, SW) berstatus Consulted atau Responsible pada setiap baris antarmuka. 3. Jadwalkan tinjauan mingguan terhadap seluruh aksi AP High yang masih terbuka.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pada proyek modul aktuator, insinyur sistem memegang peran Accountable untuk RTM akhir, sedangkan insinyur elektrik memimpin uji FIU pada rig HIL dan insinyur perangkat lunak memvalidasi logika timeout.</p>
-  <p><strong>Latihan:</strong> Susun matriks RACI sederhana untuk empat peran (Mekanik, Elektrik, SW, QA) pada tiga aktivitas: pengisian Interface Matrix, uji thermal cycling ESS, dan persetujuan Go/No-Go rilis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada tata kelola teknis tim rekayasa dalam proyek integrasi; tidak membahas struktur organisasi korporat atau penggajian.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi fondasi teknis Bab 1 dengan kejelasan tanggung jawab manusia sebelum melangkah ke pembuatan boundary diagram pada Bab 2. Rujukan: [S1] Bagian 1.4; [S9] Bagian 5.1.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menuliskan dua nama departemen pada satu aksi DFMEA sehingga ketika tenggat waktu lewat tidak ada pihak yang merasa bertanggung jawab menyelesaikannya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 2: Pemetaan Batas Sistem dan Matriks Antarmuka</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mengajarkan pembuatan boundary diagram dan P-diagram untuk menangkap seluruh aliran daya, sinyal, material, serta gangguan lingkungan sebelum tabel DFMEA diisi.</p>
-
-  <details>
-  <summary><h3>A. Menyusun boundary diagram lintas-domain yang tegas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menggambar batas fisik dan fungsional sistem mekatronik sehingga tidak ada antarmuka eksternal atau internal yang terlewat.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Elemen internal, elemen eksternal, pengguna/operator, serta lima tipe hubungan antarmuka.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Boundary diagram; tipe hubungan: M (mekanik), E (energi/listrik), I (informasi/sinyal), T (termal), dan Mat (material).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tempatkan seluruh subsistem dalam kotak persegi. 2. Gambar garis tebal batas sistem. 3. Beri label arah dan jenis energi/data pada setiap garis yang melintasi batas kotak.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pada modul aktuator linier elektrik, garis daya 24 V DC dan komunikasi CAN melintasi batas menuju pengontrol induk, sedangkan gaya dorong mekanik dan disipasi panas melintasi batas menuju rangka mesin.</p>
-  <p><strong>Latihan:</strong> Identifikasi tiga hubungan eksternal (selain listrik dan sinyal) yang melintasi batas sistem pada mesin pemotong otomatis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas gambar teknik CAD mekanik detail.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mengubah pemahaman arsitektur dari Bab 1 menjadi peta visual antarmuka terstruktur. Rujukan: [S1] Langkah 2; [S2] Klausul 5.1.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memasukkan antarmuka termal, getaran, atau interaksi manual operator pada boundary diagram.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. P-Diagram untuk fungsi, faktor derau, dan keadaan galat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memetakan sinyal masukan, hasil ideal, faktor derau (noise factors), dan error states pada setiap fungsi kritis.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Lima kelas faktor derau: variasi antar-unit, keausan seiring waktu, beban pelanggan, lingkungan, dan interaksi sistem lain.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Input signal; Ideal output; Control factors; Noise factors (N1–N5); Error states.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tuliskan satu fungsi utama dengan pola kata kerja-benda terukur. 2. Daftarkan minimal satu derau di tiap kelas N1–N5. 3. Hubungkan setiap derau dengan gejala error state yang mungkin timbul.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Untuk fungsi menggeser pintu geser 800 mm dalam 1,5 s ± 0,1 s, derau lingkungan meliputi kelembapan 85% yang menaikkan gesekan rel dan fluktuasi tegangan turun dari 24 V ke 21 V.</p>
-  <p><strong>Latihan:</strong> Tuliskan satu faktor derau dari kategori 'keausan seiring waktu' dan satu dari kategori 'interaksi sistem' untuk modul konveyor servo.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada identifikasi input-output fungsi; tidak membahas optimasi eksperimen Taguchi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi boundary diagram dengan kondisi batas pengoperasian nyata. Rujukan: [S1] Bagian 2.3; [S4] Bab 4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menulis fungsi secara kabur seperti 'bekerja dengan baik' sehingga error state tidak dapat diukur.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Matriks antarmuka N×N untuk menjaring mode gagal tersembunyi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mendeteksi secara sistematis setiap pasangan subsistem yang berpotensi saling mengganggu melalui matriks persegi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Penyusunan baris dan kolom untuk subsistem mekanik, elektrik, sensor, kontroler, dan perangkat lunak.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Interface Matrix (I-Matrix); kode interaksi (P = fisik, E = energi, S = sinyal, T = termal).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cantumkan seluruh n subsistem pada baris dan kolom. 2. Biarkan diagonal utama kosong. 3. Tandai sel (i, j) bila keluaran i memengaruhi j, lalu turunkan menjadi baris DFMEA bila risikonya signifikan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pada sistem 6 subsistem terdapat 6×5 = 30 pasangan berarah; matriks menyingkap interaksi tak langsung antara modul daya PWM (panas/EMI) dan sensor posisi Hall yang sebelumnya tidak ada di skema kabel.</p>
-  <p><strong>Latihan:</strong> Berapa banyak pasangan interaksi berarah maksimum yang harus diperiksa apabila sebuah sistem mekatronik memiliki 8 subsistem?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan difokuskan pada interaksi fungsional; tidak membahas matriks desain struktur DSM lanjut.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan langsung dari pemodelan antarmuka menuju pengisian baris tabel DFMEA. Rujukan: [S1] Bagian 2.2; [S9] Bagian 4.3.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Hanya meninjau sel di sekitar kabel skematik sehingga kopling termal dan getaran mekanik terlewat.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pohon fungsi (function tree) lintas M-E-SW</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memecah satu kebutuhan sistem utama menjadi sub-fungsi terukur di tingkat subsistem mekanik, elektrik, dan perangkat lunak.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Hierarki kebutuhan tingkat sistem, sub-fungsi, dan syarat kinerja numerik beserta toleransi.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Function Net / Function Tree; relasi 'bagaimana' (ke kanan) dan 'mengapa' (ke kiri).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Mulai dari fungsi puncak sistem. 2. Pecah ke level subsistem dengan pertanyaan 'bagaimana fungsi ini dicapai?'. 3. Periksa setiap simpul dengan ukuran kuantitatif.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Fungsi 'hentikan poros kurang dari 0,5 s saat E-Stop' dipecah menjadi: pemutusan daya mekanis/elektrik (relai keselamatan), pengereman dinamis (driver), dan pemantauan kecepatan nol (firmware).</p>
-  <p><strong>Latihan:</strong> Pecah satu fungsi 'jaga suhu ruang sampel 37 ± 0,5 °C' menjadi tiga sub-fungsi pada domain mekanik, elektrik, dan perangkat lunak.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas bahasa pemodelan SysML secara mendalam.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyediakan struktur sebab-akibat yang memudahkan pengisian kolom Efek Kegagalan pada DFMEA. Rujukan: [S1] Langkah 3; [S10] Bagian 4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur daftar komponen fisik ke dalam pohon fungsi sehingga fokus pada perilaku gagal hilang.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Prioritas subsistem kritis sebelum sesi DFMEA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menyaring area berisiko paling tinggi agar waktu rapat tim DFMEA fokus pada fitur baru, antarmuka padat, dan keselamatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kriteria penyaringan: kebaruan teknologi, riwayat keluhan lapangan, kompleksitas antarmuka, dan dampak keselamatan.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Risk Screening Checklist; tingkat prioritas tinggi/sedang/rendah.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Beri skor kebaruan (1–3) dan dampak kegagalan (1–3) tiap subsistem. 2. Fokuskan lokakarya DFMEA penuh pada skor gabungan 6–9. 3. Gunakan referensi DFMEA lama untuk komponen standar matang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Modul rangka baja standar berskor 2 tidak dibahas panjang lebar, sedangkan penggerak baru berbasis firmware kustom berskor 9 langsung dijadwalkan dua sesi tinjauan lintas-domain.</p>
-  <p><strong>Latihan:</strong> Tentukan dua kriteria tambahan yang membuat sebuah subsistem tetap wajib ditinjau ulang meski secara fisik tidak berubah dari model sebelumnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Hanya menyaring ruang lingkup rapat; tidak menghapus kewajiban dokumentasi perubahan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup fase persiapan dan membuka penyusunan baris mode gagal di Bab 3. Rujukan: [S1] Bagian 1.4; [S2] Klausul 6.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memperlakukan seluruh baut dan braket standar sama mendalamnya dengan kontroler baru sehingga tim kehabisan waktu.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 3: Mode Kegagalan Lintas-Domain (Interface Failure Modes)</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mengkatalogkan pola kegagalan khas pada perbatasan mekanik-elektrik, elektrik-perangkat lunak, dan sensor-lingkungan.</p>
-
-  <details>
-  <summary><h3>A. Kegagalan antarmuka mekanik-elektrik: konektor, getaran, dan keausan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengidentifikasi mode gagal akibat tegangan mekanis yang merusak keandalan kontak listrik dan kabel bergerak.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Fretting corrosion, kabel putus lelah lentur, kelonggaran terminal baut akibat getaran, dan kebocoran segel.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Contact resistance drift; intermittency; strain relief failure; IP ingress.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa frekuensi getaran alami rangka terhadap braket konektor. 2. Pastikan radius tekuk kabel gerak memenuhi rating pabrikan. 3. Tambahkan pengunci mekanis konektor di area bergetar.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Getaran motor 120 Hz menyebabkan fretting pada pin sinyal analog 4–20 mA sehingga resistansi kontak naik sesaat dan pembacaan tekanan melonjak palsu tanpa memutus kabel secara permanen.</p>
-  <p><strong>Latihan:</strong> Sebutkan tiga gejala khas gangguan kontak konektor intermiten saat diuji dengan multimeter biasa dibanding osiloskop atau perekam data.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas metalurgi pelapisan emas pada kontak konektor.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan matriks antarmuka Bab 2 ke domain perbatasan fisik paling umum di pabrik. Rujukan: [S4] Bab 9; [S5] Bab 4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira konektor hanya gagal dalam kondisi putus total (open circuit) dan mengabaikan kenaikan resistansi sesaat.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kegagalan antarmuka elektrik-perangkat lunak: ADC, derau, dan timing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menganalisis bagaimana sinyal listrik cacat atau keterlambatan waktu berubah menjadi keputusan salah di perangkat lunak.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Saturasi ADC, aliasing akibat laju sampling rendah, bounce sakelar mekanis, dan reset brownout tegangan.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sampling rate f_s; frekuensi Nyquist f_s/2; debounce window; watchdog timer.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan f_s lebih besar dari dua kali frekuensi sinyal tertinggi plus filter anti-aliasing. 2. Terapkan debounce pada seluruh input sakelar mekanis. 3. Validasi perilaku software saat tegangan turun perlahan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Sakelar batas mekanis memantul (bounce) selama 4 ms saat tertutup; tanpa filter debounce 10 ms di perangkat lunak, penghitung siklus bertambah tiga kali lipat pada satu gerakan fisik.</p>
-  <p><strong>Latihan:</strong> Jelaskan risiko yang terjadi pada pembacaan arus motor apabila perangkat lunak melakukan sampling 200 Hz terhadap derau switching PWM tanpa filter analog rendah.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penulisan kode assembly driver ADC.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi pola gagal fisik menuju perbatasan logika digital. Rujukan: [S5] Bab 6; [S4] Bab 11.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menguji perangkat lunak hanya dengan input angka sempurna dari simulator tanpa derau, saturasi, atau sinyal macet.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kegagalan perangkat lunak memengaruhi perangkat keras (perintah destruktif)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menangani kesalahan logika yang menghasilkan perintah aktuator berbahaya atau melampaui batas mekanik.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Overflow bilangan bulat, kebalikan tanda kontrol umpan balik, tidak adanya soft-limit gerak, dan stuck-output saat hang.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Actuator command saturation; fail-safe state; watchdog cutoff; hardware limit switch.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pasang pembatas perangkat keras independen di luar perangkat lunak untuk batas gerak ekstrem. 2. Konfigurasi watchdog timer agar output kembali ke kondisi aman bila CPU macet.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Overflow variabel int16 dari +32.767 ke −32.768 pada referensi kecepatan menyebabkan motor berbalik arah penuh secara instan dan mematahkan kopling elastis.</p>
-  <p><strong>Latihan:</strong> Mengapa batas gerak perangkat lunak (soft-limit) saja tidak cukup melindungi aktuator hidrolik atau motor servo berdaya besar?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas metode verifikasi formal kode sumber MISRA-C secara mendalam.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan arah kegagalan balik dari domain SW menuju M dan E. Rujukan: [S5] Bab 10; [S2] Klausul 5.3.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap perangkat lunak 'tidak pernah aus' sehingga tidak perlu masuk dalam DFMEA sistem.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kegagalan termal dan lingkungan lintas-domain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menelusuri rambatan panas lokal dari elektronika daya menuju sensor presisi, pelumas mekanik, dan penuaan kapasitor.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Thermal runaway, ekspansi termal tak seragam, kondensasi titik embun, dan degradasi insulasi.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>ΔT operasi; koefisien muai termal; derating suhu komponen semikonduktor dan kapasitor elektrolit.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Petakan sumber panas utama (driver, transformator, gesekan bantalan). 2. Periksa suhu udara internal kabinet pada kondisi beban puncak + suhu ruang maksimum pabrik.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Driver motor dipasang tepat di bawah papan sensor optik; kenaikan suhu 25 °C memicu pergeseran mekanik braket plastik sebesar 0,3 mm sehingga akurasi posisi melenceng di akhir shift.</p>
-  <p><strong>Latihan:</strong> Sebutkan dua komponen elektronik yang umur pakainya paling cepat turun akibat kenaikan suhu kabinet sebesar 15 °C.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak melakukan simulasi CFD aliran udara kabinet.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan derau lingkungan dari P-Diagram dengan kegagalan nyata di lapangan. Rujukan: [S4] Bab 9; [S6] Lampiran A.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengukur suhu internal kabinet hanya dengan pintu terbuka atau pada beban tanpa gerak.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kegagalan senyap (latent failure) dan diagnosa kurang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengidentifikasi cacat pada jalur cadangan atau sirkuit pengaman yang tidak terlihat selama operasi normal.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Sekring jalur cadangan putus tanpa indikator, relai keselamatan macet tertutup (welded contact), dan sensor beku (frozen value).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Latent fault; diagnostic coverage (DC); stuck-at fault; plausibility check.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tambahkan uji kewajaran (plausibility check) antar-sinyal yang berkorelasi. 2. Jadwalkan uji otomatis (proof test) atau pembacaan umpan balik kontak bantu relai.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Sensor suhu macet melaporkan angka konstan 25,0 °C sementara pemanas terus menyala penuh; pengecekan kewajaran mendeteksi suhu tidak berubah selama 60 s saat daya 100% sehingga alarm segera aktif.</p>
-  <p><strong>Latihan:</strong> Berikan satu contoh pengecekan kewajaran sederhana antara perintah tegangan ke motor dan pembacaan encoder atau sensor arus.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan SIL kuantitatif lengkap (cakupan Buku 22).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi bekal penting saat menilai skor Detection (D) pada Bab 4. Rujukan: [S2] Klausul 6.3; [S4] Bab 13.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan tidak adanya alarm berarti seluruh sirkuit pengaman masih dalam kondisi sehat.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 4: Penilaian Risiko — RPN Tradisional dan Action Priority (AP) AIAG-VDA</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menjelaskan pemberian skor Severity, Occurrence, dan Detection, kelemahan RPN tunggal, serta transisi menuju tabel Action Priority AIAG-VDA 2019.</p>
-
-  <details>
-  <summary><h3>A. Skala Severity (S), Occurrence (O), dan Detection (D)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menstandarkan kriteria penilaian 1–10 agar diskusi lintas tim konsisten dan bebas bias subjektif.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Severity menilai dampak pada pengguna/keselamatan, Occurrence menilai peluang munculnya penyebab, Detection menilai peluang gagal tertangkap sebelum rilis.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>S (1–10), O (1–10), D (1–10); S = 9–10 khusus dampak keselamatan dan pelanggaran regulasi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Sepakati tabel definisi S, O, D sebelum rapat dimulai. 2. Nilai Severity semata berdasarkan efek akhir (bukan kemudahan deteksi). 3. Nilai Detection berdasarkan efektivitas kontrol desain saat ini.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Kontak relai E-Stop macet tertutup diberi S = 9 atau 10 meskipun peluang terjadinya sangat rendah (O = 2), sebab efeknya menyangkut keselamatan langsung operator.</p>
-  <p><strong>Latihan:</strong> Jelaskan perbedaan cara menilai Detection pada DFMEA desain dibanding penilaian kemampuan inspeksi operator di lini produksi.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Menggunakan skala referensi AIAG-VDA 2019 secara umum tanpa mengikat aturan internal spesifik perusahaan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menerjemahkan daftar mode gagal Bab 3 menjadi angka prioritas risiko yang dapat dibandingkan. Rujukan: [S1] Bagian 2.5; [S2] Klausul 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menurunkan skor Severity secara keliru hanya karena tim telah menambahkan lampu alarm peringatan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Perhitungan RPN dan tiga keterbatasan mendasarnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memahami mengapa perkalian S × O × D bisa menyesatkan saat menentukan prioritas perbaikan keselamatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Tiga kelemahan: skor berbeda menghasilkan RPN sama, mengabaikan bobot khusus Severity tinggi, serta tidak semua angka 1–1.000 terdistribusi merata.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>RPN = S × O × D (rentang 1–1.000).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung RPN sebagai penanda awal saja. 2. Selalu urutkan berdasarkan Severity tertinggi dahulu sebelum melihat perkalian RPN total. 3. Jangan memakai satu ambang batas RPN kaku (misalnya 100) untuk semua kasus.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Mode gagal A (S=8, O=5, D=6) memiliki RPN = 240, sedangkan mode gagal keselamatan B (S=10, O=2, D=4) hanya RPN = 80. Mengandalkan batas RPN 100 secara buta dapat meloloskan bahaya keselamatan B.</p>
-  <p><strong>Latihan:</strong> Bandingkan dua skenario (S=9, O=3, D=3) dan (S=3, O=9, D=3): keduanya ber-RPN 81, mana yang wajib ditangani lebih dulu dan mengapa?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan difokuskan pada interpretasi rekayasa praktis.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan alasan industri beralih ke metode Action Priority pada subbab berikutnya. Rujukan: [S1] Bagian 2.5; [S3] Bagian 4.4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menolak menindaklanjuti item keselamatan S = 10 hanya karena nilai RPN-nya berada di bawah 100.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Action Priority (AP) pada standar AIAG-VDA 2019</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menerapkan klasifikasi Tinggi (H), Sedang (M), dan Rendah (L) untuk memaksa tim memprioritaskan kombinasi S, O, dan D secara lebih adil.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Aturan prioritas logis: S=9–10 dengan O sedang atau D buruk otomatis menjadi High (H).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>AP: High (H), Medium (M), Low (L) berdasarkan tabel logika kombinasi (S, O, D).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan S, O, dan D. 2. Cocokkan ke tabel prioritas AP AIAG-VDA. 3. Wajibkan tindakan perbaikan terukur pada semua baris H dan tinjau kelayakan teknis pada baris M.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pada contoh sebelumnya, kasus B (S=10, O=2, D=4) langsung diklasifikasikan High (H) atau Medium (M) sesuai tabel resmi AIAG-VDA sehingga tidak mungkin tersisih di bawah kasus kosmetik.</p>
-  <p><strong>Latihan:</strong> Jelaskan dua keuntungan praktis penggunaan AP (H/M/L) bagi manajer proyek saat meninjau ratusan baris tabel DFMEA.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyalin keseluruhan matriks tabel hak cipta AIAG-VDA baris demi baris.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memperbarui cara penetapan prioritas menuju rencana aksi pencegahan dan deteksi di Bab 5. Rujukan: [S1] Bagian 2.5.4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengubah angka O dan D tanpa bukti pengujian baru sekadar untuk menurunkan status AP dari H menjadi L.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Analisis kekritisan (FMECA) menggunakan matriks risiko</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memetakan seluruh item DFMEA ke bidang dua dimensi Occurrence versus Severity untuk komunikasi visual eksekutif.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Plot sebar titik risiko dan garis kontur penerimaan risiko merah-kuning-hijau.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Matriks S×O; zona tidak diterima, ALARP (serendah mungkin yang layak secara praktis), dan dapat diterima.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Plot nomor ID setiap mode gagal pada sumbu O (horizontal) dan S (vertikal). 2. Kelompokkan titik merah di sudut kanan atas untuk tindakan wajib sebelum rilis desain.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Dengan menempatkan 35 mode gagal pada satu grafik 5×5, tim manajemen langsung melihat 4 risiko merah pada antarmuka aktuator dan sensor pintu yang memerlukan perubahan perangkat keras.</p>
-  <p><strong>Latihan:</strong> Mengapa grafik matriks S×O sangat berguna sebagai pendamping tabel DFMEA saat presentasi tinjauan desain (design review)?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemodelan risiko keuangan aktuarial.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memberikan alat komunikasi visual dari data numerik tabel DFMEA. Rujukan: [S2] Klausul 8; [S3] Lampiran.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengisi matriks tanpa mencantumkan ID item sehingga tidak bisa dilacak kembali ke baris DFMEA.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Aturan revisi skor pasca-tindakan optimasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjaga integritas data DFMEA dengan hanya menurunkan skor O atau D setelah bukti verifikasi lulus.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pencegahan (mengurangi O) selalu lebih unggul daripada deteksi tambahan (mengurangi D).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Target S, O, D sesudah aksi; status aksi (terbuka/dalam uji/selesai terverifikasi).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Catat penanggung jawab dan tenggat waktu tiap aksi. 2. Jalankan uji validasi (simulasi/HIL/ESS). 3. Perbarui skor revisi hanya jika hasil uji mendukung efektivitas perbaikan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Penambahan filter RC dan uji injeksi derau pada HIL membuktikan false trip hilang 100%, sehingga skor D baru diturunkan dari 6 menjadi 3 dan dicatat rujukan nomor laporan ujinya.</p>
-  <p><strong>Latihan:</strong> Uraikan mengapa mengganti desain mekanik agar tidak mungkin salah pasang (poka-yoke) lebih efektif daripada menambahkan peringatan pemeriksaan di layar HMI.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas alur persetujuan dokumen ISO 9001.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup penilaian risiko dan masuk ke arsitektur desain pengamanan pada Bab 5. Rujukan: [S1] Bagian 2.6.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menutup baris aksi sebagai 'selesai' ketika baru membuat sketsa solusi namun belum diuji.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 5: Strategi Pencegahan dan Toleransi Kegagalan pada Antarmuka</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menguraikan pola desain untuk memutus rambatan kegagalan, seperti fail-safe, derating, watchdog, dan isolasi galat.</p>
-
-  <details>
-  <summary><h3>A. Prinsip fail-safe dan kondisi aman (safe state) lintas-domain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menentukan kondisi akhir yang tidak membahayakan manusia maupun mesin ketika daya listrik, udara, atau komunikasi terputus.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>De-energized to safe, pegas penutup katup, rem parkir elektromagnetik normal-aktif (spring-applied).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Safe state; fail-safe; normally-closed (NC) untuk rantai E-Stop.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan kondisi aman tiap aktuator (berhenti, mengunci, atau melepas tekanan). 2. Rancang mekanisme fisik agar kehilangan energi otomatis mengarah ke safe state.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Rem sumbu vertikal robot menggunakan kopling pegas normal-mengunci yang dibuka oleh daya 24 V DC; begitu listrik padam saat E-Stop, lengan langsung tertahan tidak jatuh menimpa benda kerja.</p>
-  <p><strong>Latihan:</strong> Tentukan safe state yang paling tepat untuk tiga sistem: katup pasokan gas mudah terbakar, klem vertikal pemegang beban berat, dan pemanas ruang uji.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sertifikasi PL/SIL komponen keselamatan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menindaklanjuti item risiko tinggi Bab 4 dengan desain proteksi fisik. Rujukan: [S4] Bab 10; [S5] Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai kontak normal-terbuka (NO) untuk sakelar E-Stop sehingga kabel putus justru tidak dapat menghentikan mesin.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Derating elektrik, termal, dan mekanik untuk menekan laju gagal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengoperasikan komponen di bawah kapasitas nominalnya untuk memperpanjang umur pakai dan memperbesar margin ketahanan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pedoman derating umum: tegangan kapasitor 60%–70%, daya resistor 50%, beban bantalan dinamis, dan arus relai.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Stress ratio = Beban aktual / Rating nominal; margin keamanan termal.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung beban puncak terburuk (termasuk transien start-up). 2. Terapkan faktor derating sesuai jenis komponen. 3. Verifikasi suhu sambungan tetap di bawah batas pabrik.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Memakai kapasitor elektrolit berating 50 V pada rel 24 V DC (rasio 48%) dan menaikkan rating suhu dari 85 °C ke 105 °C melipatgandakan perkiraan umur operasional secara drastis.</p>
-  <p><strong>Latihan:</strong> Jelaskan mengapa relai yang terus-menerus memutus arus induktif motor pada 95% rating arus nominalnya jauh lebih cepat mengalami pengelasan kontak.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada pedoman perancangan mekatronik umum; tidak membahas tabel derating kedirgantaraan militer.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memberikan solusi pencegahan (menurunkan nilai O) pada baris DFMEA. Rujukan: [S4] Bab 9.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memilih rating komponen tepat sama dengan beban kerja nominal tanpa memperhitungkan lonjakan arus start atau suhu kabinet.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Isolasi galat, watchdog, dan toleransi gangguan sementara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mencegah satu kegagalan kecil di satu modul merembet melumpuhkan seluruh pengontrol sistem mekatronik.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Isolator optik/galvanik, sekring terbagi per cabang, watchdog eksternal, dan pemulihan terkendali.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Galvanic isolation; watchdog timeout; graceful degradation; fault containment zone.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pisahkan catu daya sensor dari aktuator induktif berat. 2. Gunakan watchdog eksternal berbasis perangkat keras untuk memantau detak jantung CPU. 3. Pastikan cabang korslet tidak mematikan seluruh sistem kontrol.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Penambahan isolator galvanik dan regulator terpisah pada bus sensor mencegah lonjakan induktif 60 V dari kontaktor mereset mikrokontroler utama di tengah siklus produksi.</p>
-  <p><strong>Latihan:</strong> Jelaskan perbedaan antara watchdog perangkat lunak internal dan watchdog perangkat keras eksternal dalam menangani CPU yang macet.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas skema papan PCB multilayer secara detail.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memutus jalur rambatan error antar-domain pada matriks antarmuka. Rujukan: [S5] Bab 10; [S4] Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menghubungkan satu sekring utama besar untuk melindungi beban daya besar dan papan sensor sensitif secara bersamaan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Interlock rantai E-Stop lintas-domain (pengantar)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan jalur penghentian darurat bersifat perangkat keras langsung sehingga tidak bergantung pada kesehatan perangkat lunak.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Rangkaian E-Stop ganda, pemutusan daya penggerak sebelum rem, dan umpan balik status ke kontroler.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>E-Stop chain; kontak NC seri; relai keselamatan kanal ganda (analisis SIL penuh ada di Buku 22).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan pemutusan energi aktuator utama dilakukan oleh relai keselamatan perangkat keras. 2. Kirim sinyal status tambahan ke perangkat lunak hanya untuk tampilan dan pencatatan alarm.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pada sel uji mekatronik, menekan tombol jamur E-Stop memutus koil kontaktor daya motor secara langsung dalam waktu kurang dari 25 ms meski perangkat lunak antarmuka sedang membeku.</p>
-  <p><strong>Latihan:</strong> Mengapa program komputer atau PLC non-safety tidak boleh menjadi satu-satunya penghubung antara tombol E-Stop dan pemutusan daya motor berbahaya?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Analisis SIL (Safety Integrity Level) dan ISO 13849-1:2023 lengkap berada di Buku 22.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjaga batas cakupan keselamatan fungsional antarmuka sesuai instruksi buku. Rujukan: [S2] Klausul 6.3; [S5] Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan perintah reset otomatis begitu tombol E-Stop dilepas tanpa aksi konfirmasi sengaja dari operator.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Poka-yoke fisik dan konektor berkunci (keyed connectors)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghapus kemungkinan kesalahan perakitan dan pemasangan kabel selama produksi atau perawatan lapangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Konektor berbeda pin/warna/kunci sudut, pin dowel asimetris, dan pelabelan permanen.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Poka-yoke (mistake proofing); keyed connector; asymmetric bolt pattern.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa setiap pasangan konektor identik yang berdekatan. 2. Bedakan ukuran, warna, atau posisi kunci mekanik untuk menghindari tertukar antara jalur daya 24 V dan jalur sensor 5 V.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pola 4 baut asimetris pada braket sensor memastikan teknisi tidak mungkin memasangnya terbalik 180° saat penggantian darurat pada shift malam.</p>
-  <p><strong>Latihan:</strong> Sebutkan dua keuntungan mengganti dua konektor 4-pin identik dengan satu konektor 4-pin dan satu konektor 5-pin (1 pin kosong).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perakitan manual lini produksi massal.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup bab desain pencegahan sebelum masuk ke perencanaan pengujian integrasi. Rujukan: [S1] Bagian 2.6; [S4] Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengandalkan stiker peringatan kecil sebagai satu-satunya pencegah kesalahan colok dua kabel identik yang berbeda tegangan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 6: Ketertelusuran Kebutuhan → Desain → Verifikasi (RTM)</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membangun matriks ketertelusuran agar setiap kebutuhan keandalan, fungsi kritis, dan temuan DFMEA memiliki bukti pengujian yang jelas.</p>
-
-  <details>
-  <summary><h3>A. Anatomi Requirements Traceability Matrix (RTM)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghubungkan secara dua arah antara kebutuhan sistem, elemen desain, baris DFMEA, dan kasus uji verifikasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kolom ID Kebutuhan, Spesifikasi Teknis, ID Komponen/SW, ID DFMEA, ID Kasus Uji, dan Status Lulus.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Traceability forward (kebutuhan ke uji) dan backward (uji kembali ke kebutuhan); orphaned requirement.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Beri kode unik stabil pada setiap kebutuhan (misalnya REQ-012). 2. Tautkan setiap item risiko tinggi DFMEA ke minimal satu ID uji. 3. Pastikan tidak ada baris kebutuhan tanpa pasangan metode uji.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Kebutuhan REQ-014 ('berhenti penuh di bawah 0,3 s') tertaut ke DFMEA-007 (rem lambat) dan diverifikasi oleh protokol uji HIL-004 serta uji fisik SAT-011.</p>
-  <p><strong>Latihan:</strong> Jelaskan apa yang dimaksud dengan 'kebutuhan yatim' (orphaned requirement) dalam audit ketertelusuran dan apa risikonya saat rilis produk.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas penggunaan perangkat lunak ALM/DOORS berbayar secara spesifik.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi tulang punggung dokumentasi yang mengikat DFMEA Bab 1–5 ke pengujian Bab 7–15. Rujukan: [S9] Bagian 4.2; [S8] Klausul 6.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpan kebutuhan, tabel DFMEA, dan laporan uji dalam file terpisah tanpa ID penghubung silang.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menurunkan kriteria uji terukur dari temuan DFMEA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengubah deskripsi umum pada kolom efek kegagalan menjadi batas lulus/gagal numerik yang objektif.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pemetaan antara mode gagal, kondisi pemicu uji, alat ukur, dan kriteria lulus kuantitatif.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pass/fail criteria; batas toleransi; durasi pemaparan uji; metode VCRM (Verification Cross Reference Matrix).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil satu mode gagal AP High/Medium. 2. Definisikan input batas ekstrem untuk memicunya. 3. Tulis angka ambang lulus yang bisa dinilai sama oleh penguji berbeda.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pernyataan kabur 'cek respons sensor' diubah menjadi 'saat kabel sinyal diputus selama 100 ms, keluaran aktuator beralih ke posisi mati dalam waktu kurang dari 50 ms dan kode alarm E-104 muncul'.</p>
-  <p><strong>Latihan:</strong> Ubah pernyataan 'uji ketahanan suhu modul kontroler' menjadi satu kriteria lulus/gagal yang spesifik dan terukur.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teknik perancangan statistik sampel lulus/gagal.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan spesifikasi kasus uji yang langsung dapat dijalankan pada rig HIL dan uji lingkungan. Rujukan: [S8] Klausul 7; [S9] Bagian 4.7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menulis kriteria uji subjektif seperti 'berjalan lancar' atau 'tidak terasa terlalu panas'.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pemilihan metode verifikasi: uji, analisis, inspeksi, atau demonstrasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menentukan cara pembuktian paling ekonomis dan tepat untuk setiap jenis kebutuhan teknis.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Empat metode standar: Test (uji ukur), Analysis (perhitungan/simulasi), Inspection (periksa fisik), Demonstration (tunjuk fungsi).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>VCRM (T/A/I/D); kapan wajib Test fisik dibanding Analysis.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan Analysis untuk batas struktural sulit diuji destruktif. 2. Gunakan Inspection untuk kabel, label, dan torsi baut. 3. Gunakan Test untuk perilaku dinamis lintas-domain dan keselamatan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pemenuhan dimensi jarak aman diukur dengan Inspection, margin tegangan dihitung dengan Analysis, dan waktu henti darurat wajib dibuktikan lewat Test langsung.</p>
-  <p><strong>Latihan:</strong> Tentukan metode verifikasi (T/A/I/D) paling tepat untuk: ketebalan pelat dudukan, fungsi lampu indikator alarm, dan ketahanan getaran acak 2 jam.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sertifikasi laboratorium terakreditasi eksternal.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyelaraskan penggunaan sumber daya laboratorium uji agar tepat guna. Rujukan: [S9] Bagian 4.7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengandalkan simulasi komputer (Analysis) saja untuk membuktikan keandalan fungsi keselamatan fisik.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mengelola perubahan desain (engineering change) pada RTM</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjaga agar setiap revisi perangkat keras atau pembaruan firmware otomatis memicu peninjauan ulang kasus uji terdampak.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Analisis dampak perubahan (impact analysis), penandaan versi dokumen, dan uji regresi terfokus.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>ECO/ECN (Engineering Change Order/Notice); baseline versi; regression test.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tandai setiap perubahan kode atau komponen pada nomor baseline. 2. Telusuri mundur di RTM untuk menemukan semua kebutuhan dan kasus uji yang terhubung. 3. Jalankan ulang uji terdampak sebelum rilis.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Penggantian vendor sensor tekanan memicu pengulangan uji linearitas, uji waktu respons, dan uji thermal cycling untuk satu subsistem terkait tanpa harus mengulang seluruh uji mekanik rangka.</p>
-  <p><strong>Latihan:</strong> Apa bahaya yang timbul bila tim perangkat lunak merilis patch firmware baru setelah uji integrasi selesai tanpa memperbarui RTM dan menjalankan uji regresi?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas alur Git branching perangkat lunak.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memastikan ketertelusuran tetap akurat sepanjang umur proyek. Rujukan: [S9] Bagian 5.5; [S8] Klausul 8.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Membiarkan matriks ketertelusuran tetap berada pada revisi awal meski desain sudah berubah tiga kali.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Metrik cakupan verifikasi dan gerbang kesiapan rilis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengukur persentase kebutuhan dan baris DFMEA kritis yang telah terverifikasi lulus sebelum produk boleh diproduksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Persentase cakupan uji (test coverage), tingkat kelulusan (pass rate), dan daftar cacat terbuka kritis.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Coverage = (Kebutuhan terverifikasi / Total kebutuhan) × 100%; Open Critical Defect = 0.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung cakupan uji keseluruhan dan khusus item keselamatan/AP High. 2. Tolak izin rilis jika masih ada cacat kritis terbuka atau item High tanpa bukti lulus.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Meskipun cakupan total mencapai 94%, bila 2 dari 6 item DFMEA High belum memiliki hasil uji lulus, proyek tetap berstatus ditahan (no-go) pada rapat kesiapan rilis.</p>
-  <p><strong>Latihan:</strong> Hitung cakupan verifikasi apabila dari 45 kebutuhan sistem terdapat 38 lulus uji, 4 gagal ringan, dan 3 belum diuji, lalu beri rekomendasi keputusan rilis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas keputusan komersial pemasaran produk.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memberikan kriteria objektif untuk menutup tahap perencanaan dan masuk ke eksekusi HIL. Rujukan: [S8] Klausul 9; [S9] Bagian 4.7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan rata-rata persentase kelulusan tinggi untuk menyembunyikan satu kegagalan pada fungsi keselamatan utama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Pengantar Pengujian Hardware-in-the-Loop (HIL)</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini memperkenalkan arsitektur HIL untuk menguji pengontrol fisik secara waktu nyata dengan model plant virtual (melengkapi MIL/SIL pada Buku 50).</p>
-
-  <details>
-  <summary><h3>A. Posisi HIL dibandingkan MIL dan SIL</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membedakan tujuan dan batasan antara simulasi murni model/perangkat lunak dan pengujian perangkat keras pengontrol nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>MIL (model), SIL (kode di PC), dan HIL (ECU/PLC fisik asli terhubung simulator plant real-time).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Real-time plant simulator; I/O interface; waktu langkah tetap (fixed time-step); rujukan MIL/SIL berada di Buku 50.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Selesaikan logika algoritma dasar di MIL/SIL. 2. Pindahkan kode ke perangkat keras target (ECU/PLC). 3. Uji perilaku listrik, latensi I/O, dan respons kesalahan nyata menggunakan rig HIL.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Kesalahan pengkabelan tegangan pull-up dan overflow timer perangkat keras tidak akan tampak pada SIL di laptop, tetapi langsung tertangkap saat pengontrol fisik dijalankan di atas rig HIL.</p>
-  <p><strong>Latihan:</strong> Sebutkan dua kelas cacat mekatronik yang dapat ditemukan oleh uji HIL tetapi biasanya luput saat simulasi SIL.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>MIL/SIL dibahas khusus di Buku 50; bab ini fokus pada konsep pengantar HIL.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan perencanaan verifikasi Bab 6 ke fasilitas pengujian waktu nyata. Rujukan: [S5] Bab 10; [S10] Bagian 4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Langsung mengganti seluruh pengujian di mesin fisik hanya dengan simulasi laptop tanpa menguji papan kontroler asli.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Arsitektur rig HIL: simulator waktu nyata, I/O, dan beban listrik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menguraikan empat blok utama penyusun meja uji HIL untuk sistem mekatronik industri.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Blok prosesor real-time, modul konversi sinyal (ADC/DAC/PWM), unit injeksi gangguan (FIU), dan beban tiruan/elektronik.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Real-time target; Signal conditioning; Fault Insertion Unit (FIU); Load box.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Jalankan model plant pada prosesor real-time dengan OS deterministik. 2. Sesuaikan level tegangan rig agar cocok persis dengan pin pengontrol (misalnya 0–10 V, 24 V DC, atau pulsa encoder).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Rig HIL memodelkan inersia motor dan beban pegas, menghasilkan sinyal encoder kuadratur simulasi, sekaligus membaca pulsa PWM nyata dari pengontrol servo yang sedang diuji.</p>
-  <p><strong>Latihan:</strong> Jelaskan peran beban tiruan (load box) ketika menguji papan penggerak aktuator solenoid atau motor pada meja HIL.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas harga atau perbandingan merek komersial rig HIL.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mempersiapkan pemahaman perangkat keras sebelum membahas anggaran waktu real-time. Rujukan: [S5] Bab 10; [S9] Bagian 4.7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menghubungkan pin tegangan 24 V pengontrol langsung ke papan akuisisi data 5 V tanpa pengkondisian sinyal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Anggaran waktu langkah (real-time step budget) pada HIL</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan model plant virtual selesai dihitung di dalam satu siklus waktu tetap tanpa mengalami overrun.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pembagian waktu satu langkah: baca input, hitung model plant, tulis output, dan overhead sistem operasi.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>T_s (step size); waktu eksekusi total T_tot = t_in + t_model + t_out + t_ovh; margin headroom = T_s − T_tot.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ukur waktu komputasi terburuk (worst-case) setiap sub-blok. 2. Pastikan total waktu eksekusi berada di bawah 80% T_s agar tidak terjadi jitter atau overrun.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pada langkah simulasi T_s = 1.000 µs (1,0 ms), bila pembacaan input 85 µs, eksekusi model 420 µs, tulis output 90 µs, dan overhead 65 µs, maka total = 660 µs (66,0%), menyisakan margin aman 340 µs.</p>
-  <p><strong>Latihan:</strong> Hitung persentase pemanfaatan waktu HIL apabila kompleksitas model plant dinaikkan sehingga t_model menjadi 760 µs pada langkah tetap 1.000 µs, lalu nilai apakah masih aman.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas optimasi kode FPGA nanodetik.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjamin keabsahan dinamika simulasi waktu nyata terhadap pengontrol fisik. Rujukan: [S5] Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai sistem operasi desktop biasa yang tidak deterministik untuk menjalankan simulasi plant 1 ms.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kesesuaian model plant (fidelity) terhadap tujuan uji</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memilih tingkat kerumitan model fisika yang cukup akurat untuk memicu respon pengontrol tanpa membuat waktu hitung berlebihan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Trade-off antara model linier cepat versus model nonlinear dengan gesekan, jeda waktu, dan saturasi.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Model fidelity; dynamic bandwidth; lumped-parameter model.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Mulai dengan model parameter tergumpal (lumped-parameter). 2. Tambahkan efek nonlinear utama yang relevan dengan DFMEA (seperti dead-zone katup dan backlash roda gigi). 3. Validasi kurva model terhadap data ukur fisik awal.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Untuk menguji deteksi stall motor, model listrik-mekanik orde dua sederhana sudah memadai; penambahan model medan magnet elemen hingga justru menghambat eksekusi real-time.</p>
-  <p><strong>Latihan:</strong> Mengapa pemodelan fenomena fisik yang jauh lebih cepat dari laju kontrol pengontrol sering kali tidak diperlukan pada rig HIL?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penurunan persamaan diferensial parsial.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjaga keseimbangan akurasi simulasi dan kecepatan eksekusi. Rujukan: [S5] Bab 3; [S10] Bagian 4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan dead-zone dan jeda aktuator dalam model sehingga stabilitas pengontrol terlihat lebih bagus dari kenyataan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Manfaat ekonomi dan keselamatan uji HIL sebelum prototipe fisik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menilai kapan investasi meja HIL memberikan pengembalian tertinggi pada proyek mekatronik.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pengujian skenario berbahaya tanpa merusak mesin asli, eksekusi uji malam otomatis, dan paralelisasi pengembangan SW-HW.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Hazard-free fault testing; regression automation; lead-time reduction.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi skenario uji yang mahal atau berbahaya di mesin nyata (kecepatan berlebih, suhu berlebih, hubung singkat). 2. Pindahkan skenario tersebut ke daftar uji otomatis rig HIL.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Menguji 40 kondisi sensor putus dan korsleting secara berulang pada mesin asli berisiko merusak driver jutaan rupiah; di rig HIL seluruh 40 uji berjalan otomatis dalam 15 menit tanpa risiko fisik.</p>
-  <p><strong>Latihan:</strong> Sebutkan satu alasan teknis mengapa proyek mesin kecil satu-kali-buat mungkin cukup menggunakan uji meja sederhana dibanding membangun rig HIL penuh.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan ROI keuangan rinci.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup pengantar arsitektur HIL menuju teknik injeksi gangguan di Bab 8. Rujukan: [S5] Bab 10; [S9] Bagian 4.7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Beranggapan rig HIL yang lulus otomatis meniadakan kebutuhan uji fisik akhir pada unit produksi sesungguhnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 8: Injeksi Gangguan dan Uji Sinyal Antarmuka pada HIL</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas cara menyuntikkan gangguan terkendali ke kabel dan bus pengontrol untuk membuktikan mekanisme perlindungan berfungsi tepat.</p>
-
-  <details>
-  <summary><h3>A. Jenis injeksi gangguan elektrik dengan Fault Insertion Unit (FIU)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mensimulasikan cacat kabel dunia nyata seperti putus, hubung singkat ke daya, atau hubung singkat ke ground secara aman.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Open circuit (OC), short to ground (STG), short to battery/24V (STB), dan pin-to-pin short.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>FIU (Fault Insertion Unit); relai matriks switching; durasi gangguan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Rancang matriks kasus gangguan dari baris DFMEA kabel/sensor. 2. Terapkan gangguan sesaat (transient 50–200 ms) dan permanen (lebih dari 2 s). 3. Rekam reaksi logika dan waktu transisi ke safe state.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Suntikan STG selama 150 ms pada jalur sinyal potensiometer umpan balik memverifikasi bahwa pengontrol mendeteksi tegangan di bawah 0,2 V dan langsung menghentikan aktuator tanpa melonjak penuh.</p>
-  <p><strong>Latihan:</strong> Uraikan perbedaan hasil diagnostik yang diharapkan antara injeksi putus kabel (OC) dan hubung singkat ke 24 V (STB) pada input sensor arus 4–20 mA.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas desain sirkuit proteksi internal papan FIU.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mewujudkan skenario pengujian dari DFMEA antarmuka Bab 3 dan 6. Rujukan: [S2] Klausul 7; [S5] Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Hanya menyuntikkan gangguan permanen sehingga cacat gangguan sesaat (intermittent) luput dari pengujian.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Simulasi gangguan sensor: drift, offset, freeze, dan derau</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menguji ketahanan algoritma diagnosis perangkat lunak terhadap sensor yang masih terhubung namun memberikan angka keliru.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Bias tetap, drift lambat, nilai beku (stuck value), dan lonjakan derau impulsif.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sensor fault injection; drift rate; stuck-at diagnostic; filter batas laju.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Sisipkan blok modifikasi sinyal antara model plant dan keluaran analog rig HIL. 2. Naikkan offset bertahap hingga melampaui batas wajar sistem. 3. Catat ambang deteksi dan pesan alarm.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Nilai sensor suhu dibekukan pada angka 45 °C saat pemanas dinyalakan 100%; pengujian memastikan fungsi plausibility mendeteksi ketiadaan kenaikan suhu dalam 30 s dan memutus pemanas.</p>
-  <p><strong>Latihan:</strong> Berikan contoh satu mode gagal sensor yang tetap berada di dalam rentang normal (misalnya 4–20 mA) namun membahayakan bila tidak ada pengecekan tambahan.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas algoritma filter Kalman lanjutan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menangani mode gagal senyap (latent fault) yang dipetakan pada Bab 3.E. Rujukan: [S5] Bab 10; [S4] Bab 13.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai deteksi kabel putus biasa dan menganggap seluruh kesalahan nilai sensor sudah tertangani.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Uji ketahanan komunikasi: packet loss, delay, dan data korup</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memverifikasi perilaku sistem saat jaringan industri atau bus internal mengalami gangguan sementara atau putus total.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Keterlambatan paket (jitter/latency), kehilangan frame beruntun, dan nilai checksum/CRC rusak.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Timeout watchdog; message counter; CRC error; safe fallback.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Putuskan pesan heartbeat dari pengirim secara berkala. 2. Perkenalkan penundaan bertahap (misalnya 20 ms, 100 ms, 500 ms). 3. Pastikan penerima masuk kondisi aman tepat pada batas timeout spesifikasi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pengontrol aktuator harus mematikan gerakan apabila tidak menerima perintah valid selama lebih dari 150 ms; uji HIL memutus bus tepat pada 200 ms dan memverifikasi penghentian dalam 220 ms total.</p>
-  <p><strong>Latihan:</strong> Mengapa penting menguji respons sistem saat pesan komunikasi 'datang terlambat' dan bukan hanya saat kabel jaringan dicabut total?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas spesifikasi protokol tingkat bit Ethernet atau CAN.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memastikan ketahanan antarmuka logis lintas perangkat. Rujukan: [S5] Bab 10; [S8] Klausul 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Tidak menyertakan penghitung urutan pesan (rolling counter) sehingga paket lama yang berulang disangka perintah segar.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Uji transien catu daya: brownout, dip, dan reboot mendadak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengamati perilaku aktuator dan memori non-volatil ketika tegangan suplai turun sesaat atau mati-hidup berulang.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Penurunan tegangan lambat (ramp down), dip singkat 20 ms, dan siklus power-cycle berulang.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Brownout reset (BOR); power-on reset; parameter retentive; corruption check.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan catu daya terprogram untuk menurunkan tegangan 24 V menjadi 15 V selama 100 ms. 2. Pastikan aktuator tidak bergerak liar sesaat sebelum CPU reset atau saat hidup kembali.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Saat tegangan turun perlahan ke 14 V, papan kontroler kehilangan daya lebih cepat dari relai daya; uji brownout mengungkap perlunya supervisor tegangan eksternal agar output tetap terkunci mati.</p>
-  <p><strong>Latihan:</strong> Sebutkan dua risiko pada data memori kalibrasi apabila listrik padam tepat saat perangkat lunak sedang menulis ulang nilai parameter.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup uji lonjakan petir EMC IEC 61000-4-5.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memverifikasi keandalan kondisi transisi daya pada pengontrol fisik. Rujukan: [S4] Bab 9; [S5] Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menguji pengontrol hanya pada tegangan catu ideal stabil 24,0 V dari meja laboratorium.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Otomasi skenario uji regresi pada rig HIL</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjalankan puluhan hingga ratusan kasus uji injeksi gangguan secara berulang dan terstandar tanpa campur tangan manual.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Skrip otomatis pembangkit sinyal, pencatatan log otomatis, dan perbandingan terhadap nilai acuan.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Test script; automated pass/fail verdict; timestamped log; overnight regression.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ubah kasus uji manual yang sudah stabil menjadi skrip berurutan. 2. Sertakan langkah reset kondisi awal yang bersih antar-uji. 3. Simpan laporan ringkas otomatis beserta grafik bukti tiap kegagalan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Setiap kali ada rilis firmware baru, 60 kasus uji gangguan FIU dan bus komunikasi dijalankan semalaman penuh di rig HIL sehingga laporan regresi lengkap siap dibaca insinyur pada pagi hari.</p>
-  <p><strong>Latihan:</strong> Tuliskan tiga keuntungan utama mengotomatisasi skenario uji HIL dibanding meminta teknisi mencabut-pasang kabel manual dengan tangan.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sintaks alat skrip vendor tertentu.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan pengujian gangguan menuju bukti terdokumentasi di Bab 11. Rujukan: [S8] Klausul 7; [S9] Bagian 4.7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Tidak mengembalikan sistem ke kondisi bersih di akhir skrip uji sehingga error uji nomor 5 mengotori hasil uji nomor 6.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 9: Environmental Stress Screening (ESS) — Penyaringan Cacat Dini</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menjelaskan cara memakai siklus suhu dan getaran acak untuk memaksa cacat tersembunyi manufaktur muncul sebelum produk dikirim ke pelanggan.</p>
-
-  <details>
-  <summary><h3>A. Tujuan ESS versus uji umur dipercepat (ALT) dan kualifikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membedakan skrining produksi yang tidak merusak umur pakai dari pengujian kualifikasi desain yang merusak sampel.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>ESS menyaring cacat dini (solder dingin, sambungan longgar) pada 100% atau sampel produksi tanpa menghabiskan umur produk normal.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>ESS (Environmental Stress Screening); ALT (Accelerated Life Test); HALT (Highly Accelerated Life Test).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Terapkan HALT saat fase desain untuk menemukan batas destruktif. 2. Terapkan ESS pada tingkat aman jauh di bawah batas rusak untuk menyaring cacat produksi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Siklus suhu ESS −20 °C hingga +85 °C pada papan elektronik dirancang memicu retak mikro solder yang buruk dalam beberapa jam, sementara unit yang dirakit baik hanya kehilangan kurang dari 1% umur desainnya.</p>
-  <p><strong>Latihan:</strong> Jelaskan risiko yang muncul apabila suhu dan getaran ESS disetel terlalu dekat dengan batas kerusakan destruktif produk.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas analisis regresi Weibull lengkap pada uji ALT.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan strategi batang bak mandi (bathtub curve) dari Bab 1.E ke aplikasi ruang uji nyata. Rujukan: [S4] Bab 14; [S6] Bagian 4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira ESS mampu memperbaiki cacat desain mendasar padahal ESS hanya menyingkirkan cacat pembuatan/perakitan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Thermal cycling ESS menurut prinsip IEC 60068-2-14</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Merancang profil suhu naik-turun, laju perubahan suhu, dan waktu tahan (dwell) agar stres termal efektif mengenai sambungan dalam.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Suhu ekstrem atas/bawah, laju ramp (°C/menit), dwell time hingga suhu inti stabil, dan jumlah siklus.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>T_min, T_max, ΔT, ramp rate (lazimnya 5–15 °C/menit untuk ESS cepat), dwell time.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pasang termokopel di titik paling tebal bagian dalam unit (bukan hanya udara ruang uji). 2. Tunggu suhu inti mencapai kondisi stabil sebelum membalik ramp. 3. Uji fungsi saat berada di suhu ekstrem atas dan bawah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pengujian 10 siklus dari −20 °C ke +85 °C (ΔT = 105 °C) dengan dwell 30 menit berhasil memunculkan kegagalan sambungan solder pada 2 dari 50 modul pra-produksi sebelum dikirim ke pelanggan.</p>
-  <p><strong>Latihan:</strong> Mengapa memasang termokopel hanya pada sensor udara ruang uji (chamber) dapat menyebabkan stres termal aktual di dalam papan elektronik jauh lebih kecil dari target?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Mengacu konsep umum IEC 60068-2-14 tanpa mengutip tabel penuh berhak cipta.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan stres lingkungan termal terukur pada unit integrasi. Rujukan: [S6] Klausul 5; [S4] Bab 14.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menguji unit hanya pada keadaan mati lalu baru menyalakannya kembali setelah kembali ke suhu ruang normal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Getaran acak pita lebar (random vibration) menurut prinsip IEC 60068-2-64</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menyaring baut kendor, kawat tergores, dan konektor tidak terkunci rapat menggunakan eksitasi serempak banyak frekuensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Spektrum kepadatan daya percepatan (PSD), nilai efektif G_rms, dan keunggulan getaran acak dibanding sinus tunggal.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>PSD (g^2/Hz); G_rms; rentang frekuensi (misalnya 20–2.000 Hz); durasi per sumbu X, Y, Z.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pasang unit pada meja getar (shaker) dengan jig kaku agar resonansi tidak berasal dari jig. 2. Berikan profil getaran acak dalam rentang G_rms aman sesuai spesifikasi. 3. Pantau sinyal listrik kontinu selama getaran berlangsung.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Eksitasi acak 4–6 G_rms selama 10 menit per sumbu secara serempak menggetarkan papan PCB, braket sensor, dan konektor kabel sehingga pin intermiten langsung terdeteksi.</p>
-  <p><strong>Latihan:</strong> Jelaskan keunggulan getaran acak pita lebar (broadband random) dibanding getaran sinus satu frekuensi tetap untuk menyaring cacat perakitan mekatronik.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas perhitungan integral spektrum PSD secara manual.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi skrining termal dengan stres mekanik dinamis. Rujukan: [S7] Klausul 6; [S4] Bab 14.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai jig pengikat lunak atau baut longgar sehingga getaran yang dirasakan unit justru teredam atau terdistorsi.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Model percepatan termal Arrhenius dan Coffin-Manson (pengantar)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memperkirakan berapa lama operasi lapangan yang setara dengan pengujian suhu dipercepat di laboratorium.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Arrhenius untuk mekanisme kimia/elektronik suhu konstan; Coffin-Manson untuk kelelahan siklus suhu sambungan solder.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>AF_Arr = exp[(E_a/k_B)·(1/T_use − 1/T_test)] (Kelvin); AF_CM = (ΔT_test / ΔT_use)^m.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Konversi seluruh suhu Arrhenius ke satuan Kelvin (T_C + 273,15). 2. Gunakan energi aktivasi E_a sesuai mekanisme gagal (misalnya 0,7 eV untuk semikonduktor). 3. Hitung waktu setara t_eq = t_uji × AF.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pada E_a = 0,7 eV, k_B = 8,617×10^-5 eV/K, T_use = 40 °C (313,15 K), dan T_test = 85 °C (358,15 K), faktor percepatan Arrhenius AF = 26,03, sehingga uji 168 jam setara dengan 4.373,1 jam (182,2 hari) operasi di 40 °C. Pada Coffin-Manson (m = 2,0, ΔT_test = 105 °C, ΔT_use = 35 °C), AF_CM = 9,0.</p>
-  <p><strong>Latihan:</strong> Hitung faktor percepatan Coffin-Manson apabila rentang uji diturunkan dari ΔT = 105 °C menjadi ΔT = 70 °C sementara pemakaian tetap ΔT = 35 °C (eksponen m = 2,0).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Hanya berupa estimasi orde besar awal; validasi mekanisme gagal tetap wajib dilakukan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memberikan dasar kuantitatif untuk merencanakan durasi uji keandalan. Rujukan: [S4] Bab 14.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan angka suhu derajat Celsius langsung ke rumus Arrhenius tanpa mengubahnya ke Kelvin.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pemantauan fungsi aktif (powered ESS) dan penyaringan kegagalan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjalankan siklus kerja dan pembacaan data langsung saat unit berada di dalam ruang uji untuk menangkap gangguan sesaat.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Keunggulan pemantauan waktu nyata selama stres dibanding pemeriksaan diam sebelum dan sesudah uji.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>In-situ monitoring; data logger; fault capture; failure analysis triage.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hubungkan unit ke sumber daya dan pembaca log di luar ruang uji melalui lubang port kabel terisolasi. 2. Catat setiap anomali sesaat beserta stempel waktu dan suhu ruang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Sebuah relai hanya gagal menutup selama 80 ms tepat saat suhu ruang mencapai −18 °C; tanpa pemantauan aktif in-situ, unit tersebut akan tampak lulus sempurna saat diuji ulang di meja suhu 25 °C.</p>
-  <p><strong>Latihan:</strong> Mengapa banyak cacat 'tidak ditemukan kerusakan' (no-fault-found) di pabrik sebenarnya berasal dari kegagalan yang hanya muncul saat suhu ekstrem atau getaran aktif?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas inspeksi sinar-X laboratorium kegagalan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan ESS menuju penataan dokumentasi uji di Bab 11. Rujukan: [S4] Bab 14; [S6] Klausul 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Melepas daya unit selama getaran berlangsung sehingga gangguan kontak intermiten tidak pernah terekam.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Evaluasi hasil skrining ESS dan kalibrasi ulang tingkat stres</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menilai efektivitas tingkat stres ESS menggunakan laju temuan cacat awal dan menyesuaikan profil siklus bila tidak ada cacat yang terdeteksi atau terlalu banyak kerusakan sekunder.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pengukuran screening strength (SS), analisis Pareto penyebab cacat ESS, serta kriteria aman menurunkan atau menaikkan durasi siklus pada produksi matang.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yield ESS = (Unit Lulus / Total Unit Diuji) × 100%; cacat laten versus cacat akibat uji berlebih (overstress defect).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Catat seluruh unit gagal pada batch pilot beserta mode gagal fisiknya. 2. Hitung rasio cacat perakitan terhadap cacat desain. 3. Jika tingkat cacat mendekati nol selama beberapa batch berturut-turut dan kualitas pemasok stabil, evaluasi peralihan ke uji sampling berkala.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Dari 40 unit pilot yang menjalani ESS, 38 unit lulus tanpa cacat (yield = 95,0%) dan 2 unit gagal akibat sambungan solder dingin yang langsung diperbaiki melalui audit proses reflow.</p>
-  <p><strong>Latihan:</strong> Hitung yield ESS apabila dari 60 unit produksi ditemukan 3 unit cacat perakitan konektor dan 1 unit gagal akibat kesalahan profil suhu berlebih di ruang uji.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Hanya mencakup evaluasi tingkat sel dan batch awal; tidak membahas kontrol proses statistik (SPC) lini SMT penuh.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan data empiris pelaksanaan ESS Bab 9 dengan disiplin pelaporan cacat dan perbaikan proses di Bab 11. Rujukan: [S4] Bab 14; [S6] Klausul 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mempertahankan durasi uji ESS yang sangat mahal secara permanen tanpa pernah mengevaluasi apakah cacat produksi sudah tereliminasi melalui perbaikan proses di hulu.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 10: Pengujian Integrasi Fisik Sistem Mekatronik</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menyatukan subsistem mekanik, elektrik, dan perangkat lunak menjadi unit prototipe utuh lalu memvalidasi interaksi beban, suhu, dan EMI nyata.</p>
-
-  <details>
-  <summary><h3>A. Urutan integrasi bertahap (smoke test hingga beban penuh)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghindari kerusakan berantai mahal dengan memverifikasi daya, sinyal, gerak lambat, dan beban penuh secara berurutan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Lima tahap: inspeksi visual & tahanan isolasi, smoke test daya rendah, uji sinyal I/O, gerak tanpa beban kecepatan rendah, uji beban penuh.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Power-on smoke test; current limit; dry run; full-load endurance.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa tidak ada hubung singkat dengan ohmmeter sebelum listrik dinyalakan. 2. Batasi arus catu daya laboratorium saat penyalaan perdana. 3. Naikkan kecepatan dan beban bertahap (25% → 50% → 100%).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pembatasan arus 1 A pada penyalaan perdana menyelamatkan papan driver senilai jutaan rupiah ketika ditemukan satu konektor kabel daya terpasang terbalik.</p>
-  <p><strong>Latihan:</strong> Sebutkan tiga pemeriksaan wajib sebelum Anda pertama kali menghubungkan daya listrik 3-fasa atau 24 V DC ke prototipe mekatronik baru.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup prosedur keselamatan tegangan tinggi di atas 1.000 V.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mentransisikan hasil uji HIL Bab 7–8 ke mesin fisik sesungguhnya. Rujukan: [S5] Bab 10; [S9] Bagian 4.6.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Langsung menekan tombol Start kecepatan 100% pada penyalaan pertama setelah perakitan mekanik selesai.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Uji kesetimbangan termal beban puncak (thermal soak test)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan suhu motor, driver, bantalan, dan papan kontroler mencapai kondisi tunak aman pada siklus kerja terberat.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pengukuran suhu kontinu hingga kenaikan suhu kurang dari 1 °C per 30 menit (kondisi tunak).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Thermal equilibrium; ambient max; hotspot measurement (kamera termal / termokopel).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Jalankan siklus kerja terberat secara berulang tanpa jeda istirahat tambahan. 2. Catat suhu semua titik panas utama tiap 15 menit hingga kurva mendatar. 3. Evaluasi selisih terhadap batas spesifikasi pabrikan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Mesin lulus uji 20 menit namun mengalami trip over-temperature setelah berjalan kontinu 2,5 jam ketika suhu internal kabinet akhirnya stabil di angka 62 °C.</p>
-  <p><strong>Latihan:</strong> Jelaskan mengapa uji lari 10 siklus saja tidak dapat dipakai untuk menyatakan sistem bebas masalah panas berlebih.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas desain penukar panas berpendingin cairan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memvalidasi asumsi derating termal dari Bab 5.B di kondisi nyata. Rujukan: [S4] Bab 9; [S5] Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Membuka pintu kabinet listrik dengan kipas ruang selama uji sehingga hasil suhu tidak mewakili pemakaian asli.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Uji kompatibilitas gangguan elektromagnetik dasar (EMI troubleshooting)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengidentifikasi gangguan saling silang antara switching daya inverter/PWM dan jalur sinyal sensor bertegangan rendah.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pengkabelan twisted-pair berpelindung (shielded), grounding satu titik, jarak pemisahan jalur daya dan sinyal.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>EMI/EMC pra-kepatuhan; grounding loop; ferrite core; separation distance.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Amati perubahan noise pembacaan sensor ketika motor/inverter mulai dinyalakan. 2. Pisahkan rute kabel sinyal minimal 100 mm dari kabel daya motor. 3. Hubungkan pelindung kabel (shield) sesuai praktik pabrik.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Memindahkan kabel encoder sejauh 150 mm dari kabel keluaran PWM inverter menghilangkan lompatan angka posisi palsu yang sebelumnya terjadi hanya saat akselerasi puncak.</p>
-  <p><strong>Latihan:</strong> Mengapa banyak masalah 'bug aneh perangkat lunak' pada prototipe baru sebenarnya merupakan gangguan derau EMI dari switching kontaktor atau inverter?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan uji kepatuhan ruang anekoik bersertifikat CE/FCC.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menangani interaksi elektromagnetik lintas-domain pada unit fisik. Rujukan: [S4] Bab 9; [S5] Bab 6.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengikat kabel daya inverter dan kabel sensor analog dalam satu ikatan kabel rapi demi alasan kerapian visual.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Uji daya tahan (endurance / run-in test) dan stabilitas jangka panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjalankan prototipe selama ratusan hingga ribuan siklus untuk melihat gejala keausan dini, kelonggaran baut, dan drift sensor.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pencatatan tren arus motor, waktu siklus, suhu, dan tanda cat garis pada baut utama.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Run-in test; witness mark; drift trend; MTBF demonstration.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Beri garis spidol pengaman (witness mark) di seluruh baut struktural utama. 2. Jalankan operasi terus-menerus selama target durasi (misalnya 24–72 jam). 3. Periksa tren data sebelum dan sesudah uji.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Setelah 5.000 siklus uji daya tahan, tanda cat garis menunjukkan dua baut braket sensor bergeser 5° akibat getaran sehingga tim langsung menambahkan perekat ulir kekuatan sedang.</p>
-  <p><strong>Latihan:</strong> Sebutkan dua parameter sederhana yang dapat dicatat setiap jam selama uji endurance untuk mendeteksi keausan dini mekanik sebelum terjadi patah.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas perencanaan ukuran sampel uji keandalan statistik lanjut.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menguji perilaku stabilitas mekanik-elektrik seiring waktu. Rujukan: [S4] Bab 14; [S9] Bagian 4.7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menghentikan uji endurance hanya karena tidak ada kerusakan patah sambil mengabaikan kenaikan arus motor sebesar 20%.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Validasi batas keselamatan antarmuka dan pemulihan gangguan fisik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membuktikan langsung di mesin nyata bahwa seluruh rantai E-Stop, sakelar pintu, dan batas gerak bekerja sesuai rancangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Uji tekan E-Stop di kecepatan puncak, buka pintu saat siklus aktif, serta pemulihan aman pasca-alarm.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Stop time measurement; safe recovery; interlocking test; LOTO verification.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ukur jarak dan waktu henti aktual saat E-Stop ditekan pada kecepatan dan beban maksimum. 2. Pastikan mesin tidak melakukan gerakan menyentak tak terkendali ketika tombol dilepas atau di-reset.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Uji fisik menunjukkan katup buang udara gagal melepas tekanan dalam waktu kurang dari 0,5 s karena selang pembuangan terlalu kecil; perbaikan diameter selang langsung memangkas waktu henti menjadi 0,25 s.</p>
-  <p><strong>Latihan:</strong> Tuliskan satu skenario pemulihan pasca-E-Stop yang wajib diuji untuk memastikan mesin tidak langsung bergerak sendiri saat daya dihidupkan kembali.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Analisis SIL/PL detail tidak dibahas di sini (rujuk Buku 22).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memverifikasi desain fail-safe Bab 5.A di kondisi fisik sebenarnya. Rujukan: [S2] Klausul 7; [S9] Bagian 4.7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Hanya menguji tombol E-Stop saat mesin berada pada kecepatan rendah atau tanpa beban kerja.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 11: Dokumentasi Uji dan Manajemen Cacat (Defect Tracking)</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menyusun standar penulisan rencana uji, prosedur langkah demi langkah, laporan hasil bukti, dan pelacakan perbaikan cacat menurut prinsip ISO/IEC/IEEE 29119-3.</p>
-
-  <details>
-  <summary><h3>A. Struktur rencana uji (Test Plan) lintas-domain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menentukan ruang lingkup, fasilitas, peran penguji, jadwal, dan kriteria penghentian/lanjut pengujian sejak awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Cakupan uji, item di luar cakupan, peralatan terkalibrasi, kondisi lingkungan uji, dan penanggung jawab.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Master Test Plan; entry criteria; exit criteria; suspension criteria.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan syarat masuk (desain beku, perangkat terkalibrasi). 2. Rinci jadwal penggunaan rig HIL dan ruang uji suhu. 3. Tentukan syarat keluar yang tegas sebelum pengujian dinyatakan tuntas.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Test Plan memisahkan pengujian fungsional di bengkel, uji injeksi gangguan di rig HIL, dan uji ESS di ruang suhu sehingga pemesanan laboratorium berjalan tanpa bentrok jadwal.</p>
-  <p><strong>Latihan:</strong> Sebutkan dua syarat masuk (entry criteria) yang wajib dipenuhi sebelum prototipe boleh memasuki ruang uji thermal cycling ESS.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Mengadaptasi prinsip ISO/IEC/IEEE 29119-3 untuk sistem mekatronik industri.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan seluruh aktivitas uji dari Bab 7–10 ke satu dokumen induk. Rujukan: [S8] Klausul 6; [S9] Bagian 4.7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memulai pengujian di ruang uji mahal tanpa daftar kriteria lulus/gagal yang sudah disepakati bersama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menulis prosedur kasus uji yang dapat diulang (reproducible)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghasilkan instruksi uji rinci sehingga dua teknisi berbeda akan mendapatkan hasil ukur yang sama.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kondisi awal, daftar alat ukur, langkah aksi bernomor, nilai terukur, dan hasil diharapkan.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Test Case ID; precondition; steps; expected result; actual result; status (Pass/Fail/Blocked).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis setiap langkah dengan kalimat perintah tunggal. 2. Cantumkan nomor seri alat ukur dan tanggal jatuh tempo kalibrasinya. 3. Sediakan kolom tanda tangan penguji dan saksi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Langkah 'atur tegangan 21,6 V pada catu daya terkunci, jalankan 5 siklus penuh, lalu catat nilai tegangan minimum pada osiloskop kanal 1' memastikan pengujian selalu dapat diulang saat audit.</p>
-  <p><strong>Latihan:</strong> Perbaiki instruksi kabur berikut menjadi langkah prosedur uji yang dapat diulang: 'coba gangguan kabel sensor dan pastikan sistem aman'.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas bahasa pemrograman alat uji otomatis.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghilangkan bias interpretasi selama pelaksanaan pengujian lapangan. Rujukan: [S8] Klausul 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan langkah uji yang terlalu singkat sehingga bergantung pada ingatan satu insinyur senior saja.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pelaporan cacat (defect report) dan klasifikasi keparahan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mendokumentasikan temuan gagal dengan bukti lengkap agar tim desain dapat langsung mereproduksi akar masalahnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Judul ringkas, konfigurasi HW/SW, langkah reproduksi, log/foto bukti, serta tingkat keparahan (Critical/Major/Minor).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Defect Severity; Defect Priority; steps to reproduce; environment snapshot.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil foto, tangkapan layar osiloskop, atau log data saat gagal terjadi. 2. Catat persis versi firmware dan nomor seri unit. 3. Jangan menggabungkan dua gejala berbeda ke dalam satu laporan cacat.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Laporan yang menyertakan versi firmware v1.4.2, grafik tegangan 20,1 V saat gagal, dan suhu ruang 52 °C memungkinkan tim memperbaiki akar masalah dalam 1 jam dibanding seminggu menebak-nebak.</p>
-  <p><strong>Latihan:</strong> Bedakan antara tingkat keparahan (Severity) dan prioritas perbaikan (Priority) dengan memberikan satu contoh kasus mekatronik.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas administrasi alat pelacak tiket Jira atau sejenisnya.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan hasil gagal pengujian ke perbaikan desain dan pembaruan DFMEA. Rujukan: [S8] Klausul 8.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menulis laporan cacat hanya dengan kalimat 'kadang-kadang error saat dites tadi pagi' tanpa bukti versi atau log.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Analisis akar masalah terstruktur (5-Why dan diagram tulang ikan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mencegah perbaikan tambal sulam dengan menelusuri penyebab teknis maupun sistemik di balik kegagalan integrasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Diagram Ishikawa (Man, Machine, Method, Material, Measurement, Environment) dan tanya mengapa 5 kali.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Root Cause Analysis (RCA); 5-Why; containment action vs corrective action.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Lakukan tindakan penahanan sementara agar cacat tidak lolos ke pelanggan. 2. Telusuri rantai sebab sampai akar teknis yang dapat dikontrol. 3. Pastikan tindakan korektif mencegah kekambuhan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Akar masalah 'sekring putus' ternyata bukan sekring terlalu kecil, melainkan gesekan bantalan naik akibat pelumasan kurang pada suhu dingin yang menaikkan arus start motor.</p>
-  <p><strong>Latihan:</strong> Terapkan rantai 5-Why singkat pada kejadian: 'sinyal sensor pembacaan posisi berhenti berubah saat mesin beroperasi di ruang uji panas'.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas analisis kegagalan laboratorium destruktif SEM/EDS.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memastikan umpan balik pengujian memperkuat baris penyebab di DFMEA. Rujukan: [S4] Bab 13; [S1] Bagian 2.6.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Langsung mengganti komponen rusak dengan barang baru lalu menutup laporan tanpa menyelidiki mengapa ia rusak.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Laporan ringkasan uji (Test Summary Report) dan arsip bukti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Merangkum status kesiapan rilis produk secara ringkas bagi manajemen dan tim jaminan mutu.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Statistik jumlah uji, persentase lulus, daftar cacat tersisa dengan alasan risiko, dan rekomendasi Go/No-Go.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Test Summary Report; residual risk; deviation/waiver; record retention.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Rekap semua hasil uji dari HIL, ESS, dan integrasi fisik. 2. Tandai setiap cacat minor yang ditunda beserta batas waktu perbaikannya. 3. Arsipkan data mentah log agar siap ditinjau ulang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Test Summary Report satu halaman menyajikan grafik cakupan RTM 100%, nol cacat kritis terbuka, dan rekomendasi rilis produksi terbatas disertai pemantauan 50 unit pertama.</p>
-  <p><strong>Latihan:</strong> Daftar empat elemen informasi paling penting yang harus selalu muncul di halaman pertama sebuah Test Summary Report.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas audit regulasi hukum arsip jangka panjang.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup siklus dokumentasi pengujian integrasi. Rujukan: [S8] Klausul 9; [S9] Bagian 4.7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyajikan ratusan halaman log mentah tanpa ringkasan keputusan eksekutif yang jelas.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 12: Studi Kasus Terpadu — Modul Aktuator Pintu Cerdas</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mengintegrasikan seluruh konsep mulai dari pemetaan antarmuka, tabel DFMEA ringkas, pengujian HIL, hingga skrining ESS pada satu modul aktuator pintu industri.</p>
-
-  <details>
-  <summary><h3>A. Arsitektur dan boundary diagram modul aktuator pintu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mendefinisikan ruang lingkup fungsional satu modul aktuator pintu otomatis bertenaga 24 V DC dengan pengontrol servo dan sensor anti-jepit.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Subsistem motor BLDC, transmisi sabuk, papan driver/MCU, sensor posisi Hall, sakelar batas, dan antarmuka E-Stop.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kebutuhan utama: langkah 800 mm, waktu buka/tutup 1,5 s, gaya jepit maksimum di bawah 150 N.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Petakan semua aliran daya 24 V, sinyal Hall, dan gaya mekanik pada boundary diagram. 2. Identifikasi batas tanggung jawab antara modul pintu dan kontroler lini utama.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Lima hubungan eksternal utama mencakup daya 24 V DC, sinyal perintah buka/tutup, rantai E-Stop perangkat keras, beban gaya pintu 18 kg, serta suhu ruang pabrik 10–45 °C.</p>
-  <p><strong>Latihan:</strong> Tambahkan satu antarmuka derau lingkungan yang relevan bila pintu tersebut dipasang pada ruang pencucian bertekanan tinggi.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Studi kasus rekayasa hipotetis realistis berbasis standar industri.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 1–2 pada satu produk nyata yang lengkap. Rujukan: [S1] Bagian 2.2; [S10] Bagian 3.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Melewatkan efek inersia daun pintu terhadap lonjakan arus pengereman driver.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh pengisian baris DFMEA lintas-domain dan skor AP</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memperagakan pengisian empat baris kritis yang melibatkan interaksi mekanik, elektrik, dan perangkat lunak.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Mode gagal: pin konektor Hall kendor, arus anti-jepit terlambat terbaca, kabel daya putus, dan sensor macet.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Format kolom: Fungsi, Mode Gagal, Efek Sistem, S, Penyebab, O, Kontrol, D, RPN, dan AP.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi dampak terhadap pengguna terlebih dahulu untuk menetapkan S. 2. Pastikan penyebab mencakup interaksi antar-domain. 3. Prioritaskan baris dengan skor AP High (H).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Baris 'gaya anti-jepit tidak membatasi arus saat ada hambatan' dinilai S = 9 (keselamatan), O = 4, D = 5 (RPN = 180, AP = High) karena efeknya berisiko menjepit tangan operator.</p>
-  <p><strong>Latihan:</strong> Susun satu baris DFMEA lengkap (Fungsi, Mode Gagal, Efek, Penyebab, S/O/D, RPN) untuk kegagalan 'sabuk penggerak selip akibat terkena oli'.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Hanya menyajikan baris contoh utama; tidak memaparkan ratusan baris produk lengkap.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan metodologi Bab 3–4 secara utuh. Rujukan: [S1] Bagian 2.5; [S2] Klausul 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menulis penyebab terlalu umum seperti 'kesalahan manusia' atau 'komponen rusak'.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Desain rencana uji HIL dan anggaran waktu real-time</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menerjemahkan baris risiko tinggi DFMEA menjadi kasus uji otomatis pada rig HIL dengan waktu langkah 1,0 ms.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Daftar uji injeksi FIU: sensor Hall putus, stall mekanik tiba-tiba, brownout 15 V, dan timeout komunikasi.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>T_s = 1.000 µs; pemanfaatan CPU target di bawah 80%.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Petakan setiap baris AP High menjadi minimal satu skrip uji HIL. 2. Verifikasi margin waktu hitung model beban pintu tidak melewati 800 µs.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pada rig HIL dengan T_tot = 660 µs (66,0%), injeksi hambatan pintu memicu lonjakan arus di atas ambang dan membuktikan firmware membalik arah gerak dalam 38 ms.</p>
-  <p><strong>Latihan:</strong> Sebutkan dua kasus uji keamanan yang paling masuk akal dijalankan pada rig HIL sebelum pintu fisik seberat 18 kg dirakit.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas kode pemrograman simulasi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan DFMEA Bab 12.B dengan arsitektur HIL Bab 7–8. Rujukan: [S5] Bab 10; [S8] Klausul 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Tidak menguji kasus pintu terhenti tepat di tengah lintasan saat tegangan turun mendadak.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Profil ESS thermal cycling dan getaran acak untuk produksi awal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menetapkan parameter skrining untuk 30 unit batch pilot guna menangkap cacat perakitan sebelum rilis pelanggan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Profil 10 siklus suhu −20 °C sampai +85 °C serta getaran acak 4,5 G_rms 10 menit per sumbu.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>AF Arrhenius = 26,03 (40→85 °C); AF Coffin-Manson = 9,0 (ΔT 35→105 °C).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Lakukan uji fungsi penuh aktif saat suhu di kedua ujung ekstrem. 2. Lakukan analisis akar masalah terhadap setiap unit yang gagal skrining.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Faktor percepatan Arrhenius 26,03 dan Coffin-Manson 9,0 membantu memverifikasi ketahanan solder dan konektor batch pilot dalam waktu kurang dari satu minggu kerja.</p>
-  <p><strong>Latihan:</strong> Jelaskan langkah apa yang harus dilakukan bila 6 dari 30 unit pilot gagal skrining akibat konektor sensor kendor saat getaran.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan uji kualifikasi keandalan tahunan penuh.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan metode ESS Bab 9 pada kasus nyata. Rujukan: [S6] Klausul 5; [S7] Klausul 6.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Meloloskan unit yang sempat error sesaat saat dingin hanya karena normal kembali ketika dites di suhu ruang.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Rekonsiliasi RTM dan keputusan gerbang kesiapan rilis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menyimpulkan status akhir seluruh bukti pengujian studi kasus terhadap kriteria kelulusan proyek.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pemeriksaan kelengkapan bukti HIL, ESS, uji fisik termal, dan nol cacat kritis terbuka.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Matriks RTM akhir; persentase cakupan 100% item keselamatan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cocokkan seluruh baris AP High terhadap nomor laporan uji lulus. 2. Catat pembaruan skor D revisi pasca-pengujian. 3. Terbitkan rekomendasi Go/No-Go.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Setelah seluruh 4 baris AP High terverifikasi lulus lewat bukti HIL dan uji E-Stop fisik, skor D turun dari 5–6 menjadi 2–3 sehingga status AP berubah aman dan proyek diizinkan masuk produksi.</p>
-  <p><strong>Latihan:</strong> Buat daftar periksa singkat 4 item yang akan Anda tanda tangani sebelum mengizinkan batch pilot 30 unit dikirim ke lokasi pelanggan.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup audit komersial pabrik.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup studi kasus utama dan menyiapkan pendalaman analisis keandalan di bab berikut. Rujukan: [S8] Klausul 9; [S9] Bagian 4.7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan pembaruan balik kolom hasil di tabel DFMEA setelah laporan uji diterbitkan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 13: Integrasi DFMEA dengan FTA (Fault Tree Analysis) — Pengantar</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menunjukkan cara menggabungkan pendekatan bottom-up DFMEA dengan pendekatan top-down FTA untuk melacak kombinasi kegagalan ganda.</p>
-
-  <details>
-  <summary><h3>A. Bottom-up (DFMEA) versus top-down (FTA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memahami kapan metode induktif tabel tidak cukup dan perlu dilengkapi pohon kegagalan deduktif.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>DFMEA menelusuri 'jika komponen X gagal, apa efeknya?'; FTA menelusuri 'bagaimana kejadian bahaya Y bisa terjadi?'.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Top event; gerbang logika AND dan OR; basic event.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan DFMEA untuk menyisir semua komponen dan antarmuka secara menyeluruh. 2. Gunakan FTA untuk beberapa kejadian puncak keselamatan atau downtime terparah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> DFMEA dapat menangkap kegagalan sensor tunggal, sedangkan FTA langsung menampakkan bahwa bahaya besar baru terjadi bila sensor utama macet DAN sakelar cadangan juga gagal secara bersamaan.</p>
-  <p><strong>Latihan:</strong> Berikan satu contoh kejadian puncak (top event) pada sistem mekatronik yang membutuhkan gerbang AND pada diagram FTA.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan hanya pengantar FTA; perhitungan kuantitatif kompleks ada di rumpun Analisis Kegagalan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memperluas sudut pandang analisis risiko dari Bab 4. Rujukan: [S2] Klausul 4; [S4] Bab 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba menggambar satu diagram FTA raksasa untuk seluruh fitur mesin sehingga diagram tidak terbaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Konstruksi gerbang logika AND dan OR sederhana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung peluang sederhana kejadian puncak dari dua kejadian dasar independen.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Gerbang OR: P(A ∪ B) = P(A) + P(B) − P(A)P(B); gerbang AND: P(A ∩ B) = P(A)·P(B).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Minimum cut set; single-point of failure (SPOF).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi kejadian dasar pada cabang pohon. 2. Hubungkan dengan AND bila keduanya wajib terjadi bersamaan, dan OR bila salah satu sudah cukup memicu kejadian atas.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Jika dua sensor independen masing-masing berpeluang gagal 0,02, maka kegagalan bersama pada gerbang AND turun menjadi 0,02 × 0,02 = 0,0004 (0,04%).</p>
-  <p><strong>Latihan:</strong> Hitung peluang terjadinya kegagalan puncak pada gerbang OR jika dua subsistem seri independen masing-masing berpeluang gagal 0,01.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Mengasumsikan kejadian dasar saling bebas secara statistik.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan nilai kuantitatif redundansi paralel. Rujukan: [S4] Bab 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan fakta bahwa kegagalan sebab bersama (seperti banjir air atau mati listrik) merusak asumsi independensi gerbang AND.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengidentifikasi titik kegagalan tunggal (SPOF)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memanfaatkan cut set orde-1 pada FTA untuk menemukan komponen tunggal yang langsung melumpuhkan fungsi kritis.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pemindaian seluruh jalur gerbang OR yang langsung mengarah ke kejadian puncak.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Single-Point of Failure (SPOF); cut set order-1.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tandai semua basic event yang sendirian sudah memicu top event. 2. Berikan prioritas perlindungan desain atau pengawasan diagnostik pada setiap SPOF yang teridentifikasi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Analisis mengungkap dua sensor optik redundan ternyata menggunakan satu regulator daya 5 V yang sama sehingga regulator tersebut menjadi SPOF tersembunyi.</p>
-  <p><strong>Latihan:</strong> Jelaskan mengapa dua jalur perangkat lunak berbeda yang berjalan di atas satu mikrokontroler yang sama tetap memiliki SPOF pada perangkat keras CPU-nya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas algoritma reduksi pohon Boolean tingkat lanjut.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memperkuat kualitas pemetaan desain fail-safe. Rujukan: [S4] Bab 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyebut sistem bersifat redundan padahal masih ada konektor induk tunggal di jalur bersama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kegagalan sebab bersama (Common Cause Failure / CCF)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengenali mekanisme tunggal seperti panas, getaran, atau kesalahan pemrograman yang mematikan beberapa kanal redundan sekaligus.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Penyebab umum CCF: lingkungan ekstrem, catu daya tunggal, batch komponen cacat, atau bug perangkat lunak kembar.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Common Cause Failure (CCF); diversitas desain (hardware/software diversity).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa kesamaan pemasok, lokasi fisik, dan lingkungan antar-kanal paralel. 2. Gunakan rute kabel terpisah atau teknologi sensor berbeda bila dampak keselamatan sangat tinggi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Dua kabel komunikasi jaringan diletakkan berdampingan di satu pipa lantai sehingga satu kejadian terjepit forklift langsung memutus kedua kanal redundan secara serentak.</p>
-  <p><strong>Latihan:</strong> Sebutkan dua tindakan desain praktis untuk mengurangi risiko kegagalan sebab bersama pada sistem catu daya ganda.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemodelan faktor beta kuantitatif IEC 61508 (cakupan Buku 22).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup celah analisis independensi naif pada gerbang AND. Rujukan: [S4] Bab 7; [S2] Klausul 6.3.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggandakan jumlah sensor persis sama di lokasi yang sama persis dan mengira keamanan naik seribu kali lipat.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menyelaraskan temuan FTA kembali ke tabel DFMEA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjaga konsistensi dua arah agar tidak ada kejadian dasar FTA yang luput dari daftar tindakan DFMEA.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pencocokan kode ID antara basic event FTA dan penyebab kegagalan DFMEA.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Cross-check matrix; sinkronisasi skor S dan O.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Bandingkan seluruh minimum cut set orde-1 dan orde-2 terhadap kolom Penyebab DFMEA. 2. Tambahkan baris baru DFMEA jika FTA mengungkap jalur gagal yang sebelumnya belum tercantum.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Hasil tinjauan silang menambahkan baris DFMEA baru mengenai korosi bersama pada dua soket paralel di area lembap yang awalnya dianggap independen.</p>
-  <p><strong>Latihan:</strong> Apa manfaat menggabungkan DFMEA dan FTA dibanding hanya memilih salah satu metode saja untuk produk mekatronik kompleks?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sertifikasi keselamatan fungsional penuh.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan kedua perspektif analisis sebelum membahas peran pemasok di Bab 14. Rujukan: [S2] Klausul 4; [S4] Bab 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Membiarkan dokumen FTA dan DFMEA dikerjakan dua tim berbeda tanpa pernah dicocokkan silang.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 14: Manajemen Keandalan Pemasok dan Komponen Beli-Jadi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas strategi memeriksa klaim MTBF pemasok, meminta ringkasan DFMEA subsistem, dan menetapkan persyaratan uji penerimaan komponen.</p>
-
-  <details>
-  <summary><h3>A. Membaca kritis klaim MTBF dan B10 dari lembar data pemasok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memverifikasi kondisi uji, suhu acuan, dan asumsi siklus di balik angka keandalan katalog vendor.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Perbedaan kondisi laboratorium bersih 25 °C dibanding lantai pabrik berdebu 50 °C.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>MTBF, MTTF, B10 life, kondisi referensi (ambient, duty cycle).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Jangan menerima angka MTBF tanpa mengetahui metode hitung dan suhu acuannya. 2. Sesuaikan ekspektasi umur pakai dengan kondisi kerja dan derating aktual mesin.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Sebuah catu daya mencantumkan MTBF 500.000 jam pada suhu 25 °C dan beban 50%; ketika dijalankan pada 60 °C dan beban 90%, umur kapasitor internalnya turun jauh lebih cepat dari klaim katalog.</p>
-  <p><strong>Latihan:</strong> Tulis dua pertanyaan teknis wajib yang perlu diajukan kepada pemasok aktuator saat mereka mengklaim umur pakai 20 juta siklus.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas klausul hukum garansi komersial.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan pemodelan keandalan sistem ke data masukan pemasok. Rujukan: [S4] Bab 9.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan angka MTBF katalog suhu 25 °C langsung ke perhitungan keandalan kabinet tertutup bersuhu 55 °C.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun antarmuka permintaan DFMEA dengan pemasok (black-box)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menyepakati informasi kegagalan kritis yang wajib dibagikan vendor tanpa melanggar kerahasiaan desain internal mereka.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pendekatan interface DFMEA: vendor bertanggung jawab internal, integrator mengelola batas antarmuka dan efek sistem.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Black-box component; Interface Control Document (ICD); batas tegangan/torsi/termal.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kirimkan dokumen batas lingkungan dan profil beban nyata kepada vendor. 2. Minta vendor mengonfirmasi mode gagal apa saja yang bisa keluar melalui konektor daya atau sinyal.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Meski pemasok enggan membuka skema papan internal motor driver, mereka wajib mengonfirmasi bahwa saat proteksi arus lebih aktif, sinyal Fault Output berubah menjadi aktif-rendah dalam kurang dari 5 ms.</p>
-  <p><strong>Latihan:</strong> Sebutkan tiga jenis informasi batas antarmuka yang wajib dicantumkan di ICD ketika memesan modul sensor cerdas dari pihak ketiga.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perjanjian kerahasiaan NDA hukum.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan konsep boundary diagram Bab 2 pada rantai pasok komponen. Rujukan: [S1] Bagian 1.4; [S9] Bagian 4.5.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Membiarkan pemasok menebak sendiri suhu ruang, getaran rangka, atau lonjakan beban mesin tempat produknya akan dipasang.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Uji penerimaan barang masuk (incoming inspection) untuk risiko tinggi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menetapkan pemeriksaan cepat bagi komponen berisiko tinggi agar cacat lot produksi tidak masuk ke lini perakitan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pemeriksaan dimensi kritis, uji tegangan isolasi sampel, atau uji nyala singkat.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>AQL sampling; batch traceability; certificate of conformance (CoC).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Fokuskan inspeksi ketat hanya pada komponen dengan riwayat gagal atau dampak AP High. 2. Catat nomor lot/batch agar mudah dilacak bila terjadi kegagalan lapangan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Setelah menemukan satu lot konektor dengan pegas kontak longgar, tim menetapkan pemeriksaan gaya cabut sampel 5 buah per kotak kedatangan hingga tiga lot berikutnya bebas cacat.</p>
-  <p><strong>Latihan:</strong> Mengapa pencatatan nomor lot pemasok sangat penting ketika satu komponen gagal pada tahap uji ESS batch pilot?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan tabel sampling statistik MIL-STD-105E.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melindungi mutu masukan sebelum proses integrasi fisik. Rujukan: [S4] Bab 15.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Melakukan inspeksi visual saja pada komponen elektronik tanpa menguji parameter elektrik atau mekanik kritisnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Evaluasi risiko komponen sumber tunggal (single-source)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengantisipasi dampak penghentian pasokan (EOL/obsolescence) dan perbedaan perilaku saat harus berganti pemasok pengganti.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Persyaratan uji ulang regresi ketika komponen kritis diganti dengan produk setara dari merek lain.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Drop-in replacement; pin-to-pin compatibility; qualification delta test.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tandai komponen unik berisiko pasokan tinggi. 2. Sebelum menyetujui merek pengganti, jalankan uji delta pada antarmuka listrik, termal, dan perangkat lunak.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Penggantian IC regulator tegangan 'setara' dari pemasok lain ternyata memiliki impedansi keluaran sedikit berbeda sehingga memicu osilasi saat suhu di bawah 0 °C.</p>
-  <p><strong>Latihan:</strong> Jelaskan mengapa dua komponen yang dinyatakan 'pin-to-pin compatible' di katalog tetap memerlukan uji integrasi ulang sebelum dipakai di lini produksi.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup manajemen stok rantai pasok.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjaga kontinuitas keandalan lintas revisi manufaktur. Rujukan: [S9] Bagian 5.5.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengizinkan bagian pembelian mengganti merek komponen kritis di tengah jalan tanpa pemberitahuan kepada tim rekayasa.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pelajaran lapangan (FRACAS) sebagai umpan balik DFMEA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menggunakan sistem pelaporan dan tindakan korektif lapangan untuk menyempurnakan edisi DFMEA proyek berikutnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Siklus tertutup: lapor gagal → analisis akar → perbaiki desain → perbarui daftar periksa dan DFMEA.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>FRACAS (Failure Reporting, Analysis, and Corrective Action System); field failure rate.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kelompokkan laporan keluhan lapangan berdasarkan mode gagal dan nomor seri. 2. Hitung frekuensi kejadian nyata dan bandingkan dengan skor Occurrence awal DFMEA.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Data FRACAS mengungkap tiga kerusakan seal akibat pembersih kimia pabrik yang sebelumnya tidak masuk dalam faktor derau P-Diagram; data tersebut langsung ditambahkan ke templat DFMEA perusahaan.</p>
-  <p><strong>Latihan:</strong> Uraikan bagaimana data lapangan tahun pertama dapat memperbaiki keakuratan skor Occurrence pada proyek mesin generasi kedua.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas administrasi layanan purnajual.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadikan keandalan sebagai proses pembelajaran berkelanjutan. Rujukan: [S4] Bab 13; [S1] Bagian 2.6.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpan data klaim garansi di divisi layanan pelanggan saja tanpa pernah dibagikan kembali ke tim perancang.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 15: Pengujian Interaksi Perangkat Lunak dan Mekanika Lanjut</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mengulas pengujian kondisi sudut batas (edge case) yang muncul dari ketidaksesuaian waktu respon, resonansi mekanik, dan pemulihan state machine.</p>
-
-  <details>
-  <summary><h3>A. Pengujian kondisi batas gerak dan transisi kecepatan ekstrem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memverifikasi keamanan dan kestabilan saat aktuator mencapai batas langkah, kecepatan maksimum, atau berhenti mendadak.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Uji benturan soft-limit, pembalikan arah mendadak, dan lonjakan arus pengereman regeneratif.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Overshoot; settling time; regenerative voltage bus; soft-limit vs hard-stop.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Uji pergerakan dari kecepatan lambat hingga puncak mendekati kedua ujung langkah. 2. Pantau lonjakan tegangan bus DC saat motor melakukan pengereman keras.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pengereman penuh motor vertikal dari kecepatan 100% menaikkan tegangan bus DC dari 24 V menjadi 36 V; uji ini memastikan resistor rem (dump resistor) bekerja sebelum batas proteksi driver trip.</p>
-  <p><strong>Latihan:</strong> Sebutkan dua gejala mekanik atau elektrik yang harus dipantau saat menguji pembalikan arah motor servo secara tiba-tiba pada beban penuh.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perancangan rangkaian resistor rem.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi pengujian fisik Bab 10 dengan skenario ekstrem. Rujukan: [S5] Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Hanya menguji gerakan maju-mundur pelan di tengah ruang kerja tanpa pernah menguji pengereman beban puncak.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Deteksi resonansi mekanik akibat loop kendali digital</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengenali getaran frekuensi tinggi yang muncul ketika kekakuan mekanik rangka berinteraksi dengan gain kontroler.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Frekuensi resonansi mekanik versus bandwidth loop posisi/kecepatan dan filter takik (notch filter).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Resonance peak; notch filter; phase margin; vibration amplitude.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Naikkan gain kendali bertahap sambil mendengarkan suara dengungan atau memantau akselerometer. 2. Bila muncul puncak getaran tajam, turunkan bandwidth atau pasang filter takik pada frekuensi terkait.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Sebuah meja X-Y berbunyi melengking pada 145 Hz saat loop kecepatan dipercepat; penyesuaian notch filter pada 145 Hz langsung menghilangkan getaran tanpa menurunkan kekakuan posisi.</p>
-  <p><strong>Latihan:</strong> Mengapa mengganti kopling lentur menjadi kopling kaku dapat memicu perubahan frekuensi resonansi yang mengharuskan penyetelan ulang parameter kontroler?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan fungsi alih Laplace atau diagram Bode.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan wujud nyata kopling erat antara domain mekanik dan kontrol perangkat lunak. Rujukan: [S5] Bab 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengatasi getaran resonansi mekanik hanya dengan mengencangkan baut berulang-ulang tanpa memeriksa gain kontroler.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Uji kelelahan state machine dan kondisi balap (race condition)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memaksa pengontrol menerima dua sinyal berlawanan atau berurutan sangat cepat guna mengungkap bug logika tersembunyi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Tombol Start dan Stop ditekan bersamaan, sensor memicu ganda dalam 1 ms, dan urutan sinyal datang terbalik.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>State machine; race condition; edge trigger; mutex/prioritas stop.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Daftar seluruh transisi tidak normal antar-status (Idle, Running, Pause, Fault). 2. Uji kombinasi penekanan tombol simultan dan gangguan sinyal saat tepat berada di titik transisi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Menekan tombol Pause tepat 10 ms sebelum sensor akhir siklus aktif membuat mesin berhenti permanen menunggu perintah yang sudah terlewat; uji state machine menutup celah transisi tersebut.</p>
-  <p><strong>Latihan:</strong> Mengapa kondisi 'dua sinyal bertentangan masuk secara bersamaan' (misalnya perintah buka dan tutup aktif) wajib selalu mengutamakan kondisi aman (stop/hold)?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas bahasa pemodelan formal UML Statechart.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memperdalam pengujian logika perangkat lunak pada mesin nyata. Rujukan: [S8] Klausul 7; [S5] Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Hanya menjalankan urutan 'jalan mulus normal' (happy path) saat menguji logika operasi mesin.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Validasi pemulihan data dan perilaku restart pasca-kegagalan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan sistem kembali ke kondisi stabil yang dapat diprediksi setelah listrik padam atau gangguan reset CPU.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pencegahan gerakan tak terduga saat reboot, verifikasi keutuhan parameter tersimpan (CRC), dan homing terkendali.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Power-loss recovery; CRC check; safe homing; default fallback parameter.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Matikan daya secara tiba-tiba tepat saat mesin berada di tengah langkah. 2. Hidupkan kembali dan verifikasi bahwa mesin menunggu perintah operator serta tidak langsung melanjutkan gerakan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Menambahkan checksum CRC-16 pada blok parameter tersimpan memastikan jika listrik padam saat menulis memori, perangkat lunak mendeteksi data rusak dan memuat nilai default aman.</p>
-  <p><strong>Latihan:</strong> Sebutkan satu bahaya keselamatan yang terjadi jika mesin industri langsung melanjutkan sisa langkah siklus sebelumnya secara otomatis begitu listrik pabrik menyala kembali.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kode sumber driver EEPROM/Flash.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjamin ketahanan operasional harian di lingkungan listrik pabrik nyata. Rujukan: [S4] Bab 10; [S5] Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan pengontrol selalu dimatikan secara tertib melalui tombol menu Shutdown.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pengujian kompatibilitas mundur pembaruan firmware (OTA/update)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjamin pembaruan perangkat lunak lapangan tidak merusak fungsi perangkat keras revisi lama yang sudah beroperasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Matriks kombinasi revisi papan PCB versus versi firmware dan mekanisme rollback aman.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Backward compatibility; version matrix; rollback mechanism; golden image.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Uji pembaruan firmware baru pada minimal satu unit perangkat keras revisi tertua yang masih didukung. 2. Uji simulasi kegagalan pembaruan (cabut daya saat unggah) untuk memastikan mekanisme rollback bekerja.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Firmware v2.1 yang menaikkan laju baca sensor bekerja baik di PCB revisi C, tetapi gagal di PCB revisi A karena perbedaan chip analog; matriks kompatibilitas langsung memblokir pembaruan keliru tersebut.</p>
-  <p><strong>Latihan:</strong> Jelaskan risiko utama bila pembaruan perangkat lunak lapangan tidak dilengkapi fitur kembali ke versi sebelumnya (rollback).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas keamanan kriptografi tanda tangan firmware.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjaga keandalan lintas siklus hidup produk. Rujukan: [S8] Klausul 8; [S9] Bagian 5.5.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menguji firmware terbaru hanya pada unit prototipe terbaru lalu menyebarkannya ke seluruh unit lama di lapangan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 16: Kesalahan Umum dan Audit Mutu Proyek Integrasi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merangkum pola kesalahan paling sering terjadi pada proyek DFMEA dan pengujian integrasi beserta daftar periksa audit mandiri.</p>
-
-  <details>
-  <summary><h3>A. Lima kesalahan klasik saat menyusun DFMEA lintas-domain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengenali jebakan yang membuat tabel DFMEA hanya menjadi dokumen formalitas tanpa mencegah kegagalan nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Dikerjakan satu orang saja, menyalin DFMEA lama mentah-mentah, mengabaikan SW, menilai S dari kemudahan deteksi, dan aksi tanpa tenggat.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Anti-pattern DFMEA; quality gate review.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Audit sampel 10 baris DFMEA secara acak untuk memeriksa keterlibatan lintas disiplin. 2. Pastikan setiap baris risiko tinggi memiliki pemilik aksi tunggal dan metode verifikasi terukur.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Satu proyek kehilangan 3 minggu commissioning karena DFMEA dikerjakan hanya oleh insinyur mekanik tanpa pernah mengundang tim perangkat lunak untuk memeriksa timeout sensor.</p>
-  <p><strong>Latihan:</strong> Pilih dua kesalahan klasik di atas yang paling sering ditemui pada tim kecil dan jelaskan cara mencegahnya dengan rapat 30 menit.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup audit sertifikasi manajemen mutu eksternal.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memberikan cermin evaluasi diri atas materi Bab 1–5. Rujukan: [S1] Bagian 1.4; [S2] Klausul 5.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap dokumen DFMEA yang tebal dan ratusan baris otomatis bermutu tinggi tanpa memeriksa kedalaman interaksinya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kesalahan umum saat merancang dan menjalankan pengujian integrasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghindari pemborosan waktu laboratorium akibat kurangnya persiapan kriteria lulus, alat ukur, dan isolasi masalah.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Uji tanpa batas angka lulus/gagal, mengubah dua variabel sekaligus saat troubleshooting, dan mengabaikan kalibrasi alat.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>One-factor-at-a-time (OFAT); calibration status; test readiness review (TRR).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Lakukan Test Readiness Review (TRR) singkat 1 hari sebelum memakai ruang uji. 2. Ubah hanya satu parameter dalam satu kali percobaan agar sebab perubahan terlihat jelas.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Ketika teknisi sekaligus mengganti kabel berpelindung dan menaikkan nilai filter perangkat lunak, keduanya memang menghilangkan gangguan, tetapi tim tidak pernah tahu mana penyebab sebenarnya.</p>
-  <p><strong>Latihan:</strong> Jelaskan mengapa melakukan pemeriksaan kesiapan uji (TRR) selama 20 menit dapat menghemat berjam-jam waktu sewa ruang uji suhu.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teknik desain eksperimen faktorial penuh.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi disiplin pengujian Bab 7–11. Rujukan: [S8] Klausul 6; [S4] Bab 14.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyewa ruang uji getaran atau suhu mahal tanpa terlebih dahulu memastikan kabel pengukur berfungsi baik.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengelola tekanan jadwal rilis tanpa mengorbankan uji kritis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menyusun urutan prioritas pemotongan ruang lingkup uji yang rasional apabila waktu menuju rilis produksi menjadi sempit.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Uji wajib tidak boleh dipotong (keselamatan, antarmuka kritis, thermal soak); uji kosmetik/minor dapat dijadwalkan paralel.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Risk-based testing; test deferral; sign-off manajemen untuk risiko tersisa.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Urutkan seluruh kasus uji dari skor AP High hingga Low. 2. Bila jadwal terpaksa diperpendek, tunda hanya uji Low dan catat risiko sisa secara tertulis untuk ditandatangani manajemen.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Saat jadwal pengiriman maju 1 minggu, tim tetap menuntaskan seluruh uji rantai E-Stop dan ketahanan termal 24 jam, sementara uji tampilan warna minor pada layar HMI ditunda ke pembaruan berikutnya.</p>
-  <p><strong>Latihan:</strong> Jika Anda hanya punya waktu tersisa 2 hari sebelum rilis, sebutkan dua pengujian mana yang tetap wajib dilaksanakan dan satu yang relatif aman ditunda.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas negosiasi kontrak jadwal komersial.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Membantu pengambilan keputusan praktis di akhir siklus proyek. Rujukan: [S8] Klausul 9; [S9] Bagian 4.7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memotong pengujian keselamatan dan daya tahan termal di akhir proyek hanya karena pengujian dasar menghabiskan waktu terlalu lama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Daftar periksa audit mandiri dokumen DFMEA dan RTM</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menyediakan 8 titik pemeriksaan cepat untuk menilai kelengkapan dan konsistensi dokumen keandalan sebelum tinjauan desain.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kelengkapan boundary diagram, keselarasan RTM, bukti uji baris High, kejelasan satuan, dan tanggal revisi terbaru.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Checklist lulus/perlu perbaikan; audit trail.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Beri tanda periksa untuk tiap poin dari 1 sampai 8. 2. Tunda persetujuan desain jika salah satu poin keselamatan atau ketertelusuran utama masih berstatus gagal.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pemeriksaan mandiri dalam 15 menit menemukan 3 baris kebutuhan baru belum memiliki tautan kasus uji di RTM sehingga langsung dilengkapi sebelum rapat tinjauan dimulai.</p>
-  <p><strong>Latihan:</strong> Tambahkan dua poin audit khusus yang relevan untuk mesin mekatronik yang beroperasi di area luar ruangan basah dan berdebu.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Digunakan sebagai panduan internal tim rekayasa.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Merangkum standar mutu dari seluruh bab sebelumnya. Rujukan: [S1] Bagian 2; [S8] Klausul 6–9.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyerahkan berkas tinjauan desain tanpa menjalankan pemeriksaan silang ID antara DFMEA dan RTM terlebih dahulu.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Membangun budaya terbuka dalam pelaporan kegagalan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mendorong tim teknik melaporkan gejala gagal lebih awal di fase desain ketimbang menutupinya sampai unit tiba di pelanggan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Fokus pada perbaikan sistem dan proses (bukan mencari kambing hitam individu) saat terjadi gagal uji.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Blameless post-mortem; early defect detection cost curve (rule of 10).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Rayakan temuan bug kritis pada rig HIL sebagai penghematan biaya besar. 2. Dokumentasikan pelajaran singkat satu paragraf setelah setiap kegagalan besar selesai diatasi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Satu cacat sensor yang ditemukan di rig HIL menghabiskan biaya perbaikan kecil dalam hitungan jam, dibanding biaya penarikan massal dan kehilangan kepercayaan pelanggan di lapangan.</p>
-  <p><strong>Latihan:</strong> Jelaskan hubungan antara kurva biaya perbaikan cacat terhadap waktu dan pentingnya mendorong pelaporan awal kegagalan uji.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas teori manajemen sumber daya manusia.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup evaluasi mutu organisasi sebelum memasuki sintesis masa depan di Bab 17–18. Rujukan: [S4] Bab 1; [S9] Bagian 5.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyalahkan penguji saat menemukan kegagalan di laboratorium sehingga tim menjadi enggan mencatat gangguan intermiten.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 17: Tren Pengujian Integrasi — Digital Twin dan Prediktif</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini meninjau perkembangan teknologi pengujian sistem mekatronik seperti kembar digital, automasi uji berbasis skenario, dan pemantauan kesehatan armada.</p>
-
-  <details>
-  <summary><h3>A. Digital twin sebagai evolusi lanjutan rig HIL</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghubungkan data operasional unit nyata di lapangan untuk memperbarui parameter model plant pada simulasi rekayasa.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Umpan balik data arus, getaran, dan suhu nyata untuk meningkatkan ketepatan simulasi model.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Digital twin; model updating; closed-loop engineering.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kumpulkan data operasional penting dari unit pilot. 2. Bandingkan respons nyata terhadap prediksi model HIL lama. 3. Perbarui parameter gesekan dan inersia agar generasi pengujian berikutnya lebih akurat.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Data suhu motor lapangan selama 3 bulan menunjukkan gesekan rel naik 18% di lingkungan berdebu; nilai tersebut dimasukkan ke model digital twin agar uji daya tahan berikutnya jauh lebih realistis.</p>
-  <p><strong>Latihan:</strong> Jelaskan perbedaan praktis antara simulasi model fisika luring statis dan digital twin yang diperbarui oleh data nyata lapangan.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas infrastruktur awan komputasi besar.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memperluas konsep HIL Bab 7 menuju siklus hidup operasi penuh. Rujukan: [S5] Bab 10; [S10] Bagian 5.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyebut setiap gambar CAD 3D biasa sebagai 'digital twin' meski tidak memiliki model perilaku fisika maupun aliran data lapangan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Integrasi CI/CD untuk pengujian regresi perangkat lunak-perangkat keras</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjalankan kompilasi otomatis dan uji HIL terjadwal setiap kali ada perubahan kode firmware di repositori.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pipa otomatis: commit kode → build → uji unit/SIL → unggah ke rig HIL malam hari → laporan pagi.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Hardware-in-the-loop CI/CD; nightly build; automated flashing.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pisahkan pengujian perangkat lunak murni (cepat) dari uji HIL (terjadwal malam). 2. Gunakan skrip otomatis untuk mem-flash pengontrol target dan membaca ringkasan lulus/gagal.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Dengan pipa otomatis, regresi pada komunikasi CAN atau waktu respons E-Stop terdeteksi pada hari yang sama ketika kode diubah, bukan dua bulan kemudian menjelang pengiriman.</p>
-  <p><strong>Latihan:</strong> Sebutkan satu kendala fisik utama saat mengotomatisasi uji HIL secara penuh di dalam pipa CI/CD dibanding pengujian perangkat lunak murni di server.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas konfigurasi alat Jenkins atau GitLab.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan otomasi uji Bab 8.E dengan pengembangan perangkat lunak modern. Rujukan: [S8] Klausul 7; [S10] Bagian 4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menjalankan pengujian perangkat keras berat secara serentak tanpa manajemen antrean eksklusif pada rig HIL.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pemantauan kesehatan sistem (PHM) untuk deteksi dini keausan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memanfaatkan sensor internal yang sudah ada untuk memperkirakan penurunan kinerja sebelum terjadi kerusakan mendadak.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Analisis tren arus puncak, waktu gerak langkah, dan suhu internal sebagai indikator kesehatan komponen.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Prognostics and Health Management (PHM); Remaining Useful Life (RUL); anomaly threshold.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan batas dasar (baseline) kinerja saat unit baru selesai SAT. 2. Pantau pergeseran bertahap parameter kunci. 3. Terbitkan peringatan perawatan sebelum batas trip gagal tercapai.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Kenaikan bertahap arus rata-rata aktuator sebesar 12% selama empat bulan menandakan pelumas rel mulai mengering sehingga pembersihan terjadwal dapat dilakukan saat libur akhir pekan.</p>
-  <p><strong>Latihan:</strong> Sebutkan dua sinyal sederhana yang biasanya sudah dibaca pengontrol mesin dan dapat dipakai memantau kesehatan mekanik tanpa membeli sensor getaran tambahan.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas arsitektur algoritma deep learning prognostik.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menggeser pendekatan dari pencegahan gagal reaktif menuju pemeliharaan prediktif. Rujukan: [S4] Bab 13.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memasang ambang peringatan anomali terlalu sensitif sehingga operator lelah akibat terlalu banyak alarm palsu.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Keandalan sistem siber-fisik dan ketahanan antarmuka jaringan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menyoroti titik temu antara keselamatan fisik mesin, keandalan komunikasi, dan risiko akses jaringan tidak sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pemisahan jaringan kontrol dari internet terbuka, validasi perintah masuk, dan fallback lokal aman saat jaringan putus.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Cyber-physical resilience; network segmentation; fail-safe local control.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan fungsi penghentian darurat fisik tetap bekerja meski jaringan pabrik lumpuh. 2. Tolak perintah jaringan di luar rentang fisik yang diizinkan oleh perangkat lunak lokal.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Meski antarmuka cloud kehilangan koneksi selama dua hari, pengontrol lokal pintu cerdas tetap memvalidasi seluruh sensor pengaman dan menjalankan siklus normal secara otonom tanpa risiko.</p>
-  <p><strong>Latihan:</strong> Mengapa fungsi keselamatan kritis pada mesin industri tidak boleh bergantung sepenuhnya pada respons server jarak jauh di luar pabrik?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas uji penetrasi keamanan siber IT.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyentuh batas keandalan modern sesuai ruang lingkup VDI 2206:2021. Rujukan: [S10] Bagian 2; [S5] Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menghubungkan port pemeliharaan pengontrol mesin langsung ke jaringan kantor tanpa isolasi maupun otentikasi.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Ringkasan evolusi standar keandalan mekatronika</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menempatkan pembaruan standar internasional utama yang memengaruhi praktik DFMEA dan verifikasi integrasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Penyatuan AIAG-VDA 2019 (Action Priority), IEC 60812:2018, ISO/IEC/IEEE 29119-3:2021, serta VDI 2206:2021.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Edisi standar tahun terbaru; keselarasan proses lintas negara.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan kontrak proyek mencantumkan tahun edisi standar yang diacu. 2. Perbarui templat DFMEA dan laporan uji secara berkala mengikuti revisi standar terbaru.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Peralihan dari RPN tunggal menuju Action Priority AIAG-VDA 2019 dan penambahan sudut pandang siber-fisik pada VDI 2206:2021 memperkuat perlindungan keselamatan pada mesin cerdas modern.</p>
-  <p><strong>Latihan:</strong> Mengapa penting selalu menuliskan tahun edisi standar (seperti IEC 60812:2018) di dalam dokumen referensi proyek teknis?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memberikan nasihat hukum kepatuhan regulasi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan jembatan menuju penutup dan buku pendamping di Bab 18. Rujukan: [S1] Bagian 1; [S2] Pengantar; [S8] Pengantar; [S10] Pengantar.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai templat tabel standar lama tanpa memeriksa apakah aturan prioritas atau terminologinya sudah diperbarui.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 18: Sintesis, Kerangka Kerja Akhir, dan Peta Belajar Lanjutan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh urutan kerja desain andal mekatronika serta menghubungkan pembaca ke buku pendamping dalam rumpun yang relevan.</p>
-
-  <details>
-  <summary><h3>A. Alur kerja terpadu 7 langkah desain andal mekatronika</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menyajikan satu peta keputusan ringkas mulai dari pemetaan batas sistem hingga serah terima produksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Langkah: (1) Boundary & P-Diagram, (2) I-Matrix, (3) DFMEA & AP, (4) Desain Pencegahan/Fail-Safe, (5) RTM & Kriteria Uji, (6) HIL & ESS, (7) RCA & Rilis.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Quality gate antar-langkah; dokumentasi hidup.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Bekukan keluaran tiap tahap sebelum berpindah ke tahap berikutnya. 2. Lakukan tinjauan singkat lintas disiplin (M-E-SW) pada setiap gerbang kualitas.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Mengikuti tujuh langkah berurutan memastikan setiap dolar yang dihabiskan untuk uji HIL dan ruang suhu ESS langsung menargetkan risiko antarmuka terbesar yang telah teridentifikasi sejak awal.</p>
-  <p><strong>Latihan:</strong> Susun satu lembar ringkasan alur 7 langkah yang dilengkapi nama dokumen keluaran utama pada setiap langkahnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Sintesis seluruh bab; tidak menambahkan teori baru.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan semua bagian buku dari Bab 1 hingga Bab 17. Rujukan: [S1] Bagian 2; [S9] Bagian 4; [S10] Bagian 3–4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Melompat langsung ke tahap pengujian tanpa pernah memetakan antarmuka atau kriteria lulus kuantitatif.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tujuh perhitungan kunci yang wajib dikuasai insinyur integrasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghimpun kembali rumus inti yang dipakai berulang di seluruh proyek keandalan dan pengujian sistem.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>R_seri, R_paralel, MTBF = 1/λ, RPN = S×O×D, AF Arrhenius, AF Coffin-Manson, dan margin waktu langkah HIL.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ringkasan verifikasi dimensi satuan (Kelvin untuk Arrhenius, detik/µs untuk HIL, rasio tanpa dimensi untuk R).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan lembar hitung terverifikasi agar tidak terjadi kesalahan konversi satuan. 2. Simpan asumsi parameter masukan tepat di samping setiap angka hasil perhitungan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pada studi kasus buku ini, gabungan perhitungan seri (0,97520), paralel (0,99960), MTBF (22.222,2 jam), AF termal (26,03), dan anggaran HIL (66,0%) saling menguatkan dalam satu kerangka keputusan.</p>
-  <p><strong>Latihan:</strong> Sebutkan tiga kesalahan satuan paling umum ketika menghitung rumus keandalan dan uji dipercepat di buku catatan rekayasa.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memuat tabel konstanta bahan yang komprehensif.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi referensi cepat bagi pembaca sebelum menghadapi proyek sesungguhnya. Rujukan: [S4] Bab 6 &amp; 14; [S5] Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan hasil perhitungan dari lembar kerja lama tanpa memeriksa ulang asumsi beban dan suhu lingkungan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas serah terima menuju Buku 22 (Keselamatan Fungsional SIL/PL)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menegaskan titik peralihan ketika sistem memerlukan perhitungan SIL kuantitatif atau sertifikasi keselamatan formal.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Perbedaan ruang lingkup: DFMEA & rantai E-Stop dasar (buku ini) versus IEC 62061/ISO 13849-1 detail (Buku 22).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Batas demarkasi keselamatan fungsional; PLr; SIL.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Selesaikan identifikasi bahaya antarmuka dan fail-safe dasar di proyek ini. 2. Jika terdapat risiko cedera permanen tinggi, lanjutkan verifikasi kuantitatif PL/SIL mengikuti panduan Buku 22.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Mesin pemotong dengan risiko cedera berat membutuhkan perhitungan arsitektur dual-channel Cat 3/4 dan cakupan diagnostik formal yang diuraikan tuntas pada Buku 22.</p>
-  <p><strong>Latihan:</strong> Tentukan apakah topik berikut termasuk cakupan Buku 56 atau Buku 22: (a) skrining ESS thermal cycling, (b) perhitungan PFHd SIL 3, dan (c) uji injeksi gangguan FIU.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Menjaga demarkasi tegas sesuai Batas Cakupan seri.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan buku ini dengan buku keselamatan fungsional dalam cabang Kontrol Mekatronika. Rujukan: [S2] Klausul 6.3.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap kelulusan DFMEA biasa otomatis menggantikan kewajiban verifikasi keselamatan fungsional formal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas serah terima menuju Buku 50 dan rumpun Analisis Kegagalan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengarahkan pembaca ke buku pendamping yang tepat untuk simulasi MIL/SIL serta analisis FMEA proses dan forensik mendalam.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Buku 50 untuk simulasi model/perangkat lunak (MIL/SIL); rumpun Analisis Kegagalan Mesin dan FMEA untuk PFMEA dan investigasi patah.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Navigasi seri buku Stepping-Stone Bidang 02 Teknik Mesin.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Buka Buku 50 sebelum papan kontroler fisik tersedia. 2. Buka rumpun Analisis Kegagalan Mesin bila memerlukan analisis metalurgi atau PFMEA lini perakitan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Insinyur mekatronik yang merancang produk baru biasanya memadukan simulasi algoritma (Buku 50), integrasi HIL/ESS dan DFMEA sistem (Buku 56), serta FMEA proses produksi (rumpun Analisis Kegagalan).</p>
-  <p><strong>Latihan:</strong> Susun urutan membaca ideal di antara Buku 50, Buku 56, dan Buku 22 untuk seorang insinyur baru yang ditugaskan mengembangkan mesin pintar.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas isi teknis mendetail dari buku pendamping tersebut.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjaga kejelasan peta jalan belajar lintas seri. Rujukan: [S10] Bagian 3; [S9] Bagian 4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur dokumen PFMEA proses produksi dan DFMEA desain sistem dalam satu tabel tanpa pembeda yang jelas.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Langkah praktik pertama di proyek nyata pembaca</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mendorong penerapan bertahap satu atau dua alat paling berdampak pada proyek yang sedang berjalan saat ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Mulai dari boundary diagram 1 halaman, 5–10 baris DFMEA antarmuka paling berisiko, dan satu matriks RTM ringkas.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Quick win; adopsi bertahap lintas tim.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pilih satu subsistem yang paling sering bermasalah saat integrasi. 2. Undang satu rekan mekanik, satu elektrik, dan satu perangkat lunak selama 45 menit untuk memetakan antarmukanya. 3. Turunkan minimal tiga kriteria uji terukur.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Menerapkan sesi boundary diagram dan identifikasi antarmuka selama 45 menit sebelum perakitan prototipe berikutnya biasanya langsung mengungkap 3–5 potensi ketidakcocokan sinyal atau ruang yang mudah diperbaiki di atas kertas.</p>
-  <p><strong>Latihan:</strong> Tentukan satu proyek atau alat kerja yang sedang Anda tangani minggu ini, lalu tuliskan tiga antarmuka paling kritis yang akan Anda periksa terlebih dahulu.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Penutup buku tanpa penambahan materi teknis baru.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup keseluruhan Blueprint Buku 56 dengan ajakan praktik yang konkret dan realistis. Rujukan: [S1] Bagian 1; [S9] Bagian 4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menunggu seluruh organisasi sempurna menerapkan semua standar sekaligus sebelum memulai praktik dasar pemetaan antarmuka.</p>
-
-  </details>
-
-</details>
-
-<h2>Daftar Pustaka</h2>
-
+<p><strong>Daftar Pustaka Kunci:</strong></p>
 <ul>
-  <li><strong>[S1]</strong> AIAG &amp; VDA (2019). <em>Failure Mode and Effects Analysis: FMEA Handbook</em> (1st ed.). Automotive Industry Action Group &amp; Verband der Automobilindustrie.</li>
+  <li><strong>[S1]</strong> AIAG &amp; VDA. (2019). <em>Failure Mode and Effects Analysis: FMEA Handbook</em> (1st ed.). Automotive Industry Action Group / Verband der Automobilindustrie. ISBN: 978-1-60534-367-9.</li>
   <li><strong>[S2]</strong> IEC 60812:2018. <em>Failure modes and effects analysis (FMEA and FMECA)</em>. International Electrotechnical Commission.</li>
-  <li><strong>[S3]</strong> MIL-STD-1629A (1980). <em>Procedures for Performing a Failure Mode, Effects and Criticality Analysis</em>. U.S. Department of Defense.</li>
-  <li><strong>[S4]</strong> O’Connor, P. D. T., &amp; Kleyner, A. (2012). <em>Practical Reliability Engineering</em> (5th ed.). Wiley.</li>
-  <li><strong>[S5]</strong> Isermann, R. (2005). <em>Mechatronic Systems: Fundamentals</em>. Springer.</li>
-  <li><strong>[S6]</strong> IEC 60068-2-14:2023. <em>Environmental testing — Part 2-14: Tests — Test N: Change of temperature</em>. International Electrotechnical Commission.</li>
-  <li><strong>[S7]</strong> IEC 60068-2-64:2019. <em>Environmental testing — Part 2-64: Tests — Test Fh: Vibration, broadband random and guidance</em>. International Electrotechnical Commission.</li>
-  <li><strong>[S8]</strong> IEEE 829-2008 / ISO/IEC/IEEE 29119-3:2021. <em>Software and systems engineering — Software testing — Part 3: Test documentation</em>.</li>
-  <li><strong>[S9]</strong> INCOSE (2023). <em>Systems Engineering Handbook</em> (5th ed.). Wiley.</li>
-  <li><strong>[S10]</strong> VDI 2206:2021. <em>Development of mechatronic and cyber-physical systems</em>. Verein Deutscher Ingenieure.</li>
+  <li><strong>[S3]</strong> O'Connor, P. D. T., &amp; Kleyner, A. (2012). <em>Practical Reliability Engineering</em> (5th ed.). John Wiley &amp; Sons. ISBN: 978-0-470-97982-2.</li>
+  <li><strong>[S4]</strong> VDI/VDE 2206:2021. <em>Development of Mechatronic and Cyber-Physical Systems</em>. Verein Deutscher Ingenieure.</li>
+  <li><strong>[S5]</strong> Bolton, W. (2015). <em>Mechatronics: Electronic Control Systems in Mechanical and Electrical Engineering</em> (6th ed.). Pearson. ISBN: 978-1-292-07668-3.</li>
+  <li><strong>[S6]</strong> Lee, E. A., &amp; Seshia, S. A. (2017). <em>Introduction to Embedded Systems: A Cyber-Physical Systems Approach</em> (2nd ed.). MIT Press. ISBN: 978-0-262-53381-2.</li>
+  <li><strong>[S7]</strong> U.S. Department of Defense. (1993). <em>MIL-HDBK-344A: Environmental Stress Screening of Electronic Equipment</em>.</li>
+  <li><strong>[S8]</strong> Isermann, R. (2006). <em>Fault-Diagnosis Systems: An Introduction from Fault Detection to Fault Tolerance</em>. Springer. ISBN: 978-3-540-24112-6.</li>
 </ul>
+
+<details>
+<summary><h2>Bab 1: Kedudukan Keandalan Sistem Mekatronika dan Peta Buku</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menetapkan fondasi konseptual keandalan sistem mekatronik lintas-domain, memetakan tiga domain kegagalan utama, dan menegaskan batas cakupan terhadap buku tetangga.</p>
+  <details>
+  <summary><h3>A. Perbedaan keandalan komponen tunggal dan keandalan sistem terintegrasi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa komponen yang andal secara terpisah tetap dapat gagal saat dirangkai dalam sistem.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan analisis keandalan tingkat komponen dengan analisis keandalan tingkat sistem beserta faktor interaksinya.</p>
+  <h4>Poin bahasan</h4><p>Keandalan intrinsik komponen; efek rantai seri; kegagalan interaksi antarmuka; beban lingkungan gabungan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keandalan sistem seri $R_{\text{sys}} = \prod_{i=1}^{n} R_i \le \min(R_i)$ selalu lebih rendah atau sama dengan komponen terlemahnya [S3, Bab 6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi seluruh komponen kritis dalam jalur fungsi utama. 2. Hitung keandalan gabungan menggunakan model struktur yang sesuai (seri atau paralel). 3. Tambahkan mode kegagalan antarmuka di antara komponen sebagai node risiko tersendiri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tiga subsistem (sensor $R=0{,}98$, kontroler $R=0{,}99$, aktuator $R=0{,}97$) yang dirangkai seri menghasilkan $R_{\text{sys}} = 0{,}98 \times 0{,}99 \times 0{,}97 = 0{,}9411$ ($94{,}11\%$). Latihan: hitung $R_{\text{sys}}$ bila keandalan aktuator naik menjadi $0{,}99$ (Kunci: $0{,}98 \times 0{,}99 \times 0{,}99 = 0{,}9605$ atau $96{,}05\%$).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada konsep dasar interaksi sistem sebelum masuk ke perhitungan distribusi di Bab 2.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pemikiran lintas-domain pada Bab 3 dan Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan sistem otomatis andal jika seluruh komponen dibeli dari pemasok bermutu tinggi.</p>
+  </details>
+  <details>
+  <summary><h3>B. Tiga domain kegagalan: mekanik, elektrik-elektronik, dan perangkat lunak</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan perbedaan karakter kegagalan fisik akibat keausan, kerusakan listrik, dan cacat logika perangkat lunak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengklasifikasikan mode kegagalan mekatronika ke dalam domain mekanik, listrik-elektronik, atau perangkat lunak beserta mekanismenya.</p>
+  <h4>Poin bahasan</h4><p>Keausan/fatik mekanik; transien/panas elektronik; bug deterministik dan kondisi balapan perangkat lunak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kegagalan perangkat lunak bersifat sistematis (muncul kembali pada kondisi masukan identik), sedangkan kegagalan mekanik cenderung bergantung pada umur pakai $t$ dan siklus beban $N$ [S4, Bag. 3; S8, Bab 1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pisahkan akar penyebab kegagalan ke domain fisik, listrik, atau kode. 2. Tentukan apakah kegagalan bersifat acak, keausan, atau sistematis. 3. Pilih metode mitigasi yang sesuai (penguatan material, proteksi sirkuit, atau verifikasi logika).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: aktuator macet bisa disebabkan oleh korosi ulir (mekanik), relay lengket (listrik), atau kondisi batas limit switch yang terlewat di kode (perangkat lunak). Latihan: sebutkan domain kegagalan untuk overflow penghitung pulsa encoder (Kunci: domain perangkat lunak/firmware).</p>
+  <h4>Batas Cakupan</h4><p>Hanya sampai tingkat taksonomi sistem; mekanisme fisika fatik rinci ada di rumpun Keandalan Mesin.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan analisis fungsi lintas-domain pada Bab 3D.</p>
+  <h4>Kesalahan umum</h4><p>Memperlakukan bug perangkat lunak seolah memiliki laju kegagalan acak konstan seperti komponen elektronik.</p>
+  </details>
+  <details>
+  <summary><h3>C. Siklus hidup desain andal dalam kerangka V-Model VDI/VDE 2206</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan aktivitas keandalan dan pengujian integrasi pada sisi kiri dan kanan V-Model.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyelaraskan penyusunan DFMEA, perencanaan pengujian, dan verifikasi integrasi pada tiap tahap siklus pengembangan.</p>
+  <h4>Poin bahasan</h4><p>Dekomposisi sistem sisi kiri V; integrasi dan uji bertahap sisi kanan V; gerbang peninjauan kematangan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap spesifikasi kebutuhan di sisi kiri V dipasangkan dengan satu protokol verifikasi di sisi kanan V (ketertelusuran dua arah) [S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan kebutuhan keandalan dan keselamatan pada tahap konsep. 2. Bangun DFMEA lintas-domain sejajar dengan desain arsitektur subsistem. 3. Eksekusi pengujian integrasi HIL dan ESS sebelum pengesahan rilis produk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: target ketersediaan 99,6% pada sisi kiri diverifikasi melalui uji ketahanan dan MTTR pada sisi kanan V. Latihan: sebutkan sisi V tempat pembaruan DFMEA pertama kali dimulai (Kunci: sisi kiri, pada tahap perancangan arsitektur dan subsistem).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas manajemen proyek perangkat lunak Agile secara menyeluruh.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 56 dengan alur pemodelan MIL/SIL pada Buku 50.</p>
+  <h4>Kesalahan umum</h4><p>Menyusun dokumen DFMEA baru setelah prototipe fisik selesai dibuat sehingga perubahan desain menjadi mahal.</p>
+  </details>
+  <details>
+  <summary><h3>D. Peta hubungan Buku 56 dengan Buku 22, Buku 50, dan rumpun FMEA rinci</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga batas tegas agar pembaca tidak bingung membedakan cakupan buku ini dari buku tetangga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi rujukan buku yang tepat untuk MIL/SIL, analisis SIL keselamatan, dan FMEA proses manufaktur.</p>
+  <h4>Poin bahasan</h4><p>Batas Buku 50 (MIL/SIL); batas Buku 22 (ISO 13849-1, IEC 62061, SIL); batas rumpun Analisis Kegagalan Mesin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Buku ini menjembatani verifikasi perangkat lunak (Buku 50) menuju pengujian perangkat keras terintegrasi (HIL, ESS) dan antarmuka keselamatan dasar tanpa masuk ke sertifikasi pihak ketiga [S4, Bag. 5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Cek topik pertanyaan apakah menyangkut simulasi kontrol murni (rujuk Buku 50). 2. Cek apakah menyangkut perhitungan Performance Level atau SIL formal (rujuk Buku 22). 3. Gunakan Buku 56 untuk DFMEA lintas-domain, uji HIL, ESS, dan ketertelusuran integrasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: merancang injeksi kesalahan kabel encoder pada rak HIL dikerjakan di Buku 56, sedangkan merancang model PID kontinu di simulasi dikerjakan di Buku 50. Latihan: buku mana yang membahas sertifikasi ISO 13849-1 secara rinci? (Kunci: Buku 22 pada rumpun PLC/Otomasi).</p>
+  <h4>Batas Cakupan</h4><p>Pagar cakupan berlaku untuk seluruh 19 bab buku ini.</p>
+  <h4>Keterkaitan</h4><p>Mencegah duplikasi materi di cabang Kontrol Mekatronika dan Robotika.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan istilah SIL (Software-in-the-Loop) dengan SIL (Safety Integrity Level).</p>
+  </details>
+  <details>
+  <summary><h3>E. Kosakata dasar keandalan: failure, fault, error, dan degradasi kinerja</h3></summary>
+  <p><strong>Catatan:</strong> Menyeragamkan istilah teknis kegagalan agar komunikasi antar-disiplin tidak rancu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan fault (penyebab/cacat), error (penyimpangan keadaan), dan failure (kegagalan fungsi sistem).</p>
+  <h4>Poin bahasan</h4><p>Hierarki fault-error-failure; degradasi kinerja; intermittent fault; permanent fault.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rantai kausal standar: $\text{fault} \rightarrow \text{error} \rightarrow \text{failure}$ (satu fault laten tidak langsung menjadi failure selama mekanisme deteksi/toleransi bekerja) [S8, Bab 2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Catat gejala luar yang terlihat pengguna sebagai failure. 2. Lacak penyimpangan sinyal atau state internal sebagai error. 3. Identifikasi akar cacat komponen atau kode sebagai fault.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kabel sensor kendor (fault) menyebabkan pembacaan tegangan turun menjadi 0 V (error) sehingga mesin berhenti darurat di luar jadwal (failure). Latihan: klasifikasikan lonjakan overshoot sementara yang masih di bawah batas trip (Kunci: error atau degradasi kinerja, belum menjadi failure total).</p>
+  <h4>Batas Cakupan</h4><p>Definisi mengacu pada standar teknik mekatronika dan diagnosis kesalahan umum.</p>
+  <h4>Keterkaitan</h4><p>Menjadi bahasa baku di seluruh tabel DFMEA dan laporan anomali Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menulis gejala failure pada kolom penyebab (cause) di lembar kerja DFMEA.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 2: Fondasi Probabilitas dan Metrik Keandalan untuk Integrasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan metrik kuantitatif keandalan sistem, diagram blok keandalan, serta batasan asumsi distribusi yang lazim dipakai dalam teknik mekatronika.</p>
+  <details>
+  <summary><h3>A. Fungsi keandalan R(t), laju kegagalan lambda(t), dan kurva bak mandi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan perilaku kegagalan komponen sepanjang umur pakai dari cacat awal hingga keausan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung peluang kelangsungan hidup komponen menggunakan model eksponensial untuk fase umur berguna.</p>
+  <h4>Poin bahasan</h4><p>Reliability function $R(t)$; hazard rate $\lambda(t)$; infant mortality; useful life; wear-out.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk fase laju kegagalan konstan: $R(t) = e^{-\lambda t}$ dengan $\lambda$ dalam kegagalan per jam dan $t$ dalam jam [S3, Bab 2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan komponen berada pada fase umur berguna (bukan cacat awal atau keausan). 2. Konversi satuan $\lambda$ dan $t$ agar konsisten dalam jam. 3. Hitung $R(t) = e^{-\lambda t}$ dan bandingkan terhadap target keandalan spesifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen dengan $\lambda = 2 \times 10^{-5}\text{/jam}$ memiliki $R(1.000) = e^{-0{,}02} = 0{,}9802$ ($98{,}02\%$) dan $R(5.000) = e^{-0{,}10} = 0{,}9048$ ($90{,}48\%$). Latihan: hitung $R(2.500)$ untuk nilai $\lambda$ yang sama (Kunci: $e^{-0{,}05} = 0{,}9512$ atau $95{,}12\%$).</p>
+  <h4>Batas Cakupan</h4><p>Analisis statistik Weibull penuh dengan estimasi parameter data lapangan ada di literatur keandalan lanjut.</p>
+  <h4>Keterkaitan</h4><p>Mendasari konsep penyaringan cacat awal (ESS) di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan laju kegagalan dalam satuan per juta jam dengan waktu operasi dalam hari tanpa konversi.</p>
+  </details>
+  <details>
+  <summary><h3>B. Hubungan MTBF, MTTF, MTTR, dan ketersediaan operasional sistem</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan keandalan fisik dan kemudahan perbaikan terhadap waktu operasi bersih mesin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung MTBF dan ketersediaan inheren (availability) sistem yang dapat diperbaiki.</p>
+  <h4>Poin bahasan</h4><p>MTBF (repairable); MTTF (non-repairable); MTTR (waktu perbaikan rata-rata); inherent availability $A$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk sistem eksponensial: $\text{MTBF} = 1/\lambda$ dan ketersediaan $A = \frac{\text{MTBF}}{\text{MTBF} + \text{MTTR}}$ [S3, Bab 16].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan apakah subsistem dapat diperbaiki (MTBF) atau sekali pakai (MTTF). 2. Hitung rata-rata waktu diagnosa dan penggantian sebagai MTTR. 3. Substitusikan ke rumus $A$ dan evaluasi selisih terhadap target uptime pabrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $\lambda = 2 \times 10^{-5}\text{/jam}$, diperoleh $\text{MTBF} = 50.000\text{ jam}$; pada mesin produksi dengan $\text{MTBF} = 500\text{ jam}$ dan $\text{MTTR} = 2\text{ jam}$, ketersediaan $A = 500 / 502 = 99{,}60\%$. Latihan: hitung $A$ jika MTTR dipersingkat menjadi $1\text{ jam}$ (Kunci: $500 / 501 = 99{,}80\%$).</p>
+  <h4>Batas Cakupan</h4><p>Ketersediaan operasional yang memasukkan waktu tunggu suku cadang tidak dibahas rinci.</p>
+  <h4>Keterkaitan</h4><p>Digunakan untuk menetapkan target pada Studi Kasus 2 (Bab 19A).</p>
+  <h4>Kesalahan umum</h4><p>Mengartikan MTBF 50.000 jam sebagai jaminan satu unit pasti hidup tanpa gagal selama 50.000 jam.</p>
+  </details>
+  <details>
+  <summary><h3>C. Diagram blok keandalan seri, paralel, dan konfigurasi k-out-of-n</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun model struktur logis keandalan untuk melihat titik tunggal kegagalan (single point of failure).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung keandalan gabungan konfigurasi seri dan paralel aktif untuk membandingkan opsi redundansi.</p>
+  <h4>Poin bahasan</h4><p>Reliability Block Diagram (RBD); seri vs paralel aktif; konfigurasi $k$-out-of-$n$ ($k$ dari $n$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Paralel aktif $n$ kanal identik independen: $R_{\text{par}} = 1 - (1 - R)^n$; seri: $R_{\text{ser}} = \prod_{i=1}^n R_i$ [S3, Bab 6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Gambar blok fungsional sesuai ketergantungan keberhasilan operasi. 2. Identifikasi semua blok seri yang menjadi single point of failure. 3. Evaluasi kenaikan keandalan dan biaya jika blok terlemah diduplikasi paralel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dua sensor paralel identik dengan masing-masing $R = 0{,}90$ menghasilkan $R_{\text{par}} = 1 - 0{,}10^2 = 0{,}9900$; tiga kanal menghasilkan $1 - 0{,}10^3 = 0{,}9990$. Latihan: hitung $R_{\text{par}}$ dua pompa identik dengan $R = 0{,}95$ (Kunci: $1 - 0{,}05^2 = 0{,}9975$).</p>
+  <h4>Batas Cakupan</h4><p>Diasumsikan kegagalan antar-kanal bersifat independen; common-cause failure dibahas di Bab 6E.</p>
+  <h4>Keterkaitan</h4><p>Menjadi acuan desain arsitektur redundansi di Bab 6D.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap sistem paralel tetap andal penuh padahal katup atau catu daya utamanya dipasang seri tunggal.</p>
+  </details>
+  <details>
+  <summary><h3>D. Inferensi tegangan-kekuatan (load-strength interference) lintas domain</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan secara fisik mengapa kegagalan terjadi ketika beban puncak melampaui kekuatan komponen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menilai margin desain dan risiko tumpang tindih antara sebaran beban operasi dan sebaran kekuatan komponen.</p>
+  <h4>Poin bahasan</h4><p>Beban (stress/load); kekuatan (strength); safety margin; daerah interferensi (interference region).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kegagalan terjadi saat $L &gt; S$ (beban melampaui kekuatan); margin keamanan dasar ditentukan dari jarak antara rata-rata $\mu_S - \mu_L$ terhadap simpangan baku gabungan [S3, Bab 5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi beban terburuk lintas-domain (torsi mekanik, arus puncak, suhu ruang). 2. Bandingkan nilai batas kekuatan komponen termasuk toleransi dan derating. 3. Perlebar jarak margin jika kurva beban dan kekuatan berpotensi saling bersinggungan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: resistor daya 1 W yang menerima lonjakan transien 1,2 W pada suhu ruang tinggi berada pada daerah interferensi sehingga mudah rusak. Latihan: sebutkan dua cara memperkecil daerah interferensi beban-kekuatan (Kunci: menurunkan beban puncak/derating atau menaikkan kekuatan/rating komponen).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada pemahaman konseptual dan pemetaan margin desain, tanpa derivasi integral normal ganda.</p>
+  <h4>Keterkaitan</h4><p>Mendasari pemilihan batas uji ESS dan HALT pada Bab 11 dan 12.</p>
+  <h4>Kesalahan umum</h4><p>Merancang sistem hanya menggunakan nilai beban rata-rata tanpa memasukkan beban transien puncak.</p>
+  </details>
+  <details>
+  <summary><h3>E. Batas penggunaan asumsi laju kegagalan konstan pada sistem mekanik</h3></summary>
+  <p><strong>Catatan:</strong> Mengingatkan insinyur agar tidak menyalahgunakan model eksponensial untuk komponen aus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengenali kapan asumsi laju kegagalan konstan tidak sah dan harus diganti dengan model penuaan.</p>
+  <h4>Poin bahasan</h4><p>Keterbatasan eksponensial; fatik siklus; korosi; keausan bantalan dan sabuk.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk komponen mekanik aus, laju kegagalan $\lambda(t)$ meningkat seiring waktu atau siklus sehingga sering dimodelkan dengan distribusi Weibull bentuk $\beta &gt; 1$ [S3, Bab 3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Periksa mekanisme kegagalan dominan tiap komponen kritis. 2. Gunakan asumsi $\lambda$ konstan hanya untuk estimasi awal elektronik pada umur berguna. 3. Jadwalkan perawatan preventif atau uji umur dipercepat untuk komponen mekanik dengan $\beta &gt; 1$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: umur pakai bantalan gelinding didominasi fatik kontak sehingga peluang gagalnya naik tajam setelah melewati $L_{10}$. Latihan: sebutkan arti parameter bentuk Weibull $\beta &lt; 1$ vs $\beta &gt; 1$ (Kunci: $\beta &lt; 1$ menunjukkan cacat awal/infant mortality; $\beta &gt; 1$ menunjukkan keausan/wear-out).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik regresi Maximum Likelihood Estimation untuk data Weibull.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori probabilitas ke strategi pemeliharaan dan uji ESS Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan perhitungan MTBF eksponensial untuk memprediksi kapan rantai mekanis akan putus.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 3: DFMEA Komponen versus DFMEA Lintas-Domain</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan penerapan kerangka 7 langkah harmonisasi AIAG-VDA 2019 dari tingkat komponen ke tingkat sistem mekatronik lintas-domain.</p>
+  <details>
+  <summary><h3>A. Keterbatasan DFMEA silois per departemen mekanik, listrik, dan firmware</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan titik buta yang muncul ketika masing-masing disiplin bekerja terpisah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi minimal tiga risiko kegagalan sistem yang lolos dari DFMEA departemen tunggal.</p>
+  <h4>Poin bahasan</h4><p>Siloed FMEA; celah tanggung jawab antarmuka; duplikasi mitigasi yang saling bertabrakan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kegagalan integrasi umumnya muncul di perbatasan dua subsistem yang masing-masing dinyatakan lulus inspeksi lokal [S1, Bag. 1; S2, Klausul 5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Kumpulkan lembar DFMEA mekanik, listrik, dan firmware yang sudah ada. 2. Tandai setiap masukan dan keluaran yang melewati batas antar-disiplin. 3. Pindahkan seluruh interaksi tersebut ke dalam satu lembar DFMEA tingkat sistem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tim mekanik merancang rem pegas menutup saat mati listrik, sementara tim firmware merancang pelepasan rem otomatis saat reboot, sehingga beban jatuh sesaat. Latihan: sebutkan satu kerugian membuat DFMEA hanya di satu departemen (Kunci: kegagalan interaksi antar-domain tidak memiliki pemilik analisis sehingga lolos ke tahap integrasi).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada penyatuan perspektif lintas-domain.</p>
+  <h4>Keterkaitan</h4><p>Menjadi alasan utama perlunya Interface Matrix di Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Menggabungkan berkas Excel FMEA departemen tanpa menyamakan tingkat keparahan efek sistem.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pendekatan 7 langkah harmonisasi AIAG-VDA 2019 pada level sistem</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan peta utuh metodologi FMEA modern dari perencanaan hingga dokumentasi hasil.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengurutkan dan menjelaskan fungsi tujuh langkah AIAG-VDA 2019 untuk proyek mekatronika.</p>
+  <h4>Poin bahasan</h4><p>Step 1 Planning; Step 2 Structure; Step 3 Function; Step 4 Failure; Step 5 Risk; Step 6 Optimization; Step 7 Results Documentation.</p>
+  <h4>Definisi &amp; notasi</h4><p>Urutan baku AIAG-VDA: Langkah 1 (perencanaan) &rarr; Langkah 2–4 (analisis sistem) &rarr; Langkah 5–6 (analisis &amp; mitigasi risiko) &rarr; Langkah 7 (dokumentasi hasil) [S1, Bab 2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan cakupan, tim, dan tenggat pada Langkah 1. 2. Bangun pohon struktur, jaring fungsi, dan jaring kegagalan pada Langkah 2–4. 3. Nilai S/O/D/AP, tetapkan tindakan mitigasi, lalu dokumentasikan ringkasan risiko pada Langkah 5–7.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebelum menilai angka S/O/D pada motor penggerak, tim wajib menyelesaikan pohon struktur dan daftar fungsi terlebih dahulu. Latihan: pada langkah keberapa Action Priority (AP) ditentukan dalam AIAG-VDA 2019? (Kunci: Langkah 5, Risk Analysis).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada DFMEA desain sistem, bukan PFMEA proses manufaktur.</p>
+  <h4>Keterkaitan</h4><p>Menjadi tulang punggung Bab 3C–3E dan Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mengisi kolom mode gagal dan angka RPN tanpa menyusun fungsi dan struktur sistem.</p>
+  </details>
+  <details>
+  <summary><h3>C. Analisis struktur (Structure Analysis) hierarki sistem-subsistem-antarmuka</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun struktur pohon sistem yang eksplisit mencakup elemen antarmuka.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membangun struktur tiga tingkat: System Item, Subsystem/Interface, dan Component/Code Element.</p>
+  <h4>Poin bahasan</h4><p>System Item; Focus Element; Next Higher Level; Next Lower Level; boundary elements.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam DFMEA sistem, setiap Focus Element dihubungkan ke tingkat lebih tinggi (efek sistem) dan lebih rendah (penyebab teknis) [S1, Bab 2.2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan sistem induk sebagai tingkat teratas (misal modul aktuator pintu). 2. Dekomposisi menjadi subsistem fisik, elektronik, firmware, serta elemen antarmuka. 3. Pastikan setiap konektor, poros kopling, dan bus komunikasi muncul eksplisit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada robot pick-and-place, kabel daya bergerak (drag chain cable) dimasukkan sebagai elemen antarmuka tersendiri antara base dan lengan atas. Latihan: sebutkan tingkat 'Next Higher Level' dari subsistem driver motor BLDC (Kunci: sistem penggerak/aktuator atau mesin induk).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas struktur bill-of-materials manufaktur rinci.</p>
+  <h4>Keterkaitan</h4><p>Menjadi masukan langsung untuk analisis fungsi di Bab 3D.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan kabel harness, konektor, dan baut pengikat dari pohon struktur DFMEA.</p>
+  </details>
+  <details>
+  <summary><h3>D. Analisis fungsi (Function Analysis) dan jaring fungsi lintas domain</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan fungsi utama, fungsi keselamatan, dan syarat kinerja terukur pada tiap elemen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menulis pernyataan fungsi dalam format kata kerja + objek + target terukur.</p>
+  <h4>Poin bahasan</h4><p>Primary function; secondary/safety function; persyaratan kuantitatif; function net.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pernyataan fungsi yang baik selalu terukur (misal 'menggerakkan pintu sejauh 1,0 m dalam $\le 3{,}0\text{ s}$ pada gaya maks 150 N') agar kegagalannya tegas [S1, Bab 2.3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tulis fungsi utama tiap elemen sistem dan antarmuka. 2. Cantumkan target numerik atau toleransi kinerja dari dokumen kebutuhan. 3. Hubungkan fungsi antar-elemen untuk membentuk jaring fungsi lintas-domain.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: fungsi sensor suhu diubah dari 'membaca suhu' menjadi 'mengukur suhu stator $0\text{–}150\,^\circ\text{C}$ dengan akurasi $\pm 2\,^\circ\text{C}$ tiap $100\text{ ms}$'. Latihan: perbaiki pernyataan fungsi 'menjaga rem' agar terukur (Kunci: 'menahan beban statis 500 N tanpa selip lebih dari 1 mm saat catu daya terputus').</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada ketajaman bahasa spesifikasi fungsi.</p>
+  <h4>Keterkaitan</h4><p>Mempermudah identifikasi mode kegagalan parsial dan intermiten pada Bab 3E.</p>
+  <h4>Kesalahan umum</h4><p>Menulis fungsi yang terlalu kabur sehingga sulit menentukan apakah sistem gagal atau tidak.</p>
+  </details>
+  <details>
+  <summary><h3>E. Dokumentasi Failure Net (Failure Cause, Failure Mode, Failure Effect)</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga hubungan sebab-akibat tiga tingkat agar tidak terjadi pencampuran kolom.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun rantai Failure Cause (FC) &rarr; Failure Mode (FM) &rarr; Failure Effect (FE) secara konsisten.</p>
+  <h4>Poin bahasan</h4><p>Failure Effect (Next Higher Level); Failure Mode (Focus Element); Failure Cause (Next Lower Level).</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu Failure Mode dapat berasal dari beberapa Failure Cause berbeda dan menghasilkan satu atau lebih Failure Effect pada sistem [S1, Bab 2.4; S2, Klausul 6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Turunkan Failure Mode sebagai negasi dari fungsi (hilang, parsial, berlebih, intermiten, tidak diinginkan). 2. Hubungkan setiap FM ke dampak nyata pengguna/keselamatan di kolom FE. 3. Lacak akar penyebab teknis di tingkat komponen atau kode di kolom FC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: FM 'torsi keluaran terlalu rendah' memiliki FC mekanik (sabuk kendur) dan FC listrik (tegangan suplai turun), dengan FE 'pintu gagal menutup penuh dalam batas waktu'. Latihan: sebutkan empat kategori umum Failure Mode dari satu fungsi (Kunci: kehilangan fungsi, degradasi/parsial, fungsi berlebih, dan fungsi tidak diinginkan/intermiten).</p>
+  <h4>Batas Cakupan</h4><p>Pencatatan berfokus pada kejelasan logika rantai kausal.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar penilaian S, O, D, dan AP pada Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menaruh penyebab fisik seperti 'baut kendur' di kolom Failure Mode alih-alih di kolom Failure Cause.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 4: Identifikasi Interface Failure Mode pada Batas Domain</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah alat visual dan taksonomi untuk menangkap mode kegagalan di perbatasan mekanik, listrik, termal, dan perangkat lunak.</p>
+  <details>
+  <summary><h3>A. Taksonomi antarmuka mekatronik: mekanik, daya, sinyal, termal, dan data</h3></summary>
+  <p><strong>Catatan:</strong> Mengelompokkan seluruh jalur pertukaran energi dan informasi antar-subsistem.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi kelima jenis antarmuka fisik/logis pada satu unit mesin cerdas.</p>
+  <h4>Poin bahasan</h4><p>Mechanical load interface; power/energy; analog/digital signal; thermal transfer; data/protocol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap antarmuka dikaji sebagai pertukaran energi, materi, atau informasi yang memiliki batas toleransi [S4, Bag. 4; S5, Bab 1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Daftar seluruh pasangan subsistem yang saling terhubung. 2. Beri label jenis interaksi (Mekanik, Daya, Sinyal, Termal, Data) pada tiap hubungan. 3. Catat kondisi batas kritis seperti tegangan maks, torsi puncak, atau laju baud.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: antara motor BLDC dan kontroler terdapat tiga antarmuka sekaligus: daya 3-fasa, sinyal Hall/encoder, dan perpindahan panas ke pelat pemasangan. Latihan: sebutkan jenis antarmuka antara sensor tekanan I2C dan mikrokontroler (Kunci: daya catu dan data/protokol digital).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas desain protokol jaringan tingkat fisik Ethernet/CAN secara rinci.</p>
+  <h4>Keterkaitan</h4><p>Menjadi fondasi penyusunan Interface Matrix pada Bab 4C.</p>
+  <h4>Kesalahan umum</h4><p>Hanya memetakan sambungan kabel listrik dan melupakan jalur rambatan panas maupun getaran mekanik.</p>
+  </details>
+  <details>
+  <summary><h3>B. Parameter Diagram (P-Diagram) untuk menangkap noise factor dan input</h3></summary>
+  <p><strong>Catatan:</strong> Memvisualisasikan seluruh masukan, kontrol, keluaran ideal, kesalahan, dan gangguan eksternal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun P-Diagram lengkap untuk satu subsistem mekatronik kritis.</p>
+  <h4>Poin bahasan</h4><p>Input signal; Control factors; Ideal function; Error states; Noise factors (5 kategori).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lima kategori noise factor standar AIAG-VDA: piece-to-piece variation, change over time, customer usage, external environment, dan system interaction [S1, Bab 2.3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tulis fungsi ideal dan error state pada sisi kanan diagram. 2. Cantumkan input sinyal dan parameter desain yang bisa dikendalikan desainer. 3. Daftar seluruh noise factor dari lima kategori yang mampu mengganggu sistem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada sensor posisi optik, debu pabrik (external environment) dan getaran rangka (system interaction) adalah noise factor utama penyebab error state. Latihan: sebutkan contoh noise factor kategori 'change over time' pada motor DC (Kunci: keausan sikat karbon atau penurunan pelumasan bantalan).</p>
+  <h4>Batas Cakupan</h4><p>Digunakan sebagai alat bantu pra-DFMEA sebelum pengisian tabel.</p>
+  <h4>Keterkaitan</h4><p>Memperkaya kolom Failure Cause dan kontrol pencegahan di Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mengosongkan kategori interaksi sistem padahal subsistem dipasang berdekatan dengan sumber panas/EMI.</p>
+  </details>
+  <details>
+  <summary><h3>C. Interface Matrix dan Boundary Diagram untuk sistem mesin cerdas</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan matriks pasangan untuk memastikan tidak ada antarmuka yang terlewat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membuat Boundary Diagram dan mengonversinya menjadi Interface Matrix yang dapat diaudit.</p>
+  <h4>Poin bahasan</h4><p>Boundary diagram; scope line; matrix cells (P/E/I/M); tanda interaksi kuat vs lemah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $n$ subsistem di dalam batas desain, terdapat maksimal $n(n-1)/2$ pasangan antarmuka potensial yang perlu diperiksa [S1, Bab 2.2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Gambar kotak subsistem di dalam garis batas desain dan lingkungan eksternal di luar batas. 2. Susun matriks baris-kolom berisi seluruh subsistem dan lingkungan luar. 3. Tandai setiap sel yang memiliki pertukaran fisik, energi, sinyal, atau data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sistem dengan $5$ subsistem memiliki $5 \times 4 / 2 = 10$ pasangan antarmuka internal yang wajib disaring pada matriks. Latihan: hitung jumlah pasangan antarmuka unik untuk $6$ subsistem (Kunci: $6 \times 5 / 2 = 15$ pasangan).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada keteraturan dokumentasi batas sistem.</p>
+  <h4>Keterkaitan</h4><p>Langsung dirujuk pada Studi Kasus 1 di Bab 18B.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan baris interaksi antara subsistem dengan lingkungan luar (suhu, debu, operator).</p>
+  </details>
+  <details>
+  <summary><h3>D. Kegagalan tersembunyi akibat kopling termal-mekanik dan interferensi EMI</h3></summary>
+  <p><strong>Catatan:</strong> Menyoroti kegagalan yang sulit muncul saat simulasi ideal karena melibatkan fisika lintas-domain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengenali gejala kopling panas-gesekan dan derau elektromagnetik pada sambungan sistem.</p>
+  <h4>Poin bahasan</h4><p>Thermal expansion mismatch; solder fatigue; conducted/radiated EMI; crosstalk.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbedaan ekspansi termal $\Delta L = L_0 (\alpha_1 - \alpha_2) \Delta T$ menimbulkan tegangan geser berulang pada sambungan mekanik dan kaki komponen [S3, Bab 8; S5, Bab 2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Periksa pasangan material berbeda koefisien muai termal yang mengalami siklus panas tinggi. 2. Periksa jalur kabel sinyal sensor yang bersebelahan dengan kabel daya PWM motor. 3. Cantumkan potensi kegagalan intermiten tersebut pada DFMEA antarmuka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada panjang $L_0 = 200\text{ mm}$, beda $\alpha = 10 \times 10^{-6}\text{/K}$, dan $\Delta T = 50\text{ K}$, selisih pemuaian mencapai $\Delta L = 0{,}10\text{ mm}$ yang cukup mengikat bantalan presisi. Latihan: sebutkan dampak kabel encoder tak terpelindung yang diikat sejajar kabel motor PWM (Kunci: pulsa palsu akibat induksi EMI yang mengganggu estimasi kecepatan/posisi).</p>
+  <h4>Batas Cakupan</h4><p>Mitigasi EMC rinci dijelaskan pada Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Mengarahkan pemilihan profil siklus termal pada uji ESS di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kegagalan hanya terjadi bila komponen bersentuhan langsung secara fisik.</p>
+  </details>
+  <details>
+  <summary><h3>E. Kegagalan kontrak antarmuka perangkat lunak terhadap perangkat keras fisik</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis ketidakcocokan satuan, polaritas, tipe data, dan waktu tunggu antara kode dan perangkat keras.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi lima jenis pelanggaran kontrak antarmuka perangkat lunak-ke-perangkat keras.</p>
+  <h4>Poin bahasan</h4><p>Mismatch satuan SI; inversi polaritas; integer overflow; stale data; timeout komunikasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap sinyal yang melewati batas perangkat lunak ke keras wajib memiliki rentang valid $[y_{\min}, y_{\max}]$, laju pembaruan, dan status validitas/timeout [S6, Bab 5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Periksa dokumen ICD (Interface Control Document) untuk satuan, skala, dan tanda polaritas tiap sinyal. 2. Periksa batas tipe data integer/float terhadap nilai ekstrem fisik. 3. Pastikan kode menangani kondisi data basi (stale) atau putus komunikasi dengan aman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sensor torsi melaporkan satuan mNm tetapi fungsi proteksi firmware membacanya sebagai Nm, memicu trip palsu 1.000 kali lebih sensitif. Latihan: sebutkan risiko jika nilai sudut encoder 16-bit tidak ditangani saat wrap-around (Kunci: lonjakan posisi semu yang membuat kendali menggerakkan aktuator dengan kecepatan maksimum ke arah salah).</p>
+  <h4>Batas Cakupan</h4><p>Pengujian injeksi kesalahan kode dibahas di Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan DFMEA sistem dengan verifikasi HIL pada Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menyerahkan penetapan skala ADC dan arah putar motor ke asumsi lisan tanpa tertulis di ICD.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 5: Penilaian Severity, Occurrence, Detection, RPN, dan Action Priority</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan skema penilaian risiko klasik RPN dengan pendekatan modern Action Priority (AP) AIAG-VDA 2019 beserta tata kelola eskalasinya.</p>
+  <details>
+  <summary><h3>A. Skala peringkat Severity (S), Occurrence (O), dan Detection (D) sistem</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan kriteria penilaian 1 sampai 10 yang objektif untuk tim lintas-disiplin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menilai S, O, dan D secara konsisten dengan merujuk pada tabel kriteria AIAG-VDA 2019.</p>
+  <h4>Poin bahasan</h4><p>Severity (1–10 dampak efek); Occurrence (1–10 peluang sebab); Detection (1–10 efektivitas deteksi sebelum rilis).</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai $S=9\text{–}10$ selalu mencerminkan dampak keselamatan atau pelanggaran regulasi tanpa/dengan peringatan [S1, Bab 2.5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Nilai Severity berdasarkan dampak terburuk Failure Effect pada pengguna/keselamatan. 2. Nilai Occurrence berdasarkan frekuensi sebab dengan kontrol pencegahan yang sudah ada. 3. Nilai Detection berdasarkan kemampuan uji desain menangkap cacat sebelum produksi massal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kegagalan rem darurat diberi $S=10$ (keselamatan), bukan $S=5$ meskipun jarang terjadi. Latihan: sebutkan apakah nilai Detection diturunkan oleh inspeksi operator di lapangan setelah produk dijual (Kunci: tidak, Detection pada DFMEA menilai kemampuan deteksi sebelum desain dirilis ke produksi).</p>
+  <h4>Batas Cakupan</h4><p>Mengikuti tabel konsep 1–10 AIAG-VDA 2019 tanpa mencetak ulang seluruh halaman tabel berhak cipta.</p>
+  <h4>Keterkaitan</h4><p>Menjadi masukan langsung untuk perhitungan RPN dan AP pada Bab 5B–5C.</p>
+  <h4>Kesalahan umum</h4><p>Menurunkan angka Severity karena merasa peluang terjadinya sangat kecil.</p>
+  </details>
+  <details>
+  <summary><h3>B. Kelemahan matematis skor RPN klasik (kasus S tinggi, O dan D rendah)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan mengapa perkalian sederhana RPN = S x O x D dapat menutupi risiko keselamatan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menunjukkan secara numerik kasus di mana RPN kecil tetap mengandung risiko tinggi.</p>
+  <h4>Poin bahasan</h4><p>Rumus $RPN = S  imes O  imes D$; ambang batas sembarang; efek kompensasi perkalian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skor $\text{RPN} = S \times O \times D$ memperlakukan ketiga faktor berbobot sama sehingga $9 \times 2 \times 2 = 36$ tampak jauh lebih aman dari $4 \times 5 \times 5 = 100$ [S1, Bab 2.5; S2, Klausul 7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan pasangan skenario dengan S tinggi namun RPN rendah terhadap skenario S sedang namun RPN lebih besar. 2. Tunjukkan bahwa penggunaan batas RPN tunggal (misal hanya menindak $\text{RPN} \ge 100$) berisiko meloloskan bahaya keselamatan. 3. Beralih ke penilaian berbasis matriks prioritas (AP).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bahaya keselamatan ($S=9, O=2, D=2$) menghasilkan $\text{RPN} = 36$, sedangkan gangguan kosmetik ($S=4, O=5, D=5$) menghasilkan $\text{RPN} = 100$. Latihan: hitung RPN untuk $S=10, O=1, D=2$ dan jelaskan mengapa tetap wajib ditinjau (Kunci: $\text{RPN} = 20$; wajib ditinjau karena $S=10$ menyangkut keselamatan nyawa).</p>
+  <h4>Batas Cakupan</h4><p>Menekankan kelemahan metodologis RPN sebagai alasan transisi ke AP.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan penerapan tabel Action Priority di Bab 5C.</p>
+  <h4>Kesalahan umum</h4><p>Mengurutkan prioritas perbaikan tim semata-mata dari angka RPN terbesar.</p>
+  </details>
+  <details>
+  <summary><h3>C. Matriks Action Priority (AP: High, Medium, Low) standar AIAG-VDA 2019</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan aturan prioritas terstruktur yang memberi bobot tertinggi pada Severity.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menentukan status Action Priority (H/M/L) dari kombinasi S, O, dan D.</p>
+  <h4>Poin bahasan</h4><p>AP High (H); AP Medium (M); AP Low (L); prioritas hierarki S lalu O lalu D.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam AIAG-VDA 2019, AP mendahulukan $S$, diikuti $O$, lalu $D$ sehingga kombinasi $S=9\text{–}10$ dengan $O$ rendah tetap dapat berstatus High atau Medium [S1, Bab 2.5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Periksa rentang nilai Severity terlebih dahulu ($9\text{–}10$, $7\text{–}8$, $4\text{–}6$, $2\text{–}3$). 2. Cocokkan dengan tingkat Occurrence dan Detection pada tabel logika AP AIAG-VDA. 3. Beri label H (wajib tindakan), M (sangat disarankan tindakan), atau L (dapat diterima).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kasus bahaya keselamatan ($S=9, O=2, D=2$) meskipun RPN hanya 36 tidak langsung dianggap selesai, melainkan mendapat tinjauan AP lebih ketat daripada kasus kosmetik. Latihan: sebutkan urutan bobot prioritas tiga parameter pada AP AIAG-VDA (Kunci: Severity tertinggi, kemudian Occurrence, lalu Detection).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada logika klasifikasi H/M/L.</p>
+  <h4>Keterkaitan</h4><p>Menentukan skenario prioritas yang wajib masuk ke pengujian HIL pada Bab 8B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap status AP Low berarti komponen tidak memerlukan pengujian standar sama sekali.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pengaruh kontrol pencegahan (PC) dan kontrol deteksi (DC) pada nilai O dan D</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan tindakan yang mencegah terjadinya sebab vs tindakan yang hanya mendeteksi cacat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengklasifikasikan tiap kontrol desain sebagai Prevention Control (PC) atau Detection Control (DC).</p>
+  <h4>Poin bahasan</h4><p>Prevention Control (memengaruhi O); Detection Control (memengaruhi D); bukti efektivitas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan praktis: perubahan desain/derating menurunkan $O$, sedangkan penambahan uji HIL/ESS menurunkan $D$ (tidak menurunkan $O$) [S1, Bab 2.5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tulis semua kontrol pencegahan (standar desain, simulasi, derating, proteksi mekanik) pada kolom PC. 2. Tulis semua uji verifikasi (HIL, uji siklus termal, uji beban) pada kolom DC. 3. Pastikan nilai O dan D hanya diturunkan setelah bukti PC/DC benar-benar selesai dan lulus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memasang pelindung polaritas balik (dioda/MOSFET) adalah PC yang menurunkan O; menambah uji injeksi polaritas balik di lab adalah DC yang menurunkan D. Latihan: termasuk kategori PC atau DC penambahan skrip uji regresi HIL? (Kunci: Detection Control / DC, memengaruhi nilai D).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan bukti pengujian laboratorium nyata.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan tata kelola penutupan tindakan di Bab 5E.</p>
+  <h4>Kesalahan umum</h4><p>Menurunkan nilai Occurrence hanya dengan menambah frekuensi inspeksi atau pengujian.</p>
+  </details>
+  <details>
+  <summary><h3>E. Tata kelola eskalasi temuan berisiko tinggi dan bukti penutupan tindakan</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin setiap tindakan mitigasi AP High memiliki pemilik, tenggat, dan bukti verifikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun alur penutupan baris tindakan optimasi dari status terbuka hingga terverifikasi.</p>
+  <h4>Poin bahasan</h4><p>Action owner; target completion date; status tindakan; bukti objektif penutupan; penilaian ulang S/O/D/AP.</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu baris tindakan dianggap selesai hanya bila status = Verified dan disertai tautan bukti objektif (revisi gambar, laporan uji, atau commit kode) [S1, Bab 2.6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan satu nama pemilik dan tanggal target untuk setiap tindakan AP High/Medium. 2. Laksanakan perbaikan desain atau pengujian dan lampirkan nomor dokumen bukti. 3. Lakukan penilaian ulang S/O/D/AP pasca-tindakan oleh tim lintas-disiplin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tindakan 'tambahkan resistor pull-down pada sinyal enable' ditutup setelah revisi skematik v2.1 dan uji power-up HIL menunjukkan tidak ada lonjakan gerak. Latihan: sebutkan syarat minimal agar status tindakan DFMEA boleh diubah ke 'Selesai' (Kunci: ada bukti verifikasi objektif dan penilaian ulang AP yang disetujui tim).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan eskalasi manajemen tingkat lanjut dilanjutkan di Bab 17C.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan DFMEA dengan sistem pelacakan anomali Bab 14C.</p>
+  <h4>Kesalahan umum</h4><p>Menutup baris risiko DFMEA berdasarkan janji lisan bahwa perubahan akan dilakukan nanti.</p>
+  </details>
+  <details>
+  <summary><h3>F. Ringkasan daftar periksa audit mandiri penilaian DFMEA lintas-domain</h3></summary>
+  <p><strong>Catatan:</strong> Menutup bab penilaian risiko dengan daftar periksa konsistensi sebelum masuk ke arsitektur pengaman.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memverifikasi bahwa setiap baris DFMEA berisiko tinggi bebas kesalahan penilaian umum.</p>
+  <h4>Poin bahasan</h4><p>Konsistensi S vs FE; pemisahan PC dan DC; kelengkapan pemilik tindakan AP High.</p>
+  <h4>Definisi &amp; notasi</h4><p>Audit internal memastikan rasio ketidakkonsistenan antara nilai $S$ dan deskripsi dampak keselamatan bernilai nol [S1, Bab 2.5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Periksa seluruh baris dengan $S=9\text{–}10$ apakah sudah benar-benar menyangkut dampak keselamatan atau regulasi. 2. Pastikan tidak ada tindakan DC yang dipakai untuk menurunkan angka O. 3. Pastikan seluruh baris AP High memiliki pemilik dan tanggal target tertulis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tinjauan mandiri menangkap 2 baris dengan $S=9$ yang belum memiliki pemilik tindakan sebelum rapat gerbang dimulai. Latihan: sebutkan satu hal yang wajib diperiksa ulang bila nilai D diturunkan menjadi 2 (Kunci: harus ada bukti uji verifikasi objektif yang mampu menangkap kegagalan tersebut sebelum produksi).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada peninjauan mutu lembar kerja DFMEA.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan transisi menuju arsitektur fail-safe Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengesahkan DFMEA tanpa melakukan pengecekan silang terhadap kolom PC, DC, dan bukti penutupan.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 6: Arsitektur Fail-Safe, Deteksi Kesalahan, dan Toleransi Gangguan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pola desain proteksi internal agar mesin tetap berada pada keadaan aman saat terjadi kegagalan sensor, aktuator, atau pengendali.</p>
+  <details>
+  <summary><h3>A. Konsep fail-safe, fail-operational, dan degradasi anggun (graceful degradation)</h3></summary>
+  <p><strong>Catatan:</strong> Memilih strategi perilaku sistem saat mengalami kerusakan sesuai tingkat risikonya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menentukan mode respons aman (safe state) yang paling sesuai untuk jenis mesin berbeda.</p>
+  <h4>Poin bahasan</h4><p>Fail-safe (henti aman); fail-operational (tetap jalan); graceful degradation (kinerja diturunkan terbatas).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada sistem berisiko mekanis, keadaan aman biasanya berarti energi gerak diputus ($F=0$, rem aktif) dalam batas waktu henti $t_{\text{safe}}$ [S8, Bab 14].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Klasifikasikan apakah penghentian mendadak aman dilakukan bagi mesin/operator. 2. Pilih fail-safe untuk mesin stasioner yang dapat berhenti aman, atau fail-operational untuk sistem kritis yang tidak boleh berhenti. 3. Definisikan batas operasi terbatas pada mode degradasi anggun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pintu geser otomatis memilih fail-safe berhenti/membuka saat sensor terjepit gagal, sedangkan kemudi kendaraan memilih fail-operational terbatas. Latihan: sebutkan contoh mode degradasi anggun pada robot pembawa barang (Kunci: kecepatan dibatasi 30% dan peringatan aktif saat salah satu lidar mengalami penurunan sinyal).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas arsitektur avionik redundansi rangkap tiga (TMR).</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar skenario uji injeksi kesalahan di Bab 10D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira mematikan daya selalu menjadi keadaan aman padahal beban menggantung dapat jatuh bebas.</p>
+  </details>
+  <details>
+  <summary><h3>B. Diagnostik dasar aktuator dan sensor: range check, plausibility, dan watchdog</h3></summary>
+  <p><strong>Catatan:</strong> Memasang pemeriksa kewajaran sinyal dan pemantau kesehatan perangkat lunak secara ringan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merancang aturan pemeriksaan rentang, kelajuan ubah, dan watchdog timer pada kontroler.</p>
+  <h4>Poin bahasan</h4><p>Range check; rate-of-change limit; plausibility check; hardware watchdog timer.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan rentang valid: $y_{\min} \le y \le y_{\max}$ dengan jeda konfirmasi (debounce) $t_{\text{db}}$ untuk mencegah trip palsu akibat spike sesaat [S6, Bab 9; S8, Bab 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan batas atas/bawah fisik sensor termasuk margin noise. 2. Pasang pemeriksa laju perubahan ($|\Delta y/\Delta t|$) terhadap batas fisika gerak mesin. 3. Aktifkan hardware watchdog yang memicu reset terkendali jika loop utama macet melewati batas waktu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sensor arus 4–20 mA yang terbaca 1,5 mA selama 50 ms langsung ditandai putus kabel (open-circuit). Latihan: mengapa watchdog timer harus memakai periferal perangkat keras terpisah dari loop perangkat lunak? (Kunci: agar tetap mampu mereset sistem saat CPU atau kode utama mengalami hang/deadlock).</p>
+  <h4>Batas Cakupan</h4><p>Implementasi register mikrokontroler dibahas di rumpun Sistem Tertanam.</p>
+  <h4>Keterkaitan</h4><p>Menjadi objek verifikasi utama saat pengujian fault injection di Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mereset watchdog di dalam interrupt timer latar belakang sehingga hang di loop utama tidak terdeteksi.</p>
+  </details>
+  <details>
+  <summary><h3>C. Deteksi anomali berbasis residu model sederhana (parity equation)</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan keluaran nyata dengan prediksi model sederhana untuk mendeteksi kerusakan lebih dini.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung sinyal residu dasar dan menetapkan ambang batas deteksi kegagalan.</p>
+  <h4>Poin bahasan</h4><p>Residu $r(t) = y_{\text{ukur}}(t) - y_{\text{model}}(t)$; ambang batas $\theta$; false alarm vs missed detection.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada sistem linier orde satu, persamaan paritas sederhana menghitung residu $r(k) = y(k) - \hat{y}(k)$; alarm aktif jika $|r(k)| &gt; \theta$ selama beberapa sampel berturut-turut [S8, Bab 8].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Bangun model referensi ringan (misal hubungan tegangan-kecepatan motor tunak). 2. Hitung selisih antara pengukuran nyata dan prediksi model setiap siklus. 3. Setel ambang $ heta$ di atas pita derau normal agar false alarm minimal namun kerusakan cepat terdeteksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: motor diperintahkan pada kecepatan 100 rad/s namun encoder hanya membaca 60 rad/s ($|r| = 40\text{ rad/s} &gt;  heta = 15\text{ rad/s}$) selama 0,2 s sehingga memicu peringatan macet mekanis. Latihan: sebutkan trade-off bila ambang batas $ heta$ disetel terlalu kecil (Kunci: deteksi menjadi lebih cepat tetapi risiko false alarm akibat derau normal meningkat tajam).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas observer Kalman atau metode statistik PCA penuh.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke teknik validasi model pada Buku 50.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan sinyal tanpa menyaring derau transien sesaat saat perintah akselerasi berubah mendadak.</p>
+  </details>
+  <details>
+  <summary><h3>D. Redundansi fisik versus redundansi analitik beserta trade-off biaya</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan penambahan perangkat keras ganda dengan estimasi perangkat lunak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memilih opsi redundansi yang tepat berdasarkan anggaran biaya, ruang, dan tuntutan keandalan.</p>
+  <h4>Poin bahasan</h4><p>Hardware redundancy (1oo2, 2oo3); analytical redundancy; voting logic; penalti biaya dan bobot.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menambah satu sensor paralel identik ($R=0{,}90$) menaikkan keandalan dari $0{,}90$ ke $0{,}99$ dengan konsekuensi biaya 2x serta tambahan ruang dan kabel [S3, Bab 6; S8, Bab 14].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung peningkatan keandalan dan penurunan risiko AP dari opsi duplikasi perangkat keras. 2. Bandingkan dengan opsi redundansi analitik (misal estimasi arus motor menggantikan sensor torsi cadangan). 3. Pilih pendekatan berdasarkan kecukupan margin keselamatan dan biaya seri produksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dua sakelar batas (limit switch) dipasang paralel sebagai redundansi fisik; untuk mesin murah, estimasi posisi dari langkah motor digunakan sebagai pembanding analitik. Latihan: sebutkan satu keunggulan redundansi analitik dibanding redundansi fisik (Kunci: tidak menambah biaya perangkat keras, bobot, kabel, maupun titik kegagalan konektor baru).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pemilihan desain awal sebelum masuk ke standar keselamatan formal.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan perhitungan RBD Bab 2C ke pencegahan common-cause di Bab 6E.</p>
+  <h4>Kesalahan umum</h4><p>Memasang dua sensor identik tanpa merancang logika voting atau deteksi ketidaksepakatan (discrepancy check).</p>
+  </details>
+  <details>
+  <summary><h3>E. Pencegahan common-cause failure pada jalur sensor dan catu daya ganda</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari situasi di mana satu gangguan tunggal melumpuhkan kedua kanal redundan sekaligus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi faktor penyebab umum (CCF) dan menerapkan teknik pemisahan fisik/keragaman.</p>
+  <h4>Poin bahasan</h4><p>Common-Cause Failure (CCF); pemisahan fisik kabel; keragaman teknologi (diversity); catu daya terpisah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika dua kanal berbagi satu regulator 5 V yang sama, keandalan sistem turun kembali dibatasi oleh blok seri regulator tersebut ($R_{\text{sys}} = R_{\text{reg}} \cdot R_{\text{par}}$) [S3, Bab 6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Audit seluruh elemen bersama (common elements) di antara dua kanal redundan. 2. Pisahkan rute kabel, konektor, dan catu daya kanal A dan kanal B secara fisik. 3. Pertimbangkan keragaman teknologi sensor bila memungkinkan (misal optik + magnetik).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dua sensor pengaman yang kabelnya melintasi satu engsel pintu yang sama dapat putus bersamaan saat engsel terjepit. Latihan: sebutkan dua cara praktis menurunkan risiko CCF pada dua kanal sensor (Kunci: memisahkan rute kabel/catu daya fisik dan memakai prinsip kerja/merek sensor yang berbeda).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan faktor beta kuantitatif IEC 61508 secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan dasar arsitektur kanal ganda untuk rantai E-Stop di Bab 7B.</p>
+  <h4>Kesalahan umum</h4><p>Mengklaim sistem telah kebal dari kegagalan tunggal padahal kedua kanal berbagi satu blok terminal daya.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 7: Keselamatan Fungsional Antarmuka dan Rantai E-Stop</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas perancangan dan verifikasi antarmuka keselamatan dasar khususnya rantai Emergency Stop (E-Stop), dengan menjaga batas tegas terhadap analisis SIL formal pada Buku 22.</p>
+  <details>
+  <summary><h3>A. Perbedaan keselamatan fungsional antarmuka (Buku 56) dan analisis SIL (Buku 22)</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan pemeriksaan keandalan kabel/relay antarmuka dari perhitungan SIL/PL formal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan ruang lingkup keselamatan antarmuka dalam Buku 56 dibandingkan kajian standar formal pada Buku 22.</p>
+  <h4>Poin bahasan</h4><p>Interface safety chain; dual-channel wiring; feedback monitoring; batas ISO 13849-1 / IEC 62061.</p>
+  <h4>Definisi &amp; notasi</h4><p>Analisis Performance Level ($\text{PL}_a\text{–}\text{PL}_e$) dan Safety Integrity Level ($\text{SIL 1–3}$) dibahas lengkap di Buku 22, sedangkan bab ini memverifikasi ketahanan antarmuka fisik dan logika hentinya [S4, Bag. 5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Daftar seluruh jalur sinyal penghentian darurat dan interlock pintu pengaman. 2. Pastikan arsitektur antarmuka bebas titik kegagalan tunggal pada level skematik. 3. Serahkan perhitungan probabilitas PFHd dan penentuan PL/SIL formal ke dokumen Buku 22.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memverifikasi apakah kontak E-Stop putus benar-benar memutus daya kontaktor motor adalah cakupan Buku 56, sedangkan menghitung $\text{MTTF}_d$ dan $\text{DC}_{\text{avg}}$ untuk klaim $\text{PL}_d$ adalah cakupan Buku 22. Latihan: sebutkan dua standar keselamatan mesin yang dirujuk secara rinci di Buku 22 (Kunci: ISO 13849-1 dan IEC 62061).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan kajian risiko keselamatan mesin formal sesuai ISO 12100.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan batas cakupan awal Buku 56 pada Bab 1D.</p>
+  <h4>Kesalahan umum</h4><p>Mengklaim mesin memenuhi standar keselamatan hukum hanya dari lolos uji tombol E-Stop dasar.</p>
+  </details>
+  <details>
+  <summary><h3>B. Arsitektur rantai Emergency Stop (E-Stop): kanal ganda dan pemutusan daya</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun prinsip dasar tombol E-Stop normally-closed (NC) dan pemutusan energi terkeras.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merancang skema blok rantai E-Stop kanal ganda berbasis safety relay.</p>
+  <h4>Poin bahasan</h4><p>Kontak NC (normally-closed); dual-channel wiring; safety relay; STO (Safe Torque Off).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip fail-safe kabel: jika kabel tombol E-Stop terputus secara tidak sengaja, rangkaian NC terbuka sehingga energi aktuator langsung diputus [S5, Bab 7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Gunakan dua kontak NC independen pada setiap tombol E-Stop. 2. Hubungkan kedua kanal ke modul safety relay yang memutus suplai koil kontaktor ganda seri atau input STO drive. 3. Pastikan pengaktifan ulang (reset) memerlukan aksi manual disengaja setelah tombol E-Stop dilepas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tombol E-Stop tidak boleh hanya mengirim sinyal perangkat lunak ke PLC untuk menghentikan motor tanpa memutus jalur daya perangkat keras. Latihan: mengapa kontak NC lebih aman daripada kontak NO (normally-open) untuk E-Stop? (Kunci: kabel putus atau konektor lepas langsung terbaca sebagai kondisi henti darurat sehingga sistem masuk ke keadaan aman).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada prinsip arsitektur blok tanpa merinci pengkabelan merek safety relay tertentu.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pengujian jarak henti di Bab 7C dan deteksi las kontak di Bab 7D.</p>
+  <h4>Kesalahan umum</h4><p>Menyalurkan arus besar motor langsung melalui kontak kecil tombol E-Stop tanpa kontaktor/relay.</p>
+  </details>
+  <details>
+  <summary><h3>C. Perhitungan jarak aman dan waktu henti sistem berbasis kecepatan gerak</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan latensi deteksi dan pengereman dengan jarak aman operator dari bagian bergerak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung komponen jarak gerak selama waktu henti total pada kecepatan kerja maksimum.</p>
+  <h4>Poin bahasan</h4><p>Waktu respons total $T = t_1 + t_2$ (deteksi + henti mekanik); kecepatan pendekatan/gerak $v$; margin $C$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Komponen jarak gerak selama respons henti: $S_0 = v \cdot T$ (dalam meter bila $v$ dalam $\text{m/s}$ dan $T$ dalam $\text{s}$), sebelum ditambah jarak margin fisik $C$ [S4, Bag. 5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ukur waktu total sejak tombol E-Stop/light curtain aktif hingga gerak berbahaya benar-benar nol ($T$). 2. Kalikan kecepatan maksimum $v$ dengan $T$ untuk memperoleh jarak luncur $S_0$. 3. Tambahkan margin keselamatan fisik dan tetapkan batas penempatan sensor pengaman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kecepatan referensi $v = 1{,}6\text{ m/s}$ dan waktu respons total $T = 0{,}25\text{ s}$, komponen jarak gerak adalah $S_0 = 1{,}6 \times 0{,}25 = 0{,}400\text{ m} = 400\text{ mm}$ sebelum ditambah margin $C$. Latihan: hitung $S_0$ bila waktu respons meningkat menjadi $0{,}35\text{ s}$ pada kecepatan sama (Kunci: $1{,}6 \times 0{,}35 = 0{,}560\text{ m} = 560\text{ mm}$).</p>
+  <h4>Batas Cakupan</h4><p>Merupakan perhitungan jarak konseptual; rumus koreksi penetrasi penuh mengikuti standar ISO 13855 pada kajian khusus.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan kembali pada Studi Kasus 2 di Bab 19C.</p>
+  <h4>Kesalahan umum</h4><p>Mengukur waktu henti motor tanpa beban lalu memakainya untuk menetapkan jarak aman saat beban penuh.</p>
+  </details>
+  <details>
+  <summary><h3>D. Deteksi kegagalan las kontak (welded contact) dan feedback monitoring relay</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah kegagalan tersembunyi di mana kontaktor tetap menempel meskipun koil sudah mati.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan fungsi kontak bantu terhubung mekanis (mechanically linked contacts) pada umpan balik safety relay.</p>
+  <h4>Poin bahasan</h4><p>Welded contact; force-guided / mirror contact; external device monitoring (EDM).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kontak bantu NC dihubungkan seri ke input EDM; jika kontaktor utama K1 menempel (welded), kontak bantu tetap terbuka sehingga safety relay menolak reset pada siklus berikutnya [S5, Bab 7].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pasang dua kontaktor seri dengan kontak bantu mekanis (force-guided). 2. Rangkaikan kontak bantu NC kedua kontaktor seri ke terminal feedback (EDM) safety relay. 3. Uji skenario simulasi satu kontaktor macet tertutup untuk memastikan mesin gagal di-reset.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: saat siklus uji harian, safety relay mendeteksi umpan balik EDM tidak menutup dalam waktu tunggu 200 ms lalu mengunci sistem dalam keadaan aman. Latihan: apa akibatnya jika kontaktor K1 mengalami las kontak tetapi tidak ada sirkuit EDM? (Kunci: kegagalan menjadi laten/tak terdeteksi sehingga saat K2 ikut gagal, mesin tidak bisa dihentikan oleh E-Stop).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas skema diagnostik internal semikonduktor OSSD.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembahasan deteksi kesalahan pada Bab 6B.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan kontaktor standar tanpa kontak bantu terhubung mekanis untuk umpan balik keselamatan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Batas wewenang: dokumentasi antarmuka vs sertifikasi keselamatan pihak ketiga</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan peran insinyur desain dalam menyiapkan bukti teknis dibanding peran lembaga sertifikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan dokumen bukti internal (skematik, hasil uji E-Stop, DFMEA) dari sertifikat kepatuhan hukum.</p>
+  <h4>Poin bahasan</h4><p>Dokumentasi internal; peninjauan independen; Notified Body / lembaga sertifikasi; batas tanggung jawab.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dokumen hasil buku ini berfungsi sebagai bukti teknis awal untuk peninjauan desain, bukan pengganti sertifikasi CE/UL/SNI oleh pihak ketiga berwenang [S4, Bag. 5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Kumpulkan skematik E-Stop, hasil ukur waktu henti, dan laporan uji EDM dalam satu folder arsip. 2. Beri label jelas status dokumen sebagai 'verifikasi internal'. 3. Libatkan auditor keselamatan tersertifikasi sebelum mesin dipasarkan atau dioperasikan di pabrik publik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tim R&amp;D menyimpan rekaman osiloskop waktu putus arus motor setelah E-Stop ditekan sebagai lampiran dossier teknis. Latihan: bolehkah tim desain menandatangani sertifikat SIL 3 mandiri hanya berdasarkan lulus DFMEA internal? (Kunci: tidak; klaim SIL formal memerlukan analisis standar lengkap dan asesmen independen).</p>
+  <h4>Batas Cakupan</h4><p>Batas legal dan tata kelola keselamatan berlaku di seluruh buku.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke integritas dokumen bukti uji pada Bab 14E.</p>
+  <h4>Kesalahan umum</h4><p>Menulis kalimat klaim 'telah tersertifikasi aman' di brosur produk sebelum audit pihak ketiga selesai.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 8: Strategi Pengujian Integrasi dalam V-Model</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyusun rencana pengujian integrasi bertahap berbasis risiko dari prioritas DFMEA hingga pemetaan cakupan kebutuhan.</p>
+  <details>
+  <summary><h3>A. Posisi pengujian integrasi antara MIL/SIL (Buku 50) dan uji lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan pengujian integrasi perangkat keras tepat di antara verifikasi simulasi dan uji pabrik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengurutkan tahapan uji dari MIL/SIL, integrasi subsistem, HIL, hingga uji penerimaan lapangan.</p>
+  <h4>Poin bahasan</h4><p>MIL/SIL (Buku 50); sub-assembly test; HIL; integration bench; field/SAT test.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengujian integrasi memverifikasi interaksi nyata listrik, mekanik, termal, dan waktu-nyata yang tidak tertangkap di simulasi perangkat lunak [S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan logika kontrol dasar sudah lulus uji MIL/SIL pada Buku 50. 2. Uji antarmuka listrik/mekanik antar-subsistem secara bertahap di bangku uji (bench). 3. Lanjutkan ke pengujian HIL dan uji ketahanan sebelum uji lapangan terbatas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: logika state machine pintu lulus SIL di Buku 50, lalu diuji dengan papan PCB nyata dan simulator beban motor pada rak HIL di Buku 56. Latihan: sebutkan satu risiko bila tim langsung melompat dari simulasi ke uji lapangan mesin penuh (Kunci: kerusakan perangkat keras mahal atau cedera akibat kesalahan polaritas, latensi, dan EMI yang belum tertangkap).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang prosedur pembuatan skrip regresi MIL yang sudah dibahas di Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pintu masuk menuju Bab 9 (HIL) dan Bab 11 (ESS).</p>
+  <h4>Kesalahan umum</h4><p>Mencari bug logika algoritma dasar di rak uji mesin penuh padahal jauh lebih cepat ditemukan di MIL/SIL.</p>
+  </details>
+  <details>
+  <summary><h3>B. Rencana uji integrasi berbasis risiko dari prioritas AP tertinggi DFMEA</h3></summary>
+  <p><strong>Catatan:</strong> Memfokuskan anggaran dan waktu uji pada skenario kegagalan berdampak paling tinggi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menurunkan daftar kasus uji integrasi wajib langsung dari baris DFMEA berstatus AP High dan Medium.</p>
+  <h4>Poin bahasan</h4><p>Risk-based testing; pemetaan AP High &rarr; uji wajib; pengurangan cakupan uji tidak relevan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prioritas alokasi jam uji: 100% baris AP High wajib memiliki minimal satu kasus uji integrasi terotomasi atau terverifikasi penuh [S1, Bab 2.5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Saring seluruh baris DFMEA lintas-domain berdasarkan status AP High lalu AP Medium. 2. Tulis satu atau lebih kasus uji integrasi untuk memicu Failure Cause dan memverifikasi kontrol deteksi (DC). 3. Catat ID kasus uji kembali ke kolom bukti pada lembar DFMEA.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baris DFMEA 'encoder putus kabel (AP High)' diturunkan langsung menjadi kasus uji injeksi open-circuit selama 50 ms di rak HIL. Latihan: mengapa baris AP High wajib mendapat prioritas uji lebih dulu daripada AP Low? (Kunci: karena AP High membawa potensi bahaya keselamatan atau dampak kegagalan besar yang paling mendesak diverifikasi).</p>
+  <h4>Batas Cakupan</h4><p>Pengujian fungsional dasar tetap diperlukan sebagai pelengkap uji berbasis risiko.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan langsung Bab 5C dengan skenario Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Membagi waktu uji secara merata ke seluruh fitur tanpa mempedulikan tingkat keparahan risikonya.</p>
+  </details>
+  <details>
+  <summary><h3>C. Kriteria masuk dan keluar (entry/exit criteria) setiap tingkat integrasi</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan syarat tegas kapan sebuah prototipe boleh naik ke tahap pengujian berikutnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merumuskan entry criteria dan exit criteria terukur untuk pengujian bangku dan HIL.</p>
+  <h4>Poin bahasan</h4><p>Entry criteria; exit criteria; defect severity gate; kesiapan konfigurasi uji.</p>
+  <h4>Definisi &amp; notasi</h4><p>Exit criteria lulus tahap integrasi: 100% skenario prioritas AP High lulus, 0 cacat Kritis terbuka, dan seluruh dokumen konfigurasi terbekukan [S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Periksa kelengkapan entry criteria (firmware ter-build, skematik bebas error ERC, alat ukur terkalibrasi). 2. Jalankan suite pengujian integrasi sesuai urutan prioritas. 3. Sahkan exit criteria bersama ketua uji dan desainer sebelum pindah ke tahap berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: uji ESS tidak boleh dimulai (entry gate gagal) jika masih ada kegagalan catu daya dasar pada suhu ruang. Latihan: sebutkan satu dampak jika tidak ada exit criteria tegas sebelum uji lapangan (Kunci: cacat kritis yang belum tuntas terbawa ke lokasi pelanggan sehingga memicu downtime dan biaya perbaikan besar).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada gerbang mutu pengujian internal.</p>
+  <h4>Keterkaitan</h4><p>Terhubung ke klasifikasi anomali pada Bab 14C.</p>
+  <h4>Kesalahan umum</h4><p>Melanjutkan pengujian ke tahap lebih mahal sambil menjanjikan 'bug kritis diperbaiki paralel nanti'.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pengelolaan lingkungan uji, konfigurasi perangkat keras, dan versi firmware</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin setiap hasil pengujian dapat diulang dengan kombinasi perangkat keras dan kode yang pasti.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mencatat ID revisi PCB, versi firmware, versi skrip uji, dan nomor seri alat ukur pada setiap sesi.</p>
+  <h4>Poin bahasan</h4><p>Configuration management; Hardware Revision (HW Rev); Firmware hash/tag; calibration due date.</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu hasil uji hanya sah bila pasangan $\{\text{HW Rev}, \text{FW Tag}, \text{Test Script vX}, \text{Cal Date}\}$ tercatat lengkap tanpa status kadaluarsa [S2, Klausul 8].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Beri label nomor seri dan revisi fisik pada setiap papan PCB dan aktuator uji. 2. Gunakan git tag atau commit hash untuk mengidentifikasi firmware yang di-flash. 3. Verifikasi stiker tanggal kalibrasi aktif seluruh alat ukur sebelum merekam data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: laporan uji mencatat `PCB v2.3`, `FW v1.4.0 (commit a1b2c3)`, `DMM S/N 8842 (kalibrasi berlaku hingga 2027-06)`. Latihan: mengapa mencatat nama versi 'firmware terbaru' dilarang dalam laporan uji? (Kunci: karena bersifat ambigu dan tidak dapat ditelusuri ulang ketika commit baru masuk ke repositori).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas administrasi sistem ERP/PLM skala korporasi.</p>
+  <h4>Keterkaitan</h4><p>Menjadi fondasi integritas data pada Bab 14A.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan uji ulang setelah mengganti resistor pull-up secara manual tanpa menaikkan kode revisi papan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Penyusunan matriks cakupan uji terhadap daftar kebutuhan sistem</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur persentase kebutuhan sistem yang sudah memiliki bukti verifikasi integrasi nyata.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung rasio cakupan pengujian kebutuhan (test coverage) dan mengidentifikasi kebutuhan yatim.</p>
+  <h4>Poin bahasan</h4><p>Requirement coverage ratio; untested requirements; passed vs executed vs planned.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio cakupan uji: $\text{Coverage} = \frac{N_{\text{terverifikasi}}}{N_{\text{total}}} \times 100\%$ [S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Petakan setiap ID kebutuhan ke minimal satu ID kasus uji integrasi. 2. Tandai status tiap kasus uji (Belum Dijalankan, Lulus, Gagal, Terblokir). 3. Hitung persentase cakupan dan prioritaskan kebutuhan yang belum memiliki kasus uji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dari $50$ kebutuhan integrasi sistem, sebanyak $46$ telah terhubung ke kasus uji dan lulus sehingga cakupan mencapai $46/50 \times 100\% = 92{,}0\%$. Latihan: berapa kebutuhan tersisa jika cakupan ditargetkan 100% dari 50 kebutuhan tersebut? (Kunci: 4 kebutuhan belum terverifikasi).</p>
+  <h4>Batas Cakupan</h4><p>Pemeliharaan bidirectional RTM dibahas menyeluruh di Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke laporan kematangan keandalan Bab 17D.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan persentase 'skrip uji ditulis' dengan persentase 'kebutuhan sudah lulus diuji'.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 9: Pengantar Hardware-in-the-Loop (HIL) untuk Mekatronika</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengenalkan arsitektur, perangkat keras, dan anggaran waktu-nyata pengujian Hardware-in-the-Loop (HIL) tanpa terikat pada satu vendor simulator.</p>
+  <details>
+  <summary><h3>A. Konsep dasar HIL: menghubungkan ECU/PLC nyata ke simulator plant waktu nyata</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan prinsip kerja HIL di mana kontroler asli percaya sedang mengendalikan mesin sungguhan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menggambarkan aliran sinyal antara kontroler nyata, antarmuka I/O, dan model plant real-time.</p>
+  <h4>Poin bahasan</h4><p>System Under Test (SUT/ECU/PLC); real-time plant simulator; I/O interface; closed-loop.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam HIL, kontroler menerima sinyal listrik tiruan dari sensor virtual dan mengirimkan perintah aktuator yang dibaca balik oleh model plant tiap periode $T_s$ [S4, Bag. 4; S6, Bab 1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tempatkan ECU atau PLC produksi sebagai perangkat uji nyata (SUT). 2. Muat model dinamika plant (disusun di Buku 50) ke komputer target real-time. 3. Hubungkan keluaran PWM/relay/analog SUT ke input simulator dan umpan balik sensor virtual ke input SUT.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kontroler pintu otomatis nyata dipasang di rak HIL dan menggerakkan pintu virtual sehingga insinyur bisa menguji ratusan siklus macet tanpa merusak motor asli. Latihan: sebutkan satu keuntungan utama HIL dibanding uji langsung di mesin fisik penuh (Kunci: kondisi kegagalan berbahaya dan ekstrem dapat diuji berulang secara aman dan otomatis).</p>
+  <h4>Batas Cakupan</h4><p>Bersifat konseptual dan netral vendor (tidak mengikat ke merek simulator tertentu).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan alur verifikasi dari Buku 50 menuju uji injeksi kesalahan Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan model plant di sistem operasi desktop biasa yang tidak menjamin ketepatan waktu milidetik.</p>
+  </details>
+  <details>
+  <summary><h3>B. Perbedaan arsitektur MIL, SIL, PIL, dan HIL dalam verifikasi bertahap</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan posisi dan nilai tambah masing-masing tahap X-in-the-Loop.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membandingkan objek nyata vs simulasi pada MIL, SIL, PIL, dan HIL.</p>
+  <h4>Poin bahasan</h4><p>MIL (model+model); SIL (kode PC+model); PIL (kode target+model non-RT); HIL (ECU nyata+plant RT).</p>
+  <h4>Definisi &amp; notasi</h4><p>Urutan verifikasi standar: $\text{MIL} \rightarrow \text{SIL} \rightarrow \text{PIL} \rightarrow \text{HIL}$ dengan tingkat realisme perangkat keras yang meningkat pada tiap tahap [S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Gunakan MIL/SIL (Buku 50) untuk memverifikasi kebenaran algoritma dan kode logika. 2. Gunakan PIL untuk memastikan kode berjalan tepat di prosesor target. 3. Gunakan HIL untuk memverifikasi interaksi listrik I/O, latensi nyata, dan perilaku kegagalan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bug pembagian nol tercepat ditemukan di MIL/SIL, sedangkan noise tegangan pada pin ADC atau bounce relay baru terdeteksi pada HIL. Latihan: tahap mana yang menggunakan ECU fisik lengkap dengan konektor dan catu daya aslinya? (Kunci: HIL / Hardware-in-the-Loop).</p>
+  <h4>Batas Cakupan</h4><p>Fokus utama Buku 56 adalah tahap HIL.</p>
+  <h4>Keterkaitan</h4><p>Menjaga pemisahan bersih dari Buku 50.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba menyelesaikan semua verifikasi dengan HIL saja sehingga biaya dan waktu antrean rak melonjak.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pemilihan perangkat keras real-time simulator dan antarmuka I/O analog/digital</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan kebutuhan teknis modul I/O simulator agar cocok dengan spesifikasi kontroler.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung kebutuhan kanal I/O, resolusi ADC/DAC, dan laju PWM pada spesifikasi rak HIL.</p>
+  <h4>Poin bahasan</h4><p>Real-time OS target; ADC/DAC resolution; PWM capture; encoder quadrature; bus CAN/Modbus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Resolusi tegangan simulator harus lebih baik dari sensitivitas kontroler agar tidak memicu kesalahan kuantisasi palsu [S5, Bab 3; S6, Bab 9].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Inventarisasi seluruh pin I/O pada ECU/PLC (jumlah kanal AI, AO, DI, DO, PWM, komunikasi). 2. Tentukan rentang tegangan, arus, dan frekuensi maksimum masing-masing sinyal. 3. Pilih modul I/O real-time dengan resolusi dan kecepatan pencuplikan yang memenuhi margin minimal 2x.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika ECU membaca sensor posisi 0–5 V dengan ADC 10-bit (4,88 mV/LSB), modul DAC simulator minimal memakai 12-bit (1,22 mV/LSB) agar mulus. Latihan: sebutkan jenis sinyal khusus yang perlu disimulasikan untuk menguji pembacaan posisi motor servo (Kunci: sinyal quadrature encoder A/B/Z atau Resolver).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memberikan rekomendasi merek komersial spesifik.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar anggaran latensi di Bab 9D.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan simulasi sinyal komunikasi digital (CAN/UART) sehingga ECU terus masuk ke mode error timeout.</p>
+  </details>
+  <details>
+  <summary><h3>D. Anggaran latensi loop tertutup dan syarat determinisme waktu nyata HIL</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan seluruh rantai baca-hitung-tulis simulator selesai sebelum batas siklus berikutnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung sisa margin waktu (headroom) dari anggaran latensi satu langkah simulasi HIL.</p>
+  <h4>Poin bahasan</h4><p>Real-time deadline; determinism; I/O read + model step + I/O write; overrun; jitter.</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat determinisme keras: $t_{\text{read}} + t_{\text{calc}} + t_{\text{write}} \le T_s$; margin bebas dihitung sebagai $\frac{T_s - t_{\text{total}}}{T_s} \times 100\%$ [S6, Bab 11].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan periode langkah $T_s$ berdasarkan dinamika tercepat plant dan sinyal kontroler. 2. Ukur waktu eksekusi kasus terburuk (WCET) untuk baca I/O, komputasi model, dan tulis I/O. 3. Pastikan tersedia margin keamanan minimal 20–30% untuk mencegah overrun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan $T_s = 1.000\,\mu\text{s}$ ($1\text{ ms}$) dan waktu eksekusi total $650\,\mu\text{s}$, sisa margin waktu adalah $(1.000 - 650)/1.000 \times 100\% = 35{,}0\%$. Latihan: hitung margin jika waktu eksekusi naik ke $850\,\mu\text{s}$ pada $T_s = 1.000\,\mu\text{s}$ (Kunci: $15{,}0\%$, sudah mendekati batas rawan overrun).</p>
+  <h4>Batas Cakupan</h4><p>Optimasi kode C tingkat rendah berada di rumpun Sistem Tertanam.</p>
+  <h4>Keterkaitan</h4><p>Mendasari stabilitas injeksi kesalahan real-time Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Melihat waktu eksekusi rata-rata saja dan mengabaikan lonjakan kasus terburuk (jitter/overrun).</p>
+  </details>
+  <details>
+  <summary><h3>E. Kalibrasi sinyal beban dan pengkondisian impedansi pada rak HIL</h3></summary>
+  <p><strong>Catatan:</strong> Menyesuaikan karakteristik listrik simulator agar sama dengan beban sensor dan aktuator asli.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan perlunya signal conditioning dan dummy load pada antarmuka aktuator HIL.</p>
+  <h4>Poin bahasan</h4><p>Signal conditioning; pull-up/pull-down; impedance matching; resistive/inductive dummy load.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keluaran driver motor atau katup sering dilengkapi deteksi arus beban terbuka sehingga membutuhkan beban tiruan ($R_{\text{load}}$) yang sesuai rating arus nominal [S5, Bab 3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Periksa spesifikasi beban nominal dan deteksi open-load pada setiap output kontroler. 2. Pasang pengkondisi sinyal atau dummy load berdaya cukup dengan pembuangan panas aman. 3. Lakukan verifikasi titik nol dan rentang penuh seluruh kanal sebelum menjalankan uji otomatis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: output driver solenoid 24 V/1 A dihubungkan ke resistor dummy load 24 ohm berpendingin agar diagnostik arus normal tidak memicu error palsu. Latihan: mengapa sinyal analog DAC simulator perlu diuji dengan multimeter referensi sebelum pengujian? (Kunci: untuk memastikan offset dan gain kabel harness tidak menggeser akurasi pembacaan ECU).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada keutuhan sinyal listrik rak uji.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke perlindungan kesalahan listrik pada Bab 10A.</p>
+  <h4>Kesalahan umum</h4><p>Menghubungkan keluaran arus tinggi ECU langsung ke pin input tegangan tinggi simulator tanpa proteksi.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 10: Injeksi Kesalahan (Fault Injection) pada Pengujian HIL</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memaparkan metode pengujian respons kegagalan sistem secara terkendali melalui injeksi kesalahan listrik, sensor, dan otomatisasi regresi pada platform HIL.</p>
+  <details>
+  <summary><h3>A. Klasifikasi injeksi kesalahan listrik: open-circuit, short-to-ground, short-to-battery</h3></summary>
+  <p><strong>Catatan:</strong> Menguji ketahanan perangkat keras dan perangkat lunak terhadap tiga gangguan kabel paling umum.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merancang skenario injeksi gangguan hubung terbuka dan hubung singkat pada rak HIL.</p>
+  <h4>Poin bahasan</h4><p>Open-circuit; short-to-ground (GND); short-to-battery/supply (VCC); pin-to-pin short.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiga kesalahan kabel dasar wajib diuji pada tiap kanal sensor/aktuator kritis: putus kabel, hubung singkat ke GND, dan hubung singkat ke tegangan suplai [S5, Bab 7; S8, Bab 2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi kanal kritis dari DFMEA antarmuka Bab 4. 2. Terapkan open-circuit, short-to-GND, dan short-to-VCC satu per satu melalui modul proteksi FIU. 3. Catat apakah ECU mendeteksi gangguan, masuk ke keadaan aman, dan tidak mengalami kerusakan permanen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menyuntikkan short-to-GND pada sinyal sensor tekanan 4–20 mA harus memicu diagnostik arus rendah tanpa membakar regulator 24 V. Latihan: sebutkan dampak yang paling sering terlewat saat menguji short-to-VCC pada pin input 5 V (Kunci: tegangan berlebih merusak pin ADC mikrokontroler bila resistor pembatas/clamping tidak memadai).</p>
+  <h4>Batas Cakupan</h4><p>Pengujian hanya dilakukan pada rak dengan pembatas arus aman, bukan langsung pada baterai kapasitas penuh.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan komponen FIU yang dijelaskan di Bab 10C.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menguji putus kabel secara manual sambil lupa menguji hubung singkat antar-kabel bersebelahan.</p>
+  </details>
+  <details>
+  <summary><h3>B. Injeksi kesalahan sinyal sensor: drift, stuck-at, noise burst, dan spike</h3></summary>
+  <p><strong>Catatan:</strong> Menguji ketangguhan logika kontrol terhadap sinyal sensor rusak yang masih berada di dalam rentang listrik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mensimulasikan kesalahan sinyal logis pada model sensor virtual di HIL.</p>
+  <h4>Poin bahasan</h4><p>Drift lambat; stuck-at (beku); noise burst; transient spike; intermittent drop.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sinyal rusak dapat dimodelkan sebagai $y_{\text{fault}}(t) = y_{\text{true}}(t) + d(t) + n_{\text{burst}}(t)$ dengan nilai tetap dalam rentang valid sehingga range check biasa gagal menangkapnya [S8, Bab 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Sisipkan blok modifikasi sinyal di antara model plant dan DAC simulator. 2. Uji pola stuck-at (nilai membeku) selama aktuator sedang bergerak aktif. 3. Uji drift lambat dan spike sesaat untuk memverifikasi efektivitas filter serta debounce.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sensor posisi membeku di 50% selama perintah gerak naik ke 100%; plausibility check berbasis arus/waktu harus mendeteksi kegagalan dalam 0,5 s. Latihan: mengapa kesalahan stuck-at di nilai tengah lebih berbahaya daripada open-circuit 0 V? (Kunci: karena nilainya masih berada di dalam rentang listrik normal sehingga range check sederhana tidak memicu alarm).</p>
+  <h4>Batas Cakupan</h4><p>Kalibrasi fisik drift sensor dibahas pada Buku 48.</p>
+  <h4>Keterkaitan</h4><p>Langsung memverifikasi efektivitas diagnostik Bab 6B–6C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap range check saja sudah cukup untuk menangkap seluruh jenis kerusakan sensor.</p>
+  </details>
+  <details>
+  <summary><h3>C. Fault Insertion Unit (FIU) dan otomatisasi skenario kegagalan berulang</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan sakelar relay terprogram untuk mengganti gangguan secara cepat dan akurat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merancang urutan injeksi kesalahan otomatis menggunakan FIU.</p>
+  <h4>Poin bahasan</h4><p>Fault Insertion Unit (FIU); matriz relay terprogram; waktu tahan gangguan (fault duration); pemulihan otomatis.</p>
+  <h4>Definisi &amp; notasi</h4><p>FIU menyisipkan gangguan secara deterministik pada jendela waktu spesifik $[t_{\text{start}}, t_{\text{end}}]$ dan selalu mencatat stempel waktunya [S6, Bab 9].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pasang modul FIU di antara harness ECU dan simulator HIL. 2. Skrip urutan pengujian otomatis (normal &rarr; injeksi gangguan &rarr; tunggu reaksi &rarr; lepas gangguan &rarr; cek pemulihan). 3. Simpan log hasil secara otomatis untuk tiap siklus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: skrip otomatis memutus kabel sensor suhu selama 100 ms tepat saat motor berada pada torsi puncak, lalu memeriksa apakah mode proteksi aktif. Latihan: sebutkan satu keunggulan FIU otomatis dibanding mencabut kabel dengan tangan (Kunci: pewaktuan presisi milidetik, dapat diulang konsisten, dan aman dari percikan listrik).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada prinsip kerja tanpa terikat vendor modul FIU tertentu.</p>
+  <h4>Keterkaitan</h4><p>Mendukung regresi firmware otomatis di Bab 10E.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan saluran gangguan FIU masih aktif setelah tes gagal sehingga tes berikutnya ikut terkontaminasi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Verifikasi respons fail-safe, kode diagnostik (DTC), dan waktu pemulihan</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan sistem tidak hanya mendeteksi error tetapi juga merespons dengan aman dan mencatat kode benar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memverifikasi transisi state aman, waktu deteksi, pencatatan DTC, dan prosedur reset.</p>
+  <h4>Poin bahasan</h4><p>Fault detection time (FDT); Fault reaction time (FRT); Diagnostic Trouble Code (DTC); latching vs auto-clear.</p>
+  <h4>Definisi &amp; notasi</h4><p>Total waktu reaksi aman $t_{\text{safe}} = \text{FDT} + \text{FRT}$ wajib lebih kecil daripada batas waktu terjadinya bahaya (Fault Tolerant Time Interval / FTTI) [S8, Bab 14].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ukur waktu dari awal injeksi gangguan hingga DTC aktif (FDT). 2. Ukur waktu hingga aktuator benar-benar masuk keadaan aman (FRT). 3. Pastikan gangguan kritis terkunci (latching) dan hanya pulih melalui prosedur reset resmi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada uji putus kabel encoder, FDT terukur 20 ms dan rem mekanis menutup dalam FRT 80 ms sehingga total 100 ms memenuhi batas FTTI 150 ms. Latihan: kapan kode DTC sebaiknya menggunakan perilaku latching alih-alih auto-clear? (Kunci: pada kegagalan kritis keselamatan agar kerusakan intermiten tidak tersembunyi sebelum diperiksa teknisi).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas format protokol diagnostik UDS/OBD-II secara menyeluruh.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan pengujian HIL dengan bukti pemenuhan DFMEA Bab 5E.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengecek lampu peringatan menyala tanpa memverifikasi bahwa daya aktuator benar-benar terputus.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pengujian regresi otomatis pada platform HIL untuk pembaruan firmware</h3></summary>
+  <p><strong>Catatan:</strong> Menjalankan ulang seluruh skenario injeksi kesalahan setiap kali ada pembaruan kode produksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun suite regresi HIL yang efisien untuk menjaga keandalan lintas revisi.</p>
+  <h4>Poin bahasan</h4><p>Nightly HIL regression; smoke test vs full fault suite; laporan pass/fail otomatis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap rilis firmware baru wajib melewati 100% suite regresi HIL untuk memastikan perbaikan satu bug tidak merusak mekanisme keselamatan yang lain [S4, Bag. 4; S6, Bab 9].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Kelompokkan skenario uji cepat (smoke test 10 menit) dan full fault suite (malam hari). 2. Jadwalkan eksekusi otomatis setelah build firmware lulus uji kompilasi/SIL. 3. Bandingkan ringkasan lulus/gagal terhadap baseline rilis sebelumnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pembaruan filter kecepatan tidak sengaja memperlambat FDT putus kabel dari 20 ms menjadi 180 ms; regresi HIL malam hari langsung memblokir rilis. Latihan: sebutkan keuntungan menjalankan full fault suite HIL pada malam hari (Kunci: memaksimalkan pemakaian perangkat keras rak HIL yang mahal tanpa menghambat kerja insinyur di siang hari).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pengujian perangkat keras HIL; regresi kode murni dibahas di Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Tersambung langsung dengan kontrol revisi dan bukti uji Bab 14D.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menguji ulang fitur baru di HIL dan berasumsi fitur pengaman lama tidak terdampak.</p>
+  </details>
+  <details>
+  <summary><h3>F. Daftar periksa keamanan rak uji sebelum eksekusi injeksi kesalahan</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah kerusakan perangkat keras simulator dan cedera operator selama skenario hubung singkat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memastikan seluruh proteksi arus, isolasi tegangan, dan tombol E-Stop rak uji berfungsi aktif.</p>
+  <h4>Poin bahasan</h4><p>Current-limited power supply; sekering cepat; isolasi interlock penutup rak; E-Stop bangku uji.</p>
+  <h4>Definisi &amp; notasi</h4><p>Catu daya bangku uji injeksi kesalahan wajib dilengkapi pembatas arus ($I_{\text{limit}}$) yang disetel sedikit di atas arus operasi nominal [S6, Bab 9].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi fungsi tombol E-Stop lokal pada rak HIL sebelum memberi daya ke ECU. 2. Atur batas arus suplai dan pastikan semua kabel uji short-circuit memiliki rating arus cukup. 3. Pastikan tidak ada beban induktif besar tanpa proteksi flyback saat relay FIU membuka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebelum menguji short-to-GND pada sensor 5 V, catu daya dibatasi pada $I_{\text{limit}} = 0{,}5\text{ A}$ sehingga tidak ada jalur PCB yang terbakar. Latihan: sebutkan satu risiko bila pengujian hubung singkat dilakukan menggunakan baterai daya penuh tanpa sekering (Kunci: arus singkat sangat besar dapat merusak harness, papan PCB, atau menimbulkan percikan bahaya kebakaran).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan prosedur K3 listrik tegangan tinggi laboratorium.</p>
+  <h4>Keterkaitan</h4><p>Menutup rangkaian pengujian injeksi kesalahan HIL sebelum masuk ke ESS Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan batas arus suplai saat menguji kesalahan kabel pada prototipe baru.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 11: Uji Tegangan Lingkungan dan Environmental Stress Screening (ESS)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas strategi penyaringan cacat manufaktur awal melalui siklus termal dan getaran acak beserta model percepatan Arrhenius.</p>
+  <details>
+  <summary><h3>A. Tujuan ESS: menyingkirkan cacat awal (infant mortality) sebelum pengiriman</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan posisi ESS sebagai penyaring cacat produksi tanpa merusak unit yang sehat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan tujuan ESS dari uji kualifikasi desain dan uji umur dipercepat.</p>
+  <h4>Poin bahasan</h4><p>Infant mortality; latent defects; solder dingin; konektor longgar; non-destructive screening.</p>
+  <h4>Definisi &amp; notasi</h4><p>ESS menerapkan beban lingkungan terkontrol pada 100% unit produksi (atau sampel lot) untuk mengubah cacat laten menjadi kegagalan terdeteksi di pabrik [S3, Bab 12; S7, Bag. 3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi jenis cacat manufaktur dominan (sambungan solder retak, baut kendor, komponen marginal). 2. Pilih jenis tegangan penyaring yang paling sensitif terhadap cacat tersebut. 3. Pastikan level tegangan masih di bawah batas ketahanan komponen sehat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: unit kontroler motor yang memiliki retak solder mikro lolos uji fungsional dingin tetapi langsung gagal saat menjalani siklus termal ESS sebelum dikirim ke pelanggan. Latihan: mengapa ESS tidak boleh dijalankan melampaui batas spesifikasi desain jangka panjang? (Kunci: agar tidak menguras umur pakai sisa komponen sehat dan menimbulkan cacat baru di lapangan).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada prinsip penyaringan produksi dan pemodelan dasar.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kurva bak mandi Bab 2A dengan pengantar HALT/HASS Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira ESS mampu memperbaiki kesalahan desain arsitektur sistem.</p>
+  </details>
+  <details>
+  <summary><h3>B. Profil uji siklus termal (thermal cycling) dan getaran acak (random vibration)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun parameter utama dua metode penyaringan lingkungan paling efektif di industri.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menentukan rentang suhu, laju perubahan suhu, jumlah siklus, dan spektrum getaran acak ESS.</p>
+  <h4>Poin bahasan</h4><p>Thermal cycling ($\Delta T$, ramp rate $^{\circ}\text{C/min}$, dwell time); Random vibration ($\text{G}_{\text{rms}}$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Efektivitas siklus termal bergantung pada besar rentang $\Delta T = T_{\max} - T_{\min}$, laju perubahan suhu ($5\text{–}15\,^\circ\text{C/menit}$), dan jumlah siklus $N$ [S7, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan suhu batas atas dan bawah berdasarkan rating komponen terlemah di dalam rakitan. 2. Tetapkan laju ramp dan waktu dwell agar suhu internal komponen mencapai kestabilan. 3. Tambahkan getaran acak multi-sumbu (dalam batas mekanis) untuk memicu sambungan kendor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: profil ESS elektronik mekatronika memakai 10 siklus dari $-20\,^\circ\text{C}$ ke $+70\,^\circ\text{C}$ ($\Delta T = 90\,^\circ\text{C}$) dengan pemantauan daya menyala (powered screening). Latihan: sebutkan perbedaan efek deteksi siklus termal dibanding getaran acak (Kunci: siklus termal memicu cacat solder dan ekspansi material, sedangkan getaran acak memicu retak mekanis dan konektor kendor).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan ruang uji chamber atau shaker secara mekanis.</p>
+  <h4>Keterkaitan</h4><p>Menjadi acuan desain profil Studi Kasus 2 Bab 19B.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan uji burn-in statis suhu tetap saja dengan mengira sama efektifnya seperti siklus termal cepat.</p>
+  </details>
+  <details>
+  <summary><h3>C. Model percepatan Arrhenius untuk estimasi faktor akselerasi suhu (AF)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung seberapa cepat mekanisme kegagalan termal-kimia dipercepat oleh kenaikan suhu uji.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung faktor akselerasi suhu (AF) menggunakan persamaan Arrhenius dengan energi aktivasi $E_a$.</p>
+  <h4>Poin bahasan</h4><p>Acceleration Factor (AF); energi aktivasi $E_a$ (eV); konstanta Boltzmann $k_B = 8{,}617  imes 10^{-5}\text{ eV/K}$; suhu Kelvin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan Arrhenius: $\text{AF} = \exp\left[\frac{E_a}{k_B}\left(\frac{1}{T_{\text{use}}} - \frac{1}{T_{\text{stress}}}\right)\right]$ dengan suhu wajib dalam Kelvin ($T(\text{K}) = T(^\circ\text{C}) + 273{,}15$) [S3, Bab 12].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Konversi suhu operasi normal ($T_{\text{use}}$) dan suhu uji ($T_{\text{stress}}$) ke Kelvin. 2. Pilih nilai energi aktivasi $E_a$ sesuai mekanisme gagal dominan (lazim $0{,}7\text{ eV}$ untuk elektronik umum). 3. Hitung eksponen untuk mendapatkan AF dan estimasi ekuivalen waktu uji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $E_a = 0{,}7\text{ eV}$, $T_{\text{use}} = 25\,^\circ\text{C}$ ($298{,}15\text{ K}$), dan $T_{\text{stress}} = 85\,^\circ\text{C}$ ($358{,}15\text{ K}$), diperoleh $\text{AF} = 96{,}0\times$. Latihan: mengapa salah memasukkan suhu dalam Celsius langsung merusak hasil AF? (Kunci: karena persamaan Arrhenius berbasis termodinamika absolut sehingga wajib memakai Kelvin).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk mekanisme degradasi yang diaktifkan suhu; tidak berlaku untuk getaran mekanis.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan pada perancangan profil mesin pengemas di Bab 19B.</p>
+  <h4>Kesalahan umum</h4><p>Memakai $E_a = 0{,}7\text{ eV}$ secara membabi buta untuk mekanisme korosi atau fatik solder tanpa verifikasi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Efektivitas penyaringan (Precipitation Efficiency dan Screening Efficiency)</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur seberapa baik proses ESS memicu cacat tersembunyi dan menangkapnya saat pengujian.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung jumlah cacat laten yang lolos ke pelanggan (defect escapees) dari nilai PE dan SE.</p>
+  <h4>Poin bahasan</h4><p>Incoming defects ($D_{\text{in}}$); Precipitation Efficiency (PE); Screening Efficiency (SE); escapees ($D_{\text{out}}$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Cacat yang lolos ke lapangan dihitung sebagai $D_{\text{out}} = D_{\text{in}} \cdot (1 - \text{PE} \cdot \text{SE})$ dengan $0 \le \text{PE}, \text{SE} \le 1$ [S7, Bag. 5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Perkirakan kepadatan cacat awal masuk ($D_{\text{in}}$) dari data historis produksi. 2. Tentukan PE (kemampuan tegangan mengubah cacat laten menjadi rusak) dan SE (kemampuan alat uji mendeteksi kerusakan). 3. Evaluasi $D_{\text{out}}$; bila terlalu tinggi, tingkatkan pemantauan aktif selama screening.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila terdapat $D_{\text{in}} = 100$ cacat awal, $\text{PE} = 0{,}80$, dan $\text{SE} = 0{,}90$, maka cacat yang lolos adalah $100 \times (1 - 0{,}72) = 28$ cacat. Latihan: hitung $D_{\text{out}}$ jika $\text{SE}$ ditingkatkan menjadi $0{,}95$ dengan pemantauan aktif (Kunci: $100 \times (1 - 0{,}76) = 24$ cacat).</p>
+  <h4>Batas Cakupan</h4><p>Digunakan sebagai panduan optimasi biaya vs kualitas ESS.</p>
+  <h4>Keterkaitan</h4><p>Mendasari alasan mengapa uji fungsional aktif saat ESS lebih unggul dari uji pasif.</p>
+  <h4>Kesalahan umum</h4><p>Memasang chamber mahal tetapi hanya menguji fungsi sekali di akhir sehingga cacat intermiten lolos (SE rendah).</p>
+  </details>
+  <details>
+  <summary><h3>E. Risiko over-stressing yang menguras umur pakai sisa komponen sehat</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga keseimbangan antara memunculkan cacat awal dan tidak merusak unit baik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi tanda kerusakan kelelahan kumulatif akibat profil ESS yang terlalu agresif.</p>
+  <h4>Poin bahasan</h4><p>Cumulative fatigue damage; life consumption; over-stressing; margin screening.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target praktis ESS yang aman: menghabiskan kurang dari 5–10% umur pakai kelelahan desain komponen sehat [S3, Bab 12; S7, Bag. 3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan level tegangan ESS terhadap batas destruksi/operasi dari dokumentasi komponen. 2. Lakukan uji verifikasi sampel unit yang sudah melewati ESS untuk mengecek sisa umur pakainya. 3. Hentikan atau turunkan profil bila ditemukan mode gagal baru yang tidak pernah muncul di lapangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menggetarkan papan PCB pada level $12\,\text{G}_{\text{rms}}$ selama 4 jam untuk unit kelas ruang kontrol justru mematahkan kaki kapasitor sehat. Latihan: sebutkan tanda bahwa profil ESS sudah mengalami over-stressing (Kunci: munculnya kegagalan berulang pada komponen sehat dengan pola kelelahan seragam di seluruh unit).</p>
+  <h4>Batas Cakupan</h4><p>Penentuan batas operasi dan destruksi aktual dibahas di Bab 12B.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ESS produksi dengan kajian HALT/HASS.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan durasi atau suhu ESS terus-menerus dengan asumsi semakin ekstrem pasti semakin baik.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 12: Pengantar HALT, HASS, dan Pemetaan Batas Operasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara menemukan batas desain fisik menggunakan uji bertahap HALT dan menurunkannya ke profil penyaringan aman HASS.</p>
+  <details>
+  <summary><h3>A. Perbedaan pengujian kualifikasi, ESS produksi, HALT, dan HASS</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari kerancuan istilah antar-empat jenis pengujian keandalan lingkungan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan tujuan, jumlah sampel, sifat destruktif, dan tahap penerapan keempat metode uji.</p>
+  <h4>Poin bahasan</h4><p>Qualification test (pass/fail); ESS (produksi); HALT (pengembangan/destruktif); HASS (produksi dipercepat).</p>
+  <h4>Definisi &amp; notasi</h4><p>HALT dirancang untuk menemukan kelemahan desain pada tahap pengembangan (jumlah sampel sedikit, boleh rusak), sedangkan HASS digunakan pada produksi dengan margin aman dari batas HALT [S3, Bab 12].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Gunakan uji kualifikasi untuk membuktikan kepatuhan spesifikasi standar pelanggan. 2. Gunakan HALT saat prototipe awal untuk memperlebar margin desain. 3. Turunkan HASS dari hasil HALT untuk menggantikan ESS yang terlalu lambat pada lini produksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada uji kualifikasi unit cukup bertahan di $+60\,^\circ\text{C}$, sedangkan pada HALT suhu dinaikkan bertahap hingga unit gagal (misal $+105\,^\circ\text{C}$) agar margin desain diketahui. Latihan: metode mana yang bertujuan memetakan batas operasi hingga menemukan titik lemah desain? (Kunci: HALT / Highly Accelerated Life Test).</p>
+  <h4>Batas Cakupan</h4><p>Bersifat pengantar strategis tanpa masuk ke manual operasi chamber HALT.</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti konsep ESS pada Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Memakai profil suhu destruktif HALT secara langsung untuk menyaring seluruh unit produksi.</p>
+  </details>
+  <details>
+  <summary><h3>B. Penentuan batas operasi (OL) dan batas destruksi (DL) dengan uji bertahap</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan titik mulai terjadinya kesalahan sementara dan titik kerusakan permanen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menginterpretasikan grafik step-stress untuk menandai Lower/Upper Operating Limit dan Destruct Limit.</p>
+  <h4>Poin bahasan</h4><p>Step-stress; Lower/Upper Operating Limit (LOL/UOL); Lower/Upper Destruct Limit (LDL/UDL).</p>
+  <h4>Definisi &amp; notasi</h4><p>Urutan batas fisik yang sehat: batas operasi berada di luar rentang spesifikasi dan batas destruksi berada lebih jauh di luar batas operasi dengan margin lebar di tiap sisi [S3, Bab 12].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Mulai pengujian dari kondisi nominal lalu naikkan suhu atau getaran secara bertahap (step). 2. Catat titik ketika fungsi mulai menyimpang tetapi pulih saat tegangan turun sebagai Operating Limit (OL). 3. Catat titik kerusakan permanen yang tidak pulih sebagai Destruct Limit (DL).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah driver motor normal hingga $+90\,^\circ\text{C}$, mulai reset otomatis di $+95\,^\circ\text{C}$ (UOL), dan MOSFET terbakar di $+125\,^\circ\text{C}$ (UDL). Latihan: sebutkan arti margin desain antara spesifikasi maksimum $+70\,^\circ\text{C}$ dan UOL $+95\,^\circ\text{C}$ (Kunci: tersedia margin operasi $25\,^\circ\text{C}$ terhadap variasi suhu atau penuaan).</p>
+  <h4>Batas Cakupan</h4><p>Nilai batas selalu unik untuk setiap model produk fisik.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar perhitungan profil HASS pada Bab 12D.</p>
+  <h4>Kesalahan umum</h4><p>Menghentikan uji HALT tepat saat spesifikasi lulus sehingga UOL dan UDL tidak pernah diketahui.</p>
+  </details>
+  <details>
+  <summary><h3>C. Analisis akar masalah kegagalan awal dari spesimen hasil uji tegangan</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah setiap kerusakan saat HALT menjadi perbaikan desain yang permanen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun alur investigasi kegagalan spesimen sebelum melanjutkan kenaikan tegangan uji.</p>
+  <h4>Poin bahasan</h4><p>Root Cause Failure Analysis (RCFA); inspeksi visual/mikroskop; perbaikan desain; re-test step-stress.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap titik lemah yang diperbaiki pada HALT harus menggeser batas OL/DL menjauh dari spesifikasi kerja dan didokumentasikan kembali di DFMEA [S1, Bab 2.6; S3, Bab 12].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hentikan langkah tegangan dan amankan bukti fisik/log tepat saat kegagalan terjadi. 2. Identifikasi apakah penyebabnya adalah kelemahan komponen, sambungan solder, atau desain mekanik. 3. Terapkan koreksi desain lalu ulangi uji untuk membuktikan peningkatan batas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: papan PCB retak di sekitar baut dudukan pada getaran $20\,\text{G}_{\text{rms}}$; menambah rusuk pengaku dan washer karet menaikkan batas menjadi $35\,\text{G}_{\text{rms}}$. Latihan: mengapa setiap temuan HALT wajib ditindaklanjuti sebelum produksi massal? (Kunci: karena titik lemah desain yang sama akan menjadi penyebab kegagalan utama di lapangan).</p>
+  <h4>Batas Cakupan</h4><p>Teknik laboratorium analisis material mendalam berada di rumpun Ilmu Material.</p>
+  <h4>Keterkaitan</h4><p>Tersambung ke siklus rekonsiliasi DFMEA Bab 16D.</p>
+  <h4>Kesalahan umum</h4><p>Mengganti komponen rusak selama HALT dengan suku cadang baru lalu langsung melanjutkan uji tanpa memperbaiki desain.</p>
+  </details>
+  <details>
+  <summary><h3>D. Penetapan profil HASS yang aman di dalam margin batas operasi hasil HALT</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan tegangan produksi cepat dari hasil pemetaan HALT dengan menyisakan margin aman.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menentukan level tegangan HASS dan melakukan Proof-of-Screen (PoS) untuk mencegah over-stressing.</p>
+  <h4>Poin bahasan</h4><p>HASS profile; margin dari OL/DL; Proof-of-Screen (PoS); Precipitation vs Detection screen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan praktis awal HASS: batas suhu sekitar $80\%$ dari jarak antara spesifikasi dan OL; getaran sekitar $50\%$ dari OL (wajib divalidasi lewat PoS) [S3, Bab 12].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ambil nilai LOL/UOL dan batas getaran dari laporan HALT final. 2. Tetapkan level screening HASS di dalam batas operasi dengan margin aman. 3. Jalankan Proof-of-Screen (ulangi profil HASS 20–50 kali pada unit sehat) untuk membuktikan tidak ada degradasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika spesifikasi atas $+60\,^\circ\text{C}$ dan UOL $+110\,^\circ\text{C}$ (jarak $50\,^\circ\text{C}$), maka titik awal HASS sekitar $60 + 0{,}8 \times 50 = +100\,^\circ\text{C}$. Latihan: sebutkan tujuan utama pelaksanaan Proof-of-Screen sebelum HASS diterapkan ke produksi (Kunci: membuktikan secara empiris bahwa profil HASS tidak menghabiskan umur pakai komponen sehat).</p>
+  <h4>Batas Cakupan</h4><p>Hanya relevan untuk fasilitas produksi yang memiliki data HALT valid.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembahasan ESS pada Bab 11E.</p>
+  <h4>Kesalahan umum</h4><p>Menetapkan profil HASS tanpa melalui validasi Proof-of-Screen sehingga unit sehat rusak sebelum dikirim.</p>
+  </details>
+  <details>
+  <summary><h3>E. Keterbatasan HALT/HASS untuk memprediksi MTBF kuantitatif lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Meluruskan salah kaprah umum mengenai konversi langsung hasil uji HALT ke angka jam MTBF.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan mengapa HALT bukan alat estimasi MTBF lapangan dan menyebutkan alternatif yang tepat.</p>
+  <h4>Poin bahasan</h4><p>Kualitatif vs kuantitatif; tidak ada faktor akselerasi universal untuk multi-stress; batas prediksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena HALT menggabungkan banyak tegangan ekstrem melampaui batas linear material, hasilnya tidak dapat dikonversi langsung ke nilai MTBF lapangan [S3, Bab 12].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Gunakan HALT untuk menemukan dan memperbaiki titik lemah desain serta memetakan margin. 2. Laporkan hasil HALT dalam bentuk batas suhu/getaran (OL/DL), bukan klaim jam MTBF. 3. Gunakan uji keandalan hidup dipercepat terkalibrasi (ALT) atau data lapangan untuk estimasi MTBF.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pernyataan yang benar adalah 'batas operasi naik dari $+85\,^\circ\text{C}$ ke $+110\,^\circ\text{C}$', bukan 'MTBF naik menjadi 100.000 jam'. Latihan: bolehkah hasil lulus 5 jam HALT dikalikan sembarang angka menjadi klaim garansi 5 tahun? (Kunci: tidak; HALT tidak dirancang untuk memprediksi umur kuantitatif lapangan).</p>
+  <h4>Batas Cakupan</h4><p>Menjaga integritas klaim statistik pada pelaporan manajemen Bab 17D.</p>
+  <h4>Keterkaitan</h4><p>Menyambung kembali ke keterbatasan distribusi di Bab 2E.</p>
+  <h4>Kesalahan umum</h4><p>Memaksa insinyur keandalan menerbitkan angka MTBF dari tiga sampel uji HALT.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 13: Kompatibilitas Elektromagnetik (EMC) dan Ketahanan Catu Daya</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas kegagalan intermiten yang dipicu oleh derau elektromagnetik dan fluktuasi tegangan suplai pada sistem mekatronik terintegrasi.</p>
+  <details>
+  <summary><h3>A. Jalur kopling interferensi elektromagnetik pada sistem motor dan sensor</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan bagaimana sinyal switching PWM motor mengganggu pembacaan sensor sensitif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi tiga elemen dasar masalah EMI: sumber derau, jalur kopling, dan korban.</p>
+  <h4>Poin bahasan</h4><p>Source-path-victim model; conducted vs radiated emission; kapasitif dan induktif coupling.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tegangan transien akibat perubahan arus cepat pada jalur daya: $V_{\text{noise}} = L \cdot \frac{di}{dt}$ [S5, Bab 3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi sumber derau utama (inverter PWM, kontaktor, relay DC). 2. Lacak jalur kopling (kabel daya-sinyal paralel, loop ground bersama, atau radiasi udara). 3. Putus jalur kopling di sumber, jalur, atau dengan memperkuat kekebalan korban.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sakelar motor DC tanpa dioda flyback menghasilkan lonjakan tegangan tinggi yang me-reset mikrokontroler terdekat melalui jalur ground bersama. Latihan: sebutkan tiga elemen wajib dalam model analisis interferensi EMI (Kunci: sumber derau/source, jalur kopling/path, dan perangkat terdampak/victim).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan simulasi medan elektromagnetik 3D atau uji chamber anechoic penuh.</p>
+  <h4>Keterkaitan</h4><p>Memperdalam bahasan kegagalan antarmuka Bab 4D.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba memperbaiki error pembacaan sensor hanya dengan filter perangkat lunak saat sumber EMI belum diredam.</p>
+  </details>
+  <details>
+  <summary><h3>B. Uji ketahanan ESD, EFT/burst, dan surge secara konseptual pada antarmuka</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan tiga ancaman transien listrik utama yang diuji pada konektor dan panel operator.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membedakan karakteristik pulsa dan lokasi dampak ESD, EFT/burst, dan surge pada mesin.</p>
+  <h4>Poin bahasan</h4><p>ESD (pelepasan statis manusia); EFT/burst (switching beban induktif); Surge (petir/transien jaringan).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiga pulsa uji ketahanan standar (konsep IEC 61000-4-2/4/5) menguji port pengguna, jalur sinyal/daya cepat, serta saluran catu daya utama [S5, Bab 3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Petakan port eksternal yang mudah disentuh operator (panel, tombol, USB) untuk proteksi ESD. 2. Identifikasi kabel daya dan kontrol panjang untuk proteksi EFT/burst. 3. Pasang komponen proteksi transien (TVS/MOV) yang sesuai pada saluran suplai utama terhadap surge.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menyentuh bingkai logam panel HMI di ruangan kering dapat memicu ESD beberapa kilovolt yang membuat layar membeku bila tidak ada TVS/grounding. Latihan: jenis gangguan transien mana yang paling khas berasal dari relay atau kontaktor yang membuka/menutup berulang? (Kunci: EFT / Electrical Fast Transient burst).</p>
+  <h4>Batas Cakupan</h4><p>Hanya pada tingkat pengenalan desain antarmuka; sertifikasi EMC formal di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan dengan pengujian rak integrasi Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Memasang dioda TVS bertegangan terlalu tinggi sehingga tidak sempat menjepit lonjakan sebelum IC rusak.</p>
+  </details>
+  <details>
+  <summary><h3>C. Brownout, voltage sag, dan perilaku reset terkendali pada mikrokontroler</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin prosesor tetap berhenti atau reset dengan rapi saat tegangan catu turun sementara.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menentukan ambang batas Brown-Out Detection (BOD) dan memeriksa respons pemulihan sistem.</p>
+  <h4>Poin bahasan</h4><p>Voltage sag; brownout; Brown-Out Detection (BOD); glitch reset; inrush current.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ambang BOD dipilih di atas tegangan kerja minimum MCU ($V_{\text{BOD}} &gt; V_{\min,\text{MCU}}$) dan di bawah tegangan suplai nominal terendah termasuk toleransi [S6, Bab 9].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ukur penurunan tegangan terburuk pada rail 5 V/3,3 V saat motor berarus start (inrush) menyala. 2. Aktifkan fitur hardware BOD/supervisor IC untuk menahan pin reset selama tegangan belum stabil. 3. Verifikasi bahwa EEPROM/memori tidak korup ketika reset mendadak terjadi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: saat motor konveyor mulai berjalan, tegangan rail 24 V turun sekejap ke 17 V yang menyebabkan reset acak pada PLC jika kapasitor penyangga kurang besar. Latihan: apa risiko jika fitur BOD dimatikan pada mikrokontroler? (Kunci: prosesor dapat mengeksekusi instruksi acak pada tegangan di bawah spesifikasi dan mengaktifkan aktuator secara tak terkendali).</p>
+  <h4>Batas Cakupan</h4><p>Tidak merancang topologi catu daya switching SMPS rinci.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan kembali pada penanganan masalah Studi Kasus 2 Bab 19D.</p>
+  <h4>Kesalahan umum</h4><p>Menguji sistem kontrol hanya menggunakan catu daya laboratorium ideal tanpa simulasi kedipan tegangan.</p>
+  </details>
+  <details>
+  <summary><h3>D. Praktik grounding bintang, shielding kabel, dan pemisahan jalur daya-sinyal</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan kaidah pengkabelan praktis untuk mencegah loop tanah dan induksi lintas kabel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merancang tata letak jalur kabel dan koneksi perisai (shield) yang tepat pada panel mekatronika.</p>
+  <h4>Poin bahasan</h4><p>Star grounding; ground loop; shielded twisted pair; pemisahan jarak kabel daya vs sinyal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan tata letak dasar: pisahkan jalur kabel daya PWM dari kabel sinyal analog/encoder minimal 100–200 mm atau silangkan pada sudut $90^\circ$ bila terpaksa bertemu [S5, Bab 3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hubungkan referensi ground sensitif secara bintang (star point) agar arus balik motor tidak mengalir lewat ground sensor. 2. Gunakan kabel pasangan terpilin berpelindung (shielded twisted pair) untuk sinyal lemah. 3. Pasang klem shield 360 derajat pada pelat tanah sesuai rekomendasi frekuensi sinyal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memindahkan kabel encoder ke ducting logam terpisah dari kabel motor inverter langsung menghilangkan lonjakan pembacaan posisi palsu. Latihan: bagaimana posisi persilangan paling aman jika kabel sinyal terpaksa melewati kabel daya? (Kunci: bersilangan tegak lurus $90^\circ$ untuk meminimalkan induksi mutual).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada kaidah praktis tingkat panel dan mesin.</p>
+  <h4>Keterkaitan</h4><p>Menurunkan potensi kegagalan intermiten pada Bab 13E.</p>
+  <h4>Kesalahan umum</h4><p>Mengikat rapi kabel sensor 4–20 mA bersama kabel motor 3-fasa dalam satu bundel panjang.</p>
+  </details>
+  <details>
+  <summary><h3>E. Dokumentasi kegagalan intermiten akibat derau transien pada rak uji</h3></summary>
+  <p><strong>Catatan:</strong> Menangkap dan mencatat gangguan yang jarang muncul agar dapat direproduksi dan ditutup.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun protokol pencatatan log otomatis untuk melacak anomali intermiten.</p>
+  <h4>Poin bahasan</h4><p>Intermittent fault; trigger osiloskop; correlation log; environmental correlation.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kegagalan intermiten dianggap teratasi hanya bila akar penyebabnya teridentifikasi, diperbaiki, dan diuji ulang pada skenario pemicu yang sama tanpa muncul kembali [S8, Bab 2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pasang pencatat tegangan/event (triggering) pada rail daya dan sinyal error selama uji ketahanan. 2. Catat aktivitas paralel yang terjadi tepat sebelum gangguan (misal penyalaan kontaktor lain). 3. Reproduksi pemicu tersebut secara sengaja untuk membuktikan keberhasilan perbaikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: error komunikasi CAN hanya muncul tiap pukul 14.00 saat kompresor udara bengkel menyala; log tegangan menunjukkan voltage sag dan EFT burst bersamaan. Latihan: mengapa menutup tiket anomali dengan keterangan 'tidak dapat direproduksi' berbahaya? (Kunci: karena kegagalan transien masih tersimpan di desain dan pasti muncul kembali di fasilitas pelanggan).</p>
+  <h4>Batas Cakupan</h4><p>Pengelolaan tiket anomali penuh dibahas di Bab 14C.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan data bukti uji yang auditabel pada Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menekan tombol reset dan melanjutkan uji tanpa menyimpan rekaman kondisi sebelum reset.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Dokumentasi Uji, Bukti Verifikasi, dan Integritas Data</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menetapkan struktur dokumentasi pengujian, integritas pencatatan log waktu-nyata, dan pelacakan anomali agar bukti verifikasi dapat diaudit.</p>
+  <details>
+  <summary><h3>A. Struktur standar laporan uji integrasi: identitas, konfigurasi, hasil, dan tanda tangan</h3></summary>
+  <p><strong>Catatan:</strong> Menyeragamkan isi laporan uji agar dapat dipahami dan ditinjau ulang oleh tim lintas-disiplin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun kerangka laporan uji integrasi yang lengkap dan sah secara teknis.</p>
+  <h4>Poin bahasan</h4><p>ID dokumen & revisi; konfigurasi SUT; daftar alat ukur; ringkasan pass/fail; tanda tangan pengesahan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Laporan uji yang sah memuat lima elemen inti: identitas dokumen, konfigurasi perangkat keras/lunak, prosedur, data mentah/ringkasan hasil, dan tanda tangan pelaksana serta peninjau [S2, Klausul 8; S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Isi header identitas lengkap termasuk tanggal, lokasi, dan ID kebutuhan yang diuji. 2. Lampirkan daftar versi PCB, hash firmware, dan tanggal kalibrasi alat ukur. 3. Sajikan tabel hasil terukur terhadap kriteria toleransi, lalu sahkan dengan tanda tangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: laporan `TR-HIL-012 Rev B` mencatat hasil uji putus kabel encoder dengan FDT = 20 ms (lulus $\le 50\text{ ms}$) dan tautan ke log mentah CSV. Latihan: sebutkan dua komponen informasi yang wajib ada agar pengujian bisa diulang identik oleh insinyur lain (Kunci: konfigurasi revisi HW/FW dan daftar alat ukur beserta pengaturannya).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menetapkan format kop surat korporasi spesifik.</p>
+  <h4>Keterkaitan</h4><p>Mengembangkan pengendalian konfigurasi dari Bab 8D.</p>
+  <h4>Kesalahan umum</h4><p>Menyerahkan tangkapan layar grafik tanpa nama berkas log, satuan sumbu, maupun identitas versi kode.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pencatatan log waktu-nyata, stempel waktu tersinkronisasi, dan bukti lulus/gagal</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga keakuratan urutan kejadian lintas-perangkat saat menganalisis respons dinamis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menetapkan aturan logging sinkron dan ambang kelulusan otomatis berbasis data sinyal.</p>
+  <h4>Poin bahasan</h4><p>Timestamp synchronization; sampling rate log; raw CSV/MDF; assertion pass/fail.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk korelasi kejadian antara PLC, ECU, dan simulator HIL, selisih jam (clock skew) antar-log wajib jauh lebih kecil daripada batas waktu respons terkecil ($t_{\text{skew}} \ll \text{FDT}$) [S6, Bab 11].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Gunakan satu sumber waktu referensi bersama (misal PTP/NTP atau sinyal trigger perangkat keras) untuk seluruh pencatat. 2. Rekam sinyal mentah dengan laju pencuplikan minimal 10x lebih cepat dari kejadian yang diamati. 3. Jalankan skrip pemeriksa otomatis atas berkas log untuk menentukan lulus/gagal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sinyal digital trigger ditarik tinggi tepat saat FIU memutus kabel, menyinkronkan rekaman osiloskop dengan log internal ECU hingga resolusi sub-milidetik. Latihan: apa risiko jika log ECU dan log simulator memakai jam komputer yang berselisih 3 detik? (Kunci: urutan sebab-akibat tidak dapat dipastikan sehingga perhitungan FDT dan FRT menjadi keliru).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada integritas perekaman data uji.</p>
+  <h4>Keterkaitan</h4><p>Menjadi fondasi investigasi gangguan intermiten Bab 13E.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpan data hanya dalam format gambar terkompresi sehingga nilai numerik puncak tidak bisa diperiksa ulang.</p>
+  </details>
+  <details>
+  <summary><h3>C. Manajemen anomali (defect/issue tracking) dari temuan uji hingga verifikasi ulang</h3></summary>
+  <p><strong>Catatan:</strong> Mengelola siklus hidup setiap cacat pengujian agar tidak ada temuan yang hilang atau ditutup prematur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjalankan alur kerja pelacakan anomali lengkap dengan tingkat keparahan dan bukti re-test.</p>
+  <h4>Poin bahasan</h4><p>Status siklus hidup bug (New, Triaged, In Progress, Fixed, Verified); severity (Kritis, Mayor, Minor, Kosmetik).</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu tiket anomali kritis tidak boleh diubah ke status Verified hanya karena kode telah diubah; wajib dilampiri bukti lulus uji ulang (re-test) pada konfigurasi terbaru [S1, Bab 2.6; S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Catat gejala, langkah reproduksi, log mentah, dan klasifikasi severity segera saat kegagalan terjadi. 2. Tugaskan pemilik perbaikan untuk menemukan akar masalah dan mengaitkannya ke DFMEA bila relevan. 3. Laksanakan re-test dan tutup tiket hanya setelah lulus pada build resmi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: temuan 'pintu tidak berhenti saat arus mencapai batas 5,0 A' diberi severity Kritis, diperbaiki di commit baru, lalu diverifikasi ulang di rak HIL sebelum tiket ditutup. Latihan: kapan sebuah temuan anomali uji harus ditandai sebagai severity Kritis? (Kunci: bila berdampak pada keselamatan, kerusakan perangkat keras, atau hilangnya fungsi utama tanpa jalur pemulihan).</p>
+  <h4>Batas Cakupan</h4><p>Netral terhadap nama perangkat lunak issue tracker tertentu.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan hasil uji ke revisi DFMEA pada Bab 16D.</p>
+  <h4>Kesalahan umum</h4><p>Menghapus baris gagal dari laporan pengujian setelah diperbaiki tanpa menyimpan jejak riwayat anomali.</p>
+  </details>
+  <details>
+  <summary><h3>D. Kontrol revisi terhadap skrip uji, dataset stimulus, dan hasil tangkapan osiloskop</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga keselarasan antara versi produk dengan versi skrip otomatis yang mengujinya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menerapkan struktur repositori dan penamaan berkas bukti uji yang bebas duplikasi.</p>
+  <h4>Poin bahasan</h4><p>Version control (Git); test script tagging; immutable raw data; checksum verifikasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap rilis perangkat keras/lunak ($V_i$) harus dipasangkan dengan satu tag skrip uji ($T_i$) sehingga bukti pengujian historis tetap dapat direproduksi [S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Simpan seluruh skrip pengujian otomatis dan profil stimulus CSV di dalam repositori kontrol versi. 2. Perlakukan berkas log hasil eksekusi sebagai arsip read-only yang tidak disunting manual. 3. Cantumkan kode tag skrip dan checksum/hash pada laporan ringkasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: berkas uji diberi nama `HIL_EStop_v2.1_2026-12-24_run04.csv` dan disimpan terpisah dari skrip `test_estop.py` pada tag `v2.1`. Latihan: sebutkan risiko jika seseorang menyunting berkas CSV hasil uji untuk menghapus titik spike sesaat (Kunci: merusak integritas bukti uji dan menyembunyikan masalah transien berbahaya).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail administrasi server Git perusahaan.</p>
+  <h4>Keterkaitan</h4><p>Menunjang auditabilitas dokumen pada Bab 14E.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpan skrip uji terbaru hanya di laptop pribadi seorang insinyur tanpa cadangan repositori.</p>
+  </details>
+  <details>
+  <summary><h3>E. Auditabilitas dokumen bukti uji untuk peninjauan desain internal</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan paket bukti dapat ditelusuri cepat oleh peninjau yang tidak terlibat langsung dalam pengujian.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memeriksa kelengkapan jejak audit sebelum peninjauan gerbang desain (design gate).</p>
+  <h4>Poin bahasan</h4><p>Traceability link; timestamp; reviewer independence; readiness checklist.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kriteria auditabilitas: seorang peninjau eksternal mampu melacak satu klaim kelulusan dari baris ringkasan langsung ke ID kebutuhan, skrip uji, dan data log mentah [S2, Klausul 8].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Siapkan satu halaman indeks yang menautkan seluruh laporan uji, revisi DFMEA, dan daftar anomali terbuka. 2. Pastikan seluruh tanda tangan persetujuan lengkap dan bertanggal. 3. Lakukan uji acak (spot check) pada tiga kasus prioritas AP High sebelum rapat gerbang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: peninjau memilih secara acak `REQ-SAFE-02`, membuka RTM, lalu langsung menemukan laporan `TR-HIL-012` dan grafik arus osiloskopnya dalam 2 menit. Latihan: sebutkan satu manfaat terbesar dokumentasi yang auditabel saat terjadi kegagalan di lapangan (Kunci: mempercepat penentuan apakah masalah berasal dari desain, penyimpangan produksi, atau penggunaan di luar batas).</p>
+  <h4>Batas Cakupan</h4><p>Peninjauan internal bukan pengganti audit sertifikasi hukum pihak ketiga.</p>
+  <h4>Keterkaitan</h4><p>Menjadi puncak pengorganisasian bukti sebelum Bab 15 (RTM).</p>
+  <h4>Kesalahan umum</h4><p>Menumpuk ratusan berkas PDF tanpa indeks penomoran dan hubungan ID antar-dokumen.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Ketertelusuran Ujung-ke-Ujung: Kebutuhan, Desain, DFMEA, dan Uji</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merancang matriks ketertelusuran dua arah (RTM) yang menyatukan dokumen kebutuhan, blok desain, analisis risiko DFMEA, dan bukti pengujian.</p>
+  <details>
+  <summary><h3>A. Arsitektur bidirectional traceability matrix (RTM) lintas domain</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan hubungan maju (kebutuhan ke uji) dan hubungan mundur (uji ke kebutuhan).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun struktur kolom minimal RTM dua arah untuk proyek mekatronika terintegrasi.</p>
+  <h4>Poin bahasan</h4><p>Forward traceability; backward traceability; unique persistent ID; link status.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketertelusuran dua arah memastikan setiap kebutuhan diverifikasi oleh minimal satu uji (maju) dan setiap kasus uji melayani kebutuhan nyata (mundur) [S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan skema ID unik permanen untuk kebutuhan (`REQ-xx`), elemen desain (`DES-xx`), baris DFMEA (`FM-xx`), dan uji (`TC-xx`). 2. Bangun tabel relasi yang menghubungkan keempat entitas tersebut. 3. Lakukan pemeriksaan berkala terhadap baris kosong yang kehilangan tautan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: `REQ-04` (batas gaya jepit 150 N) tertaut maju ke `DES-M2` (saturasi motor), `FM-12` (gaya berlebih), dan `TC-HIL-07` (uji halangan). Latihan: sebutkan perbedaan antara forward traceability dan backward traceability (Kunci: forward melacak dari kebutuhan menuju implementasi dan uji; backward melacak balik dari hasil uji/desain ke kebutuhan asalnya).</p>
+  <h4>Batas Cakupan</h4><p>Netral alat (dapat dikelola di spreadsheet terstruktur maupun alat ALM).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemetaan cakupan uji dari Bab 8E.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan kembali nomor ID kebutuhan yang sudah dihapus untuk kebutuhan baru.</p>
+  </details>
+  <details>
+  <summary><h3>B. Penautan ID kebutuhan ke blok desain, baris DFMEA, dan kasus uji HIL/ESS</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan keputusan risiko dengan pengujian fisik sehingga tidak ada pekerjaan sia-sia.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menautkan satu kebutuhan keselamatan dari spesifikasi hingga hasil lulus pengujian HIL dan ESS.</p>
+  <h4>Poin bahasan</h4><p>Many-to-many linking; link ke AP High; pemetaan verifikasi fisik (HIL/ESS/inspeksi).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kebutuhan bernilai kritis lazim memiliki hubungan satu-ke-banyak (1 `REQ` ditautkan ke beberapa `TC` meliputi uji normal, batas, dan fault injection) [S1, Bab 2.5; S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ambil satu kebutuhan keselamatan atau kinerja utama dari spesifikasi. 2. Cantumkan ID blok mekanik/listrik/firmware yang mengimplementasikannya serta ID baris DFMEA terkait. 3. Tautkan semua kasus uji (HIL, ESS, pengukuran fisik) yang memvalidasi kebutuhan tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kebutuhan ketahanan suhu kerja $-10\text{–}+60\,^\circ\text{C}$ ditautkan ke DFMEA retak solder (`FM-22`) dan diverifikasi oleh `TC-ESS-01` (thermal cycling). Latihan: bolehkah satu kasus uji tunggal memverifikasi tiga kebutuhan sekaligus? (Kunci: boleh, asalkan masing-masing kriteria lulus/gagal kebutuhan tercatat terpisah dan jelas di dalam laporan uji).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan kebutuhan formal ada di Buku 50 dan standar ISO/IEC/IEEE 29148.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan pada Studi Kasus 1 (Bab 18E) dan Studi Kasus 2 (Bab 19E).</p>
+  <h4>Kesalahan umum</h4><p>Menautkan kebutuhan hanya ke dokumen desain tanpa menyertakan ID kasus uji verifikasinya.</p>
+  </details>
+  <details>
+  <summary><h3>C. Deteksi celah verifikasi (untested requirements) dan kode yatim (orphan design)</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan fitur yang lupa diuji dan komponen/kode yang tidak memiliki dasar kebutuhan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Melakukan audit celah RTM untuk menemukan untested requirements dan orphan design items.</p>
+  <h4>Poin bahasan</h4><p>Untested requirement; orphan design/code; dead test case; gap closure plan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target kesiapan rilis: 0% kebutuhan kritis yang berstatus untested dan setiap orphan design harus dievaluasi (didokumentasikan atau dihapus) [S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Filter semua baris `REQ` yang kolom `TC` nya masih kosong atau belum lulus (gap verifikasi). 2. Filter semua `DES` atau `TC` yang tidak menunjuk ke satu pun `REQ` (orphan). 3. Tetapkan tindakan penutupan: tambah pengujian, perbarui kebutuhan, atau pangkas fitur tak perlu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: audit menemukan 2 kebutuhan diagnostik belum memiliki `TC` serta 1 blok timer di firmware yang tidak tertulis di spesifikasi mana pun. Latihan: sebutkan risiko keberadaan fitur kode yatim (orphan code) pada sistem mesin kritis (Kunci: menambah kompleksitas tersembunyi, potensi bug tak terduga, dan memperbesar beban verifikasi tanpa nilai kebutuhan jelas).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada audit matriks, bukan tinjauan baris kode sumber.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar laporan kesiapan pilot produksi Bab 19E.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan baris kosong di RTM karena dianggap sekadar detail administrasi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Analisis dampak perubahan rekayasa (ECR/ECO) berbasis peta ketertelusuran</h3></summary>
+  <p><strong>Catatan:</strong> Mempercepat evaluasi risiko ketika satu spesifikasi atau komponen berubah di tengah proyek.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menelusuri seluruh dokumen DFMEA dan kasus uji yang terdampak akibat satu usulan perubahan.</p>
+  <h4>Poin bahasan</h4><p>Engineering Change Request (ECR); Engineering Change Order (ECO); ripple-effect analysis; re-verification scope.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketika satu elemen `DES` berubah, seluruh `REQ`, `FM`, dan `TC` yang terhubung padanya otomatis masuk daftar wajib tinjau dan uji ulang [S2, Klausul 8; S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Terima usulan perubahan (misal penggantian pemasok motor atau perubahan batas tegangan). 2. Telusuri ID elemen yang diubah pada RTM untuk mendaftar seluruh `REQ`, `FM`, dan `TC` terkait. 3. Eksekusi ulang hanya uji yang terdampak dan perbarui dokumen revisinya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengganti sensor posisi dari analog ke CAN memicu peninjauan ulang DFMEA antarmuka (`FM-05` hingga `FM-09`) dan pengulangan suite HIL terkait. Latihan: sebutkan manfaat utama RTM saat memproses perubahan mendadak menjelang rilis (Kunci: mempercepat identifikasi ruang lingkup uji ulang secara tepat tanpa menguji ulang hal yang tidak terdampak atau melewatkan risiko baru).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas birokrasi persetujuan biaya finansial ECR di perusahaan.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan dengan rekonsiliasi DFMEA Bab 16D.</p>
+  <h4>Kesalahan umum</h4><p>Mengganti merek/tipe komponen penting secara diam-diam sebagai 'pengganti setara' tanpa analisis dampak RTM.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pemeliharaan RTM saat proyek beralih dari prototipe ke pilot produksi</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga agar matriks tidak usang setelah produk memasuki tahap produksi awal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun aturan sinkronisasi RTM setiap kali ada rilis revisi perangkat keras atau firmware.</p>
+  <h4>Poin bahasan</h4><p>Baseline freezing; release audit; living document; transisi ke tim manufaktur.</p>
+  <h4>Definisi &amp; notasi</h4><p>RTM wajib dibekukan (baseline) pada tiap milestone penting dan disinkronkan sebelum rilis pilot produksi dibuka [S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Bekukan versi RTM bersamaan dengan pembekuan BOM dan tag firmware prototipe final. 2. Jadwalkan pemeriksaan kelengkapan tautan otomatis/manual di setiap pertemuan tinjauan rilis. 3. Serahkan salinan RTM final ke tim produksi dan purnajual sebagai acuan perubahan berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baseline `RTM v1.0` dikunci untuk pilot produksi 20 unit mesin pengemas dan menjadi acuan pembaruan saat umpan balik lapangan masuk. Latihan: mengapa RTM tidak boleh berhenti diperbarui setelah desain pertama lulus uji? (Kunci: karena perbaikan bug dan penggantian pemasok selama produksi terus berpotensi mengubah risiko sistem).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada transisi menuju pilot produksi.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke pengumpulan data kegagalan lapangan Bab 16E.</p>
+  <h4>Kesalahan umum</h4><p>Mengarsipkan RTM lama sebagai file mati sementara perubahan desain terus berlanjut tanpa pencatatan.</p>
+  </details>
+  <details>
+  <summary><h3>F. Otomasi pemeriksaan kesehatan matriks ketertelusuran (RTM)</h3></summary>
+  <p><strong>Catatan:</strong> Memakai skrip validasi sederhana agar celah tautan terdeteksi lebih cepat daripada audit manual.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merancang tiga pemeriksaan otomatis dasar atas berkas CSV/spreadsheet RTM.</p>
+  <h4>Poin bahasan</h4><p>Unlinked requirement check; orphan test check; broken ID check.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan otomatis menghasilkan laporan biner (LULUS/GAGAL) untuk setiap rilis baseline RTM [S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ekspor tabel relasi `REQ`, `DES`, `FM`, dan `TC` ke format CSV terstruktur. 2. Jalankan skrip pemeriksa untuk mendeteksi ID ganda, tautan patah, atau `REQ` tanpa `TC`. 3. Lampirkan ringkasan hasil skrip tersebut ke laporan kesiapan gerbang desain.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: skrip Python sederhana mendeteksi 1 ID `REQ-17` tidak memiliki kasus uji dan 1 tautan salah ketik `TC-HLI-02` dalam waktu kurang dari 1 detik. Latihan: sebutkan jenis kesalahan manusia yang paling cepat tertangkap oleh skrip pemeriksa RTM (Kunci: salah ketik nomor ID tautan dan kebutuhan yang terlewat dari pemetaan uji).</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas konsep aturan validasi, bukan aplikasi ALM komersial.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 15 dengan tata kelola revisi Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan mata manusia untuk memeriksa ratusan baris relasi ketertelusuran menjelang tenggat rilis.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Integrasi DFMEA dengan FMEA Produk Umum dan Tinjauan Desain</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyatukan hasil DFMEA lintas-domain dengan dokumen DFMEA pemasok komponen, rencana kontrol manufaktur, tinjauan DRBFM, dan data lapangan.</p>
+  <details>
+  <summary><h3>A. Memadukan DFMEA lintas-domain mekatronik dengan DFMEA komponen mekanik pemasok</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari duplikasi dan celah asumsi antara dokumen pemasok dan tim integrator mesin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memetakan antarmuka dan efek tingkat sistem dari DFMEA komponen pemasok ke DFMEA induk.</p>
+  <h4>Poin bahasan</h4><p>Black-box / tier-1 DFMEA; asumsi kondisi operasi pemasok; penerjemahan Severity ke tingkat sistem.</p>
+  <h4>Definisi &amp; notasi</h4><p>Severity pada DFMEA pemasok sering lebih rendah dari efek tingkat sistem sehingga wajib dinilai ulang pada konteks mesin lengkap [S1, Bab 2.2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Minta ringkasan mode gagal antarmuka dan batas operasi dari pemasok motor/sensor/aktuator. 2. Bandingkan kondisi beban nyata mesin terhadap asumsi lingkungan pada dokumen pemasok. 3. Masukkan mode gagal yang berpotensi melanggar syarat sistem ke DFMEA lintas-domain.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pemasok gearbox menilai kebocoran oli sebagai efek ringan, tetapi di mesin pengemas makanan hal tersebut menjadi bahaya kontaminasi produk berskor Severity tinggi. Latihan: mengapa kita tidak boleh langsung menyalin skor Severity dari pemasok komponen? (Kunci: karena pemasok hanya melihat dampak pada komponennya sendiri, bukan dampak akhir pada sistem dan pengguna).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas rincian perjanjian hukum rahasia (NDA) dengan pemasok.</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti DFMEA sistem dari Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menerima surat jaminan kualitas pemasok tanpa memeriksa batas suhu dan beban puncak sesungguhnya.</p>
+  </details>
+  <details>
+  <summary><h3>B. Sinkronisasi karakteristik khusus (Special Characteristics) ke rencana kontrol</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan parameter desain paling kritis agar ikut diawasi ketat selama proses manufaktur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengidentifikasi karakteristik khusus dari DFMEA dan menghubungkannya ke inspeksi produksi.</p>
+  <h4>Poin bahasan</h4><p>Special Characteristics (CC/SC); toleransi kritis; transfer DFMEA &rarr; PFMEA &rarr; Control Plan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter desain yang memiliki Severity tinggi ($S=9\text{–}10$) dan sangat sensitif terhadap variasi produksi ditandai sebagai Special Characteristic untuk dikendalikan ketat di lantai pabrik [S1, Bab 2.6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Saring baris DFMEA dengan dampak keselamatan atau kegagalan fungsi besar yang bergantung pada toleransi/proses. 2. Beri simbol karakteristik khusus pada gambar teknik dan dokumen spesifikasi. 3. Serahkan daftar tersebut ke tim manufaktur agar masuk ke PFMEA dan rencana kontrol (misal uji ESS/torsi baut).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: torsi pengencangan baut dudukan sensor posisi ($6{,}0 \pm 0{,}5\text{ N}\cdot\text{m}$) ditandai sebagai karakteristik khusus yang wajib memakai kunci torsi terkalibrasi. Latihan: sebutkan jalur transfer risiko dari tim desain ke tim produksi (Kunci: dari karakteristik khusus DFMEA &rarr; PFMEA &rarr; Control Plan dan instruksi kerja perakitan).</p>
+  <h4>Batas Cakupan</h4><p>Rincian PFMEA dan SPC produksi dibahas di rumpun Analisis Kegagalan Mesin dan FMEA.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan desain andal dengan penyaringan ESS Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menulis catatan 'kencangkan kuat' pada gambar kerja untuk sambungan kritis tanpa nilai torsi terukur.</p>
+  </details>
+  <details>
+  <summary><h3>C. Peninjauan gerbang desain (Design Review Based on Failure Modes / DRBFM)</h3></summary>
+  <p><strong>Catatan:</strong> Memfokuskan tinjauan teknik pada titik-titik perubahan dari desain sebelumnya yang sudah terbukti.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjalankan rapat tinjauan perubahan fokus DRBFM secara ringkas dan efektif.</p>
+  <h4>Poin bahasan</h4><p>DRBFM (Toyota/AIAG-VDA); focus on changes; good design, good discussion, good review.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip DRBFM: perubahan sekecil apa pun dari desain mapan (baseline) adalah sumber utama kegagalan baru sehingga wajib dibahas khusus oleh tim ahli [S1, Bab 3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Daftar seluruh perbedaan antara desain baru dan desain pendahulu yang sudah terbukti andal. 2. Diskusikan secara terfokus setiap risiko baru yang muncul akibat perubahan tersebut (termasuk perubahan lingkungan operasi). 3. Catat kekhawatiran (concerns) dan tindakan mitigasi langsung ke lembar DFMEA.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memindahkan letak driver motor lebih dekat ke blok heater mesin mengundang tinjauan DRBFM khusus mengenai penurunan umur kapasitor elektrolitik. Latihan: kapan pendekatan DRBFM paling efisien digunakan? (Kunci: saat mengembangkan revisi atau varian baru berbasis desain produk lama yang sudah terbukti).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada aplikasi praktis di gerbang desain.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi analisis perubahan ECR/ECO pada Bab 15D.</p>
+  <h4>Kesalahan umum</h4><p>Membahas ulang komponen yang tidak berubah sama sekali sementara modifikasi kritis hanya lewat sekilas.</p>
+  </details>
+  <details>
+  <summary><h3>D. Rekonsiliasi temuan pengujian integrasi kembali ke revisi dokumen DFMEA</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga agar DFMEA tetap mencerminkan realitas kegagalan yang ditemukan selama uji HIL dan ESS.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memperbarui Failure Mode, Cause, nilai O/D, dan kontrol setelah pengujian selesai.</p>
+  <h4>Poin bahasan</h4><p>Closed-loop DFMEA; mode gagal baru (unknown unknowns); kalibrasi ulang rating O dan D.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap kegagalan tak terduga yang muncul pada uji integrasi, HIL, HALT, atau ESS wajib memicu penambahan baris baru atau penyesuaian rating pada DFMEA [S1, Bab 2.6; S2, Klausul 8].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Kumpulkan seluruh tiket anomali mayor/kritis dari hasil pengujian integrasi. 2. Cek apakah mode gagal tersebut sudah tercantum dalam DFMEA beserta akar penyebab yang sama. 3. Tambahkan baris yang terlewat dan perbarui tingkat keefektifan kontrol deteksi (D).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pengujian voltage sag menemukan reset acak PLC yang belum ada di DFMEA; baris baru ditambahkan lengkap dengan kontrol BOD dan uji regresi HIL. Latihan: apa tanda bahwa sebuah tim memelihara DFMEA sebagai 'living document'? (Kunci: dokumen terus diperbarui setiap kali temuan uji baru, perubahan desain, atau keluhan lapangan muncul).</p>
+  <h4>Batas Cakupan</h4><p>Mencakup siklus umpan balik internal.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke pelajaran arsip lapangan Bab 16E.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpan DFMEA dalam arsip beku segera setelah prototipe pertama selesai dirancang.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pelajaran dari arsip kegagalan lapangan untuk memperkaya katalog mode gagal</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah data garansi dan laporan teknisi lapangan menjadi pengetahuan pencegahan generasi berikutnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengekstrak pola kegagalan lapangan ke dalam katalog mode gagal standar tim.</p>
+  <h4>Poin bahasan</h4><p>Lessons learned; field return analysis (FRACAS dasar); generic failure catalog.</p>
+  <h4>Definisi &amp; notasi</h4><p>Integrasi data kegagalan lapangan menutup siklus belajar keandalan: $\text{field failure} \rightarrow \text{RCFA} \rightarrow \text{lessons learned} \rightarrow \text{DFMEA generasi baru}$ [S3, Bab 13].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Kelompokkan laporan klaim garansi/servis lapangan berdasarkan akar masalah teknis terverifikasi. 2. Identifikasi mode gagal antarmuka yang paling sering berulang atau berbiaya tinggi. 3. Perbarui katalog mode gagal lintas-domain dan daftar periksa desain tim.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: setelah ditemukan 5 unit mengalami korosi konektor di lingkungan pabrik lembap, rating proteksi IP65 ditambahkan sebagai syarat baku di proyek berikutnya. Latihan: sebutkan manfaat utama memiliki katalog mode gagal antarmuka internal bagi proyek baru (Kunci: mencegah tim mengulangi kesalahan desain lama dan mempercepat penyusunan Langkah 4 DFMEA).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan basis data analitik garansi skala besar.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi tata kelola budaya keselamatan di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menyalahkan pengguna mesin atas kegagalan lapangan tanpa mengevaluasi apakah lingkungan nyata memang wajar terjadi.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Organisasi Tim, Tata Kelola Risiko, dan Budaya Keselamatan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan peran tim lintas-disiplin, pengambilan keputusan saat terjadi konflik target proyek, serta komunikasi risiko ke manajemen.</p>
+  <details>
+  <summary><h3>A. Peran fasilitator DFMEA, insinyur mekanik, listrik, firmware, dan uji sistem</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan pembagian tanggung jawab yang jelas agar analisis berjalan seimbang dan produktif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memetakan tanggung jawab inti setiap anggota dalam sesi DFMEA lintas-domain.</p>
+  <h4>Poin bahasan</h4><p>Moderator/fasilitator; domain expert (ME/EE/FW); test engineer; decision owner.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keberhasilan DFMEA lintas-domain menuntut perwakilan aktif dari minimal tiga domain desain ditambah insinyur uji agar analisis efek dan deteksi realistis [S1, Bab 2.1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tunjuk satu fasilitator netral untuk menjaga alur diskusi 7 langkah dan ketajaman batas waktu. 2. Pastikan ahli mekanik, listrik, firmware, dan uji hadir saat membahas antarmuka terkait. 3. Tugaskan pemilik tindakan konkret untuk tiap temuan prioritas tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: saat membahas macetnya aktuator, insinyur ME menjelaskan batas torsi, EE menjelaskan arus trip driver, FW menjelaskan timeout, dan insinyur uji merancang skenario HIL. Latihan: mengapa fasilitator sebaiknya fokus pada proses dan pertanyaan kunci bukan mendikte solusi teknis? (Kunci: agar semua disiplin ikut berkontribusi dan rasa kepemilikan terhadap risiko terbagi adil).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada dinamika tim teknis.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan aspek manusia dengan keberhasilan proses Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menyerahkan pengisian lembar DFMEA kepada satu insinyur magang sendirian tanpa diskusi tim.</p>
+  </details>
+  <details>
+  <summary><h3>B. Pengambilan keputusan risiko saat terjadi konflik biaya, jadwal, dan keandalan</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan kerangka pertimbangan objektif ketika mitigasi desain memerlukan biaya atau waktu tambahan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengevaluasi alternatif mitigasi risiko menggunakan perbandingan penurunan risiko vs biaya/jadwal.</p>
+  <h4>Poin bahasan</h4><p>Risk trade-off; cost of poor quality (CoPQ); interim containment vs permanent fix.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada risiko keselamatan ($S=9\text{–}10$), pertimbangan biaya atau jadwal tidak boleh mengalahkan kewajiban pengurangan risiko ke batas yang dapat diterima [S1, Bab 2.5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Sajikan minimal dua opsi mitigasi beserta estimasi biaya, tambahan jadwal, dan penurunan skor AP/O/D. 2. Pisahkan risiko keselamatan (tidak bisa dikompromikan) dari risiko kenyamanan/kosmetik. 3. Dokumentasikan alasan pemilihan opsi dalam catatan keputusan teknik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penambahan kontaktor ganda seri menaikkan biaya BOM 15 USD tetapi menghilangkan risiko titik tunggal kegagalan keselamatan pada rantai E-Stop sehingga wajib disetujui. Latihan: sebutkan arti tindakan containment sementara saat perbaikan permanen butuh waktu cetak PCB baru (Kunci: langkah mitigasi jangka pendek yang mencegah bahaya/cacat lolos sebelum desain permanen siap).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas model finansial ROI bisnis menyeluruh.</p>
+  <h4>Keterkaitan</h4><p>Mendasari persetujuan risiko residual Bab 17C.</p>
+  <h4>Kesalahan umum</h4><p>Menunda perbaikan desain berisiko tinggi semata-mata agar tanggal demo prototipe tidak bergeser.</p>
+  </details>
+  <details>
+  <summary><h3>C. Kriteria penerimaan risiko residual dan persetujuan manajemen teknik</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan siapa yang berwenang menerima risiko yang masih tersisa setelah mitigasi dilakukan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun prosedur dokumentasi dan pengesahan risiko residual.</p>
+  <h4>Poin bahasan</h4><p>Residual risk; risk acceptance authority; eskalasi formal; catatan justifikasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Semua risiko residual berstatus AP High wajib dieskalasi ke manajemen teknik tingkat tinggi disertai justifikasi tertulis dan persetujuan resmi sebelum produk dirilis [S1, Bab 2.6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi ulang nilai S/O/D/AP setelah semua tindakan mitigasi selesai diterapkan. 2. Identifikasi setiap item yang masih menyisakan risiko residual moderat atau tinggi. 3. Minta tanda tangan persetujuan resmi dari pejabat berwenang sesuai matriks eskalasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: karena keterbatasan ruang mekanis, risiko kebocoran pelumas minor (AP Medium, non-keselamatan) diterima dengan syarat penambahan jadwal inspeksi tiap 6 bulan dan persetujuan manajer teknik. Latihan: siapa yang seharusnya menanggung persetujuan penerimaan risiko residual keselamatan? (Kunci: manajemen teknik/eksekutif berwenang, bukan insinyur pelaksana secara sepihak).</p>
+  <h4>Batas Cakupan</h4><p>Batas hukum tetap mengikuti regulasi produk masing-masing negara.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke tata kelola bukti uji Bab 14E.</p>
+  <h4>Kesalahan umum</h4><p>Menyembunyikan risiko residual agar dokumen terlihat bersih tanpa ada baris terbuka.</p>
+  </details>
+  <details>
+  <summary><h3>D. Pelaporan metrik kematangan keandalan kepada pemangku kepentingan nonteknis</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan tabel DFMEA dan log pengujian menjadi ringkasan visual yang mudah dipahami.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyajikan empat indikator utama kematangan keandalan secara jujur dan terukur.</p>
+  <h4>Poin bahasan</h4><p>Jumlah AP High terbuka; rasio cakupan uji RTM; tren anomali kritis; hasil batas margin HALT.</p>
+  <h4>Definisi &amp; notasi</h4><p>Laporan eksekutif ringkas wajib membedakan status 'lulus pengujian tervalidasi' dari 'belum diuji' tanpa mengaburkan angka [S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Sajikan tren penutupan baris AP High/Medium dari waktu ke waktu. 2. Tampilkan persentase cakupan uji RTM dan jumlah cacat Kritis terbuka. 3. Sertakan keputusan/dukungan spesifik yang dibutuhkan dari manajemen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ringkasan satu halaman melaporkan 'AP High terbuka turun dari 8 menjadi 0; cakupan RTM 92,0% (46/50 kebutuhan); 4 kebutuhan menunggu uji ESS'. Latihan: mengapa menampilkan hanya persentase 'jumlah tes lulus' tanpa menyebut total kebutuhan menyesatkan? (Kunci: karena 100% lulus dari 5 tes kecil tetap menyembunyikan puluhan kebutuhan yang belum pernah diuji).</p>
+  <h4>Batas Cakupan</h4><p>Menghindari klaim MTBF spekulatif dari data tidak memadai.</p>
+  <h4>Keterkaitan</h4><p>Sejalan dengan catatan integritas HALT di Bab 12E.</p>
+  <h4>Kesalahan umum</h4><p>Memberi warna hijau keseluruhan status proyek padahal masih ada satu cacat keselamatan kritis terbuka.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pencegahan bias optimisme dan kelelahan dokumentasi dalam rapat FMEA</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga kualitas berpikir kritis tim agar sesi DFMEA tidak berubah menjadi rutinitas membosankan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menerapkan praktik fasilitasi efektif untuk menghindari bias dan kelelahan rapat.</p>
+  <h4>Poin bahasan</h4><p>Optimism bias; normalization of deviance; time-boxing sesi; pembaruan inkremental.</p>
+  <h4>Definisi &amp; notasi</h4><p>Durasi rapat DFMEA yang efektif dibatasi 90–120 menit per sesi dengan fokus pada satu subsistem atau daftar perubahan terbaru [S1, Bab 2.1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Bagikan diagram blok dan draf pohon struktur sebelum rapat agar waktu habis untuk analisis, bukan mengetik. 2. Gunakan pertanyaan pemicu konkret ('apa yang terjadi jika kabel ini putus saat beban penuh?'). 3. Catat dan akui temuan jujur tanpa budaya menyalahkan individu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: daripada menyalin 200 baris lama dalam satu maraton 6 jam, tim membagi diskusi menjadi 3 sesi fokus 90 menit untuk antarmuka kritis saja. Latihan: sebutkan contoh 'normalization of deviance' dalam pengujian mekatronika (Kunci: terbiasa mengabaikan pesan peringatan kecil atau reset acak sesaat karena selama ini mesin masih bisa dinyalakan kembali).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kebiasaan kerja tim rekayasa.</p>
+  <h4>Keterkaitan</h4><p>Menutup bagian konseptual sebelum dua studi kasus terpadu di Bab 18 dan 19.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah sesi DFMEA menjadi ajang saling menyalahkan antar-departemen sehingga masalah nyata disembunyikan.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Studi Kasus 1: DFMEA Lintas-Domain dan Uji HIL Aktuator Listrik Linier</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mendemonstrasikan penerapan terpadu Interface Matrix, perbandingan RPN vs AP, dan uji fault injection HIL pada satu aktuator linier bermotor BLDC.</p>
+  <details>
+  <summary><h3>A. Deskripsi sistem aktuator sekrup bola bermotor BLDC dan batas operasinya</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan spesifikasi teknis dan arsitektur lima subsistem pada aktuator studi kasus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjabarkan batas lingkungan, gaya dorong maksimum, dan batas waktu respons aman aktuator.</p>
+  <h4>Poin bahasan</h4><p>Motor BLDC; driver PWM; sekrup bola (ball screw); encoder quadrature; sensor limit switch.</p>
+  <h4>Definisi &amp; notasi</h4><p>Spesifikasi ilustratif: gaya maks $F_{\max} = 500\text{ N}$, langkah gerak $300\text{ mm}$, suplai $24\text{ V DC}$, suhu kerja $0\text{–}50\,^\circ\text{C}$, dan batas waktu reaksi aman $\text{FTTI} = 150\text{ ms}$ [S5, Bab 9].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Petakan kelima subsistem utama beserta batas sistem terhadap beban mekanik luar. 2. Tetapkan syarat keselamatan dasar (tidak boleh melebihi batas ujung atau menjepit objek). 3. Daftarkan ID kebutuhan utama (`REQ-ACT-01` s.d. `08`) sebagai acuan DFMEA.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kehilangan kontrol arah gerak saat mendekati batas ujung berpotensi membengkokkan rangka mesin atau merusak mur sekrup bola. Latihan: sebutkan subsistem yang bertindak sebagai pengukur umpan balik posisi utama pada aktuator ini (Kunci: encoder quadrature pada poros motor dan limit switch pada ujung langkah).</p>
+  <h4>Batas Cakupan</h4><p>Studi kasus ilustratif netral vendor untuk tujuan pembelajaran desain.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar penyusunan Interface Matrix pada Bab 18B.</p>
+  <h4>Kesalahan umum</h4><p>Memulai penyusunan tabel DFMEA tanpa menetapkan batas lingkungan suhu dan tegangan suplai.</p>
+  </details>
+  <details>
+  <summary><h3>B. Interface Matrix dan identifikasi tiga mode gagal antarmuka prioritas tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan cara mengekstrak risiko batas domain dari matriks 5 subsistem.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun pasangan antarmuka dan memilih tiga mode gagal lintas-domain paling kritis.</p>
+  <h4>Poin bahasan</h4><p>10 pasangan antarmuka ($5  imes 4 / 2$); putus kabel encoder; macet mekanis/over-current; noise PWM.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan 5 subsistem internal, terdapat $5 \times 4 / 2 = 10$ pasangan antarmuka potensial yang disaring pada matriks [S1, Bab 2.2].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Isi matriks interaksi Mekanik/Daya/Sinyal/Termal/Data untuk 5 subsistem aktuator. 2. Tandai tiga titik risiko tertinggi: sinyal encoder (EE-FW), daya motor/driver (ME-EE), dan batas ujung (ME-FW). 3. Tulis rantai FC &rarr; FM &rarr; FE masing-masing secara tepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tiga mode gagal prioritas adalah (1) putus kabel encoder membuat kecepatan tak terkendali, (2) macet sekrup bola memicu arus berlebih dan panas driver, (3) interferensi PWM memicu pulsa limit switch palsu. Latihan: berapa pasangan antarmuka potensial bila ditambah satu subsistem rem elektromagnetik menjadi 6 subsistem? (Kunci: $6 \times 5 / 2 = 15$ pasangan).</p>
+  <h4>Batas Cakupan</h4><p>Difokuskan pada tiga risiko utama agar ringkas dan dapat langsung diuji.</p>
+  <h4>Keterkaitan</h4><p>Menjadi bahan evaluasi RPN vs AP pada Bab 18C.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan interaksi termal antara bodi motor yang panas dan papan driver di dekatnya.</p>
+  </details>
+  <details>
+  <summary><h3>C. Perbandingan skor RPN klasik versus Action Priority AIAG-VDA pada aktuator</h3></summary>
+  <p><strong>Catatan:</strong> Memperagakan secara nyata mengapa AP lebih aman daripada batas RPN tunggal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membandingkan hasil urutan prioritas kedua metode pada mode gagal aktuator.</p>
+  <h4>Poin bahasan</h4><p>RPN ($S  imes O  imes D$); AP High/Medium/Low; kasus S tinggi dengan RPN kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada kasus putus kabel encoder ($S=9, O=2, D=2$), $\text{RPN} = 36$ tampak jauh di bawah kasus berisik mekanis ringan ($S=4, O=5, D=5 \implies \text{RPN} = 100$) [S1, Bab 2.5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Beri nilai S, O, dan D untuk ketiga mode gagal antarmuka Bab 18B dan satu mode gangguan ringan. 2. Hitung skor RPN klasik dan tentukan status AP AIAG-VDA. 3. Tunjukkan bagaimana AP memprioritaskan bahaya keselamatan/integritas gerak di atas gangguan ringan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gangguan getaran kosmetik ber-RPN 100 hanya berstatus AP Low/Medium, sedangkan bahaya gerak tak terkendali ber-RPN 36 tetap wajib ditinjau ketat karena $S=9$. Latihan: mengapa tim tidak boleh membuang baris ber-RPN 36 dari daftar uji HIL? (Kunci: karena tingkat keparahan $S=9$ sangat tinggi sehingga wajib dibuktikan bahwa kontrol deteksinya benar-benar bekerja).</p>
+  <h4>Batas Cakupan</h4><p>Peringkat O dan D bersifat ilustratif sebelum bukti pengujian masuk.</p>
+  <h4>Keterkaitan</h4><p>Menentukan skenario uji injeksi kesalahan wajib di Bab 18D.</p>
+  <h4>Kesalahan umum</h4><p>Menyaring daftar pengujian HIL hanya dengan rumus Excel `RPN >= 100`.</p>
+  </details>
+  <details>
+  <summary><h3>D. Perancangan skenario fault injection HIL: putus kabel encoder dan macet mekanis</h3></summary>
+  <p><strong>Catatan:</strong> Menulis langkah operasional dua skenario uji HIL menggunakan FIU dan model beban.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merancang stimulus, kriteria lulus/gagal, dan pengukuran waktu reaksi pada rak HIL.</p>
+  <h4>Poin bahasan</h4><p>Open-circuit FIU; torsi macet virtual; FDT & FRT; batas FTTI 150 ms.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skenario lulus jika total waktu reaksi aman $\text{FDT} + \text{FRT} \le \text{FTTI} = 150\text{ ms}$ dan tidak terjadi gerak berlawanan tak terkendali [S6, Bab 9; S8, Bab 14].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Skenario 1: pada kecepatan normal, aktifkan open-circuit kanal A encoder lewat FIU selama 100 ms. 2. Skenario 2: naikkan torsi beban virtual secara tiba-tiba pada model plant untuk meniru macet mekanis. 3. Ukur FDT, FRT, kode DTC yang tercatat, dan posisi akhir aktuator.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: saat kabel encoder diputus, kontroler mendeteksi kehilangan pulsa dalam 25 ms (FDT), memutus PWM, dan mengaktifkan rem dalam 70 ms (FRT); total 95 ms (lulus $\le 150\text{ ms}$). Latihan: hitung sisa margin waktu terhadap batas FTTI 150 ms pada hasil tersebut (Kunci: $150 - 95 = 55\text{ ms}$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyertakan kode skrip khusus vendor HIL.</p>
+  <h4>Keterkaitan</h4><p>Langsung diverifikasi dalam pembaruan RTM Bab 18E.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan skenario macet mekanis hanya dengan menyuruh encoder berhenti tanpa menaikkan model arus beban motor.</p>
+  </details>
+  <details>
+  <summary><h3>E. Verifikasi waktu respons penghentian aman dan pembaruan matriks ketertelusuran</h3></summary>
+  <p><strong>Catatan:</strong> Menutup siklus verifikasi studi kasus 1 dari hasil uji kembali ke DFMEA dan RTM.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memperbarui status kebutuhan, baris DFMEA, dan catatan bukti pada matriks ketertelusuran.</p>
+  <h4>Poin bahasan</h4><p>Penutupan action item DFMEA; pembaruan D rating; tautan `REQ &harr; FM &harr; TC`.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap bukti uji HIL yang lulus direkam dalam tautan RTM dua arah disertai ID laporan, revisi firmware, dan stempel waktu eksekusi [S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Simpan rekaman log CSV kedua skenario uji dan catat nomor laporan `TR-HIL-ACT01`. 2. Tautkan laporan tersebut ke `REQ-ACT-04`, baris DFMEA `FM-01`, dan `TC-HIL-01/02`. 3. Tutup tindakan mitigasi dan lakukan penilaian ulang AP setelah bukti ditinjau bersama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: setelah lulus `TC-HIL-01`, nilai Detection (D) mode gagal putus kabel encoder dapat diturunkan sesuai tabel bukti terverifikasi. Latihan: sebutkan dua dokumen yang wajib ikut diperbarui saat skenario HIL berhasil menangkap bug baru (Kunci: tiket anomali/defect tracker dan lembar DFMEA bila akar masalah belum terdaftar).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Studi Kasus 1.</p>
+  <h4>Keterkaitan</h4><p>Dilanjutkan ke Studi Kasus 2 (ESS &amp; E-Stop) pada Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpan grafik lulus uji HIL di slide presentasi tanpa memperbarui tautan pada RTM dan DFMEA.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 19: Studi Kasus 2: Integrasi ESS, Rantai E-Stop, dan Dokumentasi Mesin Pengemas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memadukan desain profil ESS berbasis Arrhenius, pengujian jarak aman rantai E-Stop kanal ganda, penanganan voltage sag, dan paket dokumen kesiapan pilot produksi.</p>
+  <details>
+  <summary><h3>A. Profil lingkungan kerja mesin pengemas dan target ketersediaan operasional</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan kondisi lingkungan pabrik dan target keandalan sebagai dasar perancangan uji.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung ketersediaan target dan memetakan faktor lingkungan utama mesin pengemas.</p>
+  <h4>Poin bahasan</h4><p>Suhu ruang kerja $25\text{–}40\,^\circ\text{C}$; getaran lantai; debu ringan; target $A \ge 99{,}6\%$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan target $\text{MTBF} = 500\text{ jam}$ dan $\text{MTTR} = 2\text{ jam}$, ketersediaan inheren mencapai $A = 500 / (500 + 2) = 99{,}60\%$ [S3, Bab 16].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Kumpulkan data suhu lingkungan, kelembapan, siklus kerja jam/hari, dan profil start-stop motor. 2. Hitung target ketersediaan inheren dari ekspektasi MTBF dan MTTR teknisi pabrik. 3. Gunakan profil lingkungan ini sebagai acuan desain uji ESS dan EMC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mesin pengemas berjalan 16 jam/hari di suhu ruang $25\,^\circ\text{C}$ dengan panas internal panel mencapai $40\,^\circ\text{C}$; waktu perbaikan maksimal ditargetkan 2 jam. Latihan: berapa lama downtime rata-rata yang diizinkan jika MTBF turun ke $250\text{ jam}$ agar ketersediaan tetap $99{,}60\%$? (Kunci: $250 / (250 + \text{MTTR}) = 0{,}996 \implies \text{MTTR} \approx 1{,}0\text{ jam}$).</p>
+  <h4>Batas Cakupan</h4><p>Studi kasus ilustratif pada level sistem mesin pengemas.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar perhitungan akselerasi Arrhenius di Bab 19B.</p>
+  <h4>Kesalahan umum</h4><p>Merancang mesin hanya untuk suhu lab AC $20\,^\circ\text{C}$ tanpa memperhitungkan panas akumulasi dalam panel tertutup.</p>
+  </details>
+  <details>
+  <summary><h3>B. Perhitungan faktor akselerasi Arrhenius dan desain profil thermal cycling ESS</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan percepatan suhu dan mengestimasi efektivitas penyaringan cacat awal produksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung AF Arrhenius dan memprediksi jumlah cacat yang lolos (escapees) pada lot produksi.</p>
+  <h4>Poin bahasan</h4><p>Arrhenius AF ($E_a = 0{,}7\text{ eV}$); siklus termal; PE = 0,80; SE = 0,90; defect escapees.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan Arrhenius ($25\,^\circ\text{C}$ ke $85\,^\circ\text{C}$): $\text{AF} = 96{,}0\times$; model ESS: $D_{\text{out}} = D_{\text{in}}(1 - \text{PE} \cdot \text{SE})$ [S3, Bab 12; S7, Bag. 5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung faktor akselerasi termal untuk verifikasi margin batas atas suhu komponen elektronik. 2. Tetapkan profil thermal cycling ESS produksi yang masih aman di bawah UOL (misal $-10\,^\circ\text{C}$ hingga $+65\,^\circ\text{C}$, 8 siklus dengan pemantauan daya aktif). 3. Estimasi $D_{\text{out}}$ untuk menilai apakah pemantauan sudah memadai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada lot uji berisi $D_{\text{in}} = 100$ cacat awal laten dengan $\text{PE} = 0{,}80$ dan $\text{SE} = 0{,}90$, sebanyak $72$ cacat tertangkap di pabrik dan $28$ cacat berpotensi lolos. Latihan: sebutkan satu cara praktis untuk menekan angka $28$ cacat lolos tanpa menaikkan suhu uji melebihi batas aman (Kunci: meningkatkan Screening Efficiency / SE dengan menjalankan uji diagnostik aktif terus-menerus selama chamber beroperasi).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan validasi Proof-of-Screen fisik pada perangkat sesungguhnya.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 11C dan 11D secara terpadu.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan chamber termal dengan unit dalam keadaan mati sehingga cacat intermiten tidak terdeteksi.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pengujian rantai E-Stop kanal ganda dan verifikasi jarak aman henti darurat</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi fungsi pemutusan energi, deteksi las kontak EDM, dan jarak henti mesin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Melaksanakan uji tombol E-Stop nyata dan menghitung jarak luncur berdasarkan waktu henti terukur.</p>
+  <h4>Poin bahasan</h4><p>Dual-channel NC; EDM feedback check; kecepatan $v = 1{,}6\text{ m/s}$; waktu henti $T = 0{,}25\text{ s}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Komponen jarak gerak saat henti darurat: $S_0 = v \cdot T = 1{,}6 \times 0{,}25 = 0{,}400\text{ m} = 400\text{ mm}$ sebelum ditambah margin jarak keselamatan fisik $C$ [S4, Bag. 5].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tekan tombol E-Stop saat konveyor berkecepatan penuh dan rekam waktu hingga gerak berhenti total menggunakan sensor/osiloskop. 2. Lakukan simulasi satu kontaktor macet tertutup untuk memastikan sirkuit EDM menolak reset. 3. Bandingkan jarak henti terukur dengan posisi batas pagar/light curtain.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pengujian pada beban penuh menghasilkan waktu respons total $T = 0{,}25\text{ s}$ ($S_0 = 400\text{ mm}$); tim memastikan light curtain dipasang jauh di luar $S_0 + C$. Latihan: apa yang harus dilakukan bila saat uji simulasi las kontak K1 mesin masih bisa di-reset? (Kunci: hentikan rilis mesin dan perbaiki pengkabelan/tipe force-guided contact pada sirkuit EDM hingga reset terkunci).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup penerbitan sertifikat SIL/PL formal (rujuk Buku 22).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 7B–7D.</p>
+  <h4>Kesalahan umum</h4><p>Menguji E-Stop hanya dalam kondisi mesin diam atau tanpa beban produk penuh.</p>
+  </details>
+  <details>
+  <summary><h3>D. Penanganan temuan kegagalan intermiten akibat voltage sag saat start motor</h3></summary>
+  <p><strong>Catatan:</strong> Mendokumentasikan penemuan, perbaikan, dan verifikasi ulang masalah penurunan tegangan panel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menelusuri penyebab reset acak PLC/MCU dan membuktikan keefektifan perbaikan hardware/BOD.</p>
+  <h4>Poin bahasan</h4><p>Inrush current; voltage sag rail 24 V; kapasitor penyangga; BOD reset terkendali.</p>
+  <h4>Definisi &amp; notasi</h4><p>Solusi berlapis: penguatan catu daya (atau soft-starter motor), pemisahan rail kontrol dari beban induktif, dan pengaktifan hardware BOD [S5, Bab 3; S6, Bab 9].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tangkap penurunan tegangan rail 24 V menggunakan osiloskop trigger saat motor konveyor mulai berputar. 2. Terapkan koreksi (misal pisahkan suplai kontrol dengan dioda OR-ing dan kapasitor penyangga + aktifkan BOD). 3. Ulangi skenario start-stop 50 kali berurutan pada suhu tinggi dan pastikan 0 reset acak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rekaman osiloskop menunjukkan tegangan 24 V turun ke 16,5 V selama 40 ms saat start; penambahan modul penyangga dan pemisahan suplai menjaga rail kontrol stabil di atas 22 V. Latihan: sebutkan dua dokumen yang harus diperbarui setelah perbaikan ini lulus uji ulang (Kunci: tiket anomali/defect tracker dan lembar DFMEA mode gagal catu daya).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada metodologi pemecahan masalah terintegrasi.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 13C dan 13E.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan jeda waktu acak di kode perangkat lunak tanpa memperbaiki penurunan tegangan fisik di panel.</p>
+  </details>
+  <details>
+  <summary><h3>E. Penyusunan paket dokumen bukti uji dan daftar periksa kesiapan pilot produksi</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan seluruh bukti verifikasi ke dalam satu paket peninjauan akhir yang siap diaudit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memeriksa kelengkapan akhir dossier teknis internal sebelum melangkah ke pilot produksi.</p>
+  <h4>Poin bahasan</h4><p>Paket bukti pilot; RTM 100% terpetakan; 0 AP High terbuka; catatan risiko residual; arsip revisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat keluar kesiapan pilot: 0 cacat Kritis terbuka, seluruh baris AP High memiliki bukti verifikasi atau persetujuan risiko residual resmi, serta cakupan RTM mendekati/mencapai 100% [S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Susun satu halaman indeks berisi tautan ke DFMEA lintas-domain, laporan HIL/E-Stop, laporan ESS, dan daftar anomali yang sudah ditutup. 2. Pastikan seluruh berkas merujuk satu baseline versi HW/FW yang sama. 3. Sahkan kesiapan pilot produksi bersama perwakilan ME, EE, FW, uji, dan manajemen teknik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: indeks paket `PILOT-PACK-PKG01` mencatat cakupan RTM 46/50 (92,0%) pada revisi sebelumnya yang ditutup hingga 50/50 (100%) setelah laporan uji ESS dan E-Stop final ditautkan. Latihan: sebutkan satu hal penting yang tidak boleh hilang dari daftar periksa sebelum mesin dikirim untuk uji lapangan pelanggan (Kunci: status verifikasi fungsi keselamatan E-Stop/EDM serta daftar batasan operasi tertulis bagi operator).</p>
+  <h4>Batas Cakupan</h4><p>Menutup keseluruhan rangkaian 19 bab Blueprint Buku 56.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan seluruh bab dari Bab 1 hingga Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Melanjutkan ke pilot produksi dengan membawa dokumen versi campur antara papan prototipe lama dan firmware baru.</p>
+  </details>
+  <details>
+  <summary><h3>F. Ringkasan perbandingan hasil dan pelajaran penutup lintas 19 bab</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum benang merah keterkaitan DFMEA, HIL, ESS, E-Stop, dan RTM pada kedua studi kasus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengintegrasikan seluruh metode Buku 56 menjadi satu alur kerja keandalan sistem mekatronik.</p>
+  <h4>Poin bahasan</h4><p>DFMEA lintas-domain; HIL fault injection; ESS Arrhenius; rantai E-Stop; bidirectional RTM.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keberhasilan desain andal terukur dari turunnya risiko AP High terbuka hingga 0 dan terverifikasinya cakupan RTM 100% pada bukti uji nyata [S1, Bab 2; S4, Bag. 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Gunakan DFMEA lintas-domain untuk memetakan risiko antarmuka sejak tahap desain konsep. 2. Verifikasi risiko prioritas melalui pengujian HIL/FIU, rantai E-Stop, dan ESS sesuai mekanisme gagalnya. 3. Tutup siklus melalui RTM dua arah dan pembaruan dokumen setiap ada temuan baru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada Studi Kasus 1 fokus utama ada pada HIL dan FDT/FRT aktuator, sedangkan pada Studi Kasus 2 fokus ada pada ESS termal, E-Stop, dan perbaikan voltage sag. Latihan: sebutkan urutan logis tiga pilar utama Buku 56 dari desain hingga rilis (Kunci: identifikasi risiko lewat DFMEA lintas-domain, verifikasi fisik lewat HIL/ESS/E-Stop, dan penguncian bukti lewat RTM serta dokumentasi auditabel).</p>
+  <h4>Batas Cakupan</h4><p>Menutup keseluruhan Buku 56 secara utuh.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembaca untuk melanjutkan ke pengujian sistem dan integrasi lanjut pada seri berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan masing-masing metode secara terpisah tanpa menghubungkannya lewat ID ketertelusuran bersama.</p>
+  </details>
+</details>
