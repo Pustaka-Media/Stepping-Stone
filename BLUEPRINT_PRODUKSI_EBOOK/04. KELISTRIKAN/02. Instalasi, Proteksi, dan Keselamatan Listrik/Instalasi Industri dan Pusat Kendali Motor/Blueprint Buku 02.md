@@ -285,17 +285,17 @@
   <h4>Kesalahan umum</h4><p>Mengabaikan batas operasi maksimum per jam sehingga kumparan kontaktor terbakar meski arus motor di bawah nominal.</p>
   </details>
   <details>
-  <summary><h3>F. Verifikasi Kenaikan Suhu dan Umur Kontak Elektromekanik</h3></summary>
-  <p><strong>Catatan:</strong> Estimasi siklus operasi listrik (AC-3/AC-4) terhadap frekuensi start harian.</p>
+  <summary><h3>F. Verifikasi Kenaikan Suhu dan Umur Kontak Elektromekanik AC-3</h3></summary>
+  <p><strong>Catatan:</strong> Estimasi umur layanan tahunan operasi AC-3 murni serta verifikasi kenaikan suhu kontak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu memperkirakan umur kontak kontaktor dalam tahun operasi dari kurva keawetan listrik katalog dan siklus start per jam.</p>
-  <h4>Poin bahasan</h4><p>Setiap penyalaan dan pemutusan arus asut mengikis material kontak perak-nikel atau perak-timah oksida. Pengoperasian campuran AC-3 dan AC-4 (inching) mengurangi umur listrik secara drastis dibanding operasi AC-3 murni. Sumber: <a href="https://assets.new.siemens.com/siemens/assets/api/uuid:2e16eb01-4de6-4ddd-9bbd-834cbc5978f4/chapter-2-contactors.pdf">Siemens Industrial Control Product Catalogue — Contactors &amp; AC-3/AC-4 Assemblies</a>.</p>
-  <h4>Definisi &amp; notasi</h4><p>N_e: umur listrik terukur dari kurva katalog (siklus). f_s: frekuensi penyalaan per jam. H_op: jam operasi per tahun.</p>
-  <h4>Rumus &amp; prosedur</h4><p>T_umur = N_e / (f_s x H_op) tahun (untuk campuran AC-3/AC-4 gunakan 1/N_campuran = p_3/N_3 + p_4/N_4).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: kontaktor AC-3 memiliki N_3 = 1.000.000 siklus dan beroperasi 20 kali/jam selama 4.000 jam/tahun (80.000 siklus/tahun), sehingga umur teoritis T_umur = 1.000.000 / 80.000 = 12,5 tahun. Latihan: hitung umur kontaktor bila 10% operasinya berupa AC-4 (N_4 = 120.000 siklus) dan 90% AC-3 (N_3 = 1.200.000 siklus) pada beban total 60.000 siklus/tahun.</p>
-  <h4>Batas Cakupan</h4><p>Subbab 4F (Verifikasi Kenaikan Suhu dan Umur Kontak Elektromekanik): Berfokus pada sizing kontaktor sesuai IEC 60947-4-1; proteksi relai beban lebih dan koordinasi Tipe 1/2 dibahas di Bab 5. TIDAK membahas soft starter (dibahas di Buku 03, rumpun Instalasi Industri dan Pusat Kendali Motor).</p>
-  <h4>Keterkaitan</h4><p>Menjadi acuan jadwal pemeliharaan preventif dan penggantian kontak pada Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan angka umur mekanik (mis. 10 juta siklus) sebagai acuan penggantian kontak daya listrik.</p>
+  <h4>Tujuan</h4><p>Mampu menghitung umur kontak tahunan kontaktor AC-3 dari kurva keawetan listrik katalog dan frekuensi start harian serta memeriksa batas kenaikan suhu kontak.</p>
+  <h4>Poin bahasan</h4><p>Setiap pemutusan arus beban mengikis material kontak perak-nikel atau perak-timah oksida serta menaikkan resistansi kontak seiring umur pakai. Batas kenaikan suhu terminal kontak pada IEC 60947-4-1 menentukan apakah ukuran frame kontaktor aman untuk tugas kontinu. Sumber: <a href="https://assets.new.siemens.com/siemens/assets/api/uuid:2e16eb01-4de6-4ddd-9bbd-834cbc5978f4/chapter-2-contactors.pdf">Siemens Industrial Control Product Catalogue — Contactors &amp; AC-3/AC-4 Assemblies</a>.</p>
+  <h4>Definisi &amp; notasi</h4><p>N_e: umur listrik AC-3 dari kurva katalog (siklus). f_s: frekuensi penyalaan per jam. H_op: jam operasi per tahun. dT_kontak: kenaikan suhu terminal kontak terhadap suhu ruang (K).</p>
+  <h4>Rumus &amp; prosedur</h4><p>T_umur = N_e / (f_s x H_op) tahun; kenaikan suhu terukur dT_kontak = T_terminal - T_amb ≤ batas IEC (umumnya 65 K untuk terminal tembaga telanjang).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: kontaktor AC-3 memiliki N_e = 1.000.000 siklus dan beroperasi 20 kali/jam selama 4.000 jam/tahun (80.000 siklus/tahun), sehingga umur teoritis T_umur = 1.000.000 / 80.000 = 12,5 tahun; bila suhu ruang 40 C dan terminal terukur 98 C, maka dT_kontak = 58 K (aman di bawah 65 K). Latihan: hitung umur tahunan T_umur untuk kontaktor AC-3 dengan N_e = 1.500.000 siklus pada frekuensi f_s = 25 start/jam dan H_op = 5.000 jam/tahun, lalu periksa dT_kontak jika T_amb = 45 C dan T_terminal = 114 C.</p>
+  <h4>Batas Cakupan</h4><p>Subbab 4F (Verifikasi Kenaikan Suhu dan Umur Kontak Elektromekanik AC-3): Berfokus pada sizing kontaktor sesuai IEC 60947-4-1; proteksi relai beban lebih dan koordinasi Tipe 1/2 dibahas di Bab 5. TIDAK membahas soft starter (dibahas di Buku 03, rumpun Instalasi Industri dan Pusat Kendali Motor).</p>
+  <h4>Keterkaitan</h4><p>Untuk perhitungan umur listrik campuran AC-3/AC-4 (inching), rujuk Subbab 4C; hasil verifikasi menjadi acuan jadwal pemeliharaan preventif pada Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan angka umur mekanik (mis. 10 juta siklus) sebagai acuan penggantian kontak daya listrik atau mengabaikan oksidasi terminal penyebab panas berlebih.</p>
   </details>
 </details>
 
@@ -725,7 +725,7 @@
   <h4>Poin bahasan</h4><p>Ketidakseimbangan tegangan kecil sebesar 2-3% pada suplai tiga fasa dapat menimbulkan ketidakseimbangan arus 6 sampai 10 kali lebih besar, sehingga salah satu fasa belitan delta menerima arus di atas setelan TOR (0,58 x FLC). Sumber: <a href="https://download.se.com/doc/partida_combinada-catalogo-2009-en/partida_combinada-catalogo-2009-en.pdf">Schneider Electric TeSys Motor Starters — Type 1 &amp; Type 2 Coordination Catalogue</a>.</p>
   <h4>Definisi &amp; notasi</h4><p>V_unb: persen ketidakseimbangan tegangan = (maks deviasi terhadap V_rata / V_rata) x 100%. I_unb: persen ketidakseimbangan arus.</p>
   <h4>Rumus &amp; prosedur</h4><p>Perkiraan kenaikan rugi panas tambahan ~ 2 x (V_unb)^2 dalam persen; jika V_unb &gt; 1%, lakukan derating motor sesuai NEMA MG 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: tegangan terukur L1-L2 = 408 V, L2-L3 = 398 V, L3-L1 = 394 V (rata-rata 400 V). Deviasi maksimum = |408 - 400| = 8 V, sehingga V_unb = (8 / 400) x 100% = 2,0%, yang menaikkan pemanasan belitan sekitar 2 x (2,0)^2 = 8%. Latihan: hitung V_unb dan estimasi tambahan pemanasan belitan jika tegangan terukur adalah 412 V, 396 V, dan 392 V.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: pada motor 55 kW (FLC = 102 A, setelan TOR belitan delta = 0,58 x 102 = 59,2 A), tegangan saluran terukur L1-L2 = 410 V, L2-L3 = 395 V, dan L3-L1 = 395 V (rata-rata 400 V). Deviasi maksimum = |410 - 400| = 10 V sehingga V_unb = (10 / 400) x 100% = 2,5%, yang menaikkan pemanasan belitan sekitar 2 x (2,5)^2 = 12,5% dan mendorong salah satu fasa delta melampaui batas termal TOR 59,2 A. Latihan: hitung V_unb dan estimasi tambahan pemanasan belitan untuk starter Star-Delta dengan tegangan saluran terukur 414 V, 394 V, dan 392 V (motor 45 kW, FLC = 84 A, TOR = 48,7 A).</p>
   <h4>Batas Cakupan</h4><p>Subbab 10F (Pengaruh Ketidakseimbangan Tegangan terhadap Setelan TOR Star-Delta): Berfokus pada lokasi dan penyetelan relai beban lebih Star-Delta; proteksi hubung singkat (SCPD) dibahas di Bab 11. TIDAK membahas soft starter (dibahas di Buku 03, rumpun Instalasi Industri dan Pusat Kendali Motor).</p>
   <h4>Keterkaitan</h4><p>Melengkapi diagnosis trip palsu relai beban lebih pada pengujian komisioning Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Menaikkan setelan dial TOR di atas 0,58 x FLC untuk menghindari trip palsu akibat tegangan suplai yang pincang.</p>
