@@ -150,7 +150,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Gunakan aturan minimal 4x hingga 10x frekuensi sinyal untuk sampling logic analyzer. 2. Gunakan osiloskop dengan bandwidth minimal 3x hingga 5x frekuensi komponen harmonik utama sinyal. 3. Toggle satu pin GPIO di awal dan akhir rutin untuk mengukur durasi eksekusi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sinyal PWM 25 kHz sebaiknya direkam dengan logic analyzer minimal $250$ kS/s (disarankan $\ge 1$ MS/s untuk resolusi duty cycle 0,4%). Latihan: mengapa ringing pada tepi pulsa tombol tidak terlihat pada logic analyzer? Jawaban: karena logic analyzer hanya mengklasifikasikan tegangan terhadap satu ambang logika tanpa merekam nilai voltase analognya.</p>
+  <p>Contoh: sinyal PWM 25 kHz sebaiknya direkam dengan logic analyzer minimal $250$ kS/s (disarankan $\ge 6,25$ MS/s untuk resolusi duty cycle 0,4%, atau 1 MS/s untuk resolusi 2,5%). Latihan: mengapa ringing pada tepi pulsa tombol tidak terlihat pada logic analyzer? Jawaban: karena logic analyzer hanya mengklasifikasikan tegangan terhadap satu ambang logika tanpa merekam nilai voltase analognya.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas dekoder protokol UART/SPI/I2C pada logic analyzer (Buku 62).</p>
   <h4>Keterkaitan</h4>
@@ -862,7 +862,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periode: $T = (\text{CCR}_1 + 1) / f_{\text{cnt}}$. Duty cycle: $D = (\text{CCR}_2 / \text{CCR}_1) \times 100\%$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan $f_{\text{cnt}} = 1$ MHz, jika $\text{CCR}_1 = 20000$ dan $\text{CCR}_2 = 1500$, maka periode adalah $20$ ms (50 Hz) dan lebar pulsa aktif $1,5$ ms (duty cycle $7,5\%$, posisi tengah servo). Latihan: mengapa mode PWM Input lebih akurat daripada membalik polaritas tepi di dalam ISR? Jawaban: karena tidak ada risiko kehilangan tepi saat pulsa sangat sempit.</p>
+  <p>Contoh: dengan $f_{\text{cnt}} = 1$ MHz, jika $\text{CCR}_1 = 19999$ dan $\text{CCR}_2 = 1500$, maka periode adalah $20$ ms (50 Hz) dan lebar pulsa aktif $1,5$ ms (duty cycle $7,5\%$, posisi tengah servo). Latihan: mengapa mode PWM Input lebih akurat daripada membalik polaritas tepi di dalam ISR? Jawaban: karena tidak ada risiko kehilangan tepi saat pulsa sangat sempit.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengukuran fasa antar dua sinyal sinusoidal.</p>
   <h4>Keterkaitan</h4>
@@ -998,7 +998,7 @@
   <p>Lupa memperhitungkan faktor 2 pada rumus frekuensi ketika berpindah dari edge-aligned ke center-aligned.</p>
 </details>
 <details><summary><h3>D. PWM sebagai pseudo-DAC menggunakan filter lolos rendah RC</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas pWM sebagai pseudo-DAC menggunakan filter lolos rendah RC pada cakupan Bab 8.</p>
+  <p><strong>Catatan:</strong> Subbab ini membahas PWM sebagai pseudo-DAC menggunakan filter lolos rendah RC pada cakupan Bab 8.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengubah sinyal PWM menjadi tegangan DC analog halus dan menghitung riak keluaran versus waktu tanggap filter.</p>
