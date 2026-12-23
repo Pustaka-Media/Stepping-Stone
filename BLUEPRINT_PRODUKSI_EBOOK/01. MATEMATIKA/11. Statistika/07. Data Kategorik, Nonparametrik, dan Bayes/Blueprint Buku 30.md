@@ -478,7 +478,7 @@
   <h4>Poin bahasan</h4><p>Interpretasi: rho_s lebih dari 0 naik bersama secara monoton, kurang dari 0 berlawanan arah, ≈ 0 tidak ada pola monoton; asosiasi tidak membuktikan kausalitas (Hollander, Wolfe, & Chicken, 2014, Ch. 8.1 & 8.5).</p>
   <h4>Definisi &amp; notasi</h4><p>Kekuatan kasar |rho_s|: kurang dari 0,3 lemah; 0,3-0,7 sedang; lebih dari 0,7 kuat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Sertakan nilai n dan p-value uji H_0: rho_s = 0 saat menyimpulkan kekuatan korelasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>rho_s = 0,886 (n=6, p dua sisi ≈ 0,019) menunjukkan kenaikan peringkat X cenderung diikuti kenaikan peringkat Y secara konsisten. Latihan: Mengapa rho_s = 0,886 tidak boleh ditulis 'setiap naik 1 unit X maka Y naik 0,886'? Kunci: itu tafsiran kemiringan regresi, bukan korelasi peringkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>rho_s = 0,886 (n=6, p dua sisi ≈ 0,019 melalui pendekatan t) menunjukkan kenaikan peringkat X cenderung diikuti kenaikan peringkat Y secara konsisten. Latihan: Mengapa rho_s = 0,886 tidak boleh ditulis 'setiap naik 1 unit X maka Y naik 0,886'? Kunci: itu tafsiran kemiringan regresi, bukan korelasi peringkat.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan uji permutasi korelasi (dibahas di Buku 31 Bab 8).</p>
   <h4>Keterkaitan</h4><p>Menutup penafsiran korelasi peringkat.</p>
   <h4>Kesalahan umum</h4><p>Menafsirkan rho_s^2 sebagai persentase variansi asli Y yang dijelaskan X.</p>
@@ -491,7 +491,7 @@
   <h4>Poin bahasan</h4><p>Format: Pasangan Variabel | Metode | n | Koefisien | p-value | Catatan Tali (Hollander, Wolfe, & Chicken, 2014, Ch. 8.1 & 8.5).</p>
   <h4>Definisi &amp; notasi</h4><p>Toleransi desimal: koefisien 3 desimal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Beri penanda jelas bila memakai rumus Pearson-pada-peringkat akibat nilai kembar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Catatan: Jam belajar vs Peringkat ujian | Spearman | n=6 | rho_s = 0,886 | p = 0,019 (eksak) | tanpa tali. Latihan: Sebutkan 1 alternatif saat n sangat kecil dan banyak tali. Kunci: tau Kendall (Hollander et al., 2014, Ch. 8.1).</p>
+  <h4>Contoh &amp; latihan</h4><p>Catatan: Jam belajar vs Peringkat ujian | Spearman | n=6 | rho_s = 0,886 | p = 0,033 (eksak) | tanpa tali. Latihan: Sebutkan 1 alternatif saat n sangat kecil dan banyak tali. Kunci: tau Kendall (Hollander et al., 2014, Ch. 8.1).</p>
   <h4>Batas Cakupan</h4><p>Hanya untuk pasangan dua variabel.</p>
   <h4>Keterkaitan</h4><p>Sejajar dengan format catatan bab sebelumnya.</p>
   <h4>Kesalahan umum</h4><p>Menulis simbol r tanpa menjelaskan apakah itu Pearson atau Spearman.</p>
@@ -672,7 +672,7 @@
   <h4>Poin bahasan</h4><p>Fokus pada median, IQR, dominansi stokastik CLES, dan p-value eksak (Hollander, Wolfe, & Chicken, 2014, Ch. 3–6).</p>
   <h4>Definisi &amp; notasi</h4><p>Parameter laporan: median, IQR, R_bar, U/H, p, CLES/eta^2_H.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu sandingkan hasil uji signifikansi dengan ringkasan deskriptif tahan pencilan (median dan IQR).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh tepat: 'Skor layanan A (median 83,5; IQR 7,5) secara signifikan lebih tinggi dibanding B (median 71,0; IQR 6,0) dan C (median 69,5; IQR 9,5) (H = 7,42; df = 2; p ≈ 0,025).' Latihan: Perbaiki kalimat 'Rata-rata layanan A berbeda berdasarkan Kruskal-Wallis'. Kunci: ganti 'rata-rata' menjadi 'distribusi peringkat/median'.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh tepat: 'Skor layanan A (median 83,5; IQR 7,5) secara signifikan lebih tinggi dibanding B (median 71,0; IQR 5,5) dan C (median 69,5; IQR 9,5) (H = 7,42; df = 2; p ≈ 0,025).' Latihan: Perbaiki kalimat 'Rata-rata layanan A berbeda berdasarkan Kruskal-Wallis'. Kunci: ganti 'rata-rata' menjadi 'distribusi peringkat/median'.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup penulisan laporan jurnal lengkap.</p>
   <h4>Keterkaitan</h4><p>Menguatkan Bab 3C, 4C, dan 5C.</p>
   <h4>Kesalahan umum</h4><p>Mengutip nilai p tanpa menyertakan median dan ukuran efek.</p>
@@ -1191,7 +1191,7 @@
   <p><strong>Catatan:</strong> Menghitung p-value terkecil yang mungkin pada uji tanda dan Mann-Whitney data sangat kecil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan ukuran sampel minimum agar penolakan H_0 pada alpha = 0,05 mungkin terjadi.</p>
-  <h4>Poin bahasan</h4><p>Pada uji tanda dua sisi (alpha=0,05), n*=5 memiliki p_min = 2/32 = 0,0625 (tidak mungkin menolak). Minimum adalah n*=6 (p_min = 2/64 = 0,0313). Pada Mann-Whitney dua sisi, n1=n2=3 memberi p_min = 2/20 = 0,10 (tidak mungkin menolak); minimum adalah n1=n2=4 (p_min = 2/70 = 0,0286) (Agresti, 2013, Ch. 16.5).</p>
+  <h4>Poin bahasan</h4><p>Pada uji tanda dua sisi (alpha=0,05), n*=5 memiliki p_min = 2/32 = 0,0625 (tidak mungkin menolak). Minimum adalah n*=6 (p_min = 2/64 = 0,0313). Pada Mann-Whitney dua sisi, n1=n2=3 memberi p_min = 2/20 = 0,10 (tidak mungkin menolak); minimum adalah n1=n2=4 (p_min = 2/70 = 0,0286) (Agresti, 2013, Ch. 3.5).</p>
   <h4>Definisi &amp; notasi</h4><p>Uji tanda: p_min = 2 / 2^n*; MW: p_min = 2 / C(n1+n2, n1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung C(N, n_1) terlebih dahulu sebelum merencanakan studi pilot.</p>
   <h4>Contoh &amp; latihan</h4><p>Bila peneliti hanya mengumpulkan 3 sampel per kelompok untuk Mann-Whitney dua sisi, bahkan pemisahan sempurna pun tidak akan menghasilkan p kurang dari 0,05. Latihan: Berapa p_min dua sisi untuk Wilcoxon berpasangan n* = 5? Kunci: 2/32 = 0,0625 (belum bisa menolak alpha=0,05).</p>
@@ -1204,7 +1204,7 @@
   <p><strong>Catatan:</strong> Menunjukkan mengapa tabel eksak wajib digunakan alih-alih pendekatan normal saat n kecil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan p-value eksak terhadap aproksimasi normal pada n_1=n_2=4.</p>
-  <h4>Poin bahasan</h4><p>Pendekatan normal cenderung memberi selisih terasa saat sebaran diskret hanya memiliki sedikit nilai mungkin (Agresti, 2013, Ch. 16.5).</p>
+  <h4>Poin bahasan</h4><p>Pendekatan normal cenderung memberi selisih terasa saat sebaran diskret hanya memiliki sedikit nilai mungkin (Agresti, 2013, Ch. 3.5).</p>
   <h4>Definisi &amp; notasi</h4><p>n_1, n_2 kurang dari 10 → wajib eksak.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan tabel eksak untuk menarik keputusan resmi ketika N ≤ 16-20.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada n_1=n_2=4 dengan pemisahan sempurna (U=0), p eksak dua sisi = 2/70 = 0,0286, sementara Z tanpa koreksi memberi p ≈ 0,021. Latihan: Mana yang wajib dipercaya? Kunci: p eksak = 0,0286.</p>
@@ -1217,7 +1217,7 @@
   <p><strong>Catatan:</strong> Merangkum batas kesimpulan ilmiah pada studi percontohan (pilot) berukuran kecil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memposisikan hasil n kecil sebagai bukti eksploratif, bukan konfirmasi akhir.</p>
-  <h4>Poin bahasan</h4><p>Fokus pada tren arah, median/IQR, dan perkiraan sampel ulang untuk riset utama (Agresti, 2013, Ch. 16.5).</p>
+  <h4>Poin bahasan</h4><p>Fokus pada tren arah, median/IQR, dan perkiraan sampel ulang untuk riset utama (Agresti, 2013, Ch. 3.5).</p>
   <h4>Definisi &amp; notasi</h4><p>Pilot study → eksplorasi & perencanaan sampel.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis secara terbuka bahwa n kecil memiliki daya rendah terhadap efek sedang/kecil.</p>
   <h4>Contoh &amp; latihan</h4><p>Hasil p = 0,0286 pada 4 vs 4 sangat menjanjikan namun tetap rapuh terhadap 1 perubahan pengamatan; perlu replikasi pada sampel lebih besar. Latihan: Berapa minimal n per kelompok agar MW dua sisi dapat mencapai p kurang dari 0,01? Kunci: n1=n2=5 memberi 2/252 = 0,0079 (sudah kurang dari 0,01).</p>
@@ -1230,7 +1230,7 @@
   <p><strong>Catatan:</strong> Menyusun tabel batas p_min untuk uji tanda, Wilcoxon, dan Mann-Whitney.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan panduan cepat sebelum peneliti mengumpulkan data.</p>
-  <h4>Poin bahasan</h4><p>Kolom: Uji | n minimum (alpha=0,05, 2 sisi) | p_min (Agresti, 2013, Ch. 16.5).</p>
+  <h4>Poin bahasan</h4><p>Kolom: Uji | n minimum (alpha=0,05, 2 sisi) | p_min (Agresti, 2013, Ch. 3.5).</p>
   <h4>Definisi &amp; notasi</h4><p>Tanda/Wilcoxon: n*=6 (0,0313); MW: 4 vs 4 (0,0286).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan tabel ini pada tahap proposal penelitian.</p>
   <h4>Contoh &amp; latihan</h4><p>Tersedia batas minimum jelas: n*=6 untuk uji satu sampel/pasangan dan 4 vs 4 untuk dua kelompok bebas. Latihan: Untuk uji satu sisi alpha=0,05 pada uji tanda, berapa n* minimum? Kunci: n*=5 (1/32 = 0,0313).</p>
@@ -1243,7 +1243,7 @@
   <p><strong>Catatan:</strong> Verifikasi kombinasi C(N, n_1) untuk sampel kecil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan perhitungan p_min eksak tepat.</p>
-  <h4>Poin bahasan</h4><p>p_min = 2 / C(n_1+n_2, n_1) untuk dua sisi (bila n_1 = n_2) (Agresti, 2013, Ch. 16.5).</p>
+  <h4>Poin bahasan</h4><p>p_min = 2 / C(n_1+n_2, n_1) untuk dua sisi (bila n_1 = n_2) (Agresti, 2013, Ch. 3.5).</p>
   <h4>Definisi &amp; notasi</h4><p>C(8, 4) = 70; C(10, 5) = 252.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung faktorial secara akurat untuk mengecek peluang ekor ekstrem.</p>
   <h4>Contoh &amp; latihan</h4><p>C(6, 3) = 20 → 2/20 = 0,10; C(8, 4) = 70 → 2/70 = 0,0286; C(10, 5) = 252 → 2/252 = 0,0079. Latihan: Hitung p_min dua sisi bila n_1 = 3, n_2 = 5 (C(8,3)=56). Kunci: 2/56 = 0,0357.</p>
@@ -1324,5 +1324,5 @@
 <h2>Daftar Pustaka Utama</h2>
 <ul>
 <li>Hollander, M., Wolfe, D. A., &amp; Chicken, E. (2014). <em>Nonparametric Statistical Methods</em> (3rd ed., Ch. 1, 3, 4, 6, 8). John Wiley &amp; Sons. ISBN 978-0-470-38737-5.</li>
-<li>Agresti, A. (2013). <em>Categorical Data Analysis</em> (3rd ed., Ch. 3 &amp; Ch. 16.5). John Wiley &amp; Sons. ISBN 978-0-470-46363-5.</li>
+<li>Agresti, A. (2013). <em>Categorical Data Analysis</em> (3rd ed., Ch. 3). John Wiley &amp; Sons. ISBN 978-0-470-46363-5.</li>
 </ul>
