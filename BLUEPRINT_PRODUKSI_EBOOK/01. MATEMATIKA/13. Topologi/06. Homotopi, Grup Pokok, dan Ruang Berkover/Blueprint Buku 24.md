@@ -649,7 +649,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menuliskan dua syarat definisi retraksi $r:X\to A$ melalui inklusi $i:A\hookrightarrow X$.</p>
   <h4>Poin bahasan</h4>
-  <p>Menekankan syarat aljabar $r\circ i=\text{id}_A$ (equivalently $r(a)=a$ untuk semua $a\in A$). Definisi retraksi dan contoh penghalang retraksi cakram ke lingkaran merujuk pada [S3] §58.</p>
+  <p>Menekankan syarat aljabar $r\circ i=\text{id}_A$ (secara ekuivalen $r(a)=a$ untuk semua $a\in A$). Definisi retraksi dan contoh penghalang retraksi cakram ke lingkaran merujuk pada [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Subruang $A\subset X$ disebut <em>retrak</em> dari $X$ jika ada pemetaan kontinu $r:X\to A$ sedemikian hingga $r(a)=a$ untuk setiap $a\in A$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1417,7 +1417,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Evaluasi rumus $H(s,t)$ pada $s=0$ dan $s=1$; 2) Jika hasilnya bergantung pada $t$, nyatakan homotopi tersebut <em>bukan</em> homotopi relatif titik ujung; 3) Modifikasi rumus atau laporkan hanya sebagai homotopi bebas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $H(s,t)=e^{2\pi i(s+t)}$ sah sebagai homotopi bebas $\text{id}_{S^1}\simeq\text{id}_{S^1}$ namun menggeser titik pangkal $1$ mengelilingi lingkaran; latihan: periksa apakah $H(s,t)=(1-t)\gamma(s)+t\gamma(0)$ di $\mathbb{R}^2$ mengunci titik ujung $\gamma(0)=\gamma(1)$.</p>
+  <p>Contoh: $H(s,t)=e^{i(2\pi s + \pi t)}$ sah sebagai homotopi bebas $\text{id}_{S^1}\simeq\text{id}_{S^1}$ namun menggeser titik pangkal $1$ mengelilingi lingkaran; latihan: periksa apakah $H(s,t)=(1-t)\gamma(s)+t\gamma(0)$ di $\mathbb{R}^2$ mengunci titik ujung $\gamma(0)=\gamma(1)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Khusus untuk analisis <em>path-homotopy</em> dan <em>based homotopy</em>.</p>
   <h4>Keterkaitan</h4>
@@ -1461,7 +1461,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Uji $H(x,0)=f(x)$ dan $H(x,1)=g(x)$; 2) Uji titik tengah $t=1/2$ di kodomain $Y$; 3) Uji semua $a\in A$; 4) Pastikan kekontinuan serentak di $X\times I$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji $t=1/2$ langsung menangkap kesalahan $H(s,t)=(1-t)e^{i\pi s}+te^{-i\pi s}$ di $\mathbb{C}\setminus\{0\}$ karena $H(1/2,1/2)=0$; latihan: koreksi rumus itu agar tetap berada di $\mathbb{C}\setminus\{0\}$.</p>
+  <p>Contoh: uji $t=1/2$ langsung menangkap kesalahan $H(s,t)=(1-t)\gamma_1(s)+t\gamma_2(s)$ dengan $\gamma_1(s)=(1,\sin\pi s)$ dan $\gamma_2(s)=(-1,\sin\pi s)$ yang menembus $(0,1/2)$ pada anulus di $\mathbb{C}\setminus\{0\}$ karena $H(1/2,1/2)=0$; latihan: koreksi rumus itu agar tetap berada di $\mathbb{C}\setminus\{0\}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Standar verifikasi ringkas sebelum menyerahkan bukti.</p>
   <h4>Keterkaitan</h4>
@@ -1599,7 +1599,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Ambil titik $p\notin f(S^n)$; 2) Anggap $f$ sebagai pemetaan $S^n\to S^n\setminus\{p\}$; 3) Komposisikan dengan homeomorfisma stereografik ke $\mathbb{R}^n$ lalu ciutkan ke titik asal; 4) Kembalikan ke $S^n$ lewat inklusi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setiap pemetaan $f:S^1\to S^1$ yang melewatkan kutub utara $N$ dapat diruntuhkan ke kutub selatan $S$; latihan: apakah setiap pemetaan $f:S^1\to S^2$ <em>smooth</em> (tak menutupi $S^2$ oleh teorema Sard) bersifat nulhomotopik?</p>
+  <p>Contoh: setiap pemetaan $f:S^1\to S^1$ yang melewatkan kutub utara $N$ dapat diruntuhkan ke kutub selatan $S$; latihan: apakah setiap pemetaan $f:S^1\to S^2$ <em>mulus</em> (tak menutupi $S^2$ oleh teorema Sard) bersifat nulhomotopik?</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kasus surjektif yang memerlukan derajat Brouwer.</p>
   <h4>Keterkaitan</h4>
@@ -1759,7 +1759,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memodelkan cangkir bertangkai, gantungan kunci, pipa bercabang-T, dan jaring kawat.</p>
   <h4>Poin bahasan</h4>
-  <p>Mengabaikan ketebalan kecil untuk mereduksi benda menjadi <em>skeleton</em> berdimensi 1 atau 2. Pemodelan penyederhanaan bentuk mekanis dan huruf memakai ilustrasi [S1] Ch. 0 hlm. 1–2.</p>
+  <p>Mengabaikan ketebalan kecil untuk mereduksi benda menjadi <em>kerangka</em> berdimensi 1 atau 2. Pemodelan penyederhanaan bentuk mekanis dan huruf memakai ilustrasi [S1] Ch. 0 hlm. 1–2.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Contoh klasik: cangkir kopi padat bertangkai satu (<em>solid torus</em>!) memiliki tipe homotopi yang sama dengan donat pejal dan lingkaran $S^1$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1785,7 +1785,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap tahap penyusutan harus mempertahankan sifat deformasi-retraksi kuat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Empiskan seluruh cabang/batang berujung bebas ke badan utama; 2) Tipiskan dinding tebal menjadi permukaan atau kurva inti; 3) Sisakan <em>skeleton</em> minimal berupa titik, $S^1$, atau $\bigvee_k S^1$.</p>
+  <p>1) Empiskan seluruh cabang/batang berujung bebas ke badan utama; 2) Tipiskan dinding tebal menjadi permukaan atau kurva inti; 3) Sisakan <em>kerangka</em> minimal berupa titik, $S^1$, atau $\bigvee_k S^1$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bingkai kacamata (dua lingkaran bingkai + jembatan hidung + dua gagang bebas): (1) runtuhkan dua gagang ke bingkai, (2) ciutkan jembatan hidung yang kontraktif $\to$ tersisa angka-8 ($S^1\vee S^1$)!; latihan: runtuhkan bentuk <em>pretzel</em> tiga lubang pejal.</p>
   <h4>Batas Cakupan</h4>
@@ -1879,7 +1879,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Tipe homotopi suatu ruang terhubung dengan sedikit lubang biasanya jatuh pada titik, $S^n$, $T^2$, atau buket bola $\bigvee S^{n_i}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tekan semua bagian berketebalan seragam; 2) Pangkas seluruh ujung bebas; 3) Cocokkan sisa <em>skeleton</em> ke perpustakaan model baku.</p>
+  <p>1) Tekan semua bagian berketebalan seragam; 2) Pangkas seluruh ujung bebas; 3) Cocokkan sisa <em>kerangka</em> ke perpustakaan model baku.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: ruang $\mathbb{R}^2$ dikurangi satu cakram tertutup dan satu titik lain memiliki 2 lubang tembus sehingga ditaksir sebagai $S^1\vee S^1$; latihan: taksir tipe homotopi dari $\mathbb{R}^3$ dikurangi dua bola pejal terpisah ($S^2\vee S^2$!).</p>
   <h4>Batas Cakupan</h4>
@@ -1980,7 +1980,7 @@
 
   <details>
   <summary><h3>F. Memeriksa apakah dua ruang yang ditaksir sama benar-benar berdimensi inti sama</h3></summary>
-  <p><strong>Catatan:</strong> Menyaring taksiran memakai batas dimensi <em>homotopy skeleton</em>.</p>
+  <p><strong>Catatan:</strong> Menyaring taksiran memakai batas dimensi <em>homotopy kerangka</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menolak taksiran ketika rongga berdimensi lebih tinggi diabaikan.</p>
@@ -2105,7 +2105,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Keberhasilan mempelajari Grup Pokok bergantung pada kelancaran <em>Pasting Lemma</em> dan penguncian titik pangkal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pastikan mampu menulis $H$ balik dan gabungan (Bab 3.A–B); 2) Pastikan mampu memeriksa <em>rel $\{0,1\}$</em> (Bab 2.C); 3) Pastikan mampu menghitung deformasi-retraksi ke <em>skeleton</em> (Bab 7); 4) Lanjutkan ke studi kasus cincin Bab 18.</p>
+  <p>1) Pastikan mampu menulis $H$ balik dan gabungan (Bab 3.A–B); 2) Pastikan mampu memeriksa <em>rel $\{0,1\}$</em> (Bab 2.C); 3) Pastikan mampu menghitung deformasi-retraksi ke <em>kerangka</em> (Bab 7); 4) Lanjutkan ke studi kasus cincin Bab 18.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh uji cepat: tulis homotopi eksplisit dari lintasan $\gamma(s)=e^{i\pi s}$ ke $\gamma_2(s)=e^{i\pi s^2}$ rel $\{0,1\}$ (cukup $H(s,t)=e^{i\pi((1-t)s+ts^2)}$!); Latihan: tunjukkan mengapa lintasan $e^{2\pi i s}$ tidak dapat dihubungkan ke $c_1$ di $S^1$ rel $\{0,1\}$.</p>
   <h4>Batas Cakupan</h4>
