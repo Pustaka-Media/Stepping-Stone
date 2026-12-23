@@ -134,7 +134,7 @@
   <h4>Poin bahasan</h4><p>Ketika sinyal wiper masuk ke input analog berimpedansi terlalu kecil, sebagian arus bocor melewati beban sehingga membelokkan garis lurus keluaran ke bawah. Gunakan rasio impedansi masuk minimal 100 kali resistansi potensiometer.</p>
   <h4>Definisi &amp; notasi</h4><p>Loading error maksimum terjadi di sekitar x/L ≈ 0,67 dengan besar proporsional terhadap rasio R_pot / R_load (Doebelin, 2003).</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan praktis: R_input_PLC ≥ 100 · R_pot (mis. R_pot = 5 kΩ → R_in ≥ 500 kΩ).</p>
-  <h4>Contoh &amp; latihan</h4><p>Potensiometer 10 kΩ yang disambung ke input multimeter/PLC berimpedansi hanya 50 kΩ mengalami deviasi melengkung hingga ≈ 3,6% di tengah langkah (R_eff = 10 kΩ || 50 kΩ; V_out/V_ex ≈ 0,464 alih-alih 0,500), sedangkan dengan R_in = 1 MΩ deviasi turun ke kurang dari 0,2%. Latihan: sebutkan solusi cepat untuk menghilangkan loading error tanpa mengganti potensiometer.</p>
+  <h4>Contoh &amp; latihan</h4><p>Potensiometer 10 kΩ yang disambung ke input multimeter/PLC berimpedansi hanya 50 kΩ mengalami deviasi melengkung sebesar ≈ 2,4% FS di tengah langkah (R_bawah_eff = 5 kΩ || 50 kΩ ≈ 4,545 kΩ; V_out/V_ex ≈ 0,476 alih-alih 0,500), sedangkan dengan R_in = 1 MΩ deviasi turun ke ≈ 0,13% (kurang dari 0,2%). Latihan: sebutkan solusi cepat untuk menghilangkan loading error tanpa mengganti potensiometer.</p>
   <h4>Batas Cakupan</h4><p>Pencegahan kesalahan antarmuka dasar.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Mengira tegangan keluaran 0–10 V dari potensiometer tetap linear bila langsung disambung ke beban arus rendah.</p>
@@ -373,9 +373,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan interaksi pulsa listrik dengan magnet posisi luar yang menghasilkan pulsa mekanis balik ke sensor.</p>
   <h4>Poin bahasan</h4><p>Di dalam batang baja tahan karat terdapat kawat <em>waveguide</em>. Pulsa arus pendek dikirim sepanjang kawat membentuk medan magnet melingkar; saat bertemu medan magnet permanen cincin luar (<em>position magnet</em>), timbul puntiran mekanis sesaat (efek Wiedemann) yang merambat kembali dengan kecepatan ultrasonik (~2.800 m/s).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak posisi x = v_s · Δt / 2 diukur langsung dari waktu tempuh pulsa torsi menuju kepala sensor (Fraden, 2016).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak posisi x = v_s · Δt (karena pulsa eksitasi listrik merambat jauh lebih cepat dibanding gelombang torsi balik) diukur langsung dari waktu tempuh pulsa torsi menuju kepala sensor (Fraden, 2016).</p>
   <h4>Rumus &amp; prosedur</h4><p>Output absolut sejati: tidak butuh homing saat listrik mati, tanpa gesekan kontak, tahan lama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan kecepatan gelombang pandu 2.850 m/s, waktu tunda 100 µs setara jarak posisi 0,1425 m (142,5 mm) yang diukur dengan resolusi hingga 1–5 µm. Latihan: mengapa sensor magnetostrictive tetap tahan lama di dalam silinder hidrolik 250 bar?</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan kecepatan gelombang pandu 2.850 m/s, waktu tunda 50 µs setara jarak posisi 0,1425 m (142,5 mm) yang diukur dengan resolusi hingga 1–5 µm. Latihan: mengapa sensor magnetostrictive tetap tahan lama di dalam silinder hidrolik 250 bar?</p>
   <h4>Batas Cakupan</h4><p>Prinsip fisika transduser magnetostrictive.</p>
   <h4>Keterkaitan</h4><p>Penerus non-kontak dari potensiometer langkah panjang Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Memasang kawat/magnet tambahan kuat di sebelah batang sensor yang memicu pulsa posisi palsu.</p>
@@ -707,7 +707,7 @@
   <h4>Poin bahasan</h4><p>Encoder rotari dapat dipasang pada roda ukur berlingkar tepat (mis. keliling 200 mm atau 500 mm) yang menekan lembut permukaan lembaran bergerak. Setiap putaran roda langsung mewakili jarak tempuh linier tetap.</p>
   <h4>Definisi &amp; notasi</h4><p>Jarak tempuh L = (Jumlah_count / CPR) · π · D_roda (Alciatore &amp; Histand, 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Contoh: roda keliling 500 mm dengan encoder 500 PPR = 1 mm per pulsa kanal A (0,25 mm pada decoding 4×).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin pemotong kertas rol, keausan karet roda ukur sebesar 1 mm pada roda ukur keliling 500 mm (D ≈ 159,2 mm) menurunkan keliling sekitar 0,63% sehingga menimbulkan selisih panjang ≈ 6,3 mm tiap 1 meter potongan. Latihan: sebutkan penyebab error terbesar pada sistem roda ukur selain keausan karet.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin pemotong kertas rol, penurunan diameter roda ukur sebesar 1 mm akibat keausan karet (dari D ≈ 159,2 mm pada keliling 500 mm) menurunkan keliling sekitar 0,63% sehingga menimbulkan selisih panjang ≈ 6,3 mm tiap 1 meter potongan. Latihan: sebutkan penyebab error terbesar pada sistem roda ukur selain keausan karet.</p>
   <h4>Batas Cakupan</h4><p>Aplikasi praktis encoder rotari untuk gerak linier.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 8 dengan aplikasi industri Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan permukaan roda baja licin yang mudah tergelincir (<em>slip</em>) di atas film plastik.</p>
