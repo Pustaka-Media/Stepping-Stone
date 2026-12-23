@@ -56,7 +56,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan papan Nucleo ketika membutuhkan keandalan periferal industri (timer komplementer PWM dead-time, antarmuka encoder perangkat keras, CAN FD) dan dukungan STM32CubeIDE lengkap.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Nucleo-G431RB dilengkapi op-amp internal, komparator cepat, dan high-resolution timer yang ideal untuk prototipe kendali motor BLDC FOC. Latihan: Petakan perbedaan utama antara seri Nucleo dan Discovery untuk kebutuhan evaluasi layar sentuh.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas sertifikasi industri otomotif atau desain filter EMC eksternal.</p>
-  <h4>Keterkaitan</h4><p>Menjadi papan acuan utama pada bagian debugging SWD (Bab 12 hingga 14).</p>
+  <h4>Keterkaitan</h4><p>Menjadi papan acuan utama pada bagian debugging SWD (Bab 10).</p>
   <h4>Kesalahan umum</h4><p>Memberikan sinyal 5 V pada pin STM32 non-FT atau pada pin FT yang sedang diaktifkan dalam mode ADC.</p>
   </details>
   <details>
@@ -222,7 +222,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Saat papan STM32 tidak lagi merespons SWD karena firmware segera mematikan clock atau mengatur ulang pin PA13/PA14 menjadi GPIO biasa, tahan pin NRST lalu jalankan perintah erase dalam mode Connect Under Reset.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Firmware uji mengkonfigurasi ulang pin SWDIO sebagai output LED pada baris pertama main(). Debugger gagal terhubung hingga ST-LINK diaktifkan dengan opsi Connect Under Reset dan Flash dihapus penuh. Latihan: Susun langkah pemulihan untuk ESP32 yang terus reset akibat brown-out detector.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup pemulihan Readout Protection Level 2 permanen pada STM32 yang memang mengunci chip secara fisik.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pengetahuan debugging SWD pada Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pengetahuan debugging SWD pada Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Langsung membuang papan pengembangan dan menganggap chip terbakar hanya karena pin debug dinonaktifkan oleh kode uji.</p>
   </details>
 </details>
@@ -253,7 +253,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pecah logika aplikasi ke berkas modul tersendiri (misal app_main.c) dan cukup panggil satu fungsi app_init() serta app_loop() dari dalam blok USER CODE di main.c.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Saat pin UART dipindah dari PA9/PA10 ke PB6/PB7 lewat CubeMX, seluruh kode di luar blok USER CODE ditulis ulang otomatis, sedangkan fungsi di app_main.c tetap utuh 100%. Latihan: Susun pohon clock STM32F4 dari kristal HSE 8 MHz menuju SYSCLK 168 MHz.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup konfigurasi middleware jaringan LwIP secara mendalam.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan proyek STM32 untuk debugging SWD pada Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan proyek STM32 untuk debugging SWD pada Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menulis kode langsung di antara baris inisialisasi MX_*_Init() di luar blok USER CODE sehingga terhapus saat regenerasi kode.</p>
   </details>
   <details>
@@ -266,7 +266,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Selalu gunakan sintaks versi eksak atau rentang semantik terkendali di lib_deps dan pisahkan konfigurasi debug vs release menggunakan beberapa bagian [env:...].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Satu repositori pengendali robot memiliki dua lingkungan dalam satu platformio.ini: [env:esp32dev] untuk node komunikasi dan [env:nucleo_g431rb] untuk node motor, keduanya memakai pustaka matematika bersama di folder lib/. Latihan: Tambahkan flag kompilator -Wall -Wextra -Werror ke build_flags.</p>
   <h4>Batas Cakupan</h4><p>Skrip Python pra-kompilasi PlatformIO tingkat lanjut di luar cakupan pengantar ini.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan manajemen library pada Bab 15 dengan kontrol versi profesional.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan manajemen library pada Bab 11 dengan kontrol versi profesional.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan lib_deps tanpa nomor versi sehingga pembaruan pustaka tiba-tiba merusak build setahun kemudian.</p>
   </details>
   <details>
@@ -336,7 +336,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Potong kawat solid AWG 22 rata menempel papan untuk sambungan daya dan sinyal lokal; hindari tumpukan jumper duPont panjang yang membentuk 'sarang burung' sulit dilacak.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mengganti kabel jumper 20 cm dengan kawat rapi 2 cm pada jalur SPI OLED/SD card menurunkan ringing pada tepi clock dari 1,2 V overshoot menjadi di bawah 0,2 V. Latihan: Rancang skema kode warna untuk prototipe berisi catu 12 V motor, 5 V servo, dan 3,3 V MCU.</p>
   <h4>Batas Cakupan</h4><p>Teknik pengkabelan panel kontrol industri (ferrule, trunking) berada pada rumpun otomasi pabrik.</p>
-  <h4>Keterkaitan</h4><p>Membantu keterbacaan visual saat melakukan probing logic analyzer (Bab 10).</p>
+  <h4>Keterkaitan</h4><p>Membantu keterbacaan visual saat melakukan probing logic analyzer (Bab 9).</p>
   <h4>Kesalahan umum</h4><p>Menyambung kabel merah untuk jalur 3,3 V dan 5 V secara berdampingan tanpa label sehingga sensor 3,3 V terbakar saat salah tancap.</p>
   </details>
   <details>
@@ -418,7 +418,7 @@
   <h4>Definisi &amp; notasi</h4><p>Contoh: Jika R_shunt rentang µA adalah 100 Ω, lonjakan arus aktif 20 mA menciptakan burden voltage sebesar 2,0 V yang langsung me-reset MCU 3,3 V!</p>
   <h4>Rumus &amp; prosedur</h4><p>Saat mengukur arus tidur pada sistem yang sesekali aktif menarik arus tinggi, pasang sakelar pintas (bypass switch) paralel dengan multimeter selama fase boot, lalu buka sakelar hanya saat papan sudah masuk mode tidur.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Papan ESP32 yang terhubung seri dengan rentang µA multimeter gagal melakukan boot karena regulator drop akibat 100 Ω shunt. Setelah diberi jumper pintas saat boot dan dilepas ketika tidur, arus tidur terbaca stabil 18 µA. Latihan: Hitung burden voltage untuk I=50 mA pada R_shunt=10 Ω.</p>
-  <h4>Batas Cakupan</h4><p>Teknik pengukuran profil arus dinamis beresolusi mikrodetik dibahas pada Bab 14/Buku 64 Bab 14E.</p>
+  <h4>Batas Cakupan</h4><p>Teknik pengukuran profil arus dinamis beresolusi mikrodetik dibahas pada Bab 13/Buku 64 Bab 14E.</p>
   <h4>Keterkaitan</h4><p>Memverifikasi anggaran daya prototipe pada Bab 2B.</p>
   <h4>Kesalahan umum</h4><p>Meninggalkan kabel probe merah tertancap di lubang arus 10 A lalu mengukur tegangan sumber baterai sehingga memicu hubung singkat langsung.</p>
   </details>
@@ -501,7 +501,7 @@
   <h4>Definisi &amp; notasi</h4><p>Atur posisi trigger horizontal di 20% kiri layar agar 80% riwayat sesudah kejadian tampil jelas; atur 70% kanan bila ingin menyelidiki penyebab sebelum kejadian.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan mode Single-shot dengan pemicu Pulse Width (kurang dari X µs) untuk menangkap spike drop tegangan sesaat saat beban motor menyala.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Saat meneliti brown-out ESP32, pasang trigger falling edge di level 2,9 V mode Single pada rail 3,3 V. Ketika reset terjadi, layar langsung membekukan penurunan tegangan 180 µs ke 2,4 V tepat saat radio mulai memancar. Latihan: Rancang pengaturan trigger untuk menangkap sinyal chip-select SPI yang macet di LOW.</p>
-  <h4>Batas Cakupan</h4><p>Trigger protokol digital khusus (SPI/I2C/CAN) dibandingkan dengan logic analyzer pada Bab 10.</p>
+  <h4>Batas Cakupan</h4><p>Trigger protokol digital khusus (SPI/I2C/CAN) dibandingkan dengan logic analyzer pada Bab 9.</p>
   <h4>Keterkaitan</h4><p>Digunakan langsung untuk debugging sinyal bus di Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan trigger pada mode Auto saat memburu glitch acak sehingga layar terus menggulir dan menimpa tangkapan penting.</p>
   </details>
@@ -559,7 +559,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika layar menampilkan lonjakan di tepi naik/turun SCLK melebihi V_DD + 0,5 V atau kembali turun melewati ambang logika tengah (non-monotonic edge), sisipkan resistor seri 33 Ω tepat di dekat pin SCLK output MCU.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada SPI 16 MHz di kabel 15 cm, tepi naik 2 ns menimbulkan overshoot hingga 4,4 V dan pantulan sesaat yang dibaca slave sebagai dua pulsa clock. Resistor seri 33 Ω meredam pantulan dan data kembali valid 100%. Latihan: Jelaskan mengapa resistor seri ditempatkan di sisi pengirim, bukan di sisi penerima.</p>
   <h4>Batas Cakupan</h4><p>Pencocokan impedansi terkendali PCB 50 Ω diulas pada Buku 66.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kualitas fisik sinyal dengan pembacaan logic analyzer (Bab 10).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kualitas fisik sinyal dengan pembacaan logic analyzer (Bab 9).</p>
   <h4>Kesalahan umum</h4><p>Menurunkan frekuensi clock SPI dari 16 MHz ke 1 MHz dengan asumsi masalah selesai, padahal rise time tepi tetap cepat sehingga double-triggering masih terjadi.</p>
   </details>
   <details>
@@ -654,7 +654,7 @@
   <h4>Definisi &amp; notasi</h4><p>Overhead satu instruksi penulisan register BSRR STM32 hanya beberapa siklus CPU (≈ 20 hingga 60 ns pada 100 MHz), jauh lebih kecil daripada printf().</p>
   <h4>Rumus &amp; prosedur</h4><p>Alokasikan 3 hingga 4 pin test point saat prototipe khusus untuk toggle diagnostik: pin 0 = ISR timer, pin 1 = task kontrol, pin 2 = task sensor, pin 3 = task komunikasi; rekam selama 10 detik beban penuh.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Diagram 4 kanal di logic analyzer langsung memperlihatkan task kontrol 1 kHz terlambat 400 µs setiap kali task komunikasi menulis ke Flash internal, sehingga mudah diperbaiki dengan mengatur ulang prioritas. Latihan: Hitung jitter periode jika lebar pulsa bervariasi antara 980 µs dan 1035 µs.</p>
-  <h4>Batas Cakupan</h4><p>Pelacakan nama variabel atau isi queue membutuhkan debugger/trace SWO pada Bab 13.</p>
+  <h4>Batas Cakupan</h4><p>Pelacakan nama variabel atau isi queue membutuhkan debugger/trace SWO pada Bab 10D.</p>
   <h4>Keterkaitan</h4><p>Bekerja sinergis dengan pengukuran overhead DWT pada Buku 64 Bab 5C.</p>
   <h4>Kesalahan umum</h4><p>Memakai fungsi abstraksi lambat digitalWrite() untuk toggle pin profil pada MCU kecepatan tinggi.</p>
   </details>
@@ -992,7 +992,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan perfboard berlubang tembaga dua sisi (plated through-hole) dan soket header agar papan ESP32/Nucleo dapat dilepas untuk dipakai ulang bila perlu.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Prototipe pengumpul data getaran yang sebelumnya gagal karena kabel breadboard lepas akibat getaran mesin berhasil berjalan stabil 30 hari setelah dipindah ke perfboard tersolder. Latihan: Susun daftar periksa pengujian setelah menyolder satu papan perfboard.</p>
   <h4>Batas Cakupan</h4><p>Proses fabrikasi PCB komersial dan DFM dibahas penuh pada Buku 66.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani prototipe meja kerja menuju transisi PCB produksi pada Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani prototipe meja kerja menuju transisi PCB produksi pada Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Menyolder langsung modul mahal atau papan DevKit secara permanen ke perfboard tanpa soket header.</p>
   </details>
   <details>
@@ -1114,7 +1114,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Saat mematikan modul eksternal (seperti GPS atau SD card) dengan MOSFET high-side untuk hemat daya, verifikasi menggunakan multimeter bahwa tegangan di pin VCC modul benar-benar turun mendekati 0 V.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Modul kartu SD tetap menarik 12 mA meski sakelar daya VCC-nya sudah dimatikan karena pin CS/SCK dari STM32 masih berada di 3,3 V dan mengaliri chip lewat dioda ESD. Mengubah pin ke mode analog/input sebelum mematikan daya menurunkan arus bocor ke 1 µA. Latihan: Daftar 4 pin yang wajib dinonaktifkan sebelum memutus daya modul UART.</p>
   <h4>Batas Cakupan</h4><p>Penerapan isolator digital bus tingkat produksi berada di luar cakupan bab ini.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi teknik pengukuran daya rendah pada Bab 14A dan Bab 14B.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi teknik pengukuran daya rendah pada Bab 13A dan Bab 13B.</p>
   <h4>Kesalahan umum</h4><p>Menganggap mematikan jalur VCC sensor saja otomatis menurunkan konsumsi arusnya menjadi nol.</p>
   </details>
 </details>
@@ -1132,7 +1132,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Lakukan uji cold-start (cabut daya penuh, tunggu 10 detik, sambung lagi) minimal 5 kali berturut-turut di meja sebelum berangkat menuju lokasi pengujian.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Di lokasi pengujian lapangan tanpa komputer, sebuah prototipe gagal menyala akibat lupa memindahkan mode boot atau menunggu koneksi serial USB CDC (while(!Serial)) sebelum memulai program. Latihan: Periksa kode Anda dari jebakan blocking USB serial.</p>
   <h4>Batas Cakupan</h4><p>Pengemasan produk komersial tahan banting (IP65/UL) dibahas dalam tahap produksi.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan persiapan perfboard (Bab 13) dengan dokumentasi evaluasi.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan persiapan perfboard (Bab 14B) dengan dokumentasi evaluasi.</p>
   <h4>Kesalahan umum</h4><p>Menyertakan baris while(!Serial) pada firmware uji lapangan sehingga papan membeku selamanya saat ditenagai adaptor dinding biasa.</p>
   </details>
   <details>
@@ -1285,7 +1285,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Serahkan tabel lengkap setiap rail tegangan (5 V, 3,3 V digital, 3,3 V analog, tegangan motor) beserta arus rata-rata dan arus puncak ke tahap desain Buku 66.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Prototipe STM32 dengan catu 12 V menarik 200 mA pada 3,3 V. Memakai LDO membuang panas (12 - 3,3) × 0,2 = 1,74 W (sangat panas!). Memakai buck converter efisiensi 88% menekan panas ke ~0,09 W. Latihan: Hitung disipasi LDO bila V_in=5 V, V_out=3,3 V, dan I=350 mA.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan induktor dan feedback loop buck converter dibahas mendalam pada Buku 66.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan data pengukuran nyata dari Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan data pengukuran nyata dari Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Memilih regulator linear AMS1117 untuk menurunkan tegangan 24 V industri menjadi 3,3 V pada PCB kecil tertutup.</p>
   </details>
   <details>
@@ -1311,7 +1311,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Lakukan sesi peninjauan silang antara insinyur firmware dan insinyur PCB (co-design review) sebelum file Gerber dikirim ke pabrik.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Saat routing PCB, desainer menukar pin output PWM ke pin lain yang ternyata tidak memiliki kanal timer perangkat keras, memaksa pemakaian bit-banging lambat. Tinjauan silang mencegah kesalahan tersebut sebelum cetak. Latihan: Buat checklist tinjauan pinout 5 poin.</p>
   <h4>Batas Cakupan</h4><p>Detail aturan desain mekanis dan DFM jalur tembaga dibahas pada Buku 66.</p>
-  <h4>Keterkaitan</h4><p>Menjaga keterlacakan dari Bab 13A menuju produksi.</p>
+  <h4>Keterkaitan</h4><p>Menjaga keterlacakan dari Bab 14A menuju produksi.</p>
   <h4>Kesalahan umum</h4><p>Menyerahkan desain skematik ke tim PCB tanpa memberi tahu pin mana yang butuh timer, DMA, atau pull-up internal.</p>
   </details>
   <details>
@@ -1355,7 +1355,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Uji kontinuitas seluruh jalur daya sebelum menancapkan papan ESP32-S3 ke soket female header.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Saat smoke test, arus boot puncak terbaca 115 mA tanpa indikator CC menyala dan rail 3,3 V terbaca stabil 3,29 V. Latihan: Gambarkan daftar komponen pendukung minimal pada perfboard node getaran tersebut.</p>
   <h4>Batas Cakupan</h4><p>Layout PCB final produksi diselesaikan pada Buku 66.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan teknik Bab 5, Bab 6, dan Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan teknik Bab 5, Bab 6, dan Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Menyolder langsung kabel kaku dari sensor luar ke papan tanpa konektor atau pengikat tarikan.</p>
   </details>
   <details>
@@ -1416,6 +1416,7 @@
 <summary><h2>Daftar Pustaka</h2></summary>
 <p><strong>Catatan:</strong> Seluruh sumber di bawah telah diverifikasi keberadaannya dan dirujuk langsung pada subbab terkait.</p>
 <ul>
+  <li>Barry, R. (2016). <em>Mastering the FreeRTOS Real Time Kernel: A Hands-On Tutorial Guide</em>. Real Time Engineers Ltd.</li>
   <li>Espressif Systems. (2026). <em>ESP32 Technical Reference Manual</em> (Version 5.9). Espressif Systems. https://documentation.espressif.com/esp32_technical_reference_manual_en.pdf</li>
   <li>Horowitz, P., &amp; Hill, W. (2015). <em>The Art of Electronics</em> (3rd ed.). Cambridge University Press. ISBN 978-0-521-80926-9.</li>
   <li>Noviello, C. (2025). <em>Mastering STM32</em> (2nd ed.). Leanpub. https://leanpub.com/mastering-stm32-2nd</li>
