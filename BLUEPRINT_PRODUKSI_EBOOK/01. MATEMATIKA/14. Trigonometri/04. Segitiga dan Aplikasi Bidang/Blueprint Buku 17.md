@@ -353,7 +353,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan c^2 langsung di pembilang dan c = √39 hanya saat menampilkan jawaban akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika a = 5, b = 7, c^2 = 39, gunakan 39 dalam cos α = (49 + 39 − 25)/(2·7·√39) = 63/(14√39) ≈ 0,7206 ⇒ α ≈ 43,90°. Latihan: hitung α jika c dibulatkan menjadi 6,2 (jawaban: ≈ 43,53°, galat 0,37°).</p>
+  <p>Contoh: jika a = 5, b = 7, c^2 = 39, gunakan 39 dalam cos α = (49 + 39 − 25)/(2·7·√39) = 63/(14√39) ≈ 0,7206 ⇒ α ≈ 43,90°. Latihan: hitung α jika c dibulatkan menjadi 6,2 (jawaban: ≈ 44,00°, galat 0,10°).</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada komputasi manual dan kalkulator ilmiah.</p>
   <h4>Keterkaitan</h4>
@@ -556,7 +556,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>D &lt; 0 → 0 segitiga; D = 0 → 1 segitiga siku-siku; D &gt; 0 dengan 2 akar positif → 2 segitiga; 1 akar positif → 1 segitiga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: a = 7, b = 10, α = 40° memberi c^2 − 15,32c + 51 = 0, akar c ≈ 4,79 dan c ≈ 10,53 (2 segitiga!). Latihan: periksa akar untuk a = 12, b = 10, α = 40° (jawaban: c^2 − 15,32c − 44 = 0, satu akar positif c ≈ 17,82).</p>
+  <p>Contoh: a = 7, b = 10, α = 40° memberi c^2 − 15,32c + 51 = 0, akar c ≈ 4,89 dan c ≈ 10,43 (2 segitiga!). Latihan: periksa akar untuk a = 12, b = 10, α = 40° (jawaban: c^2 − 15,32c − 44 = 0, satu akar positif c ≈ 17,79).</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya sebagai jembatan wawasan lintas Buku 16–17.</p>
   <h4>Keterkaitan</h4>
@@ -1410,7 +1410,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Catat hasil masing-masing arccos dan jumlahkan ketiganya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: segitiga 5, 7, 9 memberi α ≈ 33,56°, β ≈ 50,70°, γ ≈ 95,74° (jumlah 180,00°). Latihan: tentukan ketiga sudut segitiga 6, 8, 11 (jawaban: 32,09°; 45,08°; 102,84°; jumlah ≈ 180,01°).</p>
+  <p>Contoh: segitiga 5, 7, 9 memberi α ≈ 33,56°, β ≈ 50,70°, γ ≈ 95,74° (jumlah 180,00°). Latihan: tentukan ketiga sudut segitiga 6, 8, 11 (jawaban: 32,16°; 45,21°; 102,64°; jumlah = 180,01°).</p>
   <h4>Batas Cakupan</h4>
   <p>Toleransi pembulatan ±0,02° diperbolehkan.</p>
   <h4>Keterkaitan</h4>
@@ -1837,7 +1837,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Identifikasi besar |u|, |v|, dan sudut θ di antara kedua pangkal vektor.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: |u| = 5, |v| = 7, θ = 60° ⇒ |u − v| = √(25 + 49 − 35) = √39 ≈ 6,24. Latihan: hitung |u − v| bila θ = 120° (jawaban: √109 ≈ 10,44).</p>
+  <p>Contoh: |u| = 5, |v| = 7, θ = 60° ⇒ |u − v| = √(25 + 49 − 35) = √39 ≈ 6,24. Latihan: hitung |u − v| bila |u| = 4, |v| = 9, θ = 120° (jawaban: √133 ≈ 11,53).</p>
   <h4>Batas Cakupan</h4>
   <p>Operasi komponen vektor dan proyeksi penuh menjadi milik Buku 18.</p>
   <h4>Keterkaitan</h4>
@@ -2124,7 +2124,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pilih sisi terpanjang di ruas kiri untuk pemeriksaan tanda paling sensitif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada 5, 7, 9, uji 9 = 5 cos(50,70°) + 7 cos(33,56°) = 5(0,7857) + 7(0,7243) ≈ 3,93 + 5,07 = 9,00! Latihan: periksa apa yang terjadi pada 5 = 7 cos(95,74°) + 9 cos(50,70°) (jawaban: −0,70 + 5,70 = 5,00, benar!).</p>
+  <p>Contoh: pada 5, 7, 9, uji 9 = 5 cos(50,70°) + 7 cos(33,56°) = 5(0,6334) + 7(0,8333) ≈ 3,17 + 5,83 = 9,00! Latihan: periksa apa yang terjadi pada 5 = 7 cos(95,74°) + 9 cos(50,70°) (jawaban: −0,70 + 5,70 = 5,00, benar!).</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membutuhkan satu baris evaluasi kalkulator.</p>
   <h4>Keterkaitan</h4>
