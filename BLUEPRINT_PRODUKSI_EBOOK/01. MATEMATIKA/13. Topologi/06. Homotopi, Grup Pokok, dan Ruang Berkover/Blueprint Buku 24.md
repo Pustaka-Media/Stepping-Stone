@@ -1063,7 +1063,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan mengapa <em>comb space</em> dengan titik gigi puncak $A=\{(0,1)\}$ gagal memenuhi HEP.</p>
   <h4>Poin bahasan</h4>
-  <p>Menelaah bagaimana ruang <em>comb space</em> kontraktif ($A$ kontraktif!), Contoh pasangan gagal HEP standar adalah $([0,1], \{0\}\cup\{1/n:n\in\mathbb{N}\})$ (Hatcher hlm. 15).<em>Hawaiian earring</em>. Sifat perpanjangan homotopi (HEP) dan pasangan CW/kofibrasi merujuk pada [S1] Ch. 0 hlm. 14–16 dan [S2] Bab 6.</p>
+  <p>Menelaah kegagalan HEP pada pasangan $([0,1], \{0\}\cup\{1/n:n\in\mathbb{N}\})$, Contoh pasangan gagal HEP standar adalah $([0,1], \{0\}\cup\{1/n:n\in\mathbb{N}\})$ (Hatcher hlm. 15). Sifat perpanjangan homotopi (HEP) dan pasangan CW/kofibrasi merujuk pada [S1] Ch. 0 hlm. 14–16 dan [S2] Bab 6.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Contoh Hatcher [S1] hlm. 15: pada ruang $X=[0,1]$ dan $A=\{0\}\cup\{1/n:n\in\mathbb{N}\}$, pasangan $(X,A)$ gagal memenuhi HEP.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1159,7 +1159,7 @@
   <h4>Poin bahasan</h4>
   <p>Menyajikan gambaran besar: lubang 1-dimensi tidak bisa dihilangkan oleh deformasi kontinu. Tinjauan invarian homotopi (keterhubungan lintasan, $\pi_0$, $\pi_1$, dan $\chi$) bersandar pada [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>$\pi_1(X,x_0)$ adalah himpunan kelas homotopi *rel $\{0,1\}$<em> dari </em>loop* berpusat di $x_0$.</p>
+  <p>$\pi_1(X,x_0)$ adalah himpunan kelas homotopi <em>rel $\{0,1\}$ dari loop</em> berpusat di $x_0$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Bila $\pi_1(X)\not\cong\pi_1(Y)$, langsung simpulkan $X\not\simeq Y$ (dan otomatis $X\not\cong Y$!); 2) Misalnya $\pi_1(S^1)=\mathbb{Z}$ dan $\pi_1(D^2)=0$, sehingga $S^1\not\simeq D^2$.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1323,7 +1323,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Kelompokkan pasangan positif ($\simeq$) di blok atas; 2) Kelompokkan pasangan negatif ($\not\simeq$) di blok bawah; 3) Periksa silang terhadap sifat transitif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh baris: $(S^1\vee S^1, T^2\setminus\{p\})$ — $\cong$ Tidak, $\simeq$ Ya, $\chi=-1$, Def.-retrak Ya; latihan: tambahkan baris untuk $(\mathbb{R}^3\setminus\{0\}, S^2)$.</p>
+  <p>Contoh baris: $(T^2\setminus\{p\}, S^1\vee S^1)$ — $\cong$ Tidak, $\simeq$ Ya, $\chi=-1$, Def.-retrak Ya; latihan: tambahkan baris untuk $(\mathbb{R}^3\setminus\{0\}, S^2)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memasukkan pasangan berdimensi tinggi yang memerlukan homologi lanjut.</p>
   <h4>Keterkaitan</h4>
@@ -1853,7 +1853,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tulis nama benda dan model idealnya; 2) Tulis urutan <em>collapsing</em> singkat; 3) Masukkan ke kelas baku akhir beserta nilai $\chi$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Mug pejal & sedotan & cincin $\to$ kelas $S^1$ ($\chi=0$); latihan: tambahkan 2 benda rumah tangga baru ke setiap kelas.</p>
+  <p>Contoh: Mug pejal, sedotan, dan cincin $\to$ kelas $S^1$ ($\chi=0$); latihan: tambahkan 2 benda rumah tangga baru ke setiap kelas.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada tingkat pemodelan intuitif.</p>
   <h4>Keterkaitan</h4>
@@ -2037,7 +2037,7 @@
   <h4>Poin bahasan</h4>
   <p>Memperlihatkan operasi penggabungan (<em>concatenation</em>) dua <em>loop</em> yang hanya menjadi asosiatif <em>setelah</em> mengambil kelas homotopi. Peran homotopi sebagai jembatan menuju $\pi_1$ dan homologi mengacu pada [S2] Bab 1 dan [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Perkalian dua lintasan $\gamma_1*\gamma_2$ memenuhi $(\gamma_1<em>\gamma_2)</em>\gamma_3\simeq_p\gamma_1<em>(\gamma_2</em>\gamma_3)$ melalui reparametrisasi (Bab 2.B).</p>
+  <p>Perkalian dua lintasan $\gamma_1*\gamma_2$ memenuhi $(\gamma_1\ast\gamma_2)\ast\gamma_3\simeq_p\gamma_1\ast(\gamma_2\ast\gamma_3)$ melalui reparametrisasi (Bab 2.B).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Definisikan elemen sebagai kelas $[\gamma]$ dari <em>loop</em> berdasar $x_0$ (Bab 2.C); 2) Definisikan identitas $[c_{x_0}]$ dan invers $[\bar{\gamma}]$; 3) Verifikasi seluruh aksioma grup melalui homotopi eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
