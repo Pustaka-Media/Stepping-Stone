@@ -319,7 +319,7 @@
   <p><strong>Catatan:</strong> Membuktikan mengapa perkalian sederhana RPN = S x O x D dapat menutupi risiko keselamatan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan secara numerik kasus di mana RPN kecil tetap mengandung risiko tinggi.</p>
-  <h4>Poin bahasan</h4><p>Rumus $RPN = S  imes O  imes D$; ambang batas sembarang; efek kompensasi perkalian.</p>
+  <h4>Poin bahasan</h4><p>Rumus $\text{RPN} = S \times O \times D$; ambang batas sembarang; efek kompensasi perkalian.</p>
   <h4>Definisi &amp; notasi</h4><p>Skor $\text{RPN} = S \times O \times D$ memperlakukan ketiga faktor berbobot sama sehingga $9 \times 2 \times 2 = 36$ tampak jauh lebih aman dari $4 \times 5 \times 5 = 100$ [S1, Bab 2.5; S2, Klausul 7].</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan pasangan skenario dengan S tinggi namun RPN rendah terhadap skenario S sedang namun RPN lebih besar. 2. Tunjukkan bahwa penggunaan batas RPN tunggal (misal hanya menindak $\text{RPN} \ge 100$) berisiko meloloskan bahaya keselamatan. 3. Beralih ke penilaian berbasis matriks prioritas (AP).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bahaya keselamatan ($S=9, O=2, D=2$) menghasilkan $\text{RPN} = 36$, sedangkan gangguan kosmetik ($S=4, O=5, D=5$) menghasilkan $\text{RPN} = 100$. Latihan: hitung RPN untuk $S=10, O=1, D=2$ dan jelaskan mengapa tetap wajib ditinjau (Kunci: $\text{RPN} = 20$; wajib ditinjau karena $S=10$ menyangkut keselamatan nyawa).</p>
@@ -417,8 +417,8 @@
   <h4>Tujuan</h4><p>Menghitung sinyal residu dasar dan menetapkan ambang batas deteksi kegagalan.</p>
   <h4>Poin bahasan</h4><p>Residu $r(t) = y_{\text{ukur}}(t) - y_{\text{model}}(t)$; ambang batas $\theta$; false alarm vs missed detection.</p>
   <h4>Definisi &amp; notasi</h4><p>Pada sistem linier orde satu, persamaan paritas sederhana menghitung residu $r(k) = y(k) - \hat{y}(k)$; alarm aktif jika $|r(k)| &gt; \theta$ selama beberapa sampel berturut-turut [S8, Bab 8].</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Bangun model referensi ringan (misal hubungan tegangan-kecepatan motor tunak). 2. Hitung selisih antara pengukuran nyata dan prediksi model setiap siklus. 3. Setel ambang $ heta$ di atas pita derau normal agar false alarm minimal namun kerusakan cepat terdeteksi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: motor diperintahkan pada kecepatan 100 rad/s namun encoder hanya membaca 60 rad/s ($|r| = 40\text{ rad/s} &gt;  heta = 15\text{ rad/s}$) selama 0,2 s sehingga memicu peringatan macet mekanis. Latihan: sebutkan trade-off bila ambang batas $ heta$ disetel terlalu kecil (Kunci: deteksi menjadi lebih cepat tetapi risiko false alarm akibat derau normal meningkat tajam).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Bangun model referensi ringan (misal hubungan tegangan-kecepatan motor tunak). 2. Hitung selisih antara pengukuran nyata dan prediksi model setiap siklus. 3. Setel ambang $\theta$ di atas pita derau normal agar false alarm minimal namun kerusakan cepat terdeteksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: motor diperintahkan pada kecepatan 100 rad/s namun encoder hanya membaca 60 rad/s ($|r| = 40\text{ rad/s} &gt; \theta = 15\text{ rad/s}$) selama 0,2 s sehingga memicu peringatan macet mekanis. Latihan: sebutkan trade-off bila ambang batas $\theta$ disetel terlalu kecil (Kunci: deteksi menjadi lebih cepat tetapi risiko false alarm akibat derau normal meningkat tajam).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas observer Kalman atau metode statistik PCA penuh.</p>
   <h4>Keterkaitan</h4><p>Menyambung ke teknik validasi model pada Buku 50.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan sinyal tanpa menyaring derau transien sesaat saat perintah akselerasi berubah mendadak.</p>
@@ -695,7 +695,7 @@
   <p><strong>Catatan:</strong> Menggunakan sakelar relay terprogram untuk mengganti gangguan secara cepat dan akurat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang urutan injeksi kesalahan otomatis menggunakan FIU.</p>
-  <h4>Poin bahasan</h4><p>Fault Insertion Unit (FIU); matriz relay terprogram; waktu tahan gangguan (fault duration); pemulihan otomatis.</p>
+  <h4>Poin bahasan</h4><p>Fault Insertion Unit (FIU); matriks relay terprogram; waktu tahan gangguan (fault duration); pemulihan otomatis.</p>
   <h4>Definisi &amp; notasi</h4><p>FIU menyisipkan gangguan secara deterministik pada jendela waktu spesifik $[t_{\text{start}}, t_{\text{end}}]$ dan selalu mencatat stempel waktunya [S6, Bab 9].</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pasang modul FIU di antara harness ECU dan simulator HIL. 2. Skrip urutan pengujian otomatis (normal &rarr; injeksi gangguan &rarr; tunggu reaksi &rarr; lepas gangguan &rarr; cek pemulihan). 3. Simpan log hasil secara otomatis untuk tiap siklus.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: skrip otomatis memutus kabel sensor suhu selama 100 ms tepat saat motor berada pada torsi puncak, lalu memeriksa apakah mode proteksi aktif. Latihan: sebutkan satu keunggulan FIU otomatis dibanding mencabut kabel dengan tangan (Kunci: pewaktuan presisi milidetik, dapat diulang konsisten, dan aman dari percikan listrik).</p>
@@ -778,7 +778,7 @@
   <p><strong>Catatan:</strong> Menghitung seberapa cepat mekanisme kegagalan termal-kimia dipercepat oleh kenaikan suhu uji.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung faktor akselerasi suhu (AF) menggunakan persamaan Arrhenius dengan energi aktivasi $E_a$.</p>
-  <h4>Poin bahasan</h4><p>Acceleration Factor (AF); energi aktivasi $E_a$ (eV); konstanta Boltzmann $k_B = 8{,}617  imes 10^{-5}\text{ eV/K}$; suhu Kelvin.</p>
+  <h4>Poin bahasan</h4><p>Acceleration Factor (AF); energi aktivasi $E_a$ (eV); konstanta Boltzmann $k_B = 8{,}617 \times 10^{-5}\text{ eV/K}$; suhu Kelvin.</p>
   <h4>Definisi &amp; notasi</h4><p>Persamaan Arrhenius: $\text{AF} = \exp\left[\frac{E_a}{k_B}\left(\frac{1}{T_{\text{use}}} - \frac{1}{T_{\text{stress}}}\right)\right]$ dengan suhu wajib dalam Kelvin ($T(\text{K}) = T(^\circ\text{C}) + 273{,}15$) [S3, Bab 12].</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Konversi suhu operasi normal ($T_{\text{use}}$) dan suhu uji ($T_{\text{stress}}$) ke Kelvin. 2. Pilih nilai energi aktivasi $E_a$ sesuai mekanisme gagal dominan (lazim $0{,}7\text{ eV}$ untuk elektronik umum). 3. Hitung eksponen untuk mendapatkan AF dan estimasi ekuivalen waktu uji.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $E_a = 0{,}7\text{ eV}$, $T_{\text{use}} = 25\,^\circ\text{C}$ ($298{,}15\text{ K}$), dan $T_{\text{stress}} = 85\,^\circ\text{C}$ ($358{,}15\text{ K}$), diperoleh $\text{AF} = 96{,}0\times$. Latihan: mengapa salah memasukkan suhu dalam Celsius langsung merusak hasil AF? (Kunci: karena persamaan Arrhenius berbasis termodinamika absolut sehingga wajib memakai Kelvin).</p>
@@ -1268,7 +1268,7 @@
   <p><strong>Catatan:</strong> Menunjukkan cara mengekstrak risiko batas domain dari matriks 5 subsistem.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun pasangan antarmuka dan memilih tiga mode gagal lintas-domain paling kritis.</p>
-  <h4>Poin bahasan</h4><p>10 pasangan antarmuka ($5  imes 4 / 2$); putus kabel encoder; macet mekanis/over-current; noise PWM.</p>
+  <h4>Poin bahasan</h4><p>10 pasangan antarmuka ($5 \times 4 / 2$); putus kabel encoder; macet mekanis/over-current; noise PWM.</p>
   <h4>Definisi &amp; notasi</h4><p>Dengan 5 subsistem internal, terdapat $5 \times 4 / 2 = 10$ pasangan antarmuka potensial yang disaring pada matriks [S1, Bab 2.2].</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Isi matriks interaksi Mekanik/Daya/Sinyal/Termal/Data untuk 5 subsistem aktuator. 2. Tandai tiga titik risiko tertinggi: sinyal encoder (EE-FW), daya motor/driver (ME-EE), dan batas ujung (ME-FW). 3. Tulis rantai FC &rarr; FM &rarr; FE masing-masing secara tepat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: tiga mode gagal prioritas adalah (1) putus kabel encoder membuat kecepatan tak terkendali, (2) macet sekrup bola memicu arus berlebih dan panas driver, (3) interferensi PWM memicu pulsa limit switch palsu. Latihan: berapa pasangan antarmuka potensial bila ditambah satu subsistem rem elektromagnetik menjadi 6 subsistem? (Kunci: $6 \times 5 / 2 = 15$ pasangan).</p>
@@ -1281,7 +1281,7 @@
   <p><strong>Catatan:</strong> Memperagakan secara nyata mengapa AP lebih aman daripada batas RPN tunggal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan hasil urutan prioritas kedua metode pada mode gagal aktuator.</p>
-  <h4>Poin bahasan</h4><p>RPN ($S  imes O  imes D$); AP High/Medium/Low; kasus S tinggi dengan RPN kecil.</p>
+  <h4>Poin bahasan</h4><p>RPN ($S \times O \times D$); AP High/Medium/Low; kasus S tinggi dengan RPN kecil.</p>
   <h4>Definisi &amp; notasi</h4><p>Pada kasus putus kabel encoder ($S=9, O=2, D=2$), $\text{RPN} = 36$ tampak jauh di bawah kasus berisik mekanis ringan ($S=4, O=5, D=5 \implies \text{RPN} = 100$) [S1, Bab 2.5].</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Beri nilai S, O, dan D untuk ketiga mode gagal antarmuka Bab 18B dan satu mode gangguan ringan. 2. Hitung skor RPN klasik dan tentukan status AP AIAG-VDA. 3. Tunjukkan bagaimana AP memprioritaskan bahaya keselamatan/integritas gerak di atas gangguan ringan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: gangguan getaran kosmetik ber-RPN 100 hanya berstatus AP Low/Medium, sedangkan bahaya gerak tak terkendali ber-RPN 36 tetap wajib ditinjau ketat karena $S=9$. Latihan: mengapa tim tidak boleh membuang baris ber-RPN 36 dari daftar uji HIL? (Kunci: karena tingkat keparahan $S=9$ sangat tinggi sehingga wajib dibuktikan bahwa kontrol deteksinya benar-benar bekerja).</p>
