@@ -173,8 +173,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Makna fungsional warna hijau, putih, merah, hitam, kuning, dan biru</li>
-    <li>Cocokkan fungsi kontrol dengan IEC 60204-1:2016 Klausul</li>
-    <li>1 Tabel (IEC 60204-1:2016)</li>
+    <li>Cocokkan fungsi kontrol dengan IEC 60204-1:2016 Klausul 10.2.1 Tabel 2</li>
+    <li>Gunakan hitam (atau putih/abu-abu) untuk Stop normal dan merah berlatar kuning khusus untuk Emergency Stop (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Hijau/putih (Start/ON), hitam/abu/putih (Stop/OFF normal), merah di atas kuning (khusus E-stop), biru (Reset/Wajib).</p>
@@ -485,7 +485,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Jarak aman (dead zone) antar tombol dan konfirmasi untuk perintah destruktif</li>
-    <li>Konversi ukuran fisik ke piksel memakai rumus px = mm × PPI / 25,</li>
+    <li>Konversi ukuran fisik ke piksel memakai rumus px = mm × PPI / 25,4</li>
     <li>Pada layar 7 inci 800×480 px (133 PPI), lebar 12–15 mm setara 62–78 px (atau 80–100 px pada 1024×600 px) (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1010,7 +1010,7 @@
   <ul>
     <li>Pencatatan timestamp kemunculan, waktu ACK, dan waktu pulih untuk analisis shift</li>
     <li>Sediakan tab 'Aktif' untuk fokus penanganan saat ini</li>
-    <li>Sediakan tab 'Histori' (mis. 500– (ANSI/ISA-18.2-2016)</li>
+    <li>Sediakan tab 'Histori' (mis. 500–1.000 kejadian terakhir) untuk penyelidikan teknis (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Active alarm list, alarm history buffer, dan timestamp hh:mm:ss.</p>
@@ -1247,7 +1247,7 @@
   <ul>
     <li>Membedakan tag cepat (100–250 ms) dari angka lambat (1–2 s) agar CPU tidak jenuh</li>
     <li>Atur laju cepat (100–250 ms) hanya untuk tombol sesaat dan status motor utama</li>
-    <li>Atur suhu, penghitung shift, dan diagnostik di laju 500– (ANSI/ISA-101.01-2015)</li>
+    <li>Atur suhu, penghitung shift, dan diagnostik di laju 500–2.000 ms (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Polling interval, update on change, dan beban komunikasi.</p>
@@ -1689,7 +1689,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Checklist objektif agar tidak ada halaman yang tertinggal memakai gaya lama</li>
-    <li>Periksa setiap halaman menggunakan daftar periksa warna ISA-101 dan warna tombol IEC 60204-</li>
+    <li>Periksa setiap halaman menggunakan daftar periksa warna ISA-101 dan warna tombol IEC 60204-1</li>
     <li>Pastikan seluruh angka memiliki satuan SI dan batas input (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2008,7 +2008,7 @@
   <ul>
     <li>Indikator hidup/mati disertai label fungsi mekanis dan nomor terminal kabel</li>
     <li>Kelompokkan tag sesuai slot modul fisik di dalam kabinet</li>
-    <li>Tampilkan nomor terminal (mis. X (ANSI/ISA-101.01-2015)</li>
+    <li>Tampilkan nomor terminal (mis. X0.4 / S12) sejajar dengan deskripsi bahasa manusia (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Status DI/DO, nilai analog mentah & skala teknik, serta alamat terminal.</p>
@@ -2294,8 +2294,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pemeriksaan silang tombol fisik, tata letak layar, palet warna, dan rasionalisasi alarm</li>
-    <li>Cek warna tombol, E-stop, dan IP panel sesuai IEC 60204-1:</li>
-    <li>Cek palet warna, hierarki layar, dan tipografi sesuai ANSI/ISA- (ANSI/ISA-101.01-2015)</li>
+    <li>Cek warna tombol, E-stop, dan IP panel sesuai IEC 60204-1:2016</li>
+    <li>Cek palet warna, hierarki layar, dan tipografi sesuai ANSI/ISA-101.01-2015 (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks kepatuhan ringkas (Standar → Persyaratan → Bukti Verifikasi).</p>
