@@ -1,5285 +1,1345 @@
 <h1>Cam dan Pengikut: Profil Cam dan Hukum Gerak</h1>
 
-<h2>Daftar Bab Buku 50</h2>
+<p><strong>Identitas Buku:</strong> Bidang 02. Teknik Mesin — Cabang 01. Konstruksi dan Perancangan Mekanikal — Rumpun Kinematika dan Dinamika Mesin — Blueprint Buku 50 (19 bab, 95 subbab).</p>
 
-<p><strong>Batas Cakupan:</strong> Jenis cam (radial/plat, drum, baji) dan jenis pengikut (knife-edge, roller, flat-face); hukum gerak pengikut (gerak harmonik sederhana, simetrikal/parabolik, sikloidal, polinomial tingkat pengantar); diagram perpindahan (displacement, velocity, acceleration); pencetakan profil cam radial dan pengaruhnya terhadap kehalusan gerak; cam jump speed pengantar; kriteria keausan cam. TIDAK membahas manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran).</p>
+<p><strong>Batas Cakupan:</strong> Jenis cam (radial/pelat, drum, baji) dan jenis pengikut (knife-edge, roller, flat-face); hukum gerak pengikut (gerak harmonik sederhana, simetrikal/parabolik, sikloidal, polinomial tingkat pengantar); diagram perpindahan (displacement, velocity, acceleration); pencetakan profil cam radial dan pengaruhnya terhadap kehalusan gerak; cam jump speed pengantar; kriteria keausan cam. TIDAK membahas manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran).</p>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+<li>Mabie, H. H., &amp; Reinholtz, C. F. (1987). <em>Mechanisms and Dynamics of Machinery</em> (Ed. 4). Wiley.</li>
+<li>Norton, R. L. (2020). <em>Design of Machinery</em> (Ed. 6). McGraw-Hill.</li>
+<li>Rattan, S. S. (2014). <em>Theory of Machines</em> (Ed. 4). McGraw-Hill Education.</li>
+<li>Uicker, J. J., Pennock, G. R., &amp; Shigley, J. E. (2017). <em>Theory of Machines and Mechanisms</em> (Ed. 5). Oxford University Press.</li>
+</ul>
+
+<h2>Daftar Bab Buku 50</h2>
 
 <details>
 <summary><h2>Bab 1: Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji; Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji; Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji; Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memetakan tiga keluarga utama cam berdasarkan arah gerak masukan dan keluaran pengikut.</p>
   <details>
-  <summary><h3>A. Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Fungsi dasar cam sebagai pengubah gerak putar menjadi gerak terjadwal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.1 — A. Fungsi dasar cam sebagai pengubah gerak putar menjadi gerak terjadwal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga Cam Radial Pelat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk keluarga Cam Radial Pelat</li>
-    <li>Pokok cam Drum pada subbab ini</li>
-    <li>Pokok dan Cam Baji pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: diameter nominal (mm), modul atau diametral pitch, gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — keluarga Cam Radial Pelat; cam Drum; dan Cam Baji: Notasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji yang memuat keluarga Cam Radial Pelat: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keluarga Cam Radial Pelat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Ke depan, hasilnya diteruskan ke "Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan peran mekanisme cam-pengikut dalam menghasilkan profil perpindahan, diam, dan kembali secara presisi dalam satu putaran poros.</p>
+  <h4>Poin bahasan</h4><p>Komponen cam, pengikut (follower), rangka tetap; keunggulan dibanding linkage empat batang untuk gerak diam (dwell).</p>
+  <h4>Definisi &amp; notasi</h4><p>Cam adalah elemen mekanis berprofil khusus yang menggerakkan pengikut melalui kontak langsung guna menghasilkan hukum gerak yang ditentukan (Norton, 2020, Bab 8, §8.0).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi tiga unsur utama: jenis gerak masukan (putar atau translasi), arah gerak pengikut (radial, aksial, atau osilasi), dan kebutuhan waktu diam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah mesin kemas memerlukan pengikut bergerak naik 20 mm selama 120°, diam 60°, lalu turun 20 mm selama 120° dan diam 60°: cam pelat menghasilkan profil tepat ini hanya dengan 1 elemen putar! Latihan: Sebutkan satu alasan mengapa linkage 4 batang sulit menggantikan profil diam eksak milik cam.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas proses manufaktur gerinda cam maupun kontrol katup mesin pembakaran lanjut.</p>
+  <h4>Keterkaitan</h4><p>Pembuka resmi Buku 50 dalam rumpun Kinematika dan Dinamika Mesin.</p>
+  <h4>Kesalahan umum</h4><p>Mengira setiap mekanisme pemutar selalu dapat menghasilkan gerak diam eksak tanpa cam.</p>
   </details>
-
   <details>
-  <summary><h3>B. Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>B. Cam radial pelat (disk/plate cam) untuk gerak tegak lurus poros</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.2 — B. Cam radial pelat (disk/plate cam) untuk gerak tegak lurus poros.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Pada akhir subbab, pembaca sanggup membedakan keluarga Cam Radial Pelat dari cam Drum dan memilih pendekatan yang tepat untuk masing-masing di dalam keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk keluarga Cam Radial Pelat</li>
-    <li>Pokok cam Drum pada subbab ini</li>
-    <li>Pokok dan Cam Baji pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: faktor beban aplikasi, batas tegangan izin, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — keluarga Cam Radial Pelat; cam Drum; dan Cam Baji: Persamaan Kerja — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji diambil kasus yang memuat keluarga Cam Radial Pelat, lalu keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga Cam Radial Pelat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali ciri cam radial pelat yang tipis, mudah dirancang, dan paling umum dijumpai pada mesin industri.</p>
+  <h4>Poin bahasan</h4><p>Gerak pengikut radial terhadap sumbu putar cam; bentuk luar sebagai pembentuk langkah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cam radial (pelat) memiliki sumbu putar tegak lurus terhadap bidang gerak translasi atau osilasi pengikut (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan bidang kerja tegak lurus poros cam, ukur langkah total pengikut h sepanjang sumbu geraknya, lalu pilih jari-jari basis R_b yang memadai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika pengikut bergerak radial ke atas dengan langkah h = 25 mm dan lingkaran basis R_b = 40 mm, maka jari-jari puncak profil pisau cam mencapai R_b + h = 65 mm. Latihan: Hitung jari-jari puncak cam pelat bila R_b = 35 mm dan langkah pengikut h = 18 mm.</p>
+  <h4>Batas Cakupan</h4><p>Pemilihan profil terperinci dibahas mulai Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menjadi fokus utama sebagian besar bab buku ini (Bab 3–13).</p>
+  <h4>Kesalahan umum</h4><p>Menukar posisi lingkaran basis dengan lingkaran puncak saat membaca gambar cam pelat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>C. Cam drum (silinder) untuk gerak pengikut sejajar poros</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.3 — C. Cam drum (silinder) untuk gerak pengikut sejajar poros.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga Cam Radial Pelat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk keluarga Cam Radial Pelat</li>
-    <li>Pokok cam Drum pada subbab ini</li>
-    <li>Pokok dan Cam Baji pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pemilihan ukuran awal dari tabel, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — keluarga Cam Radial Pelat; cam Drum; dan Cam Baji: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga Cam Radial Pelat dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga Cam Radial Pelat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat Grashof menentukan batang yang dapat berputar penuh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memahami cam silinder beralur yang menggerakkan pengikut secara aksial sejajar sumbu putar cam.</p>
+  <h4>Poin bahasan</h4><p>Alur heliks pada permukaan silinder; gerak positif dua arah (form-closed) tanpa pegas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cam silinder (drum) memiliki alur kontur pada selubung silinder sehingga pengikut bergerak sejajar sumbu rotasi cam (Mabie dan Reinholtz, 1987, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bentangkan permukaan selubung silinder berdiameter D menjadi bidang datar berukuran lebar πD × tinggi langkah h guna merancang profil alurnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah cam drum berdiameter D = 80 mm memiliki keliling bentangan π·80 ≈ 251,33 mm; langkah aksial h = 30 mm selama 180° menempati panjang bentangan 125,66 mm. Latihan: Hitung panjang bentangan satu putaran penuh untuk cam drum berdiameter D = 60 mm.</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan pengantar cam drum dilengkapi kembali pada Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perbandingan tiga keluarga cam.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengalikan diameter D dengan π saat membentangkan alur cam drum ke kertas datar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>D. Cam baji (translating/wedge cam) untuk masukan gerak lurus</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.4 — D. Cam baji (translating/wedge cam) untuk masukan gerak lurus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Pada akhir subbab, pembaca sanggup membedakan keluarga Cam Radial Pelat dari cam Drum dan memilih pendekatan yang tepat untuk masing-masing di dalam keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk keluarga Cam Radial Pelat</li>
-    <li>Pokok cam Drum pada subbab ini</li>
-    <li>Pokok dan Cam Baji pada subbab ini</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: catatan kaki tabel, kolom putaran atau ukuran, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — keluarga Cam Radial Pelat; cam Drum; dan Cam Baji: Pembacaan Tabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga Cam Radial Pelat dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga Cam Radial Pelat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengenal cam translasi berbentuk baji yang mengubah gerak geser mendatar menjadi gerak angkat tegak lurus.</p>
+  <h4>Poin bahasan</h4><p>Sudut kemiringan baji α; hubungan langkah h = s·tan(α); aplikasi klem dan mesin pres.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cam baji bergerak secara translasi lurus dan mendorong pengikut tegak lurus arah gesernya sesuai kemiringan profil permukaan (Rattan, 2014, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur panjang geser masukan s dan hitung angkatan pengikut h(s) = s·tan(α) untuk profil miring lurus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cam baji bersudut kemiringan α = 15° digeser mendatar sejauh s = 100 mm; pengikut terangkat sebesar h = 100·tan(15°) ≈ 26,79 mm! Latihan: Tentukan sudut kemiringan α yang dibutuhkan agar geseran s = 80 mm menghasilkan angkatan h = 20 mm.</p>
+  <h4>Batas Cakupan</h4><p>Hanya pengenalan singkat cam baji tanpa analisis gesekan bidang miring mendalam.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pembanding terhadap cam putar.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan sin(α) alih-alih tan(α) ketika menghubungkan geser mendatar s dan angkat vertikal h.</p>
   </details>
-
   <details>
-  <summary><h3>E. Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>E. Latihan memilih keluarga cam untuk tiga skenario mesin</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.5 — E. Latihan memilih keluarga cam untuk tiga skenario mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga Cam Radial Pelat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk keluarga Cam Radial Pelat</li>
-    <li>Pokok cam Drum pada subbab ini</li>
-    <li>Pokok dan Cam Baji pada subbab ini</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: batas defleksi fungsional, batas defleksi fungsional, faktor keamanan beban tak pasti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — keluarga Cam Radial Pelat; cam Drum; dan Cam Baji: Kriteria Batas Aman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga Cam Radial Pelat dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga Cam Radial Pelat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan keluarga cam paling sesuai (pelat, drum, atau baji) bagi kebutuhan tata letak poros dan ruang kerja mesin.</p>
+  <h4>Poin bahasan</h4><p>Orientasi sumbu; kebutuhan alur positif dua arah; ruang pemasangan kompak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan jenis cam ditentukan terutama oleh arah relatif gerak pengikut terhadap sumbu gerak masukan serta ruang yang tersedia (Norton, 2020, Bab 8, §8.1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis arah masukan, arah keluaran, dan jenis penguncian kontak (pegas vs alur), lalu pilih satu keluarga cam terbaik beserta 1 alasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Skenario: Mekanisme pemindah ulir yang membutuhkan gerak bolak-balik sejajar poros putar tanpa pegas → pilih Cam Drum beralur! Skenario: Klem jig manual yang ditekan maju secara linear → pilih Cam Baji! Latihan: Tentukan keluarga cam terbaik untuk mesin pengisi botol putar vertikal kompak.</p>
+  <h4>Batas Cakupan</h4><p>Latihan kualitatif pembuka.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 2 (jenis pengikut).</p>
+  <h4>Kesalahan umum</h4><p>Memilih cam pelat untuk gerak aksial sejajar sumbu tanpa mekanisme pengalih arah.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluarga Cam Radial Pelat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk keluarga Cam Radial Pelat</li>
-    <li>Pokok cam Drum pada subbab ini</li>
-    <li>Pokok dan Cam Baji pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: perubahan warna permukaan, deformasi permanen, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — keluarga Cam Radial Pelat; cam Drum; dan Cam Baji: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji yang memuat keluarga Cam Radial Pelat: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keluarga Cam Radial Pelat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keluarga Cam Radial Pelat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk keluarga Cam Radial Pelat</li>
-    <li>Pokok cam Drum pada subbab ini</li>
-    <li>Pokok dan Cam Baji pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: kode seri katalog, syarat pelumasan awal, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — keluarga Cam Radial Pelat; cam Drum; dan Cam Baji: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga Cam Radial Pelat dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga Cam Radial Pelat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji untuk dipakai pada bab berikutnya, "Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga Cam Radial Pelat, Cam Drum, dan Cam Baji: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 2: Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya; Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya; Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya; Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membandingkan tiga geometri ujung pengikut, jenis kontak (gaya vs bentuk), serta pengaruhnya terhadap gesekan dan keausan.</p>
   <details>
-  <summary><h3>A. Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Pengikut pisau (knife-edge) sebagai model ideal teoretis</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.1 — A. Pengikut pisau (knife-edge) sebagai model ideal teoretis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengikut Pisau (Knife-Edge) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengikut Pisau (Knife-Edge)</li>
-    <li>Pokok dan Muka Rata serta Jejak Kontaknya pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: skala sumbu grafik, baris beban terdekat, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — pengikut Pisau (Knife-Edge); dan Muka Rata serta Jejak Kontaknya: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya yang memuat pengikut Pisau (Knife-Edge): diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengikut Pisau (Knife-Edge) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya. Ke depan, hasilnya diteruskan ke "Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa pengikut berujung lancip jarang dipakai di industri nyata namun sangat penting untuk menurunkan profil dasar (pitch curve).</p>
+  <h4>Poin bahasan</h4><p>Kontak titik tunggal; tegangan kontak ekstrem; keausan sangat cepat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengikut pisau memiliki ujung lancip sehingga menghasilkan tegangan kontak sangat tinggi dan laju keausan cepat, namun dipakai secara teoretis untuk membentuk kurva acuan (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perlakukan ujung pengikut pisau sebagai titik jejak yang mengikuti koordinat (r, θ) dari diagram perpindahan secara langsung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada laju beban normal F = 50 N dengan luas kontak sangat kecil (≈ 0,05 mm²), tegangan tekan sesaat mencapai 50 / 0,05 = 1000 MPa (merusak baja biasa!). Latihan: Sebutkan satu keuntungan analisis saat memodelkan pengikut sebagai pisau.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada peran model teoretis dan alasan penggantian ke rol.</p>
+  <h4>Keterkaitan</h4><p>Landasan langsung bagi Bab 9 (pencetakan profil dasar).</p>
+  <h4>Kesalahan umum</h4><p>Mengusulkan pengikut pisau untuk mesin produksi berbeban tinggi dan kecepatan tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Pengikut rol (roller follower) untuk mengurangi gesekan luncur</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.2 — B. Pengikut rol (roller follower) untuk mengurangi gesekan luncur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengikut Pisau (Knife-Edge) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pengikut Pisau (Knife-Edge)</li>
-    <li>Pokok dan Muka Rata serta Jejak Kontaknya pada subbab ini</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, faktor keamanan akibat gagal, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — pengikut Pisau (Knife-Edge); dan Muka Rata serta Jejak Kontaknya: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya diambil kasus yang memuat pengikut Pisau (Knife-Edge), lalu pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengikut Pisau (Knife-Edge) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan keuntungan mengganti kontak luncur dengan kontak gelinding memakai bantalan rol berjari-jari R_r.</p>
+  <h4>Poin bahasan</h4><p>Jari-jari rol R_r; perpindahan dari kontak luncur ke kontak gelinding; pemilihan ukuran rol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengikut rol mengganti gesekan luncur menjadi gesekan gelinding sehingga menurunkan kehilangan daya dan keausan permukaan cam secara drastis (Norton, 2020, Bab 8, §8.1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan R_r cukup besar agar kuat menahan beban bantalan namun tetap lebih kecil daripada jari-jari kelengkungan minimum kurva pitch cam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah pengikut rol berdiameter 20 mm (R_r = 10 mm) mengikuti kurva pitch berjari-jari puncak 55 mm dan lembah 35 mm; karena R_r = 10 mm jauh lebih kecil dari 35 mm, profil cam tidak mengalami undercut! Latihan: Mengapa rol berdiameter terlalu besar justru bisa memotong profil cekung cam?</p>
+  <h4>Batas Cakupan</h4><p>Aspek pemilihan bantalan katalog dibahas di rumpun Elemen Mesin.</p>
+  <h4>Keterkaitan</h4><p>Digunakan intensif pada Bab 10 dan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semakin besar diameter rol selalu semakin baik tanpa mengecek kelengkungan minimum kurva pitch.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Pengikut muka rata (flat-face follower) untuk kekompakan dan sudut tekan nol</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.3 — C. Pengikut muka rata (flat-face follower) untuk kekompakan dan sudut tekan nol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengikut Pisau (Knife-Edge) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pengikut Pisau (Knife-Edge)</li>
-    <li>Pokok dan Muka Rata serta Jejak Kontaknya pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: retak permukaan, bunyi tidak normal, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (pengikut Pisau (Knife-Edge); dan Muka Rata serta Jejak Kontaknya: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya diambil kasus yang memuat pengikut Pisau (Knife-Edge), lalu pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengikut Pisau (Knife-Edge) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami keunggulan pengikut muka rata yang selalu memiliki sudut tekan nol pada garis kontak serta kendala undercut pada profil cekung.</p>
+  <h4>Poin bahasan</h4><p>Kontak garis datar; sudut tekan konstan α = 0°; lebar muka minimum pengikut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengikut muka rata menghasilkan sudut tekan nol terhadap arah translasinya sehingga menghilangkan gaya dorong samping pada panduan pengikut (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung lebar muka minimum pengikut L_f = |v_max|/ω + |v_min|/ω (ditambah kelonggaran ujung 3–5 mm) agar titik kontak tak pernah tergelincir keluar muka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika kecepatan maksimum pengikut terhadap sudut cam ds/dθ = +12 mm/rad saat naik dan −10 mm/rad saat turun, lebar muka minimum adalah 12 + 10 = 22 mm (tambahkan margin 4 mm → 26 mm)! Latihan: Hitung lebar muka minimum bila (ds/dθ)_max = 15 mm/rad dan (ds/dθ)_min = −15 mm/rad.</p>
+  <h4>Batas Cakupan</h4><p>Analisis lengkap undercut muka rata dibahas khusus di Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pembanding terhadap pengikut rol di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menambahkan kelonggaran tepi sehingga sisi tajam cam menabrak pinggiran muka rata.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Perbedaan penutupan gaya (force-closed) vs penutupan bentuk (form-closed)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.4 — D. Perbedaan penutupan gaya (force-closed) vs penutupan bentuk (form-closed).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengikut Pisau (Knife-Edge) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pengikut Pisau (Knife-Edge)</li>
-    <li>Pokok dan Muka Rata serta Jejak Kontaknya pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: batas putaran katalog, kapasitas beban dinamis, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — pengikut Pisau (Knife-Edge); dan Muka Rata serta Jejak Kontaknya: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya yang memuat pengikut Pisau (Knife-Edge): diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengikut Pisau (Knife-Edge) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan mekanisme menjaga kontak cam-pengikut menggunakan pegas penahan vs alur ganda yang mengurung rol.</p>
+  <h4>Poin bahasan</h4><p>Force-closed (pegas/gravitasi); form-closed (cam beralur/desmodromik); keausan clearance alur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada cam tertutup gaya (force-closed), gaya pegas harus cukup menjaga kontak positif di seluruh putaran guna mencegah cam jump (Norton, 2020, Bab 8, §8.1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan penutupan gaya (pegas) untuk cam pelat murah berkecepatan sedang; gunakan penutupan bentuk (alur atau cam ganda) bila beban inersia balik sangat besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mesin jahit dan mekanisme katup umumnya memakai pegas (force-closed), sedangkan pengindeks drum berbeban besar memakai alur tertutup (form-closed). Latihan: Sebutkan satu risiko teknis bila celah (clearance) pada cam beralur dibuat terlalu longgar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung konstanta pegas lengkap sampai Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan cam jump Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira cam beralur (form-closed) tidak mengalami gaya benturan saat arah percepatan berbalik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Latihan memilih tipe pengikut untuk tiga kondisi operasi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.5 — E. Latihan memilih tipe pengikut untuk tiga kondisi operasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengikut Pisau (Knife-Edge) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pengikut Pisau (Knife-Edge)</li>
-    <li>Pokok dan Muka Rata serta Jejak Kontaknya pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: kondisi batas idealisasi, keputusan terima atau hitung ulang, kondisi batas idealisasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — pengikut Pisau (Knife-Edge); dan Muka Rata serta Jejak Kontaknya: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya diambil kasus yang memuat pengikut Pisau (Knife-Edge), lalu pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengikut Pisau (Knife-Edge) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya untuk dipakai pada bab berikutnya, "Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengikut Pisau (Knife-Edge), Rol, dan Muka Rata serta Jejak Kontaknya: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara pengikut Pisau (Knife-Edge) dan dan Muka Rata serta Jejak Kontaknya: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kombinasi paling tepat antara pisau, rol, dan muka rata untuk beban tinggi, kecepatan tinggi, dan ruang sangat sempit.</p>
+  <h4>Poin bahasan</h4><p>Prioritas aus rendah; prioritas gaya samping nol; prioritas kesederhanaan model.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan ujung pengikut selalu menyeimbangkan umur aus, gaya samping panduan, ukuran ruang, dan biaya komponen (Rattan, 2014, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan ketiga tipe pada tiga parameter: gesekan, gaya samping, dan risiko undercut, lalu beri rekomendasi akhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kondisi: Cam beban dorong berat F = 800 N beroperasi 24 jam/hari → pilih pengikut ROL (bantalan gelinding). Kondisi: Cam katup kecil dengan panduan batang sangat pendek → pilih MUKA RATA (sudut tekan 0°!). Latihan: Jelaskan pengikut mana yang terbaik bila kurva perpindahan memiliki banyak cekungan tajam.</p>
+  <h4>Batas Cakupan</h4><p>Latihan keputusan perancangan.</p>
+  <h4>Keterkaitan</h4><p>Menutup blok pengantar perangkat keras sebelum masuk hukum gerak Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Memilih muka rata pada profil yang mempunyai cekungan tajam.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 3: Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam; Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam; Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam; Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membangun diagram perpindahan s(θ) terhadap sudut cam θ ∈ [0°, 360°] untuk memetakan segmen naik (rise), diam (dwell), dan turun (return).</p>
   <details>
-  <summary><h3>A. Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Membaca dan menuliskan segmen gerak R-D-R-D (Rise-Dwell-Return-Dwell)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.1 — A. Membaca dan menuliskan segmen gerak R-D-R-D (Rise-Dwell-Return-Dwell).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai diagram Perpindahan Pengikut: Naik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk diagram Perpindahan Pengikut: Naik</li>
-    <li>Pokok diam pada subbab ini</li>
-    <li>Pokok dan Turun dalam Satu Putaran Cam pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: perkakas pemasangan, alternatif merek setara, kode seri katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — diagram Perpindahan Pengikut: Naik; diam; dan Turun dalam Satu Putaran Cam: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam yang memuat diagram Perpindahan Pengikut: Naik: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagram Perpindahan Pengikut: Naik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Ke depan, hasilnya diteruskan ke "Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memecah satu siklus 360° ke dalam segmen sudut β_1, β_2, ... yang berjumlah tepat 360° beserta tinggi langkah h.</p>
+  <h4>Poin bahasan</h4><p>Notasi s(θ); sudut fase naik β_r, diam β_d, turun β_f; syarat Σ β_i = 360°.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diagram perpindahan adalah grafik koordinat perpindahan pengikut s terhadap sudut rotasi cam θ selama satu siklus penuh 360° (Norton, 2020, Bab 8, §8.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun daftar segmen secara berurutan (awal sudut, panjang sudut β_i, jenis gerak, perpindahan awal/akhir) lalu verifikasi jumlah seluruh β_i = 360°.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jadwal R-D-R-D: Naik h = 25 mm pada 0°–120° (β₁ = 120°), Diam atas pada 120°–180° (β₂ = 60°), Turun 25 mm pada 180°–270° (β₃ = 90°), Diam bawah pada 270°–360° (β₄ = 90°); jumlah 120+60+90+90 = 360°! Latihan: Hitung waktu tempuh tiap segmen bila cam berputar pada 300 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada jadwal gerak satu siklus penuh.</p>
+  <h4>Keterkaitan</h4><p>Menjadi masukan wajib bagi Bab 4–9.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan sudut segmen tidak tepat 360° sehingga profil cam tidak menutup di titik awal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Konversi sudut cam θ (derajat/radian) ke waktu t pada kecepatan konstan ω</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.2 — B. Konversi sudut cam θ (derajat/radian) ke waktu t pada kecepatan konstan ω.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai diagram Perpindahan Pengikut: Naik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk diagram Perpindahan Pengikut: Naik</li>
-    <li>Pokok diam pada subbab ini</li>
-    <li>Pokok dan Turun dalam Satu Putaran Cam pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: toleransi selisih persen, keputusan terima atau hitung ulang, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — diagram Perpindahan Pengikut: Naik; diam; dan Turun dalam Satu Putaran Cam: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Perpindahan Pengikut: Naik dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Perpindahan Pengikut: Naik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan sudut θ = ω·t dengan kecepatan sudut ω = 2πN/60 untuk memperoleh kecepatan v(t) dan percepatan a(t).</p>
+  <h4>Poin bahasan</h4><p>ω = 2πN/60 (rad/s); ds/dt = ω·(ds/dθ); d²s/dt² = ω²·(d²s/dθ²).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada kecepatan putar cam konstan ω (rad/s), hubungan kinematika memenuhi v = ω·(ds/dθ) dan a = ω²·(d²s/dθ²) (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah rpm ke rad/s memakai ω = 2πN/60, ubah β derajat ke radian β_rad = β·π/180, lalu hitung durasi segmen T_i = β_rad / ω.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada N = 600 rpm: ω = 2π·600/60 = 20π ≈ 62,83 rad/s. Untuk segmen naik β = 120° = 2π/3 rad, durasinya adalah T = (2π/3)/(20π) = 1/30 s ≈ 0,0333 detik! Latihan: Hitung ω (rad/s) dan durasi segmen β = 90° pada cam berputar 150 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi kecepatan sudut cam ω konstan.</p>
+  <h4>Keterkaitan</h4><p>Dipakai di seluruh perhitungan kecepatan dan percepatan Bab 4–8.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan sudut β dalam derajat (misal 120) langsung ke dalam pembagi rumus kecepatan tanpa konversi ke radian.</p>
   </details>
-
   <details>
-  <summary><h3>C. Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Hukum dasar kontinuitas gerak (hukum cam fundamental)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.3 — C. Hukum dasar kontinuitas gerak (hukum cam fundamental).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Pada akhir subbab, pembaca sanggup membedakan diagram Perpindahan Pengikut: Naik dari diam dan memilih pendekatan yang tepat untuk masing-masing di dalam diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk diagram Perpindahan Pengikut: Naik</li>
-    <li>Pokok diam pada subbab ini</li>
-    <li>Pokok dan Turun dalam Satu Putaran Cam pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: satuan tertukar, satuan tertukar, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — diagram Perpindahan Pengikut: Naik; diam; dan Turun dalam Satu Putaran Cam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Perpindahan Pengikut: Naik dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Perpindahan Pengikut: Naik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa perpindahan s, kecepatan v, dan percepatan a wajib kontinu di titik sambung antar segmen agar tidak menimbulkan jerk tak hingga.</p>
+  <h4>Poin bahasan</h4><p>Kontinuitas s (C⁰), v (C¹), dan a (C²); makna lonjakan jerk j = da/dt.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hukum dasar desain cam menuntut fungsi s(θ) kontinu minimal hingga turunan kedua (percepatan berhingga dan tanpa lonjakan tiba-tiba) agar getaran dan gaya kejut terkendali (Norton, 2020, Bab 8, §8.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa nilai ujung (s, v, a) di titik sambung antara dua segmen berurutan (misal akhir Naik dan awal Diam).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada segmen diam, selalu berlaku v = 0 dan a = 0! Oleh sebab itu, hukum gerak naik terbaik harus dimulai dan diakhiri dengan v = 0 sekaligus a = 0! Latihan: Sebutkan akibat fisik bila percepatan a melompat dari 0 ke +50 m/s² secara instan di awal segmen naik.</p>
+  <h4>Batas Cakupan</h4><p>Kriteria penilai utama bagi Bab 4–7.</p>
+  <h4>Keterkaitan</h4><p>Mengantar perbedaan tajam harmonik sederhana, parabolik, sikloidal, dan polinomial.</p>
+  <h4>Kesalahan umum</h4><p>Merancang grafik s(θ) berupa garis lurus tajam tanpa mempertimbangkan kecepatan tak terhingga di sudut.</p>
   </details>
-
   <details>
-  <summary><h3>D. Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Mengapa gerak kecepatan konstan (garis lurus) buruk di awal dan akhir</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.4 — D. Mengapa gerak kecepatan konstan (garis lurus) buruk di awal dan akhir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagram Perpindahan Pengikut: Naik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk diagram Perpindahan Pengikut: Naik</li>
-    <li>Pokok diam pada subbab ini</li>
-    <li>Pokok dan Turun dalam Satu Putaran Cam pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: kemudahan pasang dan ganti, biaya dan ketersediaan, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — diagram Perpindahan Pengikut: Naik; diam; dan Turun dalam Satu Putaran Cam: Keputusan Desain Akhir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Perpindahan Pengikut: Naik dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Perpindahan Pengikut: Naik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa grafik s(θ) linear pada segmen naik menyebabkan lonjakan percepatan tak hingga di θ = 0 dan θ = β.</p>
+  <h4>Poin bahasan</h4><p>s = h·(θ/β); v = ω·h/β (konstan ≠ 0); a = ∞ di kedua ujung!</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada profil gerak kecepatan konstan, perubahan mendadak v dari 0 ke ωh/β menimbulkan percepatan teoretis tak hingga dan tumbukan keras pada awal/akhir langkah (Rattan, 2014, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung nilai kecepatan tepat sebelum θ = 0 (yaitu 0) dan sesudah θ = 0 (yaitu ωh/β) untuk menunjukkan diskontinuitas v.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk h = 20 mm, β = 120° = 2,094 rad, ω = 10 rad/s: kecepatan meloncat seketika dari 0 ke 10·20/2,094 = 95,5 mm/s di θ = 0! Latihan: Jelaskan satu kasus kecepatan konstan masih boleh dipakai bila didahului dan diakhiri busur transisi parabolik (modified constant velocity).</p>
+  <h4>Batas Cakupan</h4><p>Pembanding dasar untuk menunjukkan perlunya hukum gerak halus.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 4 (harmonik sederhana).</p>
+  <h4>Kesalahan umum</h4><p>Menggambar cam dari dua ruas garis lurus hanya karena mudah dibuat di bengkel.</p>
   </details>
-
   <details>
-  <summary><h3>E. Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Latihan menyusun tabel jadwal fase dari siklus kerja mesin</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.5 — E. Latihan menyusun tabel jadwal fase dari siklus kerja mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Pada akhir subbab, pembaca sanggup membedakan diagram Perpindahan Pengikut: Naik dari diam dan memilih pendekatan yang tepat untuk masing-masing di dalam diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk diagram Perpindahan Pengikut: Naik</li>
-    <li>Pokok diam pada subbab ini</li>
-    <li>Pokok dan Turun dalam Satu Putaran Cam pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: putaran poros (rpm), gaya tangensial (N), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — diagram Perpindahan Pengikut: Naik; diam; dan Turun dalam Satu Putaran Cam: Notasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam yang memuat diagram Perpindahan Pengikut: Naik: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagram Perpindahan Pengikut: Naik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengubah deskripsi siklus kerja mesin pres/kemas menjadi tabel lengkap (segmen, θ_awal, θ_akhir, β_rad, tinggi s, durasi t).</p>
+  <h4>Poin bahasan</h4><p>Verifikasi Σ β = 360°; konversi ke radian dan detik; cek titik sambung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tabel jadwal fase yang terverifikasi menjadi spesifikasi masukan tunggal bagi perhitungan profil cam radial (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun 5 kolom (Fase, Rentang °, β rad, s awal→akhir mm, t detik) lalu jumlahkan kolom rentang dan kolom waktu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Siklus 240 rpm (ω = 8π ≈ 25,13 rad/s, 1 putaran = 0,25 s): Naik 30 mm (0°–90°, 0,0625 s), Diam atas (90°–150°, 0,0417 s), Turun 30 mm (150°–270°, 0,0833 s), Diam bawah (270°–360°, 0,0625 s). Total = 360°, 0,25 s! Latihan: Susun tabel jadwal fase serupa untuk cam 120 rpm dengan naik 150°, diam 30°, turun 120°, diam 60°.</p>
+  <h4>Batas Cakupan</h4><p>Latihan dasar wajib sebelum masuk Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Langsung digunakan sebagai masukan pada Bab 8–9.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengecek apakah total durasi Σ t_i tepat sama dengan 60 / N detik.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagram Perpindahan Pengikut: Naik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk diagram Perpindahan Pengikut: Naik</li>
-    <li>Pokok diam pada subbab ini</li>
-    <li>Pokok dan Turun dalam Satu Putaran Cam pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: pengaruh beban kejut, kondisi tumpuan ujung, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (diagram Perpindahan Pengikut: Naik; diam; dan Turun dalam Satu Putaran Cam: Persamaan Kerja) diurai lebih dulu, sebab kekeliruan pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Perpindahan Pengikut: Naik dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Perpindahan Pengikut: Naik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam untuk dipakai pada bab berikutnya, "Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Perpindahan Pengikut: Naik, Diam, dan Turun dalam Satu Putaran Cam: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 4: Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut; Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut; Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut; Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menurunkan persamaan perpindahan, kecepatan, percepatan, dan jerk untuk gerak harmonik sederhana (SHM) beserta batas pemakaiannya.</p>
   <details>
-  <summary><h3>A. Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Persamaan perpindahan SHM pada segmen naik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.1 — A. Persamaan perpindahan SHM pada segmen naik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: margin keamanan terpilih, biaya dan ketersediaan, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut yang memuat hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Ke depan, hasilnya diteruskan ke "Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan dan mengevaluasi s(θ) = (h/2)·[1 − cos(πθ/β)] untuk θ ∈ [0, β].</p>
+  <h4>Poin bahasan</h4><p>Bentuk kosinus setengah periode; s(0) = 0, s(β/2) = h/2, s(β) = h.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hukum Gerak Harmonik Sederhana (SHM) untuk segmen naik setinggi h selama sudut β diberikan oleh s(θ) = (h/2)·[1 − cos(πθ/β)] (Norton, 2020, Bab 8, §8.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi argumen sudut dalam radian φ = π·(θ/β), hitung cos(φ), lalu masukkan ke (h/2)·(1 − cos φ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk h = 40 mm dan β = 120°: pada θ = 30° (θ/β = 0,25), s = 20·(1 − cos(π/4)) = 20·(1 − 0,7071) = 5,86 mm! Pada θ = 60°, s = 20 mm. Latihan: Hitung nilai s pada θ = 90° untuk contoh tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan paling populer untuk kecepatan rendah–menengah.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pembanding utama bagi Bab 5 dan Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan argumen 2πθ/β alih-alih πθ/β sehingga pengikut naik lalu langsung turun kembali.</p>
   </details>
-
   <details>
-  <summary><h3>B. Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Kecepatan dan percepatan maksimum pada SHM</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.2 — B. Kecepatan dan percepatan maksimum pada SHM.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: tegangan izin (MPa), torsi terpasang (N·m), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan v(θ) dan a(θ) SHM serta menghitung nilai puncak v_max dan a_max.</p>
+  <h4>Poin bahasan</h4><p>v_max = (π/2)·(ωh/β) di θ = β/2; a_max = (π²/2)·(ω²h/β²) di θ = 0 dan β.</p>
+  <h4>Definisi &amp; notasi</h4><p>Turunan waktu dari SHM menghasilkan v = (πhω/(2β))·sin(πθ/β) dan a = (π²hω²/(2β²))·cos(πθ/β) (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusi ω (rad/s), β (rad), dan h (m atau mm) ke dalam v_max = 1,5708·ωh/β dan a_max = 4,9348·ω²h/β².</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk h = 0,04 m, β = 2π/3 ≈ 2,094 rad, ω = 20 rad/s: v_max = (π/2)·(20·0,04/2,094) = 0,60 m/s; a_max = (π²/2)·(400·0,04/2,094²) = 18,0 m/s²! Latihan: Hitung v_max dan a_max bila putaran dinaikkan dua kali lipat menjadi ω = 40 rad/s.</p>
+  <h4>Batas Cakupan</h4><p>Konstanta puncak C_v = π/2 dan C_a = π²/2 adalah ciri khas SHM.</p>
+  <h4>Keterkaitan</h4><p>Digunakan dalam tabel perbandingan Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengkuadratkan ω dan β saat menghitung percepatan puncak a_max.</p>
   </details>
-
   <details>
-  <summary><h3>C. Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Diskontinuitas percepatan dan jerk tak hingga pada sambungan diam</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.3 — C. Diskontinuitas percepatan dan jerk tak hingga pada sambungan diam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: sifat material pada suhu kerja, beban kerja terukur, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut yang memuat hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengamati mengapa SHM gagal memenuhi hukum fundamental cam saat disambungkan ke segmen diam (dwell).</p>
+  <h4>Poin bahasan</h4><p>Di θ = 0⁺: a = +a_max ≠ 0; di θ = 0⁻ (diam): a = 0; lonjakan jerk ∞.</p>
+  <h4>Definisi &amp; notasi</h4><p>Meskipun kecepatan SHM nol di awal dan akhir langkah, percepatannya meloncat dari 0 ke ±a_max pada sambungan segmen diam sehingga memicu jerk tak hingga (Norton, 2020, Bab 8, §8.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi a(0⁺) = +π²hω²/(2β²) dan a(β⁻) = −π²hω²/(2β²), lalu bandingkan dengan a = 0 pada segmen diam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada contoh 4.B (a_max = 18 m/s²), percepatan meloncat seketika dari 0 ke +18 m/s² di awal naik dan dari −18 ke 0 m/s² di akhir naik! Latihan: Jelaskan satu jenis siklus (rise-return tanpa dwell!) di mana SHM dapat memiliki percepatan kontinu di puncak.</p>
+  <h4>Batas Cakupan</h4><p>Alasan utama mengapa SHM tidak disarankan untuk kecepatan tinggi dengan segmen diam.</p>
+  <h4>Keterkaitan</h4><p>Menjadi motivasi langsung bagi gerak sikloidal (Bab 6).</p>
+  <h4>Kesalahan umum</h4><p>Memilih SHM untuk cam R-D-R-D kecepatan tinggi karena mengira bentuk sinus/kosinus pasti paling halus.</p>
   </details>
-
   <details>
-  <summary><h3>D. Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Persamaan SHM pada segmen turun (return)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.4 — D. Persamaan SHM pada segmen turun (return).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: data beban dan putaran, pembulatan ukuran ke standar, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut yang memuat hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyesuaikan rumus untuk menurunkan pengikut dari tinggi h kembali ke 0 selama sudut β_f.</p>
+  <h4>Poin bahasan</h4><p>s(θ&#x27;) = (h/2)·[1 + cos(πθ&#x27;/β_f)]; v negatif; a awal negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk segmen turun dengan sudut lokal θ&#x27; ∈ [0, β_f], gerak harmonik sederhana dirumuskan sebagai s(θ&#x27;) = (h/2)·[1 + cos(πθ&#x27;/β_f)] (Rattan, 2014, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ganti tanda minus menjadi plus di dalam kurung dan gunakan sudut lokal θ&#x27; = θ − θ_mulai_turun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk h = 40 mm, β_f = 90°: pada θ&#x27; = 30° (θ&#x27;/β_f = 1/3), s = 20·(1 + cos(π/3)) = 20·1,5 = 30 mm! Latihan: Cek nilai s, v, dan a di θ&#x27; = 0 dan θ&#x27; = β_f untuk memastikan cocok dengan tinggi awal h dan akhir 0.</p>
+  <h4>Batas Cakupan</h4><p>Pasangan simetris dari 4.A.</p>
+  <h4>Keterkaitan</h4><p>Dipakai saat menggambar profil 360° penuh di Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan θ global (misal 210°) langsung di dalam rumus segmen turun tanpa mengurangkan θ_mulai_turun.</p>
   </details>
-
   <details>
-  <summary><h3>E. Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Latihan menghitung profil s, v, a lima titik untuk SHM</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.5 — E. Latihan menghitung profil s, v, a lima titik untuk SHM.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Pada akhir subbab, pembaca sanggup membedakan hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: kolom putaran atau ukuran, baris beban terdekat, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut diambil kasus yang memuat hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Pembacaan Tabel, lalu hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melengkapi tabel lima titik (0, β/4, β/2, 3β/4, β) untuk SHM dengan h = 20 mm, β = 180°, N = 300 rpm.</p>
+  <h4>Poin bahasan</h4><p>ω = 10π rad/s; β = π rad; evaluasi angka eksak s, v, a.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penyusunan tabel nilai s, v, a pada kuartil sudut segmen memberi gambaran utuh perilaku kinematika pengikut (Mabie dan Reinholtz, 1987, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis faktor tetap ωh/β = 0,2 m/s dan ω²h/β² = 2,0 m/s² terlebih dahulu agar perhitungan di kelima titik sangat cepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada θ = β/2: s = 10 mm, v = 0,314 m/s (maks!), a = 0! Pada θ = 0: s = 0, v = 0, a = +9,87 m/s²! Latihan: Lengkapi nilai s, v, dan a pada θ = β/4 dan θ = 3β/4.</p>
+  <h4>Batas Cakupan</h4><p>Latihan hitungan tangan standar.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan perbandingan terhadap Bab 5 (parabolik).</p>
+  <h4>Kesalahan umum</h4><p>Mencampur satuan milimeter untuk h dengan satuan m/s² pada percepatan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: kriteria kekakuan, faktor keamanan beban tak pasti, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut diambil kasus yang memuat hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Kriteria Batas Aman, lalu hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: perubahan warna permukaan, bunyi tidak normal, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut diambil kasus yang memuat hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Mode Gagal yang Harus Dicegah, lalu hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut untuk dipakai pada bab berikutnya, "Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hukum Gerak Harmonik Sederhana untuk Angkatan Pengikut dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 5: Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya; Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya; Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya; Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mengupas gerak parabolik (percepatan konstan) yang memiliki nilai percepatan puncak terendah namun mengalami lonjakan percepatan di tiga titik.</p>
   <details>
-  <summary><h3>A. Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Persamaan dua bagian gerak parabolik simetris</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.1 — A. Persamaan dua bagian gerak parabolik simetris.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum Gerak Parabolik Simetris — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hukum Gerak Parabolik Simetris</li>
-    <li>Pokok lonjakan Percepatan Ujungnya pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pencatatan hasil antara, pengulangan hitung bila margin tipis, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — hukum Gerak Parabolik Simetris; lonjakan Percepatan Ujungnya: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya yang memuat hukum Gerak Parabolik Simetris: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gerak Parabolik Simetris diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pusat sesaat mempercepat analisis kecepatan mekanisme); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menuliskan rumus kuadratik terpisah untuk paruh pertama (0 ≤ θ ≤ β/2, dipercepat) dan paruh kedua (β/2 ≤ θ ≤ β, diperlambat).</p>
+  <h4>Poin bahasan</h4><p>s = 2h(θ/β)² pada paruh 1; s = h − 2h(1 − θ/β)² pada paruh 2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada gerak parabolik simetris (percepatan konstan), perpindahan didefinisikan sepotong-sepotong: s = 2h(θ/β)² untuk θ ≤ β/2 dan s = h − 2h(1 − θ/β)² untuk θ ≥ β/2 (Norton, 2020, Bab 8, §8.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa terlebih dahulu apakah θ/β ≤ 0,5 (pakai rumus paruh pertama) atau lebih besar dari 0,5 (pakai rumus paruh kedua).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk h = 40 mm dan β = 120°: di θ = 30° (θ/β = 0,25), s = 2·40·(0,25)² = 5,0 mm; di θ = 60° (titik infleksi), s = 20 mm! Latihan: Hitung nilai s pada θ = 90° (θ/β = 0,75) dan pastikan simetris terhadap 20 mm.</p>
+  <h4>Batas Cakupan</h4><p>Contoh paling sederhana dari percepatan seragam.</p>
+  <h4>Keterkaitan</h4><p>Berbeda dari SHM (kosinus) dan sikloidal (sinus).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rumus paruh pertama pada seluruh rentang [0, β] sehingga s(β) meloncat menjadi 2h.</p>
   </details>
-
   <details>
-  <summary><h3>B. Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Kecepatan puncak dan percepatan konstan terendah</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.2 — B. Kecepatan puncak dan percepatan konstan terendah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya. Pada akhir subbab, pembaca sanggup membedakan hukum Gerak Parabolik Simetris dari lonjakan Percepatan Ujungnya: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hukum Gerak Parabolik Simetris</li>
-    <li>Pokok lonjakan Percepatan Ujungnya pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: interpolasi antarbaris, catatan kaki tabel, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — hukum Gerak Parabolik Simetris; lonjakan Percepatan Ujungnya: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya yang memuat hukum Gerak Parabolik Simetris: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gerak Parabolik Simetris diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bahwa di antara hukum gerak simetris klasik, parabolik memberi nilai a_max paling rendah (C_a = 4).</p>
+  <h4>Poin bahasan</h4><p>v_max = 2·ωh/β (lebih besar dari SHM); a_max = 4·ω²h/β² (lebih kecil dari SHM!).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gerak parabolik simetris menghasilkan kecepatan puncak v_max = 2ωh/β dan percepatan puncak konstan a_max = 4ω²h/β² (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan koefisien: C_a parabolik = 4,000 vs SHM = π²/2 ≈ 4,935 (parabolik ~19% lebih rendah dalam gaya inersia puncak!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan h = 0,04 m, β = 2π/3 rad, ω = 20 rad/s (data Bab 4.B): v_max = 2·0,382 = 0,764 m/s, dan a_max = 4·3,648 = 14,59 m/s² (lebih rendah dari 18,0 m/s² milik SHM!). Latihan: Hitung persentase kenaikan v_max parabolik dibanding SHM.</p>
+  <h4>Batas Cakupan</h4><p>Menjelaskan daya tarik parabolik untuk beban inersia berat berkecepatan rendah.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan tabel perbandingan di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira percepatan puncak yang lebih kecil berarti otomatis lebih halus di semua kecepatan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Tiga titik lonjakan percepatan (awal, tengah, akhir)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.3 — C. Tiga titik lonjakan percepatan (awal, tengah, akhir).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum Gerak Parabolik Simetris — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk hukum Gerak Parabolik Simetris</li>
-    <li>Pokok lonjakan Percepatan Ujungnya pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: batas defleksi fungsional, faktor keamanan beban tak pasti, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — hukum Gerak Parabolik Simetris; lonjakan Percepatan Ujungnya: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya yang memuat hukum Gerak Parabolik Simetris: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gerak Parabolik Simetris diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi bahwa percepatan parabolik meloncat di θ = 0 (0 → +a), θ = β/2 (+a → −a), dan θ = β (−a → 0).</p>
+  <h4>Poin bahasan</h4><p>Lonjakan terbesar terjadi di titik tengah β/2 sebesar 2·a_max!; jerk tak hingga di 3 titik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Meskipun nilai |a_max| paling rendah, gerak parabolik simetris mengalami lompatan percepatan ganda sebesar 2·a_max tepat di tengah langkah θ = β/2 (Norton, 2020, Bab 8, §8.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung selisih percepatan di tiga titik kritis: Δa(0) = +a_max, Δa(β/2) = −2a_max, dan Δa(β) = +a_max.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada contoh 5.B (a_max = 14,59 m/s²), pengikut mengalami benturan pembalikan gaya inersia mendadak sebesar 2 × 14,59 = 29,18 m/s² tepat di tengah angkatan! Latihan: Mengapa lonjakan di titik tengah ini lebih berbahaya daripada lonjakan di θ = 0 pada SHM?</p>
+  <h4>Batas Cakupan</h4><p>Alasan utama parabolik jarang dipakai sendirian pada mesin cepat.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan motivasi gerak sikloidal (Bab 6).</p>
+  <h4>Kesalahan umum</h4><p>Hanya membandingkan nilai |a_max| tanpa melihat besarnya lonjakan Δa di θ = β/2.</p>
   </details>
-
   <details>
-  <summary><h3>D. Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Perbandingan visual s, v, a antara parabolik dan SHM</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.4 — D. Perbandingan visual s, v, a antara parabolik dan SHM.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum Gerak Parabolik Simetris tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk hukum Gerak Parabolik Simetris</li>
-    <li>Pokok lonjakan Percepatan Ujungnya pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: panas berlebih, deformasi permanen, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — hukum Gerak Parabolik Simetris; lonjakan Percepatan Ujungnya: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum Gerak Parabolik Simetris dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hukum Gerak Parabolik Simetris yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyandingkan grafik s(θ), v(θ) segitiga vs sinus, dan a(θ) kotak vs kosinus.</p>
+  <h4>Poin bahasan</h4><p>v(θ) segitiga (ujung runcing di β/2); a(θ) fungsi tangga kotak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Grafik kecepatan parabolik berbentuk segitiga sama kaki dan grafik percepatannya berupa dua kotak konstan berlawanan tanda (Rattan, 2014, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan bentuk kurva v(θ) (segitiga puncak 2 vs sinus puncak 1,57) dan kurva a(θ) (kotak tinggi 4 vs kosinus tinggi 4,93).</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena luas di bawah kurva v(θ) sama-sama harus bernilai h, kurva segitiga yang lurus harus naik lebih tinggi (puncak 2) dibandingkan kurva sinus yang gemuk (puncak 1,57)! Latihan: Verifikasi luas segitiga alas β dan tinggi 2h/β tepat sama dengan h.</p>
+  <h4>Batas Cakupan</h4><p>Visualisasi kuat yang mudah diingat.</p>
+  <h4>Keterkaitan</h4><p>Diperluas dalam Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Lupa bahwa tinggi puncak segitiga kecepatan adalah 2ωh/β agar luasnya tetap h.</p>
   </details>
-
   <details>
-  <summary><h3>E. Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Latihan menghitung profil parabolik untuk jadwal 240 rpm</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.5 — E. Latihan menghitung profil parabolik untuk jadwal 240 rpm.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum Gerak Parabolik Simetris — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk hukum Gerak Parabolik Simetris</li>
-    <li>Pokok lonjakan Percepatan Ujungnya pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: ukuran pasang dan suaian, ukuran pasang dan suaian, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (hukum Gerak Parabolik Simetris; lonjakan Percepatan Ujungnya: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum Gerak Parabolik Simetris dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hukum Gerak Parabolik Simetris yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya untuk dipakai pada bab berikutnya, "Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum Gerak Parabolik Simetris dan Lonjakan Percepatan Ujungnya: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi s, v, a pada titik θ = 0, β/4, β/2⁻, β/2⁺, 3β/4, dan β bagi h = 25 mm, β = 120°, N = 240 rpm.</p>
+  <h4>Poin bahasan</h4><p>ω = 8π ≈ 25,13 rad/s; β = 2π/3 ≈ 2,094 rad; ωh/β = 0,3 m/s.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengukuran ganda tepat di kiri (β/2⁻) dan kanan (β/2⁺) memperlihatkan secara numerik lompatan percepatan 2·a_max (Mabie dan Reinholtz, 1987, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung terlebih dulu v_max = 2ωh/β dan a_max = 4ω²h/β², lalu petakan tiap titik sesuai paruh pertama atau kedua.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di sini ωh/β = 0,3 m/s dan ω²h/β² = 3,6 m/s², sehingga v_max = 0,6 m/s dan a_max = ±14,4 m/s² (lompatan di β/2 dari +14,4 ke −14,4 m/s²!). Latihan: Hitung nilai s dan v tepat pada θ = β/4.</p>
+  <h4>Batas Cakupan</h4><p>Latihan standar pembanding terhadap SHM.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 6 (gerak sikloidal).</p>
+  <h4>Kesalahan umum</h4><p>Menulis a(β/2) = 0 (seharusnya melompat dari +a_max ke −a_max!).</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 6: Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya; Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya; Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya; Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas hukum gerak sikloidal (cycloidal motion) yang menjamin percepatan nol di awal dan akhir segmen sehingga sangat cocok untuk cam kecepatan tinggi.</p>
   <details>
-  <summary><h3>A. Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Persamaan perpindahan sikloidal s(θ) = h[θ/β − (1/2π)sin(2πθ/β)]</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.1 — A. Persamaan perpindahan sikloidal s(θ) = h[θ/β − (1/2π)sin(2πθ/β)].</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum Gerak Sikloidal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk hukum Gerak Sikloidal</li>
-    <li>Pokok kehalusan Percepatan Pengikutnya pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: pitting atau skor, umur pakai tersisa, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (hukum Gerak Sikloidal; kehalusan Percepatan Pengikutnya: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya diambil kasus yang memuat hukum Gerak Sikloidal, lalu hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum Gerak Sikloidal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan dan mengevaluasi profil sikloidal yang dibangun dari kurva percepatan satu gelombang penuh sinus.</p>
+  <h4>Poin bahasan</h4><p>a(θ) berbentuk sinus penuh; integrasi dua kali; s(0)=0, s(β)=h.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hukum gerak sikloidal untuk segmen naik dirumuskan sebagai s(θ) = h·[θ/β − (1/(2π))·sin(2πθ/β)] untuk 0 ≤ θ ≤ β (Norton, 2020, Bab 8, §8.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio u = θ/β ∈ [0, 1], evaluasi sin(2πu)/(2π), kurangkan dari u, lalu kalikan dengan h.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk h = 40 mm, β = 120°: di θ = 30° (u = 0,25), sin(π/2) = 1 → s = 40·(0,25 − 1/(2π)) ≈ 40·0,0908 = 3,63 mm! Di θ = 60° (u = 0,5), s = 20 mm! Latihan: Hitung s pada θ = 90° (u = 0,75).</p>
+  <h4>Batas Cakupan</h4><p>Standar emas klasik untuk cam R-D-R-D kecepatan tinggi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perbandingan SHM (Bab 4) dan parabolik (Bab 5).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan faktor sin(πθ/β) alih-alih sin(2πθ/β).</p>
   </details>
-
   <details>
-  <summary><h3>B. Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Kecepatan puncak, percepatan puncak, dan sifat a = 0 di ujung</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.2 — B. Kecepatan puncak, percepatan puncak, dan sifat a = 0 di ujung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum Gerak Sikloidal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk hukum Gerak Sikloidal</li>
-    <li>Pokok kehalusan Percepatan Pengikutnya pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: kapasitas beban dinamis, ukuran pasang dan suaian, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — hukum Gerak Sikloidal; kehalusan Percepatan Pengikutnya: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya yang memuat hukum Gerak Sikloidal: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gerak Sikloidal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa v = 0 dan a = 0 pada θ = 0 maupun θ = β, dengan konstanta puncak C_v = 2 dan C_a = 2π ≈ 6,283.</p>
+  <h4>Poin bahasan</h4><p>v_max = 2ωh/β (di β/2); a_max = 2π·ω²h/β² (di β/4 dan 3β/4); jerk berhingga!</p>
+  <h4>Definisi &amp; notasi</h4><p>Gerak sikloidal menghasilkan kecepatan puncak v_max = 2ωh/β dan percepatan puncak a_max = 2π·ω²h/β² dengan nilai a = 0 di kedua ujung segmen (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung a_max = 6,283·ω²h/β²; perhatikan ia ~27% lebih tinggi daripada SHM dan ~57% lebih tinggi daripada parabolik sebagai harga dari kehalusan ujung!</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan h = 0,04 m, β = 2π/3 rad, ω = 20 rad/s (data Bab 4.B): v_max = 0,764 m/s, dan a_max = 2π·3,648 = 22,92 m/s² (dicapai di θ = β/4 = 30° dan 3β/4 = 90°, namun 0 di 0° dan 120°!). Latihan: Verifikasi nilai jerk di θ = 0 menggunakan j = da/dt = (4π²hω³/β³)·cos(2πθ/β).</p>
+  <h4>Batas Cakupan</h4><p>Pertukaran rekayasa paling penting: a_max lebih tinggi tetapi bebas benturan!</p>
+  <h4>Keterkaitan</h4><p>Langsung dibandingkan di 6.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira percepatan puncak sikloidal terjadi di θ = 0 seperti SHM (sebenarnya di β/4 dan 3β/4!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Tabel perbandingan tiga hukum gerak: Parabolik, SHM, dan Sikloidal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.3 — C. Tabel perbandingan tiga hukum gerak: Parabolik, SHM, dan Sikloidal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Pada akhir subbab, pembaca sanggup membedakan hukum Gerak Sikloidal dari kehalusan Percepatan Pengikutnya: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk hukum Gerak Sikloidal</li>
-    <li>Pokok kehalusan Percepatan Pengikutnya pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: rumus perkiraan kasar, toleransi selisih persen, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (hukum Gerak Sikloidal; kehalusan Percepatan Pengikutnya: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya yang memuat hukum Gerak Sikloidal: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gerak Sikloidal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyandingkan koefisien C_v, C_a, lokasi puncak, dan kontinuitas percepatan bagi ketiga hukum dasar.</p>
+  <h4>Poin bahasan</h4><p>C_v: 2 vs π/2 vs 2; C_a: 4 vs π²/2 vs 2π; sambungan diam: gagal/gagal/LULUS!</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada perbandingan ketiga hukum klasik untuk segmen R-D-R-D, hanya gerak sikloidal yang mempertahankan percepatan nol di kedua ujung sehingga jerk tetap berhingga (Norton, 2020, Bab 8, §8.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel 3 baris × 4 kolom (Hukum, C_v, C_a, Status di Sambungan Diam) sebagai alat pilih cepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kunci tabel: Parabolik → C_v = 2, C_a = 4, gagal di 3 titik; SHM → C_v = 1,571, C_a = 4,935, gagal di 2 ujung; Sikloidal → C_v = 2, C_a = 6,283, LULUS (a = 0 di 2 ujung)! Latihan: Hukum mana yang paling tepat untuk cam lambat beban sangat berat vs cam cepat mesin kemas?</p>
+  <h4>Batas Cakupan</h4><p>Tabel rujukan inti seluruh Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Dipakai kembali pada Bab 14 (kesalahan memilih hukum gerak).</p>
+  <h4>Kesalahan umum</h4><p>Memilih parabolik untuk cam kecepatan tinggi hanya karena angka C_a = 4 paling kecil.</p>
   </details>
-
   <details>
-  <summary><h3>D. Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Persamaan sikloidal untuk segmen turun (return)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.4 — D. Persamaan sikloidal untuk segmen turun (return).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum Gerak Sikloidal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk hukum Gerak Sikloidal</li>
-    <li>Pokok kehalusan Percepatan Pengikutnya pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, diameter dalam dan luar tertukar, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (hukum Gerak Sikloidal; kehalusan Percepatan Pengikutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya yang memuat hukum Gerak Sikloidal: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gerak Sikloidal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyeimbangan (balancing) menekan gaya gemetar mesin); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menuliskan versi penurunan pengikut dari h ke 0 selama sudut lokal θ&#x27; ∈ [0, β_f].</p>
+  <h4>Poin bahasan</h4><p>s(θ&#x27;) = h·[1 − θ&#x27;/β_f + (1/2π)sin(2πθ&#x27;/β_f)]; tanda sinus berbalik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada segmen turun sikloidal, perpindahan dihitung sebagai s(θ&#x27;) = h·[1 − θ&#x27;/β_f + (1/(2π))·sin(2πθ&#x27;/β_f)] (Rattan, 2014, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ganti u menjadi 1 − u pada rumus naik dan periksa bahwa s(0) = h, s(β_f) = 0, serta v = a = 0 di kedua ujung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada h = 40 mm, β_f = 90°, di θ&#x27; = 22,5° (u = 0,25): s = 40·(0,75 + 1/(2π)) ≈ 36,37 mm (simetris terhadap 3,63 mm saat naik!). Latihan: Hitung kecepatan v(β_f/2) pada segmen turun bila ω = 10 rad/s.</p>
+  <h4>Batas Cakupan</h4><p>Pasangan simetris dari 6.A.</p>
+  <h4>Keterkaitan</h4><p>Dipakai saat merakit siklus 360° penuh di Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membalik tanda depan sin(2πθ&#x27;/β_f) saat berpindah dari segmen naik ke segmen turun.</p>
   </details>
-
   <details>
-  <summary><h3>E. Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Latihan merakit siklus R-D-R-D memakai sikloidal penuh</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.5 — E. Latihan merakit siklus R-D-R-D memakai sikloidal penuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum Gerak Sikloidal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk hukum Gerak Sikloidal</li>
-    <li>Pokok kehalusan Percepatan Pengikutnya pada subbab ini</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: syarat pembatal keputusan, angka terpilih untuk gambar kerja, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (hukum Gerak Sikloidal; kehalusan Percepatan Pengikutnya: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum Gerak Sikloidal dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hukum Gerak Sikloidal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung posisi s, kecepatan v, dan percepatan a pada titik kunci dari satu siklus cam sikloidal.</p>
+  <h4>Poin bahasan</h4><p>h = 20 mm, naik 120°, diam 60°, turun 120°, diam 60°, N = 600 rpm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perakitan siklus penuh dengan sikloidal pada segmen naik maupun turun menghasilkan kurva percepatan kontinu di seluruh putaran 360° (Norton, 2020, Bab 8, §8.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung ω = 2πN/60 = 20π rad/s, lalu hitung v_max dan a_max untuk naik dan turun secara terpisah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena β_naik = β_turun = 120° = 2π/3 rad, diperoleh v_max = ±2·(20π·0,02)/(2π/3) = ±1,20 m/s dan a_max = ±2π·(400π²·0,02)/(4π²/9) = ±113,1 m/s²! Latihan: Cek ulang apakah nilai a pada θ = 0°, 120°, 180°, 300°, dan 360° semuanya tepat 0.</p>
+  <h4>Batas Cakupan</h4><p>Latihan integratif sebelum polinomial Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 7 (polinomial).</p>
+  <h4>Kesalahan umum</h4><p>Lupa memeriksa bahwa bila β_turun lebih kecil dari β_naik, nilai a_max terbesar justru terjadi pada segmen turun!</p>
   </details>
-
-  <details>
-  <summary><h3>F. Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum Gerak Sikloidal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hukum Gerak Sikloidal</li>
-    <li>Pokok kehalusan Percepatan Pengikutnya pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: sudut tekan (derajat), putaran poros (rpm), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — hukum Gerak Sikloidal; kehalusan Percepatan Pengikutnya: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya diambil kasus yang memuat hukum Gerak Sikloidal, lalu hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum Gerak Sikloidal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya untuk dipakai pada bab berikutnya, "Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hukum Gerak Sikloidal dan Kehalusan Percepatan Pengikutnya dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 7: Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus; Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus; Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus; Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memperkenalkan hukum gerak polinomial 3-4-5 dan 4-5-6-7 untuk memenuhi syarat batas ujung (s, v, a, hingga jerk) secara sistematis.</p>
   <details>
-  <summary><h3>A. Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Prinsip syarat batas membentuk polinom 3-4-5</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.1 — A. Prinsip syarat batas membentuk polinom 3-4-5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, baris tabel bergeser, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus yang memuat hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus. Ke depan, hasilnya diteruskan ke "Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pusat sesaat mempercepat analisis kecepatan mekanisme); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan polinom derajat 5 dengan 6 syarat batas: s, v, a masing-masing bernilai 0 di awal dan h, 0, 0 di akhir.</p>
+  <h4>Poin bahasan</h4><p>s(u) = h·(10u³ − 15u⁴ + 6u⁵) dengan u = θ/β ∈ [0, 1]; C_v = 1,875, C_a = 5,773.</p>
+  <h4>Definisi &amp; notasi</h4><p>Polinom 3-4-5 memenuhi enam syarat batas C² di ujung segmen dan diberikan oleh s(u) = h·(10u³ − 15u⁴ + 6u⁵) untuk u = θ/β ∈ [0, 1] (Norton, 2020, Bab 8, §8.4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis s(u) = c₀ + c₁u + ... + c₅u⁵; syarat s(0) = s&#x27;(0) = s&#x27;&#x27;(0) = 0 langsung memaksa c₀ = c₁ = c₂ = 0; selesaikan 3 persamaan linear untuk (c₃, c₄, c₅) = (10, −15, 6).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada h = 40 mm dan β = 120°: di u = 0,5 (θ = 60°), s = 40·(10/8 − 15/16 + 6/32) = 40·0,5 = 20 mm! Perhatikan C_a = 5,773 lebih rendah daripada sikloidal (6,283)! Latihan: Verifikasi bahwa s&#x27;(1) = 0 dan s&#x27;&#x27;(1) = 0 untuk polinom 3-4-5 tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas tingkat pengantar (polinom 3-4-5 dan 4-5-6-7).</p>
+  <h4>Keterkaitan</h4><p>Pilihan unggulan antara SHM dan sikloidal.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan polinom derajat 3 (3u² − 2u³) untuk R-D-R-D padahal percepatannya tidak nol di kedua ujung!</p>
   </details>
-
   <details>
-  <summary><h3>B. Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Mengapa polinom 3-4-5 sering lebih unggul daripada sikloidal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.2 — B. Mengapa polinom 3-4-5 sering lebih unggul daripada sikloidal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: alasan kandidat gugur, margin keamanan terpilih, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus yang memuat hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan koefisien puncak 3-4-5 terhadap sikloidal: keduanya sama-sama C² di sambungan diam, namun 3-4-5 punya v_max dan a_max lebih rendah!</p>
+  <h4>Poin bahasan</h4><p>3-4-5: C_v = 1,875, C_a = 5,773; sikloidal: C_v = 2,000, C_a = 6,283.</p>
+  <h4>Definisi &amp; notasi</h4><p>Polinom 3-4-5 menghasilkan kecepatan puncak 6,25% lebih rendah dan percepatan puncak 8,1% lebih rendah dibandingkan gerak sikloidal dengan kehalusan sambungan yang setara (Norton, 2020, Bab 8, §8.4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai C_a dan C_j: bila ingin menekan gaya inersia puncak, pilih 3-4-5; bila ingin menekan jerk puncak di tengah, periksa keduanya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan ω²h/β² = 3,648 m/s² (data Bab 4.B): sikloidal memberi a_max = 22,92 m/s², sedangkan 3-4-5 memberi a_max = 5,773·3,648 = 21,06 m/s² (hemat 1,86 m/s²!). Latihan: Hitung penghematan kecepatan puncak v_max jika memakai 3-4-5 dibanding sikloidal.</p>
+  <h4>Batas Cakupan</h4><p>Alasan populer mengapa perancang cam modern menyukai 3-4-5.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perbandingan Bab 6.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira fungsi trigonometri sikloidal pasti selalu memiliki a_max lebih kecil daripada polinom.</p>
   </details>
-
   <details>
-  <summary><h3>C. Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Polinom 4-5-6-7 untuk kontinuitas jerk (j = 0 di ujung)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.3 — C. Polinom 4-5-6-7 untuk kontinuitas jerk (j = 0 di ujung).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: modul atau diametral pitch, kekasaran permukaan Ra (µm), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus yang memuat hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memperkenalkan polinom derajat 7 yang memaksa s, v, a, dan jerk sekaligus bernilai nol di awal dan akhir segmen.</p>
+  <h4>Poin bahasan</h4><p>s(u) = h·(35u⁴ − 84u⁵ + 70u⁶ − 20u⁷); 8 syarat batas; C_a = 7,513.</p>
+  <h4>Definisi &amp; notasi</h4><p>Polinom 4-5-6-7 memenuhi delapan syarat batas sehingga jerk bernilai nol di kedua ujung segmen dengan harga peningkatan percepatan puncak menjadi C_a = 7,513 (Norton, 2020, Bab 8, §8.4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek 4 syarat di u = 0 (c₀..c₃ = 0) dan 4 syarat di u = 1 untuk memverifikasi koefisien (35, −84, 70, −20).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin sangat cepat yang sangat sensitif terhadap resonansi rangka, polinom 4-5-6-7 menghilangkan lompatan jerk di θ = 0 dan θ = β; tetapi pada kecepatan sedang, 3-4-5 lebih disukai karena a_max lebih kecil! Latihan: Hitung nilai s(0,5) untuk polinom 4-5-6-7 dan pastikan tepat 0,5h.</p>
+  <h4>Batas Cakupan</h4><p>Hanya pengenalan tingkat pengantar tanpa optimasi spline tinggi.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan kompromi klasik kehalusan vs besar puncak percepatan.</p>
+  <h4>Kesalahan umum</h4><p>Mengira menambah derajat polinom tanpa batas selalu membuat seluruh nilai puncak mengecil.</p>
   </details>
-
   <details>
-  <summary><h3>D. Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Menghitung turunan s&#x27;(u) dan s&#x27;&#x27;(u) secara cepat untuk polinom 3-4-5</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.4 — D. Menghitung turunan s&#x27;(u) dan s&#x27;&#x27;(u) secara cepat untuk polinom 3-4-5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus. Pada akhir subbab, pembaca sanggup membedakan hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: pengaruh beban kejut, kondisi tumpuan ujung, faktor beban aplikasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus diambil kasus yang memuat hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Persamaan Kerja, lalu hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melatih evaluasi kecepatan v(u) = (ωh/β)·(30u² − 60u³ + 30u⁴) dan percepatan a(u) = (ω²h/β²)·(60u − 180u² + 120u³).</p>
+  <h4>Poin bahasan</h4><p>Bentuk terfaktor s&#x27;(u) = 30u²(1 − u)²; nilai maks di u = 0,5.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktorisasi s&#x27;(u) = 30u²(1 − u)² memperlihatkan langsung mengapa v = 0 di u = 0 dan u = 1 serta mencapai maksimum 1,875 tepat di u = 0,5 (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusi u = 0,5 ke 30u²(1 − u)² = 30·(0,25)·(0,25) = 1,875 untuk verifikasi C_v.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk mencari titik puncak percepatan, selesaikan s&#x27;&#x27;&#x27;(u) = 60 − 360u + 360u² = 0 → u = (3 ± √3)/6 ≈ 0,2113 dan 0,7887, memberi |s&#x27;&#x27;(u)| = 5,773! Latihan: Hitung nilai s&#x27;&#x27;(u) pada u = 0,25 dan u = 0,5.</p>
+  <h4>Batas Cakupan</h4><p>Latihan aljabar praktis polinom 3-4-5.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 8 (grafik s, v, a).</p>
+  <h4>Kesalahan umum</h4><p>Lupa membagi dengan β saat beralih dari ds/du ke ds/dθ = (1/β)·ds/du.</p>
   </details>
-
   <details>
-  <summary><h3>E. Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Latihan memilih hukum gerak untuk empat tingkat kecepatan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.5 — E. Latihan memilih hukum gerak untuk empat tingkat kecepatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan tegangan yang terjadi, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan pilihan terbaik (parabolik, SHM, sikloidal, 3-4-5, atau 4-5-6-7) untuk empat kelas mesin berbeda.</p>
+  <h4>Poin bahasan</h4><p>Lambat beban berat; sedang tanpa dwell; cepat R-D-R-D; sangat cepat sensitif getaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan hukum gerak cam dilakukan dengan mencocokkan persyaratan kontinuitas ujung, batas gaya inersia, dan kecepatan operasi (Norton, 2020, Bab 8, §8.4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Petakan tiap skenario ke satu hukum gerak disertai alasan perbandingan C_a dan kontinuitas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kunci cepat: (1) sangat lambat beban berat → parabolik/SHM; (2) cepat R-D-R-D standar → 3-4-5 atau sikloidal; (3) sangat cepat bebas jerk di sambungan → 4-5-6-7! Latihan: Jelaskan mengapa pada segmen naik-turun tanpa diam (R-R), SHM justru tidak mengalami lompatan percepatan di puncaknya.</p>
+  <h4>Batas Cakupan</h4><p>Latihan sintesis blok hukum gerak Bab 4–7.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 8 (grafik s, v, a).</p>
+  <h4>Kesalahan umum</h4><p>Memilih 4-5-6-7 untuk mesin lambat berbeban berat (memboroskan C_a = 7,513 tanpa manfaat!).</p>
   </details>
-
-  <details>
-  <summary><h3>F. Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: kolom putaran atau ukuran, kurva faktor koreksi, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus yang memuat hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: faktor keamanan akibat gagal, tegangan luluh material, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus yang memuat hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hukum Gerak Polinomial Tingkat Pengantar untuk Ujung Angkatan Halus untuk dipakai pada bab berikutnya, "Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 8: Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan; Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan; Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan; Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mengajarkan cara menyusun dan memeriksa grafik v(θ) dan a(θ) secara grafis maupun numerik langsung dari diagram perpindahan s(θ).</p>
   <details>
-  <summary><h3>A. Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Membaca kecepatan v sebagai kemiringan kurva s(θ)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.1 — A. Membaca kecepatan v sebagai kemiringan kurva s(θ).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grafik Kecepatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk grafik Kecepatan</li>
-    <li>Pokok percepatan Pengikut dari Diagram Perpindahan pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: distribusi beban tidak merata, distribusi beban tidak merata, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — grafik Kecepatan; percepatan Pengikut dari Diagram Perpindahan: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafik Kecepatan dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grafik Kecepatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan. Ke depan, hasilnya diteruskan ke "Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa setiap segmen naik memberi v positif, segmen diam memberi v = 0, dan segmen turun memberi v negatif.</p>
+  <h4>Poin bahasan</h4><p>v = ω·(ds/dθ); titik infleksi s(θ) = puncak |v|; titik puncak s(θ) = nol v.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kemiringan garis singgung pada diagram perpindahan s(θ) berbanding lurus dengan kecepatan pengikut v = ω·(ds/dθ) (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tandaskan titik nol kemiringan (awal/akhir/puncak diam) dan titik paling curam (puncak kecepatan |v_max|) pada s(θ) sebelum menggambar v(θ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika s(θ) naik mulus dari 0 ke 25 mm pada 0°–120° dengan titik tercuram di 60°, maka v(θ) dimulai di 0, memuncak positif di 60°, dan kembali ke 0 di 120°! Latihan: Gambar sketsa kasar tanda v(θ) untuk siklus diam-naik-diam-turun penuh.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membutuhkan kalkulus numerik rumit untuk pemeriksaan kualitatif.</p>
+  <h4>Keterkaitan</h4><p>Menjadi alat cek cepat terhadap kesalahan gambar s(θ).</p>
+  <h4>Kesalahan umum</h4><p>Mengira puncak kecepatan v terjadi di puncak perpindahan s (padahal di sana v = 0!).</p>
   </details>
-
   <details>
-  <summary><h3>B. Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Membaca percepatan a sebagai kemiringan kurva v(θ)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.2 — B. Membaca percepatan a sebagai kemiringan kurva v(θ).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grafik Kecepatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk grafik Kecepatan</li>
-    <li>Pokok percepatan Pengikut dari Diagram Perpindahan pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, margin terhadap batas izin, data beban dan putaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (grafik Kecepatan; percepatan Pengikut dari Diagram Perpindahan: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan diambil kasus yang memuat grafik Kecepatan, lalu grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grafik Kecepatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara grafik Kecepatan dan percepatan Pengikut dari Diagram Perpindahan: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memetakan daerah v menaik (a positif), puncak v (a = 0), dan v menurun (a negatif) untuk menggambar kurva a(θ).</p>
+  <h4>Poin bahasan</h4><p>a = ω·(dv/dθ); daerah percepatan positif (mendorong) vs negatif (ditahan pegas!).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kurva percepatan a(θ) diperoleh dari kemiringan v(θ), di mana wilayah bernilai negatif menandakan saat pengikut cenderung terlepas dari cam bila pegas kurang kuat (Norton, 2020, Bab 8, §8.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cari semua titik puncak dan lembah v(θ) (di sana a = 0!), lalu beri tanda positif saat v naik dan negatif saat v turun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada segmen naik sikloidal 0°–120°, v memuncak di 60°: sehingga a positif pada 0°–60° (cam mendorong pengikut) dan negatif pada 60°–120° (pegas mengerem pengikut)! Latihan: Tentukan rentang sudut di mana gaya pegas paling rawan kalah pada segmen naik dan turun.</p>
+  <h4>Batas Cakupan</h4><p>Langsung menjelaskan bahaya cam jump di Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan grafik s-v-a dengan gaya inersia.</p>
+  <h4>Kesalahan umum</h4><p>Mengira percepatan negatif hanya terjadi pada segmen turun (padahal juga terjadi pada paruh akhir segmen naik!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Metode beda hingga sederhana untuk memeriksa v dan a dari tabel diskrit</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.3 — C. Metode beda hingga sederhana untuk memeriksa v dan a dari tabel diskrit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil grafik Kecepatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk grafik Kecepatan</li>
-    <li>Pokok percepatan Pengikut dari Diagram Perpindahan pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kurva faktor koreksi, interpolasi antarbaris, catatan kaki tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — grafik Kecepatan; percepatan Pengikut dari Diagram Perpindahan: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan yang memuat grafik Kecepatan: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafik Kecepatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung hampiran numerik v_i ≈ ω·(s_{i+1} − s_{i−1})/(2Δθ) dan a_i ≈ ω²·(s_{i+1} − 2s_i + s_{i−1})/(Δθ)² dari data tabel.</p>
+  <h4>Poin bahasan</h4><p>Beda pusat orde-2; pilihan langkah Δθ = 5° atau 10°; konversi ke radian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Metode beda hingga pusat memungkinkan verifikasi cepat grafik kecepatan dan percepatan dari data tabel perpindahan diskrit (Norton, 2020, Bab 8, §8.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel kolom θ, s_i, Δs = s_{i+1} − s_{i−1}, lalu bagi oleh 2·Δθ_rad untuk v/ω dan oleh (Δθ_rad)² untuk a/ω².</p>
+  <h4>Contoh &amp; latihan</h4><p>Data s(10°) = 0,80 mm, s(20°) = 3,00 mm, s(30°) = 6,50 mm dengan Δθ = 10° = 0,1745 rad: v(20°)/ω ≈ (6,50 − 0,80)/(0,3491) = 16,33 mm/rad; a(20°)/ω² ≈ (6,50 − 6,00 + 0,80)/(0,03046) = 42,68 mm/rad²! Latihan: Hitung v/ω dan a/ω² pada θ = 25° bila s(20°)=4, s(25°)=6, s(30°)=7,5 mm.</p>
+  <h4>Batas Cakupan</h4><p>Alat cek cepat berbasis spreadsheet/kalkulator.</p>
+  <h4>Keterkaitan</h4><p>Sangat berguna untuk mendeteksi kesalahan ketik koordinat cam.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengubah Δθ dari 10° ke 0,1745 rad sebelum membagi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Syarat luas bersih kurva v(θ) dan a(θ) dalam satu siklus</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.4 — D. Syarat luas bersih kurva v(θ) dan a(θ) dalam satu siklus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grafik Kecepatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk grafik Kecepatan</li>
-    <li>Pokok percepatan Pengikut dari Diagram Perpindahan pada subbab ini</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: margin terhadap beban puncak, tegangan luluh material, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (grafik Kecepatan; percepatan Pengikut dari Diagram Perpindahan: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan yang memuat grafik Kecepatan: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafik Kecepatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memakai cek integral tertutup: luas bersih v = 0 untuk kembali ke titik awal, dan luas bersih a = 0 dalam satu putaran penuh.</p>
+  <h4>Poin bahasan</h4><p>∫_0^{360°} v dθ = 0; ∫_0^{360°} a dθ = 0; luas positif naik = h.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk sembarang cam tertutup satu siklus 360°, luas aljabar di bawah kurva kecepatan maupun kurva percepatan harus tepat sama dengan nol (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung luas total segmen naik (harus = +h) dan segmen turun (harus = −h), lalu pastikan keduanya saling meniadakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada diagram a(θ) parabolik naik 0°–120°: luas kotak positif (+a·60°) tepat sama besar dengan luas kotak negatif (−a·60°) sehingga jumlah bersihnya 0! Latihan: Jelaskan mengapa luas kurva a(θ) yang tak seimbang menandakan cam mengalami loncatan kecepatan.</p>
+  <h4>Batas Cakupan</h4><p>Tes konsistensi visual paling cepat untuk diagram s-v-a.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman Bab 3–7.</p>
+  <h4>Kesalahan umum</h4><p>Menyusun kurva a(θ) asimetris yang lupa menyeimbangkan luas positif dan negatifnya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Latihan mendiagnosis kesalahan sambungan dari grafik a(θ)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.5 — E. Latihan mendiagnosis kesalahan sambungan dari grafik a(θ).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grafik Kecepatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk grafik Kecepatan</li>
-    <li>Pokok percepatan Pengikut dari Diagram Perpindahan pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: perubahan warna permukaan, perubahan warna permukaan, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — grafik Kecepatan; percepatan Pengikut dari Diagram Perpindahan: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan yang memuat grafik Kecepatan: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafik Kecepatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal grafik Kecepatan dan Percepatan Pengikut dari Diagram Perpindahan untuk dipakai pada bab berikutnya, "Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menemukan jenis cacat desain (lonjakan sudut, jerk tak hingga, atau luas tak seimbang) dari tiga sketsa grafik a(θ).</p>
+  <h4>Poin bahasan</h4><p>Garis vertikal pada a(θ) = jerk ∞; luas positif ≠ negatif = cacat periode.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diskontinuitas vertikal pada grafik percepatan a(θ) merupakan penanda visual langsung adanya jerk tak hingga dan potensi bunyi benturan mesin (Norton, 2020, Bab 8, §8.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pindai grafik a(θ) untuk tiga hal: (1) loncatan vertikal; (2) puncak tajam berlebih; (3) keseimbangan luas atas vs bawah sumbu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila grafik a(θ) melompat vertikal dari +12 m/s² ke −12 m/s² di θ = 60°, itu adalah ciri khas hukum parabolik simetris yang memicu benturan di tengah langkah! Latihan: Ciri hukum gerak apa yang tampak bila grafik a(θ) berupa dua lonjakan vertikal di awal dan akhir lalu melandai sebagai kosinus?</p>
+  <h4>Batas Cakupan</h4><p>Latihan membaca grafik rekayasa.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 9 (pencetakan profil cam).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan lonjakan vertikal pada a(θ) selama nilai puncaknya masih terlihat kecil.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 9: Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis; Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis; Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis; Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas metode inversi kinematika untuk menggambar profil cam radial dari lingkaran basis R_b dan diagram perpindahan s(θ).</p>
   <details>
-  <summary><h3>A. Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Prinsip inversi kinematika (membuat cam diam, pengikut berputar)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.1 — A. Prinsip inversi kinematika (membuat cam diam, pengikut berputar).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencetakan Profil Cam Radial dari Diagram Perpindahan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pencetakan Profil Cam Radial dari Diagram Perpindahan</li>
-    <li>Pokok lingkaran Basis pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: syarat diterima atau ditolak, batas suhu operasi, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — pencetakan Profil Cam Radial dari Diagram Perpindahan; lingkaran Basis: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis diambil kasus yang memuat pencetakan Profil Cam Radial dari Diagram Perpindahan, lalu pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan Profil Cam Radial dari Diagram Perpindahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis. Ke depan, hasilnya diteruskan ke "Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami trik fundamental menggambar cam: tahan cam tetap diam lalu putar pengikut berlawanan arah putar cam.</p>
+  <h4>Poin bahasan</h4><p>Inversi kinematika; putar searah jarum jam jika cam berputar berlawanan jarum jam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Profil cam radial diperoleh dengan membalik gerak relatif (inversi kinematika): cam ditahan diam sementara garis sumbu pengikut diputar berlawanan arah putar cam asli (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika cam berputar berlawanan jarum jam (CCW), tandai sudut θ₁, θ₂, ... di sekitar lingkaran basis searah jarum jam (CW)!</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk cam berputar CCW dengan segmen naik 0°–120°, posisi angkat puncak diletakkan pada garis radial 120° diukur searah jarum jam dari titik acuan 0°! Latihan: Ke arah mana kita menandai garis sudut θ bila cam direncanakan berputar searah jarum jam (CW)?</p>
+  <h4>Batas Cakupan</h4><p>Langkah paling krusial agar urutan naik-diam-turun tidak terbalik di mesin nyata.</p>
+  <h4>Keterkaitan</h4><p>Digunakan dalam Bab 10 dan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menandai sudut grafik searah dengan arah putar cam sehingga urutan fase menjadi terbalik!</p>
   </details>
-
   <details>
-  <summary><h3>B. Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Menggambar lingkaran basis R_b dan garis jari-jari pembagi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.2 — B. Menggambar lingkaran basis R_b dan garis jari-jari pembagi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencetakan Profil Cam Radial dari Diagram Perpindahan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pencetakan Profil Cam Radial dari Diagram Perpindahan</li>
-    <li>Pokok lingkaran Basis pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: perubahan warna permukaan, jadwal pemeriksaan berkala, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — pencetakan Profil Cam Radial dari Diagram Perpindahan; lingkaran Basis: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis yang memuat pencetakan Profil Cam Radial dari Diagram Perpindahan: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencetakan Profil Cam Radial dari Diagram Perpindahan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan lingkaran basis berjari-jari R_b dan membagi 360° menjadi sektor sudut sama besar (misal tiap 15° atau 30°).</p>
+  <h4>Poin bahasan</h4><p>Lingkaran basis R_b; jari-jari R(θ) = R_b + s(θ); lingkaran puncak R_b + h.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jari-jari profil pengikut pisau cam radial dihitung secara langsung dari R(θ) = R_b + s(θ), di mana R_b adalah jari-jari lingkaran basis (Norton, 2020, Bab 8, §8.6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambar lingkaran basis berjari-jari R_b, tarik garis radial pada sudut 0°, 30°, 60°, ..., ukur jarak s(θ_i) ke luar dari lingkaran basis, lalu hubungkan titik dengan kurva mulus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk R_b = 40 mm dan s(60°) = 15 mm, titik profil berada tepat pada jarak radial 40 + 15 = 55 mm dari pusat cam! Latihan: Tentukan jarak radial pada θ = 0°, 60°, dan 120° untuk R_b = 35 mm dengan profil SHM h = 24 mm pada β = 120°.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pengikut radial sejajar sumbu (tanpa offset).</p>
+  <h4>Keterkaitan</h4><p>Landasan langsung bagi Bab 10 (koreksi rol).</p>
+  <h4>Kesalahan umum</h4><p>Mengukur jarak s(θ) dari pusat cam O alih-alih dari tepi lingkaran basis R_b.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Perbedaan lingkaran basis, lingkaran prima (prime circle), dan kurva pitch</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.3 — C. Perbedaan lingkaran basis, lingkaran prima (prime circle), dan kurva pitch.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencetakan Profil Cam Radial dari Diagram Perpindahan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pencetakan Profil Cam Radial dari Diagram Perpindahan</li>
-    <li>Pokok lingkaran Basis pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: kapasitas beban dinamis, kapasitas beban dinamis, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (pencetakan Profil Cam Radial dari Diagram Perpindahan; lingkaran Basis: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencetakan Profil Cam Radial dari Diagram Perpindahan dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencetakan Profil Cam Radial dari Diagram Perpindahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan tiga lingkaran konsentris penting saat beralih dari pengikut pisau ke pengikut rol berjari-jari R_r.</p>
+  <h4>Poin bahasan</h4><p>Lingkaran basis R_b (menyinggung profil fisik); lingkaran prima R_p = R_b + R_r; kurva pitch.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk pengikut rol berjari-jari R_r, lingkaran prima berjari-jari R_p = R_b + R_r melalui pusat rol saat pengikut berada di posisi terendah (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan dulu R_b fisik terkecil dari ukuran poros/hub ditambah ketebalan dinding minimum, lalu hitung R_p = R_b + R_r.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika poros cam berjari-jari 12 mm dengan dinding aman minimal 10 mm → R_b = 22 mm; memakai rol R_r = 8 mm memberi lingkaran prima R_p = 22 + 8 = 30 mm! Latihan: Jika langkah h = 20 mm, berapa jari-jari maksimum kurva pitch dan profil fisik cam tersebut?</p>
+  <h4>Batas Cakupan</h4><p>Menjaga ketepatan istilah pada gambar teknik cam.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 10 (offset jari-jari rol).</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan R_r ke atas R_p alih-alih mengurangi R_r dari kurva pitch untuk memperoleh profil fisik cam.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Persamaan koordinat Kartesius profil cam radial untuk CAD/plot</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.4 — D. Persamaan koordinat Kartesius profil cam radial untuk CAD/plot.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencetakan Profil Cam Radial dari Diagram Perpindahan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pencetakan Profil Cam Radial dari Diagram Perpindahan</li>
-    <li>Pokok lingkaran Basis pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: pembanding dua kriteria, pembanding dua kriteria, pemeriksaan orde besaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — pencetakan Profil Cam Radial dari Diagram Perpindahan; lingkaran Basis: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis diambil kasus yang memuat pencetakan Profil Cam Radial dari Diagram Perpindahan, lalu pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan Profil Cam Radial dari Diagram Perpindahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara pencetakan Profil Cam Radial dari Diagram Perpindahan dan lingkaran Basis: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengubah data polar (R(θ), θ) menjadi pasangan titik (x, y) siap dimasukkan ke perangkat lunak gambar CAD.</p>
+  <h4>Poin bahasan</h4><p>x(θ) = (R_b + s(θ))·cos(θ); y(θ) = (R_b + s(θ))·sin(θ) (sesuaikan tanda arah putar).</p>
+  <h4>Definisi &amp; notasi</h4><p>Profil kurva pitch pengikut pisau/rol radial dalam koordinat Kartesius dinyatakan oleh x = (R_p + s(θ))·cos(θ) dan y = (R_p + s(θ))·sin(θ) (Norton, 2020, Bab 8, §8.6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi s(θ) pada tiap kenaikan Δθ = 5° atau 10°, lalu hitung (x, y) dengan kalkulator atau skrip tabel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan R_p = 50 mm, s(90°) = 20 mm: koordinat pusat rol pada 90° adalah x = 70·cos(90°) = 0 mm dan y = 70·sin(90°) = 70 mm! Latihan: Hitung koordinat (x, y) pada θ = 45° jika s(45°) = 10 mm dan R_p = 50 mm.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemrograman G-code CNC (milik rumpun Pemesinan/CNC).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan gambar manual dengan pemodelan digital.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membalik tanda sudut θ menjadi −θ bila sumbu awal diarahkan vertikal y dan putaran CCW.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Latihan membaca kembali diagram s(θ) dari sketsa profil cam</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.5 — E. Latihan membaca kembali diagram s(θ) dari sketsa profil cam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencetakan Profil Cam Radial dari Diagram Perpindahan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pencetakan Profil Cam Radial dari Diagram Perpindahan</li>
-    <li>Pokok lingkaran Basis pada subbab ini</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: satuan tertukar, diameter dalam dan luar tertukar, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (pencetakan Profil Cam Radial dari Diagram Perpindahan; lingkaran Basis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis diambil kasus yang memuat pencetakan Profil Cam Radial dari Diagram Perpindahan, lalu pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan Profil Cam Radial dari Diagram Perpindahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara pencetakan Profil Cam Radial dari Diagram Perpindahan dan lingkaran Basis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membalik proses: diberikan titik koordinat radial cam pada kelipatan 60°, konstruksikan kembali tabel s(θ) dan identifikasi segmen diamnya.</p>
+  <h4>Poin bahasan</h4><p>Baca R(θ_i); hitung R_b = min R(θ_i); hitung s(θ_i) = R(θ_i) − R_b.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lingkaran basis dapat ditemukan secara langsung sebagai lingkaran terbesar yang berpusat di poros dan menyinggung bagian terdalam profil cam (Mabie dan Reinholtz, 1987, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cari nilai radial terkecil R_min (= R_b), kurangkan dari setiap nilai R(θ_i), lalu kenali busur ber-radius konstan sebagai segmen diam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Data R(0°..300°): 40, 40, 52, 64, 64, 52 mm → R_b = 40 mm, sehingga s = 0, 0, 12, 24, 24, 12 mm (langkah h = 24 mm dengan diam bawah dan diam atas!). Latihan: Dari data R = 30, 40, 50, 50, 40, 30 mm, tentukan R_b, h, dan posisi diam atas.</p>
+  <h4>Batas Cakupan</h4><p>Latihan bolak-balik yang menguji pemahaman geometri cam.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menulis nilai R(θ_i) sebagai s(θ_i) tanpa mengurangkan jari-jari basis R_b.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencetakan Profil Cam Radial dari Diagram Perpindahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pencetakan Profil Cam Radial dari Diagram Perpindahan</li>
-    <li>Pokok lingkaran Basis pada subbab ini</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, tanggal serta pemberi persetujuan, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — pencetakan Profil Cam Radial dari Diagram Perpindahan; lingkaran Basis: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis diambil kasus yang memuat pencetakan Profil Cam Radial dari Diagram Perpindahan, lalu pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan Profil Cam Radial dari Diagram Perpindahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis untuk dipakai pada bab berikutnya, "Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pencetakan Profil Cam Radial dari Diagram Perpindahan dan Lingkaran Basis dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 10: Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya; Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya; Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya; Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara menurunkan profil fisik cam (working surface) dari kurva pitch sebagai kurva selubung dalam dari lingkaran-lingkaran rol berjari-jari R_r.</p>
   <details>
-  <summary><h3>A. Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Kurva selubung (envelope) dari keluarga lingkaran rol</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.1 — A. Kurva selubung (envelope) dari keluarga lingkaran rol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Pada akhir subbab, pembaca sanggup membedakan pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: pembanding dua kriteria, catatan pada lembar hitung, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya diambil kasus yang memuat pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan, lalu pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Ke depan, hasilnya diteruskan ke "Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami secara grafis mengapa profil fisik cam bukan sekadar menggeser kurva pitch ke dalam secara radial sebesar R_r.</p>
+  <h4>Poin bahasan</h4><p>Lingkaran rol berpusat di kurva pitch; garis singgung dalam (normal kurva pitch); offset jarak R_r.</p>
+  <h4>Definisi &amp; notasi</h4><p>Profil fisik cam untuk pengikut rol adalah kurva selubung dalam (inner envelope) yang menyinggung seluruh lingkaran berjari-jari R_r yang berpusat di sepanjang kurva pitch (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Plot pusat rol sepanjang kurva pitch, gambar busur lingkaran berjari-jari R_r di tiap titik, lalu tarik kurva halus yang tepat menyinggung sisi dalam semua lingkaran tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada bagian miring yang curam (sudut tekan α besar), titik singgung bergeser ke samping sejauh R_r·sin(α), sehingga profil fisik tampak sedikit lebih &#x27;gemuk&#x27; daripada pengurangan radial murni R − R_r! Latihan: Mengapa tepat pada segmen diam (α = 0°), pengurangan radial murni R − R_r tetap tepat eksak?</p>
+  <h4>Batas Cakupan</h4><p>Aspek penting agar profil fisik cam tidak meleset dari jadwal gerak.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut langsung ke rumus koordinat eksak di 10.B.</p>
+  <h4>Kesalahan umum</h4><p>Menggambar profil fisik cam hanya dengan mengurangi jari-jari rol secara radial lurus di seluruh sudut.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Batas kelengkungan minimum kurva pitch ρ_pitch lebih dari R_r</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.2 — B. Batas kelengkungan minimum kurva pitch ρ_pitch lebih dari R_r.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: arah beban terbalik, pemeriksaan sebelum rakit, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya diambil kasus yang memuat pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengetahui syarat utama mencegah pemotongan balik (undercutting) pada permukaan cembung cam rol.</p>
+  <h4>Poin bahasan</h4><p>Jari-jari kelengkungan ρ; bila ρ_pitch ≤ R_r profil membentuk ujung tajam/simpul (cusp).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk mencegah terjadinya undercutting atau titik lancip (cusp) pada profil cam cembung dengan pengikut rol, jari-jari kelengkungan minimum kurva pitch wajib memenuhi ρ_pitch,min lebih besar dari R_r (Norton, 2020, Bab 8, §8.6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa daerah puncak (hidung cam) tempat kelengkungan paling tajam; bila ρ_pitch ≤ R_r, perbesar lingkaran prima R_p atau perkecil jari-jari rol R_r.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah hidung cam memiliki jari-jari kelengkungan kurva pitch ρ_min = 12 mm; bila dipasang rol berjari-jari R_r = 14 mm (diameter 28 mm), profil akan berpotongan diri (undercut)! Solusi: ganti rol menjadi R_r = 8 mm atau perbesar R_p! Latihan: Berapa jari-jari rol maksimum yang aman bila ρ_pitch,min = 15 mm?</p>
+  <h4>Batas Cakupan</h4><p>Aturan emas pencegahan undercut cam rol.</p>
+  <h4>Keterkaitan</h4><p>Sejalan dengan Bab 11 (sudut tekan) dan Bab 19 (undercut muka rata).</p>
+  <h4>Kesalahan umum</h4><p>Memilih ukuran rol hanya berdasarkan kekuatan bantalan tanpa memeriksa ρ_pitch,min.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Menaksir efek perbesaran R_r terhadap kelengkungan dan sudut tekan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.3 — C. Menaksir efek perbesaran R_r terhadap kelengkungan dan sudut tekan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: rekaman alasan teknis, tanggal serta pemberi persetujuan, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya yang memuat pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami dilema desain: memperbesar R_r menguatkan bantalan namun memperbesar lingkaran prima R_p dan ukuran cam.</p>
+  <h4>Poin bahasan</h4><p>Keseimbangan R_r vs R_p; ruang mesin; percepatan keliling cam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena R_p = R_b + R_r, memperbesar jari-jari rol memaksa pembesaran ukuran cam secara keseluruhan bila ketebalan dinding basis R_b dijaga tetap (Mabie dan Reinholtz, 1987, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan dua kandidat R_r (misal 6 mm dan 12 mm) pada R_b tetap untuk melihat perubahan R_p dan sudut tekan maksimum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada R_b = 30 mm, mengganti rol dari R_r = 6 mm ke R_r = 12 mm menaikkan R_p dari 36 mm menjadi 42 mm — justru ikut membantu menurunkan sudut tekan α! Latihan: Sebutkan satu dampak negatif bila R_r diperbesar terlalu ekstrem pada ruang kerja terbatas.</p>
+  <h4>Batas Cakupan</h4><p>Panduan keseimbangan dimensi praktis.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 10 dengan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengira R_r yang lebih kecil selalu memungkinkan ukuran cam yang lebih kuat terhadap beban kejut.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Kasus khusus bagian cekung profil cam rol</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.4 — D. Kasus khusus bagian cekung profil cam rol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: lebar muka (mm), torsi terpasang (N·m), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya yang memuat pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengamati bahwa pada sisi cekung cam (seperti transisi naik), profil fisik selalu berjari-jari lebih besar dari R_r sehingga tak mungkin undercut cembung.</p>
+  <h4>Poin bahasan</h4><p>Sisi cekung: pusat kelengkungan di luar cam; ρ_cam = ρ_pitch + R_r.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada bagian cekung kurva pitch, titik singgung selubung berada di sisi dalam sehingga jari-jari kelengkungan profil fisik justru bertambah sebesar R_r (ρ_cam = ρ_pitch + R_r) (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bedakan tanda kelengkungan: cembung (ρ_cam = ρ_pitch − R_r, rawan undercut!) vs cekung (ρ_cam = ρ_pitch + R_r, selalu aman terhadap cusp cembung!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila kelengkungan cekung kurva pitch adalah 25 mm dan R_r = 8 mm, kelengkungan profil fisik menjadi 25 + 8 = 33 mm! Latihan: Pada bagian cembung ber-ρ_pitch = 25 mm dengan rol sama, berapa kelengkungan profil fisiknya?</p>
+  <h4>Batas Cakupan</h4><p>Catatan geometris penting saat memverifikasi profil.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi 10.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengurangkan R_r pada bagian cekung sehingga salah mendiagnosis risiko cusp.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Latihan menguji batas rol aman dari jari-jari kelengkungan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.5 — E. Latihan menguji batas rol aman dari jari-jari kelengkungan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: faktor beban aplikasi, koefisien gesek permukaan kontak, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya diambil kasus yang memuat pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Persamaan Kerja, lalu pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kelayakan tiga pilihan diameter rol katalog (12, 20, dan 28 mm) terhadap kurva pitch ber-ρ_min = 11 mm.</p>
+  <h4>Poin bahasan</h4><p>Konversi diameter ke jari-jari R_r; bandingkan R_r vs ρ_min; margin keamanan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam praktik perancangan, jari-jari rol dipilih sedikit lebih kecil dari ρ_pitch,min dengan menyisakan margin keamanan minimal 2–3 mm guna menghindari tegangan kontak berlebihan (Norton, 2020, Bab 8, §8.6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah tiap diameter katalog menjadi R_r = D/2, cek syarat R_r kurang dari ρ_min, lalu pilih rol terbesar yang masih lulus margin aman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk ρ_min = 11 mm: rol Ø12 mm (R_r = 6 mm, margin 5 mm → AMAN); rol Ø20 mm (R_r = 10 mm, margin 1 mm → batas kritis); rol Ø28 mm (R_r = 14 mm → UNDERCUT!). Latihan: Pilih diameter rol katalog terbaik bila ρ_min = 16 mm dan opsi katalog adalah Ø16, Ø24, Ø32, dan Ø40 mm.</p>
+  <h4>Batas Cakupan</h4><p>Latihan rekayasa praktis.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 11 (sudut tekan).</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan diameter D langsung dengan jari-jari kelengkungan ρ_min tanpa membagi 2.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: margin terhadap batas izin, pemeriksaan tegangan yang terjadi, ukuran akhir siap gambar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat Grashof menentukan batang yang dapat berputar penuh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: nomor tabel dan edisi standar, nomor tabel dan edisi standar, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya untuk dipakai pada bab berikutnya, "Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Jari-Jari Rol Pengikut terhadap Profil Cam Sebenarnya: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 11: Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut; Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut; Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut; Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas sudut tekan α — sudut antara garis gaya normal kontak dan arah gerak pengikut — yang harus dibatasi agar pengikut tidak macet (jamming).</p>
   <details>
-  <summary><h3>A. Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Definisi sudut tekan α dan komponen gaya samping</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.1 — A. Definisi sudut tekan α dan komponen gaya samping.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sudut Tekan Cam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk sudut Tekan Cam</li>
-    <li>Pokok batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: sudut tekan (derajat), kekasaran permukaan Ra (µm), sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — sudut Tekan Cam; batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut diambil kasus yang memuat sudut Tekan Cam, lalu sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sudut Tekan Cam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut. Ke depan, hasilnya diteruskan ke "Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa gaya normal F dari cam terpecah menjadi gaya angkat F·cos(α) dan gaya dorong samping merugikan F·sin(α).</p>
+  <h4>Poin bahasan</h4><p>Sudut tekan α; F_dorong = F·cos(α); F_samping = F·sin(α); risiko macet di pemandu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sudut tekan α adalah sudut antara garis kerja gaya normal kontak pada kurva pitch dan sumbu gerak translasi pengikut (Norton, 2020, Bab 8, §8.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uraikan vektor gaya normal F menjadi komponen sejajar sumbu gerak (berguna) dan tegak lurus sumbu gerak (menimbulkan gesekan pada panduan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika gaya kontak F = 200 N dan sudut tekan α = 30°, gaya angkat berguna tinggal 200·cos(30°) = 173,2 N sementara gaya dorong samping yang menggesek pemandu sudah 200·sin(30°) = 100 N! Latihan: Hitung gaya samping bila α membengkak menjadi 60° pada gaya angkat berguna yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Konsep paling kritis bagi kelancaran gerak pengikut translasi.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan alasan pemilihan muka rata di Bab 2.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira sudut tekan hanya memengaruhi estetika profil cam tanpa dampak gaya samping.</p>
   </details>
-
   <details>
-  <summary><h3>B. Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>B. Rumus sudut tekan pengikut rol sejajar sumbu (tan α = (ds/dθ)/(R_p + s))</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.2 — B. Rumus sudut tekan pengikut rol sejajar sumbu (tan α = (ds/dθ)/(R_p + s)).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sudut Tekan Cam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk sudut Tekan Cam</li>
-    <li>Pokok batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: pengaruh beban kejut, kondisi tumpuan ujung, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — sudut Tekan Cam; batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut Tekan Cam dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sudut Tekan Cam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan dan mengevaluasi sudut tekan sesaat α(θ) dari turunan perpindahan ds/dθ dan jarak radial R_p + s.</p>
+  <h4>Poin bahasan</h4><p>tan(α) = (ds/dθ) / (R_p + s); hubungan langsung dengan ukuran R_p.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk pengikut rol translasi radial tanpa offset, sudut tekan memenuhi tan(α) = (ds/dθ) / (R_p + s(θ)) (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung kemiringan v/ω = ds/dθ pada sudut θ, bagi dengan jari-jari sesaat R_p + s(θ), lalu ambil arctan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada R_p = 40 mm, h = 20 mm, SHM β = 120° = 2,094 rad: di titik tengah θ = 60° berlaku s = 10 mm dan ds/dθ = (π/2)(20/2,094) = 15,0 mm/rad → tan(α) = 15/50 = 0,30 → α ≈ 16,7° (sangat aman!). Latihan: Hitung α di titik tengah bila R_p diperkecil menjadi 20 mm.</p>
+  <h4>Batas Cakupan</h4><p>Rumus inti perancangan ukuran minimum cam.</p>
+  <h4>Keterkaitan</h4><p>Digunakan untuk menghitung R_p,min di 11.C.</p>
+  <h4>Kesalahan umum</h4><p>Memakai kecepatan v (mm/s) alih-alih ds/dθ (mm/rad) di dalam pembilang rumus tan(α).</p>
   </details>
-
   <details>
-  <summary><h3>C. Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>C. Batas praktis sudut tekan maksimum (α_max ≤ 30°)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.3 — C. Batas praktis sudut tekan maksimum (α_max ≤ 30°).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sudut Tekan Cam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk sudut Tekan Cam</li>
-    <li>Pokok batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pemilihan ukuran awal dari tabel, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — sudut Tekan Cam; batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut Tekan Cam dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sudut Tekan Cam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memahami aturan baku perancangan mesin: sudut tekan maksimal umumnya dibatasi ≤ 30° untuk pengikut translasi.</p>
+  <h4>Poin bahasan</h4><p>Batas translasi ≤ 30°; batas osilasi (lengan ayun) ≤ 35°–45°; cara memperbaiki α terlalu besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sebagai aturan baku desain mesin, sudut tekan maksimum α_max sebaiknya tidak melampaui 30° untuk pengikut translasi guna mencegah kemacetan gesek pada pemandu (Norton, 2020, Bab 8, §8.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila α_max melampaui 30°, gunakan satu dari tiga perbaikan: (1) perbesar lingkaran prima R_p; (2) perbesar sudut fase β; (3) perkecil langkah h.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika perhitungan awal memberi α_max = 42°, menaikkan lingkaran prima R_p dari 25 mm ke 45 mm langsung menurunkan tan(α) hampir separuhnya sehingga α_max turun di bawah 26°! Latihan: Sebutkan dua cara lain menurunkan α_max selain memperbesar R_p.</p>
+  <h4>Batas Cakupan</h4><p>Aturan baku yang sering dipakai dalam soal desain.</p>
+  <h4>Keterkaitan</h4><p>Menjadi rujukan utama pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan α_max = 50° karena mengira pelumas yang bagus sudah cukup mencegah kemacetan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>D. Peran offset (eksentrisitas e) pada pengikut rol</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.4 — D. Peran offset (eksentrisitas e) pada pengikut rol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sudut Tekan Cam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk sudut Tekan Cam</li>
-    <li>Pokok batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut pada subbab ini</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kolom putaran atau ukuran, daerah larangan ekstrapolasi, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — sudut Tekan Cam; batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut diambil kasus yang memuat sudut Tekan Cam, lalu sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sudut Tekan Cam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melihat bahwa menggeser sumbu pengikut sedikit sebesar e terhadap pusat cam dapat menurunkan α pada segmen naik (meski menaikkan pada segmen turun).</p>
+  <h4>Poin bahasan</h4><p>Rumus tan(α) = (ds/dθ − e) / √((R_p + s)² − e²); kompensasi naik vs turun.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penggunaan eksentrisitas (offset) e menggeser sudut tekan menurut tan(α) = (ds/dθ − e) / (s + √(R_p² − e²)), sehingga memperkecil α pada sisi naik saat beban dorong terbesar (Norton, 2020, Bab 8, §8.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih arah offset e searah sisi naik (v positif) sehingga nilai pembilang berkurang selama fase dorong berat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin dengan gaya dorong naik sangat besar dan beban turun ringan, offset e = 8 mm dapat menurunkan α_max saat naik sebesar 8°–10° tanpa memperbesar ukuran cam! Latihan: Apa kerugian offset e bila mesin harus berputar dua arah (reversible)?</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan teknik optimasi klasik sudut tekan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi 11.B.</p>
+  <h4>Kesalahan umum</h4><p>Memasang offset e terlalu besar sehingga justru membuat sudut tekan pada segmen turun melampaui 45°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>E. Latihan mencari lingkaran prima minimum R_p,min agar α ≤ 30°</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.5 — E. Latihan mencari lingkaran prima minimum R_p,min agar α ≤ 30°.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sudut Tekan Cam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk sudut Tekan Cam</li>
-    <li>Pokok batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: pencatatan angka penentu, batas defleksi fungsional, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — sudut Tekan Cam; batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut yang memuat sudut Tekan Cam: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sudut Tekan Cam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut Tekan Cam dan Batas Kemiringan Sisi Profil terhadap Arah Gerak Pengikut untuk dipakai pada bab berikutnya, "Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung R_p,min untuk hukum gerak sikloidal dengan h = 30 mm dan β = 90° (π/2 rad).</p>
+  <h4>Poin bahasan</h4><p>Dekati posisi puncak di θ = β/2 (s = h/2, ds/dθ = 2h/β); cek α_max ≤ 30°.</p>
+  <h4>Definisi &amp; notasi</h4><p>Taksiran awal lingkaran prima minimum dapat dihitung dari syarat tan(30°) = 0,5774 pada titik kecepatan maksimum pengikut (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setel (2h/β)/(R_p + h/2) ≤ tan(30°) = 0,5774, lalu selesaikan untuk R_p dan bulatkan ke atas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk h = 30 mm, β = π/2 ≈ 1,571 rad: ds/dθ_max = 60/1,571 = 38,2 mm/rad. Maka R_p + 15 ≥ 38,2 / 0,5774 = 66,2 mm → R_p,min ≈ 51,2 mm (pilih R_p = 55 mm)! Latihan: Hitung R_p,min serupa bila sudut naik diperlebar menjadi β = 120°.</p>
+  <h4>Batas Cakupan</h4><p>Latihan desain paling penting pada cam radial.</p>
+  <h4>Keterkaitan</h4><p>Langsung digunakan kembali pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengurangkan s(β/2) = h/2 dari hasil pembagian (ds/dθ)/tan(30°).</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 12: Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan; Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan; Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan; Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menjelaskan fenomena berbahaya cam jump (pengikut terlepas dari permukaan cam saat percepatan negatif) dan cara menghitung gaya pegas minimum.</p>
   <details>
-  <summary><h3>A. Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Mengapa pengikut bisa terlepas dari cam pada kecepatan tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.1 — A. Mengapa pengikut bisa terlepas dari cam pada kecepatan tinggi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Pada akhir subbab, pembaca sanggup membedakan kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dari peran Pegas Penahan: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar</li>
-    <li>Pokok peran Pegas Penahan pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: interpolasi antarbaris, baris beban terdekat, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar; peran Pegas Penahan: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan diambil kasus yang memuat kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar, lalu kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Ke depan, hasilnya diteruskan ke "Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami mekanisme fisis cam jump: saat cam melambat cepat di paruh akhir angkatan, pegas yang lemah kalah oleh gaya inersia m·|a_neg|.</p>
+  <h4>Poin bahasan</h4><p>Gaya kontak N = F_pegas + F_beban + m·a; syarat kontak positif N lebih besar dari 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada cam tertutup gaya (force-closed), cam jump terjadi apabila gaya kontak normal N turun menjadi nol akibat percepatan negatif melebihi kemampuan pegas menahan massa pengikut (Norton, 2020, Bab 8, §8.8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis keseimbangan gaya vertikal N − F_pegas − m·a = 0, lalu periksa saat percepatan a bernilai negatif terbesar (a = −|a_min|).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika massa pengikut m = 0,5 kg dan percepatan negatif puncak a = −40 m/s², maka gaya inersia yang menarik pengikut lepas dari cam adalah m·|a| = 20 N! Bila gaya pegas di posisi tersebut hanya 15 N, pengikut PASTI melompat! Latihan: Sebutkan dua akibat buruk cam jump pada umur mekanisme.</p>
+  <h4>Batas Cakupan</h4><p>Tingkat pengantar tanpa analisis dinamika pegas gelombang (spring surge).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 8.B dengan pemilihan pegas.</p>
+  <h4>Kesalahan umum</h4><p>Mengira cam jump hanya terjadi akibat permukaan cam yang kasar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Menghitung gaya pegas minimum F_s pada titik percepatan negatif terbesar</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.2 — B. Menghitung gaya pegas minimum F_s pada titik percepatan negatif terbesar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Pada akhir subbab, pembaca sanggup membedakan kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dari peran Pegas Penahan: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar</li>
-    <li>Pokok peran Pegas Penahan pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: batas defleksi fungsional, tegangan luluh material, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar; peran Pegas Penahan: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan yang memuat kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan gaya prategang pegas F₀ dan kekakuan pegas k_s agar F_s(s) ≥ (1,2–1,5)·m·|a_neg|.</p>
+  <h4>Poin bahasan</h4><p>F_s(s) = F₀ + k_s·s; faktor keamanan kontak 1,2–1,5; beban gravitasi m·g.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk mencegah cam jump, gaya pegas sesaat F_s = F₀ + k_s·s harus melebihi gaya inersia negatif m·|a_neg| dengan faktor keamanan yang memadai (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan |a_neg| maksimum, hitung m·|a_neg|, kalikan faktor keamanan 1,25 (atau 1,5), lalu tambahkan bila ada gesekan/beban luar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada m = 0,4 kg dan a_neg = −50 m/s² di s = 20 mm: kebutuhan gaya minimum adalah 0,4 × 50 = 20 N; memakai faktor keamanan 1,5 memberi target gaya pegas ≥ 30 N di posisi tersebut! Latihan: Berapa gaya pegas minimum bila massa pengikut digandakan menjadi m = 0,8 kg?</p>
+  <h4>Batas Cakupan</h4><p>Asumsi pegas ideal tanpa gesekan pemandu besar.</p>
+  <h4>Keterkaitan</h4><p>Digunakan dalam Bab 16 (katup sederhana).</p>
+  <h4>Kesalahan umum</h4><p>Memilih pegas hanya di posisi diam bawah (s = 0) tanpa memeriksa gaya pegas di posisi puncak percepatan negatif.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Menaksir kecepatan putar lompat ω_jump dari parameter pegas</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.3 — C. Menaksir kecepatan putar lompat ω_jump dari parameter pegas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar</li>
-    <li>Pokok peran Pegas Penahan pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: pola kegagalan tipikal, bunyi tidak normal, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar; peran Pegas Penahan: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Melihat bahwa karena gaya inersia sebanding dengan ω², selalu ada satu kecepatan putar kritis ω_jump di mana pengikut mulai terlepas.</p>
+  <h4>Poin bahasan</h4><p>F_s = m·ω²·|s&#x27;&#x27;(θ)|; ω_jump = √(F_s / (m·|s&#x27;&#x27;|)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan sudut lompat ω_jump pada sudut θ memenuhi F_s(θ) = m·ω_jump²·|s&#x27;&#x27;(θ)| sehingga ω_jump berbanding lurus dengan akar gaya pegas (Rattan, 2014, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung nilai minimum dari √(F_s(θ) / (m·|s&#x27;&#x27;(θ)|)) pada wilayah dengan s&#x27;&#x27;(θ) negatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika di sudut θ = 90° berlaku F_s = 36 N, m = 0,5 kg, dan |s&#x27;&#x27;| = 0,08 m/rad²: ω_jump = √(36 / (0,5·0,08)) = √900 = 30 rad/s (≈ 286 rpm)! Latihan: Berapa putaran ω_jump baru jika gaya pegas dinaikkan 4 kali lipat menjadi 144 N?</p>
+  <h4>Batas Cakupan</h4><p>Taksiran satu titik pengantar.</p>
+  <h4>Keterkaitan</h4><p>Memperlihatkan mengapa menaikkan rpm tanpa memperkuat pegas sangat berbahaya.</p>
+  <h4>Kesalahan umum</h4><p>Mengira menggandakan gaya pegas akan menggandakan kecepatan lompat (sebenarnya hanya ×√2 ≈ 1,414!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Tiga cara praktis menaikkan kecepatan kerja aman</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.4 — D. Tiga cara praktis menaikkan kecepatan kerja aman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar</li>
-    <li>Pokok peran Pegas Penahan pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: kode seri katalog, batas putaran katalog, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar; peran Pegas Penahan: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan diambil kasus yang memuat kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar, lalu kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan tiga strategi: (1) mengurangi massa pengikut m, (2) memperkuat pegas k_s/F₀, (3) mengganti hukum gerak agar |a_neg| turun.</p>
+  <h4>Poin bahasan</h4><p>Kurangi m (material ringan); naikkan F_s; beralih dari sikloidal/parabolik ke profil yang optimal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Meringankan massa pengikut m menurunkan gaya inersia sekaligus menaikkan batas ω_jump tanpa memperbesar keausan gaya pegas pada kecepatan rendah (Norton, 2020, Bab 8, §8.8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi urutan prioritas: selalu ringankan massa bergerak lebih dulu sebelum sekadar menaikkan kekakuan pegas secara ekstrem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengganti batang pengikut baja (0,6 kg) menjadi paduan aluminium (0,2 kg) menurunkan gaya inersia hingga 1/3 sehingga menaikkan kecepatan lompat ω_jump sebesar √3 ≈ 1,73 kali! Latihan: Mengapa memperkeras pegas terlalu ekstrem justru mempercepat keausan cam di Bab 13?</p>
+  <h4>Batas Cakupan</h4><p>Pertimbangan rekayasa menyeluruh.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung Bab 12 dengan Bab 13 (keausan).</p>
+  <h4>Kesalahan umum</h4><p>Selalu menyelesaikan masalah cam jump hanya dengan memasang pegas yang jauh lebih kaku.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Latihan menghitung ω_jump pada satu titik puncak negatif</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.5 — E. Latihan menghitung ω_jump pada satu titik puncak negatif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar</li>
-    <li>Pokok peran Pegas Penahan pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, toleransi selisih persen, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar; peran Pegas Penahan: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung kecepatan lompat rpm untuk pengikut SHM bermassa 0,25 kg, h = 20 mm, β = 120° dengan gaya pegas 25 N.</p>
+  <h4>Poin bahasan</h4><p>s&#x27;&#x27; = −(π²/2)(h/β²); konversi ω ke rpm memakai N = 60ω/(2π).</p>
+  <h4>Definisi &amp; notasi</h4><p>Integrasi rumus percepatan SHM dengan batas gaya pegas langsung menghasilkan batas rpm aman pengoperasian cam (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung |s&#x27;&#x27;| di θ = β, evaluasi ω_jump = √(F_s/(m|s&#x27;&#x27;|)), lalu konversi ke rpm.</p>
+  <h4>Contoh &amp; latihan</h4><p>h = 0,02 m, β = 2π/3 ≈ 2,094 rad → |s&#x27;&#x27;| = (π²/2)·0,02/2,094² = 0,0225 m/rad². ω_jump = √(25 / (0,25·0,0225)) = √4444 ≈ 66,67 rad/s ≈ 637 rpm! Latihan: Hitung ulang rpm lompat aman bila diberi faktor keamanan gaya 1,5.</p>
+  <h4>Batas Cakupan</h4><p>Latihan hitungan lengkap cam jump.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 13 (keausan cam).</p>
+  <h4>Kesalahan umum</h4><p>Lupa membagi m·|s&#x27;&#x27;| dengan benar atau lupa mengubah rad/s menjadi rpm.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Pada akhir subbab, pembaca sanggup membedakan kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dari peran Pegas Penahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar</li>
-    <li>Pokok peran Pegas Penahan pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, satuan tertukar, koreksi setempat yang sah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar; peran Pegas Penahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan untuk dipakai pada bab berikutnya, "Kriteria Keausan Cam dan Pengikut Tingkat Pengantar". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kecepatan Lompat Cam (Cam Jump) Tingkat Pengantar dan Peran Pegas Penahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat Grashof menentukan batang yang dapat berputar penuh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 13: Kriteria Keausan Cam dan Pengikut Tingkat Pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui kriteria Keausan Cam dan Pengikut Tingkat Pengantar; Kriteria Keausan Cam dan Pengikut Tingkat Pengantar; Kriteria Keausan Cam dan Pengikut Tingkat Pengantar; Kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas penyebab keausan kontak permukaan cam-pengikut, tegangan kontak Hertz tingkat pengantar, serta peran pelumasan dan kekerasan material.</p>
   <details>
-  <summary><h3>A. Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Tiga mode keausan utama pada pasangan cam-pengikut</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.1 — A. Tiga mode keausan utama pada pasangan cam-pengikut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kriteria Keausan Cam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kriteria Keausan Cam</li>
-    <li>Pokok pengikut Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: syarat pelumasan awal, ketersediaan suku cadang, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (kriteria Keausan Cam; pengikut Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kriteria Keausan Cam dan Pengikut Tingkat Pengantar diambil kasus yang memuat kriteria Keausan Cam, lalu kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kriteria Keausan Cam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Ke depan, hasilnya diteruskan ke "Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kriteria Keausan Cam dan Pengikut Tingkat Pengantar dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali keausan abrasif, adhesif (scuffing), dan kelelahan permukaan (pitting) akibat beban siklik berulang.</p>
+  <h4>Poin bahasan</h4><p>Pitting (kelelahan Hertz); adhesif (kurang pelumas); abrasif (partikel kotoran).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kegagalan kelelahan permukaan (pitting) pada cam terjadi akibat tegangan kontak tekan berulang pada dan tepat di bawah permukaan kontak (Norton, 2020, Bab 8, §8.9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Amati bentuk kerusakan: lubang-lubang kecil mengelupas → pitting (beban kontak berlebih); goresan sejajar gerak → abrasif; bekas leleh/robek → adhesif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada cam katup otomotif yang berputar jutaan kali, bahkan gaya kontak pegas yang aman dari cam jump tetap dapat memicu pitting bila jari-jari kelengkungan hidung cam terlalu kecil! Latihan: Mengapa memperbesar kekerasan permukaan cam efektif memperlambat keausan pitting?</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan pengantar tanpa perhitungan umur lelah detail (ranah Elemen Mesin).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi tradeoff gaya pegas dari Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira keausan cam hanya terjadi saat pengikut berkecepatan tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Faktor yang memperbesar tegangan kontak Hertz pada cam</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.2 — B. Faktor yang memperbesar tegangan kontak Hertz pada cam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kriteria Keausan Cam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kriteria Keausan Cam</li>
-    <li>Pokok pengikut Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: pembanding dua kriteria, toleransi selisih persen, kondisi batas idealisasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — kriteria Keausan Cam; pengikut Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kriteria Keausan Cam dan Pengikut Tingkat Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kriteria Keausan Cam dan Pengikut Tingkat Pengantar diambil kasus yang memuat kriteria Keausan Cam, lalu kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kriteria Keausan Cam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kriteria Keausan Cam dan Pengikut Tingkat Pengantar dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara kriteria Keausan Cam dan pengikut Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengetahui hubungan kualitatif tegangan kontak σ_c ∝ √(F / (L · R_eq)) antara gaya normal F, lebar muka L, dan kelengkungan ekuivalen R_eq.</p>
+  <h4>Poin bahasan</h4><p>Beban F; lebar kontak L; jari-jari kelengkungan ekuivalen 1/R_eq = 1/R_r + 1/ρ_cam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menurut teori kontak Hertz untuk dua silinder sejajar, tegangan tekan maksimum berbanding lurus dengan √(F / (L · R_eq)) (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menurunkan tegangan kontak: perkecil gaya F, perbesar lebar muka cam L, atau perbesar jari-jari kelengkungan hidung cam ρ_cam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika lebar cam L digandakan dari 10 mm menjadi 20 mm (gaya F tetap), tegangan kontak Hertz turun sebesar 1/√2 ≈ 0,707 (turun hampir 30%!)! Latihan: Bagaimana berubahnya tegangan kontak jika gaya pegas F diperbesar 4 kali lipat?</p>
+  <h4>Batas Cakupan</h4><p>Bentuk proporsional pengantar tanpa konstanta Poisson detail.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan geometri Bab 10 dengan umur keausan.</p>
+  <h4>Kesalahan umum</h4><p>Mengira menggandakan lebar cam L menurunkan tegangan kontak sebesar 50% (seharusnya hanya ×1/√2!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Peran kecepatan luncur dan rasio pelumasan pada muka rata</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.3 — C. Peran kecepatan luncur dan rasio pelumasan pada muka rata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kriteria Keausan Cam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kriteria Keausan Cam</li>
-    <li>Pokok pengikut Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: satuan tertukar, diameter dalam dan luar tertukar, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — kriteria Keausan Cam; pengikut Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kriteria Keausan Cam dan Pengikut Tingkat Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kriteria Keausan Cam dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kriteria Keausan Cam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gaya inersia dinamik lahir dari percepatan tiap batang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Melihat perbedaan ketahanan aus antara kontak gelinding murni (rol) dan kontak luncur (muka rata).</p>
+  <h4>Poin bahasan</h4><p>Rol mengurangi kecepatan luncur; muka rata butuh pelumas tekanan ekstrem (EP) dan pelapisan keras.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengikut muka rata mengalami gesekan luncur kontinu sehingga sangat bergantung pada lapisan film pelumas dan pasangan material tahan aus (Mabie dan Reinholtz, 1987, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan pasokan oli/gemuk mencapai titik kontak di sudut tekan puncak dan hindari pasangan dua logam identik yang sama-sama lunak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cam baja keras yang dipasangkan dengan pengikut besi tuang atau baja diperkeras berlapis fosfat jauh lebih tahan scuffing dibanding dua baja lunak identik! Latihan: Mengapa putaran sangat lambat pada pengikut muka rata justru menyulitkan pembentukan film oli hidrodinamik?</p>
+  <h4>Batas Cakupan</h4><p>Detail pelumasan dibahas lebih dalam pada rumpun Tribologi.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan kembali keunggulan rol dari Bab 2.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira pelumasan hanya dibutuhkan pada mesin berkecepatan tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Mengamati lokasi paling rawan aus (hidung cam)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.4 — D. Mengamati lokasi paling rawan aus (hidung cam).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kriteria Keausan Cam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kriteria Keausan Cam</li>
-    <li>Pokok pengikut Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, tanggal serta pemberi persetujuan, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (kriteria Keausan Cam; pengikut Tingkat Pengantar: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kriteria Keausan Cam dan Pengikut Tingkat Pengantar diambil kasus yang memuat kriteria Keausan Cam, lalu kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kriteria Keausan Cam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kriteria Keausan Cam dan Pengikut Tingkat Pengantar dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa puncak (hidung) cam memiliki kelengkungan cembung paling kecil sekaligus gaya pegas mendekati maksimum.</p>
+  <h4>Poin bahasan</h4><p>Dua faktor bertumpuk di hidung cam: ρ_cam minimum dan F_pegas tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada cam pelat, daerah hidung (puncak angkatan) umumnya menjadi titik paling kritis terhadap keausan pitting karena memiliki kelengkungan paling tajam (Norton, 2020, Bab 8, §8.9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi selalu nilai σ_c di dua tempat: di θ = θ_puncak (ρ kecil) dan di sudut percepatan positif maksimum (gaya F total maksimum).</p>
+  <h4>Contoh &amp; latihan</h4><p>Meskipun gaya total F maksimum mungkin terjadi pada awal segmen naik (F_s + m·a_max), kelengkungan hidung cam yang sangat kecil pada puncak sering membuat tegangan kontak di hidung jauh lebih besar! Latihan: Mengapa memperhalus puncak cam dengan jari-jari R_b lebih besar dapat membantu menurunkan keausan hidung?</p>
+  <h4>Batas Cakupan</h4><p>Panduan inspeksi praktis komponen cam.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman Bab 10.B.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengecek kekuatan cam pada posisi gaya total terbesar tanpa mengecek hidung cam.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Latihan menilai dampak perubahan desain terhadap keausan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.5 — E. Latihan menilai dampak perubahan desain terhadap keausan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kriteria Keausan Cam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk kriteria Keausan Cam</li>
-    <li>Pokok pengikut Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: gaya tangensial (N), torsi terpasang (N·m), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — kriteria Keausan Cam; pengikut Tingkat Pengantar: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kriteria Keausan Cam dan Pengikut Tingkat Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kriteria Keausan Cam dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kriteria Keausan Cam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan dampak persentase terhadap tegangan kontak saat lebar L, gaya F, dan ρ_cam diubah.</p>
+  <h4>Poin bahasan</h4><p>Skenario A: L naik 2×; Skenario B: F turun 20%; Skenario C: keduanya bersama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Proporsionalitas σ_c ∝ √(F / (L · R_eq)) memungkinkan penilaian cepat efektivitas perbaikan desain terhadap keausan (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung faktor pengali baru √(F_rasio / (L_rasio · R_rasio)) dibandingkan desain awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika F diturunkan 20% (rasio 0,8) dan L diperlebar 25% (rasio 1,25), faktor tegangan kontak menjadi √(0,8 / 1,25) = √0,64 = 0,80 (turun 20%!). Latihan: Hitung faktor tegangan kontak jika R_eq turun separuhnya (0,5) sementara F dan L tetap.</p>
+  <h4>Batas Cakupan</h4><p>Latihan perbandingan desain pengantar.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 14 (kesalahan memilih hukum gerak).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rasio linear F/L tanpa tanda akar kuadrat.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kriteria Keausan Cam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk kriteria Keausan Cam</li>
-    <li>Pokok pengikut Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: rentang putaran operasi, pengaruh beban kejut, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — kriteria Keausan Cam; pengikut Tingkat Pengantar: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kriteria Keausan Cam dan Pengikut Tingkat Pengantar diambil kasus yang memuat kriteria Keausan Cam, lalu kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kriteria Keausan Cam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kriteria Keausan Cam dan Pengikut Tingkat Pengantar dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kriteria Keausan Cam dan Pengikut Tingkat Pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kriteria Keausan Cam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kriteria Keausan Cam</li>
-    <li>Pokok pengikut Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: ukuran akhir siap gambar, pembulatan ukuran ke standar, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — kriteria Keausan Cam; pengikut Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kriteria Keausan Cam dan Pengikut Tingkat Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kriteria Keausan Cam dan Pengikut Tingkat Pengantar yang memuat kriteria Keausan Cam: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kriteria Keausan Cam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kriteria Keausan Cam dan Pengikut Tingkat Pengantar hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kriteria Keausan Cam dan Pengikut Tingkat Pengantar untuk dipakai pada bab berikutnya, "Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kriteria Keausan Cam dan Pengikut Tingkat Pengantar: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan mekanisme dihitung dari link dan joint); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 14: Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan; Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan; Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan; Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menunjukkan mengapa dua kurva perpindahan s(θ) yang tampak hampir sama persis dapat menghasilkan perbedaan percepatan dan getaran yang sangat drastis.</p>
   <details>
-  <summary><h3>A. Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Kemiripan visual s(θ) antara SHM, parabolik, dan sikloidal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.1 — A. Kemiripan visual s(θ) antara SHM, parabolik, dan sikloidal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: syarat pembatal keputusan, tanggal serta pemberi persetujuan, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan diambil kasus yang memuat kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir, lalu kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan. Ke depan, hasilnya diteruskan ke "Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir dan Alasan Teknisnya, kekeliruan khas pembaca adalah tertukar antara kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir dan alasan Teknisnya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan selisih tinggi maksimum s(θ) antara ketiga kurva yang hanya berselisih beberapa persen dari h.</p>
+  <h4>Poin bahasan</h4><p>Pada u = 0,25: SHM 0,146h, parabolik 0,125h, sikloidal 0,091h, 3-4-5 0,104h.</p>
+  <h4>Definisi &amp; notasi</h4><p>Secara visual, kurva perpindahan s(θ) dari hukum parabolik, SHM, sikloidal, dan polinom 3-4-5 terlihat sangat berdekatan meskipun turunan kedua dan ketiganya berbeda jauh (Norton, 2020, Bab 8, §8.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jangan pernah menilai kehalusan cam dari grafik s(θ) — selalu plot dan periksa grafik a(θ) serta lonjakan jerk!</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk langkah h = 20 mm, selisih tinggi di seperempat segmen antara SHM (2,93 mm) dan parabolik (2,50 mm) hanya 0,43 mm, namun parabolik melonjak 2×a_max tepat di tengah langkah! Latihan: Hitung selisih tinggi (dalam mm) antara sikloidal dan 3-4-5 pada u = 0,25 untuk h = 20 mm.</p>
+  <h4>Batas Cakupan</h4><p>Peringatan visual terpenting bagi perancang pemula.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 4–7.</p>
+  <h4>Kesalahan umum</h4><p>Memilih hukum gerak hanya karena kurva s(θ)-nya &#x27;tampak mulus&#x27; di layar CAD.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Mengapa memperhalus secara manual dengan busur lingkaran bisa merusak a(θ)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.2 — B. Mengapa memperhalus secara manual dengan busur lingkaran bisa merusak a(θ).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan. Pada akhir subbab, pembaca sanggup membedakan kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: lebar muka (mm), sudut tekan (derajat), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan diambil kasus yang memuat kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi, lalu kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi, Simbol, dan Satuannya, kekeliruan khas pembaca adalah tertukar antara kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi dan simbol, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bahwa menyambung dua garis lurus dengan busur lingkaran hanya menjaga C¹, tetapi tetap memicu lompatan percepatan.</p>
+  <h4>Poin bahasan</h4><p>Fillet busur melengkung = C¹ saja; lonjakan a di titik singgung garis-busur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menyambung segmen lurus dan diam dengan fillet busur lingkaran selalu meninggalkan diskontinuitas kelengkungan sehingga menghasilkan lonjakan percepatan tajam (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu gunakan fungsi hukum gerak parametrik utuh (sikloidal atau 3-4-5) ketimbang menggambar sketsa gabungan garis dan fillet manual.</p>
+  <h4>Contoh &amp; latihan</h4><p>Meskipun sambungan garis lurus + busur terlihat halus secara mata (C¹), kelengkungannya melompat dari 0 ke 1/R secara instan — setara dengan menabrakkan pengikut ke dinding! Latihan: Jelaskan perbedaan kontinuitas antara fillet busur (C¹) dan polinom 3-4-5 (C²).</p>
+  <h4>Batas Cakupan</h4><p>Kesalahan CAD klasik pada desain cam.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 15 (batas manufaktur).</p>
+  <h4>Kesalahan umum</h4><p>Menggambar profil cam dengan fitur Fillet di perangkat lunak gambar 2D.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Dampak salah memilih segmen turun terlalu sempit</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.3 — C. Dampak salah memilih segmen turun terlalu sempit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: sifat material pada suhu kerja, asumsi beban statis ekivalen, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan diambil kasus yang memuat kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja, lalu kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya, kekeliruan khas pembaca adalah tertukar antara kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja dan asumsi Pemakaiannya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bahwa memperkecil sudut turun β_f (misal 60° dibanding naik 120°) melipatgandakan percepatan sebesar 4 kali lipat!</p>
+  <h4>Poin bahasan</h4><p>Proporsionalitas a_max ∝ 1/β²; β turun separuh ⇒ a_max naik 4×!</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena percepatan puncak berbanding terbalik dengan kuadrat sudut fase (a_max ∝ 1/β²), memadatkan sudut fase turun menjadi setengahnya akan melipatgandakan gaya inersia empat kali lipat (Norton, 2020, Bab 8, §8.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung nilai a_max pada segmen naik maupun segmen turun, lalu rancang pegas dan batas aus memakai nilai yang paling ekstrem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika naik memakai 120° (a_max = 20 m/s²) namun turun dipercepat menjadi 60°, percepatan saat turun langsung meledak menjadi 4 × 20 = 80 m/s²! Latihan: Berapa kali lipat kenaikan a_max bila sudut fase dipersempit dari 120° menjadi 80°?</p>
+  <h4>Batas Cakupan</h4><p>Menekankan pengaruh kuadrat dari sudut β.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 3.A dan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menghitung a_max pada segmen naik dan mengabaikan segmen turun yang sudutnya lebih sempit.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Menilai tradeoffs antara C_a rendah vs bebas jerk</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.4 — D. Menilai tradeoffs antara C_a rendah vs bebas jerk.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan. Pada akhir subbab, pembaca sanggup membedakan kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: data beban dan putaran, pengulangan hitung bila margin tipis, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan diambil kasus yang memuat kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah, lalu kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Merangkum bahwa tidak ada satu hukum gerak terbaik untuk segala hal: setiap pilihan mengorbankan satu parameter demi parameter lain.</p>
+  <h4>Poin bahasan</h4><p>Parabolik: C_a kecil tapi 3 lonjakan; 3-4-5: C_a sedang, C² lulus; 4-5-6-7: C³ lulus tapi C_a besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan hukum gerak cam merupakan optimasi kompromi antara besar percepatan puncak (gaya inersia) dan kontinuitas turunan tinggi (getaran/kebisingan) (Norton, 2020, Bab 8, §8.4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan kebutuhan: bila beban inersia dan keausan dominan pada putaran sedang → 3-4-5; bila kecepatan sangat tinggi dan kebisingan dominan → sikloidal atau 4-5-6-7.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memakai 4-5-6-7 pada mesin pres 30 rpm hanya menaikkan gaya inersia puncak sebesar 30% dibanding 3-4-5 tanpa mengurangi kebisingan secara berarti! Latihan: Tentukan pilihan terbaik antara parabolik, 3-4-5, dan 4-5-6-7 untuk mesin pembotolan 900 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Prinsip kematangan perancangan teknik.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 7.E.</p>
+  <h4>Kesalahan umum</h4><p>Mengira hukum gerak &#x27;tertinggi/paling rumit&#x27; pasti otomatis paling baik untuk semua mesin.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Latihan audit tiga kesalahan desain cam dari jadwal awal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.5 — E. Latihan audit tiga kesalahan desain cam dari jadwal awal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: pembulatan ke arah aman, pembulatan ke arah aman, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan yang memuat kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan untuk dipakai pada bab berikutnya, "Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesalahan Memilih Hukum Gerak hanya dari Bentuk Perpindahan: Pembacaan Tabel dan Grafik Standar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mendiagnosis cacat pada tiga rancangan singkat: (1) β_turun 45°; (2) fillet busur; (3) SHM dengan dwell pada 1200 rpm.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi satu cacat utama + satu saran perbaikan terukur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Audit jadwal dan hukum gerak sebelum pembuatan prototipe menghemat biaya pemesinan ulang cam yang mengalami getaran atau cam jump (Mabie dan Reinholtz, 1987, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Baca tiap rancangan, tunjuk cacat utamanya (sudut terlalu sempit / C¹ saja / jerk ∞), lalu tulis perbaikan konkret.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rancangan (3) &#x27;SHM R-D-R-D pada 1200 rpm&#x27;: cacat berupa lonjakan percepatan dan jerk ∞ di awal/akhir diam → saran: ganti ke polinom 3-4-5 atau sikloidal! Latihan: Berikan perbaikan konkret untuk rancangan (1) &#x27;naik 150°, diam 165°, turun 45°&#x27;.</p>
+  <h4>Batas Cakupan</h4><p>Latihan sintesis penutup Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menuju jembatan manufaktur Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menyetujui rancangan (1) tanpa menghitung perbandingan (150/45)² ≈ 11,1× pada percepatan turun.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 15: Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas; Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas; Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas; Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memberi tinjauan sekilas mengenai toleransi profil, metode fabrikasi (frais/gerinda CNC), dan mengapa kehalusan kurva memudahkan pengerjaan di luar cakupan Buku 50.</p>
   <details>
-  <summary><h3>A. Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Dari tabel koordinat (θ, r) ke toleransi gambar teknik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.1 — A. Dari tabel koordinat (θ, r) ke toleransi gambar teknik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, ukuran akhir siap gambar, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas yang memuat hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Ke depan, hasilnya diteruskan ke "Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa ketidakrataan kecil sebesar 0,02 mm pada profil dapat memicu lonjakan percepatan lokal besar pada putaran tinggi.</p>
+  <h4>Poin bahasan</h4><p>Kesalahan posisi kecil → gangguan besar pada turunan kedua; toleransi profil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan manufaktur berfrekuensi tinggi pada permukaan cam diperbesar secara kuadratik pada percepatan pengikut sebanding ω² (Norton, 2020, Bab 8, §8.10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sertakan tabel koordinat berjarak rapat (misal tiap 1° atau 2°) dan keterangan toleransi profil halus saat menyerahkan gambar ke bagian pemesinan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gelombang kecil setinggi 0,01 mm yang berulang tiap 2° pada putaran tinggi dapat menciptakan suara dengung dan keausan pitting lebih awal dari perhitungan teoretis! Latihan: Mengapa kurva polinomial/sikloidal lebih mudah digerinda halus daripada kurva sambungan segmen manual?</p>
+  <h4>Batas Cakupan</h4><p>Hanya pengantar ringan; proses CNC/grinding milik rumpun Pemesinan.</p>
+  <h4>Keterkaitan</h4><p>Menjaga batas cakupan halaman pembuka.</p>
+  <h4>Kesalahan umum</h4><p>Mengirim gambar cam hanya berisi 12 titik (tiap 30°) kepada operator mesin CNC.</p>
   </details>
-
   <details>
-  <summary><h3>B. Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Mengapa pemotongan pisau frais/gerinda memengaruhi jari-jari cekung</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.2 — B. Mengapa pemotongan pisau frais/gerinda memengaruhi jari-jari cekung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: daerah larangan ekstrapolasi, daerah larangan ekstrapolasi, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Melihat hubungan geometris antara diameter roda gerinda/pisau frais dengan jari-jari kelengkungan minimum sisi cekung cam.</p>
+  <h4>Poin bahasan</h4><p>R_cutter ≤ ρ_cekung; kemiripan dengan syarat rol R_r ≤ ρ_cembung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jari-jari roda gerinda atau pisau frais tidak boleh melebihi jari-jari kelengkungan minimum bagian cekung profil fisik cam agar kontur tidak terpotong (Uicker, Pennock, dan Shigley, 2017, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat nilai ρ_cekung,min dari gambar cam sebagai batas atas radius alat potong bagi tim produksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika bagian cekung profil fisik memiliki jari-jari minimum 12 mm, pisau frais/gerinda berjari-jari 15 mm tidak akan mampu membentuk cekungan tersebut dengan benar! Latihan: Berapa diameter maksimum pisau frais yang dapat memotong cekungan ber-ρ = 10 mm?</p>
+  <h4>Batas Cakupan</h4><p>Catatan koordinasi desain–manufaktur (DFM).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 10.D dengan realitas bengkel.</p>
+  <h4>Kesalahan umum</h4><p>Merancang cekungan cam tajam tanpa memikirkan ukuran minimum batu gerinda.</p>
   </details>
-
   <details>
-  <summary><h3>C. Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Perlunya perlakuan panas permukaan sebelum gerinda akhir</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.3 — C. Perlunya perlakuan panas permukaan sebelum gerinda akhir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: kriteria kekakuan, faktor keamanan beban tak pasti, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengenal secara singkat urutan dasar produksi cam baja: potong kasar → keraskan permukaan → gerinda presisi akhir.</p>
+  <h4>Poin bahasan</h4><p>Pengerasan permukaan (induksi/karburasi); kompensasi distorsi dengan gerinda akhir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Profil cam baja berkinerja tinggi umumnya mengalami pengerasan permukaan sebelum tahap gerinda presisi akhir guna menahan keausan pitting (Norton, 2020, Bab 8, §8.9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cukup cantumkan kebutuhan kekerasan permukaan dan kekasaran akhir pada gambar kerja (detail proses milik rumpun Material dan Pemesinan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Menghaluskan permukaan cam sebelum pengerasan justru berisiko berubah bentuk akibat distorsi panas, sehingga tahap gerinda selalu diletakkan di akhir! Latihan: Sebutkan satu fungsi pengerasan permukaan terhadap ketahanan keausan Bab 13.</p>
+  <h4>Batas Cakupan</h4><p>Batas cakupan tegas terhadap rumpun Metalurgi &amp; Pemesinan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi konteks industri bagi Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan rincian suhu tungku dan siklus karburasi ke dalam buku kinematika.</p>
   </details>
-
   <details>
-  <summary><h3>D. Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Pemeriksaan koordinat hasil jadi terhadap desain</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.4 — D. Pemeriksaan koordinat hasil jadi terhadap desain.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: keausan berlebih, bunyi tidak normal, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas yang memuat hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengetahui bahwa cam presisi diverifikasi memakai mesin ukur koordinat (CMM) sepanjang putaran 360°.</p>
+  <h4>Poin bahasan</h4><p>Deviasi profil aktual vs teoretis; dampak pada sudut tekan dan diam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi profil cam hasil manufaktur membandingkan koordinat aktual terhadap persamaan kurva teoretis untuk menjaga kontinuitas gerak (Norton, 2020, Bab 8, §8.10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil sampel deviasi radial pada titik-titik sudut kunci (awal naik, puncak, awal turun, diam) dan pastikan dalam batas toleransi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada zona diam (dwell), toleransi radial sangat krusial agar pengikut tidak bergetar kecil saat alat kerja lain sedang memproses benda kerja! Latihan: Pada zona mana (diam atau tengah naik) deviasi kecil paling cepat merusak ketepatan posisi kerja?</p>
+  <h4>Batas Cakupan</h4><p>Pengantar kualitas produk tingkat ringan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 3 dengan praktik pabrik.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengukur diameter luar terbesar dan terkecil cam tanpa memverifikasi kontur transisinya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Latihan menyusun lembar spesifikasi serah-terima desain ke bengkel</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.5 — E. Latihan menyusun lembar spesifikasi serah-terima desain ke bengkel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: alasan kandidat gugur, syarat pelumasan awal, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menuliskan lima butir data wajib saat menyerahkan desain cam radial ke tim pemesinan CNC.</p>
+  <h4>Poin bahasan</h4><p>Arah putar; R_b &amp; R_r; hukum gerak &amp; β; tabel titik; batas ρ_cekung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lembar spesifikasi lengkap mencegah salah arah putar cam maupun pemilihan alat potong yang keliru saat produksi (Uicker, Pennock, dan Shigley, 2017, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cantumkan lima baris ringkas tanpa mengulang teori penurunan rumus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh butir: (1) Arah putar CW; (2) R_b = 35 mm, rol Ø16 mm; (3) Naik 120° 3-4-5, diam 60°...; (4) Tabel CSV tiap 1°; (5) ρ_cekung,min = 18 mm. Latihan: Lengkapi lembar serupa bagi cam drum berdiameter 80 mm.</p>
+  <h4>Batas Cakupan</h4><p>Keterampilan komunikasi desain ke manufaktur.</p>
+  <h4>Keterkaitan</h4><p>Menuju studi kasus penutup Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mencantumkan arah putar cam (CW/CCW) pada gambar teknik.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: pemeriksaan orde besaran, nama pemeriksa dan tanggal, pembanding dua kriteria</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas yang memuat hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas untuk dipakai pada bab berikutnya, "Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan Profil Cam dengan Manufaktur Gerinda Cam di Luar Buku Ini Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 16: Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit; Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit; Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit; Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membandingkan dua contoh nyata paling akrab: cam penggerak katup sederhana (bukan katup lanjut motor bakar) dan cam pengumpan mesin jahit.</p>
   <details>
-  <summary><h3>A. Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Profil dan kebutuhan dasar cam penggerak katup sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.1 — A. Profil dan kebutuhan dasar cam penggerak katup sederhana.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Cam Penggerak Katup Sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk studi Penutup: Cam Penggerak Katup Sederhana</li>
-    <li>Pokok cam Mesin Jahit pada subbab ini</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: panas berlebih, retak permukaan, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Cam Penggerak Katup Sederhana; cam Mesin Jahit: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit diambil kasus yang memuat studi Penutup: Cam Penggerak Katup Sederhana, lalu studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Cam Penggerak Katup Sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Ke depan, hasilnya diteruskan ke "Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis siklus R-R-D (angkat cepat, kembali, diam panjang) pada model katup sederhana berkecepatan sedang.</p>
+  <h4>Poin bahasan</h4><p>Siklus singkat aktif + diam bawah panjang; pengikut muka rata; pegas penahan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cam penggerak katup sederhana mengutamakan diam bawah panjang untuk penutupan penuh dan memakai pengikut muka rata guna meniadakan sudut tekan samping (Norton, 2020, Bab 8, §8.1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Petakan sudut buka (misal 110° naik + 110° turun = 220° aktif, 140° diam bawah), lalu cek percepatan negatif di puncak untuk pemilihan pegas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada cam katup sederhana h = 10 mm, β_naik = 110° = 1,920 rad, N = 600 rpm (ω = 20π rad/s): dengan SHM diperoleh a_max = (π²/2)(400π²·0,01/1,92²) ≈ 52,8 m/s²! Latihan: Hitung gaya inersia puncak bila massa ekivalen katup + pengikut m = 0,2 kg.</p>
+  <h4>Batas Cakupan</h4><p>Bukan analisis katup balap atau desmodromik lanjut (milik rumpun Motor Bakar).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2.C, Bab 4, dan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira cam katup membutuhkan segmen diam atas yang panjang pada setiap jenis mesin.</p>
   </details>
-
   <details>
-  <summary><h3>B. Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Analisis cam jump pada contoh katup sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.2 — B. Analisis cam jump pada contoh katup sederhana.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Cam Penggerak Katup Sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk studi Penutup: Cam Penggerak Katup Sederhana</li>
-    <li>Pokok cam Mesin Jahit pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ketersediaan suku cadang, alasan kandidat gugur, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (studi Penutup: Cam Penggerak Katup Sederhana; cam Mesin Jahit: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Cam Penggerak Katup Sederhana dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Cam Penggerak Katup Sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung gaya pegas minimum agar pengikut katup sederhana pada contoh 16.A tidak terlepas pada 600 rpm dan 900 rpm.</p>
+  <h4>Poin bahasan</h4><p>m = 0,2 kg; |a_neg| = 52,8 m/s²; faktor keamanan 1,3; efek rpm naik 1,5×.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kenaikan putaran kerja dari 600 rpm menjadi 900 rpm (1,5×) meningkatkan gaya inersia sebesar 1,5² = 2,25 kali lipat (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung F_inersia = m·|a_neg|, kalikan faktor keamanan 1,3, lalu ulangi untuk putaran baru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada 600 rpm: m·|a| = 0,2 × 52,8 = 10,56 N → target pegas ≥ 13,7 N! Pada 900 rpm: gaya inersia melonjak ke 2,25 × 10,56 = 23,76 N → target pegas ≥ 30,9 N! Latihan: Tentukan batas rpm lompat bila gaya pegas yang terpasang tepat 20 N.</p>
+  <h4>Batas Cakupan</h4><p>Aplikasi langsung Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Memperlihatkan kepekaan kuadrat terhadap putaran N.</p>
+  <h4>Kesalahan umum</h4><p>Mengira menaikkan rpm 50% hanya membutuhkan tambahan gaya pegas 50%.</p>
   </details>
-
   <details>
-  <summary><h3>C. Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Profil cam mesin jahit (pengumpan dan pengambil benang)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.3 — C. Profil cam mesin jahit (pengumpan dan pengambil benang).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Cam Penggerak Katup Sederhana dari cam Mesin Jahit: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk studi Penutup: Cam Penggerak Katup Sederhana</li>
-    <li>Pokok cam Mesin Jahit pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: pembanding dua kriteria, sumber selisih utama, pembanding dua kriteria</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Cam Penggerak Katup Sederhana; cam Mesin Jahit: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit yang memuat studi Penutup: Cam Penggerak Katup Sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Cam Penggerak Katup Sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami peran cam pelat kecil ringan berkecepatan tinggi pada sinkronisasi gerak jarum dan pengait benang.</p>
+  <h4>Poin bahasan</h4><p>Massa bergerak sangat ringan; sudut gerak sinkron; profil mulus bebas getaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cam pada mesin jahit beroperasi pada kecepatan siklus tinggi dengan massa pengikut sangat ringan sehingga mengandalkan profil halus (sikloidal/polinomial) untuk menekan kebisingan (Rattan, 2014, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi fase sinkronisasi (penarikan benang saat jarum naik) dan jaga kontinuitas C² di seluruh sambungan diam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika mesin jahit bekerja pada 1200 rpm (ω = 40π ≈ 125,7 rad/s) namun massa pengikut hanya 0,02 kg dengan h = 8 mm, gaya inersia tetap kecil sehingga mekanisme bekerja sangat senyap! Latihan: Hitung ω²·h pada 1200 rpm tersebut dan bandingkan dengan cam katup 600 rpm di 16.A.</p>
+  <h4>Batas Cakupan</h4><p>Studi kasus ringan kedua.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan dampak nyata pengurangan massa bergerak.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan peran sinkronisasi fase antar dua cam pada satu poros mesin.</p>
   </details>
-
   <details>
-  <summary><h3>D. Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Perbandingan langsung dua studi kasus (katup vs mesin jahit)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.4 — D. Perbandingan langsung dua studi kasus (katup vs mesin jahit).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Cam Penggerak Katup Sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk studi Penutup: Cam Penggerak Katup Sederhana</li>
-    <li>Pokok cam Mesin Jahit pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: tanda tegangan terbalik, tanda tegangan terbalik, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Cam Penggerak Katup Sederhana; cam Mesin Jahit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Cam Penggerak Katup Sederhana dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Cam Penggerak Katup Sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyandingkan jenis pengikut, hukum gerak, gaya inersia, dan batas keausan pada kedua contoh nyata.</p>
+  <h4>Poin bahasan</h4><p>Tabel 2 kolom × 5 atribut pembanding.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbandingan dua aplikasi berlainan skala menegaskan bagaimana pemilihan pengikut dan hukum gerak mengikuti massa, kecepatan, dan beban utama (Norton, 2020, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan: (1) jenis pengikut; (2) hukum gerak; (3) massa bergerak; (4) putaran kerja; (5) perhatian desain utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Katup sederhana → muka rata, SHM/polinomial, m sedang, rawan cam jump &amp; aus hidung; Mesin jahit → rol/lengan ayun ringan, profil mulus, m kecil, fokus sinkronisasi &amp; senyap! Latihan: Tambahkan kolom ke-3 untuk cam pemindah beban berat pada mesin pres (N = 60 rpm).</p>
+  <h4>Batas Cakupan</h4><p>Sintesis dua studi kasus utama.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan latihan gambar Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan prioritas desain mesin lambat beban berat dengan mesin cepat beban ringan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Latihan merancang ulang cam katup sederhana ke profil 3-4-5</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.5 — E. Latihan merancang ulang cam katup sederhana ke profil 3-4-5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Cam Penggerak Katup Sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk studi Penutup: Cam Penggerak Katup Sederhana</li>
-    <li>Pokok cam Mesin Jahit pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: penentu akhir suku cadang, syarat pembatal keputusan, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — studi Penutup: Cam Penggerak Katup Sederhana; cam Mesin Jahit: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit yang memuat studi Penutup: Cam Penggerak Katup Sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Cam Penggerak Katup Sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung perubahan percepatan puncak dan gaya pegas saat cam katup 16.A (h = 10 mm, β = 110°) memakai 3-4-5.</p>
+  <h4>Poin bahasan</h4><p>C_a 3-4-5 = 5,773 vs SHM = 4,935; manfaat a = 0 di sambungan diam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penggantian SHM ke polinom 3-4-5 pada katup sederhana menaikkan percepatan puncak sebesar ~17% namun menghilangkan seluruh lonjakan jerk di awal dan akhir buka (Norton, 2020, Bab 8, §8.4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio 5,773 / 4,935 ≈ 1,170 untuk memperbarui a_max dan kebutuhan gaya pegas dari Bab 16.A–16.B.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari a_max SHM = 52,8 m/s² menjadi a_max 3-4-5 = 52,8 × 1,170 ≈ 61,8 m/s² (gaya inersia di m = 0,2 kg naik dari 10,56 N menjadi 12,36 N, tetap sangat terjangkau dan jauh lebih senyap!). Latihan: Bandingkan pula jika diganti ke sikloidal (C_a = 6,283).</p>
+  <h4>Batas Cakupan</h4><p>Latihan evaluasi kompromi nyata.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Hanya melihat kenaikan gaya 1,8 N lalu menolak 3-4-5 tanpa menghargai hilangnya jerk tak hingga.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Cam Penggerak Katup Sederhana — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk studi Penutup: Cam Penggerak Katup Sederhana</li>
-    <li>Pokok cam Mesin Jahit pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: jari-jari fillet (mm), sudut tekan (derajat), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Cam Penggerak Katup Sederhana; cam Mesin Jahit: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit yang memuat studi Penutup: Cam Penggerak Katup Sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Cam Penggerak Katup Sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Cam Penggerak Katup Sederhana dari cam Mesin Jahit: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk studi Penutup: Cam Penggerak Katup Sederhana</li>
-    <li>Pokok cam Mesin Jahit pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: faktor beban aplikasi, koefisien gesek permukaan kontak, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — studi Penutup: Cam Penggerak Katup Sederhana; cam Mesin Jahit: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit diambil kasus yang memuat studi Penutup: Cam Penggerak Katup Sederhana, lalu studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Cam Penggerak Katup Sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit untuk dipakai pada bab berikutnya, "Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Cam Penggerak Katup Sederhana dan Cam Mesin Jahit dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 17: Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu; Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu; Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu; Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memandu satu proyek gambar lengkap cam pelat berpengikut rol radial sejajar sumbu dari spesifikasi jadwal hingga verifikasi sudut tekan dan undercut.</p>
   <details>
-  <summary><h3>A. Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Menetapkan spesifikasi proyek gambar cam rol</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.1 — A. Menetapkan spesifikasi proyek gambar cam rol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: daftar periksa satu halaman, baris tabel bergeser, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu diambil kasus yang memuat latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu. Ke depan, hasilnya diteruskan ke "Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mendefinisikan parameter lengkap proyek: R_b = 35 mm, R_r = 10 mm, h = 24 mm, naik 120° SHM, diam 60°, turun 120° SHM, diam 60°.</p>
+  <h4>Poin bahasan</h4><p>R_p = R_b + R_r = 45 mm; R_max pitch = 69 mm; verifikasi Σ β = 360°.</p>
+  <h4>Definisi &amp; notasi</h4><p>Langkah pertama perancangan grafis cam adalah menetapkan lingkaran prima R_p = R_b + R_r dan memastikan seluruh sudut fase berjumlah tepat 360° (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat semua data masukan dalam satu kotak spesifikasi dan hitung R_p serta R_p + h terlebih dahulu.</p>
+  <h4>Contoh &amp; latihan</h4><p>R_p = 35 + 10 = 45 mm; R_p + h = 45 + 24 = 69 mm; total sudut 120° + 60° + 120° + 60° = 360°! Latihan: Hitung diameter luar maksimum fisik cam pada puncak (ingat = R_b + h = 59 mm, bukan 69 mm!).</p>
+  <h4>Batas Cakupan</h4><p>Spesifikasi dasar proyek Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 3.A dan Bab 9.C.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan diameter luar kurva pitch (138 mm) dengan diameter luar cam fisik (118 mm).</p>
   </details>
-
   <details>
-  <summary><h3>B. Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Menghitung tabel perpindahan s(θ) tiap 30°</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.2 — B. Menghitung tabel perpindahan s(θ) tiap 30°.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu. Pada akhir subbab, pembaca sanggup membedakan latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: margin keamanan terpilih, angka terpilih untuk gambar kerja, penentu akhir suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu yang memuat latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir dan Alasan Teknisnya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyeimbangan (balancing) menekan gaya gemetar mesin); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Melengkapi 13 baris tabel perpindahan s(θ) dari θ = 0° hingga 360° untuk hukum SHM naik dan turun.</p>
+  <h4>Poin bahasan</h4><p>s(θ) pada 0°, 30°, 60°, 90°, 120°: 0; 3,52; 12,00; 20,49; 24,00 mm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk h = 24 mm dan β = 120°, SHM memberikan s(30°) = 12(1 − cos 45°) = 3,52 mm dan s(90°) = 12(1 − cos 135°) = 20,49 mm (Norton, 2020, Bab 8, §8.3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung untuk 5 titik fase naik, salin 24 mm untuk fase diam atas, cerminkan kembali untuk fase turun, lalu tutup dengan 0 mm di diam bawah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jarak pusat rol dari titik O: 0°→45,00; 30°→48,52; 60°→57,00; 90°→65,49; 120°→69,00; 150°→69,00; 180°→69,00 mm! Latihan: Lengkapi enam titik sisa dari θ = 210° hingga 360°.</p>
+  <h4>Batas Cakupan</h4><p>Data numerik siap plot untuk CAD maupun gambar manual.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 4.A dan 4.D.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menyalin s = 24 mm pada θ = 150° dan θ = 180° selama fase diam atas.</p>
   </details>
-
   <details>
-  <summary><h3>C. Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Menempatkan titik pusat rol dengan inversi kinematika</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.3 — C. Menempatkan titik pusat rol dengan inversi kinematika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: gaya tangensial (N), torsi terpasang (N·m), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu yang memuat latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi, Simbol, dan Satuannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menarik garis radial tiap 30° berlawanan arah putar cam, menandai jarak R_p + s(θ), dan menggambar lingkaran rol R_r = 10 mm.</p>
+  <h4>Poin bahasan</h4><p>Arah putar CCW ⇒ sudut ditandai CW; 12 lingkaran rol berpusat di kurva pitch.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan memplot 12 lingkaran berjari-jari R_r = 10 mm berpusat pada titik kurva pitch sesuai urutan sudut inversi, kita memperoleh batas selubung dalam profil cam fisik (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila cam berputar CCW, tandai 0° di atas, 30° di kanan, dst. searah jarum jam; gambar tiap lingkaran rol pakai jangka/CAD radius 10 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Titik puncak diam atas (120°–180°) membentang dari posisi jam 4 ke jam 6 bila 0° diletakkan di jam 12! Latihan: Tandai lokasi fase diam atas bila titik awal 0° diletakkan di sumbu +x kanan.</p>
+  <h4>Batas Cakupan</h4><p>Langkah konstruksi grafis inti.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 9.A dan Bab 10.A.</p>
+  <h4>Kesalahan umum</h4><p>Menggambar kurva halus melalui titik pusat rol alih-alih garis singgung dalam lingkaran rol.</p>
   </details>
-
   <details>
-  <summary><h3>D. Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Verifikasi sudut tekan maksimum α_max di θ = 60°</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.4 — D. Verifikasi sudut tekan maksimum α_max di θ = 60°.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, rentang putaran operasi, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja dan Asumsi Pemakaiannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengecek apakah sudut tekan pada titik tercuram memenuhi batas aman α_max ≤ 30°.</p>
+  <h4>Poin bahasan</h4><p>ds/dθ di 60° = (π/2)(24/2,094) = 18,0 mm/rad; R_p + s = 57 mm; α = arctan(18/57) ≈ 17,5°.</p>
+  <h4>Definisi &amp; notasi</h4><p>Evaluasi sudut tekan di titik tengah segmen naik θ = 60° memverifikasi bahwa rancangan R_p = 45 mm menghasilkan α jauh di bawah batas 30° (Norton, 2020, Bab 8, §8.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusi ds/dθ = 18,0 mm/rad dan R_p + s = 57,0 mm ke dalam tan(α) = 18/57 = 0,3158 lalu hitung arctan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sudut tekan maksimum sekitar α ≈ 17,5° (hampir separuh dari batas aman 30°!), sehingga pengikut rol meluncur sangat lancar dengan gaya samping kecil! Latihan: Berapa nilai R_b terkecil yang masih menjaga α ≤ 30° pada proyek ini?</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan keselamatan kinematika proyek.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 11.B–11.C.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan R_b + s = 47 mm (lupa menambahkan R_r = 10 mm!) di dalam penyebut rumus tan(α).</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Latihan audit akhir proyek sebelum masuk cam drum</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.5 — E. Latihan audit akhir proyek sebelum masuk cam drum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, pemeriksaan satuan tiap langkah, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu diambil kasus yang memuat latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah, lalu latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu untuk dipakai pada bab berikutnya, "Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara latihan Menggambar Profil Cam Pelat untuk Pengikut Rol Berangkat Sejajar Sumbu: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyelesaikan daftar periksa 4 butir akhir bagi proyek gambar cam rol: Σβ, arah putar, α_max, dan risiko undercut.</p>
+  <h4>Poin bahasan</h4><p>Checklist 4 butir; konfirmasi R_r = 10 mm aman; dimensi fisik akhir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan akhir empat butir menjamin profil cam rol hasil gambar siap diteruskan ke analisis tegangan atau fabrikasi (Uicker, Pennock, dan Shigley, 2017, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Centang keempat syarat dengan nilai angka hasil proyek: (1) Σβ = 360°; (2) putar CCW / plot CW; (3) α_max ≈ 17,5° ≤ 30°; (4) R_r = 10 mm aman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diameter luar maksimum cam fisik adalah 2 × (35 + 24) = 118 mm, dan diameter dalam minimum adalah 2 × 35 = 70 mm! Latihan: Ubah jadwal proyek agar naik 120° memakai hukum sikloidal dan hitung ulang α_max di θ = 60°.</p>
+  <h4>Batas Cakupan</h4><p>Penutup proyek gambar Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan dua bab pengayaan/penutup (Bab 18 dan Bab 19).</p>
+  <h4>Kesalahan umum</h4><p>Menulis diameter luar cam sebagai 2 × 69 = 138 mm (tercampur dengan kurva pitch).</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 18: Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas; Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas; Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas; Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memperluas pemahaman cam pelat ke bentangan alur cam drum (silinder) untuk gerak pengikut sejajar poros.</p>
   <details>
-  <summary><h3>A. Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Membentangkan selubung silinder menjadi diagram s(θ) datar</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.1 — A. Membentangkan selubung silinder menjadi diagram s(θ) datar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: sifat material pada suhu kerja, sifat material pada suhu kerja, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas diambil kasus yang memuat cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Persamaan Kerja, lalu cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Ke depan, hasilnya diteruskan ke "Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melihat bahwa pada cam drum berdiameter D, keliling bentangan πD langsung bertindak sebagai sumbu mendatar diagram perpindahan.</p>
+  <h4>Poin bahasan</h4><p>Panjang bentangan L = πD; skala x = (D/2)·θ_rad; langkah aksial y = s(θ).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentangan permukaan cam drum berdiameter D menghasilkan persegi panjang berukuran πD × h sehingga kurva alur dapat digambar langsung dari s(θ) (Mabie dan Reinholtz, 1987, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung keliling L = πD, bagi sepanjang sudut β sesuai jadwal fase, lalu plot s(θ) tegak lurus terhadap garis keliling.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cam drum berdiameter D = 100 mm memiliki keliling L = 314,16 mm; segmen naik 90° menempati panjang datar 314,16/4 = 78,54 mm! Latihan: Hitung panjang bentangan segmen naik 150° pada cam drum berdiameter D = 70 mm.</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan pengantar sekilas cam drum.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pengenalan awal Bab 1.C.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menggunakan satuan radian saat menghitung posisi mendatar pada bentangan silinder.</p>
   </details>
-
   <details>
-  <summary><h3>B. Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Sudut tekan pada cam drum dari kemiringan alur</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.2 — B. Sudut tekan pada cam drum dari kemiringan alur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, pembulatan ukuran ke standar, ukuran akhir siap gambar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung sudut tekan cam drum α langsung dari kemiringan kurva bentangan: tan(α) = (ds/dθ) / R_drum.</p>
+  <h4>Poin bahasan</h4><p>R_drum konstan (berbeda dari cam pelat R_p + s!); tan(α) = (2/D)·(ds/dθ).</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena jari-jari efektif R_drum bernilai konstan sepanjang seluruh alur, sudut tekan cam drum memenuhi tan(α) = (ds/dθ) / R_drum (Norton, 2020, Bab 8, §8.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bagi kecepatan sudut-relatif maksimum (ds/dθ)_max dengan jari-jari silinder R_drum = D/2 lalu periksa α ≤ 30°.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada drum D = 100 mm (R = 50 mm), langkah h = 25 mm dengan SHM selama 120° (2,094 rad) memberi ds/dθ_max = 18,75 mm/rad → tan(α) = 18,75/50 = 0,375 → α_max ≈ 20,6°! Latihan: Berapa diameter minimum D agar α_max ≤ 30° untuk jadwal yang sama?</p>
+  <h4>Batas Cakupan</h4><p>Keunggulan utama drum: jari-jari efektif tetap konstan!</p>
+  <h4>Keterkaitan</h4><p>Kontras menarik dengan rumus cam pelat Bab 11.B.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan tinggi s(θ) ke dalam jari-jari drum R_drum (padahal s bergerak aksial, bukan radial!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Lebar alur dan pemakaian rol kerucut (tapered roller)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.3 — C. Lebar alur dan pemakaian rol kerucut (tapered roller).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: interpolasi antarbaris, catatan kaki tabel, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas diambil kasus yang memuat cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pembacaan Tabel, lalu cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa alur cam drum berkecepatan tinggi memakai rol berbentuk kerucut agar kecepatan keliling di dasar dan atas alur selaras.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan radius dasar vs puncak alur; pencegahan selip dan keausan samping.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada cam drum beralur dalam, selisih kecepatan keliling antara dasar dan puncak alur dikompensasi dengan memakai pengikut rol kerucut berujung ke sumbu poros (Mabie dan Reinholtz, 1987, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cukup pastikan kedalaman alur sebanding dengan beban dorong dan lebar alur diberi celah kerja kecil untuk pelumasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila alur ber-radius luar 50 mm dan dasar 40 mm, kecepatan keliling sisi luar 25% lebih cepat dari dasar; rol silinder biasa akan sedikit terseret (selip)! Latihan: Sebutkan satu keuntungan mekanisme alur drum terhadap cam pelat berpendorong pegas.</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan konseptual ringan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2.D dengan geometri silinder.</p>
+  <h4>Kesalahan umum</h4><p>Mengira rol silinder biasa tidak mengalami selip kecepatan keliling di dalam alur cam drum dalam.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Aplikasi cam drum pada penggulung kawat dan pengindeks otomatis</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.4 — D. Aplikasi cam drum pada penggulung kawat dan pengindeks otomatis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Pada akhir subbab, pembaca sanggup membedakan cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: pencatatan angka penentu, faktor keamanan beban tak pasti, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas diambil kasus yang memuat cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Kriteria Batas Aman, lalu cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali dua contoh populer cam drum: pemandu benang/kawat (level-wind) dan pengindeks meja putar.</p>
+  <h4>Poin bahasan</h4><p>Alur silang dua arah pada penggulung; gerak maju-mundur mulus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cam drum ber-alur bolak-balik (diamond thread) mampu menghasilkan gerak translasi maju-mundur kontinu dalam satu arah putaran poros (Rattan, 2014, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi alur kiri dan alur kanan yang bersilangan dengan sudut kemiringan halus dan sepatu pengikut memanjang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada penggulung kawat tembaga atau gulungan pancing (baitcasting reel), sebuah cam drum kecil menyusun lapisan lilitan kawat secara merata sepanjang poros! Latihan: Mengapa sepatu pengikut penggulung kawat dibuat memanjang menyerupai perahu ketimbang rol bundar tunggal?</p>
+  <h4>Batas Cakupan</h4><p>Ilustrasi aplikasi dunia nyata.</p>
+  <h4>Keterkaitan</h4><p>Sejalan dengan Buku 51 (pengindeks cam globoid/barrel).</p>
+  <h4>Kesalahan umum</h4><p>Mengira rol bulat tunggal dapat melewati titik persilangan alur tanpa terjebak ke cabang yang salah.</p>
   </details>
-
   <details>
-  <summary><h3>E. Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Latihan merancang diameter minimum cam drum</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.5 — E. Latihan merancang diameter minimum cam drum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Pada akhir subbab, pembaca sanggup membedakan cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: deformasi permanen, panas berlebih, keausan berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas diambil kasus yang memuat cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Mode Gagal yang Harus Dicegah, lalu cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung diameter D_min bagi cam drum beralur sikloidal dengan h = 40 mm dan β = 120° agar α_max ≤ 30°.</p>
+  <h4>Poin bahasan</h4><p>ds/dθ_max = 2h/β; tan(30°) = 0,5774; D_min = 2·R_min.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diameter minimum cam drum ditentukan langsung dari D_min = (2 / tan 30°) · (ds/dθ)_max (Norton, 2020, Bab 8, §8.5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung (ds/dθ)_max = 2h/β, bagi dengan 0,5774 untuk memperoleh R_min, lalu kalikan 2 untuk diameter D_min.</p>
+  <h4>Contoh &amp; latihan</h4><p>h = 40 mm, β = 2,094 rad → (ds/dθ)_max = 38,20 mm/rad → R_min = 38,20 / 0,5774 = 66,16 mm → D_min = 132,3 mm (pilih D = 140 mm)! Latihan: Hitung ulang D_min bila langkah h diperkecil menjadi 30 mm.</p>
+  <h4>Batas Cakupan</h4><p>Latihan hitungan cepat penutup Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 19 (undercut muka rata).</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan hasil R_min sebagai diameter D_min tanpa mengalikannya dengan 2.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: syarat pelumasan awal, ketersediaan suku cadang, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas yang memuat cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal cam Drum untuk Gerak Pengikut Aksial pada Mesin Otomatis Sekilas untuk dipakai pada bab berikutnya, "Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 19: Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Cam dan Pengikut: Profil Cam dan Hukum Gerak" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya; Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya; Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya; Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cam (nok) dan pengikut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab penutup ini membahas syarat bebas undercut pada cam berpengikut muka rata melalui rumus jari-jari kelengkungan ρ = R_b + s(θ) + s&#x27;&#x27;(θ) ≥ 0.</p>
   <details>
-  <summary><h3>A. Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Apa itu undercut pada pengikut muka rata</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.1 — A. Apa itu undercut pada pengikut muka rata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Pada akhir subbab, pembaca sanggup membedakan undercut Profil Cam untuk Pengikut Muka Rata dari jari-Jari Minimumnya: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk undercut Profil Cam untuk Pengikut Muka Rata</li>
-    <li>Pokok jari-Jari Minimumnya pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: pencatatan angka penentu, syarat diterima atau ditolak, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (undercut Profil Cam untuk Pengikut Muka Rata; jari-Jari Minimumnya: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya yang memuat undercut Profil Cam untuk Pengikut Muka Rata: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada undercut Profil Cam untuk Pengikut Muka Rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Ke depan, hasilnya diteruskan ke "Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa pengikut muka rata yang harus menyinggung profil cam dapat &#x27;terjepit&#x27; melewati titik sudut sehingga menggerus kontur bila R_b terlalu kecil.</p>
+  <h4>Poin bahasan</h4><p>Jari-jari kelengkungan profil ρ(θ) = R_b + s(θ) + s&#x27;&#x27;(θ); syarat bebas undercut ρ positif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk pengikut muka rata radial, jari-jari kelengkungan profil cam diberikan oleh ρ(θ) = R_b + s(θ) + d²s/dθ², sehingga syarat bebas undercut menuntut ρ(θ) lebih besar dari 0 di seluruh sudut θ (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi jumlah R_b + s(θ) + s&#x27;&#x27;(θ) terutama pada wilayah percepatan negatif (s&#x27;&#x27; kurang dari 0) tempat nilai ρ paling kecil!</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika R_b = 30 mm, s = 15 mm, dan s&#x27;&#x27; = −50 mm/rad², maka ρ = 30 + 15 − 50 = −5 mm (negatif → UNDERCUT PASTI TERJADI!). Latihan: Berapa tambahan minimum pada R_b agar ρ minimal menjadi +5 mm?</p>
+  <h4>Batas Cakupan</h4><p>Syarat terpenting bagi cam berpengikut muka rata.</p>
+  <h4>Keterkaitan</h4><p>Berpasangan langsung dengan syarat ρ_pitch lebih besar dari R_r pada cam rol (Bab 10.B).</p>
+  <h4>Kesalahan umum</h4><p>Mengira nilai s&#x27;&#x27; dihitung memakai percepatan waktu a (m/s²) alih-alih percepatan sudut s&#x27;&#x27; = a/ω² (mm/rad²).</p>
   </details>
-
   <details>
-  <summary><h3>B. Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Menghitung jari-jari basis minimum R_b,min agar tidak undercut</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.2 — B. Menghitung jari-jari basis minimum R_b,min agar tidak undercut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai undercut Profil Cam untuk Pengikut Muka Rata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk undercut Profil Cam untuk Pengikut Muka Rata</li>
-    <li>Pokok jari-Jari Minimumnya pada subbab ini</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: umur pakai tersisa, perubahan warna permukaan, pitting atau skor</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (undercut Profil Cam untuk Pengikut Muka Rata; jari-Jari Minimumnya: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya yang memuat undercut Profil Cam untuk Pengikut Muka Rata: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada undercut Profil Cam untuk Pengikut Muka Rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan batas bawah R_b,min = max(−s(θ) − s&#x27;&#x27;(θ)) + margin keamanan (biasanya 3–5 mm).</p>
+  <h4>Poin bahasan</h4><p>R_b,min = −min(s(θ) + s&#x27;&#x27;(θ)) + margin; contoh SHM di akhir naik θ = β.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jari-jari lingkaran basis minimum bagi pengikut muka rata bebas undercut ditentukan oleh R_b,min ≥ −min_θ [s(θ) + s&#x27;&#x27;(θ)] (Norton, 2020, Bab 8, §8.6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cari titik dengan percepatan negatif paling tajam (seperti θ = β pada SHM atau θ = 3β/4 pada sikloidal), hitung −(s + s&#x27;&#x27;), lalu tambahkan margin 5 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk SHM dengan h = 25 mm dan β = 120° = 2,094 rad: di θ = β, s = 25 mm dan s&#x27;&#x27; = −(π²/2)·25/2,094² = −28,1 mm/rad²! Maka R_b + 25 − 28,1 positif → R_b lebih besar dari 3,1 mm (ditambah margin konstruksi poros/dinding)! Latihan: Hitung R_b,min bila sudut naik dipersempit menjadi β = 60°.</p>
+  <h4>Batas Cakupan</h4><p>Alat penentu ukuran cam muka rata yang sangat cepat.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 2.C dan Bab 16.A.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menyertakan suku +s(θ) sehingga terlalu pesimis menghitung R_b,min = max |s&#x27;&#x27;|.</p>
   </details>
-
   <details>
-  <summary><h3>C. Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Perbandingan nilai s&#x27;&#x27; pada SHM vs sikloidal di titik paling kritis</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.3 — C. Perbandingan nilai s&#x27;&#x27; pada SHM vs sikloidal di titik paling kritis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Pada akhir subbab, pembaca sanggup membedakan undercut Profil Cam untuk Pengikut Muka Rata dari jari-Jari Minimumnya: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk undercut Profil Cam untuk Pengikut Muka Rata</li>
-    <li>Pokok jari-Jari Minimumnya pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: alasan kandidat gugur, perkakas pemasangan, kode seri katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — undercut Profil Cam untuk Pengikut Muka Rata; jari-Jari Minimumnya: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya diambil kasus yang memuat undercut Profil Cam untuk Pengikut Muka Rata, lalu undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data undercut Profil Cam untuk Pengikut Muka Rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan kapan profil muka rata lebih cepat terkena undercut antara SHM (di ujung β) dan sikloidal (di 3β/4).</p>
+  <h4>Poin bahasan</h4><p>SHM di θ = β: s = h, s&#x27;&#x27; = −4,935h/β²; sikloidal di 3β/4: s ≈ 0,909h, s&#x27;&#x27; = −6,283h/β².</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada langkah h dan sudut β yang sama, gerak sikloidal memiliki percepatan negatif lebih besar daripada SHM sehingga membutuhkan lingkaran basis R_b lebih besar pada pengikut muka rata (Uicker, Pennock, dan Shigley, 2017, Bab 6, §6.6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusi kedua titik kritis (β untuk SHM, 3β/4 untuk sikloidal) ke dalam rumus −(s + s&#x27;&#x27;) lalu bandingkan hasilnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk h = 30 mm, β = 60° = 1,047 rad: SHM memberi R_b ≥ 135,0 − 30 = 105 mm; sedangkan sikloidal memberi R_b ≥ 171,9 − 27,3 = 144,6 mm! Latihan: Mengapa perbedaan tersebut terlihat jauh lebih mencolok saat sudut β sangat sempit (60°)?</p>
+  <h4>Batas Cakupan</h4><p>Wawasan desain penting bagi cam katup muka rata.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 6.C dengan Bab 19.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira profil yang lebih halus (sikloidal) pasti memiliki R_b,min lebih kecil.</p>
   </details>
-
   <details>
-  <summary><h3>D. Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Menghitung lebar muka minimum pengikut L_f = max(ds/dθ) + |min(ds/dθ)|</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.4 — D. Menghitung lebar muka minimum pengikut L_f = max(ds/dθ) + |min(ds/dθ)|.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil undercut Profil Cam untuk Pengikut Muka Rata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk undercut Profil Cam untuk Pengikut Muka Rata</li>
-    <li>Pokok jari-Jari Minimumnya pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: rumus perkiraan kasar, keputusan terima atau hitung ulang, pemeriksaan orde besaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — undercut Profil Cam untuk Pengikut Muka Rata; jari-Jari Minimumnya: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya yang memuat undercut Profil Cam untuk Pengikut Muka Rata: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada undercut Profil Cam untuk Pengikut Muka Rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Melengkapi desain muka rata dengan mengecek jarak geser titik kontak sepanjang muka pengikut (ds/dθ).</p>
+  <h4>Poin bahasan</h4><p>Jarak eksentris kontak l(θ) = ds/dθ; lebar total L_f = (v_max − v_min)/ω + margin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik kontak antara cam dan pengikut muka rata selalu bergeser dari sumbu gerak sejauh l(θ) = ds/dθ (Mabie dan Reinholtz, 1987, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung nilai (ds/dθ)_max pada segmen naik dan |(ds/dθ)_min| pada segmen turun, jumlahkan, lalu tambahkan kelonggaran 4–6 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk siklus simetris SHM h = 25 mm dan β = 120° = 2,094 rad: ds/dθ_max = +18,75 mm/rad dan min = −18,75 mm/rad → L_f = 18,75 + 18,75 + 6 = 43,5 mm (bulatkan 44 mm)! Latihan: Hitung L_f bila segmen naik memakai β = 120° dan segmen turun memakai β = 90°.</p>
+  <h4>Batas Cakupan</h4><p>Melengkapi pemeriksaan geometri muka rata Bab 2.C.</p>
+  <h4>Keterkaitan</h4><p>Mencegah sisi cam menjatuhi ujung muka pengikut.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan lebar muka pengikut L_f hanya dengan langkah angkatan h.</p>
   </details>
-
   <details>
-  <summary><h3>E. Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Latihan rangkuman verifikasi akhir Buku 50</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.5 — E. Latihan rangkuman verifikasi akhir Buku 50.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai undercut Profil Cam untuk Pengikut Muka Rata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk undercut Profil Cam untuk Pengikut Muka Rata</li>
-    <li>Pokok jari-Jari Minimumnya pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, satuan tertukar, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — undercut Profil Cam untuk Pengikut Muka Rata; jari-Jari Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya yang memuat undercut Profil Cam untuk Pengikut Muka Rata: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada undercut Profil Cam untuk Pengikut Muka Rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyeimbangan (balancing) menekan gaya gemetar mesin); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjalankan audit akhir lengkap pada cam muka rata SHM (h = 20 mm, β = 90°) dan merangkum peta perjalanan Buku 50 menuju Buku 51.</p>
+  <h4>Poin bahasan</h4><p>Hitung R_b,min, L_f, ρ(β); jembatan ke mekanisme intermiten Buku 51.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penguasaan keluarga cam, hukum gerak s-v-a, sudut tekan, cam jump, dan pencegahan undercut melengkapi perancangan cam kontinu sebelum beralih ke mekanisme intermiten Buku 51 (Norton, 2020, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan tiga hitungan: (1) R_b,min dari ρ(β) positif; (2) L_f dari ds/dθ; (3) cantumkan jembatan ke Buku 51 (Geneva &amp; ratchet).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk h = 20 mm, β = π/2 ≈ 1,571 rad (SHM): s&#x27;&#x27;(β) = −(π²/2)·20/1,571² = −40,0 mm/rad² → R_b,min = 40 − 20 + 5 = 25 mm; L_f = 2·(π/2)·(20/1,571) + 6 = 46 mm! Jembatan ke Buku 51: untuk gerak diam panjang presisi bertahap, kita juga akan mengenal roda Geneva dan ratchet. Latihan: Hitung ulang R_b,min untuk h = 20 mm, β = π/2 memakai gerak sikloidal.</p>
+  <h4>Batas Cakupan</h4><p>Penutup resmi Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 50 langsung ke Buku 51 (Mekanisme Intermiten).</p>
+  <h4>Kesalahan umum</h4><p>Melangkah ke Buku 51 tanpa membedakan gerak diam kontinu cam vs gerak diam diskrit pengindeks.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok undercut Profil Cam untuk Pengikut Muka Rata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk undercut Profil Cam untuk Pengikut Muka Rata</li>
-    <li>Pokok jari-Jari Minimumnya pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, perbandingan antar-kandidat, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — undercut Profil Cam untuk Pengikut Muka Rata; jari-Jari Minimumnya: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya diambil kasus yang memuat undercut Profil Cam untuk Pengikut Muka Rata, lalu undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data undercut Profil Cam untuk Pengikut Muka Rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Pada akhir subbab, pembaca sanggup membedakan undercut Profil Cam untuk Pengikut Muka Rata dari jari-Jari Minimumnya: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk undercut Profil Cam untuk Pengikut Muka Rata</li>
-    <li>Pokok jari-Jari Minimumnya pada subbab ini</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: modul atau diametral pitch, putaran poros (rpm), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (undercut Profil Cam untuk Pengikut Muka Rata; jari-Jari Minimumnya: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus undercut Profil Cam untuk Pengikut Muka Rata dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data undercut Profil Cam untuk Pengikut Muka Rata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya. Hal-hal di luar itu, termasuk perluasan ke manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Kinematika dan Dinamika Mesin. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil undercut Profil Cam untuk Pengikut Muka Rata dan Jari-Jari Minimumnya: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
