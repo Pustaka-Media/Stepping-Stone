@@ -2283,7 +2283,7 @@
   <p>Periksa syarat dua elemen diagonal <strong>JJ<sup>T</sup></strong> sama dan elemen luar diagonal nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika L<sub>1</sub> = &radic;2 m dan L<sub>2</sub> = 1 m pada &theta;<sub>2</sub> = 135&deg; (cos&theta;<sub>2</sub> = -1/&radic;2): elemen luar diagonal <strong>JJ<sup>T</sup></strong> menjadi nol sehingga kedua jari-jari sama besar (&kappa; = 1,0). Latihan: dapatkah lengan 2R sama panjang (L<sub>1</sub> = L<sub>2</sub>) mencapai &kappa; = 1 tepat pada sudut &theta;<sub>2</sub>? (Kunci: tidak, untuk L<sub>1</sub> = L<sub>2</sub> nilai minimum &kappa; adalah 1 + &radic;2 &approx; 1,618 (terjadi pada cos(theta_2) = -2/3 atau theta_2 ≈ 131,8 derajat).)</p>
+  <p>Jika L<sub>1</sub> = &radic;2 m dan L<sub>2</sub> = 1 m pada &theta;<sub>2</sub> = 135&deg; (cos&theta;<sub>2</sub> = -1/&radic;2): elemen luar diagonal <strong>JJ<sup>T</sup></strong> menjadi nol sehingga kedua jari-jari sama besar (&kappa; = 1,0). Latihan: dapatkah lengan 2R sama panjang (L<sub>1</sub> = L<sub>2</sub>) mencapai &kappa; = 1 tepat pada sudut &theta;<sub>2</sub>? (Kunci: tidak, untuk L<sub>1</sub> = L<sub>2</sub> nilai minimum &kappa; adalah (1 + &radic;5)/2 &approx; 1,618 (terjadi pada cos&theta;<sub>2</sub> = -2/3 atau &theta;<sub>2</sub> &approx; 131,8&deg;).)</p>
 
   <h4>Batas Cakupan</h4>
   <p>Contoh klasik perancangan dimensi lengan untuk ketangkasan.</p>
