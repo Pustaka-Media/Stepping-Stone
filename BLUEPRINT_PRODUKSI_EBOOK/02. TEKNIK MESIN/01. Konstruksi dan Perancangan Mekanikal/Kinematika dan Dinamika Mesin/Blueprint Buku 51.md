@@ -1,5456 +1,1415 @@
 <h1>Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks</h1>
 
-<h2>Daftar Bab Buku 51</h2>
+<p><strong>Identitas Buku:</strong> Bidang 02. Teknik Mesin — Cabang 01. Konstruksi dan Perancangan Mekanikal — Rumpun Kinematika dan Dinamika Mesin — Blueprint Buku 51 (20 bab, 100 subbab).</p>
 
 <p><strong>Batas Cakupan:</strong> Mekanisme intermiten: ratchet dan pawl (gigi searah), roda Geneva (eksternal dan internal) dan mekanisme maltese; mekanisme pengindeks dan star wheel; mekanisme one-way (sprag dan overrunning clutch tingkat pengantar); aplikasi pada indexing rotary table, film projector, dan pengumpan otomatis. TIDAK membahas kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik).</p>
 
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+<li>Mabie, H. H., &amp; Reinholtz, C. F. (1987). <em>Mechanisms and Dynamics of Machinery</em> (Ed. 4). Wiley.</li>
+<li>Norton, R. L. (2020). <em>Design of Machinery</em> (Ed. 6). McGraw-Hill.</li>
+<li>Rattan, S. S. (2014). <em>Theory of Machines</em> (Ed. 4). McGraw-Hill Education.</li>
+<li>Uicker, J. J., Pennock, G. R., &amp; Shigley, J. E. (2017). <em>Theory of Machines and Mechanisms</em> (Ed. 5). Oxford University Press.</li>
+</ul>
+
+<h2>Daftar Bab Buku 51</h2>
+
 <details>
 <summary><h2>Bab 1: Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap; Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap; Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap; Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Pengantar gerak intermiten satu arah melalui geometri gigi ratchet, pawl penggerak, dan pawl penahan.</p>
   <details>
-  <summary><h3>A. Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Anatomi roda ratchet dan pasangan pawl</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.1 — A. Anatomi roda ratchet dan pasangan pawl.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gigi Searah (Ratchet) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk gigi Searah (Ratchet)</li>
-    <li>Pokok kait Pengunci (Pawl) pada Gerak Berputar Bertahap pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: batas tegangan izin, beban kerja terukur, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — gigi Searah (Ratchet); kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gigi Searah (Ratchet) dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data gigi Searah (Ratchet) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Ke depan, hasilnya diteruskan ke "Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memetakan fungsi roda bergigi asimetris, pawl pendorong, dan pawl penahan balik.</p>
+  <h4>Poin bahasan</h4><p>Profil gigi miring-tegak, sudut dorong, pegas penekan, titik tumpu pawl.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mekanisme ratchet dan pawl mengubah gerak osilasi tuas menjadi putaran bertahap searah dengan menahan gerak balik pada setiap akhir langkah (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi urutan: tuas ayun → pawl pendorong mengait gigi → roda maju Δθ = 360°/z → pawl penahan mengunci saat tuas kembali.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda ratchet berjumlah z = 24 gigi menghasilkan langkah nominal Δθ = 360°/24 = 15° per ayunan penuh. Latihan: Tentukan jumlah gigi minimum z bila dibutuhkan langkah indeks tepat 9°.</p>
+  <h4>Batas Cakupan</h4><p>Hanya ratchet mekanis penggerak manual atau osilasi engkol; kontrol elektronik dikecualikan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pengumpan otomatis Bab 9 dan ratchet pengaman Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Menyamaartikan fungsi pawl pendorong dengan pawl penahan sehingga menganggap satu pawl selalu cukup.</p>
   </details>
-
   <details>
-  <summary><h3>B. Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Syarat geometri penguncian sendiri pawl</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.2 — B. Syarat geometri penguncian sendiri pawl.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gigi Searah (Ratchet) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk gigi Searah (Ratchet)</li>
-    <li>Pokok kait Pengunci (Pawl) pada Gerak Berputar Bertahap pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: margin terhadap batas izin, pemilihan ukuran awal dari tabel, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — gigi Searah (Ratchet); kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gigi Searah (Ratchet) dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data gigi Searah (Ratchet) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan sudut kemiringan punggung gigi dan arah garis gaya agar pawl tidak melompat keluar.</p>
+  <h4>Poin bahasan</h4><p>Sudut tekan pawl φ, koefisien gesek μ, syarat self-locking tan φ ≤ μ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Agar pawl tetap terkunci tanpa tergelincir keluar dari takik gigi, garis kerja gaya kontak terhadap poros pawl harus menciptakan momen penutup yang melawan komponen geser (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur sudut bidang kontak gigi β terhadap radial, cek β terhadap sudut gesek tan⁻¹(μ), dan pastikan pusat ayun pawl berada di sisi luar garis singgung pengunci.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk baja kering μ = 0,20, sudut gesek adalah atan(0,20) = 11,3°; gigi dengan kemiringan muka dorong 6° berada di zona aman penguncian. Latihan: Hitung batas sudut muka dorong untuk baja terlumasi μ = 0,10.</p>
+  <h4>Batas Cakupan</h4><p>Analisis statika 2D sederhana tanpa lenturan elastis ujung pawl.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi evaluasi bunyi hentakan dan aus ujung pawl pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Membuat muka dorong gigi terlalu miring keluar sehingga pawl terlempar saat beban torsi melonjak.</p>
   </details>
-
   <details>
-  <summary><h3>C. Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Hubungan sudut ayun tuas dengan jumlah gigi terlewati</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.3 — C. Hubungan sudut ayun tuas dengan jumlah gigi terlewati.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gigi Searah (Ratchet) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk gigi Searah (Ratchet)</li>
-    <li>Pokok kait Pengunci (Pawl) pada Gerak Berputar Bertahap pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kurva faktor koreksi, kolom putaran atau ukuran, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — gigi Searah (Ratchet); kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap diambil kasus yang memuat gigi Searah (Ratchet), lalu gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gigi Searah (Ratchet) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung langkah maju per siklus ketika tuas mendorong k gigi sekaligus.</p>
+  <h4>Poin bahasan</h4><p>Langkah busur s = r·ψ, jarak pitch p = 2πr/z, jumlah gigi maju k = floor(ψ·z/360°).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tuas ayun harus menempuh sudut sedikit melebihi k kali sudut pitch gigi (k·360°/z) agar pawl sempat jatuh penuh ke lembah gigi berikutnya (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan ψ_min = k·(360°/z) + δ_drop, dengan kelonggaran jatuh δ_drop tipikal 2°–4° guna mengkompensasi kelonggaran mekanis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk z = 20 (pitch 18°) dan target maju k = 2 gigi, sudut ayun minimum tuas adalah ψ_min = 2×18° + 3° = 39°. Latihan: Hitung sudut ayun tuas bila z = 30 dan target maju k = 3 gigi dengan δ_drop = 2°.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup dinamika pantulan pegas pada frekuensi tinggi.</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung pada desain ratchet halus berpegas ganda Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menetapkan ψ tepat sama dengan k·360°/z sehingga pawl kadang gagal jatuh ke lembah gigi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Gaya kontak dan tegangan lentur akar gigi ratchet</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.4 — D. Gaya kontak dan tegangan lentur akar gigi ratchet.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gigi Searah (Ratchet) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk gigi Searah (Ratchet)</li>
-    <li>Pokok kait Pengunci (Pawl) pada Gerak Berputar Bertahap pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: faktor keamanan akibat gagal, faktor keamanan akibat gagal, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — gigi Searah (Ratchet); kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gigi Searah (Ratchet) dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data gigi Searah (Ratchet) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung gaya tangensial pada gigi dari torsi kerja untuk memastikan kekuatan akar gigi.</p>
+  <h4>Poin bahasan</h4><p>Torsi T, radius pitch r, gaya tangensial F_t = T/r, tegangan lentur Lewis σ = F_t/(b·m·Y).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kekuatan roda ratchet ditentukan oleh beban kejut tangensial pada satu gigi aktif yang memikul seluruh torsi selama langkah dorong (Mabie dan Reinholtz, 1987, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung F_t = T/r, lalu estimasi tebal akar gigi t dan lebar muka b memakai pendekatan balok kantilever σ_b = 6·F_t·h_g / (b·t²).</p>
+  <h4>Contoh &amp; latihan</h4><p>Torsi T = 45 N·m pada radius pitch r = 0,06 m menghasilkan F_t = 45/0,06 = 750 N; dengan lengan gigi h_g = 6 mm, lebar b = 15 mm, dan tebal akar t = 8 mm, diperoleh σ_b = 6×750×6/(15×64) = 28,1 MPa. Latihan: Hitung σ_b jika T naik menjadi 60 N·m.</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan aproksimasi statik dengan faktor kejut konservatif; analisis FEA di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan pemeriksaan beban kejut meja indeks Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Membagi beban torsi ke banyak gigi padahal hanya satu pawl yang mendorong.</p>
   </details>
-
   <details>
-  <summary><h3>E. Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Keunggulan dan keterbatasan ratchet dibanding pengindeks lain</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.5 — E. Keunggulan dan keterbatasan ratchet dibanding pengindeks lain.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Pada akhir subbab, pembaca sanggup membedakan gigi Searah (Ratchet) dari kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk gigi Searah (Ratchet)</li>
-    <li>Pokok kait Pengunci (Pawl) pada Gerak Berputar Bertahap pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, pitting atau skor, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — gigi Searah (Ratchet); kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap diambil kasus yang memuat gigi Searah (Ratchet), lalu gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gigi Searah (Ratchet) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap untuk dipakai pada bab berikutnya, "Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gigi Searah (Ratchet) dan Kait Pengunci (Pawl) pada Gerak Berputar Bertahap dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menimbang kapan ratchet layak dipakai dibandingkan Geneva atau star wheel.</p>
+  <h4>Poin bahasan</h4><p>Langkah fleksibel, gerak balik nol, kecepatan rendah, kebisingan hentakan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ratchet unggul karena biaya rendah dan kemampuan mengubah langkah lewat panjang ayun tuas, tetapi terbatas oleh getaran dan ketelitian posisi (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan tiga parameter: variasi langkah (menang: ratchet), kehalusan percepatan (menang: Geneva/cam), serta ketahanan beban tinggi frekuensi cepat (menang: pengindeks cam).</p>
+  <h4>Contoh &amp; latihan</h4><p>Mesin pengumpan pita kertas berkecepatan 40 langkah/menit dengan variasi langkah 1–3 gigi cocok memakai ratchet 36 gigi dibanding membuat 3 roda Geneva terpisah. Latihan: Pilih antara ratchet atau Geneva untuk meja perakitan 120 siklus/menit berakurasi tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan konseptual mekanis; tanpa servo motor.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke perbandingan beban berat pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Memilih ratchet untuk aplikasi indeks kecepatan tinggi dengan tuntutan suara halus.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 2: Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya; Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya; Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya; Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Analisis geometri, rasio gerak-diam, dan hubungan sudut slot pada roda Geneva eksternal.</p>
   <details>
-  <summary><h3>A. Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Geometri dasar roda Geneva eksternal dan syarat pusat sumbu</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.1 — A. Geometri dasar roda Geneva eksternal dan syarat pusat sumbu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil roda Geneva (Maltese) Eksternal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk roda Geneva (Maltese) Eksternal</li>
-    <li>Pokok jumlah Slot terhadap Sudut Indeksnya pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: tegangan luluh material, syarat diterima atau ditolak, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — roda Geneva (Maltese) Eksternal; jumlah Slot terhadap Sudut Indeksnya: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya yang memuat roda Geneva (Maltese) Eksternal: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada roda Geneva (Maltese) Eksternal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Ke depan, hasilnya diteruskan ke "Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan jarak sumbu C dan jari-jari roda r_w dari jari-jari pin engkol penggerak R.</p>
+  <h4>Poin bahasan</h4><p>Jumlah slot n ≥ 3, sudut setengah langkah β = 180°/n, jarak sumbu C = R / sin(π/n).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada roda Geneva eksternal, pin penggerak harus masuk dan keluar slot secara tangensial terhadap sumbu slot agar tidak terjadi benturan kecepatan awal yang tak terhingga (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan n → hitung β = 180°/n → hitung C = R/sin β → tetapkan jari-jari luar roda r_w = C·cos β (sebelum pemotongan kelonggaran pin).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 6 slot dan jari-jari pin R = 40 mm: β = 30°, sin 30° = 0,500, maka jarak sumbu C = 40/0,5 = 80 mm dan r_w = 80×0,866 = 69,3 mm. Latihan: Hitung C dan r_w untuk n = 4 slot dengan R = 50 mm.</p>
+  <h4>Batas Cakupan</h4><p>Profil slot diasumsikan lurus radial tanpa koreksi keausan pin.</p>
+  <h4>Keterkaitan</h4><p>Dibandingkan langsung dengan Geneva internal pada Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rumus C = R + r_w yang salah karena sumbu pin tidak pernah membentuk segitiga siku-siku dengan jari-jari roda.</p>
   </details>
-
   <details>
-  <summary><h3>B. Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Sudut gerak dan sudut diam penggerak pada Geneva eksternal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.2 — B. Sudut gerak dan sudut diam penggerak pada Geneva eksternal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok roda Geneva (Maltese) Eksternal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk roda Geneva (Maltese) Eksternal</li>
-    <li>Pokok jumlah Slot terhadap Sudut Indeksnya pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: pitting atau skor, deformasi permanen, panas berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — roda Geneva (Maltese) Eksternal; jumlah Slot terhadap Sudut Indeksnya: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya diambil kasus yang memuat roda Geneva (Maltese) Eksternal, lalu roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data roda Geneva (Maltese) Eksternal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan proporsi waktu gerak dan waktu diam untuk satu putaran penuh penggerak.</p>
+  <h4>Poin bahasan</h4><p>Sudut gerak α_gerak = 180°(n−2)/n, sudut diam α_diam = 180°(n+2)/n.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada setiap putaran engkol 360°, roda Geneva eksternal selalu diam lebih lama daripada bergerak karena nilai (n+2) selalu lebih besar dari (n−2) (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung fraksi gerak f_m = (n−2)/(2n) dan fraksi diam f_d = (n+2)/(2n), lalu cek jumlah f_m + f_d = 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 4 slot: α_gerak = 180°(2)/4 = 90° (25% siklus) dan α_diam = 180°(6)/4 = 270° (75% siklus). Latihan: Hitung α_gerak, α_diam, dan fraksi waktu diam untuk n = 5 dan n = 8 slot.</p>
+  <h4>Batas Cakupan</h4><p>Kecepatan sudut poros engkol penggerak diasumsikan konstan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar penghitungan waktu siklus absolut pada Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira makin banyak slot n membuat fraksi waktu diam makin besar, padahal justru turun mendekati 50%.</p>
   </details>
-
   <details>
-  <summary><h3>C. Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Kedalaman slot minimum dan jari-jari cakram pengunci</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.3 — C. Kedalaman slot minimum dan jari-jari cakram pengunci.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Pada akhir subbab, pembaca sanggup membedakan roda Geneva (Maltese) Eksternal dari jumlah Slot terhadap Sudut Indeksnya: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk roda Geneva (Maltese) Eksternal</li>
-    <li>Pokok jumlah Slot terhadap Sudut Indeksnya pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: alasan kandidat gugur, batas putaran katalog, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — roda Geneva (Maltese) Eksternal; jumlah Slot terhadap Sudut Indeksnya: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya yang memuat roda Geneva (Maltese) Eksternal: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada roda Geneva (Maltese) Eksternal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung panjang slot yang dibutuhkan agar pin tidak menabrak dasar slot saat posisi terdekat.</p>
+  <h4>Poin bahasan</h4><p>Jarak minimum pin ke pusat roda d_min = C − R, panjang slot S = r_w − (C − R) + d_pin/2 + kelonggaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketika engkol sejajar dengan garis pusat kedua poros, pin berada paling dalam di dalam slot pada jarak C − R dari pusat roda Geneva (Mabie dan Reinholtz, 1987, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung d_min = C − R, lalu pastikan kedalaman slot dari tepi luar melebihi r_w − d_min ditambah setengah diameter pin dan ruang bebas 1–2 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Geneva n = 6, R = 40 mm, C = 80 mm, r_w = 69,3 mm, d_pin = 10 mm: d_min = 40 mm → kedalaman slot S ≥ 69,3 − 40 + 5 + 1 = 35,3 mm (pilih 36 mm). Latihan: Tentukan panjang slot minimum untuk n = 4, R = 50 mm, d_pin = 12 mm.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup perhitungan lengkung cekung cakram pengunci secara CNC.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan fungsi pengunci posisi selama diam pada Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan penambahan jari-jari pin d_pin/2 sehingga ujung pin menekan dasar slot.</p>
   </details>
-
   <details>
-  <summary><h3>D. Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Kecepatan sudut maksimum roda Geneva eksternal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.4 — D. Kecepatan sudut maksimum roda Geneva eksternal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai roda Geneva (Maltese) Eksternal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk roda Geneva (Maltese) Eksternal</li>
-    <li>Pokok jumlah Slot terhadap Sudut Indeksnya pada subbab ini</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: kondisi batas idealisasi, nama pemeriksa dan tanggal, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — roda Geneva (Maltese) Eksternal; jumlah Slot terhadap Sudut Indeksnya: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya yang memuat roda Geneva (Maltese) Eksternal: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada roda Geneva (Maltese) Eksternal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pusat sesaat mempercepat analisis kecepatan mekanisme); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung puncak kecepatan sudut roda saat pin tepat melintasi garis pusat.</p>
+  <h4>Poin bahasan</h4><p>Rasio kecepatan sudut puncak (ω_w/ω_d)_max = R / (C − R) = sin(π/n) / (1 − sin(π/n)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Roda Geneva mencapai kecepatan sudut tertinggi tepat ketika jarak radial pin ke pusat roda bernilai minimum yaitu C − R (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi ρ_v = sin(π/n) / (1 − sin(π/n)), lalu kalikan dengan ω_d (rad/s) untuk memperoleh ω_w,max.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 4 slot (sin 45° = 0,7071): rasio puncak = 0,7071 / 0,2929 = 2,414; bila penggerak berputar 60 rpm (6,28 rad/s), maka ω_w,max = 15,17 rad/s (144,8 rpm). Latihan: Hitung ω_w,max untuk n = 6 slot pada ω_d = 60 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan gesekan pin di dalam dinding slot.</p>
+  <h4>Keterkaitan</h4><p>Mendahului analisis percepatan puncak dan beban kejut Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan kecepatan sudut roda selalu lebih kecil dari kecepatan sudut penggerak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Pengaruh jumlah slot terhadap kehalusan indeksasi eksternal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.5 — E. Pengaruh jumlah slot terhadap kehalusan indeksasi eksternal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil roda Geneva (Maltese) Eksternal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk roda Geneva (Maltese) Eksternal</li>
-    <li>Pokok jumlah Slot terhadap Sudut Indeksnya pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: pembacaan alat ukur, satuan tertukar, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — roda Geneva (Maltese) Eksternal; jumlah Slot terhadap Sudut Indeksnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus roda Geneva (Maltese) Eksternal dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data roda Geneva (Maltese) Eksternal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gaya inersia dinamik lahir dari percepatan tiap batang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan trade-off antara n = 3, 4, 6, 8, dan 12 slot pada ruang mesin dan dinamika.</p>
+  <h4>Poin bahasan</h4><p>n = 3 mengalami percepatan sangat tinggi; n = 6–8 lebih halus namun diameter lebih besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Roda Geneva dengan n = 3 slot praktis jarang dipakai karena puncak kecepatan dan kejutnya terlalu berat, sedangkan n = 6 hingga 8 menjadi kompromi populer di industri (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel perbandingan n = 3, 4, 6, 8 mencakup sudut indeks, fraksi diam, dan rasio ω_max/ω_d.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rasio ω_max/ω_d turun drastis dari 6,46 (n = 3) menjadi 2,41 (n = 4), 1,00 (n = 6), dan 0,62 (n = 8)! Latihan: Jelaskan mengapa n = 6 sering dipilih untuk penggerak ringan dibanding n = 4.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada geometri eksternal; versi internal dibahas di Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung ke latihan desain 8 kedudukan pada Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memilih n = 3 hanya demi menghemat satu langkah sudut besar tanpa mengecek puncak ω_w.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Pada akhir subbab, pembaca sanggup membedakan roda Geneva (Maltese) Eksternal dari jumlah Slot terhadap Sudut Indeksnya: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk roda Geneva (Maltese) Eksternal</li>
-    <li>Pokok jumlah Slot terhadap Sudut Indeksnya pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: perbandingan antar-kandidat, rekaman alasan teknis, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — roda Geneva (Maltese) Eksternal; jumlah Slot terhadap Sudut Indeksnya: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya yang memuat roda Geneva (Maltese) Eksternal: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada roda Geneva (Maltese) Eksternal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal roda Geneva (Maltese) Eksternal dan Jumlah Slot terhadap Sudut Indeksnya untuk dipakai pada bab berikutnya, "Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal; Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal; Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal; Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Roda Geneva (Maltese) Internal dan Perbandingan Waktu Diamnya terhadap Eksternal</h2></summary>
+<p><strong>Catatan:</strong> Analisis roda Geneva internal di mana pin berada di dalam lingkaran roda sehingga rasio gerak-diam berbalik.</p>
   <details>
-  <summary><h3>A. Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Geometri roda Geneva internal dan posisi poros sumbu</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.1 — A. Geometri roda Geneva internal dan posisi poros sumbu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok roda Geneva Internal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk roda Geneva Internal</li>
-    <li>Pokok perbandingan Waktu Diamnya terhadap Eksternal pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, pemeriksaan orde besaran, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — roda Geneva Internal; perbandingan Waktu Diamnya terhadap Eksternal: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus roda Geneva Internal dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data roda Geneva Internal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Ke depan, hasilnya diteruskan ke "Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan jarak sumbu C dan posisi engkol pada konstruksi Geneva internal.</p>
+  <h4>Poin bahasan</h4><p>Poros engkol berada di dalam lingkaran roda, C = R / sin(π/n), sudut gerak α_gerak = 180°(n+2)/n.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada roda Geneva internal, pin penggerak berputar mengitari sisi dalam slot sehingga sudut gerak engkol selalu lebih besar dari 180° (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan hubungan segitiga yang sama untuk C = R/sin(π/n), namun tukar rumus sudut gerak dan diam terhadap versi eksternal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 4 slot internal: α_gerak = 180°(6)/4 = 270° (75% siklus) dan α_diam = 180°(2)/4 = 90° (25% siklus). Latihan: Hitung sudut gerak dan sudut diam Geneva internal n = 6 slot.</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan ruang dalam roda cukup untuk lengan engkol dan bantalan.</p>
+  <h4>Keterkaitan</h4><p>Membandingkan langsung dengan hasil Bab 2.B.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar memakai rumus fraksi diam eksternal (n+2)/(2n) untuk menghitung Geneva internal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Perbandingan langsung rasio waktu diam internal vs eksternal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.2 — B. Perbandingan langsung rasio waktu diam internal vs eksternal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai roda Geneva Internal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk roda Geneva Internal</li>
-    <li>Pokok perbandingan Waktu Diamnya terhadap Eksternal pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: koreksi setempat yang sah, jejak kesalahan pada angka lain, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — roda Geneva Internal; perbandingan Waktu Diamnya terhadap Eksternal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal diambil kasus yang memuat roda Geneva Internal, lalu roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data roda Geneva Internal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara roda Geneva Internal dan perbandingan Waktu Diamnya terhadap Eksternal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengkuantifikasi selisih waktu diam antara kedua konfigurasi untuk nilai n yang sama.</p>
+  <h4>Poin bahasan</h4><p>f_d,eks = (n+2)/(2n) lebih dari 0,5; f_d,int = (n−2)/(2n) kurang dari 0,5; selisih Δf_d = 2/n.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selisih fraksi waktu diam antara Geneva eksternal dan internal untuk jumlah slot n yang sama tepat sebesar 2/n siklus (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung f_d,eks dan f_d,int untuk n yang sama, lalu cek bahwa keduanya berjumlah 1,0 dan berselisih 2/n.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada n = 4 slot: f_d,eks = 75% dan f_d,int = 25%, berselisih 50% (2/4 = 0,50)! Pada n = 8 slot: f_d,eks = 62,5% dan f_d,int = 37,5%, berselisih 25% (2/8). Latihan: Verifikasi Δf_d = 2/n untuk n = 5 slot.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk engkol penggerak berputar seragam.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar koreksi kesalahan penilaian waktu diam pada Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kedua tipe Geneva memberikan waktu diam sama bila jumlah slotnya sama.</p>
   </details>
-
   <details>
-  <summary><h3>C. Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Rasio kecepatan sudut dan kehalusan gerak Geneva internal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.3 — C. Rasio kecepatan sudut dan kehalusan gerak Geneva internal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Pada akhir subbab, pembaca sanggup membedakan roda Geneva Internal dari perbandingan Waktu Diamnya terhadap Eksternal: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk roda Geneva Internal</li>
-    <li>Pokok perbandingan Waktu Diamnya terhadap Eksternal pada subbab ini</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: perbandingan antar-kandidat, biaya dan ketersediaan, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — roda Geneva Internal; perbandingan Waktu Diamnya terhadap Eksternal: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal diambil kasus yang memuat roda Geneva Internal, lalu roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data roda Geneva Internal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan mengapa Geneva internal menghasilkan kecepatan puncak jauh lebih rendah.</p>
+  <h4>Poin bahasan</h4><p>Jarak minimum berubah menjadi maksimum relatif: (ω_w/ω_d)_max = R / (C + R) = sin(π/n) / (1 + sin(π/n)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena saat melintasi garis sumbu posisi pin berada di sisi terjauh C + R dari pusat roda, kecepatan sudut puncak Geneva internal selalu lebih kecil dari 0,5 ω_d (Mabie dan Reinholtz, 1987, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan sin(π/n) ke dalam ρ_v,int = sin(π/n)/(1 + sin(π/n)) lalu bandingkan dengan versi eksternal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 4 slot internal: ρ_v,int = 0,7071 / 1,7071 = 0,414 (jauh lebih halus daripada 2,414 pada eksternal!). Latihan: Hitung ρ_v,int untuk n = 6 slot dan bandingkan dengan n = 6 eksternal.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa mempertimbangkan lenturan poros kantilever roda internal.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan evaluasi beban kejut dan akselerasi Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan tanda minus pada penyebut (1 − sin) untuk konfigurasi internal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Keterbatasan ruang perakitan dan bantalan Geneva internal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.4 — D. Keterbatasan ruang perakitan dan bantalan Geneva internal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok roda Geneva Internal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk roda Geneva Internal</li>
-    <li>Pokok perbandingan Waktu Diamnya terhadap Eksternal pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), lebar muka (mm), modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — roda Geneva Internal; perbandingan Waktu Diamnya terhadap Eksternal: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal yang memuat roda Geneva Internal: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada roda Geneva Internal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenali kendala konstruksi fisik saat memasang roda internal dan pengunci.</p>
+  <h4>Poin bahasan</h4><p>Penggerak tidak dapat menembus sisi roda, pemasangan kantilever, diameter luar besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Walaupun dinamika Geneva internal lebih halus, desainnya membutuhkan dudukan kantilever karena poros roda dan poros penggerak berbagi sisi ruang kerja yang sama (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa panjang poros kantilever, defleksi akibat gaya kontak pin, serta akses pelumasan di sisi dalam mangkuk roda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika poros keluaran berdiameter 25 mm harus terhubung ke meja putar di atasnya, roda internal wajib digantung sebagai cincin luar berdiameter lebih dari 180 mm. Latihan: Sebutkan 2 alasan mekanis mengapa Geneva eksternal lebih umum dipakai di meja indeks sederhana.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan konseptual konstruksi; desain bantalan lengkap ada di buku Elemen Mesin.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke pemilihan sistem penggerak meja indeks Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Merancang Geneva internal tanpa menyisakan ruang bebas untuk rumah bantalan penggerak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Kapan memilih Geneva internal pada mesin industri</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.5 — E. Kapan memilih Geneva internal pada mesin industri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil roda Geneva Internal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk roda Geneva Internal</li>
-    <li>Pokok perbandingan Waktu Diamnya terhadap Eksternal pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: sifat material pada suhu kerja, sifat material pada suhu kerja, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — roda Geneva Internal; perbandingan Waktu Diamnya terhadap Eksternal: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus roda Geneva Internal dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data roda Geneva Internal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan profil siklus kerja yang tepat bagi konfigurasi internal.</p>
+  <h4>Poin bahasan</h4><p>Waktu kerja diam singkat, waktu perpindahan panjang dan halus, beban inersia besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Geneva internal ideal untuk mekanisme yang membutuhkan proporsi waktu gerak lebih lama guna meredam inersia beban besar dengan waktu diam pendek (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan kriteria keputusan: butuh waktu diam lebih dari 50% → eksternal; butuh waktu diam kurang dari 50% dan gerak sangat lembut → internal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah pemindah botol cepat yang hanya berhenti 30% siklus untuk penandaan laser cocok memakai Geneva internal n = 5 slot (f_d = 3/10 = 30%). Latihan: Tentukan jumlah slot Geneva internal untuk target waktu diam sekitar 33,3%.</p>
+  <h4>Batas Cakupan</h4><p>Di luar kendali servo elektronik.</p>
+  <h4>Keterkaitan</h4><p>Menutup pasangan konsep eksternal-internal sebelum beralih ke star wheel Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Memilih Geneva internal untuk stasiun perakitan yang memerlukan 70% waktu diam kerja.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Pada akhir subbab, pembaca sanggup membedakan roda Geneva Internal dari perbandingan Waktu Diamnya terhadap Eksternal: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk roda Geneva Internal</li>
-    <li>Pokok perbandingan Waktu Diamnya terhadap Eksternal pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pencatatan hasil antara, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — roda Geneva Internal; perbandingan Waktu Diamnya terhadap Eksternal: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus roda Geneva Internal dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data roda Geneva Internal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Pada akhir subbab, pembaca sanggup membedakan roda Geneva Internal dari perbandingan Waktu Diamnya terhadap Eksternal: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk roda Geneva Internal</li>
-    <li>Pokok perbandingan Waktu Diamnya terhadap Eksternal pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: nomor tabel dan edisi standar, nomor tabel dan edisi standar, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — roda Geneva Internal; perbandingan Waktu Diamnya terhadap Eksternal: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal diambil kasus yang memuat roda Geneva Internal, lalu roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data roda Geneva Internal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal untuk dipakai pada bab berikutnya, "Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan roda Geneva Internal dan Perbandingan Waktu Diamnya terhadap Eksternal dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 4: Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas; Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas; Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas; Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Pengantar alternatif pengindeksan mekanis yang memberikan profil gerak lebih halus dari roda Geneva standar.</p>
   <details>
-  <summary><h3>A. Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Prinsip kerja roda bintang (star wheel) eksternal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.1 — A. Prinsip kerja roda bintang (star wheel) eksternal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mekanisme Bintang (Star Wheel) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk mekanisme Bintang (Star Wheel)</li>
-    <li>Pokok pengindeks Cam Globoid Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: gaya tangensial (N), modul atau diametral pitch, kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — mekanisme Bintang (Star Wheel); pengindeks Cam Globoid Sekilas: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas yang memuat mekanisme Bintang (Star Wheel): diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mekanisme Bintang (Star Wheel) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas. Ke depan, hasilnya diteruskan ke "Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Notasi, Simbol, dan Satuannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana star wheel mengendalikan transisi masuk-keluar pin dengan lebih mulus.</p>
+  <h4>Poin bahasan</h4><p>Cakram bintang, pin akselerasi masuk, busur kecepatan konstan, pin deselerasi keluar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Berbeda dari Geneva yang percepatannya melompat saat pin masuk slot, star wheel menambahkan profil kurva percepatan di ujung slot agar benturan berkurang (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pecah satu siklus indeks star wheel menjadi 3 fase: akselerasi bertahap → bagian tengah hampir konstan → deselerasi bertahap hingga diam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada star wheel 4 stasiun, lonjakan percepatan awal dapat ditekan lebih dari 40% dibanding Geneva 4 slot standar dengan sudut gerak sama 180°. Latihan: Jelaskan perbedaan jalur pin saat awal kontak pada star wheel vs Geneva.</p>
+  <h4>Batas Cakupan</h4><p>Tingkat pengantar konseptual tanpa penurunan persamaan parametrik profil kurva lengkap.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan dari Geneva Bab 2–3 ke pengindeks cam globoid.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap star wheel hanya roda Geneva yang sudut slotnya diperbanyak.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>B. Perbandingan waktu gerak dan diam pada star wheel</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.2 — B. Perbandingan waktu gerak dan diam pada star wheel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas. Pada akhir subbab, pembaca sanggup membedakan mekanisme Bintang (Star Wheel) dari pengindeks Cam Globoid Sekilas: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk mekanisme Bintang (Star Wheel)</li>
-    <li>Pokok pengindeks Cam Globoid Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: asumsi beban statis ekivalen, batas tegangan izin, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (mekanisme Bintang (Star Wheel); pengindeks Cam Globoid Sekilas: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas yang memuat mekanisme Bintang (Star Wheel): diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mekanisme Bintang (Star Wheel) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pusat sesaat mempercepat analisis kecepatan mekanisme); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan fleksibilitas pembagian rasio gerak-diam pada star wheel dibanding Geneva.</p>
+  <h4>Poin bahasan</h4><p>Geneva kaku terhadap n; star wheel dapat mengatur sudut gerak lewat panjang busur penggerak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Roda bintang memungkinkan desainer menentukan fraksi waktu indeks secara lebih bebas karena jumlah stasiun keluaran tidak mengunci kaku sudut gerak engkol (Mabie dan Reinholtz, 1987, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan sudut indeks keluaran θ_i = 360°/n, lalu pilih sudut gerak penggerak α_m sesuai batas percepatan izin sebelum menghitung jarak sumbu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sebuah mesin butuh 6 stasiun (θ_i = 60°) tetapi hanya memiliki ruang gerak penggerak 150° (bukan 120° seperti Geneva eksternal), star wheel dapat menampung α_m = 150° tersebut. Latihan: Mengapa Geneva eksternal n = 6 tidak bisa diubah agar memiliki α_m = 150°?</p>
+  <h4>Batas Cakupan</h4><p>Tanpa perancangan profil CAD kurva transisi.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan waktu siklus pengindeksan pada Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Memaksa rumus α_m = 180°(n−2)/n diterapkan pada star wheel.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>C. Pengenalan pengindeks cam globoid (roller gear drive) sekilas</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.3 — C. Pengenalan pengindeks cam globoid (roller gear drive) sekilas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mekanisme Bintang (Star Wheel) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk mekanisme Bintang (Star Wheel)</li>
-    <li>Pokok pengindeks Cam Globoid Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pencatatan hasil antara, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (mekanisme Bintang (Star Wheel); pengindeks Cam Globoid Sekilas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas yang memuat mekanisme Bintang (Star Wheel): diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mekanisme Bintang (Star Wheel) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengenalkan mekanisme roller turret dengan rusuk cam hiperboloid untuk kecepatan tinggi.</p>
+  <h4>Poin bahasan</h4><p>Poros masukan berusuk globoid, cakram turret ber-roller, preload tanpa backlash.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengindeks cam globoid memasangkan cam tiga dimensi berbentuk jam pasir dengan turret ber-roller radial sehingga menghasilkan gerak indeks presisi tinggi tanpa kelonggaran balik (Norton, 2020, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Amati sumbu masukan dan keluaran yang bersilangan tegak lurus 90°: profil heliks bagian lurus menghasilkan waktu diam nol-gerak, sedangkan bagian melengkung mendorong roller maju satu stasiun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengindeks globoid industri mampu bekerja di atas 600 indeks/menit dengan ketelitian pengulangan sudut ±0,01° pada beban meja sedang. Latihan: Sebutkan 2 keunggulan mekanis cam globoid dibandingkan roda Geneva untuk mesin kemas cepat.</p>
+  <h4>Batas Cakupan</h4><p>Hanya pengenalan prinsip kerja sekilas; manufaktur CNC cam globoid di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pengindeks cam barrel pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menyamaartikan cam globoid dengan roda gigi cacing yang berputar kontinu.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>D. Kurva gerak cam pengindeks untuk mencegah sentakan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.4 — D. Kurva gerak cam pengindeks untuk mencegah sentakan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mekanisme Bintang (Star Wheel) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk mekanisme Bintang (Star Wheel)</li>
-    <li>Pokok pengindeks Cam Globoid Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: daerah larangan ekstrapolasi, catatan kaki tabel, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (mekanisme Bintang (Star Wheel); pengindeks Cam Globoid Sekilas: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas diambil kasus yang memuat mekanisme Bintang (Star Wheel), lalu mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mekanisme Bintang (Star Wheel) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Pembacaan Tabel dan Grafik Standar, kekeliruan khas pembaca adalah tertukar antara mekanisme Bintang (Star Wheel) dan pengindeks Cam Globoid Sekilas: Pembacaan Tabel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan hukum gerak halus (sikloidal/polinomial) dari Buku 50 ke pengindeks cam.</p>
+  <h4>Poin bahasan</h4><p>Percepatan awal nol, jerk berhingga, reduksi getaran meja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keunggulan utama pengindeks berbasis cam (globoid maupun barrel) adalah kemampuannya menanamkan kurva gerak bebas kejut seperti sikloidal atau 3-4-5 polinomial langsung pada profil rusuknya (Uicker et al., 2017, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kurva percepatan di t = 0 dan t = T: Geneva (melompat tak nol) vs cam globoid (bermula dari 0 dan kembali ke 0).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada waktu gerak T = 0,2 s untuk langkah 90° (1,571 rad), percepatan puncak sikloidal adalah 2π·Δθ/T² = 246,7 rad/s² tanpa lonjakan instan di tepi waktu diam. Latihan: Bandingkan sifat percepatan t = 0 antara Geneva dan pengindeks cam sikloidal.</p>
+  <h4>Batas Cakupan</h4><p>Merujuk silang ke hukum gerak Buku 50 tanpa mengulang derivasi penuh.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan kontrol getaran dan beban kejut Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua pengindeks cam hanya menggunakan gerak harmonik sederhana.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>E. Ringkasan posisi star wheel dan globoid di peta pengindeks</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.5 — E. Ringkasan posisi star wheel dan globoid di peta pengindeks.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mekanisme Bintang (Star Wheel) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk mekanisme Bintang (Star Wheel)</li>
-    <li>Pokok pengindeks Cam Globoid Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: tegangan luluh material, syarat diterima atau ditolak, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — mekanisme Bintang (Star Wheel); pengindeks Cam Globoid Sekilas: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas diambil kasus yang memuat mekanisme Bintang (Star Wheel), lalu mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mekanisme Bintang (Star Wheel) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas untuk dipakai pada bab berikutnya, "Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mekanisme Bintang (Star Wheel) dan Pengindeks Cam Globoid Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, kekeliruan khas pembaca adalah tertukar antara mekanisme Bintang (Star Wheel) dan pengindeks Cam Globoid Sekilas: Kriteria Batas Aman, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menempatkan kedua mekanisme pada tangga biaya, kecepatan, dan ketelitian.</p>
+  <h4>Poin bahasan</h4><p>Ratchet → Geneva → Star Wheel → Cam Barrel/Globoid → Servo.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan keluarga pengindeks mengikuti kompromi antara biaya awal, kecepatan siklus, ketelitian posisi, serta kemudahan perawatan pelumasan (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Posisikan setiap keluarga pada skala 2 sumbu: biaya investasi vs kecepatan/kehalusan siklus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk 20 siklus/menit berbiaya rendah pilih ratchet atau Geneva; untuk 300 siklus/menit dengan masa pakai panjang pilih pengindeks cam globoid dalam rumah oli tertutup. Latihan: Pilih keluarga pengindeks untuk lini pengisian botol 240 siklus/menit berbeban sedang.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa analisis pengembalian investasi (ROI) finansial.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan perbandingan Bab 17 dan batas servo Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Membeli pengindeks cam globoid mahal untuk meja putar manual berkecepatan 5 indeks/menit.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 5: Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar; Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar; Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar; Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Pengenalan mekanisme searah bebas gigi yang menyalurkan torsi kontinu melalui gesekan penguncian baji.</p>
   <details>
-  <summary><h3>A. Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Prinsip penguncian baji pada kopling satu arah (overrunning clutch)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.1 — A. Prinsip penguncian baji pada kopling satu arah (overrunning clutch).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kopling Satu Arah Sprag — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kopling Satu Arah Sprag</li>
-    <li>Pokok overrunning Clutch Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: baris beban terdekat, daerah larangan ekstrapolasi, skala sumbu grafik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — kopling Satu Arah Sprag; overrunning Clutch Tingkat Pengantar: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar yang memuat kopling Satu Arah Sprag: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kopling Satu Arah Sprag diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Ke depan, hasilnya diteruskan ke "Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami cara kerja mode mengunci (engage) dan mode meluncur bebas (overrun).</p>
+  <h4>Poin bahasan</h4><p>Cincin dalam, cincin luar, elemen pengunci asimetris, aksi baji gesek.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kopling satu arah atau overrunning clutch meneruskan torsi ketika salah satu cincin berputar mendahului cincin lainnya dalam arah kerja, tetapi terlepas bebas saat arah relatifnya berbalik (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bedakan dua keadaan relatif (ω_dalam − ω_luar): bila bertanda pengunci → elemen terjepit dan menyalurkan torsi; bila berlawanan → elemen terlepas sehingga selip tanpa hambatan berarti.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada starter motor atau sepeda, saat mesin menyala lebih cepat dari penggerak awal (ω_keluar = 1200 rpm lebih besar dari ω_masuk = 300 rpm), kopling langsung meluncur bebas melindungi penggerak. Latihan: Identifikasi kondisi engage vs overrun pada hub roda belakang sepeda.</p>
+  <h4>Batas Cakupan</h4><p>Tingkat pengantar; analisis tegangan kontak Hertz detail ada di buku Elemen Mesin.</p>
+  <h4>Keterkaitan</h4><p>Berfungsi sebagai penggerak langkah halus pengganti ratchet pada Bab 9 &amp; 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kopling satu arah bekerja dengan mencocokkan gigi seperti kopling cakar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Anatomi dan kerja elemen sprag</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.2 — B. Anatomi dan kerja elemen sprag.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kopling Satu Arah Sprag tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kopling Satu Arah Sprag</li>
-    <li>Pokok overrunning Clutch Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: tegangan luluh material, tegangan luluh material, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — kopling Satu Arah Sprag; overrunning Clutch Tingkat Pengantar: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kopling Satu Arah Sprag dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kopling Satu Arah Sprag yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengenalkan bentuk asimetris elemen sprag dengan dua jari-jari kelengkungan berbeda.</p>
+  <h4>Poin bahasan</h4><p>Jari-jari diagonal panjang L_1 dan pendek L_2, cincin luar-dalam konsentris.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sprag clutch menempatkan deretan elemen berbentuk mirip angka delapan miring di antara dua cincin silindris konsentris; saat berputar ke arah kunci, diagonal panjang sprag terjepit sehingga torsi terkirim (Mabie dan Reinholtz, 1987, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Amati perubahan jarak radial efektif saat sprag miring sedikit: arah kunci memperbesar jarak sehingga menjepit; arah bebas memperkecil jarak sehingga berputar ringan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sprag clutch berukuran diameter luar 70 mm dapat meneruskan torsi hingga ratusan N·m karena seluruh deretan sprag memikul beban bersama tanpa celah gigi. Latihan: Sebutkan 1 keunggulan sprag dibanding ratchet dalam hal backlash.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metalurgi pengerasan permukaan cincin.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke aplikasi indeks tanpa bunyi detak pada Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap sprag hanya cocok untuk torsi kecil karena tidak mempunyai gigi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Kopling rol (roller ramp clutch) sebagai pembanding sprag</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.3 — C. Kopling rol (roller ramp clutch) sebagai pembanding sprag.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kopling Satu Arah Sprag — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kopling Satu Arah Sprag</li>
-    <li>Pokok overrunning Clutch Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, panas berlebih, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — kopling Satu Arah Sprag; overrunning Clutch Tingkat Pengantar: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar yang memuat kopling Satu Arah Sprag: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kopling Satu Arah Sprag diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan jalur miring (ramp) ber-rol dengan sprag ber-cincin konsentris.</p>
+  <h4>Poin bahasan</h4><p>Lintasan ramp baji pada cincin dalam, rol silinder, pegas dorong kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kopling rol satu arah menggunakan bidang miring internal dan rol silinder yang terdorong ke bagian sempit celah ketika torsi bekerja searah penguncian (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan: roller clutch mudah dibuat dan tahan kejut dengan sudut baji tetap, sedangkan sprag clutch menampung lebih banyak titik kontak dalam diameter yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kapasitas diameter sama, sprag biasanya mampu memuat elemen pengunci lebih rapat sehingga kepadatan torsinya bisa melampaui tipe roller ramp. Latihan: Sebutkan alasan mengapa roller ramp masih sering dipakai untuk pompa ringan.</p>
+  <h4>Batas Cakupan</h4><p>Hanya perbandingan prinsip konstruksi tingkat pengantar.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan analisis bebas backlash pada Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Memakai pelumas terlalu kental yang memperlambat reaksi pegas pendorong rol.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Penggunaan kopling satu arah sebagai pengindeks tanpa gigi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.4 — D. Penggunaan kopling satu arah sebagai pengindeks tanpa gigi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kopling Satu Arah Sprag — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kopling Satu Arah Sprag</li>
-    <li>Pokok overrunning Clutch Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: alternatif merek setara, batas putaran katalog, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — kopling Satu Arah Sprag; overrunning Clutch Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kopling Satu Arah Sprag dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kopling Satu Arah Sprag yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan cara mengubah gerak osilasi tuas menjadi putaran bertahap halus lewat sprag.</p>
+  <h4>Poin bahasan</h4><p>Pengumpan pita kontinyu langkah bebas, tanpa pitch tetap, tanpa suara klik gigi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketika dipasangkan dengan tuas ayun atau engkol eksentrik, kopling satu arah menghasilkan gerak indeks bertahap yang panjang langkahnya dapat diatur mulus tanpa terikat pembagian gigi z (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rangkai mekanisme: tuas ayun maju (engage → poros maju sudut ψ) → tuas kembali (overrun → sprag bebas sementara poros diam ditahan rem/clutch balik).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan tuas ayun bervariasi ψ = 12° hingga 37°, satu poros pengumpan lembaran logam dapat mengatur panjang potong 20 mm hingga 61,7 mm tanpa mengganti roda ratchet! Latihan: Mengapa tetap dibutuhkan sprag penahan balik (backstop) pada poros keluaran?</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup keausan gesek selip suhu tinggi.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut langsung ke pengumpan otomatis Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memasang backstop sehingga gesekan balik kecil ikut menyeret poros mundur saat langkah kembali.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Batas kerja: selip, panas, dan pelumasan wajib</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.5 — E. Batas kerja: selip, panas, dan pelumasan wajib.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kopling Satu Arah Sprag dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kopling Satu Arah Sprag</li>
-    <li>Pokok overrunning Clutch Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: pembanding dua kriteria, catatan pada lembar hitung, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (kopling Satu Arah Sprag; overrunning Clutch Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kopling Satu Arah Sprag dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kopling Satu Arah Sprag yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat Grashof menentukan batang yang dapat berputar penuh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengenali kondisi kegagalan umum kopling satu arah akibat suhu atau salah pilih arah.</p>
+  <h4>Poin bahasan</h4><p>Overrunning drag torque, pelumasan oli bersih, batas kecepatan relatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada kecepatan overrun tinggi, panas gesek selip dan gaya sentrifugal pada elemen sprag atau rol dapat mengganggu penguncian apabila pelumasan tidak sesuai spesifikasi (Rattan, 2014, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa tiga batasan dari katalog: torsi kunci maksimum, kecepatan overrun maksimum (rpm), dan viskositas pelumas tanpa aditif pelicin ekstrem (non-EP).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika mesin menghentikan penggerak mendadak, torsi inersia puncak dapat melampaui 2 kali torsi kerja nominal sehingga faktor keamanan ≥ 2,0 lazim dipilih. Latihan: Jelaskan mengapa pelumas EP berlebih dapat menyebabkan sprag selip saat beban kejut.</p>
+  <h4>Batas Cakupan</h4><p>Pedoman seleksi katalog dasar; bukan manual perawatan pabrikan.</p>
+  <h4>Keterkaitan</h4><p>Menutup pengenalan keluarga searah sebelum perhitungan siklus Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Memasang kopling satu arah terbalik arah panah sehingga poros terkunci justru pada arah kerja bebas.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kopling Satu Arah Sprag tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kopling Satu Arah Sprag</li>
-    <li>Pokok overrunning Clutch Tingkat Pengantar pada subbab ini</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, satuan tertukar, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — kopling Satu Arah Sprag; overrunning Clutch Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar yang memuat kopling Satu Arah Sprag: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kopling Satu Arah Sprag diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar untuk dipakai pada bab berikutnya, "Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kopling Satu Arah Sprag dan Overrunning Clutch Tingkat Pengantar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 6: Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan; Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan; Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan; Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menerjemahkan sudut gerak dan sudut diam penggerak ke dalam detik nyata untuk merencanakan laju produksi.</p>
   <details>
-  <summary><h3>A. Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Konversi kecepatan putar penggerak ke waktu siklus total</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.1 — A. Konversi kecepatan putar penggerak ke waktu siklus total.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok waktu Gerak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk waktu Gerak</li>
-    <li>Pokok waktu Diam dalam Satu Siklus Pengindeksan pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: syarat pelumasan awal, alternatif merek setara, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (waktu Gerak; waktu Diam dalam Satu Siklus Pengindeksan: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan diambil kasus yang memuat waktu Gerak, lalu waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data waktu Gerak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Ke depan, hasilnya diteruskan ke "Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung periode satu siklus pengindeksan T_s dari putaran poros penggerak N (rpm).</p>
+  <h4>Poin bahasan</h4><p>T_s = 60 / N (detik/siklus), frekuensi indeks f = N / 60 (Hz).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk mekanisme pengindeks mekanis yang diputar satu engkol per stasiun, satu siklus kerja penuh (gerak + diam) selesai dalam tepat satu putaran poros penggerak (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah satuan rpm ke detik per siklus memakai T_s = 60/N; jika ada r pin penggerak pada satu cakram, bagi kembali T_s dengan r.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros penggerak berputar N = 90 rpm menghasilkan T_s = 60/90 = 0,667 s per siklus penuh (1,5 indeks/detik). Latihan: Hitung T_s dan laju produksi per jam untuk N = 120 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan poros engkol penggerak berputar konstan tanpa fluktuasi besar.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat langsung penghitungan percepatan Bab 7 dan stasiun perakitan Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan N langsung dalam satuan rpm ke dalam rumus percepatan sudut rad/s².</p>
   </details>
-
   <details>
-  <summary><h3>B. Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Pembagian waktu gerak t_m dan waktu diam t_d</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.2 — B. Pembagian waktu gerak t_m dan waktu diam t_d.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok waktu Gerak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk waktu Gerak</li>
-    <li>Pokok waktu Diam dalam Satu Siklus Pengindeksan pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: sumber selisih utama, rumus perkiraan kasar, kondisi batas idealisasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (waktu Gerak; waktu Diam dalam Satu Siklus Pengindeksan: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan diambil kasus yang memuat waktu Gerak, lalu waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data waktu Gerak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara waktu Gerak dan waktu Diam dalam Satu Siklus Pengindeksan: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung durasi absolut gerak dan diam berdasarkan sudut α_m dan α_d.</p>
+  <h4>Poin bahasan</h4><p>t_m = (α_m / 360°)·T_s, t_d = (α_d / 360°)·T_s, t_m + t_d = T_s.</p>
+  <h4>Definisi &amp; notasi</h4><p>Proporsi waktu gerak dan waktu diam sebanding lurus dengan perbandingan sudut putar penggerak terhadap 360° apabila kecepatan sudut penggerak tetap (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung T_s → tentukan α_m dan α_d → kalikan fraksinya dengan T_s → periksa kecukupan t_d terhadap durasi operasi stasiun kerja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Geneva eksternal n = 4 (α_m = 90°, α_d = 270°) berkecepatan N = 60 rpm (T_s = 1,0 s): t_m = 0,25 s dan t_d = 0,75 s. Latihan: Hitung t_m dan t_d pada Geneva eksternal n = 6, N = 80 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa waktu tunda pengereman pneumatik eksternal.</p>
+  <h4>Keterkaitan</h4><p>Dipakai untuk menentukan kecepatan maksimum meja perakitan Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan bahwa waktu diam t_d harus menampung gerak turun-naik alat kerja plus margin keamanan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Menentukan batas kecepatan maksimum dari waktu proses stasiun</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.3 — C. Menentukan batas kecepatan maksimum dari waktu proses stasiun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai waktu Gerak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk waktu Gerak</li>
-    <li>Pokok waktu Diam dalam Satu Siklus Pengindeksan pada subbab ini</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: tanda tegangan terbalik, pemeriksaan sebelum rakit, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — waktu Gerak; waktu Diam dalam Satu Siklus Pengindeksan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan yang memuat waktu Gerak: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada waktu Gerak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan mekanisme dihitung dari link dan joint); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membalik persamaan untuk mencari rpm maksimum penggerak agar operasi selesai selama diam.</p>
+  <h4>Poin bahasan</h4><p>Syarat proses: t_d ≥ t_proses + t_margin → N_max = 60·(α_d/360°) / (t_proses + t_margin).</p>
+  <h4>Definisi &amp; notasi</h4><p>Laju produksi meja pengindeks tidak hanya dibatasi kekuatan mekanis, melainkan terutama oleh durasi proses stasiun paling lambat selama waktu diam (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi stasiun terlama (bottleneck) → tambahkan margin masuk-keluar perkakas → selesaikan N_max dari t_d.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila sebuah mesin penekan butuh t_proses = 0,40 s dan t_margin = 0,10 s (total 0,50 s), pada Geneva eksternal n = 6 (α_d = 240°, f_d = 2/3): T_s,min = 0,50 / (2/3) = 0,75 s → N_max = 60/0,75 = 80 rpm. Latihan: Hitung N_max bila jumlah slot diubah ke n = 4.</p>
+  <h4>Batas Cakupan</h4><p>Analisis stasiun tunggal; optimasi lini penuh berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan langsung ke lini pengemas bertahap Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil total waktu siklus T_s = t_proses tanpa menyisakan durasi perpindahan t_m.</p>
   </details>
-
   <details>
-  <summary><h3>D. Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Penggunaan multi-pin penggerak untuk memperpendek siklus</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.4 — D. Penggunaan multi-pin penggerak untuk memperpendek siklus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil waktu Gerak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk waktu Gerak</li>
-    <li>Pokok waktu Diam dalam Satu Siklus Pengindeksan pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: perbandingan antar-kandidat, syarat pembatal keputusan, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — waktu Gerak; waktu Diam dalam Satu Siklus Pengindeksan: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus waktu Gerak dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data waktu Gerak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami efek memasang dua pin berjarak 180° pada satu cakram penggerak.</p>
+  <h4>Poin bahasan</h4><p>Jumlah pin p: frekuensi indeks menjadi p kali, waktu diam terpangkas sebanding.</p>
+  <h4>Definisi &amp; notasi</h4><p>Memasang lebih dari satu pin penggerak pada roda Geneva hanya dimungkinkan apabila α_m kurang dari 360°/p sehingga kedua pin tidak memasuki slot secara bersamaan (Mabie dan Reinholtz, 1987, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek syarat geometris p·α_m lebih kecil dari 360°; jika terpenuhi, sudut diam antar-pin menjadi (360°/p) − α_m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Geneva eksternal n = 4 (α_m = 90°), dua pin (p = 2) memenuhi 2×90° = 180° kurang dari 360° sehingga menghasilkan dua indeks per putaran dengan 90° gerak dan 90° diam tiap indeks! Latihan: Cek apakah p = 3 pin mungkin dipasang pada Geneva eksternal n = 4.</p>
+  <h4>Batas Cakupan</h4><p>Membahas syarat sudut; desain cakram pengunci dua busur disederhanakan.</p>
+  <h4>Keterkaitan</h4><p>Mengevaluasi kembali kesalahan sudut diam pada Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Memasang dua pin pada Geneva eksternal n = 6 (α_m = 120°) tanpa memperhatikan bahwa waktu diam hilang menjadi 120° − 60° (berisiko benturan pengunci).</p>
   </details>
-
   <details>
-  <summary><h3>E. Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Diagram waktu (timing chart) mekanisme pengindeks multi-stasiun</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.5 — E. Diagram waktu (timing chart) mekanisme pengindeks multi-stasiun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil waktu Gerak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk waktu Gerak</li>
-    <li>Pokok waktu Diam dalam Satu Siklus Pengindeksan pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: torsi terpasang (N·m), jari-jari fillet (mm), modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (waktu Gerak; waktu Diam dalam Satu Siklus Pengindeksan: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan yang memuat waktu Gerak: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada waktu Gerak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memetakan sinkronisasi gerak meja dengan aktuator stasiun pada satu garis 0°–360°.</p>
+  <h4>Poin bahasan</h4><p>Sumbu horizontal sudut poros 0°–360°, pita hitam-putih status gerak meja dan perkakas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diagram waktu menyatukan jadwal gerak pengindeks dengan semua perkakas stasiun agar tidak terjadi tabrakan ketika meja mulai bergerak (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambarkan baris &#x27;Meja Indeks&#x27; terlebih dahulu (gerak 0°–α_m, diam α_m–360°), lalu posisikan jendela kerja alat di dalam pita diam dengan kelonggaran 10°–15° di kedua sisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk Geneva n = 4 (gerak 0°–90°, diam 90°–360°), aktuator bor aman turun pada 105°–225° dan kembali naik pada 225°–345°, menyisakan margin 15° sebelum dan sesudah gerak! Latihan: Susun pita sudut aman bagi stasiun penekuk pada Geneva eksternal n = 6.</p>
+  <h4>Batas Cakupan</h4><p>Diagram kinematik konseptual; tanpa pemrograman PLC.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan kontrol pengunci meja pada Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Memulai gerakan alat pada tepat sudut 90° saat meja baru mulai melambat dan belum terkunci penuh.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil waktu Gerak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk waktu Gerak</li>
-    <li>Pokok waktu Diam dalam Satu Siklus Pengindeksan pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: faktor beban aplikasi, distribusi beban tidak merata, faktor beban aplikasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (waktu Gerak; waktu Diam dalam Satu Siklus Pengindeksan: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan yang memuat waktu Gerak: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada waktu Gerak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai waktu Gerak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk waktu Gerak</li>
-    <li>Pokok waktu Diam dalam Satu Siklus Pengindeksan pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, data beban dan putaran, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (waktu Gerak; waktu Diam dalam Satu Siklus Pengindeksan: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan yang memuat waktu Gerak: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada waktu Gerak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan untuk dipakai pada bab berikutnya, "Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada waktu Gerak dan Waktu Diam dalam Satu Siklus Pengindeksan: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan mekanisme dihitung dari link dan joint); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 7: Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti; Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti; Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti; Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menghitung percepatan sudut awal dan puncak roda Geneva serta torsi inersia kejut yang dialami pin dan poros.</p>
   <details>
-  <summary><h3>A. Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Lonjakan percepatan awal (α_0) pada roda Geneva eksternal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.1 — A. Lonjakan percepatan awal (α_0) pada roda Geneva eksternal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok percepatan Puncak Meja Indeks tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk percepatan Puncak Meja Indeks</li>
-    <li>Pokok beban Kejut saat Berhenti pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, tanggal serta pemberi persetujuan, biaya dan ketersediaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (percepatan Puncak Meja Indeks; beban Kejut saat Berhenti: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti yang memuat percepatan Puncak Meja Indeks: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan Puncak Meja Indeks diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti. Ke depan, hasilnya diteruskan ke "Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung percepatan sudut instan tepat saat pin memasuki slot.</p>
+  <h4>Poin bahasan</h4><p>α_w(0) = ω_d² · tan(π/n) = ω_d² · R / √(C² − R²).</p>
+  <h4>Definisi &amp; notasi</h4><p>Walaupun kecepatan awal roda Geneva bernilai nol saat pin memasuki slot, percepatan sudutnya langsung melompat dari nol ke nilai berhingga α_w(0) = ω_d²·tan(π/n) sehingga menghasilkan kejut (jerk) tak terhingga (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah N (rpm) ke ω_d = 2πN/60 (rad/s), hitung tan(π/n), lalu kalikan ω_d²·tan(π/n).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Geneva eksternal n = 4 (tan 45° = 1) dengan N = 60 rpm (ω_d = 6,283 rad/s): percepatan awal langsung melompat ke α_w(0) = 6,283²×1 = 39,5 rad/s²! Latihan: Hitung α_w(0) untuk n = 6 slot pada N = 90 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Poros engkol penggerak dianggap kaku berkecepatan sudut konstan.</p>
+  <h4>Keterkaitan</h4><p>Membandingkan lonjakan benturan dengan keausan slot Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan percepatan awal bernilai nol karena kecepatan awal roda nol.</p>
   </details>
-
   <details>
-  <summary><h3>B. Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Percepatan sudut puncak di tengah lintasan dan sudutnya</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.2 — B. Percepatan sudut puncak di tengah lintasan dan sudutnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil percepatan Puncak Meja Indeks dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk percepatan Puncak Meja Indeks</li>
-    <li>Pokok beban Kejut saat Berhenti pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: gaya tangensial (N), modul atau diametral pitch, modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — percepatan Puncak Meja Indeks; beban Kejut saat Berhenti: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti yang memuat percepatan Puncak Meja Indeks: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan Puncak Meja Indeks diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyadari bahwa percepatan maksimum terjadi sebelum pin mencapai garis sumbu.</p>
+  <h4>Poin bahasan</h4><p>Pada n = 4: α_max ≈ 5,41·ω_d²; n = 6: α_max ≈ 1,35·ω_d²; n = 8: α_max ≈ 0,68·ω_d².</p>
+  <h4>Definisi &amp; notasi</h4><p>Percepatan sudut roda Geneva terus meningkat setelah masuk slot, mencapai puncak pada sudut engkol tertentu sebelum garis pusat, lalu berbalik tanda menjadi perlambatan (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan faktor pengali standar α_max/ω_d² dari literatur kinematika (5,41 untuk n = 4; 1,35 untuk n = 6; 0,68 untuk n = 8) lalu kalikan ω_d².</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 4 pada ω_d = 6,283 rad/s (60 rpm), α_max ≈ 5,41×39,48 = 213,6 rad/s² — lebih dari lima kali lipat lonjakan awalnya! Latihan: Hitung α_max untuk n = 6 dan n = 8 pada ω_d = 6,283 rad/s.</p>
+  <h4>Batas Cakupan</h4><p>Faktor pengali berdasarkan geometri Geneva eksternal standar tanpa modifikasi slot.</p>
+  <h4>Keterkaitan</h4><p>Menjadi input langsung hitungan torsi inersia Subbab 7.C.</p>
+  <h4>Kesalahan umum</h4><p>Memakai α_w(0) sebagai percepatan maksimum saat menghitung ukuran pin dan poros.</p>
   </details>
-
   <details>
-  <summary><h3>C. Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Torsi inersia dan gaya kontak pin akibat meja bermassa besar</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.3 — C. Torsi inersia dan gaya kontak pin akibat meja bermassa besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti. Pada akhir subbab, pembaca sanggup membedakan percepatan Puncak Meja Indeks dari beban Kejut saat Berhenti: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk percepatan Puncak Meja Indeks</li>
-    <li>Pokok beban Kejut saat Berhenti pada subbab ini</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: pengaruh beban kejut, distribusi beban tidak merata, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — percepatan Puncak Meja Indeks; beban Kejut saat Berhenti: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti diambil kasus yang memuat percepatan Puncak Meja Indeks, lalu percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data percepatan Puncak Meja Indeks dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung beban dinamis pada pin engkol saat mengakselerasi dan mengerem meja putar.</p>
+  <h4>Poin bahasan</h4><p>T_i = I_meja · α_max, gaya pin F_p = T_i / r_efektif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Meja putar berdiameter besar memiliki momen inersia polar I ≈ ½ m r² sehingga kenaikan kecepatan sudut ω_d menaikkan torsi kejut secara kuadratik (Mabie dan Reinholtz, 1987, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung inersia meja + benda kerja I_total = ½ m_meja R_m² + Σ m_k r_k² → kalikan dengan α_max → bagi dengan jarak pin efektif ke pusat roda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Meja 20 kg berjari-jari 0,25 m memiliki I = 0,5×20×0,0625 = 0,625 kg·m²; jika α_max = 53 rad/s² (n = 6, 60 rpm), T_i = 33,1 N·m. Pada lengan efektif 0,045 m, gaya pin mencapai F_p = 736 N! Latihan: Hitung ulang T_i jika N dinaikkan dua kali menjadi 120 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan torsi gesek bantalan dan selip kopling pembatas torsi.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke keputusan Geneva vs ratchet/cam untuk beban berat Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan rpm penggerak dua kali dan mengira gaya pin hanya naik dua kali, padahal naik empat kali (kuadratik).</p>
   </details>
-
   <details>
-  <summary><h3>D. Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Cara meredam beban kejut berhenti di akhir indeks</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.4 — D. Cara meredam beban kejut berhenti di akhir indeks.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok percepatan Puncak Meja Indeks tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk percepatan Puncak Meja Indeks</li>
-    <li>Pokok beban Kejut saat Berhenti pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pemilihan ukuran awal dari tabel, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (percepatan Puncak Meja Indeks; beban Kejut saat Berhenti: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus percepatan Puncak Meja Indeks dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data percepatan Puncak Meja Indeks yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat Grashof menentukan batang yang dapat berputar penuh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyebutkan strategi mekanis mengurangi benturan inersia tanpa mengubah sistem jadi servo.</p>
+  <h4>Poin bahasan</h4><p>Pengecilan diameter meja, menambah jumlah slot n, memperlembut penggerak, memasang peredam kejut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi kinetik puncak meja sebanding dengan I·ω_w,max², sehingga cara paling efektif menekan beban kejut adalah menurunkan massa rim luar meja dan menambah jumlah slot n (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi empat tuas perbaikan: (1) pakai pelat aluminium tipis berlubang; (2) ubah n dari 4 ke 6–8; (3) perpanjang waktu gerak; (4) pasang shock absorber atau torque limiter.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengganti bahan meja baja 20 kg menjadi aluminium 7 kg memangkas momen inersia dan torsi puncak sebesar 65% pada putaran yang sama! Latihan: Jelaskan mengapa memindahkan massa dekat poros jauh lebih efektif daripada menipiskan bagian tengah pelat.</p>
+  <h4>Batas Cakupan</h4><p>Strategi desain mekanis dasar; peredaman getaran aktif tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Mendukung analisis batas ketepatan mekanisme Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Menambah pegas kaku di ujung slot dengan harapan otomatis menghilangkan inersia meja.</p>
   </details>
-
   <details>
-  <summary><h3>E. Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Efek backlash slot terhadap benturan balik saat berhenti</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.5 — E. Efek backlash slot terhadap benturan balik saat berhenti.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti. Pada akhir subbab, pembaca sanggup membedakan percepatan Puncak Meja Indeks dari beban Kejut saat Berhenti: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk percepatan Puncak Meja Indeks</li>
-    <li>Pokok beban Kejut saat Berhenti pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: catatan kaki tabel, kurva faktor koreksi, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — percepatan Puncak Meja Indeks; beban Kejut saat Berhenti: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus percepatan Puncak Meja Indeks dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data percepatan Puncak Meja Indeks yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti untuk dipakai pada bab berikutnya, "Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil percepatan Puncak Meja Indeks dan Beban Kejut saat Berhenti: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis bagaimana celah antara pin dan dinding slot menimbulkan benturan kedua.</p>
+  <h4>Poin bahasan</h4><p>Pergeseran beban torsi dari dorong (akselerasi) ke rem (deselerasi) melewati celah c.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada pertengahan langkah indeks, percepatan berubah tanda sehingga pin terlepas dari dinding dorong depan dan menghantam dinding rem belakang melintasi celah clearance (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi titik crossover percepatan (α = 0 di θ = 0°); pastikan kelonggaran pin-slot sekecil mungkin (misalnya H7/g6 atau roller berpegas) tanpa menyebabkan pin macet akibat ekspansi panas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika pin berdiameter 12 mm memiliki celah 0,25 mm di radius 60 mm, kelonggaran sudut mencapai 0,25/60 = 0,0042 rad (0,24°), yaitu ±0,84 mm di tepi meja berjari-jari 350 mm! Latihan: Hitung simpangan tepi meja pada radius 400 mm akibat celah pin 0,15 mm di radius 50 mm.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan deformasi elastis dinding slot.</p>
+  <h4>Keterkaitan</h4><p>Berkaitan langsung dengan evaluasi keausan dan bunyi Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan celah kecil pin-slot karena dianggap tidak berpengaruh pada tepi meja lebar.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 8: Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas; Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas; Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas; Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Studi penerapan mekanisme pengindeks pada meja putar multi-stasiun untuk perakitan komponen kecil.</p>
   <details>
-  <summary><h3>A. Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Arsitektur stasiun kerja melingkar pada meja perakitan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.1 — A. Arsitektur stasiun kerja melingkar pada meja perakitan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: data beban dan putaran, ukuran akhir siap gambar, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Ke depan, hasilnya diteruskan ke "Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memetakan tata letak stasiun muat, pasang, tekan, periksa, dan keluar pada meja 6–8 stasiun.</p>
+  <h4>Poin bahasan</h4><p>Alur searah jarum jam, satu operasi paralel per stasiun, waktu siklus ditentukan stasiun terlambat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Meja putar pengindeks membagi proses perakitan menjadi beberapa operasi singkat yang berlangsung serentak selama waktu diam sehingga satu produk jadi keluar di setiap siklus (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Petakan urutan stasiun: (1) pemuatan komponen dasar; (2) pemasangan pegas; (3) pemasangan tutup; (4) penekanan/keling; (5) inspeksi; (6) pengeluaran produk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Meja 6 stasiun berwaktu siklus 1,2 s menyelesaikan 6 operasi paralel dan menghasilkan 3.000 unit/jam meski satu produk sendiri mengalami total 7,2 s di atas meja. Latihan: Tentukan laju keluaran per jam jika meja 8 stasiun bekerja pada t_s = 1,5 s.</p>
+  <h4>Batas Cakupan</h4><p>Tata letak mekanis tingkat pengantar; tanpa sistem visi atau kontrol PLC.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi penerapan pengumpan kemas pada Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Merancang satu stasiun 3 kali lebih lambat dari stasiun lain tanpa memecahnya menjadi dua stasiun.</p>
   </details>
-
   <details>
-  <summary><h3>B. Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Persyaratan ketepatan pengulangan posisi jig di stasiun</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.2 — B. Persyaratan ketepatan pengulangan posisi jig di stasiun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kurva faktor koreksi, pembulatan ke arah aman, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas yang memuat aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung toleransi posisi pada tepi luar meja akibat deviasi sudut pengindeks.</p>
+  <h4>Poin bahasan</h4><p>Deviasi busur Δs = R_stasiun · Δθ (dalam radian).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan sudut sekecil sepersepuluh derajat pada poros tengah akan membesar sebanding dengan radius tempat dudukan jig berada (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan jari-jari lingkaran jig R_stasiun dengan deviasi sudut Δθ (konversi dari derajat ke radian: π/180).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada R_stasiun = 300 mm, deviasi sudut pengindeks ±0,05° (±0,000873 rad) menghasilkan simpangan posisi jig ±0,26 mm — cukup bagi pin penuntun miring, namun terlalu longgar bagi perakitan jarum presisi! Latihan: Berapa batas deviasi sudut maksimum bila simpangan tepi R = 250 mm harus ≤ 0,10 mm?</p>
+  <h4>Batas Cakupan</h4><p>Belum memperhitungkan kesalahan pemesinan pelat jig sendiri.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke pemeriksaan batas ketepatan Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Menilai ketelitian pengindeks hanya dalam satuan derajat tanpa mengonversi ke mm di tepi kerja.</p>
   </details>
-
   <details>
-  <summary><h3>C. Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Penempatan pin penuntun (shot-pin) tambahan pada stasiun tekan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.3 — C. Penempatan pin penuntun (shot-pin) tambahan pada stasiun tekan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Pada akhir subbab, pembaca sanggup membedakan aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: pencatatan angka penentu, batas defleksi fungsional, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas yang memuat aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa meja indeks beban sedang sering memakai pin pengunci eksternal di bawah stasiun tekan.</p>
+  <h4>Poin bahasan</h4><p>Pin konus di bawah pelat, pengalihan beban geser tekan dari roda Geneva ke rangka.</p>
+  <h4>Definisi &amp; notasi</h4><p>Roda Geneva maupun ratchet tidak dirancang menahan gaya samping berat dari mesin pres atau obeng torsi tinggi di stasiun kerja sehingga pin penuntun eksternal sering ditambahkan selama waktu diam (Mabie dan Reinholtz, 1987, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan pin pengunci masuk setelah roda pengindeks menyelesaikan perpindahan penuh dan ditarik keluar sebelum siklus indeks berikutnya dimulai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gaya tekan samping 400 N pada radius 280 mm menciptakan torsi 112 N·m yang langsung merusak cakram pengunci Geneva jika tidak ditahan oleh shot-pin rangka luar. Latihan: Mengapa ujung shot-pin biasanya berbentuk tirus (chamfer)?</p>
+  <h4>Batas Cakupan</h4><p>Prinsip penempatan mekanis; mekanisme penggerak pneumatik shot-pin di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Diperdalam pada sistem penguncian meja Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan meja menahan beban tekan perakitan hanya dengan cakram pengunci poros tengah.</p>
   </details>
-
   <details>
-  <summary><h3>D. Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Kebutuhan penopang beban vertikal dan bantalan cincin</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.4 — D. Kebutuhan penopang beban vertikal dan bantalan cincin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: perubahan warna permukaan, pitting atau skor, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas diambil kasus yang memuat aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Mode Gagal yang Harus Dicegah, lalu aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyadari perlunya bantalan pendukung di tepi meja agar poros indeks tidak melendut.</p>
+  <h4>Poin bahasan</h4><p>Gaya tekan vertikal di pinggir meja menciptakan momen guling pada poros tengah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Beban press di tepi luar meja menghasilkan momen guling besar sehingga meja berdiameter besar wajib ditopang bantalan putar cincin (slewing bearing) atau landasan luncur di perimeter bawahnya (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek rasio diameter meja terhadap bentang bantalan poros tengah; jika gaya tekan vertikal bekerja jauh di luar radius bantalan, tambahkan penopang tepi tepat di bawah stasiun tekan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gaya tekan 1.500 N pada radius 320 mm menimbulkan momen guling 480 N·m pada poros tengah bila tidak ditopang landasan anvil di bawah stasiun. Latihan: Mengapa anvil baja keras sering dipasang di bawah titik tekan stasiun perakitan?</p>
+  <h4>Batas Cakupan</h4><p>Gambaran konsep penopang beban; hitungan umur bantalan L10 tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menutup kajian sekilas perakitan sebelum beralih ke mesin kemas Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan bantalan dalam gearbox pengindeks untuk menahan beban tumbukan press vertikal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Kapan meja putar perakitan beralih ke indeks terprogram</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.5 — E. Kapan meja putar perakitan beralih ke indeks terprogram.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ukuran pasang dan suaian, ukuran pasang dan suaian, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas diambil kasus yang memuat aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemilihan Komponen dari Katalog Pabrikan, lalu aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan tanda-tanda lini perakitan sudah melampaui batas kenyamanan mekanisme mekanis murni.</p>
+  <h4>Poin bahasan</h4><p>Ganti produk terlalu sering, butuh jumlah stasiun berubah-ubah, kecepatan dinamis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mekanisme intermiten mekanis sangat ekonomis untuk satu jenis produk bervolume tinggi, tetapi kehilangan fleksibilitas bila jadwal produksi menuntut perubahan jumlah stasiun atau waktu diam secara cepat (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tinjau 3 indikator: frekuensi ganti varian (changeover), kebutuhan berhenti selektif di stasiun tertentu, dan kecepatan target.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika satu lini merakit 5 ukuran berbeda setiap hari dengan jarak henti tak seragam, penggantian roda Geneva memakan waktu berjam-jam sehingga pengindeks terprogram layak dipertimbangkan. Latihan: Sebutkan satu situasi di mana meja Geneva tetap menang atas servo.</p>
+  <h4>Batas Cakupan</h4><p>Hanya batasan strategis; arsitektur kontrol servo milik rumpun otomasi.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke batas ruang lingkup Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengganti roda Geneva andal pada mesin tunggal bervolume jutaan unit hanya karena alasan tren.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: toleransi selisih persen, pembanding dua kriteria, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas untuk dipakai pada bab berikutnya, "Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aplikasi Meja Putar Pengindeks pada Mesin Perakitan Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat Grashof menentukan batang yang dapat berputar penuh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 9: Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas; Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas; Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas; Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Contoh penggunaan ratchet, kopling satu arah, dan roda Geneva pada pengumpan film, karton, dan strip kemasan.</p>
   <details>
-  <summary><h3>A. Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Pengumpan gulungan film (roll feed) dengan kopling satu arah</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.1 — A. Pengumpan gulungan film (roll feed) dengan kopling satu arah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: perubahan warna permukaan, retak permukaan, pitting atau skor</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas diambil kasus yang memuat aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Mode Gagal yang Harus Dicegah, lalu aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Ke depan, hasilnya diteruskan ke "Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami penarikan panjang film kemasan secara bertahap lewat pasangan rol penjepit.</p>
+  <h4>Poin bahasan</h4><p>Rol pengumpan berdiameter d, sudut putar θ, panjang umpan L = (d/2)·θ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengumpan rol menggunakan gerak osilasi engkol yang disearahkan kopling satu arah agar setiap langkah mendorong lembaran sepanjang L lalu diam selama rahang penyegel panas bekerja (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung panjang umpan L = π·d·(θ/360°); untuk mengubah panjang kemasan, ubah sudut ayun engkol tanpa perlu mengganti rol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rol karet berdiameter d = 60 mm (keliling 188,5 mm) yang diputar bertahap sebesar θ = 120° mengumpan film sepanjang L = 188,5×(120/360) = 62,8 mm per siklus! Latihan: Berapa sudut putar θ yang diperlukan bila panjang kemasan diubah menjadi 94,2 mm?</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan selip mikro antara film plastik dan rol karet.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan kopling satu arah dari Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menarik film terus-menerus menggunakan motor tanpa rem sehingga regangan film merusak cetak logo.</p>
   </details>
-
   <details>
-  <summary><h3>B. Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Pengumpan konveyor saku (pocket conveyor) berbasis Geneva</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.2 — B. Pengumpan konveyor saku (pocket conveyor) berbasis Geneva.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: alasan kandidat gugur, kelas toleransi komponen, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengenalkan rantai pengumpan bertahap untuk membawa botol atau kotak ke titik pengisian.</p>
+  <h4>Poin bahasan</h4><p>Sproket penggerak dipasang pada poros keluaran roda Geneva, jarak antar saku tetap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada mesin kemas kardus atau pengisian botol, roda Geneva menggerakkan sproket secara bertahap sehingga setiap saku berhenti persis di bawah nozel pengisi selama waktu diam (Mabie dan Reinholtz, 1987, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hubungkan jarak antar saku p_saku dengan jumlah gigi sproket dan sudut indeks Geneva sehingga satu langkah indeks memindahkan tepat satu saku.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila sproket 12 gigi (pitch rantai 25,4 mm, keliling 304,8 mm) digerakkan Geneva 6 slot (indeks 60°), setiap langkah memajukan rantai tepat 2 mata rantai (50,8 mm). Latihan: Berapa mm gerak rantai per indeks bila memakai Geneva 4 slot pada sproket 16 gigi pitch 19,05 mm?</p>
+  <h4>Batas Cakupan</h4><p>Tanpa hitungan kekenduran dan mulur rantai jangka panjang.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi penerapan waktu diam Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Memilih kombinasi jumlah gigi sproket dan slot Geneva yang menghasilkan pecahan mata rantai non-bulat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Mekanisme ratchet pada pengumpan label dan pita cetak</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.3 — C. Mekanisme ratchet pada pengumpan label dan pita cetak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: rumus perkiraan kasar, rumus perkiraan kasar, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas yang memuat aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan efisiensi ratchet sederhana untuk menarik pita ringan berdaya kecil.</p>
+  <h4>Poin bahasan</h4><p>Pita berlubang, beban inersia kecil, kecepatan sedang, koreksi langkah lewat baut penyetel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk umpan pita kertas, label, atau pita tinta yang bobotnya sangat ringan, ratchet dan pawl memberikan solusi paling ringkas dengan risiko beban kejut rendah (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan pegas penahan menjaga tegangan pita konstan agar pita tidak melorot selama pawl kembali mengambil gigi berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Torsi penarik pita label hanya 0,3 N·m pada radius rol 25 mm (gaya 12 N), sehingga ratchet plastik nilon z = 20 gigi cukup kuat dan hemat biaya. Latihan: Mengapa tegangan rem ringan diperlukan pada gulungan sumber label?</p>
+  <h4>Batas Cakupan</h4><p>Tanpa sistem sensor registrasi optik penangkap tanda cetak.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan kembali dasar ratchet Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan gulungan sumber bebas berputar sehingga inersia gulungan melepas pita berlebih saat berhenti.</p>
   </details>
-
   <details>
-  <summary><h3>D. Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Sinkronisasi rahang potong dan penyegel selama waktu diam</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.4 — D. Sinkronisasi rahang potong dan penyegel selama waktu diam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: arah beban terbalik, satuan tertukar, koreksi setempat yang sah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas diambil kasus yang memuat aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjaga agar proses potong/segel selalu selesai sebelum pengumpan kembali menarik bahan.</p>
+  <h4>Poin bahasan</h4><p>Durasi diam t_d ≥ t_tutup + t_panas + t_buka.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keandalan mesin kemas bertahap sangat bergantung pada keselarasan antara akhir gerakan pengumpan dan saat rahang penyegel panas mulai menjepit film (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alokasikan jendela sudut diam α_d menjadi tiga ruas: rahang menutup, penekanan panas (dwell time), dan rahang membuka dengan margin bebas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila siklus total 1,0 s dengan waktu diam t_d = 0,65 s, proses tutup 0,12 s + segel panas 0,38 s + buka 0,10 s menyisakan margin 0,05 s sebelum film kembali ditarik. Latihan: Apa yang terjadi jika mesin dipercepat 15% tanpa mengecek waktu segel panas?</p>
+  <h4>Batas Cakupan</h4><p>Analisis waktu mekanis; kendali suhu PID penyegel di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan timing chart Bab 6.E.</p>
+  <h4>Kesalahan umum</h4><p>Meningkatkan rpm mesin kemas demi target output hingga rahang menyegel saat film sudah mulai bergerak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Penanganan selip dan registrasi ulang pada pengumpan bertahap</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.5 — E. Penanganan selip dan registrasi ulang pada pengumpan bertahap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, rekaman alasan teknis, kemudahan pasang dan ganti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali mengapa panjang umpan mekanis murni dapat meleset akumulatif setelah ratusan siklus.</p>
+  <h4>Poin bahasan</h4><p>Selip 0,2% per langkah berakumulasi menjadi 20 mm setelah 100 kemasan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengumpan berbasis gesekan (kopling satu arah + rol) rentan mengalami pergeseran posisi kumulatif (drift) apabila terjadi sedikit selip di setiap langkah tanpa mekanisme pengunci lubang atau penyesuaian (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pin registrasi berlubang (sprocket feed) untuk bahan yang berlubang pinggir, atau sediakan tuas koreksi kecil saat kesalahan akumulatif mendekati batas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada panjang potong 100 mm, selip 0,3% (0,3 mm/langkah) menyebabkan garis potong meleset sejauh 15 mm hanya dalam 50 siklus! Latihan: Mengapa ratchet bergigi tetap tidak mengalami drift seperti kopling satu arah gesek?</p>
+  <h4>Batas Cakupan</h4><p>Hanya konsep kesalahan kumulatif mekanis tanpa loop sensor servo.</p>
+  <h4>Keterkaitan</h4><p>Berkaitan erat dengan batas ketepatan mekanis Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kesalahan 0,2 mm per kemasan selalu acak dan akan saling meniadakan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Pada akhir subbab, pembaca sanggup membedakan aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), tegangan izin (MPa), tegangan izin (MPa)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas yang memuat aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Pada akhir subbab, pembaca sanggup membedakan aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, faktor beban aplikasi, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas diambil kasus yang memuat aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Persamaan Kerja, lalu aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas untuk dipakai pada bab berikutnya, "Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan aplikasi Pengumpan Otomatis Bertahap pada Mesin Kemas Sekilas dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 10: Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja; Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja; Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja; Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memahami mekanisme pengunci mekanis yang mencegah roda atau meja berputar sendiri saat diam akibat getaran atau beban luar.</p>
   <details>
-  <summary><h3>A. Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Cakram pengunci bulan sabit pada roda Geneva</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.1 — A. Cakram pengunci bulan sabit pada roda Geneva.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: pembacaan alat ukur, pemeriksaan sebelum rakit, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja yang memuat pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja. Ke depan, hasilnya diteruskan ke "Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan mekanisme dihitung dari link dan joint); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan geometri busur cekung roda Geneva yang dipeluk cakram pengunci engkol.</p>
+  <h4>Poin bahasan</h4><p>Busur cekung pada setiap sela slot, cakram pengunci seporos dengan engkol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Saat pin tidak berada di dalam slot, cakram pengunci cembung pada poros engkol meluncur rapat pada permukaan cekung roda Geneva sehingga roda terkunci secara geometris selama seluruh waktu diam (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan jari-jari busur cekung roda Geneva cocok dengan jari-jari cakram pengunci ditambah kelonggaran tipis (misalnya 0,05–0,10 mm) serta diberi lekukan keluar agar engkol bebas berputar saat fase gerak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Geneva n = 4 slot, cakram pengunci memeluk busur cekung selama 270° penuh putaran engkol sebelum berpotongan pada sudut ±45° dari garis sumbu. Latihan: Mengapa bagian cakram pengunci di dekat posisi pin harus dibuang (dicoak)?</p>
+  <h4>Batas Cakupan</h4><p>Prinsip geometri penguncian dasar; toleransi penggerindaan CNC tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan geometri slot Bab 2 dengan keamanan kerja Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membuat coakan bebas pada cakram pengunci sehingga menabrak ujung lengan slot roda Geneva.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Pawl penahan balik dan pegas anti-lompat pada ratchet</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.2 — B. Pawl penahan balik dan pegas anti-lompat pada ratchet.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, tanggal serta pemberi persetujuan, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja yang memuat pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan roda ratchet tidak mundur maupun terlempar maju akibat getaran atau inersia.</p>
+  <h4>Poin bahasan</h4><p>Pawl penahan, stopper maju, pegas tekan memadai.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada kecepatan menengah, roda ratchet memerlukan pawl penahan untuk mencegah putaran balik sekaligus rem gesek ringan guna mencegah roda terus meluncur melampaui satu gigi (overshoot) akibat inersia (Mabie dan Reinholtz, 1987, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pasang pawl penahan berseberangan dengan pawl pendorong dan atur gaya pegasnya agar cukup cepat mengunci gigi sebelum akhir langkah ayun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika waktu langkah balik hanya 0,15 s, pawl bermassa 40 g harus memiliki percepatan jatuh pegas minimal agar mampu menempuh kedalaman gigi 5 mm dalam waktu kurang dari setengah durasi langkah tersebut. Latihan: Apa dampak bila gaya pegas pawl dibuat terlalu keras?</p>
+  <h4>Batas Cakupan</h4><p>Tanpa pemodelan getaran pegas orde tinggi.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan desain ratchet ganda Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan gaya berat pawl saja tanpa pegas pada mekanisme berkecepatan tinggi atau berorientasi miring.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Penguncian diri (self-locking) pada cam pengindeks</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.3 — C. Penguncian diri (self-locking) pada cam pengindeks.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: jari-jari fillet (mm), putaran poros (rpm), putaran poros (rpm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja yang memuat pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa rusuk cam lurus pada fase diam mampu menahan torsi balik dengan sangat kaku.</p>
+  <h4>Poin bahasan</h4><p>Sudut tekan 0° pada zona diam, beban diteruskan tegak lurus ke bantalan poros masukan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selama fase diam pengindeks cam globoid maupun barrel, alur rusuknya dibuat benar-benar tegak lurus terhadap arah gerak turret sehingga torsi luar pada meja langsung terhalang oleh reaksi bantalan tanpa cenderung memutar poros penggerak (Uicker et al., 2017, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa bahwa sudut kemiringan heliks β_h = 0° di sepanjang pita diam α_d sehingga rasio transmisi gerak balik tak terhingga (mengunci total).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan sudut kemiringan 0°, torsi gangguan 50 N·m dari stasiun pengeboran hanya membebani dinding alur cam secara aksial tanpa menghasilkan komponen torsi pemutar pada poros motor. Latihan: Bandingkan kekakuan penguncian zona diam cam globoid terhadap rem gesek biasa.</p>
+  <h4>Batas Cakupan</h4><p>Konsep kinematik penguncian diri; deformasi kontak elastis diabaikan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pengindeks cam barrel Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menghilangkan celah preload pada roller pengindeks secara paksa hingga menghambat putaran motor.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Indeks meja dengan shot-pin mekanis sinkron</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.4 — D. Indeks meja dengan shot-pin mekanis sinkron.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: faktor beban aplikasi, faktor beban aplikasi, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja diambil kasus yang memuat pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Persamaan Kerja, lalu pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menambahkan pin pengunci langsung pada lingkar luar meja untuk meningkatkan kekakuan sudut.</p>
+  <h4>Poin bahasan</h4><p>Lengan rasio besar di radius luar, torsi pengunci = F_pin × R_luar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menempatkan pin pengunci di tepi luar meja jauh lebih kaku dibandingkan mengunci di poros tengah karena lengan momennya jauh lebih panjang dan kelonggaran poros dieliminasi (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan gaya yang dibutuhkan untuk menahan torsi gangguan T_g: pada radius poros r = 40 mm vs radius meja luar R = 300 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk menahan torsi gangguan 60 N·m, pengunci di radius 40 mm harus memikul gaya geser 1.500 N, sedangkan shot-pin di radius 300 mm hanya memikul 200 N (7,5 kali lebih ringan)! Latihan: Hitung penghematan gaya geser jika shot-pin pindah dari radius 50 mm ke 250 mm.</p>
+  <h4>Batas Cakupan</h4><p>Prinsip penempatan pengunci luar.</p>
+  <h4>Keterkaitan</h4><p>Meneruskan pembahasan perakitan Bab 8.C.</p>
+  <h4>Kesalahan umum</h4><p>Menggerakkan shot-pin sebelum roda pengindeks menyelesaikan deselerasi penuh.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Rem tahan dan interlock pengaman terhadap gangguan torsi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.5 — E. Rem tahan dan interlock pengaman terhadap gangguan torsi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: margin terhadap batas izin, pemilihan ukuran awal dari tabel, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja untuk dipakai pada bab berikutnya, "Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengunci Posisi (Locking) Meja Indeks selama Waktu Diam Kerja. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi kebutuhan rem tambahan pada kopling satu arah atau beban eksentris vertikal.</p>
+  <h4>Poin bahasan</h4><p>Kopling backstop, rem gesek pegas (fail-safe), sensor konfirmasi posisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mekanisme pengindeks satu arah tidak mampu menahan beban torsi yang mendorong maju searah putaran kerja (overhauling load), sehingga rem pengimbang wajib dipasang pada beban turun gravitasi (Rattan, 2014, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi apakah beban meja cenderung berbalik arah atau justru mendorong searah maju; jika mendorong maju, tambahkan rem penahan atau beralih ke pengunci positif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lengan indeks yang membawa benda berat ke bawah memiliki torsi gravitasi searah maju sehingga kopling satu arah akan meluncur bebas bila tidak dibarengi rem tahan! Latihan: Mengapa mekanisme Geneva tetap aman terhadap torsi searah maju selama fase diam?</p>
+  <h4>Batas Cakupan</h4><p>Prinsip keselamatan mekanis dasar; sirkuit relay interlock tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke penggunaan ratchet pengaman dongkrak Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan satu kopling satu arah untuk menahan beban yang dapat mendorong searah putaran kerja.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 11: Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva; Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva; Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva; Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Meluruskan kekeliruan umum yang menyamakan sudut antar-slot (360°/n) dengan waktu diam penggerak.</p>
   <details>
-  <summary><h3>A. Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Membedakan sudut indeks keluaran (θ_i) dari sudut gerak masukan (α_m)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.1 — A. Membedakan sudut indeks keluaran (θ_i) dari sudut gerak masukan (α_m).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: distribusi beban tidak merata, asumsi beban statis ekivalen, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Ke depan, hasilnya diteruskan ke "Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memisahkan parameter milik roda yang digerakkan dengan parameter milik poros penggerak.</p>
+  <h4>Poin bahasan</h4><p>θ_i = 360°/n (keluaran) ≠ α_m = 180°(n−2)/n (masukan eksternal).</p>
+  <h4>Definisi &amp; notasi</h4><p>Waktu diam terjadi selama engkol penggerak berputar di luar zona slot, sehingga proporsi waktu diam selalu ditentukan oleh sudut masukan α_d, bukan sudut antar-slot θ_i (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tuliskan dua kolom terpisah: Kolom Keluaran (θ_i = 360°/n) dan Kolom Masukan (α_m dan α_d dengan α_m + α_d = 360°).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Geneva eksternal n = 4, sudut antar-slot θ_i = 90° memang kebetulan sama dengan α_m = 90°! Kebetulan unik inilah yang sering menjebak desainer mengira keduanya selalu sama. Latihan: Tunjukkan bahwa untuk n = 6, θ_i = 60° sangat berbeda dari α_m = 120°.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk Geneva standar satu pin.</p>
+  <h4>Keterkaitan</h4><p>Mengoreksi salah tafsir pada rumus dasar Bab 2 &amp; 3.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung waktu diam Geneva n = 6 sebagai (360°−60°)/360° = 83,3%, padahal nilai benarnya 66,7%.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Jebakan n = 4 sebagai kasus kebetulan geometris</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.2 — B. Jebakan n = 4 sebagai kasus kebetulan geometris.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: data beban dan putaran, data beban dan putaran, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan secara aljabar mengapa hanya n = 4 yang memiliki θ_i = α_m.</p>
+  <h4>Poin bahasan</h4><p>360°/n = 180°(n−2)/n → 2 = n − 2 → n = 4.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan sudut indeks keluaran sama dengan sudut gerak masukan hanya memiliki satu solusi bilangan bulat positif yaitu n = 4 slot (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selesaikan persamaan 360/n = 180(n−2)/n untuk membuktikan secara langsung mengapa n = 3, 5, 6, 8 tidak pernah memenuhi kesamaan tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 6: θ_i = 60° sedangkan α_m = 120° (dua kali lebih besar!). Untuk n = 8: θ_i = 45° sedangkan α_m = 135° (tiga kali lebih besar!). Latihan: Hitung selisih α_m − θ_i untuk n = 5 dan n = 10.</p>
+  <h4>Batas Cakupan</h4><p>Pembuktian aljabar sederhana untuk Geneva eksternal.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan dengan kesalahan perhitungan n = 8 pada Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menggeneralisasi sifat unik Geneva 4 slot ke semua jumlah slot lainnya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Dampak salah hitung waktu diam terhadap kegagalan proses</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.3 — C. Dampak salah hitung waktu diam terhadap kegagalan proses.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: skala sumbu grafik, kurva faktor koreksi, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva diambil kasus yang memuat kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pembacaan Tabel, lalu kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung kekurangan waktu operasi nyata akibat memakai rumus sudut slot yang keliru.</p>
+  <h4>Poin bahasan</h4><p>Kelebihan estimasi waktu diam palsu Δf_d = (360°−360°/n)/360° − (n+2)/(2n) = (n−4)/(2n).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan memakai θ_i sebagai sudut gerak selalu melebih-lebihkan waktu diam untuk setiap n lebih dari 4, yang dapat menyebabkan perkakas stasiun masih bekerja saat meja mulai berputar (Mabie dan Reinholtz, 1987, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung f_d,keliru = (n−1)/n, bandingkan dengan f_d,benar = (n+2)/(2n), lalu periksa selisihnya dalam milidetik pada rpm kerja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Geneva eksternal n = 8 dan N = 60 rpm (T_s = 1,0 s): nilai keliru menebak t_d = 875 ms, padahal waktu diam aslinya hanya 625 ms — selisih fatal 250 ms! Latihan: Hitung berapa ms selisih waktu diam palsu pada n = 10 dan N = 120 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Studi dampak waktu tanpa kerusakan perkakas detail.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan pentingnya timing chart Bab 6.E.</p>
+  <h4>Kesalahan umum</h4><p>Memesan motor dan gearbox tanpa memeriksa waktu diam riil roda Geneva.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Mengapa menambah slot justru menurunkan waktu diam eksternal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.4 — D. Mengapa menambah slot justru menurunkan waktu diam eksternal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, margin terhadap beban puncak, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva yang memuat kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Meluruskan intuisi keliru yang menganggap slot lebih banyak berarti waktu istirahat makin panjang.</p>
+  <h4>Poin bahasan</h4><p>Limit n → ∞ pada f_d = (n+2)/(2n) = 0,5 + 1/n → turun menuju 50%.</p>
+  <h4>Definisi &amp; notasi</h4><p>Seiring bertambahnya jumlah slot n, jarak engkol relatif makin jauh sehingga sudut tangensial gerak makin mendekati 180° dan waktu diam menyusut menuju batas minimum 50% siklus (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Plot atau tabulasikan f_d = 0,5 + 1/n untuk n = 3, 4, 6, 8, 12, 20 untuk melihat kecenderungan monoton menurun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Fraksi diam Geneva eksternal turun dari 83,3% (n = 3) → 75% (n = 4) → 66,7% (n = 6) → 62,5% (n = 8) → 55% (n = 20)! Latihan: Tentukan jumlah slot maksimum bila sebuah mesin wajib memiliki f_d ≥ 60%.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk Geneva eksternal satu pin.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke batas fisik waktu gerak Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menambah slot dari 6 ke 12 berharap memperpanjang waktu diam proses perakitan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Daftar periksa cepat sebelum mengesahkan desain Geneva</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.5 — E. Daftar periksa cepat sebelum mengesahkan desain Geneva.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: perubahan warna permukaan, pitting atau skor, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan 4 langkah verifikasi wajib untuk mencegah salah hitung sudut dan waktu.</p>
+  <h4>Poin bahasan</h4><p>Cek tipe (eks/int), cek n dan p pin, cek α_m + α_d = 360°, cek t_d ≥ t_proses + margin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi terpisah antara sudut keluaran dan sudut masukan dalam satu lembar periksa mencegah kesalahan fatal sebelum gambar manufaktur dirilis (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan 4 pertanyaan: (1) Eksternal atau internal? (2) Sudah pakai (n+2)/(2n) atau (n−2)/(2n)? (3) Sudah kalikan T_s = 60/N? (4) Apakah t_d masih menyisakan margin 15%?</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Geneva internal n = 6, daftar periksa langsung menangkap kesalahan bila seseorang menulis t_d = 0,67·T_s karena nilai benarnya adalah 0,33·T_s. Latihan: Terapkan daftar periksa 4 langkah pada Geneva eksternal n = 5, N = 75 rpm, t_proses = 0,48 s.</p>
+  <h4>Batas Cakupan</h4><p>Daftar periksa konseptual tingkat buku ajar.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab klarifikasi sebelum meninjau batas servo Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan pengecekan t_d karena merasa sudah aman dari grafik percepatan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Pada akhir subbab, pembaca sanggup membedakan kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: kapasitas beban dinamis, ukuran pasang dan suaian, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva untuk dipakai pada bab berikutnya, "Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Menilai Waktu Diam hanya dari Sudut Slot Geneva: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 12: Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini; Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini; Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini; Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memetakan posisi mekanisme mekanis murni dibandingkan meja indeks servo yang dikendalikan PLC/motion controller.</p>
   <details>
-  <summary><h3>A. Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Perbedaan mendasar filosofi gerak mekanis vs terprogram</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.1 — A. Perbedaan mendasar filosofi gerak mekanis vs terprogram.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, kriteria kekakuan, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Ke depan, hasilnya diteruskan ke "Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan profil yang dikunci bentuk logam dengan profil yang ditentukan perangkat lunak.</p>
+  <h4>Poin bahasan</h4><p>Mekanis: bentuk fisik → gerak; Servo: kurva digital → arus motor → gerak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mekanisme intermiten mekanis mematri hukum gerak dan waktu diam di dalam geometri komponen keras, sedangkan pengindeks servo mengubah parameter gerak lewat pemrograman motor dan umpan balik encoder (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan tiga aspek inti: sumber ketelitian (geometri aus-rendah vs resolusi encoder), kemudahan ubah langkah (ganti part vs ubah angka HMI), dan perawatan (pelumas vs kelistrikan/tuning).</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengubah meja 6 stasiun menjadi 8 stasiun pada Geneva membutuhkan roda baru, sedangkan pada meja servo cukup mengubah target langkah dari 60° menjadi 45° di layar kontrol. Latihan: Sebutkan 2 kelemahan meja servo bila lingkungan kerja penuh debu air bertekanan.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan sistemik pengantar; pemrograman PLC/servo berada di rumpun otomasi.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan batas cakupan yang dinyatakan di awal buku.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap servo selalu bebas dari batas inersia mekanis dan beban kejut.</p>
   </details>
-
   <details>
-  <summary><h3>B. Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Peran hukum kinematika Buku 50–51 sebagai masukan profil servo</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.2 — B. Peran hukum kinematika Buku 50–51 sebagai masukan profil servo.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: perubahan warna permukaan, pola kegagalan tipikal, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini diambil kasus yang memuat hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Mode Gagal yang Harus Dicegah, lalu hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bahwa insinyur otomasi tetap memakai konsep sudut gerak, dwell, dan kurva percepatan.</p>
+  <h4>Poin bahasan</h4><p>Profil s-v-a sikloidal/polinomial dipakai ulang di dalam drive servo elektronik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kemajuan motor servo tidak menghapus relevansi kinematika intermiten; sebaliknya, kurva cam dan waktu diam mekanis menjadi referensi langsung untuk merancang profil gerakan elektronik (electronic camming) (Uicker et al., 2017, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Salin parameter T_s, t_m, t_d, dan α_max dari rancangan Geneva atau cam sebagai nilai awal saat menyusun tabel profil gerakan pada kontroler.</p>
+  <h4>Contoh &amp; latihan</h4><p>Servo dengan meja 0,6 kg·m² yang diminta memutar 60° dalam t_m = 0,25 s memakai profil trapesium atau S-curve untuk menjaga torsi puncak di bawah kapasitas drive. Latihan: Mengapa profil S-curve pada servo mirip dengan tujuan cam sikloidal?</p>
+  <h4>Batas Cakupan</h4><p>Hanya penghubung konseptual; tanpa kode PLC atau tuning PID.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan Buku 50–51 ke rumpun PLC, SCADA, dan Otomasi Pabrik.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan motor servo tanpa membentuk kurva akselerasi sehingga rangka mesin tetap bergetar hebat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Membandingkan total biaya kepemilikan dan kesederhanaan perawatan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.3 — C. Membandingkan total biaya kepemilikan dan kesederhanaan perawatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: alternatif merek setara, syarat pelumasan awal, kode seri katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini yang memuat hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menimbang investasi awal, keandalan 24 jam, dan kemudahan perbaikan oleh teknisi umum.</p>
+  <h4>Poin bahasan</h4><p>Komponen mekanis tahan lama, tanpa firmware; servo fleksibel namun butuh teknisi listrik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk mesin tunggal yang bekerja monoton jutaan siklus per tahun dengan laju tinggi, pengindeks mekanis berbasis cam atau Geneva kerap memberikan biaya siklus hidup yang lebih kompetitif (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi 4 faktor biaya: pembelian awal, suku cadang, waktu henti perbaikan, dan energi listrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah mesin penutup botol berkecepatan tetap 100 siklus/menit yang berjalan 10 tahun tanpa ganti ukuran cukup memakai Geneva atau pengindeks cam mekanis tanpa risiko kerusakan firmware. Latihan: Pada kondisi pabrik seperti apa investasi servo justru lebih menguntungkan?</p>
+  <h4>Batas Cakupan</h4><p>Pertimbangan rekayasa kualitatif; bukan analisis akuntansi NPV.</p>
+  <h4>Keterkaitan</h4><p>Menopang pengambilan keputusan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan biaya perawatan sistem mekanis selalu nol dan lupa mengganti oli serta pin aus.</p>
   </details>
-
   <details>
-  <summary><h3>D. Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Pendekatan hibrida: penggerak motor kecepatan tetap + pengindeks mekanis</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.4 — D. Pendekatan hibrida: penggerak motor kecepatan tetap + pengindeks mekanis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Pada akhir subbab, pembaca sanggup membedakan hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: data ukur lapangan, keputusan terima atau hitung ulang, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini diambil kasus yang memuat hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan, lalu hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengenalkan konfigurasi industri umum yang menggabungkan keandalan mekanis dengan kemudahan kontrol.</p>
+  <h4>Poin bahasan</h4><p>Motor AC standar + inverter (VFD) + reducer + pengindeks Geneva/cam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Banyak lini pengemasan modern memakai pengindeks mekanis yang diputar motor induksi berkecepatan diatur inverter sehingga laju produksi mudah disetel tanpa kehilangan kekakuan penguncian diam (Mabie dan Reinholtz, 1987, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Atur frekuensi inverter untuk mengubah rpm N sesuai target shift, sambil membiarkan pengindeks mekanis menjaga ketelitian posisi tiap stasiun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan VFD, satu mesin Geneva 6 slot dapat diturunkan halus dari 90 rpm (awal latihan operator) ke 60 rpm atau dinaikkan ke 110 rpm dengan tombol putar sederhana. Latihan: Mengapa VFD saja tanpa pengindeks mekanis tidak dapat menciptakan waktu diam kaku?</p>
+  <h4>Batas Cakupan</h4><p>Konsep gabungan mekanis-listrik tingkat pengantar.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan praktis ke pabrik nyata.</p>
+  <h4>Kesalahan umum</h4><p>Menurunkan kecepatan VFD terlalu ekstrem di bawah batas pendinginan motor tanpa kipas tambahan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Kapan topik melampaui Buku 51 ke rumpun lain</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.5 — E. Kapan topik melampaui Buku 51 ke rumpun lain.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: koreksi setempat yang sah, koreksi setempat yang sah, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan batas rapi agar pembaca tahu ke mana harus melanjutkan studi lanjutan.</p>
+  <h4>Poin bahasan</h4><p>Otomasi servo/PLC → rumpun Otomasi; grinding cam presisi → rumpun CNC.</p>
+  <h4>Definisi &amp; notasi</h4><p>Buku ini berfokus penuh pada prinsip gerak bertahap mekanis, geometri Geneva dan ratchet, serta evaluasi dinamis dasar sebelum masuk ke kontrol elektronik tertutup atau manufaktur presisi tinggi (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan peta rujukan: butuh desain pengunci dan hitungan inersia → tetap di Buku 51; butuh diagram tangga PLC atau motor stepper/servo → lanjut ke rumpun Otomasi Pabrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perancangan meja presisi ±0,002 mm dengan pemetaan encoder ganda sudah berada di luar cakupan pengindeks mekanis pengantar buku ini. Latihan: Identifikasi rumpun rujukan yang tepat bila ingin mempelajari penggerindaan profil cam globoid.</p>
+  <h4>Batas Cakupan</h4><p>Klarifikasi batas cakupan seri Stepping-Stone.</p>
+  <h4>Keterkaitan</h4><p>Menutup paruh pertama teori sebelum studi penutup Bab 13 dan latihan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba merancang sistem kendali servo loop tertutup hanya memakai rumus statis Geneva.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, tanggal serta pemberi persetujuan, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini diambil kasus yang memuat hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Keputusan Desain Akhir, lalu hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: sudut tekan (derajat), lebar muka (mm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini yang memuat hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Mekanisme Intermiten Mekanis dengan Pengindeks Servo di Luar Buku Ini untuk dipakai pada bab berikutnya, "Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 13: Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap; Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap; Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap; Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Sintesis kasus nyata dua mesin berbeda skala yang sama-sama bertumpu pada hukum gerak diam-gerak roda Geneva.</p>
   <details>
-  <summary><h3>A. Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Mengapa proyektor film membutuhkan mekanisme Geneva 4 slot</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.1 — A. Mengapa proyektor film membutuhkan mekanisme Geneva 4 slot.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Proyektor Film — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk studi Penutup: Proyektor Film</li>
-    <li>Pokok meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: kondisi batas idealisasi, toleransi selisih persen, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Proyektor Film; meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap diambil kasus yang memuat studi Penutup: Proyektor Film, lalu studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Proyektor Film dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap. Ke depan, hasilnya diteruskan ke "Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara studi Penutup: Proyektor Film dan meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan kebutuhan menahan bingkai film tetap diam saat rana terbuka lalu menggantinya secepat kilat.</p>
+  <h4>Poin bahasan</h4><p>24 bingkai per detik, rana berputar menutupi saat film ditarik (pull-down).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada proyektor film klasik, roda Geneva eksternal 4 slot menarik pita film melintas satu bingkai dalam 25% siklus (saat rana gelap) dan menahannya diam selama 75% siklus (saat cahaya memproyeksikan gambar) (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sinkronkan cakram rana (shutter) pada poros engkol penggerak: buka cahaya pada 270° diam, tutup cahaya selama 90° perpindahan film.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada 24 bingkai/detik (T_s = 41,7 ms), Geneva 4 slot memindahkan film hanya dalam t_m = 10,4 ms dan memamerkannya diam selama t_d = 31,3 ms! Latihan: Mengapa Geneva internal tidak cocok untuk proyektor film?</p>
+  <h4>Batas Cakupan</h4><p>Studi sejarah mekanis konseptual; tanpa optik lensa atau audio film.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori fraksi diam Bab 2.B ke aplikasi ikonik.</p>
+  <h4>Kesalahan umum</h4><p>Mengira proyektor film menarik pita film secara kontinu tanpa pernah berhenti.</p>
   </details>
-
   <details>
-  <summary><h3>B. Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Perbandingan skala gaya antara proyektor film dan meja perakitan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.2 — B. Perbandingan skala gaya antara proyektor film dan meja perakitan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Proyektor Film dari meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk studi Penutup: Proyektor Film</li>
-    <li>Pokok meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, satuan tertukar, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — studi Penutup: Proyektor Film; meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap diambil kasus yang memuat studi Penutup: Proyektor Film, lalu studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Proyektor Film dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara studi Penutup: Proyektor Film dan meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memperlihatkan lonjakan inersia saat prinsip Geneva yang sama diperbesar ke meja pabrik.</p>
+  <h4>Poin bahasan</h4><p>Proyektor: massa gram, N = 1.440 rpm; Meja: massa puluhan kg, N = 60 rpm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Roda Geneva proyektor mampu bekerja di 1.440 rpm karena momen inersia pita film dan sproketnya sangat kecil, sedangkan meja perakitan berdiameter besar dibatasi jauh di bawah 100 rpm akibat torsi inersia (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai I·ω_d² kedua mesin untuk melihat kesetaraan torsi kejut meskipun kecepatan putarnya berbeda 24 kali lipat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika proyektor memiliki I = 0,00001 kg·m² pada ω_d = 150,8 rad/s, torsi puncak 5,41·I·ω_d² = 1,23 N·m. Meja 0,6 kg·m² pada ω_d = 6,28 rad/s (24× lebih lambat) justru menanggung torsi puncak 128 N·m — lebih dari 100 kali lipat! Latihan: Hitung kecepatan maksimum meja jika torsi pin dibatasi 50 N·m.</p>
+  <h4>Batas Cakupan</h4><p>Perkiraan skala inersia orde besar.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan rumus beban kejut Bab 7.C pada dua kasus nyata.</p>
+  <h4>Kesalahan umum</h4><p>Menyalin putaran tinggi proyektor film ke desain meja putar logam berat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Penyesuaian jumlah slot untuk dua tuntutan proses berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.3 — C. Penyesuaian jumlah slot untuk dua tuntutan proses berbeda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Proyektor Film — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk studi Penutup: Proyektor Film</li>
-    <li>Pokok meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap pada subbab ini</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: biaya dan ketersediaan, alasan kandidat gugur, biaya dan ketersediaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — studi Penutup: Proyektor Film; meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap diambil kasus yang memuat studi Penutup: Proyektor Film, lalu studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Proyektor Film dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan mengapa proyektor memilih n = 4 sementara meja perakitan sering memilih n = 6 atau 8.</p>
+  <h4>Poin bahasan</h4><p>n = 4 memaksimalkan waktu terang proyeksi (75%); n = 6–8 menekan kejut inersia meja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan jumlah slot Geneva mencerminkan kompromi antara memaksimalkan durasi diam proses dan meminimalkan puncak percepatan meja (Mabie dan Reinholtz, 1987, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Nilai kedua kandidat pada fungsi objektif masing-masing: proyektor menargetkan f_d tinggi dan bobot nol; meja berat menargetkan α_max rendah dan umur pin panjang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Berpindah dari n = 4 ke n = 6 memangkas faktor percepatan puncak α_max/ω_d² dari 5,41 menjadi 1,35 (turun 75%!), sementara waktu diam masih cukup besar yakni 66,7%. Latihan: Jelaskan mengapa perubahan ke n = 6 sangat menguntungkan pada meja perakitan berbobot 30 kg.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pemilihan n; tanpa perhitungan kelelahan logam.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke latihan penuh n = 8 di Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan n = 4 pada meja berat hanya demi mengejar waktu diam 75% tanpa menghitung torsi pin.</p>
   </details>
-
   <details>
-  <summary><h3>D. Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Persyaratan pelumasan dan keausan pada kedua ekstrem kecepatan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.4 — D. Persyaratan pelumasan dan keausan pada kedua ekstrem kecepatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Proyektor Film dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk studi Penutup: Proyektor Film</li>
-    <li>Pokok meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap pada subbab ini</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: torsi terpasang (N·m), torsi terpasang (N·m), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (studi Penutup: Proyektor Film; meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Proyektor Film dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Proyektor Film yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan kebutuhan perawatan pin Geneva kecepatan tinggi beban ringan vs kecepatan rendah beban berat.</p>
+  <h4>Poin bahasan</h4><p>Proyektor: minyak tipis kontinu; Meja: gemuk/oli kental penahan tekanan kontak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada frekuensi sangat tinggi seperti proyektor film, roda Geneva dan engkolnya harus terendam oli ringan dalam bak tertutup untuk membuang panas dan mencegah keausan cepat (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sesuaikan kekentalan pelumas: beban kecil kecepatan tinggi → oli viskositas rendah untuk pendinginan; beban berat kecepatan rendah → oli viskositas lebih tinggi atau gemuk EP untuk film pelumas tebal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam pemutaran film 2 jam, proyektor 24 fps menjalankan pin masuk-keluar slot sebanyak 2×3600×24 = 172.800 kali! Latihan: Mengapa bak oli tertutup wajib pada Geneva yang berputar di atas beberapa ratus rpm?</p>
+  <h4>Batas Cakupan</h4><p>Prinsip perawatan umum tanpa pemilihan kode oli merek tertentu.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan analisis keausan pin Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan Geneva 1.000 rpm secara kering tanpa pelumasan karena menganggap bebannya ringan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Pelajaran rekayasa lintas skala dari satu prinsip mekanis</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.5 — E. Pelajaran rekayasa lintas skala dari satu prinsip mekanis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Proyektor Film dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk studi Penutup: Proyektor Film</li>
-    <li>Pokok meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: faktor beban aplikasi, sifat material pada suhu kerja, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — studi Penutup: Proyektor Film; meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Proyektor Film dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Proyektor Film yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap untuk dipakai pada bab berikutnya, "Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Proyektor Film dan Meja Indeks Perakitan dari Satu Prinsip Gerak Bertahap: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Merangkum benang merah kinematika yang berlaku dari skala jam tangan hingga mesin industri.</p>
+  <h4>Poin bahasan</h4><p>Geometri murni bebas skala, tetapi dinamika inersia membesar seiring massa dan dimensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Geometri gerak seperti sudut α_m dan fraksi diam f_d bersifat tak berdimensi sehingga identik di semua ukuran mesin, sedangkan percepatan, gaya pin, dan panas gesek sangat peka terhadap skala ukuran dan kecepatan (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pisahkan selalu analisis ke dua tahap: (1) kinematika tak berdimensi (n, α_m, f_d, rasio ω); (2) dinamika berdimensi nyata (I, ω_d², gaya pin, pelumasan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada geometri n = 4, rasio kecepatan puncak tetap 2,414 baik pada proyektor seukuran telapak tangan maupun meja sebesar 1 meter, namun energi kinetik (½ I ω²) berbeda jutaan kali lipat. Latihan: Sebutkan 2 besaran yang berubah drastis saat ukuran linier meja diperbesar 2 kali dengan bahan dan rpm sama.</p>
+  <h4>Batas Cakupan</h4><p>Sintesis konseptual menutup bagian studi kasus utama.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan latihan hitungan penuh pada Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengira desain skala kecil yang sukses selalu bisa diperbesar langsung (scale-up) tanpa revisi dinamis.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks; Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks; Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks; Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Latihan terpandu lengkap merancang parameter geometri dan waktu siklus untuk Geneva eksternal n = 8 slot.</p>
   <details>
-  <summary><h3>A. Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Penentuan sudut indeks, jarak sumbu, dan diameter roda</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.1 — A. Penentuan sudut indeks, jarak sumbu, dan diameter roda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: modul atau diametral pitch, kekasaran permukaan Ra (µm), sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi, Simbol, dan Satuannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat Grashof menentukan batang yang dapat berputar penuh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung semua dimensi dasar Geneva 8 kedudukan dari jari-jari pin penggerak R.</p>
+  <h4>Poin bahasan</h4><p>n = 8 → θ_i = 45°, β = 22,5°, C = R/sin 22,5°, r_w = C·cos 22,5°.</p>
+  <h4>Definisi &amp; notasi</h4><p>Delapan kedudukan indeks merata pada satu lingkaran menetapkan jumlah slot n = 8 dengan sudut setengah langkah β = 180°/8 = 22,5° (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil sin 22,5° = 0,3827 dan cos 22,5° = 0,9239, lalu hitung C dan r_w secara berurutan dari R yang diketahui.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk jari-jari engkol pin R = 50 mm: C = 50 / 0,3827 = 130,65 mm (bulatkan 130,7 mm) dan r_w = 130,65 × 0,9239 = 120,7 mm. Latihan: Hitung ulang C dan r_w bila jari-jari pin R diubah menjadi 40 mm.</p>
+  <h4>Batas Cakupan</h4><p>Hitungan geometri nominal sebelum toleransi pemesinan.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan rumus dasar Bab 2.A secara langsung.</p>
+  <h4>Kesalahan umum</h4><p>Memakai sudut penuh θ_i = 45° ke dalam rumus C = R/sin θ_i alih-alih setengah sudut β = 22,5°.</p>
   </details>
-
   <details>
-  <summary><h3>B. Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>B. Perhitungan sudut gerak, sudut diam, dan waktu siklus</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.2 — B. Perhitungan sudut gerak, sudut diam, dan waktu siklus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: rentang putaran operasi, sifat material pada suhu kerja, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja dan Asumsi Pemakaiannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan durasi nyata perpindahan dan waktu diam pada putaran kerja tertentu.</p>
+  <h4>Poin bahasan</h4><p>α_m = 180°(6)/8 = 135°, α_d = 180°(10)/8 = 225°, f_m = 37,5%, f_d = 62,5%.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada Geneva eksternal 8 slot, engkol bergerak mendorong roda selama 135° dan mengunci roda selama 225° di setiap putaran penuh 360° (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah kecepatan putar N ke T_s = 60/N, lalu kalikan dengan 0,375 untuk t_m dan 0,625 untuk t_d.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada N = 45 rpm (T_s = 1,333 s): waktu gerak t_m = 0,375×1,333 = 0,500 s dan waktu diam t_d = 0,625×1,333 = 0,833 s. Latihan: Hitung N maksimum bila proses stasiun membutuhkan t_d ≥ 0,60 s.</p>
+  <h4>Batas Cakupan</h4><p>Untuk konfigurasi satu pin penggerak.</p>
+  <h4>Keterkaitan</h4><p>Menghindari jebakan salah hitung sudut diam Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menulis sudut diam sebagai 360° − 45° = 315° (keliru fatal).</p>
   </details>
-
   <details>
-  <summary><h3>C. Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>C. Kedalaman slot dan pemeriksaan kelonggaran cakram pengunci</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.3 — C. Kedalaman slot dan pemeriksaan kelonggaran cakram pengunci.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, pemilihan ukuran awal dari tabel, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung panjang minimum slot serta memastikan pin tidak membentur dasar.</p>
+  <h4>Poin bahasan</h4><p>d_min = C − R, S_min = r_w − d_min + d_pin/2 + kelonggaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak terdekat pin terhadap pusat roda terjadi pada θ = 0°, sehingga kedalaman slot minimal ditentukan oleh selisih jari-jari roda terhadap jarak d_min tersebut (Mabie dan Reinholtz, 1987, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung d_min = C − R, kurangkan dari r_w, lalu tambahkan jari-jari pin dan margin bebas 2 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan R = 50 mm, C = 130,65 mm, r_w = 120,7 mm, dan d_pin = 14 mm: d_min = 80,65 mm → S_min = 120,7 − 80,65 + 7 + 2 = 49,1 mm (pilih 50 mm). Latihan: Hitung S_min bila diameter pin diperbesar menjadi 18 mm.</p>
+  <h4>Batas Cakupan</h4><p>Belum termasuk profil radius dasar slot untuk mengurangi konsentrasi tegangan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 2.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira panjang slot hanya cukup sebesar jari-jari engkol R.</p>
   </details>
-
   <details>
-  <summary><h3>D. Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>D. Kecepatan sudut maksimum dan lonjakan percepatan awal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.4 — D. Kecepatan sudut maksimum dan lonjakan percepatan awal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: nomor tabel dan edisi standar, baris beban terdekat, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel dan Grafik Standar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengukur tingkat dinamika Geneva 8 slot pada kecepatan operasi yang direncanakan.</p>
+  <h4>Poin bahasan</h4><p>ρ_v = sin 22,5°/(1−sin 22,5°) = 0,620; α_0 = ω_d²·tan 22,5° = 0,414·ω_d².</p>
+  <h4>Definisi &amp; notasi</h4><p>Jumlah slot n = 8 menekan kecepatan sudut maksimum roda hingga berada di bawah kecepatan sudut engkol penggeraknya sendiri sehingga gerak tampak jauh lebih halus dibanding n = 4 (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah N = 45 rpm ke ω_d = 4,712 rad/s, lalu hitung ω_w,max = 0,620·ω_d, α_0 = 0,414·ω_d², dan α_max ≈ 0,68·ω_d².</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ω_d = 4,712 rad/s (ω_d² = 22,2 rad/s²): ω_w,max = 2,92 rad/s (27,9 rpm), α_0 = 9,2 rad/s², dan α_max ≈ 15,1 rad/s². Latihan: Hitung ulang ketiga besaran tersebut jika putaran dinaikkan menjadi 90 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Pendekatan nilai α_max standar tanpa gesekan slot.</p>
+  <h4>Keterkaitan</h4><p>Mengecek keamanan inersia Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengkuadratkan ω_d saat menghitung percepatan sudut awal maupun puncak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>E. Pengecekan torsi inersia dan rekomendasi akhir desain n = 8</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.5 — E. Pengecekan torsi inersia dan rekomendasi akhir desain n = 8.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: tegangan luluh material, batas suhu operasi, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman dan Faktor Keamanannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menilai apakah Geneva 8 slot rancangan sudah aman bagi beban meja putar nyata.</p>
+  <h4>Poin bahasan</h4><p>T_i = I·α_max, gaya pin F_p = T_i / d_min.</p>
+  <h4>Definisi &amp; notasi</h4><p>Torsi inersia puncak menentukan gaya kontak maksimum pada pin penggerak tepat di dekat posisi masuk dan melintasi pusat sebelum beralih ke fase deselerasi (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan inersia meja total dengan α_max, bagi dengan lengan efektif d_min untuk memperoleh estimasi beban pin, lalu periksa kecukupan ruang meja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila I_meja = 0,80 kg·m² dan α_max = 15,1 rad/s², torsi puncak hanya T_i = 12,1 N·m dengan gaya pin di d_min = 0,08065 m sekitar F_p = 150 N (sangat ringan bagi pin Ø14 mm!). Latihan: Evaluasi ulang kelayakan desain bila I_meja melonjak menjadi 3,2 kg·m² pada 90 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Verifikasi statik-dinamik dasar tingkat buku ajar.</p>
+  <h4>Keterkaitan</h4><p>Menutup paket latihan hitung penuh Geneva.</p>
+  <h4>Kesalahan umum</h4><p>Memilih roda 8 slot terlalu kecil tanpa memeriksa apakah 8 stasiun kerja muat secara fisik di atas meja.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: panas berlebih, perubahan warna permukaan, panas berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks untuk dipakai pada bab berikutnya, "Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks: Mode Gagal yang Harus Dicegah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Jumlah Slot Geneva untuk Delapan Kedudukan Indeks. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 15: Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas; Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas; Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas; Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Cara meningkatkan resolusi langkah ratchet melampaui batas kerapatan gigi fisik melalui pawl bertingkat.</p>
   <details>
-  <summary><h3>A. Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Keterbatasan kerapatan gigi tunggal pada ratchet kecil</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.1 — A. Keterbatasan kerapatan gigi tunggal pada ratchet kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: pembulatan ke arah aman, catatan kaki tabel, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Ke depan, hasilnya diteruskan ke "Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengerti mengapa memperbanyak jumlah gigi pada roda kecil membuat gigi menjadi rapuh.</p>
+  <h4>Poin bahasan</h4><p>Pitch gigi p = π·d/z; z terlalu besar → akar gigi terlalu tipis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk memperoleh langkah umpan sangat kecil pada roda ratchet berdiameter terbatas, menambah jumlah gigi secara ekstrem akan mengecilkan akar gigi hingga mudah patah (Mabie dan Reinholtz, 1987, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung pitch melingkar p = π·d/z; bila nilai p sudah terlalu sempit untuk menampung ketebalan ujung pawl yang kuat, pertimbangkan sistem multi-pawl bertingkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda ratchet Ø50 mm (keliling 157 mm) dengan z = 60 gigi memiliki pitch hanya 2,6 mm (tebal gigi ±1,3 mm), sehingga sangat rentan aus dan patah pada beban kejut sedang. Latihan: Hitung pitch gigi untuk Ø60 mm bila z = 30 vs z = 72.</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan pengantar konseptual tanpa hitungan kelelahan lentur kompleks.</p>
+  <h4>Keterkaitan</h4><p>Pengembangan dari ratchet dasar Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Memaksa membuat gigi ratchet super halus dari bahan lunak tanpa mengecek lebar akar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Prinsip pembagian langkah dengan dua pawl setengah pitch</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.2 — B. Prinsip pembagian langkah dengan dua pawl setengah pitch.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: tegangan luluh material, batas defleksi fungsional, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas yang memuat ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami bagaimana dua pawl berbeda panjang menghasilkan resolusi 2 kali lebih halus.</p>
+  <h4>Poin bahasan</h4><p>Pawl A dan pawl B bergeser sebesar 0,5 pitch (180°/z).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan memasang dua pawl penggerak yang selisih posisinya tepat setengah jarak pitch gigi, roda ratchet dapat dikunci setiap setengah langkah gigi sehingga resolusi efektif menjadi dua kali lipat (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur beda panjang efektif pawl = p/2; pada setiap dorongan setengah langkah, pawl pertama menahan sementara pawl kedua bergerak menuju takik berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda ratchet kuat z = 24 gigi (pitch 15°) yang dilengkapi dua pawl berselisih setengah pitch (7,5°) bekerja setara roda 48 gigi namun tetap memiliki akar gigi dua kali lebih tebal! Latihan: Berapa resolusi sudut efektif jika roda z = 20 gigi dilengkapi 3 pawl berbeda panjang sebesar 1/3 pitch?</p>
+  <h4>Batas Cakupan</h4><p>Asumsi beban terbagi bergantian, bukan serentak pada satu gigi.</p>
+  <h4>Keterkaitan</h4><p>Menerangkan alternatif non-gesek dari kopling satu arah Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Memasang kedua pawl pada panjang identik dengan harapan memperkuat daya dorong padahal salah satu sering tidak mengait.</p>
   </details>
-
   <details>
-  <summary><h3>C. Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Konfigurasi pegas ganda untuk kepastian jatuh pawl</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.3 — C. Konfigurasi pegas ganda untuk kepastian jatuh pawl.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: panas berlebih, deformasi permanen, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali peran pegas terpisah pada tiap pawl agar tidak saling mengganggu.</p>
+  <h4>Poin bahasan</h4><p>Satu pegas independen per pawl, gaya tekan konsisten.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap pawl pada ratchet ganda wajib memiliki pegas tekan sendiri agar saat salah satu pawl bertumpu di punggung gigi, pawl lainnya tetap terdorong kuat masuk ke lembah gigi aktif (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan pegas cukup ringan agar tidak cepat menggerus punggung gigi selama langkah kembali, namun cukup cepat mendorong pawl turun pada frekuensi kerja maksimum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menggunakan satu pegas daun terhubung untuk dua pawl sekaligus berisiko mengangkat kedua pawl bila salah satunya membentur puncak gigi. Latihan: Sebutkan gejala kegagalan bila salah satu pegas pawl melemah.</p>
+  <h4>Batas Cakupan</h4><p>Konstruksi pegas dasar; perhitungan konstanta pegas k tidak diperdalam.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke pembahasan pengunci Bab 10.B.</p>
+  <h4>Kesalahan umum</h4><p>Memakai pegas terlalu kaku hingga menambah gaya gesek balik secara drastis.</p>
   </details>
-
   <details>
-  <summary><h3>D. Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Penggunaan ratchet bertingkat pada pengumpan kecil dan kunci torsi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.4 — D. Penggunaan ratchet bertingkat pada pengumpan kecil dan kunci torsi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: perkakas pemasangan, alternatif merek setara, kode seri katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Melihat aplikasi praktis ratchet multi-pawl pada perkakas sempit dan pengumpan halus.</p>
+  <h4>Poin bahasan</h4><p>Sudut ayun ruang sempit, umpan halus tanpa kopling gesek.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kunci socket presisi maupun pengumpan jarum halus memanfaatkan prinsip pawl ganda guna memperkecil sudut ayun mati (return arc) di ruang kerja yang sempit (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung sudut ayun mati minimum α_dead = 360°/(z·k_pawl) dengan k_pawl jumlah pawl bertingkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada roda 36 gigi dengan 2 pawl bertingkat, sudut ayun mati turun dari 10° menjadi hanya 5° sehingga tuas dapat bekerja nyaman di celah sempit! Latihan: Hitung sudut ayun mati untuk z = 30 gigi dengan 3 pawl bertingkat.</p>
+  <h4>Batas Cakupan</h4><p>Contoh terapan umum.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan pengumpan otomatis Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengira sudut ayun mati kecil otomatis memperbesar torsi maksimum yang mampu dipikul pawl.</p>
   </details>
-
   <details>
-  <summary><h3>E. Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Kapan beralih ke kopling satu arah daripada ratchet ganda</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.5 — E. Kapan beralih ke kopling satu arah daripada ratchet ganda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, catatan pada lembar hitung, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat Grashof menentukan batang yang dapat berputar penuh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan batas ekonomis penggunaan ratchet bertingkat terhadap sprag clutch.</p>
+  <h4>Poin bahasan</h4><p>Langkah kontinu tak terbatas dan operasi hening → kopling satu arah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila tuntutan resolusi sudut terus mengecil atau kebisingan detak gigi menjadi masalah, kopling satu arah sprag menawarkan resolusi tak terbatas dan gerak senyap dibandingkan ratchet multi-pawl (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan tiga faktor: jumlah komponen pegas (ratchet ganda lebih rumit), toleransi balik (sprag hampir nol), dan risiko selip oli (ratchet kebal oli).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kondisi kerja berminyak sangat kotor dengan suhu bervariasi dan kebutuhan henti positif, ratchet ganda tetap lebih mudah diperiksa dan diandalkan dibanding sprag. Latihan: Pilih antara ratchet ganda vs sprag untuk pengumpan pita cetak di ruang kantor hening.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan konseptual singkat.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab selingan ratchet halus sebelum masuk ke masalah keausan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menambah terlalu banyak pawl bertingkat hingga ongkos pemesinan jauh melampaui kopling satu arah standar.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Pada akhir subbab, pembaca sanggup membedakan ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: baris tabel bergeser, daftar periksa satu halaman, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas yang memuat ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan mekanisme dihitung dari link dan joint); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, tanggal serta pemberi persetujuan, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas untuk dipakai pada bab berikutnya, "Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ratchet Halus Berpegas Ganda untuk Umpan Kecil Bertahap Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 16: Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot; Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot; Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot; Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mendiagnosis sumber keausan, deformasi kontak, dan kebisingan benturan pada roda Geneva maupun ratchet.</p>
   <details>
-  <summary><h3>A. Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Mekanisme keausan pada pin dan mulut slot roda Geneva</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.1 — A. Mekanisme keausan pada pin dan mulut slot roda Geneva.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keausan Pin Penggerak Geneva dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk keausan Pin Penggerak Geneva</li>
-    <li>Pokok bunyi Benturan Masuk Slot pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: kode seri katalog, kelas toleransi komponen, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (keausan Pin Penggerak Geneva; bunyi Benturan Masuk Slot: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keausan Pin Penggerak Geneva dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keausan Pin Penggerak Geneva yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot. Ke depan, hasilnya diteruskan ke "Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi titik paling rentan aus akibat lonjakan percepatan awal dan geser radial.</p>
+  <h4>Poin bahasan</h4><p>Konsentrasi beban di mulut slot saat masuk/keluar, gerak geser bolak-balik pin di dinding.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kontak berulang antara pin penggerak dan mulut slot disertai geseran radial sepanjang langkah indeks menimbulkan tekanan kontak tinggi yang memicu keausan lokal dan pelebaran mulut slot (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa kondisi paling cepat aus: (1) tepi masuk-keluar slot; (2) sisi pin bagian tengah; (3) busur cekung pengunci terhadap cakram.</p>
+  <h4>Contoh &amp; latihan</h4><p>Begitu mulut slot melebar sebesar 0,3 mm akibat aus, lonjakan benturan awal langsung naik karena pin tidak lagi masuk secara tangensial mulus ke dinding slot. Latihan: Mengapa roller berputar (needle bearing) pada pin sangat efektif mengurangi keausan dinding slot?</p>
+  <h4>Batas Cakupan</h4><p>Diagnosis mekanis kualitatif; tidak menurunkan persamaan laju aus Archard.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan dampak celah backlash Bab 7.E.</p>
+  <h4>Kesalahan umum</h4><p>Mengira seluruh panjang dinding slot mengalami laju keausan seragam.</p>
   </details>
-
   <details>
-  <summary><h3>B. Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Penyebab bunyi klik dan dentuman saat pin memasuki slot</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.2 — B. Penyebab bunyi klik dan dentuman saat pin memasuki slot.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keausan Pin Penggerak Geneva — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk keausan Pin Penggerak Geneva</li>
-    <li>Pokok bunyi Benturan Masuk Slot pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, kondisi batas idealisasi, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (keausan Pin Penggerak Geneva; bunyi Benturan Masuk Slot: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot diambil kasus yang memuat keausan Pin Penggerak Geneva, lalu keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keausan Pin Penggerak Geneva dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara keausan Pin Penggerak Geneva dan bunyi Benturan Masuk Slot: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan suara benturan mekanis ke lonjakan percepatan, kelonggaran, dan ketidaklurusan.</p>
+  <h4>Poin bahasan</h4><p>Impact noise saat t = 0, crossover suara saat α = 0, bunyi gesek cakram pengunci.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bunyi benturan pada Geneva lahir dari kombinasi tiga hal: kelonggaran awal antara pin dan slot, lonjakan percepatan instan α_0, serta ketidaklurusan jarak sumbu C akibat kesalahan perakitan (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bedakan suara menurut fasenya: dentuman tepat awal gerak → clearance/misalignment sumbu; klik di tengah jalan → backlash pembalikan percepatan; decit saat diam → cakram pengunci terlalu rapat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kesalahan jarak sumbu C sebesar +0,5 mm membuat sudut masuk pin tidak lagi tepat 90° terhadap dinding slot sehingga menabrak tepi mulut slot pada setiap siklus! Latihan: Mengapa roda Geneva sering dibuat dari baja keras yang digerinda sementara pin memakai roller berlapis?</p>
+  <h4>Batas Cakupan</h4><p>Analisis akustik sederhana tanpa pengukuran dB spektral.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan lonjakan percepatan Bab 7.A ke gejala suara nyata.</p>
+  <h4>Kesalahan umum</h4><p>Menutup mesin dengan peredam suara tanpa memperbaiki jarak sumbu C yang meleset.</p>
   </details>
-
   <details>
-  <summary><h3>C. Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Dampak keausan ujung gigi dan pawl pada ratchet</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.3 — C. Dampak keausan ujung gigi dan pawl pada ratchet.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keausan Pin Penggerak Geneva tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk keausan Pin Penggerak Geneva</li>
-    <li>Pokok bunyi Benturan Masuk Slot pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: daftar periksa satu halaman, pemeriksaan sebelum rakit, koreksi setempat yang sah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — keausan Pin Penggerak Geneva; bunyi Benturan Masuk Slot: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot diambil kasus yang memuat keausan Pin Penggerak Geneva, lalu keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keausan Pin Penggerak Geneva dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara keausan Pin Penggerak Geneva dan bunyi Benturan Masuk Slot: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali pola aus miring yang membuat pawl mulai gagal mengunci atau tergelincir.</p>
+  <h4>Poin bahasan</h4><p>Pembulatan tepi muka dorong, penipisan sudut tajam pawl, risiko slip beban.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keausan membulat pada ujung pawl atau muka dorong gigi ratchet mengubah arah garis gaya kontak keluar dari zona penguncian sendiri sehingga berbahaya memicu loncatan gigi tiba-tiba (Mabie dan Reinholtz, 1987, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan inspeksi visual berkala: bila tepi atas gigi mulai mengilap bulat atau muncul bunyi detak ganda, segera ganti atau balik posisi kerja komponen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda ratchet pengaman yang sudut muka dorongnya terkikis dari 5° menjadi lebih dari 14° tidak lagi terkunci sendiri pada koefisien gesek baja μ = 0,20 (sudut gesek 11,3°). Latihan: Mengapa kekerasan ujung pawl biasanya sedikit dibedakan dari roda ratchet?</p>
+  <h4>Batas Cakupan</h4><p>Kewaspadaan perawatan dasar.</p>
+  <h4>Keterkaitan</h4><p>Meneruskan syarat penguncian Bab 1.B ke masalah keselamatan Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan ratchet terus bekerja meski sudah terdengar kadang melompat satu gigi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Strategi perawatan: pengerasan, roller pin, dan pelumasan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.4 — D. Strategi perawatan: pengerasan, roller pin, dan pelumasan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot. Pada akhir subbab, pembaca sanggup membedakan keausan Pin Penggerak Geneva dari bunyi Benturan Masuk Slot: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk keausan Pin Penggerak Geneva</li>
-    <li>Pokok bunyi Benturan Masuk Slot pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: penentu akhir suku cadang, angka terpilih untuk gambar kerja, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (keausan Pin Penggerak Geneva; bunyi Benturan Masuk Slot: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot diambil kasus yang memuat keausan Pin Penggerak Geneva, lalu keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keausan Pin Penggerak Geneva dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Merangkum langkah praktis memperpanjang umur kerja pengindeks mekanis.</p>
+  <h4>Poin bahasan</h4><p>Case hardening baja, roller bearing pin, jarak sumbu akurat, oli/gemuk bersih.</p>
+  <h4>Definisi &amp; notasi</h4><p>Memasang bantalan rol kecil pada pin Geneva mengubah gesekan luncur menjadi gesekan gelinding sehingga keausan slot turun drastis dan suhu kerja jauh lebih stabil (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan 4 tindakan standar: (1) pastikan C akurat; (2) pakai roller pin terlumasi; (3) keraskan permukaan slot; (4) jadwalkan pembersihan debu abrasif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengganti pin padat polos dengan pin ber-roller mampu menurunkan koefisien gesek kontak slot dari ~0,15 menjadi ~0,01–0,02 serta menurunkan keausan drastis! Latihan: Mengapa debu logam dan pasir sangat cepat menghancurkan roda Geneva terbuka?</p>
+  <h4>Batas Cakupan</h4><p>Panduan perawatan umum tanpa jadwal pabrikan spesifik.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pelajaran pelumasan proyektor Bab 13.D.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menambah gemuk tebal di atas permukaan aus penuh geram logam tanpa membersihkannya dulu.</p>
   </details>
-
   <details>
-  <summary><h3>E. Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Indikator penggantian komponen sebelum kegagalan total</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.5 — E. Indikator penggantian komponen sebelum kegagalan total.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keausan Pin Penggerak Geneva dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk keausan Pin Penggerak Geneva</li>
-    <li>Pokok bunyi Benturan Masuk Slot pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: diameter nominal (mm), lebar muka (mm), modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — keausan Pin Penggerak Geneva; bunyi Benturan Masuk Slot: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot yang memuat keausan Pin Penggerak Geneva: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keausan Pin Penggerak Geneva diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keausan Pin Penggerak Geneva dan Bunyi Benturan Masuk Slot untuk dipakai pada bab berikutnya, "Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan batas toleransi kelonggaran dan tanda visual kapan mekanisme harus diservis.</p>
+  <h4>Poin bahasan</h4><p>Pelebaran slot, goyang sudut meja melebihi toleransi produk, suara berubah nada.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kerusakan mendadak pin patah atau loncatan posisi biasanya didahului kenaikan goyang sudut (backlash) meja yang dapat diukur dengan indikator jarum (dial indicator) secara rutin (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur gerak bebas bolak-balik tepi meja selama fase diam; bila sudah melewati 50%–70% batas toleransi stasiun perakitan, jadwalkan overhaul pada jeda produksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila toleransi jig stasiun adalah ±0,25 mm dan gerak bebas akibat aus pin sudah mencapai ±0,20 mm di tepi meja, jadwal penggantian pin dan penyetelan slot harus segera dibuat. Latihan: Sebutkan 2 tanda peringatan dini bahwa pin Geneva perlu diganti.</p>
+  <h4>Batas Cakupan</h4><p>Pemeliharaan prediktif sederhana berbasis ukur mekanis.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan batas ketepatan Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Menunggu hingga pin patah di tengah jam kerja produksi penuh sebelum memeriksa keausan.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 17: Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui pemilihan Geneva versus Ratchet untuk Beban Indeks Berat; Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat; Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat; Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Kerangka keputusan terukur untuk memilih antara roda Geneva, ratchet berat, atau pengindeks cam pada beban inersia besar.</p>
   <details>
-  <summary><h3>A. Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Perbandingan kemampuan menahan beban kejut dan torsi diam</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.1 — A. Perbandingan kemampuan menahan beban kejut dan torsi diam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pemilihan Geneva versus Ratchet untuk Beban Indeks Berat</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: margin keamanan terpilih, perbandingan antar-kandidat, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan Geneva versus Ratchet untuk Beban Indeks Berat diambil kasus yang memuat pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Keputusan Desain Akhir, lalu pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemilihan Geneva versus Ratchet untuk Beban Indeks Berat hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Ke depan, hasilnya diteruskan ke "Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemilihan Geneva versus Ratchet untuk Beban Indeks Berat dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan jalur penyaluran beban saat mulai bergerak maupun saat berhenti penuh.</p>
+  <h4>Poin bahasan</h4><p>Geneva: cakram pengunci lebar; Ratchet: satu titik gigi + pawl.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada beban indeks berat, mekanisme Geneva maupun pengindeks cam jauh lebih tahan dibanding ratchet karena mampu mengendalikan percepatan dan perlambatan secara kontinu tanpa benturan bebas di ujung langkah (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tinjau 2 fase beban berat: (1) akselerasi awal (siapa yang mendorong?); (2) pengereman akhir (siapa yang menahan inersia agar meja tidak overshoot?).</p>
+  <h4>Contoh &amp; latihan</h4><p>Meja 80 kg yang hanya ditahan pawl tunggal rawan mematahkan gigi atau memantul mundur saat berhenti, sedangkan roda Geneva mengunci meja lewat cakram busur lebar dan dinding slot. Latihan: Mengapa ratchet tidak mampu mengerem inersia meja secara halus?</p>
+  <h4>Batas Cakupan</h4><p>Kerangka evaluasi mekanis; analisis tegangan fatik penuh ada di buku Elemen Mesin.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan analisis torsi inersia Bab 7.C dengan jenis mekanisme.</p>
+  <h4>Kesalahan umum</h4><p>Memilih ratchet hanya karena gambarnya lebih sederhana padahal beban inersianya besar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Pengaruh kecepatan siklus terhadap batas kelayakan ratchet</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.2 — B. Pengaruh kecepatan siklus terhadap batas kelayakan ratchet.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pemilihan Geneva versus Ratchet untuk Beban Indeks Berat</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: sudut tekan (derajat), kekasaran permukaan Ra (µm), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemilihan Geneva versus Ratchet untuk Beban Indeks Berat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan Geneva versus Ratchet untuk Beban Indeks Berat diambil kasus yang memuat pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Notasi, lalu pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemilihan Geneva versus Ratchet untuk Beban Indeks Berat dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan ambang kecepatan ketika pawl mulai melompat (bounce) akibat keterbatasan pegas.</p>
+  <h4>Poin bahasan</h4><p>Ratchet ideal di bawah ~30–60 langkah/menit; Geneva mampu lebih tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ratchet menghadapi batas kecepatan fisik akibat fenomena lompatan pawl saat menabrak gigi dan kebutuhan waktu jatuh pawl kembali ke lembah gigi berikutnya (Mabie dan Reinholtz, 1987, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek laju indeks target (cpm): bila tinggi dan beban berat, coret ratchet dari daftar kandidat dan fokus pada Geneva n ≥ 6 atau pengindeks cam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada laju 120 indeks/menit (0,5 s per siklus) dengan meja bermassa sedang, ratchet hampir pasti berisik keras dan rawan gagal mengait gigi dibandingkan Geneva 6 slot atau cam barrel. Latihan: Sebutkan kapan ratchet masih lebih disukai daripada Geneva pada beban cukup berat.</p>
+  <h4>Batas Cakupan</h4><p>Angka ambang bersifat panduan rekayasa tipikal, bergantung massa pawl dan kekakuan pegas.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi kriteria beban berat Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Memaksa mempercepat motor ratchet tanpa memantau apakah pawl sempat jatuh penuh.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Keunggulan fleksibilitas langkah ratchet pada aplikasi lambat</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.3 — C. Keunggulan fleksibilitas langkah ratchet pada aplikasi lambat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pemilihan Geneva versus Ratchet untuk Beban Indeks Berat</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: distribusi beban tidak merata, asumsi beban statis ekivalen, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Geneva versus Ratchet untuk Beban Indeks Berat yang memuat pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengakui situasi di mana ratchet tetap unggul meski torsinya tidak kecil.</p>
+  <h4>Poin bahasan</h4><p>Gerak lambat sekali, torsi besar, langkah berubah-ubah (misal derek tangan/penarik pelat).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk gerakan intermiten sangat lambat dengan variasi langkah dan tanpa tuntutan pengereman halus, ratchet berprofil gigi besar dan tebal sangat ekonomis dan tahan lama (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji tiga syarat: kecepatan sangat rendah, berhenti positif tanpa inersia lari, dan kebutuhan variasi sudut langkah tanpa ganti roda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah penarik gulungan kawat baja berkecepatan 10 langkah/menit dengan langkah dapat disetel 1–4 gigi jauh lebih tepat memakai ratchet berat daripada roda Geneva tetap. Latihan: Jelaskan mengapa torsi statis tinggi belum tentu menyingkirkan ratchet selama kecepatannya rendah.</p>
+  <h4>Batas Cakupan</h4><p>Kajian aplikasi mekanis umum.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan ratchet pengaman beban Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Menolak semua ratchet pada beban berat padahal aplikasinya hanya berkecepatan sangat lambat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Matriks perbandingan Geneva vs Ratchet vs Pengindeks Cam</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.4 — D. Matriks perbandingan Geneva vs Ratchet vs Pengindeks Cam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Pada akhir subbab, pembaca sanggup membedakan pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pemilihan Geneva versus Ratchet untuk Beban Indeks Berat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pemilihan Geneva versus Ratchet untuk Beban Indeks Berat</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, data beban dan putaran, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan Geneva versus Ratchet untuk Beban Indeks Berat diambil kasus yang memuat pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah, lalu pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemilihan Geneva versus Ratchet untuk Beban Indeks Berat dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun tabel pemilihan cepat berdasarkan 5 kriteria rekayasa utama.</p>
+  <h4>Poin bahasan</h4><p>Biaya, torsi kejut, waktu diam terkontrol, ketepatan posisi, laju siklus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengambilan keputusan pemilihan pengindeks paling objektif dilakukan dengan membandingkan setiap kandidat terhadap bobot kebutuhan proyek secara eksplisit (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Beri skor sederhana (rendah/sedang/tinggi) pada 5 kolom: biaya, kehalusan akselerasi, ketahanan beban berat, ketepatan posisi, dan fleksibilitas langkah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada beban berat &amp; 150 siklus/menit: ratchet gugur di kehalusan/kecepatan, Geneva n = 6 di ambang batas kejut, sedangkan pengindeks cam barrel/globoid unggul penuh meski biaya awalnya paling tinggi. Latihan: Tentukan pilihan terbaik dari matriks untuk beban ringan 20 cpm dengan variasi langkah.</p>
+  <h4>Batas Cakupan</h4><p>Alat bantu keputusan konseptual.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani ke pembahasan cam barrel Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Memilih kandidat termurah tanpa memberi bobot pada biaya kerusakan dan waktu henti produksi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Ringkasan kesalahan seleksi dan checklist keputusan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.5 — E. Ringkasan kesalahan seleksi dan checklist keputusan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Pada akhir subbab, pembaca sanggup membedakan pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam pemilihan Geneva versus Ratchet untuk Beban Indeks Berat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pemilihan Geneva versus Ratchet untuk Beban Indeks Berat</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: kolom putaran atau ukuran, kurva faktor koreksi, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemilihan Geneva versus Ratchet untuk Beban Indeks Berat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan Geneva versus Ratchet untuk Beban Indeks Berat diambil kasus yang memuat pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Pembacaan Tabel, lalu pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemilihan Geneva versus Ratchet untuk Beban Indeks Berat dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menutup perbandingan dengan aturan praktis tiga langkah sebelum mengunci konsep mekanisme.</p>
+  <h4>Poin bahasan</h4><p>Cek laju cpm → cek I·α_max → cek kebutuhan presisi &amp; variasi langkah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan yang terburu-buru pada tahap pemilihan mekanisme pengindeks adalah penyebab paling mahal dari revisi mesin di akhir perakitan (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan aturan saring: (1) butuh langkah bervariasi lambat → ratchet; (2) butuh indeks tetap murah sedang → Geneva n ≥ 6; (3) butuh beban berat &amp; cepat tanpa kejut → cam barrel/globoid.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sebuah mesin pengisi ember cat 20 kg harus berhenti 6 stasiun di 40 siklus/menit, Geneva 6 slot atau cam barrel langsung lolos saring, sedangkan ratchet disingkirkan sejak awal. Latihan: Terapkan saring 3 langkah untuk pengumpan kawat baja 15 cpm.</p>
+  <h4>Batas Cakupan</h4><p>Panduan seleksi awal desain.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan cam barrel pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menggambar detail poros sebelum mengunci keluarga pengindeks yang paling sesuai.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pemilihan Geneva versus Ratchet untuk Beban Indeks Berat</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: tegangan luluh material, batas suhu operasi, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada pemilihan Geneva versus Ratchet untuk Beban Indeks Berat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan Geneva versus Ratchet untuk Beban Indeks Berat diambil kasus yang memuat pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Kriteria Batas Aman, lalu pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk pemilihan Geneva versus Ratchet untuk Beban Indeks Berat. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pemilihan Geneva versus Ratchet untuk Beban Indeks Berat: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemilihan Geneva versus Ratchet untuk Beban Indeks Berat untuk dipakai pada bab berikutnya, "Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemilihan Geneva versus Ratchet untuk Beban Indeks Berat dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 18: Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas; Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas; Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas; Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Pengenalan pengindeks cam drum/barrel dengan alur silinder dan turret sejajar untuk beban sedang dan operasi rapi.</p>
   <details>
-  <summary><h3>A. Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Geometri dasar pengindeks cam barrel (drum cam indexer)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.1 — A. Geometri dasar pengindeks cam barrel (drum cam indexer).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Pada akhir subbab, pembaca sanggup membedakan pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pencatatan hasil antara, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas yang memuat pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Ke depan, hasilnya diteruskan ke "Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan mekanisme dihitung dari link dan joint); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami susunan poros sejajar atau bersilangan pada cam berbentuk silinder beralur.</p>
+  <h4>Poin bahasan</h4><p>Silinder cam dengan alur heliks-lurus, cakram pengikut ber-roller di sisi turret.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengindeks cam barrel menempatkan alur gerak pada permukaan silinder yang memutar cakram ber-roller secara presisi, memadukan kehalusan hukum gerak cam dengan kekompakan wadah kotak tertutup (Norton, 2020, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ikuti alur satu putaran silinder 360°: bagian melingkar tegak lurus sumbu menahan roller diam (dwell), sedangkan bagian miring heliks memindahkan roller maju satu stasiun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam satu putaran cam 360°, bagian lurus 210° menghasilkan waktu diam 58,3%, sedangkan transisi heliks 150° mendorong meja berpindah mulus satu stasiun tanpa benturan masuk slot. Latihan: Berapa fraksi waktu diam bila bagian lurus alur meliputi 240°?</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan prinsip kerja; pemesinan alur heliks 3D di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pengindeks cam globoid Bab 4.C.</p>
+  <h4>Kesalahan umum</h4><p>Menyamaartikan cam barrel pengindeks dengan cam drum biasa yang hanya menggerakkan tuas bolak-balik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Perbandingan cam barrel terhadap roda Geneva</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.2 — B. Perbandingan cam barrel terhadap roda Geneva.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: skala sumbu grafik, interpolasi antarbaris, catatan kaki tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas yang memuat pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan keunggulan profil alur cam yang dapat dipilih bebas (sikloidal/polinomial).</p>
+  <h4>Poin bahasan</h4><p>Profil bebas kejut, beban lebih stabil, umur panjang dalam rendaman oli.</p>
+  <h4>Definisi &amp; notasi</h4><p>Berbeda dengan roda Geneva yang selalu mengalami lompatan percepatan awal, pengindeks cam barrel dapat dipahat mengikuti kurva gerak bebas sentakan seperti sikloidal sehingga getaran dan kebisingan jauh lebih rendah (Uicker et al., 2017, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan ketiga faktor: percepatan awal t = 0 (Geneva: melompat ≠ 0; Cam barrel: 0), rasio gerak-diam (Geneva: kaku pada n; Cam barrel: bebas dipilih), dan biaya (Geneva: lebih murah).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada waktu indeks 0,3 s dan sudut meja 60°, cam barrel berprofil sikloidal menekan jerk puncak drastis dibanding Geneva 6 slot yang hentakannya langsung terasa di rangka. Latihan: Mengapa cam barrel tetap bekerja senyap pada laju di atas 120 siklus/menit?</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan konseptual mekanis.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan matriks seleksi Bab 17.D.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap cam barrel tidak dapat disesuaikan jumlah stasiunnya kecuali dibuat sangat besar.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Konfigurasi barrel sejajar (parallel shaft) vs barrel tegak lurus</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.3 — C. Konfigurasi barrel sejajar (parallel shaft) vs barrel tegak lurus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: margin terhadap beban puncak, tegangan luluh material, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas diambil kasus yang memuat pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kriteria Batas Aman, lalu pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenalkan perbedaan tata letak poros masukan dan keluaran di dalam rumah pengindeks.</p>
+  <h4>Poin bahasan</h4><p>Poros sejajar untuk beban ringkas datar; poros tegak lurus untuk meja putar vertikal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Orientasi poros masukan-keluaran pada pengindeks cam menentukan kemudahan integrasi motor penggerak dan penataan konveyor di sekitar mesin produksi (Mabie dan Reinholtz, 1987, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih orientasi berdasarkan ruang: jika motor dan meja harus rendah datar berdampingan, gunakan tipe sejajar; jika motor perlu di samping meja putar horizontal, gunakan tipe tegak lurus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin perakitan meja datar, poros motor horizontal disambungkan langsung ke cam barrel bersumbu silang 90° dengan poros meja vertikal di atasnya sehingga menghemat tinggi mesin. Latihan: Sebutkan 1 keuntungan perawatan dari kotak pengindeks cam tertutup oli.</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan tata letak mekanis tingkat pengantar.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke aplikasi konveyor kemas Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Memasang kotak pengindeks cam barrel miring tanpa memindahkan posisi lubang pernapasan oli (breather).</p>
   </details>
-
   <details>
-  <summary><h3>D. Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Peran preload roller untuk menghilangkan backlash posisi diam</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.4 — D. Peran preload roller untuk menghilangkan backlash posisi diam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: perubahan warna permukaan, deformasi permanen, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas diambil kasus yang memuat pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Mode Gagal yang Harus Dicegah, lalu pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami cara kerja pasangan roller menjepit dinding alur agar meja benar-benar tanpa goyang.</p>
+  <h4>Poin bahasan</h4><p>Kontak dua sisi alur tanpa kelonggaran bebas, kekakuan sudut tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan menyetel jarak sumbu atau menggunakan pasangan roller preloaded pada alur lurus diam, pengindeks cam barrel meniadakan celah bolak-balik (zero backlash) saat meja berhenti (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa bahwa beban operasi tidak melebihi kapasitas preload; bila gaya luar lebih kecil dari preload, meja tetap kaku sempurna di posisinya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada radius meja 250 mm, menghilangkan backlash 0,04° langsung menghilangkan goyang tepi sebesar 0,17 mm tanpa memerlukan pin pengunci eksternal pada beban ringan! Latihan: Apa akibat bila preload roller disetel terlalu ketat?</p>
+  <h4>Batas Cakupan</h4><p>Prinsip dasar zero-backlash; prosedur penyetelan pabrikan tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke penguncian meja Bab 10.C.</p>
+  <h4>Kesalahan umum</h4><p>Memutar poros keluaran secara paksa menggunakan kunci pipa saat roller sedang terkunci di pita diam.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Pedoman ringkas pemilihan cam barrel beban sedang</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.5 — E. Pedoman ringkas pemilihan cam barrel beban sedang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Pada akhir subbab, pembaca sanggup membedakan pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: ukuran pasang dan suaian, alasan kandidat gugur, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas diambil kasus yang memuat pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemilihan Komponen dari Katalog Pabrikan, lalu pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Merangkum informasi inti yang wajib disiapkan saat membaca katalog pengindeks cam barrel.</p>
+  <h4>Poin bahasan</h4><p>Jumlah stasiun, sudut gerak α_m, torsi inersia puncak, laju siklus maksimum.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan pengindeks cam barrel dari katalog pabrikan memerlukan empat data kunci yang semuanya telah dipelajari dalam buku ini: jumlah stasiun, rasio gerak-diam, momen inersia beban, dan rpm penggerak (Norton, 2020, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Siapkan lembar data 4 baris sebelum memilih ukuran housing katalog dan tambahkan faktor keamanan torsi terhadap start/stop mendadak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Meja 8 stasiun berinersia 1,2 kg·m² pada 60 cpm dengan sudut gerak 150° (t_m = 0,417 s) langsung menghasilkan torsi inersia dasar untuk dicocokkan ke tabel kapasitas katalog. Latihan: Sebutkan satu alasan mengapa kopling pembatas torsi (torque limiter) lazim dipasang di poros keluaran cam barrel.</p>
+  <h4>Batas Cakupan</h4><p>Panduan persiapan spesifikasi dasar.</p>
+  <h4>Keterkaitan</h4><p>Menutup kajian pengindeks cam sebelum contoh pengaman ratchet Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Memilih ukuran cam barrel hanya dari diameter luar meja tanpa menghitung momen inersia benda kerja di atasnya.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Pada akhir subbab, pembaca sanggup membedakan pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: catatan pada lembar hitung, pembanding dua kriteria, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas yang memuat pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: daftar periksa satu halaman, baris tabel bergeser, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas yang memuat pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas untuk dipakai pada bab berikutnya, "Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengindeks Cam Barrel untuk Gerak Bertahap Beban Sedang Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 19: Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas; Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas; Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas; Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Melihat sisi lain mekanisme ratchet: bukan penggerak indeks cepat, melainkan penahan beban gravitasi demi keselamatan.</p>
   <details>
-  <summary><h3>A. Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Fungsi pawl penahan beban (hold-back) pada katrol tangan dan winch</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.1 — A. Fungsi pawl penahan beban (hold-back) pada katrol tangan dan winch.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ratchet pada Dongkrak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk ratchet pada Dongkrak</li>
-    <li>Pokok katrol Tangan sebagai Pengaman Beban Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: panas berlebih, perubahan warna permukaan, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — ratchet pada Dongkrak; katrol Tangan sebagai Pengaman Beban Sekilas: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas diambil kasus yang memuat ratchet pada Dongkrak, lalu ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ratchet pada Dongkrak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas. Ke depan, hasilnya diteruskan ke "Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa mekanisme angkat manual tidak boleh hanya mengandalkan tenaga operator.</p>
+  <h4>Poin bahasan</h4><p>Torsi angkat searah maju; gravitasi mendorong balik → ditahan pawl secara otomatis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada katrol tangan dan derek kabel (winch), roda ratchet dan pawl bertindak sebagai rem pengaman mekanis searah yang langsung mengunci beban seketika bila operator melepas engkol (Mabie dan Reinholtz, 1987, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan orientasi gigi mengizinkan putaran naik tanpa hambatan (pawl melompati punggung gigi) dan langsung mengunci penuh saat putaran cenderung turun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika engkol winch menanggung beban tarik 2.500 N pada drum berjari-jari 0,08 m (torsi 200 N·m) dan radius ratchet 0,10 m, maka satu gigi pawl memikul gaya tahan F = 200/0,10 = 2.000 N! Latihan: Hitung gaya pada gigi pawl jika radius ratchet diperbesar menjadi 0,16 m.</p>
+  <h4>Batas Cakupan</h4><p>Prinsip keamanan dasar mekanis; sertifikasi alat angkat resmi di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembahasan syarat penguncian Bab 1.B.</p>
+  <h4>Kesalahan umum</h4><p>Memasang roda ratchet terbalik sehingga engkol berputar bebas turun dan hanya mengunci saat diangkat.</p>
   </details>
-
   <details>
-  <summary><h3>B. Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Penggunaan ratchet pada dongkrak mekanis (ratchet jack)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.2 — B. Penggunaan ratchet pada dongkrak mekanis (ratchet jack).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ratchet pada Dongkrak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk ratchet pada Dongkrak</li>
-    <li>Pokok katrol Tangan sebagai Pengaman Beban Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: kelas toleransi komponen, alasan kandidat gugur, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — ratchet pada Dongkrak; katrol Tangan sebagai Pengaman Beban Sekilas: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas diambil kasus yang memuat ratchet pada Dongkrak, lalu ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ratchet pada Dongkrak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan gerak naik-turun tuas pendek untuk mengangkat beban berat secara bertahap.</p>
+  <h4>Poin bahasan</h4><p>Tuas pengungkit panjang, ratchet menumpuk energi sedikit demi sedikit per langkah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dongkrak ratchet memadukan keuntungan mekanis tuas panjang dengan kunci langkah searah sehingga beban ratusan kilogram dapat dinaikkan bertahap menggunakan ruang ayun terbatas (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uraikan siklus satu ayunan: angkat tuas (pawl dorong mengait naik) → tekan tuas turun (beban naik satu gigi dan langsung terkunci pawl penahan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila satu langkah tuas mengangkat beban 4.000 N setinggi 6 mm dengan gaya tangan 200 N pada ayun efektif 150 mm, keuntungan mekanis ideal mencapai 150/6 = 25× (gaya nyata sedikit di atas 200 N karena gesekan). Latihan: Mengapa tuas dongkrak terasa tidak langsung jatuh saat tangan dilepas di tengah langkah?</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan kerja pengantar tanpa perhitungan ulir pengangkat terpisah.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan aplikasi beban lambat Bab 17.C.</p>
+  <h4>Kesalahan umum</h4><p>Melepas tuas sambil membuka kunci pawl penahan tanpa memegang beban dengan stabil.</p>
   </details>
-
   <details>
-  <summary><h3>C. Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Mekanisme pelepasan beban terkendali (lowering) pada ratchet pengaman</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.3 — C. Mekanisme pelepasan beban terkendali (lowering) pada ratchet pengaman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ratchet pada Dongkrak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk ratchet pada Dongkrak</li>
-    <li>Pokok katrol Tangan sebagai Pengaman Beban Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: data ukur lapangan, rumus perkiraan kasar, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (ratchet pada Dongkrak; katrol Tangan sebagai Pengaman Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas yang memuat ratchet pada Dongkrak: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ratchet pada Dongkrak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyeimbangan (balancing) menekan gaya gemetar mesin); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengerti mengapa beban tidak boleh diturunkan dengan hanya mencabut pawl tiba-tiba.</p>
+  <h4>Poin bahasan</h4><p>Rem gesek otomatis (load brake), pelepasan gigi satu per satu, atau tuas pembalik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada katrol tangan berat, menurunkan beban dengan mencabut pawl pengaman secara langsung akan membuat beban jatuh bebas dan engkol berputar sangat berbahaya, sehingga rem beban gesek selalu menyertainya (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan mekanisme rem penekan pelat (Weston load brake) yang membuat operator harus memutar engkol mundur sedikit agar beban turun terkendali.</p>
+  <h4>Contoh &amp; latihan</h4><p>Beban 500 kg yang jatuh bebas setinggi 1 meter memiliki energi kinetik 4.905 J — jauh melampaui kemampuan tangan manusia untuk menahan engkol yang berputar! Latihan: Mengapa dongkrak ratchet kecil sering dilengkapi tombol pembalik untuk menurunkan satu gigi per langkah?</p>
+  <h4>Batas Cakupan</h4><p>Konsep keselamatan dasar alat angkat manual.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan kebutuhan rem overhauling Bab 10.E.</p>
+  <h4>Kesalahan umum</h4><p>Mencongkel pawl penahan menggunakan obeng saat katrol sedang menggantung beban berat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Faktor keamanan dan inspeksi wajib ratchet pengaman</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.4 — D. Faktor keamanan dan inspeksi wajib ratchet pengaman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ratchet pada Dongkrak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk ratchet pada Dongkrak</li>
-    <li>Pokok katrol Tangan sebagai Pengaman Beban Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, diameter dalam dan luar tertukar, daftar periksa satu halaman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (ratchet pada Dongkrak; katrol Tangan sebagai Pengaman Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ratchet pada Dongkrak dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ratchet pada Dongkrak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan standar kehati-hatian ekstra pada komponen penahan beban manusia atau barang berat.</p>
+  <h4>Poin bahasan</h4><p>Faktor keamanan tinggi (≥ 4 pada alat angkat tipikal), inspeksi pegas dan ujung gigi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Berbeda dengan ratchet pengumpan kertas ringan, kegagalan satu gigi atau satu pegas pawl pada katrol pengaman berpotensi menyebabkan kecelakaan fatal sehingga faktor keamanan dan inspeksi rutin jauh lebih ketat (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa empat titik sebelum pemakaian: (1) ketajaman sudut gigi ratchet; (2) tidak ada retak akar gigi; (3) kekuatan pegas pawl; (4) kekokohan baut/pin tumpu pawl.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada beban nominal 2.000 N, rancangan penahan ratchet keselamatan umumnya diuji tahan terhadap gaya statis minimal 8.000 N (faktor keamanan 4×) tanpa deformasi permanen. Latihan: Sebutkan bahaya utama bila pegas pawl katrol patah di tengah pekerjaan pengangkatan.</p>
+  <h4>Batas Cakupan</h4><p>Pedoman keselamatan umum tingkat ajar.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke pola aus ujung gigi Bab 16.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengelas sambungan gigi ratchet yang retak sembarangan tanpa perlakuan panas dan uji beban ulang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Ringkasan peran ganda ratchet di dunia rekayasa</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.5 — E. Ringkasan peran ganda ratchet di dunia rekayasa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ratchet pada Dongkrak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk ratchet pada Dongkrak</li>
-    <li>Pokok katrol Tangan sebagai Pengaman Beban Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, perbandingan antar-kandidat, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — ratchet pada Dongkrak; katrol Tangan sebagai Pengaman Beban Sekilas: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ratchet pada Dongkrak dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ratchet pada Dongkrak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas untuk dipakai pada bab berikutnya, "Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ratchet pada Dongkrak dan Katrol Tangan sebagai Pengaman Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyatukan dua wajah mekanisme ratchet: penggerak indeks dan pengaman searah.</p>
+  <h4>Poin bahasan</h4><p>Penggerak bertahap (umpan/jam) vs pengaman beban (winch/dongkrak/konveyor miring).</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu prinsip geometri sederhana gigi asimetris dan pawl mampu melayani dua fungsi vital yang sangat berbeda: mengubah ayunan menjadi gerak maju bertahap serta mencegah putaran balik berbahaya (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bedakan keduanya saat merancang: ratchet penggerak mengutamakan kelancaran langkah dan keausan rendah, sedangkan ratchet pengaman mengutamakan kekuatan puncak dan keandalan penguncian 100%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Konveyor batu bara miring menggunakan ratchet penahan balik (backstop) di poros atas agar seluruh muatan tidak meluncur mundur saat listrik padam mendadak. Latihan: Berikan 1 contoh penggunaan ratchet pengaman lain pada kehidupan sehari-hari.</p>
+  <h4>Batas Cakupan</h4><p>Penutup pembahasan aplikasi ratchet.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan bahasan akhir batas ketepatan mekanis Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Memakai desain pegas ringan milik pengumpan kertas pada sistem backstop beban berat.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 20: Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mekanisme Intermiten: Roda Geneva, Ratchet, dan Mekanisme Pengindeks" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis; Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis; Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis; Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme intermiten dan pengindeks sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 20: Batas Ketepatan Kedudukan Mekanisme Intermiten Mekanis</h2></summary>
+<p><strong>Catatan:</strong> Evaluasi akhir seluruh sumber kesalahan posisi, pengulangan (repeatability), dan batas fisik mekanisme intermiten mekanis.</p>
   <details>
-  <summary><h3>A. Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Membedakan akurasi (accuracy) dan ketepatan ulang (repeatability)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 20.1 — A. Membedakan akurasi (accuracy) dan ketepatan ulang (repeatability).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: tanda tegangan terbalik, satuan tertukar, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Ke depan, hasilnya diteruskan ke "Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memahami dua metrik posisi yang sering tertukar dalam spesifikasi mesin pengindeks.</p>
+  <h4>Poin bahasan</h4><p>Akurasi = dekat ke sudut target nominal; Repeatability = sebaran antar siklus di titik sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada mesin perakitan otomatis, ketepatan pengulangan (repeatability) sering kali lebih penting daripada akurasi absolut karena perkakas stasiun dapat dikalibrasi sekali mengikuti posisi henti aktual meja (Norton, 2020, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur posisi henti selama 20 siklus berurutan: selisih rata-rata terhadap sudut ideal adalah kesalahan akurasi, sedangkan rentang sebaran maksimum-minimum adalah repeatability.</p>
+  <h4>Contoh &amp; latihan</h4><p>Meja yang selalu berhenti di 60,12° ± 0,01° memiliki kesalahan akurasi +0,12° namun repeatability sangat baik (±0,01°); stasiun bor cukup digeser 0,12° sekali saja saat penyetelan awal. Latihan: Mana yang lebih sulit diperbaiki di pabrik: kesalahan akurasi konstan atau repeatability buruk?</p>
+  <h4>Batas Cakupan</h4><p>Definisi metrologi dasar untuk pengindeks meja.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan pembahasan toleransi jig Bab 8.B.</p>
+  <h4>Kesalahan umum</h4><p>Menyebut dua angka tersebut sama padahal menyangkut masalah mekanis yang berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Sumber kesalahan geometris dan toleransi pemesinan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 20.2 — B. Sumber kesalahan geometris dan toleransi pemesinan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: rekaman alasan teknis, alasan kandidat gugur, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memetakan lima sumber utama penyimpangan sudut pada roda Geneva, ratchet, dan cam.</p>
+  <h4>Poin bahasan</h4><p>Pembagian sudut slot, eksentrisitas poros, jarak sumbu C, celah pin-slot, defleksi elastis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Total kesalahan kedudukan mekanisme intermiten merupakan akumulasi dari ketelitian pemesinan sudut indeks, kelurusan jarak antar-poros, serta kelonggaran pasangan pengunci dan bantalan (Uicker et al., 2017, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Telusuri rantai kesalahan dari motor ke benda kerja: poros engkol → celah pin-slot → pembagian sudut slot → bantalan meja → dudukan jig di tepi luar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kesalahan pembagian sudut slot 0,03° ditambah kelonggaran pengunci 0,02° dan defleksi meja 0,01° dapat menumpuk hingga ±0,06° (±0,31 mm pada radius meja 300 mm). Latihan: Sebutkan 2 sumber kesalahan yang membesar seiring lama pemakaian mesin.</p>
+  <h4>Batas Cakupan</h4><p>Analisis tumpukan toleransi tingkat pengantar tanpa simulasi Monte Carlo.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan pemeriksaan aus pin Bab 16.E.</p>
+  <h4>Kesalahan umum</h4><p>Menuntut presisi jig ±0,05 mm memakai komponen yang toleransi slotnya sendiri sudah setara ±0,15 mm.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Pengaruh ekspansi termal dan keausan jangka panjang</h3></summary>
+  <p><strong>Catatan:</strong> Unit 20.3 — C. Pengaruh ekspansi termal dan keausan jangka panjang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Pada akhir subbab, pembaca sanggup membedakan batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), sudut tekan (derajat), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung pergeseran kecil ukuran meja dan jarak sumbu saat mesin bekerja panas terus-menerus.</p>
+  <h4>Poin bahasan</h4><p>ΔL = α_termal · L · ΔT (baja ≈ 11,5×10⁻⁶ /°C; aluminium ≈ 23×10⁻⁶ /°C).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemanasan oli kotak pengindeks dan gesekan ruang kerja selama berjam-jam menyebabkan pemuaian meja maupun rangka sehingga menggeser posisi stasiun relatif terhadap perkakas luar (Mabie dan Reinholtz, 1987, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung pemuaian radial meja ΔR = α_termal·R·ΔT dari suhu ruang ke suhu operasi stabil, lalu bandingkan dengan kelonggaran pin penuntun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Meja aluminium berjari-jari 300 mm yang memanas ΔT = 20 °C memuai sebesar ΔR = 23×10⁻⁶×300×20 = 0,14 mm — cukup untuk membuat lubang jig terasa seret pada pin penuntun yang terlalu rapat! Latihan: Hitung pemuaian yang sama jika bahan meja diganti baja.</p>
+  <h4>Batas Cakupan</h4><p>Hitungan linier sederhana tanpa distribusi suhu tidak seragam.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi batas kerja termal dan keausan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mengkalibrasi presisi tertinggi mesin tepat saat masih dingin tanpa memperhitungkan pemuaian suhu operasi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Tipikal angka ketepatan keluarga mekanisme intermiten</h3></summary>
+  <p><strong>Catatan:</strong> Unit 20.4 — D. Tipikal angka ketepatan keluarga mekanisme intermiten.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, asumsi beban statis ekivalen, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis yang memuat batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan acuan realistis orde ketepatan dari ratchet hingga cam globoid.</p>
+  <h4>Poin bahasan</h4><p>Ratchet: kasar (±0,2°–1°); Geneva: sedang (±0,05°–0,15°); Cam globoid/barrel: tinggi (±0,005°–0,02°).</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap keluarga pengindeks memiliki plafon ketepatan posisi alami yang sangat dipengaruhi oleh cara penguncian diam serta adanya preload atau shot-pin tambahan (Rattan, 2014, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan kebutuhan toleransi produk pada radius stasiun terhadap plafon sudut tipikal keluarga mekanisme sebelum merinci desain.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada meja radius 250 mm, Geneva dengan ketepatan tipikal ±0,08° (±0,35 mm) memenuhi perakitan komponen besar, sedangkan perakitan elektronik mikro (±0,05 mm) menuntut cam presisi atau shot-pin luar. Latihan: Tentukan batas toleransi linear pada R = 200 mm untuk cam berketepatan ±0,01°.</p>
+  <h4>Batas Cakupan</h4><p>Angka orde panduan rekayasa umum; nilai aktual merujuk ke spesifikasi pabrikan.</p>
+  <h4>Keterkaitan</h4><p>Mengikat kembali perbandingan seluruh keluarga Bab 4, 17, dan 18.</p>
+  <h4>Kesalahan umum</h4><p>Memasang roda Geneva pemotongan laser biasa untuk aplikasi yang membutuhkan ketepatan ±0,01 mm.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Latihan rangkuman akhir dan jembatan ke Buku 52</h3></summary>
+  <p><strong>Catatan:</strong> Unit 20.5 — E. Latihan rangkuman akhir dan jembatan ke Buku 52.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan defleksi atau kekakuan, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Merangkum kompetensi penuh Buku 51 sekaligus membuka jembatan ke topik fluktuasi energi poros Buku 52.</p>
+  <h4>Poin bahasan</h4><p>Integrasi ratchet, Geneva eks/int, star wheel, sprag, pengunci, serta batas ketepatan → Buku 52.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setelah menguasai mekanisme pembentuk gerak bertahap pada Buku 51, langkah berikutnya adalah menganalisis mesin yang berdenyut dan meratakan fluktuasi momen puntir menggunakan roda gila pada Buku 52 (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selesaikan evaluasi ringkas: (1) hitung f_d Geneva eks n = 6; (2) sebutkan syarat penguncian ratchet; (3) cantumkan transisi ke diagram momen puntir Buku 52.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk Geneva eksternal n = 6, f_d = (6+2)/12 = 66,7% dan rasio puncak ω = 1,00; pada R = 300 mm, deviasi ±0,05° = ±0,26 mm. Jembatan ke Buku 52: seluruh mekanisme intermiten yang menyerap energi secara terputus-putus membuat torsi poros penggerak berdenyut, dan cara meratakannya memakai roda gila dibahas tuntas di Buku 52! Latihan: Mengapa mekanisme pengindeks berbeban kejut berat sering dipasang bersama roda gila pada poros penggeraknya?</p>
+  <h4>Batas Cakupan</h4><p>Penutup resmi Buku 51.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 51 langsung ke Buku 52 (Mesin yang Berdenyut &amp; Roda Gila).</p>
+  <h4>Kesalahan umum</h4><p>Melanjutkan ke Buku 52 tanpa menyadari kaitan antara beban kerja intermiten dan fluktuasi energi poros engkol.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: kurva faktor koreksi, nomor tabel dan edisi standar, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis diambil kasus yang memuat batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Pembacaan Tabel, lalu batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis. Hal-hal di luar itu, termasuk perluasan ke kontrol servo untuk indexing presisi (milik rumpun PLC, SCADA, dan Otomasi Pabrik), desain pengindeks presisi tinggi (di luar cakupan seri ini), dan tidak membahas sistem otomasi mesin cetak lengkap (milik rumpun PLC, SCADA, dan Otomasi Pabrik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Kinematika dan Dinamika Mesin. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Ketepaan Kedudukan Mekanisme Intermiten Mekanis dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
