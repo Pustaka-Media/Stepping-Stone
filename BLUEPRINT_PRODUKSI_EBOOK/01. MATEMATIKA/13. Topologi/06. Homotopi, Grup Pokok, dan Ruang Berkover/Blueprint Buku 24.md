@@ -118,8 +118,7 @@
   <p>Pada $\mathbb{R}^2\setminus\{0\}$, lintasan dalam koordinat polar $(r(s),\theta(s))$ dapat dideformasi terpisah pada komponen jari-jari dan sudut.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tulis $f(s)=(r_1(s),\theta_1(s))$ dan $g(s)=(r_2(s),\theta_2(s))$; 2) Interpolasi linier $r(s,t)=(1-t)r_1(s)+tr_2(s)\gt 0$ dan $\theta(s,t)=(1-t)\theta_1(s)+t\theta_2(s)$; 3) Periksa kekontinuan pada $[0,1]\times[0,1]$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: busur lingkaran atas $f(s)=(\cos(\pi s),\sin(\pi s))$ dan segmen lurus mendatar $g(s)=(1-2s,1)$ sebagai contoh homotopi bebas karena titik ujung berbeda untuk $s\in[0,1]$: keduanya di $y\ge 0$ (tidak memotong $(0,0)$ bila $s\in(0,1)$); latihan: buat homotopi antara $f(s)=(e^{i\pi s})$ dan $g(s)=(2e^{i\pi s})$ di $\mathbb{C}\setminus\{0\}$.</p>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: pada setengah bidang kanan $x>0$, busur $f(s)=e^{i\pi(s-1/2)}$ ($r_0=1$) dideformasikan secara polar ke $g(s)=2e^{i\pi(s-1/2)}$ ($r_1=2$) lewat $r(s,t)=1+t$ dan $\theta(s,t)=\pi(s-1/2)$, menghindari titik asal. Latihan: konstruksikan homotopi polar antara $f(s)=e^{i\pi s/3}$ dan $g(s)=3e^{i\pi s/2}$ di $x>0$ (kunci singkat: $r(s,t)=1+2t$, $\theta(s,t)=(1-t)\frac{\pi s}{3}+t\frac{\pi s}{2}$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas lilitan mengelilingi titik asal yang mengubah indeks lilitan.</p>
   <h4>Keterkaitan</h4>
@@ -165,11 +164,11 @@
   <h4>Poin bahasan</h4>
   <p>Menambahkan syarat ketiga $H(a,t)=f(a)=g(a)$ untuk semua $a\in A$ dan semua $t\in[0,1]$. Homotopi relatif titik ujung mengikuti definisi path-homotopy pada [S3] §51 dan [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemetaan $f,g:X\to Y$ yang sepakat pada $A\subset X$ disebut *homotopik relatif $A$* jika ada homotopi $H:X\times I\to Y$ dengan $H(a,t)=f(a)$ untuk seluruh $(a,t)\in A\times I$.</p>
+  <p>Pemetaan $f,g:X\to Y$ yang sepakat pada $A\subset X$ disebut <em>homotopik relatif $A$</em> jika ada homotopi $H:X\times I\to Y$ dengan $H(a,t)=f(a)$ untuk seluruh $(a,t)\in A\times I$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Pastikan $f|_A=g|_A$ terlebih dahulu; 2) Tulis rumus $H(x,t)$; 3) Verifikasi syarat awal, akhir, serta kestabilan $H(a,t)=f(a)$ untuk seluruh $t\in I$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $X=[0,1]$ dan $A=\{0,1\}$, homotopi ini disebut <em>path-homotopy</em> ($f\simeq_p g$); latihan: tunjukkan setiap *homotopi rel $A$* juga merupakan homotopi bebas, tetapi tidak sebaliknya.</p>
+  <p>Contoh: pada $X=[0,1]$ dan $A=\{0,1\}$, homotopi ini disebut <em>path-homotopy</em> ($f\simeq_p g$); latihan: tunjukkan setiap <em>homotopi rel $A$</em> juga merupakan homotopi bebas, tetapi tidak sebaliknya.</p>
   <h4>Batas Cakupan</h4>
   <p>Subruang $A$ boleh berupa himpunan kosong (yang kembali ke homotopi bebas).</p>
   <h4>Keterkaitan</h4>
@@ -211,7 +210,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada <em>based homotopy</em>, titik pangkal $x_0$ tidak boleh bergeser meninggalkan posisi awalnya selama waktu $t$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi $A=\{0,1\}$ dan $x_0=\gamma(0)$; 2) Periksa apakah deformasi yang diusulkan menggeser titik $\gamma(0)$ sepanjang kurva $\beta(t)=H(0,t)$; 3) Jika $\beta$ tidak konstan, deformasi hanya bebas (bukan *rel $\{0,1\}$*).</p>
+  <p>1) Identifikasi $A=\{0,1\}$ dan $x_0=\gamma(0)$; 2) Periksa apakah deformasi yang diusulkan menggeser titik $\gamma(0)$ sepanjang kurva $\beta(t)=H(0,t)$; 3) Jika $\beta$ tidak konstan, deformasi hanya bebas (bukan <em>rel $\{0,1\}$</em>).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada anulus, <em>loop</em> mengelilingi lubang secara searah dan versi tergeser $180^\circ$ adalah homotopik bebas, sementara pada buket dua lingkaran $S^1\vee S^1$, konjugasi $aba^{-1}$ homotopik bebas dengan $b$ tetapi tidak homotopik rel titik pangkal; latihan: periksa $H(s,t)=e^{2\pi i(s+t)}$ pada $S^1$ (homotopi bebas, bukan <em>rel</em>!).</p>
   <h4>Batas Cakupan</h4>
@@ -241,7 +240,7 @@
   <h4>Keterkaitan</h4>
   <p>Menggabungkan Bab 1.B dan Bab 2.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira syarat *rel $A$* tidak terpenuhi jika $A$ memuat lebih dari dua titik.</p>
+  <p>Mengira syarat <em>rel $A$</em> tidak terpenuhi jika $A$ memuat lebih dari dua titik.</p>
   </details>
 
   <details>
@@ -257,7 +256,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Evaluasi $H(x,0)$ dan $H(x,1)$; 2) Evaluasi $H(a,t)$ untuk semua $a\in A$; 3) Tentukan kategori yang paling tepat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $H(s,t)=(s, t\sin(\pi s))$ untuk $s\in[0,1]$ memberi $H(0,t)=(0,0)$ dan $H(1,t)=(1,0)$ (sah *rel $\{0,1\}$*!); sebaliknya $H(s,t)=(s+t,0)$ menggeser titik ujung (hanya homotopi bebas); latihan: uji $H(s,t)=(s, t(s-1/2))$ terhadap $A=\{0,1\}$.</p>
+  <p>Contoh: $H(s,t)=(s, t\sin(\pi s))$ untuk $s\in[0,1]$ memberi $H(0,t)=(0,0)$ dan $H(1,t)=(1,0)$ (sah <em>rel $\{0,1\}$</em>!); sebaliknya $H(s,t)=(s+t,0)$ menggeser titik ujung (hanya homotopi bebas); latihan: uji $H(s,t)=(s, t(s-1/2))$ terhadap $A=\{0,1\}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas uji eksistensi homotopi jika rumus belum diberikan.</p>
   <h4>Keterkaitan</h4>
@@ -307,7 +306,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Definisikan dua himpunan tertutup $C_1=X\times[0,1/2]$ dan $C_2=X\times[1/2,1]$; 2) Periksa kesepakatan pada irisan $X\times\{1/2\}$: $H_1(x,1)=g(x)=H_2(x,0)$; 3) Terapkan <em>Pasting Lemma</em> untuk menyimpulkan $K$ kontinu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menyambung homotopi $f(s)=s\to g(s)=s^2$ lalu $g\to h(s)=s^3$ menghasilkan fungsi sepotong-sepotong kontinu; latihan: buktikan sifat transitif tetap berlaku untuk homotopi *rel $A$*.</p>
+  <p>Contoh: menyambung homotopi $f(s)=s\to g(s)=s^2$ lalu $g\to h(s)=s^3$ menghasilkan fungsi sepotong-sepotong kontinu; latihan: buktikan sifat transitif tetap berlaku untuk homotopi <em>rel $A$</em>.</p>
   <h4>Batas Cakupan</h4>
   <p>Membutuhkan syarat $C_1,C_2$ keduanya <em>tertutup</em> di $X\times I$.</p>
   <h4>Keterkaitan</h4>
@@ -379,7 +378,7 @@
   <h4>Keterkaitan</h4>
   <p>Menyiapkan pembahasan sifat perpanjangan homotopi (HEP) di Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan homotopi pasangan (syarat $H(A\times I)\subset B$) dengan homotopi *rel $A$* (syarat $H(a,t)=f(a)$).</p>
+  <p>Menyamakan homotopi pasangan (syarat $H(A\times I)\subset B$) dengan homotopi <em>rel $A$</em> (syarat $H(a,t)=f(a)$).</p>
   </details>
 
 </details>
@@ -505,7 +504,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menolak kandidat $(f,g)$ yang hanya memenuhi <em>homotopy domination</em> (satu arah saja).</p>
   <h4>Poin bahasan</h4>
-  <p>Membedakan $g\circ f\simeq\text{id}_X$ (*$Y$ mendominasi $X$*) dari kesetaraan penuh. Kesetaraan tipe homotopi dan perbandingan terhadap homeomorfisma merujuk pada [S1] Ch. 0 hlm. 3–4.</p>
+  <p>Membedakan $g\circ f\simeq\text{id}_X$ (<em>$Y$ mendominasi $X$</em>) dari kesetaraan penuh. Kesetaraan tipe homotopi dan perbandingan terhadap homeomorfisma merujuk pada [S1] Ch. 0 hlm. 3–4.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang $X$ adalah <em>retraksi homotopi</em> dari $Y$ jika hanya diketahui $g\circ f\simeq\text{id}_X$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -773,7 +772,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada anulus $A=\{1\le\|x\|\le 2\}$, $H(x,t)=(1-t)x+t\frac{x}{\|x\|}$ adalah deformasi-retraksi kuat ke lingkaran satuan $S^1$; latihan: bedakan versi lemah (hanya $H(a,1)=a$ tanpa mengunci $H(a,t)$ selama $0\lt t\lt 1$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ikuti konvensi [S1] Ch. 0 yang menyebut versi *rel $A$* sebagai deformasi-retraksi baku.</p>
+  <p>Ikuti konvensi [S1] Ch. 0 yang menyebut versi <em>rel $A$</em> sebagai deformasi-retraksi baku.</p>
   <h4>Keterkaitan</h4>
   <p>Menyempurnakan retraksi Bab 6 menjadi ekuivalensi homotopi.</p>
   <h4>Kesalahan umum</h4>
@@ -865,7 +864,7 @@
   <h4>Keterkaitan</h4>
   <p>Menguatkan contoh graf Bab 5.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoba mengempiskan sisi yang merupakan bagian dari siklus (merusak sifat *rel $A$* atau melubangi graf!).</p>
+  <p>Mencoba mengempiskan sisi yang merupakan bagian dari siklus (merusak sifat <em>rel $A$</em> atau melubangi graf!).</p>
   </details>
 
   <details>
@@ -1453,7 +1452,7 @@
   <p><strong>Catatan:</strong> Memberi protokol pemeriksaan diri bagi pembuktian homotopi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengoreksi empat jenis cacat: penyebut nol, kegagalan *rel $A$*, komposisi terbalik, dan salah kuantor.</p>
+  <p>Pembaca mampu mengoreksi empat jenis cacat: penyebut nol, kegagalan <em>rel $A$</em>, komposisi terbalik, dan salah kuantor.</p>
   <h4>Poin bahasan</h4>
   <p>Menerapkan format <em>identifikasi cacat $\to$ contoh gagal $\to$ perbaikan sah</em>. Koreksi miskonsepsi ruang kontraktif dan <em>comb space</em> merujuk pada [S1] Ch. 0 dan [S4].</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1483,7 +1482,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Catat pasangan ruang pengingat (<em>comb space</em> untuk kuat vs lemah; $S^1\to\{1\}$ untuk retraksi vs deformasi-retraksi); 2) Tulis alasan gagal dalam satu kalimat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh log: <em>Tidak semua retraksi adalah deformasi-retraksi</em> — bukti: $r:S^1\to\{1\}$ adalah retraksi tetapi $\text{id}_{S^1}\not\simeq c_1$; latihan: buat satu entri log untuk *simply connected $\not\implies$ contractible*.</p>
+  <p>Contoh log: <em>Tidak semua retraksi adalah deformasi-retraksi</em> — bukti: $r:S^1\to\{1\}$ adalah retraksi tetapi $\text{id}_{S^1}\not\simeq c_1$; latihan: buat satu entri log untuk <em>simply connected $\not\implies$ contractible</em>.</p>
   <h4>Batas Cakupan</h4>
   <p>Menjadi penutup Bab 12.</p>
   <h4>Keterkaitan</h4>
@@ -2061,7 +2060,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Grup homotopi tinggi $\pi_n(X,x_0)=[(S^n,s_0),(X,x_0)]_*$ bersifat abelian untuk seluruh $n\ge 2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pahami bahwa seluruh konsep *homotopi, rel $A$, ekuivalensi, dan HEP* di Buku 24 berlaku umum; 2) Fokuskan aplikasi pada $\pi_1$ (Buku 25) dan homologi (Buku 29); 3) Tunda perhitungan $\pi_n$ ke jenjang pascasarjana.</p>
+  <p>1) Pahami bahwa seluruh konsep <em>homotopi, rel $A$, ekuivalensi, dan HEP</em> di Buku 24 berlaku umum; 2) Fokuskan aplikasi pada $\pi_1$ (Buku 25) dan homologi (Buku 29); 3) Tunda perhitungan $\pi_n$ ke jenjang pascasarjana.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: tidak seperti $\pi_1(S^1)=\mathbb{Z}$ dan $\pi_k(S^1)=0$ untuk $k\ge 2$, bola $S^2$ memiliki $\pi_3(S^2)=\mathbb{Z}$ (fibrasi Hopf); latihan: identifikasi satu invarian dasar Buku 24 yang membedakan $S^0$ dan $S^1$.</p>
   <h4>Batas Cakupan</h4>
@@ -2099,7 +2098,7 @@
   <p><strong>Catatan:</strong> Memastikan seluruh prasyarat teknis telah dikuasai sebelum melangkah ke Grup Pokok.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi 4 kompetensi inti: rumus homotopi, *rel $A$*, ekuivalensi homotopi, dan deformasi-retraksi.</p>
+  <p>Pembaca mampu memverifikasi 4 kompetensi inti: rumus homotopi, <em>rel $A$</em>, ekuivalensi homotopi, dan deformasi-retraksi.</p>
   <h4>Poin bahasan</h4>
   <p>Merangkum skill yang langsung dieksekusi saat mengerjakan <em>path-homotopy</em> di Buku 25. Peran homotopi sebagai jembatan menuju $\pi_1$ dan homologi mengacu pada [S2] Bab 1 dan [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -2221,7 +2220,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Blueprint Buku 24 menuntaskan fondasi geometris homotopi; perhitungan grup aljabar dimulai pada Buku 25.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Rekapitulasi kompetensi inti (homotopi, *rel $A$*, tipe homotopi, retraksi, deformasi-retraksi, kontraktif, HEP); 2) Tandai pertanyaan yang belum terjawab (bukti $\pi_1(S^1)=\mathbb{Z}$ dan ketiadaan retraksi $D^2\to S^1$); 3) Melangkah ke Buku 25 (<em>Grup Pokok dan Loop</em>).</p>
+  <p>1) Rekapitulasi kompetensi inti (homotopi, <em>rel $A$</em>, tipe homotopi, retraksi, deformasi-retraksi, kontraktif, HEP); 2) Tandai pertanyaan yang belum terjawab (bukti $\pi_1(S^1)=\mathbb{Z}$ dan ketiadaan retraksi $D^2\to S^1$); 3) Melangkah ke Buku 25 (<em>Grup Pokok dan Loop</em>).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh jembatan ke Buku 25: kini ketika Anda membaca "$\pi_1(A)\cong\pi_1(S^1)$ karena $A$ ter-deformasi-retraksi ke $S^1$", seluruh landasan geometrisnya telah tersedia utuh di buku ini; latihan: tulis 2 perbedaan antara <em>homotopi bebas</em> dan <em>path-homotopy</em> tanpa melihat catatan.</p>
   <h4>Batas Cakupan</h4>
