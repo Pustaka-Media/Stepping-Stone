@@ -8,6 +8,11 @@
 <ul>
   <li>Esposito, A. (2009). <em>Fluid Power with Applications</em> (7th ed.). Pearson. ISBN 978-0-13-513690-4.</li>
   <li>Parr, A. (2011). <em>Hydraulics and Pneumatics: A Technician's and Engineer's Guide</em> (3rd ed.). Butterworth-Heinemann. ISBN 978-0-08-096674-8.</li>
+  <li>ISO 4413. <em>Hydraulic fluid power — General rules and safety requirements for systems and their components</em>. International Organization for Standardization.</li>
+  <li>ISO 4406. <em>Hydraulic fluid power — Fluids — Method for coding the level of contamination by solid particles</em>. International Organization for Standardization.</li>
+  <li>ISO 16889:2022. <em>Hydraulic fluid power — Filters — Multi-pass method for evaluating filtration performance of a filter element</em>. International Organization for Standardization.</li>
+  <li>ISO 11171:2022. <em>Hydraulic fluid power — Calibration of automatic particle counters for liquids</em>. International Organization for Standardization.</li>
+  <li>ISO 8434-1/-3 &amp; ISO 6164. <em>Metallic tube connections for fluid power and four-screw one-piece square flange connections</em>. International Organization for Standardization.</li>
 </ul>
 
 <details>
@@ -1252,7 +1257,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>p₂,abs = p₁,abs(T₂/T₁), dengan T₁ dan T₂ dalam K. Prosedur: ubah kedua temperatur ke K, pastikan volume dan massa gas diasumsikan tetap, hitung tekanan absolut baru, lalu kurangi tekanan atmosfer untuk memperoleh tekanan ukur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tekanan nitrogen adalah 10.000.000 Pa absolut pada 20 °C, atau T₁ = 293,15 K. Pada 120 °C, T₂ = 393,15 K. p₂,abs = 10.000.000 × (393,15/293,15) = sekitar 13.410.541 Pa absolut. Jika tekanan atmosfer 101.325 Pa, tekanan ukurnya sekitar 13.309.216 Pa. Latihan: Tekanan nitrogen 8.000.000 Pa absolut pada 15 °C. Dengan volume tetap, hitung tekanan absolutnya pada 45 °C; gunakan T₁ = 288,15 K dan T₂ = 318,15 K.</p>
+  <p>Contoh: tekanan nitrogen adalah 10.000.000 Pa absolut pada 20 °C, atau T₁ = 293,15 K. Pada 120 °C, T₂ = 393,15 K. p₂,abs = 10.000.000 × (393,15/293,15) = sekitar 13.411.223 Pa absolut. Jika tekanan atmosfer 101.325 Pa, tekanan ukurnya sekitar 13.309.898 Pa. Latihan: Tekanan nitrogen 8.000.000 Pa absolut pada 15 °C. Dengan volume tetap, hitung tekanan absolutnya pada 45 °C; gunakan T₁ = 288,15 K dan T₂ = 318,15 K.</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan mengasumsikan gas ideal, massa gas tetap, dan volume gas tetap; asumsi tersebut tidak mencakup pemampatan gas akibat perubahan tekanan hidrolik. Perilaku termal rinci, karakteristik material, dan batas operasi khusus tetap mengikuti data pabrikan.</p>
   <h4>Keterkaitan</h4>
@@ -1388,7 +1393,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan p₁V₁ⁿ = p₂V₂ⁿ. Untuk tekanan pmin dan pmax, volume gas masing-masing adalah Vg,min = V₀(p₀/pmin)^(1/n) dan Vg,max = V₀(p₀/pmax)^(1/n). Maka ΔV = V₀[(p₀/pmin)^(1/n) − (p₀/pmax)^(1/n)] dan V₀ = ΔV ÷ [(p₀/pmin)^(1/n) − (p₀/pmax)^(1/n)]. Prosedur: ubah semua tekanan menjadi absolut, tentukan n dan ΔV, hitung faktor dalam kurung, lalu bagi ΔV dengan faktor tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: diperlukan ΔV = 0,002 m³, p₀ = 9 MPa absolut, pmin = 10 MPa absolut, pmax = 20 MPa absolut, dan n = 1,4. Faktor = (9/10)^(1/1,4) − (9/20)^(1/1,4) ≈ 0,927 − 0,567 = 0,360; V₀ = 0,002/0,360 = 0,00556 m³ atau 5,56 L. Latihan: hitung V₀ untuk ΔV = 0,0015 m³, p₀ = 8 MPa absolut, pmin = 10 MPa absolut, pmax = 16 MPa absolut, dan n = 1,4.</p>
+  <p>Contoh: diperlukan ΔV = 0,002 m³, p₀ = 9 MPa absolut, pmin = 10 MPa absolut, pmax = 20 MPa absolut, dan n = 1,4. Faktor = (9/10)^(1/1,4) − (9/20)^(1/1,4) ≈ 0,927 − 0,565 = 0,362; V₀ = 0,002/0,362 = 0,00552 m³ atau 5,52 L. Latihan: hitung V₀ untuk ΔV = 0,0015 m³, p₀ = 8 MPa absolut, pmin = 10 MPa absolut, pmax = 16 MPa absolut, dan n = 1,4.</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan menganggap gas mengikuti model politropik dan tidak memasukkan variasi suhu, kehilangan tekanan pada saluran, maupun toleransi manufaktur. Penentuan kekuatan bejana dan sertifikasi keselamatan diserahkan kepada standar serta dokumentasi pabrikan.</p>
   <h4>Keterkaitan</h4>
@@ -1409,7 +1414,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk selisih aliran konstan, ΔV = (Qk − Qp)t. Jika aliran dinyatakan dalam L/min dan waktu dalam s, ΔV dalam L = (ΔQ × t)/60. Masukkan ΔV ke persamaan ukuran V₀ pada subbab A dengan tekanan minimum dan maksimum siklus. Prosedur: tentukan profil aliran, integralkan kekurangan aliran sepanjang durasi, lalu hitung volume nominal dari rentang tekanan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kebutuhan puncak 60 L/min, pompa memasok 36 L/min, dan kejadian berlangsung 5 s. ΔQ = 60 − 36 = 24 L/min; ΔV = 24 × 5/60 = 2 L = 0,002 m³. Dengan p₀ = 9 MPa absolut, pmin = 10 MPa absolut, pmax = 20 MPa absolut, dan n = 1,4, faktor kapasitas ≈ 0,360 sehingga V₀ = 0,002/0,360 ≈ 0,00556 m³ atau 5,56 L. Latihan: kebutuhan 48 L/min, pompa 30 L/min, durasi 8 s; hitung ΔV dalam L dan m³.</p>
+  <p>Contoh: kebutuhan puncak 60 L/min, pompa memasok 36 L/min, dan kejadian berlangsung 5 s. ΔQ = 60 − 36 = 24 L/min; ΔV = 24 × 5/60 = 2 L = 0,002 m³. Dengan p₀ = 9 MPa absolut, pmin = 10 MPa absolut, pmax = 20 MPa absolut, dan n = 1,4, faktor kapasitas ≈ 0,360 sehingga V₀ = 0,002/0,360 ≈ 0,00556 m³ atau 5,52 L. Latihan: kebutuhan 48 L/min, pompa 30 L/min, durasi 8 s; hitung ΔV dalam L dan m³.</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan menganggap selisih aliran konstan dan mengabaikan rugi tekanan saluran serta perubahan aliran selama transien. Analisis rinci dinamika pompa, katup, dan aktuator berada di luar cakupan bab ini.</p>
   <h4>Keterkaitan</h4>
@@ -1472,7 +1477,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung Vkebutuhan = FS × Vhitung. Pilih ukuran standar terkecil yang memenuhi Vkatalog ≥ Vkebutuhan, kemudian verifikasi volume efektif ΔVefektif = Vkatalog[(p₀/pmin)^(1/n) − (p₀/pmax)^(1/n)] ≥ kebutuhan volume. Prosedur: tetapkan FS yang dapat dibenarkan, hitung Vkebutuhan, pilih ukuran katalog berikutnya yang memadai, lalu periksa kembali rentang tekanan dan batas pabrikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Vhitung = 5,56 L dan FS = 1,25. Vkebutuhan = 1,25 × 5,56 = 6,95 L. Jika katalog menyediakan 6 L dan 10 L, ukuran 6 L tidak memenuhi, sehingga dipilih 10 L; verifikasi berikutnya memastikan kapasitas efektif pada rentang tekanan aktual memenuhi kebutuhan 6,95 L. Latihan: Vhitung = 8,4 L, FS = 1,20, dan katalog menyediakan 8 L, 10 L, serta 12 L; tentukan ukuran minimum yang memenuhi.</p>
+  <p>Contoh: Vhitung = 5,52 L dan FS = 1,25. Vkebutuhan = 1,25 × 5,56 = 6,95 L. Jika katalog menyediakan 6 L dan 10 L, ukuran 6 L tidak memenuhi, sehingga dipilih 10 L; verifikasi berikutnya memastikan kapasitas efektif pada rentang tekanan aktual memenuhi kebutuhan 6,95 L. Latihan: Vhitung = 8,4 L, FS = 1,20, dan katalog menyediakan 8 L, 10 L, serta 12 L; tentukan ukuran minimum yang memenuhi.</p>
   <h4>Batas Cakupan</h4>
   <p>Faktor aman bukan pengganti perhitungan tekanan, pemeriksaan kompatibilitas, atau kepatuhan terhadap ketentuan keselamatan. Spesifikasi bejana, blok pengaman, dan prosedur pemasangan harus mengikuti standar serta katalog pabrikan.</p>
   <h4>Keterkaitan</h4>
@@ -1603,7 +1608,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Q = C_d A_o √(2Δp/ρ), sehingga Δp = (ρ/2)[Q/(C_d A_o)]². Untuk lubang bundar, A_o = πd²/4, dengan diameter d dalam m. Prosedur: ubah debit ke m³/s dan diameter ke m, hitung luas, masukkan ρ dan C_d, hitung Δp dalam Pa, lalu bagi 100.000 untuk memperoleh bar; verifikasi respons dan rugi tekanan melalui pengujian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: debit Q = 6 L/menit = 0,0001 m³/s, diameter orifis d = 2 mm = 0,002 m, C_d = 0,65, dan massa jenis fluida ρ = 850 kg/m³. Luas A_o = π(0,002)²/4 = 0,0000031416 m². Maka Δp = (850/2)[0,0001/(0,65 × 0,0000031416)]² ≈ 1.719.000 Pa ≈ 17,19 bar. Latihan: Gunakan Q = 4 L/menit, d = 2,5 mm, C_d = 0,62, dan ρ = 860 kg/m³. Hitung luas orifis dan penurunan tekanan dalam Pa serta bar.</p>
+  <p>Contoh: debit Q = 6 L/menit = 0,0001 m³/s, diameter orifis d = 2 mm = 0,002 m, C_d = 0,65, dan massa jenis fluida ρ = 850 kg/m³. Luas A_o = π(0,002)²/4 = 0,0000031416 m². Maka Δp = (850/2)[0,0001/(0,65 × 0,0000031416)]² ≈ 1.019.000 Pa ≈ 10,19 bar. Latihan: Gunakan Q = 4 L/menit, d = 2,5 mm, C_d = 0,62, dan ρ = 860 kg/m³. Hitung luas orifis dan penurunan tekanan dalam Pa serta bar.</p>
   <h4>Batas Cakupan</h4>
   <p>Persamaan merupakan perkiraan untuk aliran tunak dan tidak menggambarkan seluruh perilaku transien, pengaruh viskositas, atau perubahan koefisien debit pada semua geometri. Desain rinci katup, respons sistem kendali, dan penetapan ukuran komponen keselamatan diserahkan kepada kajian atau buku terkait.</p>
   <h4>Keterkaitan</h4>
@@ -1702,24 +1707,24 @@
   </details>
   <details>
   <summary><h3>E. Standar sertifikasi bejana tekan dan pelabelan peringatan wajib pada unit</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan pentingnya identitas, dokumen kesesuaian, batas operasi, dan label peringatan pada akumulator serta unit terkait. Persyaratan hukum bergantung pada yurisdiksi, klasifikasi bejana, dan lokasi pemasangan sehingga harus diverifikasi terhadap ketentuan yang berlaku.</p>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan persyaratan sertifikasi bejana tekan, isi wajib pelat nama, serta pelabelan peringatan gas nitrogen dan isolasi energi tersimpan pada akumulator hidrolik sesuai standar industri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi informasi utama yang perlu diverifikasi pada pelat nama, dokumen bejana, dan label peringatan. Pembaca mampu menghitung rasio beta filter dari data jumlah partikel untuk latihan interpretasi dokumentasi pemeliharaan.</p>
+  <p>Pembaca dapat memverifikasi kelengkapan sertifikasi bejana tekan, informasi pelat nama, dan label peringatan wajib pada unit akumulator sebelum komisioning maupun inspeksi berkala.</p>
   <h4>Poin bahasan</h4>
-  <p>Verifikasi bahwa identitas bejana, tekanan dan temperatur yang diizinkan, nomor seri, produsen, serta dokumen kesesuaian dapat ditelusuri dan cocok dengan unit terpasang. Terapkan standar sertifikasi dan inspeksi yang diwajibkan oleh yurisdiksi serta klasifikasi peralatan; jangan menganggap satu standar berlaku universal. Label harus terbaca, tahan terhadap kondisi lingkungan, dan memperingatkan bahaya tekanan tersimpan serta kebutuhan mengisolasi dan membuang tekanan sebelum pekerjaan. Rasio beta filter dapat dicatat untuk menilai efisiensi penahanan partikel, tetapi tidak menggantikan sertifikasi bejana tekan. Esposito (2009) membahas penerapan komponen tenaga fluida; persyaratan legal harus dirujuk pada otoritas dan dokumen resmi yang berlaku.</p>
+  <p>Penerapan standar keselamatan dan bejana tekan utama untuk akumulator hidrolik, yaitu ISO 4413 (keselamatan sistem daya fluida hidrolik dan isolasi energi tersimpan), PED 2014/68/EU (direktif peralatan bertekanan di Eropa), dan ASME BPVC Section VIII Division 1 (kode perancangan bejana tekan). Rincian informasi wajib pada pelat nama (nameplate): tekanan kerja maksimum yang diizinkan (PS), rentang suhu kerja yang diizinkan (TS), volume total gas-fluida (V₀), nomor seri pabrikan, tahun pembuatan, tanda sertifikasi, serta larangan keras penggunaan gas selain nitrogen kering. Prosedur audit dokumen kesesuaian dan pemasangan label peringatan terlihat di area blok pengaman (Esposito, 2009; Parr, 2011; ISO 4413).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rasio beta filter βₓ adalah jumlah partikel berukuran sama dengan atau lebih besar dari ukuran x di sisi hulu dibagi jumlah partikel pada sisi hilir dalam kondisi uji yang ditentukan; βₓ tak berdimensi. Efisiensi fraksional ηₓ = (1 − 1/βₓ) × 100 persen. Dokumen kesesuaian adalah bukti yang menghubungkan peralatan dengan persyaratan standar atau regulasi yang berlaku; nilai ambang dan metode uji harus merujuk edisi standar yang berlaku, bukan diasumsikan dari nama komponen.</p>
+  <p>PS adalah tekanan kerja maksimum yang diizinkan pada bejana tekan dalam satuan bar atau MPa. TS adalah rentang suhu desain minimum dan maksimum dalam °C. V₀ adalah volume nominal ruang dalam akumulator dalam L. CE/ASME merupakan penanda kesesuaian regulasi bejana tekan yang wajib tercantum secara permanen dan terbaca.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>βₓ = N_hulu/N_hilir. ηₓ = (1 − 1/βₓ) × 100 persen. Langkah verifikasi: cocokkan pelat nama dan nomor seri dengan dokumen; periksa batas tekanan dan temperatur terhadap spesifikasi sistem; pastikan label bahaya dan instruksi isolasi terbaca; catat ketidaksesuaian dan hentikan penggunaan bila status keselamatan atau kesesuaian tidak dapat dipastikan; minta penilaian personel berwenang.</p>
+  <p>Untuk pemeriksaan awal keselamatan tekanan, pastikan hasil kali tekanan-volume PS × V₀ (dalam bar·L) sesuai kategori sertifikasi regulasi yang berlaku (misalnya PED 2014/68/EU untuk fluida/gas Grup 2) dan pastikan tekanan setting katup pelepas blok pengaman p_relief tidak melebihi PS. Prosedur audit: (1) periksa keutuhan fisik dan keterbacaan pelat nama akumulator; (2) cocokkan nilai PS, TS, dan V₀ dengan sertifikat uji tekan hidrostatik pabrikan; (3) verifikasi keberadaan label peringatan "HANYA ISI DENGAN NITROGEN KERING" dan instruksi pelepasan tekanan oli sebelum perawatan; (4) pastikan nomor seri unit tercatat dalam daftar inspeksi berkala pabrik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada ukuran partikel x, jumlah hulu N_hulu = 10.000 dan jumlah hilir N_hilir = 10. Maka βₓ = 10.000/10 = 1.000 dan ηₓ = (1 − 1/1.000) × 100 persen = 99,9 persen. Hasil ini berlaku untuk kondisi uji yang dinyatakan dan bukan bukti sertifikasi bejana tekan. Latihan: Jika N_hulu = 5.000 dan N_hilir = 25, hitung βₓ dan ηₓ.</p>
+  <p>Contoh: sebuah akumulator bladder memiliki data pelat nama PS = 330 bar, V₀ = 10 L, TS = −20 °C sampai +80 °C, dan katup pelepas blok pengaman disetel pada p_relief = 315 bar. Produk tekanan-volume adalah PS × V₀ = 330 × 10 = 3.300 bar·L (wajib dilengkapi sertifikat bejana tekan sesuai kategori regulasi), dan karena p_relief = 315 bar lebih rendah dari PS = 330 bar (margin 15 bar atau 4,5%), penyetelan proteksi memenuhi syarat. Latihan: periksa akumulator piston dengan PS = 250 bar, V₀ = 20 L, dan setting katup pelepas 260 bar; hitung nilai PS × V₀ serta tentukan apakah penyetelan katup aman. Hasilnya 5.000 bar·L dan tidak aman karena p_relief melebihi PS sebesar 10 bar (4,0%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini tidak menetapkan standar sertifikasi tunggal atau daftar label yang berlaku bagi semua negara dan jenis bejana. Penentuan kewajiban hukum, inspeksi, dan sertifikasi diserahkan kepada otoritas berwenang, badan inspeksi, dan dokumen resmi yang berlaku di lokasi.</p>
+  <p>Subbab ini membatasi pembahasan pada verifikasi sertifikasi, pelat nama, dan pelabelan keselamatan unit akumulator di lapangan. Perhitungan kekuatan dinding baja, analisis tegangan bejana tekan, serta prosedur pengelasan dan uji tak merusak manufaktur tidak dibahas di sini karena berada pada ranah perancangan bejana tekan.</p>
   <h4>Keterkaitan</h4>
-  <p>Pemeriksaan fisik dan pencatatan pada subbab D menjadi masukan bagi verifikasi dokumen dan status unit. Materi ini melengkapi prosedur keselamatan subbab A sampai C sebelum unit dioperasikan atau dikembalikan ke layanan.</p>
+  <p>Subbab ini melanjutkan pembahasan konstruksi blok isolasi-buang (Bab 15B), prosedur pelepasan tekanan aman (Bab 15C), dan pemeriksaan katup pengaman (Bab 15D). Persyaratan dokumen dan pelabelan di sini menjadi prasyarat daftar periksa komisioning pada Bab 19A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan konsep ialah menyamakan rasio beta filter dengan sertifikasi keselamatan akumulator; keduanya mengukur atau membuktikan hal yang berbeda. Hindari menerima label yang tidak terbaca atau dokumen yang tidak cocok dengan nomor seri, dan verifikasi status melalui pihak berwenang.</p>
+  <p>Menyetel katup pelepas blok pengaman di atas nilai PS pada pelat nama, mengoperasikan akumulator bekas tanpa sertifikat uji tekan dan pelat nama terbaca, serta tidak memasang label peringatan larangan penggunaan oksigen atau udara bertekanan di dekat katup pengisi gas.</p>
   </details>
 </details>
 
