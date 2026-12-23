@@ -134,7 +134,7 @@
   <h4>Poin bahasan</h4><p>Momen lentur M = F × d; kecilkan jarak lengan d sedekat mungkin ke tumpuan.</p>
   <h4>Definisi &amp; notasi</h4><p>Memperpendek lintasan aliran gaya menurunkan kebutuhan ketebalan rangka, berat produk, serta lendutan elastis secara langsung (Pahl et al., 2007, Bab 7).</p>
   <h4>Rumus &amp; prosedur</h4><p>Telusuri garis gaya dari titik beban kerja menuju kaki/pegangan; hindari belokan siku-siku yang memaksa pelat tipis memikul torsi punter.</p>
-  <h4>Contoh &amp; latihan</h4><p>Memindahkan bantalan penahan beban radial pompa 30 mm lebih dekat ke impeler memangkas momen lentur poros dari 60 N·m menjadi 30 N·m — hemat separuh ukuran poros! Latihan: Mengapa rangka sepeda berbentuk segitiga jauh lebih kaku dari persegi?</p>
+  <h4>Contoh &amp; latihan</h4><p>Memindahkan bantalan penahan beban radial pompa 30 mm lebih dekat ke impeler memangkas momen lentur poros dari 60 N·m menjadi 30 N·m — hemat sekitar 21% diameter poros (atau ~37% luas penampang dan beratnya)! Latihan: Mengapa rangka sepeda berbentuk segitiga jauh lebih kaku dari persegi?</p>
   <h4>Batas Cakupan</h4><p>Prinsip struktur mekanikal dasar; FEA di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Berlanjut ke prinsip pembagian gaya Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Menempatkan beban besar jauh di ujung lengan panjang saat tumpuan dapat dipasang lebih dekat.</p>
@@ -147,7 +147,7 @@
   <h4>Poin bahasan</h4><p>Zonasi ruang: zona basah di bawah, zona listrik di atas/terisolasi, zona panas berventilasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Pemisahan zona fisik sejak tahap konfigurasi mencegah kegagalan dini akibat kebocoran kecil atau radiasi panas berlebih (Ulrich et al., 2020, Bab 9).</p>
   <h4>Rumus &amp; prosedur</h4><p>Berikan warna berbeda pada sketsa untuk zona basah, panas, dan elektrik lalu pastikan tidak ada jalur tetesan air menuju papan elektronik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada ketel dan pembuat kopi listrik, papan kontrol selalu ditempatkan di sisi depan yang lebih dingin dan lebih tinggi dari sambungan selang air panas belakang. Latihan: Di mana posisi ideal lubang ventilasi motor pada mesin potong kayu berdebu?</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ketel dan pembuat kopi listrik, papan kontrol selalu ditempatkan di sisi depan yang lebih dingin dan lebih tinggi dari sambungan selang air panas 95 °C belakang dengan jarak minimal 40 mm dan sekat miring. Latihan: Di mana posisi ideal lubang ventilasi motor pada mesin potong kayu berdebu?</p>
   <h4>Batas Cakupan</h4><p>Tata letak keselamatan lingkungan kerja dasar.</p>
   <h4>Keterkaitan</h4><p>Terkait dengan batasan elektronika tertanam Bab 24.</p>
   <h4>Kesalahan umum</h4><p>Meletakkan papan PCB tepat di bawah katup air berpotensi bocor tanpa sekat penahan.</p>
@@ -248,7 +248,7 @@
   <h4>Poin bahasan</h4><p>Baja/aluminium (kuat &amp; kaku), polimer ABS/PP/nilon (ringan &amp; kompleks), elastomer (lentur/peredam).</p>
   <h4>Definisi &amp; notasi</h4><p>Pada tahap embodiment design, pemilihan material cukup dikunci hingga tingkat kelas material dan proses pembentukannya sebelum diperinci lewat indeks kinerja Ashby di Buku 63 (Dieter dan Schmidt, 2013, Bab 8).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tanyakan fungsi tiap part: menahan torsi/panas → logam; penutup ergonomis volume besar → polimer; meredam getar/seal → karet.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada blender dapur: pisau = baja tahan karat, bodi luar = polimer ABS/PP, bantalan karet kaki = elastomer, poros = baja karbon. Latihan: Tentukan kelas material awal untuk tangkai, pegas, dan kepala palu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada blender dapur: pisau = baja tahan karat, bodi luar = polimer ABS/PP (tebal 2,5 mm), bantalan karet kaki = elastomer, poros = baja karbon (putaran pisau 15.000 rpm). Latihan: Tentukan kelas material awal untuk tangkai, pegas, dan kepala palu.</p>
   <h4>Batas Cakupan</h4><p>Hanya kelas material makro; peta Ashby dan indeks kinerja dirujuk ke Buku 63.</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan resmi ke Buku 63 pada Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menuliskan nomor grade baja eksotis (misal AISI 4340) terlalu dini padahal kelas logam saja belum dikunci.</p>
@@ -391,7 +391,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 6: Prinsip Embodiment: Kejelasan Fungsi, Kesederhanaan, dan Keamanan Sekilas</h2></summary>
+<summary><h2>Bab 6: Prinsip Embodiment: Kejelasan Fungsi, Kesederhanaan, dan Keamanan</h2></summary>
 <p><strong>Catatan:</strong> Membedah tiga aturan dasar Pahl dan Beitz menjadi praktik penataan komponen nyata yang mudah diperiksa.</p>
   <details>
   <summary><h3>A. Prinsip kejelasan (clarity): fungsi dan aliran gaya mudah terbaca</h3></summary>
@@ -440,7 +440,7 @@
   <h4>Poin bahasan</h4><p>Rem pegas otomatis menutup saat listrik mati; katup menutup sendiri saat selang bocor.</p>
   <h4>Definisi &amp; notasi</h4><p>Perancangan fail-safe memanfaatkan energi pasif (pegas atau gravitasi) agar mesin selalu menuju posisi paling aman saat sistem penggerak gagal (Dieter dan Schmidt, 2013, Bab 8).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tanyakan skenario terburuk: &#x27;Apa yang terjadi jika kabel listrik putus atau baut pengunci ini lepas di tengah kerja?&#x27;</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada gerbang parkir atau kerekan beban, rem dikunci pegas secara default dan baru terbuka saat listrik mengalir — sehingga saat listrik padam, beban langsung tertahan aman! Latihan: Jelaskan mengapa pegangan pemicu gergaji potong otomatis mati saat dilepas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada gerbang parkir atau kerekan beban, rem dikunci pegas secara default dan baru terbuka saat listrik mengalir — sehingga saat listrik padam, beban 50 kg langsung tertahan aman saat arus 220 V terputus! Latihan: Jelaskan mengapa pegangan pemicu gergaji potong otomatis mati saat dilepas.</p>
   <h4>Batas Cakupan</h4><p>Prinsip fail-safe tingkat layout.</p>
   <h4>Keterkaitan</h4><p>Berlanjut ke tinjauan layout Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Merancang rem darurat yang justru membutuhkan listrik aktif agar bisa mengunci.</p>
@@ -461,7 +461,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 7: Prinsip Pembagian Gaya, Aliran Material, dan Aliran Sinyal dalam Layout Sekilas</h2></summary>
+<summary><h2>Bab 7: Prinsip Pembagian Gaya, Aliran Material, dan Aliran Sinyal dalam Layout</h2></summary>
 <p><strong>Catatan:</strong> Menelusuri tiga aliran utama di atas gambar layout untuk menghilangkan hambatan, kemacetan, dan beban berlebih.</p>
   <details>
   <summary><h3>A. Prinsip pembagian beban dan transmisi gaya seimbang</h3></summary>
@@ -681,7 +681,7 @@
   <h4>Poin bahasan</h4><p>Arsitektur rangka, pilihan motor/penggerak, metode manufaktur utama, orientasi poros, amplop ruang.</p>
   <h4>Definisi &amp; notasi</h4><p>Berbeda dari ukuran fillet atau warna cat yang murah diubah, lima keputusan arsitektur layout mengikat investasi perkakas dan lini perakitan secara langsung (Ulrich et al., 2020, Bab 9).</p>
   <h4>Rumus &amp; prosedur</h4><p>Lingkari lima keputusan ini pada dokumen layout dan lakukan pemeriksaan ganda sebelum disetujui.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mengubah metode pembuatan rumah gearbox dari cor aluminium menjadi tekuk pelat baja setelah layout terkunci memaksa penggantian seluruh susunan bantalan dan baut. Latihan: Manakah yang lebih mahal diubah di tengah detail design: warna tombol atau orientasi poros motor?</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengubah metode pembuatan rumah gearbox dari cor aluminium menjadi tekuk pelat baja setelah layout terkunci memicu revisi 12 komponen dan biaya perkakas ulang besar pada bantalan dan baut. Latihan: Manakah yang lebih mahal diubah di tengah detail design: warna tombol atau orientasi poros motor?</p>
   <h4>Batas Cakupan</h4><p>Identifikasi risiko keputusan besar (bukan rincian biaya Buku 68).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan kembali ke aturan lipatan sepuluh Buku 61 Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Menganggap semua keputusan di atas gambar layout sama mudahnya untuk diubah belakangan.</p>
@@ -860,7 +860,7 @@
   <h4>Poin bahasan</h4><p>Layout (Buku 62) ↔ Material (Buku 63) ↔ Proses Pembuatan (Buku 64).</p>
   <h4>Definisi &amp; notasi</h4><p>Tiga keputusan wujud, bahan, dan proses tidak dapat dipisahkan sepenuhnya karena sebuah bentuk layout yang cerdas bisa gagal bila material pilihannya sulit dibentuk (Pahl et al., 2007, Bab 7).</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan cek silang singkat: apakah material terpilih tersedia dalam bentuk stok baku (pelat/batang/pipa) yang sesuai proses layout?</p>
-  <h4>Contoh &amp; latihan</h4><p>Memilih titanium untuk rangka meja kerja rumahan gagal total karena selain mahal, proses pengelasan dan pembentukannya menuntut alat khusus. Latihan: Sebutkan 1 pasangan material-proses paling populer untuk rangka mesin murah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memilih titanium (lebih dari Rp400.000/kg) dibanding baja karbon (~Rp15.000/kg) untuk rangka meja kerja rumahan gagal total karena selain mahal, proses pengelasan dan pembentukannya menuntut alat khusus. Latihan: Sebutkan 1 pasangan material-proses paling populer untuk rangka mesin murah.</p>
   <h4>Batas Cakupan</h4><p>Peta keterkaitan tiga buku berurutan.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan ke ketersediaan bahan lokal Buku 63.</p>
   <h4>Kesalahan umum</h4><p>Merancang layout seolah semua material dapat dicetak dengan mudah seperti lilin.</p>
@@ -1547,7 +1547,7 @@
   <h4>Poin bahasan</h4><p>Jauhkan kabel dari sisi tajam/panas; jauhkan selang cairan dari konektor listrik.</p>
   <h4>Definisi &amp; notasi</h4><p>Produk modern jarang murni mekanis; koordinasi antarmuka mekanis, listrik, dan fluida sejak layout mencegah korsleting, bocor, dan kebisingan sinyal (Ulrich et al., 2020, Bab 9).</p>
   <h4>Rumus &amp; prosedur</h4><p>Berikan warna standar di layout: hitam (mekanis), merah/kuning (listrik), biru (fluida) dan periksa titik pertemuannya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin cuci, seluruh konektor daya dipasang di atas permukaan maksimal air dan jauh dari jalur getaran drum agar kabel tidak lecet atau kemasukan air! Latihan: Sebutkan 1 bahaya bila selang hidrolik melintasi tepi pelat baja tajam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin cuci, seluruh konektor daya dipasang minimal 100 mm di atas permukaan maksimal air dan jauh dari jalur getaran drum agar kabel tidak lecet atau kemasukan air! Latihan: Sebutkan 1 bahaya bila selang hidrolik melintasi tepi pelat baja tajam.</p>
   <h4>Batas Cakupan</h4><p>Koordinasi layout tingkat makro; diagram rangkaian listrik/hidrolik penuh ada di rumpun lain.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan konsep aliran Bab 7.D–E.</p>
   <h4>Kesalahan umum</h4><p>Menunda seluruh pemikiran kabel dan selang ke akhir proyek hingga harus melilit di celah sempit.</p>
@@ -1687,7 +1687,7 @@
   <h4>Poin bahasan</h4><p>Panas chip, sinyal nirkabel (Wi-Fi/Bluetooth), perlindungan kelembapan, serta pelepasan statis.</p>
   <h4>Definisi &amp; notasi</h4><p>Pada produk modern dengan elektronika tertanam, keputusan bahan casing maupun posisi baut tidak lagi hanya soal kekuatan, tetapi juga interferensi sinyal dan pembuangan panas chip (Ulrich et al., 2020, Bab 9).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tambahkan 3 baris baru pada daftar periksa layout: panas PCB, jalur antena bebas logam, dan perlindungan sentuh statis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menutup seluruh bodi tracker GPS menggunakan casing aluminium tertutup rapat akan memblokir sinyal antena — sehingga minimal satu sisi penutup atas wajib memakai polimer! Latihan: Mengapa layar sentuh dan PCB sensitif harus dijauhkan dari kumparan motor besar?</p>
+  <h4>Contoh &amp; latihan</h4><p>Menutup seluruh bodi tracker GPS menggunakan casing aluminium tertutup rapat akan memblokir sinyal antena — sehingga minimal satu sisi penutup atas wajib memakai polimer dengan jarak antena bebas logam ≥ 15 mm! Latihan: Mengapa layar sentuh dan PCB sensitif harus dijauhkan dari kumparan motor besar?</p>
   <h4>Batas Cakupan</h4><p>Batas pengantar mekatronik; desain sirkuit PCB ada di bidang Kelistrikan.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan zonasi Bab 2.E dan antarmuka Bab 22.</p>
   <h4>Kesalahan umum</h4><p>Merancang kotak logam penuh tanpa ruang antena untuk perangkat nirkabel.</p>
