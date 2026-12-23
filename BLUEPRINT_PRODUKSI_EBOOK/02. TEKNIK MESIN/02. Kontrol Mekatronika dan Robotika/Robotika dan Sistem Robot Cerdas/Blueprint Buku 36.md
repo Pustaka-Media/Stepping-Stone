@@ -26,7 +26,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Berfokus pada integrasi sistem tingkat sel; tidak membahas kinematika invers internal ataupun perancangan sirkuit kontroler servo.</p>
+  <p><em>Sel robot</em> = kesatuan manipulator, kontroler, <em>end-effector</em>, jig benda kerja, dan sistem pengaman sesuai ISO 10218-2:2025; <em>TCP</em> (<em>Tool Center Point</em>) = titik acuan kerja di ujung alat [mm]; <em>DOF</em> = jumlah derajat kebebasan sendi robot.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Inventarisasi setiap subsistem dalam sel robot. 2. Kelompokkan subsistem ke lapisan mekanik, daya, sinyal keselamatan, dan sinyal proses. 3. Tandai titik serah terima antar-subsistem pada diagram blok sel.</p>
@@ -39,10 +39,10 @@
   <p>Tidak mengulas kode program ladder maupun desain peredam getaran internal lengan robot.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab pembuka buku ini menyiapkan peta dasar bagi seluruh bab selanjutnya dalam rumpun Robotika dan Sistem Robot Cerdas. Rujukan: [S1] [S2] [S11].</p>
+  <p>Subbab pembuka ini menetapkan kerangka dasar sel robot industri yang langsung dipakai pada Bab 1.B (<em>Klasifikasi robot industri berdasarkan konfigurasi dan kapasitas beban</em>). Rujukan: [S1b] [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Anatomi sel robot industri dari manipulator hingga benda kerja tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menentukan spesifikasi manipulator lebih dahulu tanpa mengunci massa <em>end-effector</em>, jalur kabel, dan ruang servis di sekitar jig sehingga sel gagal memenuhi waktu siklus atau jangkauan kerja.</p>
 
   </details>
 
@@ -63,7 +63,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Perbandingan sebatas kriteria pemilihan lini pabrik; tidak menurunkan persamaan dinamika Newton-Euler tiap konfigurasi.</p>
+  <p><em>Payload</em> (<em>m<sub>max</sub></em>) = massa total maksimum beban dan EOAT [kg]; <em>reach</em> (<em>R<sub>max</sub></em>) = jangkauan horizontal maksimum pergelangan [mm]; <em>S<sub>env</sub></em> = selubung kerja (<em>workspace envelope</em>) [m³].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Catat massa maksimum benda kerja dan efektor akhir. 2. Tentukan derajat kebebasan (DOF) yang diperlukan untuk orientasi. 3. Cocokkan jangkauan radial dan target waktu siklus terhadap lembar data pabrikan.</p>
@@ -76,10 +76,10 @@
   <p>Tidak mencakup robot bergerak otonom (AMR) maupun drone inspeksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Anatomi sel robot industri dari manipulator hingga benda kerja" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S8] [S9] [S11].</p>
+  <p>Membangun langsung hasil Bab 1.A (<em>Anatomi sel robot industri dari manipulator hingga benda kerja</em>) dan memasok parameter masukan untuk Bab 1.C (<em>Antarmuka mekanik flensa pergelangan menurut ISO 9409-1</em>). Rujukan: [S8] [S9] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Klasifikasi robot industri berdasarkan konfigurasi dan kapasitas beban tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Memilih robot SCARA untuk tugas yang memerlukan orientasi ruang 6-DOF, atau memakai robot 6-aksis berkapasitas besar untuk <em>pick-and-place</em> datar cepat yang justru memperburuk inersia dan konsumsi daya.</p>
 
   </details>
 
@@ -100,7 +100,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Hanya membahas antarmuka pelat mekanik standar; tidak membahas analisis elemen hingga tegangan baut.</p>
+  <p>ISO 9409-1-D-n-d: <em>D</em> = diameter lingkaran pitch baut [mm]; <em>n</em> = jumlah lubang baut pengikat; <em>d</em> = ukuran ulir metrik baut [mm]; <em>M<sub>t</sub></em> = torsi puncak pada antarmuka flensa [N·m]; <em>F<sub>s</sub></em> = gaya geser radial [N].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Baca kode flensa pada lembar data robot (misalnya ISO 9409-1-50-4-M6). 2. Verifikasi jumlah baut n, diameter ulir d, dan diameter lingkaran pitch D. 3. Pastikan pin dowel terpasang presisi untuk mencegah pergeseran sudut saat tumbukan ringan.</p>
@@ -113,10 +113,10 @@
   <p>Tidak mencakup perancangan ulir non-standar atau pengelasan permanen braket ke flensa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Klasifikasi robot industri berdasarkan konfigurasi dan kapasitas beban" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S4] [S10].</p>
+  <p>Membangun langsung hasil Bab 1.B (<em>Klasifikasi robot industri berdasarkan konfigurasi dan kapasitas beban</em>) dan memasok parameter masukan untuk Bab 1.D (<em>Kriteria kinerja robot: akurasi posisi dan keterulangan (ISO 9283)</em>). Rujukan: [S4] [S10].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Antarmuka mekanik flensa pergelangan menurut ISO 9409-1 tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Memakai baut kelas kekuatan rendah (misalnya kelas 8.8 alih-alih 10.9/12.9) atau lupa memasang pin penetap (<em>dowel pin</em>) pada flensa ISO 9409-1 sehingga baut mengalami beban geser langsung dan kendur saat akselerasi puncak.</p>
 
   </details>
 
@@ -137,7 +137,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Menjelaskan konsep pengukuran ISO 9283 di lantai pabrik tanpa membahas algoritma identifikasi parameter Kinematik Denavit-Hartenberg tingkat lanjut.</p>
+  <p><em>RP</em> = keterulangan posisi (<em>pose repeatability</em>) [mm]; <em>AP</em> = akurasi posisi (<em>pose accuracy</em>) [mm]; <em>l̄</em> = rata-rata deviasi jarak terhadap titik centroid [mm]; <em>S<sub>l</sub></em> = simpangan baku jarak uji [mm] untuk <em>N</em> = 30 siklus menurut ISO 9283:1998.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>RP = l_bar + 3·S_l, dengan l_bar adalah rata-rata jarak setiap titik terukur ke pusat klaster dan S_l adalah simpangan baku jarak tersebut. Lakukan 30 kali pendekatan satu arah pada tiap sudut kubus uji sesuai ISO 9283.</p>
@@ -150,10 +150,10 @@
   <p>Tidak membahas kompensasi defleksi elastis sendi secara waktu nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Antarmuka mekanik flensa pergelangan menurut ISO 9409-1" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S5] [S12].</p>
+  <p>Membangun langsung hasil Bab 1.C (<em>Antarmuka mekanik flensa pergelangan menurut ISO 9409-1</em>) dan memasok parameter masukan untuk Bab 1.E (<em>Alur kerja proyek integrasi dari survei hingga serah terima (FAT/SAT)</em>). Rujukan: [S5] [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Kriteria kinerja robot: akurasi posisi dan keterulangan (ISO 9283) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menganggap angka keterulangan (<em>repeatability</em>) pada lembar data sama dengan akurasi absolut saat pemrograman luring (<em>offline programming</em>), sehingga posisi jig meleset beberapa milimeter tanpa kalibrasi lapangan.</p>
 
   </details>
 
@@ -174,7 +174,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dibatasi pada aspek rekayasa dan verifikasi teknis sel robot; tidak membahas kontrak hukum pengadaan.</p>
+  <p><em>URS</em> = <em>User Requirement Specification</em>; <em>ICD</em> = <em>Interface Control Document</em>; <em>FAT</em> = uji terima di bengkel integrator; <em>SAT</em> = uji terima di lokasi pabrik; <em>OEE</em> = efektivitas peralatan menyeluruh [%].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tetapkan target keluaran (unit/jam) dan kualitas pada URS. 2. Validasi siklus dan bebas tabrakan lewat simulasi. 3. Jalankan uji daya tahan FAT (misalnya 4–8 jam kontinu). 4. Lakukan SAT di lantai pabrik menggunakan benda kerja produksi aktual.</p>
@@ -187,10 +187,10 @@
   <p>Tidak membahas manajemen biaya konstruksi gedung atau perizinan limbah industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Kriteria kinerja robot: akurasi posisi dan keterulangan (ISO 9283)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 1.D (<em>Kriteria kinerja robot: akurasi posisi dan keterulangan (ISO 9283)</em>) dan memasok parameter masukan untuk Bab 2.A (<em>Arsitektur gripper paralel dua-jari dan tiga-jari</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Alur kerja proyek integrasi dari survei hingga serah terima (FAT/SAT) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menutup FAT tanpa skenario beban penuh dan uji gangguan (hilang daya, benda kerja macet, sinyal PLC putus), sehingga masalah kritis baru terungkap saat lini produksi sudah menunggu SAT.</p>
 
   </details>
 
@@ -218,7 +218,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada pemilihan katalog dan pemasangan mekanik; tidak membahas desain permesinan rahang khusus tingkat lanjut.</p>
+  <p><em>s<sub>stroke</sub></em> = langkah buka-tutup rahang per jari [mm]; <em>F<sub>grip</sub></em> = gaya jepit nominal pada titik referensi jari [N]; <em>L<sub>arm</sub></em> = jarak titik kontak benda dari sumbu rahang [mm]; <em>t<sub>act</sub></em> = waktu aktuasi buka/tutup [s].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Identifikasi geometri kontak utama (bidang sejajar atau silinder). 2. Pilih stroke bukaan minimal 2 kali toleransi dimensi + jarak bebas pendekatan. 3. Periksa batas momen rahang Mx, My, Mz pada grafik katalog.</p>
@@ -231,10 +231,10 @@
   <p>Tidak membahas perancangan mekanisme lentur (compliant mechanism) skala mikro.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Alur kerja proyek integrasi dari survei hingga serah terima (FAT/SAT)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
+  <p>Membangun langsung hasil Bab 1.E (<em>Alur kerja proyek integrasi dari survei hingga serah terima (FAT/SAT)</em>) dan memasok parameter masukan untuk Bab 2.B (<em>Gripper angular untuk ruang terbatas dan benda ringan</em>). Rujukan: [S10] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Arsitektur gripper paralel dua-jari dan tiga-jari tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Merancang jari gripper terlalu panjang melebihi batas lengan momen rekomendasi pabrikan sehingga pin panduan cepat aus dan gaya jepit aktual turun di bawah kebutuhan.</p>
 
   </details>
 
@@ -255,7 +255,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembahasan sebatas analisis fungsional dan aplikasi di lantai pabrik.</p>
+  <p><em>s<sub>stroke</sub></em> = langkah buka-tutup rahang per jari [mm]; <em>F<sub>grip</sub></em> = gaya jepit nominal pada titik referensi jari [N]; <em>L<sub>arm</sub></em> = jarak titik kontak benda dari sumbu rahang [mm]; <em>t<sub>act</sub></em> = waktu aktuasi buka/tutup [s].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung posisi sudut kontak rahang pada diameter benda kerja aktual. 2. Pastikan proyeksi gaya normal sejajar dengan garis pusat benda. 3. Periksa ruang sapuan jari saat terbuka 180° agar tidak menyenggol dinding nampan.</p>
@@ -268,10 +268,10 @@
   <p>Tidak menurunkan persamaan dinamika pegas pengembali internal rahang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Arsitektur gripper paralel dua-jari dan tiga-jari" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10].</p>
+  <p>Membangun langsung hasil Bab 2.A (<em>Arsitektur gripper paralel dua-jari dan tiga-jari</em>) dan memasok parameter masukan untuk Bab 2.C (<em>Perhitungan gaya jepit gesek dengan faktor keamanan dan percepatan</em>). Rujukan: [S10].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Gripper angular untuk ruang terbatas dan benda ringan tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Merancang jari gripper terlalu panjang melebihi batas lengan momen rekomendasi pabrikan sehingga pin panduan cepat aus dan gaya jepit aktual turun di bawah kebutuhan.</p>
 
   </details>
 
@@ -292,7 +292,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Menggunakan model benda tegar satu titik massa; tidak membahas deformasi viskoelastik bantalan elastomer.</p>
+  <p><em>F<sub>min</sub></em> = gaya jepit minimum per jari [N]; <em>m</em> = massa benda kerja [kg]; <em>g</em> = percepatan gravitasi (9,81 m/s²); <em>a<sub>max</sub></em> = percepatan gerak puncak [m/s²]; <em>μ</em> = koefisien gesek statis kontak; <em>S</em> = faktor keamanan desain (umumnya 2,0–3,0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>F_min = (m · (g + a_max) · S) / (mu · n), dengan m massa benda (kg), g = 9,81 m/s^2, a_max percepatan puncak (m/s^2), S faktor keamanan (lazimnya 2,0–2,5), mu koefisien gesek statis, dan n jumlah jari penjepit.</p>
@@ -305,10 +305,10 @@
   <p>Tidak mencakup simulasi kontak elemen hingga nonlinear pada rahang bergerigi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Gripper angular untuk ruang terbatas dan benda ringan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
+  <p>Membangun langsung hasil Bab 2.B (<em>Gripper angular untuk ruang terbatas dan benda ringan</em>) dan memasok parameter masukan untuk Bab 2.D (<em>Penggerak gripper pneumatik versus servo-elektrik</em>). Rujukan: [S10] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Perhitungan gaya jepit gesek dengan faktor keamanan dan percepatan tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menggunakan koefisien gesek statis laboratorium kering untuk benda kerja berminyak atau berdebu di lantai pabrik, sehingga benda tergelincir saat robot bermanuver dengan percepatan maksimum.</p>
 
   </details>
 
@@ -329,7 +329,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak mencakup pemrograman pengendali katup PLC secara rinci.</p>
+  <p><em>s<sub>stroke</sub></em> = langkah buka-tutup rahang per jari [mm]; <em>F<sub>grip</sub></em> = gaya jepit nominal pada titik referensi jari [N]; <em>L<sub>arm</sub></em> = jarak titik kontak benda dari sumbu rahang [mm]; <em>t<sub>act</sub></em> = waktu aktuasi buka/tutup [s].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Nilai apakah produksi menangani banyak varian ukuran benda dalam satu shift. 2. Bandingkan waktu buka-tutup (0,05–0,20 s pneumatik vs 0,15–0,40 s elektrik). 3. Periksa ketersediaan udara bertekanan kering dan kebutuhan ruang bersih.</p>
@@ -342,10 +342,10 @@
   <p>Tidak membahas desain rangkaian penggerak motor brushless internal gripper.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Perhitungan gaya jepit gesek dengan faktor keamanan dan percepatan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10].</p>
+  <p>Membangun langsung hasil Bab 2.C (<em>Perhitungan gaya jepit gesek dengan faktor keamanan dan percepatan</em>) dan memasok parameter masukan untuk Bab 2.E (<em>Desain permukaan jari dan bantalan anti-selip praktis</em>). Rujukan: [S10].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Penggerak gripper pneumatik versus servo-elektrik tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Merancang jari gripper terlalu panjang melebihi batas lengan momen rekomendasi pabrikan sehingga pin panduan cepat aus dan gaya jepit aktual turun di bawah kebutuhan.</p>
 
   </details>
 
@@ -366,7 +366,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dibatasi pada pemilihan panduan praktis jari standar; bukan rekayasa gripper kustom tingkat lanjut.</p>
+  <p><em>F<sub>min</sub></em> = gaya jepit minimum per jari [N]; <em>m</em> = massa benda kerja [kg]; <em>g</em> = percepatan gravitasi (9,81 m/s²); <em>a<sub>max</sub></em> = percepatan gerak puncak [m/s²]; <em>μ</em> = koefisien gesek statis kontak; <em>S</em> = faktor keamanan desain (umumnya 2,0–3,0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Ukur jarak kontak efektif L dari titik tumpu panduan rahang. 2. Cek kurva penurunan gaya terhadap panjang jari pada katalog. 3. Pilih material lapisan kontak sesuai kekasaran dan batas tekan benda kerja.</p>
@@ -379,10 +379,10 @@
   <p>Tidak membahas sintesis polimer elastomer baru.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Penggerak gripper pneumatik versus servo-elektrik" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10].</p>
+  <p>Membangun langsung hasil Bab 2.D (<em>Penggerak gripper pneumatik versus servo-elektrik</em>) dan memasok parameter masukan untuk Bab 3.A (<em>Jenis mangkuk vakum dan pemilihan material bibir</em>). Rujukan: [S10].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Desain permukaan jari dan bantalan anti-selip praktis tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menggunakan koefisien gesek statis laboratorium kering untuk benda kerja berminyak atau berdebu di lantai pabrik, sehingga benda tergelincir saat robot bermanuver dengan percepatan maksimum.</p>
 
   </details>
 
@@ -410,7 +410,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada aplikasi industri standar; tidak mencakup mangkuk vakum ruang hampa ultratinggi.</p>
+  <p><em>F<sub>v</sub></em> = gaya angkat vakum teoretis [N]; <em>ΔP</em> = selisih tekanan vakum terhadap atmosfer [kPa]; <em>A<sub>eff</sub></em> = luas efektif bibir mangkuk [m²]; <em>n<sub>cup</sub></em> = jumlah mangkuk; <em>S</em> = faktor keamanan angkat (≥ 2,0 horizontal, ≥ 4,0 vertikal); <em>Q<sub>v</sub></em> = laju hisap bebas [NL/min].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Periksa porositas dan kekakuan benda kerja. 2. Pilih bentuk datar untuk beban lateral tinggi dan bellows bila dibutuhkan penyerapan kejut vertikal. 3. Verifikasi ketahanan kimia material bibir terhadap lingkungan pabrik.</p>
@@ -423,10 +423,10 @@
   <p>Tidak membahas kimia manufaktur karet sintetis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Desain permukaan jari dan bantalan anti-selip praktis" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10].</p>
+  <p>Membangun langsung hasil Bab 2.E (<em>Desain permukaan jari dan bantalan anti-selip praktis</em>) dan memasok parameter masukan untuk Bab 3.B (<em>Perhitungan gaya angkat vakum dan jumlah mangkuk</em>). Rujukan: [S10].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Jenis mangkuk vakum dan pemilihan material bibir tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menentukan jumlah mangkuk vakum dari gaya angkat teoretis tanpa menyertakan faktor keamanan beban dinamis (percepatan dan gaya sentrifugal) atau kehilangan vakum akibat permukaan benda bergelombang.</p>
 
   </details>
 
@@ -447,7 +447,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengabaikan kebocoran mikro dinamis sesaat; diverifikasi dengan sensor tekanan vakum di sel.</p>
+  <p><em>F<sub>v</sub></em> = gaya angkat vakum teoretis [N]; <em>ΔP</em> = selisih tekanan vakum terhadap atmosfer [kPa]; <em>A<sub>eff</sub></em> = luas efektif bibir mangkuk [m²]; <em>n<sub>cup</sub></em> = jumlah mangkuk; <em>S</em> = faktor keamanan angkat (≥ 2,0 horizontal, ≥ 4,0 vertikal); <em>Q<sub>v</sub></em> = laju hisap bebas [NL/min].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>F_th,vert = m·(g + a_vert)·S dan F_th,horiz = m·(g + a_horiz / mu)·S. Ambil F_th = maks(F_th,vert, F_th,horiz), lalu pastikan n · ΔP · A_cup lebih besar atau sama dengan F_th.</p>
@@ -460,10 +460,10 @@
   <p>Tidak mencakup analisis dinamika aliran kompresibel di dalam nosel ejektor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Jenis mangkuk vakum dan pemilihan material bibir" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
+  <p>Membangun langsung hasil Bab 3.A (<em>Jenis mangkuk vakum dan pemilihan material bibir</em>) dan memasok parameter masukan untuk Bab 3.C (<em>Ejektor Venturi versus pompa vakum elektrik</em>). Rujukan: [S10] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Perhitungan gaya angkat vakum dan jumlah mangkuk tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menentukan jumlah mangkuk vakum dari gaya angkat teoretis tanpa menyertakan faktor keamanan beban dinamis (percepatan dan gaya sentrifugal) atau kehilangan vakum akibat permukaan benda bergelombang.</p>
 
   </details>
 
@@ -484,7 +484,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas servis internal bantalan pompa vakum industri besar.</p>
+  <p><em>F<sub>v</sub></em> = gaya angkat vakum teoretis [N]; <em>ΔP</em> = selisih tekanan vakum terhadap atmosfer [kPa]; <em>A<sub>eff</sub></em> = luas efektif bibir mangkuk [m²]; <em>n<sub>cup</sub></em> = jumlah mangkuk; <em>S</em> = faktor keamanan angkat (≥ 2,0 horizontal, ≥ 4,0 vertikal); <em>Q<sub>v</sub></em> = laju hisap bebas [NL/min].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung volume udara yang harus dievakuasi (mangkuk + selang + manifold). 2. Bandingkan debit puncak ejektor Venturi terhadap pompa elektrik. 3. Periksa waktu pelepasan agar tidak menghambat takt time.</p>
@@ -497,10 +497,10 @@
   <p>Tidak mencakup simulasi CFD ruang campur Venturi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Perhitungan gaya angkat vakum dan jumlah mangkuk" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10].</p>
+  <p>Membangun langsung hasil Bab 3.B (<em>Perhitungan gaya angkat vakum dan jumlah mangkuk</em>) dan memasok parameter masukan untuk Bab 3.D (<em>Deteksi vakum dan mitigasi risiko jatuh saat hilang daya</em>). Rujukan: [S10].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Ejektor Venturi versus pompa vakum elektrik tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menentukan jumlah mangkuk vakum dari gaya angkat teoretis tanpa menyertakan faktor keamanan beban dinamis (percepatan dan gaya sentrifugal) atau kehilangan vakum akibat permukaan benda bergelombang.</p>
 
   </details>
 
@@ -521,7 +521,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dibatasi pada integrasi sensor dan katup ke sistem keselamatan sel.</p>
+  <p><em>F<sub>v</sub></em> = gaya angkat vakum teoretis [N]; <em>ΔP</em> = selisih tekanan vakum terhadap atmosfer [kPa]; <em>A<sub>eff</sub></em> = luas efektif bibir mangkuk [m²]; <em>n<sub>cup</sub></em> = jumlah mangkuk; <em>S</em> = faktor keamanan angkat (≥ 2,0 horizontal, ≥ 4,0 vertikal); <em>Q<sub>v</sub></em> = laju hisap bebas [NL/min].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tetapkan ambang lulus vakum (misalnya -55 kPa pada sistem -70 kPa) untuk konfirmasi pegangan aman. 2. Pasang check valve dekat mangkuk pada beban berat. 3. Uji skenario pemutusan udara saat FAT di dalam zona aman.</p>
@@ -534,10 +534,10 @@
   <p>Tidak membahas pemrograman blok fungsi diagnostik PLC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Ejektor Venturi versus pompa vakum elektrik" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S10].</p>
+  <p>Membangun langsung hasil Bab 3.C (<em>Ejektor Venturi versus pompa vakum elektrik</em>) dan memasok parameter masukan untuk Bab 3.E (<em>End-effector magnetik: permanen-switchable dan elektromagnet</em>). Rujukan: [S2b] [S10].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Deteksi vakum dan mitigasi risiko jatuh saat hilang daya tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menentukan jumlah mangkuk vakum dari gaya angkat teoretis tanpa menyertakan faktor keamanan beban dinamis (percepatan dan gaya sentrifugal) atau kehilangan vakum akibat permukaan benda bergelombang.</p>
 
   </details>
 
@@ -558,7 +558,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada aplikasi penanganan baja industri; tidak membahas desain kumparan elektromagnetik.</p>
+  <p><em>F<sub>mag</sub></em> = gaya tarik magnetik nominal pada kontak rata [N]; <em>g<sub>air</sub></em> = celah udara/ketebalan lapisan cat [mm]; <em>k<sub>mat</sub></em> = faktor permeabilitas baja kerja; <em>S</em> = faktor keamanan pelepasan dinamis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pastikan material benda bersifat feromagnetik. 2. Ukur celah udara akibat cat, karat, atau minyak (celah 0,5 mm dapat memangkas gaya tahan drastis). 3. Verifikasi pemisahan pelat ganda sebelum robot mengangkat tumpukan.</p>
@@ -571,10 +571,10 @@
   <p>Tidak mencakup analisis domain magnetik material langka.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Deteksi vakum dan mitigasi risiko jatuh saat hilang daya" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
+  <p>Membangun langsung hasil Bab 3.D (<em>Deteksi vakum dan mitigasi risiko jatuh saat hilang daya</em>) dan memasok parameter masukan untuk Bab 3.F (<em>Penanganan benda kerja berpori dan permukaan kasar dengan vakum</em>). Rujukan: [S10] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok End-effector magnetik: permanen-switchable dan elektromagnet tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Mengabaikan tebal lapisan cat, karat, atau celah udara 0,2–0,5 mm yang menurunkan gaya tarik efektif magnet secara drastis sehingga pelat baja terlepas saat akselerasi vertikal.</p>
 
   </details>
 
@@ -634,7 +634,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Hanya membahas integrasi mekanik torch pada robot; TIDAK membahas metalurgi atau parameter arus/tegangan pengelasan secara detail.</p>
+  <p><em>CTWD</em> = jarak ujung kontak ke benda kerja [mm]; <em>F<sub>trip</sub></em> = gaya ambang pemicu <em>collision clutch</em> [N]; <em>t<sub>stop</sub></em> = waktu henti darurat pascatumbukan [ms]; <em>m<sub>EOAT</sub></em> = massa rakitan obor dan braket [kg].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pilih sudut gooseneck yang meminimalkan singularitas pergelangan. 2. Pasang collision clutch terhubung ke input E-Stop/safe stop. 3. Pastikan radius lengkung minimum dress pack terjaga di seluruh rentang gerak sumbu 4–6.</p>
@@ -647,10 +647,10 @@
   <p>Tidak membahas pemilihan gas pelindung, kawat las, atau inspeksi radiografi lasan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "End-effector magnetik: permanen-switchable dan elektromagnet" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 3.F (<em>Penanganan benda kerja berpori dan permukaan kasar dengan vakum</em>) dan memasok parameter masukan untuk Bab 4.B (<em>Kepala dispenser perekat, sealant, dan pasta termal</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Integrasi welding torch dan bracket tahan tumbukan (collision clutch) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Tidak mengaktifkan kembali reset TCP setelah <em>collision clutch</em> terpicu atau membiarkan selang gas pelindung tertekuk pada sudut rotasi sumbu-6 ekstrem.</p>
 
   </details>
 
@@ -671,7 +671,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada integrasi alat dan sinkronisasi gerak; tidak membahas formulasi kimia perekat.</p>
+  <p><em>Q<sub>disp</sub></em> = debit keluaran perekat [mL/s]; <em>v<sub>TCP</sub></em> = kecepatan gerak ujung nosel [mm/s]; <em>w<sub>bead</sub></em> = lebar manik perekat [mm]; <em>p<sub>feed</sub></em> = tekanan suplai material [bar].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tetapkan debit volumetrik konstan Q terhadap kecepatan linier v sehingga luas penampang manik A = Q / v terjaga. 2. Berikan waktu tunda awal (pre-flow) dan potong aliran lebih awal (early-off) pada sudut tajam.</p>
@@ -684,10 +684,10 @@
   <p>Tidak membahas uji geser kimiawi kekuatan ikatan lem.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Integrasi welding torch dan bracket tahan tumbukan (collision clutch)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 4.A (<em>Integrasi welding torch dan bracket tahan tumbukan (collision clutch)</em>) dan memasok parameter masukan untuk Bab 4.C (<em>Spindel deburring, pemolesan, dan pemesinan ringan</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Kepala dispenser perekat, sealant, dan pasta termal tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Tidak menyinkronkan sinyal awal/akhir katup dispenser terhadap percepatan TCP sehingga terjadi gumpalan perekat di titik sudut dan jalur tipis di segmen lurus berkecepatan tinggi.</p>
 
   </details>
 
@@ -708,7 +708,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas pemrograman CAM 5-sumbu tingkat lanjut atau desain bantalan spindel.</p>
+  <p><em>n<sub>s</sub></em> = putaran spindel [rpm]; <em>f<sub>z</sub></em> = pemakanan per gigi [mm/gigi]; <em>F<sub>c</sub></em> = gaya potong tangensial [N]; <em>k<sub>comp</sub></em> = kekakuan unit komplians aktif/pasif [N/mm].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pastikan gaya potong radial berada di bawah batas kekakuan lengan (biasanya kurang dari 100–250 N pada robot medium). 2. Gunakan holder pegas/pneumatik pada deburring benda cor agar variasi ukuran terserap tanpa mematahkan pahat.</p>
@@ -721,10 +721,10 @@
   <p>Tidak membahas perancangan geometri pahat karbida.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Kepala dispenser perekat, sealant, dan pasta termal" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11] [S12].</p>
+  <p>Membangun langsung hasil Bab 4.B (<em>Kepala dispenser perekat, sealant, dan pasta termal</em>) dan memasok parameter masukan untuk Bab 4.D (<em>Integrasi kamera visi dan sensor gaya-torsi di pergelangan</em>). Rujukan: [S11] [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Spindel deburring, pemolesan, dan pemesinan ringan tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menjalankan spindel kaku tanpa komplians pada benda kerja hasil coran bervariasi toleransi sehingga pahat cepat patah atau permukaan benda mengalami cacat gores.</p>
 
   </details>
 
@@ -745,7 +745,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas algoritma pengolahan citra atau jaringan saraf dalam.</p>
+  <p><em>FOV</em> = bidang pandang kamera [mm × mm]; <em>res</em> = resolusi piksel efektif [mm/px]; <em>F<sub>z</sub>, T<sub>z</sub></em> = gaya dan torsi sumbu sensor pergelangan [N, N·m]; <em>f<sub>s</sub></em> = frekuensi cuplik sinyal [Hz].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tempatkan sensor F/T di antara flensa robot dan quick-change agar semua alat dapat membaca gaya. 2. Lakukan kompensasi beban nol (gravity bias) setiap kali ganti end-effector. 3. Lindungi lensa kamera dengan udara tekan pembersih bila lingkungan berdebu.</p>
@@ -758,10 +758,10 @@
   <p>Tidak membahas pemrograman deteksi objek berbasis deep learning.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Spindel deburring, pemolesan, dan pemesinan ringan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S9] [S10].</p>
+  <p>Membangun langsung hasil Bab 4.C (<em>Spindel deburring, pemolesan, dan pemesinan ringan</em>) dan memasok parameter masukan untuk Bab 4.E (<em>Manajemen daya, udara, dan saluran utilitas menuju end-effector</em>). Rujukan: [S9] [S10].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Integrasi kamera visi dan sensor gaya-torsi di pergelangan tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Membiarkan pencahayaan sekitar pabrik masuk langsung ke FOV kamera tanpa pelindung lampu/filter sehingga akurasi deteksi posisi berubah antara sif siang dan malam.</p>
 
   </details>
 
@@ -782,7 +782,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dibatasi pada penataan mekanik dan proteksi kabel di lengan robot.</p>
+  <p><em>R<sub>bend</sub></em> = radius lengkung minimum kabel fleksibel [mm]; <em>I<sub>rated</sub></em> = arus kerja kontinu [A]; <em>p<sub>air</sub></em> = tekanan udara kering [bar]; <em>N<sub>cycle</sub></em> = umur lentur teruji [juta siklus].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Gunakan kabel khusus kelas torsi robotik (rating siklus tekuk tinggi). 2. Ikat dengan braket putar atau dress pack bergelombang yang tidak menjepit saat sendi mencapai batas sudut. 3. Verifikasi lintasan sumbu 6 ±270° pada kecepatan penuh.</p>
@@ -795,10 +795,10 @@
   <p>Tidak mencakup kalkulasi impedansi saluran transmisi Ethernet industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Integrasi kamera visi dan sensor gaya-torsi di pergelangan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 4.D (<em>Integrasi kamera visi dan sensor gaya-torsi di pergelangan</em>) dan memasok parameter masukan untuk Bab 5.A (<em>Prinsip penguncian mekanik dan desain fail-safe pada tool changer</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Manajemen daya, udara, dan saluran utilitas menuju end-effector tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Mengikat kabel sinyal 24 VDC dan selang daya servo terlalu kencang tanpa kelonggaran gerak sumbu-5/6 sehingga konduktor patah akibat kelelahan lentur dalam beberapa bulan.</p>
 
   </details>
 
@@ -826,7 +826,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Membahas pemilihan dan integrasi unit komersial; tidak membahas perancangan internal baja pengunci.</p>
+  <p><em>F<sub>lock</sub></em> = kapasitas gaya kunci mekanik [N]; <em>M<sub>cap</sub></em> = batas momen lentur antarmuka [N·m]; <em>t<sub>swap</sub></em> = waktu siklus pergantian alat [s]; <em>PL<sub>interlock</sub></em> = tingkat kinerja interlock anti-lepas (ISO 13849-1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Periksa kapasitas payload dan batas momen Mz/Mxy unit quick-change. 2. Pastikan mekanisme pengunci tetap terkunci secara mekanis ketika pasokan udara 6 bar terputus. 3. Konfirmasikan kedua sensor proximity membaca kondisi aman sebelum robot bergerak.</p>
@@ -839,10 +839,10 @@
   <p>Tidak membahas uji metalurgi keausan bola baja.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Manajemen daya, udara, dan saluran utilitas menuju end-effector" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
+  <p>Membangun langsung hasil Bab 4.E (<em>Manajemen daya, udara, dan saluran utilitas menuju end-effector</em>) dan memasok parameter masukan untuk Bab 5.B (<em>Modul utilitas: pneumatik, elektrik, vakum, dan bus komunikasi</em>). Rujukan: [S10] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Prinsip penguncian mekanik dan desain fail-safe pada tool changer tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menghubungkan katup pelepas <em>tool changer</em> langsung ke DO standar tanpa interlock ganda berbasis sensor kehadiran dok, sehingga berisiko alat terlepas di udara saat robot bergerak.</p>
 
   </details>
 
@@ -863,7 +863,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas protokol komunikasi lapisan aplikasi Ethernet/IP atau PROFINET.</p>
+  <p><em>F<sub>v</sub></em> = gaya angkat vakum teoretis [N]; <em>ΔP</em> = selisih tekanan vakum terhadap atmosfer [kPa]; <em>A<sub>eff</sub></em> = luas efektif bibir mangkuk [m²]; <em>n<sub>cup</sub></em> = jumlah mangkuk; <em>S</em> = faktor keamanan angkat (≥ 2,0 horizontal, ≥ 4,0 vertikal); <em>Q<sub>v</sub></em> = laju hisap bebas [NL/min].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Daftar semua kebutuhan saluran setiap alat (jumlah pin, arus, tekanan, laju alir udara). 2. Gunakan modul standar yang sama pada master dan seluruh tool plate. 3. Sisakan cadangan 15–20% pin untuk pengembangan masa depan.</p>
@@ -876,10 +876,10 @@
   <p>Tidak membahas spesifikasi kabel serat optik kecepatan tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Prinsip penguncian mekanik dan desain fail-safe pada tool changer" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10].</p>
+  <p>Membangun langsung hasil Bab 5.A (<em>Prinsip penguncian mekanik dan desain fail-safe pada tool changer</em>) dan memasok parameter masukan untuk Bab 5.C (<em>Interlock keselamatan anti-lepas (unlatch protection)</em>). Rujukan: [S10].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Modul utilitas: pneumatik, elektrik, vakum, dan bus komunikasi tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menentukan jumlah mangkuk vakum dari gaya angkat teoretis tanpa menyertakan faktor keamanan beban dinamis (percepatan dan gaya sentrifugal) atau kehilangan vakum akibat permukaan benda bergelombang.</p>
 
   </details>
 
@@ -900,7 +900,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada prinsip interlock sel; tidak membahas pemrograman PLC keselamatan secara rinci.</p>
+  <p><em>F<sub>lock</sub></em> = kapasitas gaya kunci mekanik [N]; <em>M<sub>cap</sub></em> = batas momen lentur antarmuka [N·m]; <em>t<sub>swap</sub></em> = waktu siklus pergantian alat [s]; <em>PL<sub>interlock</sub></em> = tingkat kinerja interlock anti-lepas (ISO 13849-1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Syaratkan sinyal posisi robot berada di zona rak alat (safe zone). 2. Syaratkan sensor mendeteksi alat sudah duduk di dudukan rak. 3. Gunakan katup bistabil atau pengaman dua langkah untuk perintah unlock.</p>
@@ -913,10 +913,10 @@
   <p>Tidak membahas sertifikasi sirkuit listrik kategori keselamatan tingkat komponen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Modul utilitas: pneumatik, elektrik, vakum, dan bus komunikasi" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S7].</p>
+  <p>Membangun langsung hasil Bab 5.B (<em>Modul utilitas: pneumatik, elektrik, vakum, dan bus komunikasi</em>) dan memasok parameter masukan untuk Bab 5.D (<em>Desain stasiun dok (tool stand) dan strategi tata letak</em>). Rujukan: [S2b] [S7].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Interlock keselamatan anti-lepas (unlatch protection) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menghubungkan katup pelepas <em>tool changer</em> langsung ke DO standar tanpa interlock ganda berbasis sensor kehadiran dok, sehingga berisiko alat terlepas di udara saat robot bergerak.</p>
 
   </details>
 
@@ -937,7 +937,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dibatasi pada prinsip tata letak stasiun dok dalam sel robot.</p>
+  <p><em>F<sub>lock</sub></em> = kapasitas gaya kunci mekanik [N]; <em>M<sub>cap</sub></em> = batas momen lentur antarmuka [N·m]; <em>t<sub>swap</sub></em> = waktu siklus pergantian alat [s]; <em>PL<sub>interlock</sub></em> = tingkat kinerja interlock anti-lepas (ISO 13849-1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Orientasikan pin dok sejajar dengan lintasan masuk linier robot (pendekatan pelan 50–100 mm/s). 2. Sediakan penutup otomatis untuk melindungi pogo pin pada sel pengelasan atau pemesinan. 3. Gunakan kode identifikasi fisik agar robot tidak mengambil alat yang salah.</p>
@@ -950,10 +950,10 @@
   <p>Tidak membahas struktur pondasi beton rak alat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Interlock keselamatan anti-lepas (unlatch protection)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 5.C (<em>Interlock keselamatan anti-lepas (unlatch protection)</em>) dan memasok parameter masukan untuk Bab 5.E (<em>Analisis waktu tukar alat terhadap fleksibilitas batch</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Desain stasiun dok (tool stand) dan strategi tata letak tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menghubungkan katup pelepas <em>tool changer</em> langsung ke DO standar tanpa interlock ganda berbasis sensor kehadiran dok, sehingga berisiko alat terlepas di udara saat robot bergerak.</p>
 
   </details>
 
@@ -974,7 +974,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Evaluasi kelayakan teknis-ekonomis tingkat sel.</p>
+  <p><em>Analisis waktu tukar alat terhadap fleksibilitas batch</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 5.E</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Penghematan waktu per shift = N_ganti × (t_manual − t_otomatis). Bandingkan tambahan keluaran tahunan terhadap biaya investasi unit quick-change dan tool stand.</p>
@@ -987,10 +987,10 @@
   <p>Tidak mencakup analisis perpajakan depresiasi aset.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Desain stasiun dok (tool stand) dan strategi tata letak" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 5.D (<em>Desain stasiun dok (tool stand) dan strategi tata letak</em>) dan memasok parameter masukan untuk Bab 6.A (<em>Konsep frame basis, flensa, dan Tool Center Point (TCP)</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Analisis waktu tukar alat terhadap fleksibilitas batch tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Analisis waktu tukar alat terhadap fleksibilitas batch</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -1018,7 +1018,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada pemahaman praktis bingkai koordinat bagi teknisi/insinyur sel; tidak menurunkan aljabar grup Lie SE(3).</p>
+  <p>ISO 9409-1-D-n-d: <em>D</em> = diameter lingkaran pitch baut [mm]; <em>n</em> = jumlah lubang baut pengikat; <em>d</em> = ukuran ulir metrik baut [mm]; <em>M<sub>t</sub></em> = torsi puncak pada antarmuka flensa [N·m]; <em>F<sub>s</sub></em> = gaya geser radial [N].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tetapkan titik asal TCP di ujung fisik kerja (ujung kawat las, pusat rahang tertutup, atau muka mangkuk vakum). 2. Uji rotasi Rx/Ry/Rz pada teach pendant; bila TCP benar, ujung fisik tetap diam di titik acuan.</p>
@@ -1031,10 +1031,10 @@
   <p>Tidak membahas optimasi numerik kinematika invers redundan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Analisis waktu tukar alat terhadap fleksibilitas batch" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S8] [S9] [S12].</p>
+  <p>Membangun langsung hasil Bab 5.E (<em>Analisis waktu tukar alat terhadap fleksibilitas batch</em>) dan memasok parameter masukan untuk Bab 6.B (<em>Metode kalibrasi TCP 4-titik dan evaluasi error residual</em>). Rujukan: [S8] [S9] [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Konsep frame basis, flensa, dan Tool Center Point (TCP) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Memakai baut kelas kekuatan rendah (misalnya kelas 8.8 alih-alih 10.9/12.9) atau lupa memasang pin penetap (<em>dowel pin</em>) pada flensa ISO 9409-1 sehingga baut mengalami beban geser langsung dan kendur saat akselerasi puncak.</p>
 
   </details>
 
@@ -1055,7 +1055,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembahasan prosedural tanpa menurunkan penurunan matriks least-squares lengkap.</p>
+  <p><em><sup>B</sup>T<sub>T</sub></em> = matriks transformasi homogen 4×4 dari basis robot ke TCP; <em>e<sub>TCP</sub></em> = galat posisi hasil kalibrasi 4-titik [mm]; <em>WObj</em> = sistem koordinat benda kerja (<em>work object</em>); <em>Δt<sub>sim</sub></em> = selisih waktu siklus simulasi terhadap aktual [%].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pasang jarum kalibrasi kaku di meja kerja. 2. Dekatkan ujung alat dari 4 orientasi berbeda (tekan tombol rekam tiap posisi). 3. Periksa error residual pada layar kontroler (lazimnya di bawah 0,5 mm untuk las/penanganan umum, di bawah 0,2 mm untuk presisi tinggi).</p>
@@ -1068,10 +1068,10 @@
   <p>Tidak membahas kalibrasi laser tracker 6-DOF internal pabrikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Konsep frame basis, flensa, dan Tool Center Point (TCP)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S8] [S12].</p>
+  <p>Membangun langsung hasil Bab 6.A (<em>Konsep frame basis, flensa, dan Tool Center Point (TCP)</em>) dan memasok parameter masukan untuk Bab 6.C (<em>Metode 6-titik (elongator) untuk penentuan orientasi sumbu alat</em>). Rujukan: [S8] [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Metode kalibrasi TCP 4-titik dan evaluasi error residual tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Memakai nilai panjang TCP dari gambar CAD mentah tanpa melakukan kalibrasi 4-titik setelah alat terpasang, sehingga rotasi di sekitar ujung alat melenceng dari pusat kerja.</p>
 
   </details>
 
@@ -1092,7 +1092,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada aplikasi lantai pabrik dan verifikasi gerakan jog.</p>
+  <p><em>Metode 6-titik (elongator) untuk penentuan orientasi sumbu alat</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 6.C</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tentukan translasi dengan metode 4-titik. 2. Pindahkan ujung alat secara linier sejajar sumbu pemotong/obor ke arah +Z (atau +X) untuk merekam arah sumbu. 3. Uji dengan jog tool +Z; alat harus mundur lurus sepanjang poros fisiknya.</p>
@@ -1105,10 +1105,10 @@
   <p>Tidak membahas konversi quaternion ke sudut Euler ZYZ secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Metode kalibrasi TCP 4-titik dan evaluasi error residual" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S8] [S12].</p>
+  <p>Membangun langsung hasil Bab 6.B (<em>Metode kalibrasi TCP 4-titik dan evaluasi error residual</em>) dan memasok parameter masukan untuk Bab 6.D (<em>Kalibrasi Work Object / User Frame pada jig dan meja kerja</em>). Rujukan: [S8] [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Metode 6-titik (elongator) untuk penentuan orientasi sumbu alat tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Metode 6-titik (elongator) untuk penentuan orientasi sumbu alat</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -1129,7 +1129,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dibatasi pada kalibrasi User Frame/Work Object standar pabrikan.</p>
+  <p><em><sup>B</sup>T<sub>T</sub></em> = matriks transformasi homogen 4×4 dari basis robot ke TCP; <em>e<sub>TCP</sub></em> = galat posisi hasil kalibrasi 4-titik [mm]; <em>WObj</em> = sistem koordinat benda kerja (<em>work object</em>); <em>Δt<sub>sim</sub></em> = selisih waktu siklus simulasi terhadap aktual [%].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Sentuh sudut acuan jig (origin O). 2. Geser sepanjang tepi referensi untuk titik X1 (+X). 3. Sentuh satu titik lain di bidang permukaan meja (Y1) untuk mendefinisikan normal bidang XY.</p>
@@ -1142,10 +1142,10 @@
   <p>Tidak mencakup sistem kalibrasi dinamis berbasis sensor waktu nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Metode 6-titik (elongator) untuk penentuan orientasi sumbu alat" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S12].</p>
+  <p>Membangun langsung hasil Bab 6.C (<em>Metode 6-titik (elongator) untuk penentuan orientasi sumbu alat</em>) dan memasok parameter masukan untuk Bab 6.E (<em>Pemantauan drift TCP dan verifikasi rutin menggunakan blok ukur</em>). Rujukan: [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Kalibrasi Work Object / User Frame pada jig dan meja kerja tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Memakai nilai panjang TCP dari gambar CAD mentah tanpa melakukan kalibrasi 4-titik setelah alat terpasang, sehingga rotasi di sekitar ujung alat melenceng dari pusat kerja.</p>
 
   </details>
 
@@ -1166,7 +1166,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas perbaikan kalibrasi zeroing encoder motor sendi.</p>
+  <p><em><sup>B</sup>T<sub>T</sub></em> = matriks transformasi homogen 4×4 dari basis robot ke TCP; <em>e<sub>TCP</sub></em> = galat posisi hasil kalibrasi 4-titik [mm]; <em>WObj</em> = sistem koordinat benda kerja (<em>work object</em>); <em>Δt<sub>sim</sub></em> = selisih waktu siklus simulasi terhadap aktual [%].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Jalankan rutinitas verifikasi menyentuh pin acuan setiap awal shift atau setelah ganti kontak tip. 2. Bandingkan selisih terhadap batas toleransi (misalnya 0,5 mm). 3. Apabila melebihi batas, hentikan produksi dan periksa kebengkokan bracket.</p>
@@ -1179,10 +1179,10 @@
   <p>Tidak mencakup pengelasan ulang atau penggantian gear harmonik sendi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Kalibrasi Work Object / User Frame pada jig dan meja kerja" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S5] [S12].</p>
+  <p>Membangun langsung hasil Bab 6.D (<em>Kalibrasi Work Object / User Frame pada jig dan meja kerja</em>) dan memasok parameter masukan untuk Bab 7.A (<em>Pemetaan amplop kerja (work envelope) dan zona singularitas</em>). Rujukan: [S5] [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Pemantauan drift TCP dan verifikasi rutin menggunakan blok ukur tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Memakai nilai panjang TCP dari gambar CAD mentah tanpa melakukan kalibrasi 4-titik setelah alat terpasang, sehingga rotasi di sekitar ujung alat melenceng dari pusat kerja.</p>
 
   </details>
 
@@ -1210,7 +1210,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Berfokus pada tata letak geometris di pabrik tanpa menurunkan matriks Jacobian.</p>
+  <p><em>Pemetaan amplop kerja (work envelope) dan zona singularitas</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 7.A</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Gambar potongan samping dan denah atas amplop kerja dari katalog. 2. Tempatkan titik ambil dan letak jauh dari batas ekstensi penuh (maksimal 85% radius). 3. Verifikasi ketinggian pedestal agar tumpukan palet teratas tercapai dengan sudut siku nyaman.</p>
@@ -1223,10 +1223,10 @@
   <p>Tidak mencakup perancangan baut angkur beton pedestal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Pemantauan drift TCP dan verifikasi rutin menggunakan blok ukur" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 6.E (<em>Pemantauan drift TCP dan verifikasi rutin menggunakan blok ukur</em>) dan memasok parameter masukan untuk Bab 7.B (<em>Penempatan periferal: konveyor, jig, rak palet, dan ruang operator</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Pemetaan amplop kerja (work envelope) dan zona singularitas tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Pemetaan amplop kerja (work envelope) dan zona singularitas</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -1247,7 +1247,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas perencanaan tata letak pabrik secara makro antar-gedung.</p>
+  <p><em>v<sub>conv</sub></em> = kecepatan linier konveyor [m/s]; <em>res<sub>enc</sub></em> = resolusi enkoder [pulsa/mm]; <em>t<sub>sync</sub></em> = jendela waktu sinkronisasi tangkap [s]; <em>N<sub>box</sub></em> = kapasitas tumpukan per palet [unit/palet].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Susun aliran material berbentuk U atau L di depan robot dengan sudut sapuan kurang dari 120°. 2. Letakkan lemari kontroler menghadap area kerja agar teknisi dapat melihat sel saat melakukan tuning. 3. Pastikan jalur forklift terpisah dengan bollard pengaman.</p>
@@ -1260,10 +1260,10 @@
   <p>Tidak mencakup perencanaan sistem ventilasi HVAC pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Pemetaan amplop kerja (work envelope) dan zona singularitas" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 7.A (<em>Pemetaan amplop kerja (work envelope) dan zona singularitas</em>) dan memasok parameter masukan untuk Bab 7.C (<em>Akses perawatan, jalur evakuasi, dan ruang pembersihan</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Penempatan periferal: konveyor, jig, rak palet, dan ruang operator tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Tidak mengompensasi jeda latensi kamera/enkoder terhadap kecepatan konveyor saat robot mulai turun menjemput benda kerja bergerak.</p>
 
   </details>
 
@@ -1284,7 +1284,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada kebutuhan rekayasa keselamatan tata letak sel.</p>
+  <p><em>Akses perawatan, jalur evakuasi, dan ruang pembersihan</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 7.C</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Berikan jarak minimal 500 mm antara bodi luar robot yang berputar dan pagar tetap untuk mencegah bahaya terjepit tubuh menurut ISO 10218-2. 2. Sediakan bukaan pintu pemeliharaan di belakang robot agar penggantian kabel basis mudah dilakukan.</p>
@@ -1297,10 +1297,10 @@
   <p>Tidak membahas perhitungan pencahayaan arsitektural ruang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Penempatan periferal: konveyor, jig, rak palet, dan ruang operator" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2].</p>
+  <p>Membangun langsung hasil Bab 7.B (<em>Penempatan periferal: konveyor, jig, rak palet, dan ruang operator</em>) dan memasok parameter masukan untuk Bab 7.D (<em>Sel robot tunggal versus sel ganda atau kooperatif</em>). Rujukan: [S2b].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Akses perawatan, jalur evakuasi, dan ruang pembersihan tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Akses perawatan, jalur evakuasi, dan ruang pembersihan</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -1321,7 +1321,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Evaluasi konfigurasi sel tanpa membahas kontrol sinkronisasi real-time antar-kontroler.</p>
+  <p><em>Sel robot tunggal versus sel ganda atau kooperatif</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 7.D</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Bandingkan waktu siklus robot dengan waktu muat/bongkar manual. 2. Bila waktu tunggu tinggi, tambahkan meja putar atau dual-zone sehingga satu sisi dikerjakan robot sementara sisi lain dimuat operator.</p>
@@ -1334,10 +1334,10 @@
   <p>Tidak membahas algoritma perencanaan gerak multi-robot.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Akses perawatan, jalur evakuasi, dan ruang pembersihan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 7.C (<em>Akses perawatan, jalur evakuasi, dan ruang pembersihan</em>) dan memasok parameter masukan untuk Bab 7.E (<em>Penempatan stasiun luar sel dan konektivitas utilitas pabrik</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Sel robot tunggal versus sel ganda atau kooperatif tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Sel robot tunggal versus sel ganda atau kooperatif</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -1358,7 +1358,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas desain gardu induk atau kompresor pabrik pusat.</p>
+  <p><em>R<sub>bend</sub></em> = radius lengkung minimum kabel fleksibel [mm]; <em>I<sub>rated</sub></em> = arus kerja kontinu [A]; <em>p<sub>air</sub></em> = tekanan udara kering [bar]; <em>N<sub>cycle</sub></em> = umur lentur teruji [juta siklus].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Letakkan unit FRL utama di luar pagar agar pembacaan manometer dan penyetelan aman tanpa masuk ke sel. 2. Beri jalur kabel overhead atau parit lantai tertutup agar tidak terlindas forklift.</p>
@@ -1371,10 +1371,10 @@
   <p>Tidak mencakup desain sistem pipa kompresor induk.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Sel robot tunggal versus sel ganda atau kooperatif" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 7.D (<em>Sel robot tunggal versus sel ganda atau kooperatif</em>) dan memasok parameter masukan untuk Bab 8.A (<em>Penilaian risiko sel robot berdasarkan ISO 10218-2</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Penempatan stasiun luar sel dan konektivitas utilitas pabrik tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Mengikat kabel sinyal 24 VDC dan selang daya servo terlalu kencang tanpa kelonggaran gerak sumbu-5/6 sehingga konduktor patah akibat kelelahan lentur dalam beberapa bulan.</p>
 
   </details>
 
@@ -1402,7 +1402,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Berfokus pada aplikasi praktis penilaian risiko sel; tidak menggantikan audit legal pihak ketiga.</p>
+  <p><em>PL</em> = <em>Performance Level</em> (a–e, ISO 13849-1:2023); <em>MTTF<sub>d</sub></em> = waktu rata-rata ke kegagalan berbahaya [tahun]; <em>DC</em> = cakupan diagnostik [%]; <em>CCF</em> = kegagalan penyebab bersama (skor ≥ 65); <em>P<sub>limit</sub></em> = batas gaya/tekanan kontak kolaboratif (ISO/TS 15066).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Daftar semua tugas operator di sekitar sel. 2. Nilai tingkat keparahan (S), frekuensi paparan (F), dan kemungkinan menghindar (P). 3. Terapkan pengurangan risiko hingga seluruh bahaya kritis berada pada level dapat diterima.</p>
@@ -1415,10 +1415,10 @@
   <p>Tidak mencakup sertifikasi hukum K3 lintas negara.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Penempatan stasiun luar sel dan konektivitas utilitas pabrik" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S7].</p>
+  <p>Membangun langsung hasil Bab 7.E (<em>Penempatan stasiun luar sel dan konektivitas utilitas pabrik</em>) dan memasok parameter masukan untuk Bab 8.B (<em>Pagar fisik, kunci pintu interlock, dan perimeter sel</em>). Rujukan: [S2b] [S7].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Penilaian risiko sel robot berdasarkan ISO 10218-2 tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Penilaian risiko sel robot berdasarkan ISO 10218-2</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -1439,7 +1439,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dibatasi pada spesifikasi perimeter fisik sel robot.</p>
+  <p><em>PL</em> = <em>Performance Level</em> (a–e, ISO 13849-1:2023); <em>MTTF<sub>d</sub></em> = waktu rata-rata ke kegagalan berbahaya [tahun]; <em>DC</em> = cakupan diagnostik [%]; <em>CCF</em> = kegagalan penyebab bersama (skor ≥ 65); <em>P<sub>limit</sub></em> = batas gaya/tekanan kontak kolaboratif (ISO/TS 15066).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Verifikasi celah kisi pagar tidak memungkinkan tangan menembus ke jarak jangkauan berbahaya. 2. Gunakan guard locking apabila waktu henti robot melebihi 1–2 s atau jika alat masih berputar (spindel).</p>
@@ -1452,10 +1452,10 @@
   <p>Tidak membahas perhitungan beban angin pada pagar luar ruangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Penilaian risiko sel robot berdasarkan ISO 10218-2" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S7].</p>
+  <p>Membangun langsung hasil Bab 8.A (<em>Penilaian risiko sel robot berdasarkan ISO 10218-2</em>) dan memasok parameter masukan untuk Bab 8.C (<em>Tirai cahaya (light curtain) dan pemindai laser area</em>). Rujukan: [S2b] [S7].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Pagar fisik, kunci pintu interlock, dan perimeter sel tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menurunkan syarat <em>Performance Level</em> (misalnya memasang komponen PL c pada fungsi yang wajib PL d) tanpa verifikasi perhitungan SISTEMA atau validasi jarak henti aktual.</p>
 
   </details>
 
@@ -1476,7 +1476,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada aplikasi pelindung optik pada sel robot industri.</p>
+  <p><em>S</em> = jarak aman minimum perangkat pengaman [mm]; <em>K</em> = kecepatan pendekatan tubuh manusia (2.000 mm/s awal, atau 1.600 mm/s bila <em>S</em> &gt; 500 mm); <em>T</em> = waktu henti total sistem [s]; <em>C</em> = jarak intrusi tambahan [mm]; <em>d</em> = resolusi deteksi [mm].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pilih resolusi sesuai bagian tubuh yang berpotensi masuk. 2. Pastikan operator tidak bisa berdiri di antara tirai cahaya dan robot tanpa terdeteksi. 3. Pasang tombol reset di luar pagar dengan pandangan penuh ke seluruh isi sel.</p>
@@ -1489,10 +1489,10 @@
   <p>Tidak membahas desain elektronik dioda pemancar inframerah internal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Pagar fisik, kunci pintu interlock, dan perimeter sel" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S6] [S7].</p>
+  <p>Membangun langsung hasil Bab 8.B (<em>Pagar fisik, kunci pintu interlock, dan perimeter sel</em>) dan memasok parameter masukan untuk Bab 8.D (<em>Perhitungan jarak aman minimum menurut ISO 13855</em>). Rujukan: [S6b] [S7].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Tirai cahaya (light curtain) dan pemindai laser area tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menggunakan konstanta kecepatan <em>K</em> = 1.600 mm/s secara langsung tanpa memeriksa terlebih dahulu hasil <em>K</em> = 2.000 mm/s, atau lupa menambahkan waktu respons katup rem dan PLC keselamatan ke dalam <em>T</em>.</p>
 
   </details>
 
@@ -1513,7 +1513,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Menggunakan pendekatan tegak lurus standar ISO 13855; cek kondisi khusus jika pendekatan paralel atau jangkauan melangkahi.</p>
+  <p><em>S</em> = jarak aman minimum perangkat pengaman [mm]; <em>K</em> = kecepatan pendekatan tubuh manusia (2.000 mm/s awal, atau 1.600 mm/s bila <em>S</em> &gt; 500 mm); <em>T</em> = waktu henti total sistem [s]; <em>C</em> = jarak intrusi tambahan [mm]; <em>d</em> = resolusi deteksi [mm].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>S = K · T + C. Hitung awal dengan K = 2.000 mm/s; apabila hasil S melebihi 500 mm, hitung ulang menggunakan K = 1.600 mm/s (nilai minimum akhir S tetap 500 mm), dengan C = 8 · (d − 14) mm untuk resolusi d = 14–40 mm.</p>
@@ -1526,10 +1526,10 @@
   <p>Tidak membahas tabel jarak melangkahi pagar horizontal pada ISO 13857 secara lengkap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Tirai cahaya (light curtain) dan pemindai laser area" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S6].</p>
+  <p>Membangun langsung hasil Bab 8.C (<em>Tirai cahaya (light curtain) dan pemindai laser area</em>) dan memasok parameter masukan untuk Bab 8.E (<em>Performance Level (PL) ISO 13849-1 dan konsep robot kolaboratif (ISO/TS 15066)</em>). Rujukan: [S6b].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Perhitungan jarak aman minimum menurut ISO 13855 tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menggunakan konstanta kecepatan <em>K</em> = 1.600 mm/s secara langsung tanpa memeriksa terlebih dahulu hasil <em>K</em> = 2.000 mm/s, atau lupa menambahkan waktu respons katup rem dan PLC keselamatan ke dalam <em>T</em>.</p>
 
   </details>
 
@@ -1550,7 +1550,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Penjelasan konseptual standar keselamatan tanpa perhitungan MTTFd dan DCavg terperinci.</p>
+  <p><em>PL</em> = <em>Performance Level</em> (a–e, ISO 13849-1:2023); <em>MTTF<sub>d</sub></em> = waktu rata-rata ke kegagalan berbahaya [tahun]; <em>DC</em> = cakupan diagnostik [%]; <em>CCF</em> = kegagalan penyebab bersama (skor ≥ 65); <em>P<sub>limit</sub></em> = batas gaya/tekanan kontak kolaboratif (ISO/TS 15066).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tetapkan PLr dari penilaian risiko (sel robot industri lazimnya membutuhkan PL d Cat 3 untuk interlock dan E-Stop). 2. Jika memilih mode kolaboratif tanpa pagar, pastikan kecepatan, massa efektif, dan bentuk ujung alat telah diuji sesuai batas gaya/tekanan ISO/TS 15066.</p>
@@ -1563,10 +1563,10 @@
   <p>Tidak membahas pengkodean keselamatan jaringan PROFIsafe atau CIP Safety.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Perhitungan jarak aman minimum menurut ISO 13855" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S1] [S3] [S7].</p>
+  <p>Membangun langsung hasil Bab 8.D (<em>Perhitungan jarak aman minimum menurut ISO 13855</em>) dan memasok parameter masukan untuk Bab 8.F (<em>Zona keselamatan dinamis (Speed and Separation Monitoring / SSM)</em>). Rujukan: [S1b] [S3] [S7].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Performance Level (PL) ISO 13849-1 dan konsep robot kolaboratif (ISO/TS 15066) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menurunkan syarat <em>Performance Level</em> (misalnya memasang komponen PL c pada fungsi yang wajib PL d) tanpa verifikasi perhitungan SISTEMA atau validasi jarak henti aktual.</p>
 
   </details>
 
@@ -1626,7 +1626,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Hanya mendefinisikan peta sinyal antarmuka; TIDAK membahas pemrograman ladder/ST pada PLC (ranah rumpun PLC, SCADA, dan Otomasi Pabrik).</p>
+  <p><em>t<sub>scan</sub></em> = waktu pindai siklus PLC [ms]; <em>t<sub>lat</sub></em> = latensi komunikasi <em>fieldbus</em> [ms]; <em>DI/DO</em> = sinyal digital masuk/keluar 24 VDC; <em>watchdog</em> = penghitung detak pengawas koneksi aktif [ms].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Buat dokumen ICD berisi nama sinyal, arah (Robot→PLC atau PLC→Robot), tipe (DO/DI/bit fieldbus), tegangan, dan kondisi fail-safe. 2. Sepakati nilai logika aktif-tinggi atau aktif-rendah sejak awal desain.</p>
@@ -1639,10 +1639,10 @@
   <p>Tidak membahas penulisan rutin PLC atau konfigurasi HMI/SCADA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Performance Level (PL) ISO 13849-1 dan konsep robot kolaboratif (ISO/TS 15066)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 8.F (<em>Zona keselamatan dinamis (Speed and Separation Monitoring / SSM)</em>) dan memasok parameter masukan untuk Bab 9.B (<em>Protokol handshake digital untuk pengambilan dan peletakan aman</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Batas tanggung jawab sinyal antara pengontrol robot dan PLC lini tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Mengabaikan mekanisme <em>watchdog</em> dan status <em>handshake</em> saat terjadi gangguan jaringan sehingga robot terus melanjutkan gerakan terakhir tanpa menunggu izin ulang dari PLC sel.</p>
 
   </details>
 
@@ -1663,7 +1663,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada logika waktu interaksi tingkat sel tanpa membahas kode program PLC.</p>
+  <p><em>t<sub>scan</sub></em> = waktu pindai siklus PLC [ms]; <em>t<sub>lat</sub></em> = latensi komunikasi <em>fieldbus</em> [ms]; <em>DI/DO</em> = sinyal digital masuk/keluar 24 VDC; <em>watchdog</em> = penghitung detak pengawas koneksi aktif [ms].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Mesin/konveyor mengirim Part_Ready = 1. 2. Robot masuk, menjepit, lalu mengirim Entry_Clear = 1 setelah keluar. 3. Mesin baru boleh menggeser konveyor atau menutup pintu saat Entry_Clear = 1 aktif kembali.</p>
@@ -1676,10 +1676,10 @@
   <p>Tidak membahas topologi switch jaringan EtherNet/IP atau PROFINET.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Batas tanggung jawab sinyal antara pengontrol robot dan PLC lini" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 9.A (<em>Batas tanggung jawab sinyal antara pengontrol robot dan PLC lini</em>) dan memasok parameter masukan untuk Bab 9.C (<em>Interlocking zona ruang bersama (interference zone)</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Protokol handshake digital untuk pengambilan dan peletakan aman tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Mengabaikan mekanisme <em>watchdog</em> dan status <em>handshake</em> saat terjadi gangguan jaringan sehingga robot terus melanjutkan gerakan terakhir tanpa menunggu izin ulang dari PLC sel.</p>
 
   </details>
 
@@ -1700,7 +1700,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas algoritma perencanaan lintasan dinamis penghindar rintangan.</p>
+  <p><em>Interlocking zona ruang bersama (interference zone)</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 9.C</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tetapkan batas XYZ kubus tumpang tindih dengan margin minimal 50 mm. 2. Sebelum masuk, robot meminta izin (Zone_Req) dan menunggu sinyal aman dari perangkat lain. 3. Segera lepas izin saat keluar penuh dari batas kubus.</p>
@@ -1713,10 +1713,10 @@
   <p>Tidak mencakup desain PLC keselamatan dual-channel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Protokol handshake digital untuk pengambilan dan peletakan aman" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 9.B (<em>Protokol handshake digital untuk pengambilan dan peletakan aman</em>) dan memasok parameter masukan untuk Bab 9.D (<em>Sinkronisasi konveyor: indexed stop versus conveyor tracking</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Interlocking zona ruang bersama (interference zone) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Interlocking zona ruang bersama (interference zone)</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -1737,7 +1737,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Hanya mencakup prinsip integrasi antarmuka encoder dan jendela kerja pada robot.</p>
+  <p><em>v<sub>conv</sub></em> = kecepatan linier konveyor [m/s]; <em>res<sub>enc</sub></em> = resolusi enkoder [pulsa/mm]; <em>t<sub>sync</sub></em> = jendela waktu sinkronisasi tangkap [s]; <em>N<sub>box</sub></em> = kapasitas tumpukan per palet [unit/palet].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tentukan apakah waktu siklus mengizinkan stopper berhenti sejenak. 2. Untuk konveyor bergerak kontinu, pasang encoder pada roller bebas selip dan hitung resolusi pulsa per milimeter. 3. Tetapkan garis start, antre, dan abort window.</p>
@@ -1750,10 +1750,10 @@
   <p>Tidak membahas pengkabelan inverter motor konveyor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Interlocking zona ruang bersama (interference zone)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 9.C (<em>Interlocking zona ruang bersama (interference zone)</em>) dan memasok parameter masukan untuk Bab 9.E (<em>Penanganan alarm, restart, dan pemulihan produksi (recovery)</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Sinkronisasi konveyor: indexed stop versus conveyor tracking tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Tidak mengompensasi jeda latensi kamera/enkoder terhadap kecepatan konveyor saat robot mulai turun menjemput benda kerja bergerak.</p>
 
   </details>
 
@@ -1774,7 +1774,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dibatasi pada integrasi prosedur recovery pada pengontrol robot.</p>
+  <p><em>Penanganan alarm, restart, dan pemulihan produksi (recovery)</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 9.E</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Bedakan alarm ringan (tunggu benda kerja) dan alarm kritis (pintu terbuka/tumbukan). 2. Setelah gangguan teratasi, wajibkan konfirmasi visual sel kosong sebelum reset. 3. Pastikan robot kembali ke posisi Home melalui lintasan naik bebas tabrakan.</p>
@@ -1787,10 +1787,10 @@
   <p>Tidak mencakup arsitektur basis data logging SCADA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Sinkronisasi konveyor: indexed stop versus conveyor tracking" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 9.D (<em>Sinkronisasi konveyor: indexed stop versus conveyor tracking</em>) dan memasok parameter masukan untuk Bab 10.A (<em>Arsitektur alur kerja OLP dari model CAD ke program robot</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Penanganan alarm, restart, dan pemulihan produksi (recovery) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Penanganan alarm, restart, dan pemulihan produksi (recovery)</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -1818,7 +1818,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Berfokus pada prinsip OLP dan RoboDK/simulator vendor; tidak menggantikan panduan tombol antarmuka versi spesifik.</p>
+  <p><em><sup>B</sup>T<sub>T</sub></em> = matriks transformasi homogen 4×4 dari basis robot ke TCP; <em>e<sub>TCP</sub></em> = galat posisi hasil kalibrasi 4-titik [mm]; <em>WObj</em> = sistem koordinat benda kerja (<em>work object</em>); <em>Δt<sub>sim</sub></em> = selisih waktu siklus simulasi terhadap aktual [%].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Impor model CAD dalam satuan milimeter dengan titik asal jelas. 2. Definisikan frame meja, jig, dan TCP tepat sesuai data mekanik. 3. Simulasikan seluruh urutan siklus lalu jalankan post-processor vendor.</p>
@@ -1831,10 +1831,10 @@
   <p>Tidak membahas pemodelan parametrik CAD mekanik tingkat lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Penanganan alarm, restart, dan pemulihan produksi (recovery)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S12].</p>
+  <p>Membangun langsung hasil Bab 9.E (<em>Penanganan alarm, restart, dan pemulihan produksi (recovery)</em>) dan memasok parameter masukan untuk Bab 10.B (<em>Perbandingan RoboDK versus simulator resmi vendor</em>). Rujukan: [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Arsitektur alur kerja OLP dari model CAD ke program robot tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Memakai nilai panjang TCP dari gambar CAD mentah tanpa melakukan kalibrasi 4-titik setelah alat terpasang, sehingga rotasi di sekitar ujung alat melenceng dari pusat kerja.</p>
 
   </details>
 
@@ -1855,7 +1855,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Perbandingan netral berdasarkan kapabilitas teknis umum industri.</p>
+  <p><em>Perbandingan RoboDK versus simulator resmi vendor</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 10.B</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Gunakan simulator multivendor untuk studi tata letak awal atau pabrik yang memakai banyak merek robot. 2. Gunakan simulator resmi vendor untuk validasi akhir waktu siklus eksak, konfigurasi keselamatan, dan uji logika I/O pengontrol.</p>
@@ -1868,10 +1868,10 @@
   <p>Tidak membahas lisensi komersial atau perbandingan harga langganan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Arsitektur alur kerja OLP dari model CAD ke program robot" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S12].</p>
+  <p>Membangun langsung hasil Bab 10.A (<em>Arsitektur alur kerja OLP dari model CAD ke program robot</em>) dan memasok parameter masukan untuk Bab 10.C (<em>Deteksi tabrakan, batas sendi, dan pencegahan singularitas di simulasi</em>). Rujukan: [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Perbandingan RoboDK versus simulator resmi vendor tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Perbandingan RoboDK versus simulator resmi vendor</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -1892,7 +1892,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada metodologi validasi program luring.</p>
+  <p><em><sup>B</sup>T<sub>T</sub></em> = matriks transformasi homogen 4×4 dari basis robot ke TCP; <em>e<sub>TCP</sub></em> = galat posisi hasil kalibrasi 4-titik [mm]; <em>WObj</em> = sistem koordinat benda kerja (<em>work object</em>); <em>Δt<sub>sim</sub></em> = selisih waktu siklus simulasi terhadap aktual [%].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Aktifkan deteksi tabrakan antara lengan, alat, benda kerja, jig, dan pagar. 2. Periksa grafik sudut sendi; beri margin minimal 5°–10° dari batas fisik. 3. Ganti gerakan linier melintasi singularitas menjadi gerakan sendi (MoveJ) di ruang bebas.</p>
@@ -1905,10 +1905,10 @@
   <p>Tidak membahas algoritma pembentuk lintasan optimal RRT*.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Perbandingan RoboDK versus simulator resmi vendor" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S9] [S12].</p>
+  <p>Membangun langsung hasil Bab 10.B (<em>Perbandingan RoboDK versus simulator resmi vendor</em>) dan memasok parameter masukan untuk Bab 10.D (<em>Validasi akurasi OLP terhadap dunia nyata dan kalibrasi stasiun</em>). Rujukan: [S9] [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Deteksi tabrakan, batas sendi, dan pencegahan singularitas di simulasi tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Memakai nilai panjang TCP dari gambar CAD mentah tanpa melakukan kalibrasi 4-titik setelah alat terpasang, sehingga rotasi di sekitar ujung alat melenceng dari pusat kerja.</p>
 
   </details>
 
@@ -1929,7 +1929,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas pengukuran penuh menggunakan laser tracker multi-stasiun.</p>
+  <p><em>RP</em> = keterulangan posisi (<em>pose repeatability</em>) [mm]; <em>AP</em> = akurasi posisi (<em>pose accuracy</em>) [mm]; <em>l̄</em> = rata-rata deviasi jarak terhadap titik centroid [mm]; <em>S<sub>l</sub></em> = simpangan baku jarak uji [mm] untuk <em>N</em> = 30 siklus menurut ISO 9283:1998.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pastikan TCP fisik dan CAD bernilai identik. 2. Kalibrasi ulang posisi jig fisik memakai 3-titik di lokasi. 3. Jalankan uji langkah-demi-langkah (step mode) pada kecepatan 10% untuk memverifikasi celah tabrakan nyata.</p>
@@ -1942,10 +1942,10 @@
   <p>Tidak membahas kompensasi kesalahan termal sendi robot secara otomatis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Deteksi tabrakan, batas sendi, dan pencegahan singularitas di simulasi" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S5] [S12].</p>
+  <p>Membangun langsung hasil Bab 10.C (<em>Deteksi tabrakan, batas sendi, dan pencegahan singularitas di simulasi</em>) dan memasok parameter masukan untuk Bab 10.E (<em>Manajemen versi program dan post-processor</em>). Rujukan: [S5] [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Validasi akurasi OLP terhadap dunia nyata dan kalibrasi stasiun tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menganggap angka keterulangan (<em>repeatability</em>) pada lembar data sama dengan akurasi absolut saat pemrograman luring (<em>offline programming</em>), sehingga posisi jig meleset beberapa milimeter tanpa kalibrasi lapangan.</p>
 
   </details>
 
@@ -1966,7 +1966,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dibatasi pada disiplin pengelolaan berkas program sel robot.</p>
+  <p><em>Manajemen versi program dan post-processor</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 10.E</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Simpan salinan cadangan pengontrol sebelum mengunggah revisi baru. 2. Standarkan penamaan berbasis revisi dan nomor komponen. 3. Catat setiap perubahan offset atau kecepatan pada log sel.</p>
@@ -1979,10 +1979,10 @@
   <p>Tidak membahas alur CI/CD perangkat lunak enterprise.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Validasi akurasi OLP terhadap dunia nyata dan kalibrasi stasiun" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S12].</p>
+  <p>Membangun langsung hasil Bab 10.D (<em>Validasi akurasi OLP terhadap dunia nyata dan kalibrasi stasiun</em>) dan memasok parameter masukan untuk Bab 11.A (<em>Gerak titik-ke-titik (MoveJ / PTP) versus gerak linier (MoveL)</em>). Rujukan: [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Manajemen versi program dan post-processor tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Manajemen versi program dan post-processor</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2010,7 +2010,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembahasan praktis pada level perencanaan lintasan sel.</p>
+  <p><em>Gerak titik-ke-titik (MoveJ / PTP) versus gerak linier (MoveL)</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 11.A</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Gunakan MoveJ pada ruang terbuka antar-stasiun untuk memangkas waktu transit dan menghindari singularitas. 2. Gunakan MoveL hanya saat alat harus bergerak lurus (pendekatan terakhir, mengambil, mengelas, atau melepas).</p>
@@ -2023,10 +2023,10 @@
   <p>Tidak membahas interpolasi spline orde tinggi internal servo.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Manajemen versi program dan post-processor" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S8] [S9].</p>
+  <p>Membangun langsung hasil Bab 10.E (<em>Manajemen versi program dan post-processor</em>) dan memasok parameter masukan untuk Bab 11.B (<em>Gerak sirkular (MoveC) untuk busur, lubang, dan sudut melengkung</em>). Rujukan: [S8] [S9].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Gerak titik-ke-titik (MoveJ / PTP) versus gerak linier (MoveL) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Gerak titik-ke-titik (MoveJ / PTP) versus gerak linier (MoveL)</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2047,7 +2047,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas penurunan persamaan geometri lingkaran 3D lengkap.</p>
+  <p><em>Gerak sirkular (MoveC) untuk busur, lubang, dan sudut melengkung</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 11.B</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pecah lingkaran penuh 360° menjadi minimal dua perintah MoveC masing-masing 180° (atau empat segmen 90°). 2. Jaga jarak titik antara cukup lebar agar tidak memicu kesalahan numerik kolinear.</p>
@@ -2060,10 +2060,10 @@
   <p>Tidak membahas kompensasi kecepatan sudut pada sudut sempit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Gerak titik-ke-titik (MoveJ / PTP) versus gerak linier (MoveL)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S8] [S12].</p>
+  <p>Membangun langsung hasil Bab 11.A (<em>Gerak titik-ke-titik (MoveJ / PTP) versus gerak linier (MoveL)</em>) dan memasok parameter masukan untuk Bab 11.C (<em>Zone data / blending radius untuk gerak kontinu tanpa berhenti</em>). Rujukan: [S8] [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Gerak sirkular (MoveC) untuk busur, lubang, dan sudut melengkung tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Gerak sirkular (MoveC) untuk busur, lubang, dan sudut melengkung</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2084,7 +2084,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Penjelasan konseptual lintas merek tanpa mengikat satu sintaks pabrikan.</p>
+  <p><em>Zone data / blending radius untuk gerak kontinu tanpa berhenti</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 11.C</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pasang titik fine hanya pada posisi kontak fisik (ambil, letak, titik baca kamera). 2. Terapkan zone/CNT sedang (misalnya 20–50 mm atau CNT50–100) pada titik lewat udara agar akselerasi/deselerasi mulus.</p>
@@ -2097,10 +2097,10 @@
   <p>Tidak membahas teori filter pemulusan jerk orde lima.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Gerak sirkular (MoveC) untuk busur, lubang, dan sudut melengkung" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S9] [S12].</p>
+  <p>Membangun langsung hasil Bab 11.B (<em>Gerak sirkular (MoveC) untuk busur, lubang, dan sudut melengkung</em>) dan memasok parameter masukan untuk Bab 11.D (<em>Pengaturan kecepatan, percepatan, dan kompensasi beban (payload data)</em>). Rujukan: [S9] [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Zone data / blending radius untuk gerak kontinu tanpa berhenti tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Zone data / blending radius untuk gerak kontinu tanpa berhenti</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2121,7 +2121,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada penyetelan parameter kontroler sel.</p>
+  <p><em>Pengaturan kecepatan, percepatan, dan kompensasi beban (payload data)</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 11.D</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Masukkan massa total aktual (end-effector + benda kerja) ke tabel tool/payload. 2. Gunakan rutin identifikasi beban otomatis pabrikan bila tersedia. 3. Bedakan nilai payload saat membawa benda dan saat kembali kosong.</p>
@@ -2134,10 +2134,10 @@
   <p>Tidak membahas penyetelan gain PID arus servo motor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Zone data / blending radius untuk gerak kontinu tanpa berhenti" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S5] [S9].</p>
+  <p>Membangun langsung hasil Bab 11.C (<em>Zone data / blending radius untuk gerak kontinu tanpa berhenti</em>) dan memasok parameter masukan untuk Bab 11.E (<em>Pertimbangan keausan, kebisingan, dan konsumsi energi lintasan</em>). Rujukan: [S5] [S9].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Pengaturan kecepatan, percepatan, dan kompensasi beban (payload data) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Pengaturan kecepatan, percepatan, dan kompensasi beban (payload data)</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2158,7 +2158,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada efisiensi operasi lantai pabrik.</p>
+  <p><em>Pertimbangan keausan, kebisingan, dan konsumsi energi lintasan</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 11.E</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Jika robot selesai lebih cepat dari takt time lini lalu menganggur menunggu mesin, turunkan override kecepatan (misalnya dari 100% ke 75%). 2. Catat penurunan arus motor dan kenaikan kestabilan siklus.</p>
@@ -2171,10 +2171,10 @@
   <p>Tidak membahas audit harmonisa listrik pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Pengaturan kecepatan, percepatan, dan kompensasi beban (payload data)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 11.D (<em>Pengaturan kecepatan, percepatan, dan kompensasi beban (payload data)</em>) dan memasok parameter masukan untuk Bab 12.A (<em>Anatomi siklus pick-and-place 8 segmen</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Pertimbangan keausan, kebisingan, dan konsumsi energi lintasan tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Pertimbangan keausan, kebisingan, dan konsumsi energi lintasan</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2202,7 +2202,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada analisis operasi standar pick-and-place.</p>
+  <p><em>Sel robot</em> = kesatuan manipulator, kontroler, <em>end-effector</em>, jig benda kerja, dan sistem pengaman sesuai ISO 10218-2:2025; <em>TCP</em> (<em>Tool Center Point</em>) = titik acuan kerja di ujung alat [mm]; <em>DOF</em> = jumlah derajat kebebasan sendi robot.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Ukur atau simulasikan tiap segmen waktu. 2. Identifikasi segmen terpanjang untuk dioptimalkan terlebih dahulu (jarak transit, kecepatan katup, atau radius blending).</p>
@@ -2215,10 +2215,10 @@
   <p>Tidak membahas optimasi dinamika robot delta paralel secara matematis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Pertimbangan keausan, kebisingan, dan konsumsi energi lintasan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 11.E (<em>Pertimbangan keausan, kebisingan, dan konsumsi energi lintasan</em>) dan memasok parameter masukan untuk Bab 12.B (<em>Penanganan benda acak dengan bantuan visi 2D</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Anatomi siklus pick-and-place 8 segmen tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menentukan spesifikasi manipulator lebih dahulu tanpa mengunci massa <em>end-effector</em>, jalur kabel, dan ruang servis di sekitar jig sehingga sel gagal memenuhi waktu siklus atau jangkauan kerja.</p>
 
   </details>
 
@@ -2239,7 +2239,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada integrasi aplikasi; tidak membahas pemrograman deteksi fitur citra.</p>
+  <p><em>FOV</em> = bidang pandang kamera [mm × mm]; <em>res</em> = resolusi piksel efektif [mm/px]; <em>F<sub>z</sub>, T<sub>z</sub></em> = gaya dan torsi sumbu sensor pergelangan [N, N·m]; <em>f<sub>s</sub></em> = frekuensi cuplik sinyal [Hz].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Atur pencahayaan LED terisolasi dari lampu pabrik atau sinar matahari jendela. 2. Kunci posisi fokus lensa. 3. Pastikan robot hanya mengambil benda yang memiliki orientasi bebas tabrakan rahang.</p>
@@ -2252,10 +2252,10 @@
   <p>Tidak mencakup bin-picking 3D berbasis awan titik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Anatomi siklus pick-and-place 8 segmen" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 12.A (<em>Anatomi siklus pick-and-place 8 segmen</em>) dan memasok parameter masukan untuk Bab 12.C (<em>Desain fixture umpan dan buffer untuk menjaga kelancaran siklus</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Penanganan benda acak dengan bantuan visi 2D tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Membiarkan pencahayaan sekitar pabrik masuk langsung ke FOV kamera tanpa pelindung lampu/filter sehingga akurasi deteksi posisi berubah antara sif siang dan malam.</p>
 
   </details>
 
@@ -2276,7 +2276,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas perancangan getaran pegas internal bowl feeder.</p>
+  <p><em>Desain fixture umpan dan buffer untuk menjaga kelancaran siklus</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 12.C</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung kapasitas buffer minimal untuk menutup durasi isi ulang operator (misalnya 3–5 menit). 2. Letakkan sensor pengawas agar sistem peringatan aktif sebelum lini berhenti total.</p>
@@ -2289,10 +2289,10 @@
   <p>Tidak membahas simulasi antrean kejadian diskrit kompleks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Penanganan benda acak dengan bantuan visi 2D" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 12.B (<em>Penanganan benda acak dengan bantuan visi 2D</em>) dan memasok parameter masukan untuk Bab 12.D (<em>Dual-gripper dan multi-pick untuk menggandakan throughput</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Desain fixture umpan dan buffer untuk menjaga kelancaran siklus tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Desain fixture umpan dan buffer untuk menjaga kelancaran siklus</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2313,7 +2313,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dibatasi pada konsep aplikasi sel pick-and-place.</p>
+  <p><em>s<sub>stroke</sub></em> = langkah buka-tutup rahang per jari [mm]; <em>F<sub>grip</sub></em> = gaya jepit nominal pada titik referensi jari [N]; <em>L<sub>arm</sub></em> = jarak titik kontak benda dari sumbu rahang [mm]; <em>t<sub>act</sub></em> = waktu aktuasi buka/tutup [s].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung waktu transit relatif terhadap waktu tutup/buka gripper. 2. Apabila transit mendominasi lebih dari 50% siklus, uji kelayakan gripper ganda.</p>
@@ -2326,10 +2326,10 @@
   <p>Tidak membahas desain pneumatik katup majemuk internal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Desain fixture umpan dan buffer untuk menjaga kelancaran siklus" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
+  <p>Membangun langsung hasil Bab 12.C (<em>Desain fixture umpan dan buffer untuk menjaga kelancaran siklus</em>) dan memasok parameter masukan untuk Bab 12.E (<em>Penjaminan mutu dan penanganan kegagalan tangkap (drop/miss pick)</em>). Rujukan: [S10] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Dual-gripper dan multi-pick untuk menggandakan throughput tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Merancang jari gripper terlalu panjang melebihi batas lengan momen rekomendasi pabrikan sehingga pin panduan cepat aus dan gaya jepit aktual turun di bawah kebutuhan.</p>
 
   </details>
 
@@ -2350,7 +2350,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas statistik SPC mutu pabrik.</p>
+  <p><em>Penjaminan mutu dan penanganan kegagalan tangkap (drop/miss pick)</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 12.E</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Periksa sinyal konfirmasi segera setelah pengangkatan awal 30 mm. 2. Jika gagal, kembalikan ke posisi tunggu atau tandai sebagai miss-pick lalu coba ambil benda berikutnya. 3. Hentikan sel dan panggil operator setelah 3 kegagalan beruntun.</p>
@@ -2363,10 +2363,10 @@
   <p>Tidak membahas algoritma pembelajaran mesin prediksi kerusakan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Dual-gripper dan multi-pick untuk menggandakan throughput" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
+  <p>Membangun langsung hasil Bab 12.D (<em>Dual-gripper dan multi-pick untuk menggandakan throughput</em>) dan memasok parameter masukan untuk Bab 13.A (<em>Pemilihan pola lapisan (layer pattern) dan stabilitas tumpukan</em>). Rujukan: [S10] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Penjaminan mutu dan penanganan kegagalan tangkap (drop/miss pick) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Penjaminan mutu dan penanganan kegagalan tangkap (drop/miss pick)</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2394,7 +2394,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada aplikasi palletizing karton dan karung standar.</p>
+  <p><em>Pemilihan pola lapisan (layer pattern) dan stabilitas tumpukan</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 13.A</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tentukan dimensi kotak (P×L×T) dan ukuran palet (misalnya 1.200×1.000 mm). 2. Rancang lapisan ganjil dan genap bersilang bila memungkinkan untuk mengunci beban. 3. Pastikan tidak ada kotak yang menjorok keluar batas palet (overhang).</p>
@@ -2407,10 +2407,10 @@
   <p>Tidak membahas uji ketahanan kotak kardus standar ECT/BCT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Penjaminan mutu dan penanganan kegagalan tangkap (drop/miss pick)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 12.E (<em>Penjaminan mutu dan penanganan kegagalan tangkap (drop/miss pick)</em>) dan memasok parameter masukan untuk Bab 13.B (<em>Perhitungan waktu siklus, tukar palet, dan kapasitas palletizing</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Pemilihan pola lapisan (layer pattern) dan stabilitas tumpukan tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Pemilihan pola lapisan (layer pattern) dan stabilitas tumpukan</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2431,7 +2431,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Menggunakan nilai laju siklus rata-rata terukur.</p>
+  <p><em>t<sub>c</sub></em> = waktu siklus bersih per unit [s/unit]; <em>T<sub>takt</sub></em> = laju permintaan lini [s/unit]; <em>Q<sub>shift</sub></em> = keluaran per giliran kerja [unit/shift]; <em>CAPEX</em> = investasi modal awal [Rp]; <em>ΔOpex</em> = penghematan biaya operasi tahunan [Rp/tahun]; <em>PP</em> = <em>Payback Period</em> [tahun].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>T_palet = N_kotak × t_siklus + t_tukar_palet. Laju palet per jam = 3.600 / T_palet (dalam satuan detik).</p>
@@ -2444,10 +2444,10 @@
   <p>Tidak membahas penjadwalan armada forklift gudang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Pemilihan pola lapisan (layer pattern) dan stabilitas tumpukan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 13.A (<em>Pemilihan pola lapisan (layer pattern) dan stabilitas tumpukan</em>) dan memasok parameter masukan untuk Bab 13.C (<em>Robot palletizer khusus 4-sumbu versus robot 6-sumbu</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Perhitungan waktu siklus, tukar palet, dan kapasitas palletizing tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menghitung <em>Payback Period</em> hanya dari harga unit robot dengan mengabaikan biaya pagar pengaman, PLC keselamatan, instalasi utilitas, pelatihan operator, dan revisi jig.</p>
 
   </details>
 
@@ -2468,7 +2468,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada pemilihan perangkat di lantai pabrik.</p>
+  <p><em>v<sub>conv</sub></em> = kecepatan linier konveyor [m/s]; <em>res<sub>enc</sub></em> = resolusi enkoder [pulsa/mm]; <em>t<sub>sync</sub></em> = jendela waktu sinkronisasi tangkap [s]; <em>N<sub>box</sub></em> = kapasitas tumpukan per palet [unit/palet].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Bila seluruh operasi hanya angkat-putar vertikal di bidang datar, pertimbangkan palletizer 4-sumbu. 2. Bila produk perlu dibalik, disusun miring, atau menangani banyak jenis barang campur, pilih robot 6-sumbu.</p>
@@ -2481,10 +2481,10 @@
   <p>Tidak membahas analisis kinematika linkage paralel empat batang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Perhitungan waktu siklus, tukar palet, dan kapasitas palletizing" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 13.B (<em>Perhitungan waktu siklus, tukar palet, dan kapasitas palletizing</em>) dan memasok parameter masukan untuk Bab 13.D (<em>Gripper khusus palletizing: vakum, rahang jepit, dan garpu (fork)</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Robot palletizer khusus 4-sumbu versus robot 6-sumbu tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Tidak mengompensasi jeda latensi kamera/enkoder terhadap kecepatan konveyor saat robot mulai turun menjemput benda kerja bergerak.</p>
 
   </details>
 
@@ -2505,7 +2505,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembahasan prinsip aplikasi; bukan desain struktur gripper khusus.</p>
+  <p><em>s<sub>stroke</sub></em> = langkah buka-tutup rahang per jari [mm]; <em>F<sub>grip</sub></em> = gaya jepit nominal pada titik referensi jari [N]; <em>L<sub>arm</sub></em> = jarak titik kontak benda dari sumbu rahang [mm]; <em>t<sub>act</sub></em> = waktu aktuasi buka/tutup [s].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Periksa kekuatan lem tutup karton atas sebelum memakai vakum. 2. Untuk karung berpori atau lentur, gunakan garpu penopang bawah dengan penekan atas (top presser) agar tidak sobek.</p>
@@ -2518,10 +2518,10 @@
   <p>Tidak mencakup desain ejektor pneumatik internal foam gripper.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Robot palletizer khusus 4-sumbu versus robot 6-sumbu" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
+  <p>Membangun langsung hasil Bab 13.C (<em>Robot palletizer khusus 4-sumbu versus robot 6-sumbu</em>) dan memasok parameter masukan untuk Bab 13.E (<em>Depalletizing dan tantangan variasi posisi lapisan</em>). Rujukan: [S10] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Gripper khusus palletizing: vakum, rahang jepit, dan garpu (fork) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Merancang jari gripper terlalu panjang melebihi batas lengan momen rekomendasi pabrikan sehingga pin panduan cepat aus dan gaya jepit aktual turun di bawah kebutuhan.</p>
 
   </details>
 
@@ -2542,7 +2542,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak mencakup sistem deteksi 3D pembelajaran dalam untuk mixed-SKU kompleks.</p>
+  <p><em>v<sub>conv</sub></em> = kecepatan linier konveyor [m/s]; <em>res<sub>enc</sub></em> = resolusi enkoder [pulsa/mm]; <em>t<sub>sync</sub></em> = jendela waktu sinkronisasi tangkap [s]; <em>N<sub>box</sub></em> = kapasitas tumpukan per palet [unit/palet].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pasang sensor jarak pada end-effector untuk mendeteksi permukaan aktual lapisan atas. 2. Kurangi kecepatan pendekatan menjadi di bawah 150 mm/s saat jarak sisa kurang dari 80 mm. 3. Hentikan siklus bila kemiringan tumpukan melampaui toleransi.</p>
@@ -2555,10 +2555,10 @@
   <p>Tidak membahas algoritma visi 3D segmentasi kotak acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Gripper khusus palletizing: vakum, rahang jepit, dan garpu (fork)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 13.D (<em>Gripper khusus palletizing: vakum, rahang jepit, dan garpu (fork)</em>) dan memasok parameter masukan untuk Bab 14.A (<em>Konfigurasi sel pengelasan robot dan peran positioner</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Depalletizing dan tantangan variasi posisi lapisan tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Tidak mengompensasi jeda latensi kamera/enkoder terhadap kecepatan konveyor saat robot mulai turun menjemput benda kerja bergerak.</p>
 
   </details>
 
@@ -2586,7 +2586,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Berfokus pada tata letak dan integrasi sel; TIDAK membahas metalurgi, pemilihan gas, atau parameter pengelasan detail (ranah rumpun Pengelasan dan Penyambungan).</p>
+  <p><em>Payload</em> (<em>m<sub>max</sub></em>) = massa total maksimum beban dan EOAT [kg]; <em>reach</em> (<em>R<sub>max</sub></em>) = jangkauan horizontal maksimum pergelangan [mm]; <em>S<sub>env</sub></em> = selubung kerja (<em>workspace envelope</em>) [m³].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Rancang akses torch pada sudut bebas tabrakan terhadap klem jig. 2. Tempatkan tirai PVC hijau/merah pelindung radiasi busur di seluruh sisi pandang operator. 3. Gunakan meja putar 2-stasiun agar operator memuat di sisi aman sambil robot mengelas di sisi tertutup.</p>
@@ -2599,10 +2599,10 @@
   <p>Tidak membahas parameter arus, tegangan, WPS, atau uji cacat lasan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Depalletizing dan tantangan variasi posisi lapisan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 13.E (<em>Depalletizing dan tantangan variasi posisi lapisan</em>) dan memasok parameter masukan untuk Bab 14.B (<em>Penanganan toleransi jig dan sistem pelacak kampuh dasar</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Konfigurasi sel pengelasan robot dan peran positioner tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Memilih robot SCARA untuk tugas yang memerlukan orientasi ruang 6-DOF, atau memakai robot 6-aksis berkapasitas besar untuk <em>pick-and-place</em> datar cepat yang justru memperburuk inersia dan konsumsi daya.</p>
 
   </details>
 
@@ -2623,7 +2623,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada prinsip koreksi posisi robot; bukan kimia pengelasan.</p>
+  <p><em>Penanganan toleransi jig dan sistem pelacak kampuh dasar</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 14.B</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Lakukan touch sensing pada 2–3 titik referensi bila toleransi potong pelat lebih besar dari ±0,5 mm. 2. Terapkan offset hasil bacaan ke koordinat blok program berikutnya.</p>
@@ -2636,10 +2636,10 @@
   <p>Tidak membahas pemrosesan sinyal sensor laser pelacak kampuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Konfigurasi sel pengelasan robot dan peran positioner" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 14.A (<em>Konfigurasi sel pengelasan robot dan peran positioner</em>) dan memasok parameter masukan untuk Bab 14.C (<em>Arsitektur sel pengecatan (painting) dan area berbahaya ATEX/IECEx</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Penanganan toleransi jig dan sistem pelacak kampuh dasar tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Penanganan toleransi jig dan sistem pelacak kampuh dasar</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2660,7 +2660,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada aspek integrasi keselamatan sel pengecatan.</p>
+  <p><em>Arsitektur sel pengecatan (painting) dan area berbahaya ATEX/IECEx</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 14.C</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Verifikasi sertifikasi zona ledakan (ATEX/IECEx) seluruh perangkat di dalam booth. 2. Pasang sistem pemantauan tekanan udara buang dan aliran laminar ke bawah (downdraft). 3. Jaga kabel listrik dan selang cat tetap terpisah.</p>
@@ -2673,10 +2673,10 @@
   <p>Tidak membahas kimia formulasi cat atau viskositas pelarut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Penanganan toleransi jig dan sistem pelacak kampuh dasar" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 14.B (<em>Penanganan toleransi jig dan sistem pelacak kampuh dasar</em>) dan memasok parameter masukan untuk Bab 14.D (<em>Perencanaan lintasan pengecatan: overlap, jarak semprot, dan kecepatan konstan</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Arsitektur sel pengecatan (painting) dan area berbahaya ATEX/IECEx tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Arsitektur sel pengecatan (painting) dan area berbahaya ATEX/IECEx</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2697,7 +2697,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada geometri lintasan robot tanpa mendalami uji gloss/adhesi kimia.</p>
+  <p><em>Perencanaan lintasan pengecatan: overlap, jarak semprot, dan kecepatan konstan</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 14.D</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Mulai dan akhiri gerakan di luar tepi panel agar fase akselerasi tidak menimbulkan genangan cat. 2. Gunakan pemicu ON/OFF katup tepat pada garis tepi panel.</p>
@@ -2710,10 +2710,10 @@
   <p>Tidak membahas sistem pemulihan serbuk powder coating.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Arsitektur sel pengecatan (painting) dan area berbahaya ATEX/IECEx" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 14.C (<em>Arsitektur sel pengecatan (painting) dan area berbahaya ATEX/IECEx</em>) dan memasok parameter masukan untuk Bab 14.E (<em>Ekstraksi asap, pengelolaan limbah filter, dan perlindungan sensor</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Perencanaan lintasan pengecatan: overlap, jarak semprot, dan kecepatan konstan tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Perencanaan lintasan pengecatan: overlap, jarak semprot, dan kecepatan konstan</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2734,7 +2734,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak mencakup desain cerobong emisi lingkungan makro.</p>
+  <p><em>Ekstraksi asap, pengelolaan limbah filter, dan perlindungan sensor</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 14.E</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pasang sakelar perbedaan tekanan pada filter booth atau penghisap asap. 2. Jadwalkan pembersihan lapisan residu mudah terbakar di lantai dan dinding booth setiap akhir minggu.</p>
@@ -2747,10 +2747,10 @@
   <p>Tidak membahas regulasi baku mutu udara ambien regional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Perencanaan lintasan pengecatan: overlap, jarak semprot, dan kecepatan konstan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 14.D (<em>Perencanaan lintasan pengecatan: overlap, jarak semprot, dan kecepatan konstan</em>) dan memasok parameter masukan untuk Bab 15.A (<em>Karakteristik siklus machine tending dan rasio utilisasi</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Ekstraksi asap, pengelolaan limbah filter, dan perlindungan sensor tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Ekstraksi asap, pengelolaan limbah filter, dan perlindungan sensor</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2778,7 +2778,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Menggunakan model deterministik dasar tingkat sel.</p>
+  <p><em>t<sub>scan</sub></em> = waktu pindai siklus PLC [ms]; <em>t<sub>lat</sub></em> = latensi komunikasi <em>fieldbus</em> [ms]; <em>DI/DO</em> = sinyal digital masuk/keluar 24 VDC; <em>watchdog</em> = penghitung detak pengawas koneksi aktif [ms].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>T_sel = T_mesin + T_tukar. Utilisasi mesin = T_mesin / T_sel dan utilisasi robot = T_tukar / T_sel.</p>
@@ -2791,10 +2791,10 @@
   <p>Tidak membahas algoritma penjadwalan antrean stokastik pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Ekstraksi asap, pengelolaan limbah filter, dan perlindungan sensor" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 14.E (<em>Ekstraksi asap, pengelolaan limbah filter, dan perlindungan sensor</em>) dan memasok parameter masukan untuk Bab 15.B (<em>Dual-gripper untuk memangkas waktu tunggu pintu mesin CNC</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Karakteristik siklus machine tending dan rasio utilisasi tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Mengabaikan mekanisme <em>watchdog</em> dan status <em>handshake</em> saat terjadi gangguan jaringan sehingga robot terus melanjutkan gerakan terakhir tanpa menunggu izin ulang dari PLC sel.</p>
 
   </details>
 
@@ -2815,7 +2815,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dibatasi pada integrasi mekanik dual-gripper pada pergelangan robot.</p>
+  <p><em>s<sub>stroke</sub></em> = langkah buka-tutup rahang per jari [mm]; <em>F<sub>grip</sub></em> = gaya jepit nominal pada titik referensi jari [N]; <em>L<sub>arm</sub></em> = jarak titik kontak benda dari sumbu rahang [mm]; <em>t<sub>act</sub></em> = waktu aktuasi buka/tutup [s].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Ambil bahan mentah di meja umpan dengan Rahang A. 2. Masuk ke CNC, ambil benda jadi dengan Rahang B. 3. Putar sumbu 6 sebesar 180° dan masukkan bahan mentah dengan Rahang A.</p>
@@ -2828,10 +2828,10 @@
   <p>Tidak membahas perancangan internal mekanisme putar rahang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Karakteristik siklus machine tending dan rasio utilisasi" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
+  <p>Membangun langsung hasil Bab 15.A (<em>Karakteristik siklus machine tending dan rasio utilisasi</em>) dan memasok parameter masukan untuk Bab 15.C (<em>Antarmuka pintu otomatis, cekam chuck/ragum, dan air blow</em>). Rujukan: [S10] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Dual-gripper untuk memangkas waktu tunggu pintu mesin CNC tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Merancang jari gripper terlalu panjang melebihi batas lengan momen rekomendasi pabrikan sehingga pin panduan cepat aus dan gaya jepit aktual turun di bawah kebutuhan.</p>
 
   </details>
 
@@ -2852,7 +2852,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada syarat urutan antarmuka; tidak membahas penulisan kode PLC/CNC.</p>
+  <p><em>Antarmuka pintu otomatis, cekam chuck/ragum, dan air blow</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 15.C</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Konfirmasi spindel berhenti total dan pintu terbuka penuh. 2. Aktifkan semburan udara pembersih geram pada permukaan referensi. 3. Tunggu sinyal cekam tertutup penuh sebelum gripper membuka rahang.</p>
@@ -2865,10 +2865,10 @@
   <p>Tidak mencakup pemrograman G-code mesin CNC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Dual-gripper untuk memangkas waktu tunggu pintu mesin CNC" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 15.B (<em>Dual-gripper untuk memangkas waktu tunggu pintu mesin CNC</em>) dan memasok parameter masukan untuk Bab 15.D (<em>Integrasi dengan mesin injeksi plastik dan press stamping</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Antarmuka pintu otomatis, cekam chuck/ragum, dan air blow tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Antarmuka pintu otomatis, cekam chuck/ragum, dan air blow</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2889,7 +2889,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Penjelasan konseptual batas integrasi robot.</p>
+  <p><em>Integrasi dengan mesin injeksi plastik dan press stamping</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 15.D</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pastikan izin masuk menggunakan interlock langsung cetakan terbuka (tidak hanya timer). 2. Gunakan pelindung suhu pada jari gripper plastik panas atau vakum silikon tahan panas.</p>
@@ -2902,10 +2902,10 @@
   <p>Tidak membahas parameter suhu barel dan tekanan injeksi plastik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Antarmuka pintu otomatis, cekam chuck/ragum, dan air blow" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 15.C (<em>Antarmuka pintu otomatis, cekam chuck/ragum, dan air blow</em>) dan memasok parameter masukan untuk Bab 15.E (<em>Penempatan laci/rak bahan (drawer system) dan operasi tanpa awak</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Integrasi dengan mesin injeksi plastik dan press stamping tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Integrasi dengan mesin injeksi plastik dan press stamping</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2926,7 +2926,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas manajemen ERP gudang otomatis.</p>
+  <p><em>Penempatan laci/rak bahan (drawer system) dan operasi tanpa awak</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 15.E</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung kapasitas total rak terhadap durasi satu shift malam (misalnya 8 jam). 2. Sediakan slot khusus komponen reject jika terintegrasi pengukur dimensi.</p>
@@ -2939,10 +2939,10 @@
   <p>Tidak mencakup sistem pengenalan suara atau dasbor SCADA jarak jauh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Integrasi dengan mesin injeksi plastik dan press stamping" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 15.D (<em>Integrasi dengan mesin injeksi plastik dan press stamping</em>) dan memasok parameter masukan untuk Bab 16.A (<em>Metode pemecahan waktu siklus dan diagram Gantt sel</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Penempatan laci/rak bahan (drawer system) dan operasi tanpa awak tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Penempatan laci/rak bahan (drawer system) dan operasi tanpa awak</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -2970,7 +2970,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Berfokus pada analisis rekayasa industri di tingkat sel.</p>
+  <p><em>t<sub>c</sub></em> = waktu siklus bersih per unit [s/unit]; <em>T<sub>takt</sub></em> = laju permintaan lini [s/unit]; <em>Q<sub>shift</sub></em> = keluaran per giliran kerja [unit/shift]; <em>CAPEX</em> = investasi modal awal [Rp]; <em>ΔOpex</em> = penghematan biaya operasi tahunan [Rp/tahun]; <em>PP</em> = <em>Payback Period</em> [tahun].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Catat awal dan akhir setiap sub-kegiatan minimal 10 siklus berturut-turut. 2. Plot pada diagram Gantt horizontal. 3. Cari jalur kritis (critical path) yang menentukan total waktu siklus sel.</p>
@@ -2983,10 +2983,10 @@
   <p>Tidak membahas perangkat lunak simulasi lini pabrik diskrit skala besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Penempatan laci/rak bahan (drawer system) dan operasi tanpa awak" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 15.E (<em>Penempatan laci/rak bahan (drawer system) dan operasi tanpa awak</em>) dan memasok parameter masukan untuk Bab 16.B (<em>Menentukan bottleneck dan batas throughput efektif</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Metode pemecahan waktu siklus dan diagram Gantt sel tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menghitung <em>Payback Period</em> hanya dari harga unit robot dengan mengabaikan biaya pagar pengaman, PLC keselamatan, instalasi utilitas, pelatihan operator, dan revisi jig.</p>
 
   </details>
 
@@ -3007,7 +3007,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas peramalan permintaan pasar.</p>
+  <p><em>Menentukan bottleneck dan batas throughput efektif</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 16.B</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Throughput_efektif = (3.600 / T_bottleneck) × OEE. Bila T_bottleneck lebih besar dari takt time pelanggan, kapasitas tidak memenuhi target.</p>
@@ -3020,10 +3020,10 @@
   <p>Tidak mencakup kalkulasi beban pajak atau biaya tenaga kerja lintas negara.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Metode pemecahan waktu siklus dan diagram Gantt sel" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 16.A (<em>Metode pemecahan waktu siklus dan diagram Gantt sel</em>) dan memasok parameter masukan untuk Bab 16.C (<em>Strategi sistematis memangkas waktu siklus sebesar 10%–30%</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Menentukan bottleneck dan batas throughput efektif tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Menentukan bottleneck dan batas throughput efektif</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -3044,7 +3044,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Hanya menargetkan optimasi yang tidak melampaui batas spesifikasi pabrikan.</p>
+  <p><em>t<sub>c</sub></em> = waktu siklus bersih per unit [s/unit]; <em>T<sub>takt</sub></em> = laju permintaan lini [s/unit]; <em>Q<sub>shift</sub></em> = keluaran per giliran kerja [unit/shift]; <em>CAPEX</em> = investasi modal awal [Rp]; <em>ΔOpex</em> = penghematan biaya operasi tahunan [Rp/tahun]; <em>PP</em> = <em>Payback Period</em> [tahun].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Terapkan satu perubahan dalam satu waktu, lalu ukur ulang rata-rata 10 siklus berturut-turut dan catat perubahan arus/suhu motor untuk memastikan tidak ada kelebihan beban.</p>
@@ -3057,10 +3057,10 @@
   <p>Tidak mencakup modifikasi perangkat keras motor servo.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Menentukan bottleneck dan batas throughput efektif" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11] [S12].</p>
+  <p>Membangun langsung hasil Bab 16.B (<em>Menentukan bottleneck dan batas throughput efektif</em>) dan memasok parameter masukan untuk Bab 16.D (<em>Menghitung OEE khusus sel robot industri</em>). Rujukan: [S11] [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Strategi sistematis memangkas waktu siklus sebesar 10%–30% tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menghitung <em>Payback Period</em> hanya dari harga unit robot dengan mengabaikan biaya pagar pengaman, PLC keselamatan, instalasi utilitas, pelatihan operator, dan revisi jig.</p>
 
   </details>
 
@@ -3081,7 +3081,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada pengukuran teknis tingkat sel.</p>
+  <p><em>t<sub>c</sub></em> = waktu siklus bersih per unit [s/unit]; <em>T<sub>takt</sub></em> = laju permintaan lini [s/unit]; <em>Q<sub>shift</sub></em> = keluaran per giliran kerja [unit/shift]; <em>CAPEX</em> = investasi modal awal [Rp]; <em>ΔOpex</em> = penghematan biaya operasi tahunan [Rp/tahun]; <em>PP</em> = <em>Payback Period</em> [tahun].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>OEE = Availability × Performance × Quality. Availability = Waktu_Jalan / Waktu_Terencana; Performance = (Jumlah_Total × T_ideal) / Waktu_Jalan; Quality = Jumlah_Baik / Jumlah_Total.</p>
@@ -3094,10 +3094,10 @@
   <p>Tidak membahas integrasi pelaporan ERP keuangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Strategi sistematis memangkas waktu siklus sebesar 10%–30%" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 16.C (<em>Strategi sistematis memangkas waktu siklus sebesar 10%–30%</em>) dan memasok parameter masukan untuk Bab 16.E (<em>Evaluasi kelayakan tekno-ekonomi (ROI dan Payback Period sederhana)</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Menghitung OEE khusus sel robot industri tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Menghitung OEE khusus sel robot industri</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -3118,7 +3118,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ilustrasi perhitungan rekayasa sederhana tanpa perhitungan NPV/IRR pajak.</p>
+  <p><em>t<sub>c</sub></em> = waktu siklus bersih per unit [s/unit]; <em>T<sub>takt</sub></em> = laju permintaan lini [s/unit]; <em>Q<sub>shift</sub></em> = keluaran per giliran kerja [unit/shift]; <em>CAPEX</em> = investasi modal awal [Rp]; <em>ΔOpex</em> = penghematan biaya operasi tahunan [Rp/tahun]; <em>PP</em> = <em>Payback Period</em> [tahun].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Jumlahkan seluruh biaya investasi awal hingga serah terima SAT (jangan hanya harga unit robot). 2. Kurangkan biaya perawatan tahunan dari penghematan kotor tahunan. 3. Hitung titik impas dalam satuan tahun.</p>
@@ -3131,10 +3131,10 @@
   <p>Tidak membahas skema sewa pembiayaan atau insentif pajak korporasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Menghitung OEE khusus sel robot industri" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
+  <p>Membangun langsung hasil Bab 16.D (<em>Menghitung OEE khusus sel robot industri</em>) dan memasok parameter masukan untuk Bab 17.A (<em>Pelaksanaan Factory Acceptance Test (FAT) yang ketat</em>). Rujukan: [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Evaluasi kelayakan tekno-ekonomi (ROI dan Payback Period sederhana) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menghitung <em>Payback Period</em> hanya dari harga unit robot dengan mengabaikan biaya pagar pengaman, PLC keselamatan, instalasi utilitas, pelatihan operator, dan revisi jig.</p>
 
   </details>
 
@@ -3162,7 +3162,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Berfokus pada prosedur teknis penerimaan sel robot.</p>
+  <p><em>Pelaksanaan Factory Acceptance Test (FAT) yang ketat</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 17.A</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Jalankan daftar periksa uji satu per satu bersama wakil pelanggan. 2. Uji setiap kondisi gagal (putus udara, benda hilang, pintu dibuka paksa). 3. Dokumentasikan foto dan video nilai throughput aktual.</p>
@@ -3175,10 +3175,10 @@
   <p>Tidak membahas klausul denda keterlambatan kontrak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Evaluasi kelayakan tekno-ekonomi (ROI dan Payback Period sederhana)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 16.E (<em>Evaluasi kelayakan tekno-ekonomi (ROI dan Payback Period sederhana)</em>) dan memasok parameter masukan untuk Bab 17.B (<em>Instalasi lokasi dan Site Acceptance Test (SAT)</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Pelaksanaan Factory Acceptance Test (FAT) yang ketat tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Pelaksanaan Factory Acceptance Test (FAT) yang ketat</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -3199,7 +3199,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak mencakup prosedur pengecoran pondasi beton baru.</p>
+  <p><em>Instalasi lokasi dan Site Acceptance Test (SAT)</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 17.B</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Kencangkan baut angkur sesuai torsi spesifikasi dan beri tanda cat garis (witness mark). 2. Lakukan uji ulang jarak aman ISO 13855 karena lantai lokasi dapat memengaruhi waktu henti atau pantulan cahaya. 3. Jalankan uji produksi penuh bersama operator asli.</p>
@@ -3212,10 +3212,10 @@
   <p>Tidak membahas perizinan bangunan pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Pelaksanaan Factory Acceptance Test (FAT) yang ketat" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 17.A (<em>Pelaksanaan Factory Acceptance Test (FAT) yang ketat</em>) dan memasok parameter masukan untuk Bab 17.C (<em>Panduan diagnostik gangguan umum pada end-effector dan sel</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Instalasi lokasi dan Site Acceptance Test (SAT) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Instalasi lokasi dan Site Acceptance Test (SAT)</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -3236,7 +3236,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada langkah pemecahan masalah tingkat teknisi perawatan sel.</p>
+  <p><em>Panduan diagnostik gangguan umum pada end-effector dan sel</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 17.C</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Amati kode alarm dan simpan tangkapan layar sebelum melakukan reset. 2. Periksa kondisi fisik (tekanan udara, selang terlipat, sensor kotor) sebelum mengubah angka program. 3. Uji satu subsistem terisolasi untuk memastikan akar masalah.</p>
@@ -3249,10 +3249,10 @@
   <p>Tidak membahas perbaikan papan sirkuit daya pengontrol servo.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Instalasi lokasi dan Site Acceptance Test (SAT)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
+  <p>Membangun langsung hasil Bab 17.B (<em>Instalasi lokasi dan Site Acceptance Test (SAT)</em>) dan memasok parameter masukan untuk Bab 17.D (<em>Strategi pemeliharaan preventif dan daftar suku cadang kritis</em>). Rujukan: [S10] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Panduan diagnostik gangguan umum pada end-effector dan sel tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Panduan diagnostik gangguan umum pada end-effector dan sel</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -3273,7 +3273,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas pemeliharaan internal motor servo.</p>
+  <p><em>Strategi pemeliharaan preventif dan daftar suku cadang kritis</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 17.D</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Kelompokkan perawatan berdasarkan periode waktu dan jam operasi pengontrol. 2. Simpan minimal 1 set lengkap barang habis pakai (mangkuk vakum, jari elastomer, sakelar pintu) di gudang lokal.</p>
@@ -3286,10 +3286,10 @@
   <p>Tidak mencakup sistem manajemen perawatan CMMS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Panduan diagnostik gangguan umum pada end-effector dan sel" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 17.C (<em>Panduan diagnostik gangguan umum pada end-effector dan sel</em>) dan memasok parameter masukan untuk Bab 17.E (<em>Dokumentasi teknis akhir dan serah terima pelatihan operator</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Strategi pemeliharaan preventif dan daftar suku cadang kritis tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Strategi pemeliharaan preventif dan daftar suku cadang kritis</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -3310,7 +3310,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tidak membahas penyusunan buku panduan keselamatan hukum lintas yurisdiksi.</p>
+  <p><em>F<sub>lock</sub></em> = kapasitas gaya kunci mekanik [N]; <em>M<sub>cap</sub></em> = batas momen lentur antarmuka [N·m]; <em>t<sub>swap</sub></em> = waktu siklus pergantian alat [s]; <em>PL<sub>interlock</sub></em> = tingkat kinerja interlock anti-lepas (ISO 13849-1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tempelkan kartu panduan pemulihan cepat dan lokasi tombol E-Stop tepat di samping panel operator. 2. Berikan latihan praktik langsung pada skenario gangguan umum sebelum tanda tangan berita acara SAT.</p>
@@ -3323,10 +3323,10 @@
   <p>Tidak mencakup sertifikasi kompetensi operator tingkat nasional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Strategi pemeliharaan preventif dan daftar suku cadang kritis" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
+  <p>Membangun langsung hasil Bab 17.D (<em>Strategi pemeliharaan preventif dan daftar suku cadang kritis</em>) dan memasok parameter masukan untuk Bab 18.A (<em>Studi kasus 1: Sel pick-and-place cepat dengan panduan visi 2D</em>). Rujukan: [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Dokumentasi teknis akhir dan serah terima pelatihan operator tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menghubungkan katup pelepas <em>tool changer</em> langsung ke DO standar tanpa interlock ganda berbasis sensor kehadiran dok, sehingga berisiko alat terlepas di udara saat robot bergerak.</p>
 
   </details>
 
@@ -3354,7 +3354,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Sintesis perhitungan terpadu lintas bab untuk satu lini hipotetis berdasar standar nyata.</p>
+  <p><em>FOV</em> = bidang pandang kamera [mm × mm]; <em>res</em> = resolusi piksel efektif [mm/px]; <em>F<sub>z</sub>, T<sub>z</sub></em> = gaya dan torsi sumbu sensor pergelangan [N, N·m]; <em>f<sub>s</sub></em> = frekuensi cuplik sinyal [Hz].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung gaya jepit dan pilih flensa ISO 9409-1. 2. Susun layout berbentuk U sudut sapuan kecil. 3. Validasi jarak tirai cahaya dan waktu siklus 8 segmen sebelum eksekusi FAT.</p>
@@ -3367,10 +3367,10 @@
   <p>Tidak mencakup pembuatan kode program pengontrol spesifik merek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Dokumentasi teknis akhir dan serah terima pelatihan operator" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S4] [S6] [S10] [S11].</p>
+  <p>Membangun langsung hasil Bab 17.E (<em>Dokumentasi teknis akhir dan serah terima pelatihan operator</em>) dan memasok parameter masukan untuk Bab 18.B (<em>Studi kasus 2: Sel palletizing kardus dua stasiun otomatis</em>). Rujukan: [S4] [S6b] [S10] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Studi kasus 1: Sel pick-and-place cepat dengan panduan visi 2D tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Membiarkan pencahayaan sekitar pabrik masuk langsung ke FOV kamera tanpa pelindung lampu/filter sehingga akurasi deteksi posisi berubah antara sif siang dan malam.</p>
 
   </details>
 
@@ -3391,7 +3391,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Menunjukkan keseimbangan antara keamanan pegangan vakum dan kapasitas kontinu.</p>
+  <p><em>v<sub>conv</sub></em> = kecepatan linier konveyor [m/s]; <em>res<sub>enc</sub></em> = resolusi enkoder [pulsa/mm]; <em>t<sub>sync</sub></em> = jendela waktu sinkronisasi tangkap [s]; <em>N<sub>box</sub></em> = kapasitas tumpukan per palet [unit/palet].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Verifikasi gaya vakum pada skenario akselerasi horizontal terburuk. 2. Atur konveyor masuk dengan stopper berpasangan dan light curtain bermuting. 3. Simulasikan akses lapisan ke-8 dan uji skenario putus udara.</p>
@@ -3404,10 +3404,10 @@
   <p>Tidak mencakup perancangan struktur rak gudang bertingkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Studi kasus 1: Sel pick-and-place cepat dengan panduan visi 2D" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S6] [S10] [S11].</p>
+  <p>Membangun langsung hasil Bab 18.A (<em>Studi kasus 1: Sel pick-and-place cepat dengan panduan visi 2D</em>) dan memasok parameter masukan untuk Bab 18.C (<em>Studi kasus 3: Sel machine tending dual-gripper melayani dua CNC</em>). Rujukan: [S6b] [S10] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Studi kasus 2: Sel palletizing kardus dua stasiun otomatis tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Tidak mengompensasi jeda latensi kamera/enkoder terhadap kecepatan konveyor saat robot mulai turun menjemput benda kerja bergerak.</p>
 
   </details>
 
@@ -3428,7 +3428,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fokus pada keseimbangan investasi dan keselamatan antarmuka mesin.</p>
+  <p><em>s<sub>stroke</sub></em> = langkah buka-tutup rahang per jari [mm]; <em>F<sub>grip</sub></em> = gaya jepit nominal pada titik referensi jari [N]; <em>L<sub>arm</sub></em> = jarak titik kontak benda dari sumbu rahang [mm]; <em>t<sub>act</sub></em> = waktu aktuasi buka/tutup [s].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Evaluasi diagram Gantt tumpang tindih dua mesin. 2. Pastikan protokol interlock pintu dan chuck mematuhi prinsip fail-safe. 3. Verifikasi torsi flensa terhadap bobot dua benda ditambah dual-gripper.</p>
@@ -3441,10 +3441,10 @@
   <p>Tidak mencakup perancangan G-code pemesinan CNC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Studi kasus 2: Sel palletizing kardus dua stasiun otomatis" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S10] [S11].</p>
+  <p>Membangun langsung hasil Bab 18.B (<em>Studi kasus 2: Sel palletizing kardus dua stasiun otomatis</em>) dan memasok parameter masukan untuk Bab 18.D (<em>Perbandingan ketidaksesuaian umum saat integrasi pertama kali</em>). Rujukan: [S2b] [S10] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Studi kasus 3: Sel machine tending dual-gripper melayani dua CNC tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Merancang jari gripper terlalu panjang melebihi batas lengan momen rekomendasi pabrikan sehingga pin panduan cepat aus dan gaya jepit aktual turun di bawah kebutuhan.</p>
 
   </details>
 
@@ -3465,23 +3465,23 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Rangkuman pelajaran praktis lintas industri.</p>
+  <p><em>M<sub>dyn</sub></em> = momen torsi dinamis akibat lengan alat [N·m]; <em>ΔC</em> = pembengkakan biaya revisi terhadap anggaran awal [%]; <em>Δt<sub>SAT</sub></em> = deviasi jadwal uji terima di lokasi [minggu].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan daftar periksa tinjauan desain (Design Review) sebelum pemesanan komponen panjang (lead time lama) untuk menangkap kelima jebakan ini di atas kertas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Pada banyak proyek perdana, pembengkakan anggaran terbesar bukan terjadi karena harga unit robot naik, melainkan karena revisi bracket alat, pagar sempit, dan penyesuaian ulang kabel dress pack di lokasi.</p>
+  <p><strong>Contoh:</strong> Pada sel pick-and-place perdana dengan nilai kontrak Rp950 juta, pengabaian verifikasi torsi dinamis saat tinjauan desain memicu revisi braket adaptor dan jalur dress pack senilai Rp85 juta (8,9% anggaran) serta keterlambatan SAT selama 2 minggu karena waktu tunggu pemesinan ulang pelat flensa.</p>
   <p><strong>Latihan:</strong> Pilih dua jebakan dari daftar di atas yang paling relevan dengan proyek otomasi pabrik skala menengah dan susun tindakan pencegahannya di fase desain konsep.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sengketa hukum pengadaan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Studi kasus 3: Sel machine tending dual-gripper melayani dua CNC" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11] [S12].</p>
+  <p>Membangun langsung hasil Bab 18.C (<em>Studi kasus 3: Sel machine tending dual-gripper melayani dua CNC</em>) dan memasok parameter masukan untuk Bab 18.E (<em>Daftar periksa kesiapan produksi (Production Readiness Checklist)</em>). Rujukan: [S2b] [S11] [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Perbandingan ketidaksesuaian umum saat integrasi pertama kali tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menunda tinjauan desain (<em>Design Review</em>) hingga komponen dengan waktu tunggu panjang sudah dipesan sehingga revisi braket dan <em>dress pack</em> menumpuk di tahap instalasi.</p>
 
   </details>
 
@@ -3502,23 +3502,23 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Digunakan sebagai gerbang final sebelum penutupan proyek.</p>
+  <p><em>t<sub>scan</sub></em> = waktu pindai siklus PLC [ms]; <em>t<sub>lat</sub></em> = latensi komunikasi <em>fieldbus</em> [ms]; <em>DI/DO</em> = sinyal digital masuk/keluar 24 VDC; <em>watchdog</em> = penghitung detak pengawas koneksi aktif [ms].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tandai setiap item dengan status Lulus/Tunda/Gagal. 2. Pastikan nol item keselamatan berada pada status Tunda sebelum izin operasi komersial diberikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Peninjauan kesiapan produksi yang ketat memisahkan masalah kecil kosmetik dari kekurangan keselamatan kritis sehingga serah terima berjalan tertib dan terukur.</p>
+  <p><strong>Contoh:</strong> Pada serah terima sel palletizing dua stasiun, kriteria kelulusan Production Readiness mensyaratkan 0 item kritis kategori PL d berstatus Tunda, deviasi kalibrasi TCP &lt; 0,3 mm pada 30 siklus uji, verifikasi waktu henti E-stop sesuai batas ISO 13855, dan uji ketahanan operasi otomatis selama 4 jam penuh tanpa alarm.</p>
   <p><strong>Latihan:</strong> Tambahkan tiga kriteria khusus untuk daftar periksa kesiapan produksi apabila sel yang dibangun adalah sel pengecatan di area mudah terbakar.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas audit keuangan akhir proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Perbandingan ketidaksesuaian umum saat integrasi pertama kali" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S6] [S7].</p>
+  <p>Membangun langsung hasil Bab 18.D (<em>Perbandingan ketidaksesuaian umum saat integrasi pertama kali</em>) dan memasok parameter masukan untuk Bab 19.A (<em>Evolusi standar keselamatan: ISO 10218-1/2:2011 menuju edisi 2025</em>). Rujukan: [S2b] [S6b] [S7].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Daftar periksa kesiapan produksi (Production Readiness Checklist) tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Mengabaikan mekanisme <em>watchdog</em> dan status <em>handshake</em> saat terjadi gangguan jaringan sehingga robot terus melanjutkan gerakan terakhir tanpa menunggu izin ulang dari PLC sel.</p>
 
   </details>
 
@@ -3546,7 +3546,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ringkasan informatif perubahan standar tanpa memberikan nasihat hukum kepatuhan.</p>
+  <p><em>PL</em> = <em>Performance Level</em> (a–e, ISO 13849-1:2023); <em>MTTF<sub>d</sub></em> = waktu rata-rata ke kegagalan berbahaya [tahun]; <em>DC</em> = cakupan diagnostik [%]; <em>CCF</em> = kegagalan penyebab bersama (skor ≥ 65); <em>P<sub>limit</sub></em> = batas gaya/tekanan kontak kolaboratif (ISO/TS 15066).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Periksa edisi standar yang disyaratkan pada kontrak proyek pelanggan dan otoritas setempat. 2. Perbarui templat penilaian risiko dan daftar periksa FAT agar selaras dengan transisi edisi 2025.</p>
@@ -3559,10 +3559,10 @@
   <p>Tidak membahas sertifikasi keamanan siber jaringan enterprise penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Daftar periksa kesiapan produksi (Production Readiness Checklist)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S1] [S2] [S3].</p>
+  <p>Membangun langsung hasil Bab 18.E (<em>Daftar periksa kesiapan produksi (Production Readiness Checklist)</em>) dan memasok parameter masukan untuk Bab 19.B (<em>Digital twin, OLP adaptif, dan pemeliharaan prediktif sel</em>). Rujukan: [S1b] [S2b] [S3].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Evolusi standar keselamatan: ISO 10218-1/2:2011 menuju edisi 2025 tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menurunkan syarat <em>Performance Level</em> (misalnya memasang komponen PL c pada fungsi yang wajib PL d) tanpa verifikasi perhitungan SISTEMA atau validasi jarak henti aktual.</p>
 
   </details>
 
@@ -3583,7 +3583,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Orientasi tren masa depan praktis tanpa hype pemasaran.</p>
+  <p><em><sup>B</sup>T<sub>T</sub></em> = matriks transformasi homogen 4×4 dari basis robot ke TCP; <em>e<sub>TCP</sub></em> = galat posisi hasil kalibrasi 4-titik [mm]; <em>WObj</em> = sistem koordinat benda kerja (<em>work object</em>); <em>Δt<sub>sim</sub></em> = selisih waktu siklus simulasi terhadap aktual [%].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Mulai dari data yang sudah tersedia di pengontrol (jam jalan, arus, suhu motor, hitungan siklus katup). 2. Tetapkan ambang peringatan tren sebelum membangun sistem analitik kompleks.</p>
@@ -3596,10 +3596,10 @@
   <p>Tidak membahas perancangan model kecerdasan buatan mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Evolusi standar keselamatan: ISO 10218-1/2:2011 menuju edisi 2025" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11] [S12].</p>
+  <p>Membangun langsung hasil Bab 19.A (<em>Evolusi standar keselamatan: ISO 10218-1/2:2011 menuju edisi 2025</em>) dan memasok parameter masukan untuk Bab 19.C (<em>Integrasi robot bergerak otonom (AMR) dan mobile manipulator</em>). Rujukan: [S11] [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Digital twin, OLP adaptif, dan pemeliharaan prediktif sel tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Memakai nilai panjang TCP dari gambar CAD mentah tanpa melakukan kalibrasi 4-titik setelah alat terpasang, sehingga rotasi di sekitar ujung alat melenceng dari pusat kerja.</p>
 
   </details>
 
@@ -3620,7 +3620,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Sekadar peta perluasan cakupan; tidak membahas navigasi SLAM AMR.</p>
+  <p><em>Integrasi robot bergerak otonom (AMR) dan mobile manipulator</em> = parameter desain, antarmuka, dan kriteria verifikasi operasional untuk integrasi sel robot industri pada <em>Bab 19.C</em> sesuai acuan ISO 10218-2:2025 [S2b].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pastikan kestabilan posisi docking fisik atau visi penuntun di setiap stasiun. 2. Evaluasi laju produksi; untuk laju tinggi di satu titik, sel tetap selalu unggul kecepatan dan kekakuannya.</p>
@@ -3633,10 +3633,10 @@
   <p>Tidak membahas algoritma pemetaan dan lokalisasi SLAM.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Digital twin, OLP adaptif, dan pemeliharaan prediktif sel" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S3] [S11].</p>
+  <p>Membangun langsung hasil Bab 19.B (<em>Digital twin, OLP adaptif, dan pemeliharaan prediktif sel</em>) dan memasok parameter masukan untuk Bab 19.D (<em>Ringkasan kerangka pengambilan keputusan integrator sel</em>). Rujukan: [S2b] [S3] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Integrasi robot bergerak otonom (AMR) dan mobile manipulator tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Menerapkan parameter <em>Integrasi robot bergerak otonom (AMR) dan mobile manipulator</em> dari proyek sebelumnya secara langsung tanpa memverifikasi ulang beban puncak aktual, toleransi pemasangan, dan batas keselamatan sel target.</p>
 
   </details>
 
@@ -3657,7 +3657,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Sintesis seluruh bab buku tanpa menambah teori baru.</p>
+  <p><em>Boundary Scope</em> = batas tanggung jawab teknis antar-rumpun seri Teknik Mesin (Integrasi Sel Robot vs. Otomasi PLC/SCADA vs. Pengelasan vs. Sensor/Aktuator); <em>ICD</em> = dokumen serah terima antarmuka lintas disiplin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Bekukan data benda kerja dan target takt time. 2. Pilih dan hitung keamanan efektor akhir. 3. Rancang tata letak, jarak aman ISO 13855, dan peta sinyal ICD. 4. Validasi lewat OLP lalu buktikan melalui FAT dan SAT.</p>
@@ -3670,10 +3670,10 @@
   <p>Tidak mencakup topik baru di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Integrasi robot bergerak otonom (AMR) dan mobile manipulator" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S4] [S6] [S10] [S11] [S12].</p>
+  <p>Membangun langsung hasil Bab 19.C (<em>Integrasi robot bergerak otonom (AMR) dan mobile manipulator</em>) dan memasok parameter masukan untuk Bab 19.E (<em>Jembatan ke buku dan rumpun terkait dalam seri Teknik Mesin</em>). Rujukan: [S2b] [S4] [S6b] [S10] [S11] [S12].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Ringkasan kerangka pengambilan keputusan integrator sel tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Mencampur tanggung jawab integrasi sel robot dengan perancangan internal PLC/SCADA atau metalurgi las dalam satu dokumen tanpa batas ICD yang jelas.</p>
 
   </details>
 
@@ -3694,23 +3694,23 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Menegaskan batas cakupan seri Stepping-Stone agar tidak terjadi tumpang tindih.</p>
+  <p><em>Boundary Scope</em> = batas tanggung jawab teknis antar-rumpun seri Teknik Mesin (Integrasi Sel Robot vs. Otomasi PLC/SCADA vs. Pengelasan vs. Sensor/Aktuator); <em>ICD</em> = dokumen serah terima antarmuka lintas disiplin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Identifikasi masalah yang dihadapi (logika lini vs fisika pengelasan vs prinsip sensor). 2. Lanjutkan membaca pada buku pendamping yang sesuai rumpunnya tanpa mencampur tanggung jawab desain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Insinyur yang telah menguasai integrasi sel robot ini dapat langsung bekerja sama secara efektif dengan pemrogram PLC (Buku 15–20) dan insinyur pengelasan ketika membangun lini perakitan otomotif terpadu.</p>
+  <p><strong>Contoh:</strong> Insinyur yang telah menguasai integrasi sel robot ini dapat langsung bekerja sama secara efektif dengan insinyur otomasi dari rumpun PLC, SCADA, dan Otomasi Pabrik serta insinyur dari rumpun Pengelasan dan Penyambungan ketika membangun lini perakitan otomotif terpadu.</p>
   <p><strong>Latihan:</strong> Tentukan rumpun buku pendamping mana yang harus dibuka bila tim Anda perlu: (a) menulis fungsi PID di PLC, (b) memilih kawat las baja tahan karat, dan (c) memahami fisika sel beban strain gauge.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas isi teknis dari rumpun buku pendamping tersebut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pokok "Ringkasan kerangka pengambilan keputusan integrator sel" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S1] [S2] [S11].</p>
+  <p>Subbab penutup buku ini melanjutkan sintesis keputusan dari Bab 19.D (<em>Ringkasan kerangka pengambilan keputusan integrator sel</em>) dan mengarahkan pembaca ke buku pendamping pada rumpun <em>PLC, SCADA, dan Otomasi Pabrik</em>, <em>Pengelasan dan Penyambungan</em>, serta <em>Sensor dan Aktuator</em>. Rujukan: [S1b] [S2b] [S11].</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan batas keselamatan, asumsi beban puncak, atau toleransi pemasangan pada pokok Jembatan ke buku dan rumpun terkait dalam seri Teknik Mesin tanpa memverifikasi ulang kondisi operasi aktual di lantai pabrik.</p>
+  <p>Mencampur tanggung jawab integrasi sel robot dengan perancangan internal PLC/SCADA atau metalurgi las dalam satu dokumen tanpa batas ICD yang jelas.</p>
 
   </details>
 
