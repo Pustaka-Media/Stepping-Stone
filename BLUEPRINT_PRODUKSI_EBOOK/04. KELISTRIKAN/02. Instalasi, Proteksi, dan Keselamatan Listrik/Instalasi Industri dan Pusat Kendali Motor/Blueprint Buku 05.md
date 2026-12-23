@@ -873,7 +873,7 @@
   <h4>Poin bahasan</h4><p>Membahas koefisien temperatur resistansi tembaga (<code>0,00393 /K</code>) dan aluminium (<code>0,00403 /K</code>) dalam Prysmian Electrical Information for Low Voltage Cables. Sumber: Prysmian Group, Electrical Information for Low Voltage Cables.</p>
   <h4>Definisi &amp; notasi</h4><p><code>R_20</code>: resistansi DC pada 20 &deg;C (&Omega;/km); <code>R_&theta;</code>: resistansi terkoreksi pada suhu operasi (&Omega;/km); <code>&alpha;_20</code>: koefisien temperatur (/K).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus <code>R_&theta; = R_20 &times; [1 + &alpha;_20 &times; (&theta; - 20)]</code>.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Kabel tembaga 16 mm&sup2; (<code>R_20 = 1,15 &Omega;/km</code>) yang bekerja pada <code>70 &deg;C</code> naik menjadi <code>1,15 &times; [1 + 0,00393 &times; 50] = {fmt(1.15*(1+0.00393*50), 3)} &Omega;/km</code> (+19,65%). <strong>Latihan:</strong> Hitung <code>R_90</code> untuk kabel tembaga 50 mm&sup2; dengan <code>R_20 = 0,387 &Omega;/km</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Kabel tembaga 16 mm&sup2; (<code>R_20 = 1,15 &Omega;/km</code>) yang bekerja pada <code>70 &deg;C</code> naik menjadi <code>1,15 &times; [1 + 0,00393 &times; 50] = 1,376 &Omega;/km</code> (+19,65%). <strong>Latihan:</strong> Hitung <code>R_90</code> untuk kabel tembaga 50 mm&sup2; dengan <code>R_20 = 0,387 &Omega;/km</code>.</p>
   <h4>Batas Cakupan</h4><p>Efek kulit (skin effect) dan kedekatan (proximity effect) pada kabel sangat besar (&ge;240 mm&sup2;) dihitung terpisah pada standar IEC 60287.</p>
   <h4>Keterkaitan</h4><p>Meningkatkan ketelitian perhitungan jatuh tegangan pada Bab 12 dan loop gangguan di Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan <code>R_20</code> langsung pada suhu operasi kabel 70–90 &deg;C sehingga jatuh tegangan terhitung lebih kecil ~20%.</p>
@@ -1317,7 +1317,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menentukan penampang minimum PE dengan persamaan adiabatik apabila nilai lebih kecil atau lebih besar dari tabel dibutuhkan.</p>
   <h4>Poin bahasan</h4><p>Membahas contoh perhitungan <code>S_PE = &radic;(I^2t) / k</code> dengan <code>k = 143</code> untuk Cu/PVC menurut Siemens Dimensioning the protective conductor (IEC 60364-5-54 Tabel A.54.2). Sumber: Siemens, Dimensioning the protective conductor — IEC 60364-5-54 Tabel A.54.2 (2022).</p>
-  <h4>Definisi &amp; notasi</h4><p><code>k = 143</code>: konstanta konduktor PE tembaga berisolasi PVC menurut Tabel A.54.2 IEC 60364-5-54.</p>
+  <h4>Definisi &amp; notasi</h4><p><code>k = 143</code>: konstanta konduktor PE tembaga berisolasi PVC menurut Tabel A.54.2 IEC 60364-5-54 (lebih tinggi dari <code>k = 115</code> pada konduktor fasa Cu/PVC karena PE tidak dialiri arus beban kontinu sehingga suhu awalnya 30 &deg;C menuju 160 &deg;C, bukan 70 &deg;C).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus <code>S_PE,min = &radic;(I_f^2 &times; t) / k</code> dan pilih ukuran standar di atasnya.</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Arus gangguan tanah <code>16 kA</code> diputus dalam <code>0,04 s</code> melalui PE tembaga PVC (<code>k = 143</code>) memerlukan <code>S_PE,min = 22,38 mm&sup2;</code> (pilih <code>25 mm&sup2;</code> standar). <strong>Latihan:</strong> Hitung <code>S_PE,min</code> jika gangguan tanah <code>12 kA</code> diputus dalam <code>0,08 s</code> dengan <code>k = 143</code>.</p>
   <h4>Batas Cakupan</h4><p>Jika PE berada di luar kabel multikore tanpa pelindung mekanis, IEC mensyaratkan minimal <code>4 mm&sup2;</code> (atau <code>2,5 mm&sup2;</code> bila terlindung).</p>
@@ -1589,7 +1589,7 @@
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Drop normal: <code>4,52 V</code> (<code>1,13%</code> &le; 3%, LULUS). Drop starting DOL (<code>I_L = 953,1 A</code>): <code>21,05 V</code> (<code>5,26%</code> &le; 15%, LULUS). <strong>Latihan:</strong> Tentukan apakah 95 mm&sup2; masih lulus batas starting 15% apabila panjang rute diperpanjang menjadi 160 m.</p>
   <h4>Batas Cakupan</h4><p>Belum memperhitungkan dip tegangan trafo hulu (periksa terpisah bila trafo &lt;1.000 kVA).</p>
   <h4>Keterkaitan</h4><p>Dilanjutkan oleh verifikasi hubung singkat dan PE pada Subbab 21C.</p>
-  <h4>Kesalahan umum</h4><p>Hanya memeriksa drop normal 1,15% dan mengabaikan drop starting 5,45% atau skenario perpanjangan rute.</p>
+  <h4>Kesalahan umum</h4><p>Hanya memeriksa drop normal 1,13% dan mengabaikan drop starting 5,26% atau skenario perpanjangan rute.</p>
   </details>
   <details>
   <summary><h3>C. Tahap 3: Verifikasi hubung singkat adiabatik, Tipe 2, dan PE</h3></summary>
@@ -1625,7 +1625,7 @@
   <h4>Poin bahasan</h4><p>Merangkum standar IEC 60364-5-52 (Tabel B.52.1–B.52.21 dan Annex G Tabel G.52.1), IEC 60034-12:2024 (Starting performance of single-speed three-phase cage induction motors), IEC 60364-4-43 (Protection against overcurrent), dan ABB Manual motor starters, contactors and overload relays (1SBC100195C0202). Sumber: IEC 60034-12:2024; IEC 60364-5-52 (Tabel B.52.1–B.52.21 & Annex G Tabel G.52.1); IEC 60364-4-43; ABB, Manual motor starters, contactors and overload relays 1SBC100195C0202.</p>
   <h4>Definisi &amp; notasi</h4><p>Tujuh cek wajib: (1) <code>I_B</code>, (2) <code>C_tot</code> dan <code>I_z</code>, (3) <code>&Delta;U_norm</code>, (4) <code>&Delta;U_start</code>, (5) <code>I_B &le; I_n &le; I_z</code>, (6) <code>I^2t &le; k^2 S^2</code>, (7) <code>S_PE &amp; Z_s</code>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tandai setiap parameter dengan nilai hitung, batas standar, dan status LULUS/GAGAL sebelum gambar disetujui untuk konstruksi (IFC).</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada studi kasus pompa 75 kW: <code>I_B = 132,3 A</code>; <code>I_z = 174,7–189,3 A &ge; 160 A</code>; <code>&Delta;U_norm = 1,15% &le; 3%</code>; <code>&Delta;U_start = 5,45% &le; 15%</code>; <code>I^2t</code> lulus; <code>PE = 50 mm&sup2;</code> lulus. <strong>Latihan:</strong> Susun tabel cek 7 baris serupa untuk motor 37 kW (<code>I_B = 67 A</code>, <code>I_n = 80 A</code>, <code>L = 70 m</code>) memakai kabel <code>35 mm&sup2;</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada studi kasus pompa 75 kW: <code>I_B = 132,37 A</code>; <code>I_z = 174,7–189,3 A &ge; 160 A</code>; <code>&Delta;U_norm = 1,13% &le; 3%</code>; <code>&Delta;U_start = 5,26% &le; 15%</code>; <code>I^2t</code> lulus; <code>PE = 50 mm&sup2;</code> lulus. <strong>Latihan:</strong> Susun tabel cek 7 baris serupa untuk motor 37 kW (<code>I_B = 67 A</code>, <code>I_n = 80 A</code>, <code>L = 70 m</code>) memakai kabel <code>35 mm&sup2;</code>.</p>
   <h4>Batas Cakupan</h4><p>Checklist ini berlaku untuk sistem tegangan rendah &le;1 kV AC.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan dokumentasi serah terima ke tim pemeliharaan pada Subbab 21F.</p>
   <h4>Kesalahan umum</h4><p>Menerbitkan gambar konstruksi tanpa menandatangani verifikasi jatuh tegangan starting dan koordinasi Tipe 2.</p>
