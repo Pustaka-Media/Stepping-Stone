@@ -711,7 +711,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$x_i = \frac{A_i / f_i}{\sum_j (A_j / f_j)} \times 100\%$ ($\sum_j (A_j / f_j) > 0$).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Campuran gas memberi $A_{N_2} = 420$ ($f_{N_2} = 1{,}00$) dan $A_{CO_2} = 360$ ($f_{CO_2} = 1{,}20$). Nilai terkoreksi: $\mathrm{N_2} = 420$, $\mathrm{CO_2} = 300$, jumlah $= 720$. Maka $x_{N_2} = 58{,}3\%$ dan $x_{CO_2} = 41{,}7\%$. Latihan: Tambahkan komponen $\mathrm{CH_4}$ ($A = 180, f = 0{,}90$) lalu hitung ulang persen mol ketiga gas.</p>
 <h4>Batas Cakupan</h4><p>Faktor respons literatur hanya berlaku pada jenis gas pembawa dan suhu blok TCD yang sama. Sumber: McNair dkk. (2019).</p>
-<h4>Keterkaitan</h4><p>Kolom saringan molekuler dan PLOT yang menyuplai gas permanen ke TCD dibahas pada Bab 4 dan Bab 6.</p>
+<h4>Keterkaitan</h4><p>Kolom saringan molekuler dan PLOT yang menyuplai gas permanen ke TCD dibahas pada Bab 5.A dan Bab 6.D.</p>
 <h4>Kesalahan umum</h4><p>Menganggap seluruh komponen gas permanen memiliki faktor respons 1,00 sehingga persen $\mathrm{CO_2}$ meleset.</p>
 </details>
 <details><summary><h3>E. Oksidasi filamen, pelestarian suhu blok, dan konfigurasi TCD-FID seri</h3></summary>
@@ -840,14 +840,14 @@
 <h4>Rumus &amp; prosedur</h4><p>$P = \frac{Q_{gas}}{S_{pompa}}$ ($S_{pompa} > 0$), dengan $Q_{gas}$ dalam $\mathrm{Torr\cdot L\,s^{-1}}$ dan $S_{pompa}$ dalam $\mathrm{L\,s^{-1}}$.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Kolom mengalirkan $1{,}0\,\mathrm{mL/menit}$ gas He pada STP ($\approx 0{,}0127\,\mathrm{Torr\cdot L\,s^{-1}}$) ke ruang sumber dengan kecepatan pompa efektif $S_{pompa} = 250\,\mathrm{L\,s^{-1}}$. Tekanan vakum $P = 0{,}0127 / 250 = 5{,}1 \times 10^{-5}\,\mathrm{Torr}$. Latihan: Hitung tekanan ruang jika aliran dinaikkan menjadi $2{,}5\,\mathrm{mL/menit}$.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas fragmentasi EI/CI, quadrupole, TOF, maupun pustaka spektrum (lihat Buku 03). Sumber: Skoog dkk. (2018).</p>
-<h4>Keterkaitan</h4><p>Batas laju alir vakum membatasi pilihan diameter dalam kolom kapiler Bab 3 pada sistem GC-MS.</p>
+<h4>Keterkaitan</h4><p>Batas laju alir vakum membatasi pilihan diameter dalam kolom kapiler Bab 5.C pada sistem GC-MS.</p>
 <h4>Kesalahan umum</h4><p>Memasang kolom berdiameter besar ($0{,}53\,\mathrm{mm}$) langsung ke pompa turbomolekular kecil tanpa split efluen.</p>
 </details>
 <details><summary><h3>F. Kesesuaian pemilihan detektor terhadap target analit dan batasan buku</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memilih detektor GC optimal berdasarkan sifat kimia analit, selektivitas, batas deteksi, dan batas cakupan.</p>
 <h4>Poin bahasan</h4><ul><li>FID sebagai pilihan utama untuk hidrokarbon dan senyawa organik umum</li><li>TCD untuk gas permanen dan konsentrasi tinggi (>100 ppm)</li><li>ECD, NPD, FPD, dan SCD untuk analisis jejak spesifik unsur</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Rasio kebutuhan sensitivitas ($\mathrm{SNR}_{req}$) membandingkan konsentrasi terendah sampel ($C_{min}$) terhadap batas deteksi detektor ($\mathrm{MDL} > 0$) guna memilih detektor layak.</p>
+<h4>Definisi &amp; notasi</h4><p>Rasio kebutuhan sensitivitas ($\mathrm{SF}_{layak}$) membandingkan konsentrasi terendah sampel ($C_{min}$) terhadap batas deteksi detektor ($\mathrm{MDL} > 0$) guna memilih detektor layak.</p>
 <h4>Rumus &amp; prosedur</h4><p>$\mathrm{SF}_{layak} = \frac{C_{min}}{\mathrm{MDL}} \ge 10$ untuk kuantifikasi yang stabil (LOQ $\approx 10\times$ MDL).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Jika target analisis pestisida adalah $C_{min} = 0{,}5\,\mathrm{pg}$ per injeksi, maka ECD ($\mathrm{MDL} = 0{,}02\,\mathrm{pg}$) memberi rasio $0{,}5/0{,}02 = 25 \ge 10$ (layak), sedangkan TCD ($\mathrm{MDL} = 500\,\mathrm{pg}$) tidak layak. Latihan: Evaluasi kelayakan FID ($\mathrm{MDL} = 5\,\mathrm{pg}$) untuk analit dengan massa injeksi $30\,\mathrm{pg}$.</p>
 <h4>Batas Cakupan</h4><p>Detail instrumentasi dan interpretasi spektrum MS berada di luar cakupan (dibahas di Buku 03). Sumber: McNair dkk. (2019).</p>
@@ -947,7 +947,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$\eta_{PT} = \frac{m_{trap}}{m_0} \times 100\%$, dan faktor pengayaan $\mathrm{EF} = \frac{V_{sampel}}{V_{desorpsi}} \cdot \frac{\eta_{PT}}{100}$ ($V_{desorpsi} > 0$).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Sebanyak $m_0 = 500\,\mathrm{ng}$ benzena disapu dari $V_{sampel} = 5{,}0\,\mathrm{mL}$ air dan tertangkap $450\,\mathrm{ng}$ ke perangkap yang didesorpsi ke volume setara $0{,}05\,\mathrm{mL}$. Maka $\eta_{PT} = 90{,}0\%$ dan $\mathrm{EF} = (5{,}0/0{,}05) \times 0{,}90 = 90\times$. Latihan: Hitung $\eta_{PT}$ bila $380\,\mathrm{ng}$ tertangkap dari sampel $400\,\mathrm{ng}$.</p>
 <h4>Batas Cakupan</h4><p>Kelembapan air berlebih yang ikut terperangkap dapat merusak kolom dan mematikan nyala FID. Sumber: McNair dkk. (2019).</p>
-<h4>Keterkaitan</h4><p>Setelah desorpsi termal, pemfokusan dingin (cold trapping) selaras dengan bahasan injeksi Bab 9.</p>
+<h4>Keterkaitan</h4><p>Setelah desorpsi termal, pemfokusan dingin (cold trapping) selaras dengan bahasan injeksi Bab 4.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan suhu perangkap terlalu tinggi saat purge sehingga analit sangat volatil lolos (breakthrough).</p>
 </details>
 <details><summary><h3>D. Mikroekstraksi fase padat (SPME): pemilihan serat dan kesetimbangan</h3></summary>
@@ -958,7 +958,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$n_f = \frac{K_{fs} V_f V_s C_0}{K_{fs} V_f + V_s}$ ($K_{fs} V_f + V_s > 0$).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $K_{fs} = 500$, $V_f = 0{,}5\,\mu\mathrm{L}$, $V_s = 10000\,\mu\mathrm{L}$ ($10\,\mathrm{mL}$), dan $C_0 = 20\,\mathrm{ng/mL}$ ($0{,}020\,\mathrm{ng/\mu L}$), maka $K_{fs} V_f = 250\,\mu\mathrm{L}$ dan $n_f = (250 \times 10000 \times 0{,}020) / (250 + 10000) = 4{,}88\,\mathrm{ng}$. Latihan: Hitung $n_f$ bila serat diganti dengan $V_f = 1{,}0\,\mu\mathrm{L}$.</p>
 <h4>Batas Cakupan</h4><p>Jangan melampaui batas suhu desorpsi serat agar bleeding siloksana tidak mencemari kromatogram. Sumber: Grob &amp; Barry (2004).</p>
-<h4>Keterkaitan</h4><p>Serat SPME membutuhkan liner injector berdiameter sempit ($0{,}75\,\mathrm{mm}$) sesuai pembahasan Bab 8.</p>
+<h4>Keterkaitan</h4><p>Serat SPME membutuhkan liner injector berdiameter sempit ($0{,}75\,\mathrm{mm}$) sesuai pembahasan Bab 4.A–B.</p>
 <h4>Kesalahan umum</h4><p>Mengubah waktu ekstraksi antar-sampel sebelum kesetimbangan tercapai sehingga respons tidak dapat diulang.</p>
 </details>
 <details><summary><h3>E. Ekstraksi cair-cair mikro dan preparasi bebas residu tak volatil</h3></summary>
@@ -1006,18 +1006,18 @@
 <h4>Rumus &amp; prosedur</h4><p>$C_{hL\,AA} = \frac{C_{kongener}\,(\mathrm{mg/L})}{\mathrm{ABV}\,(\%)} \times 10$ ($\mathrm{ABV} > 0$).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Sampel minuman dengan $\mathrm{ABV} = 40\%$ mengandung metanol $120\,\mathrm{mg/L}$. Maka kadar ternormalisasinya $C_{hL\,AA} = (120 / 40) \times 10 = 30{,}0\,\mathrm{g/hL\,AA}$. Latihan: Hitung kadar metanol dalam $\mathrm{mg/L}$ untuk produk $\mathrm{ABV} = 15\%$ bila batas maksimumnya $20\,\mathrm{g/hL\,AA}$.</p>
 <h4>Batas Cakupan</h4><p>Kandungan gula tinggi memerlukan headspace atau pengenceran agar tidak mengarakkan liner. Sumber: McNair dkk. (2019).</p>
-<h4>Keterkaitan</h4><p>Sifat kolom fasa PEG yang ideal untuk alkohol dan asam dibahas pada Bab 6.</p>
+<h4>Keterkaitan</h4><p>Sifat kolom fasa PEG yang ideal untuk alkohol dan asam dibahas pada Bab 8.A dan Bab 8.C.</p>
 <h4>Kesalahan umum</h4><p>Mengabaikan koreksi persen etanol (ABV) ketika membandingkan hasil analisis metanol dengan standar baku mutu.</p>
 </details>
 <details><summary><h3>D. Skrining pelarut inhalan dan senyawa organik volatil biologis</h3></summary>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mengidentifikasi paparan pelarut organik seperti toluena, aseton, dan heksana menggunakan indeks retensi.</p>
+<h4>Tujuan</h4><p>Menyaring kandidat pelarut inhalan melalui perbandingan selisih indeks retensi terukur terhadap pustaka.</p>
 <h4>Poin bahasan</h4><ul><li>Target analit khas: toluena, xilen, n-heksana, metil etil keton, dan etil asetat</li><li>Penggunaan suhu pemrograman landai untuk memisahkan isomer xilen (o-, m-, p-)</li><li>Kontrol kualitas blanko udara ruangan untuk menyingkirkan kontaminasi pelarut laboratorium</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Indeks retensi terprogram suhu ($I_T$) menurut van den Dool &amp; Kratz menentukan posisi elusi pelarut di antara dua n-alkana pengapit ($t_R(n) \le t_R(x) \le t_R(n+1)$).</p>
-<h4>Rumus &amp; prosedur</h4><p>$I_T = 100 n + 100 \frac{t_R(x) - t_R(n)}{t_R(n+1) - t_R(n)}$ ($t_R(n+1) > t_R(n)$).</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Toluena terelusi pada $t_R = 6{,}40$ menit di antara n-heptana ($n=7, t_R = 5{,}20$ menit) dan n-oktana ($t_R = 7{,}20$ menit). Maka $I_T = 700 + 100 \times (6{,}40 - 5{,}20)/(7{,}20 - 5{,}20) = 760$. Latihan: Hitung $I_T$ suatu pelarut pada $t_R = 8{,}50$ menit jika $n=8$ di $7{,}20$ menit dan $n=9$ di $9{,}80$ menit.</p>
+<h4>Definisi &amp; notasi</h4><p>Selisih indeks retensi penyaringan ($\Delta I$) membandingkan nilai $I_T$ pelarut terukur (rumus van den Dool–Kratz pada Bab 10.B) terhadap nilai acuan pustaka ($I_{ref}$) pada fasa diam setara.</p>
+<h4>Rumus &amp; prosedur</h4><p>$\Delta I = |I_{T,\mathrm{ukur}} - I_{T,\mathrm{ref}}|$; kandidat dinyatakan selaras bila $\Delta I \le 5$ unit pada kolom nonpolar dan dikonfirmasi ulang pada kolom polar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Puncak sampel terukur $I_T = 763$ dibandingkan kandidat toluena ($I_{ref} = 760$, $\Delta I = 3$) dan metil butirat ($I_{ref} = 720$, $\Delta I = 43$). Hanya toluena yang lolos ambang $\Delta I \le 5$. Latihan: Hitung $\Delta I$ kandidat pelarut pada $I_T = 865$ terhadap o-xilen ($I_{ref} = 890$) dan m-xilen ($I_{ref} = 868$).</p>
 <h4>Batas Cakupan</h4><p>Nilai $I_T$ dapat bergeser bila laju pemrograman suhu atau ketebalan film kolom berubah. Sumber: van den Dool &amp; Kratz (1963).</p>
-<h4>Keterkaitan</h4><p>Penjelasan lengkap teori indeks retensi Kováts dan van den Dool terdapat pada Bab 7.</p>
+<h4>Keterkaitan</h4><p>Penjelasan lengkap teori indeks retensi Kováts dan van den Dool terdapat pada Bab 10.A–B.</p>
 <h4>Kesalahan umum</h4><p>Memakai tabel indeks retensi isotermal untuk mengidentifikasi puncak dari kromatogram pemrograman suhu.</p>
 </details>
 <details><summary><h3>E. Rantai pengawasan (chain of custody) dan ketidakpastian forensik</h3></summary>
@@ -1054,7 +1054,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$\mathrm{\%Deg_{DDT}} = \frac{A_{DDD} + A_{DDE}}{A_{DDT} + A_{DDD} + A_{DDE}} \times 100\%$ (umumnya harus $\le 15\%$).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Jika uji standar DDT murni menghasilkan $A_{DDT} = 88000$, $A_{DDD} = 7000$, dan $A_{DDE} = 5000$, maka total $= 100000$ dan $\mathrm{\%Deg_{DDT}} = (12000/100000) \times 100\% = 12{,}0\%$ (lulus batas $\le 15\%$). Latihan: Hitung $\mathrm{\%Deg_{DDT}}$ apabila $A_{DDT} = 72000$, $A_{DDD} = 11000$, dan $A_{DDE} = 7000$.</p>
 <h4>Batas Cakupan</h4><p>Jika degradasi melebihi $15\text{–}20\%$, liner wajib diganti dan ujung depan kolom dipotong. Sumber: Rood (2007).</p>
-<h4>Keterkaitan</h4><p>Deaktivasi liner dan pencegahan aktivitas permukaan mengikuti Bab 8 dan Bab 20.C.</p>
+<h4>Keterkaitan</h4><p>Deaktivasi liner dan pencegahan aktivitas permukaan mengikuti Bab 6.B serta perawatan liner di Bab 4 dan Bab 20.A.</p>
 <h4>Kesalahan umum</h4><p>Mengabaikan uji degradasi endrin dan DDT sebelum menjalankan antrean sampel pestisida.</p>
 </details>
 <details><summary><h3>C. Analisis pestisida organofosfat memakai GC-NPD dan GC-FPD</h3></summary>
@@ -1102,7 +1102,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$\Delta I = I_{polar} - I_{nonpolar}$ (unit indeks retensi).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Jika limonena (nonpolar) memiliki $I_{DB5} = 1029$ dan $I_{WAX} = 1200$, maka $\Delta I = 171$. Sementara linalool (alkohol terpena) memiliki $I_{DB5} = 1096$ dan $I_{WAX} = 1549$, maka $\Delta I = 453$. Latihan: Hitung $\Delta I$ geraniol bila $I_{DB5} = 1252$ dan $I_{WAX} = 1850$.</p>
 <h4>Batas Cakupan</h4><p>Profil persen luas FID tanpa faktor respons bukan ukuran kadar absolut bila ada komponen non-volatil. Sumber: McNair dkk. (2019).</p>
-<h4>Keterkaitan</h4><p>Sifat polaritas fasa diam DB-5 dan WAX mengacu pada Bab 5 dan Bab 6.</p>
+<h4>Keterkaitan</h4><p>Sifat polaritas fasa diam DB-5 dan WAX mengacu pada Bab 7.B dan Bab 8.A.</p>
 <h4>Kesalahan umum</h4><p>Mengandalkan satu kolom saja untuk mengidentifikasi isomer terpena yang berimpit.</p>
 </details>
 <details><summary><h3>B. Pengujian kemurnian enantiomer minyak atsiri dengan kolom kiral</h3></summary>
@@ -1124,7 +1124,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$\delta I = |I_{ukur} - I_{lit}|$, dengan syarat konfirmasi ganda $\delta I_{polar} \le 10$ dan $\delta I_{nonpolar} \le 10$.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Senyawa aroma terukur $I_{DB5} = 1143$ (literatur kamfor $1146$) dan $I_{WAX} = 1518$ (literatur kamfor $1522$). Maka $\delta I_{DB5} = 3$ dan $\delta I_{WAX} = 4$ (keduanya $\le 10$, cocok). Latihan: Evaluasi kecocokan senyawa dengan $I_{DB5} = 1291$ (lit. $1285$) dan $I_{WAX} = 1605$ (lit. $1590$).</p>
 <h4>Batas Cakupan</h4><p>Konfirmasi struktural definitif tetap memerlukan spektrometri massa (dibahas di Buku 03). Sumber: van den Dool &amp; Kratz (1963).</p>
-<h4>Keterkaitan</h4><p>Perhitungan $I_T$ mengikuti metode Bab 7 dan Bab 17.D.</p>
+<h4>Keterkaitan</h4><p>Perhitungan $I_T$ mengikuti metode Bab 10.B dan Bab 17.D.</p>
 <h4>Kesalahan umum</h4><p>Menggabungkan data indeks dari jenis kolom berbeda (misalnya DB-1 dengan DB-5) tanpa koreksi.</p>
 </details>
 <details><summary><h3>D. Analisis aroma pangan menggunakan HS-SPME dan nilai ambang bau (OAV)</h3></summary>
@@ -1146,7 +1146,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$\mathrm{FI} = \frac{A_{prekursor}}{A_{oksidasi}}$ ($A_{oksidasi} > 0$); penurunan rasio menandakan degradasi penyimpanan.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Minyak jeruk segar memiliki $A_{limonena} = 95000$ dan $A_{karvon} = 500$, sehingga $\mathrm{FI} = 190$. Setelah 6 bulan penyimpanan hangat, $A_{karvon}$ naik menjadi $2500$ ($A_{limonena} = 93000$), maka $\mathrm{FI} = 37{,}2$. Latihan: Hitung persentase penurunan nilai $\mathrm{FI}$.</p>
 <h4>Batas Cakupan</h4><p>Beban injeksi minyak atsiri pekat tanpa split dapat membebani kolom dan menyebabkan fronting parah. Sumber: Grob (2001/2007).</p>
-<h4>Keterkaitan</h4><p>Optimasi rasio split untuk mencegah overloading kolom dibahas pada Bab 8 dan Bab 9.</p>
+<h4>Keterkaitan</h4><p>Optimasi rasio split untuk mencegah overloading kolom dibahas pada Bab 4.A.</p>
 <h4>Kesalahan umum</h4><p>Menyuntikkan minyak atsiri murni tanpa pengenceran pada rasio split rendah.</p>
 </details>
 </details>
@@ -1155,24 +1155,24 @@
 <p><strong>Catatan:</strong> Bab penutup ini menyajikan diagnosis bentuk puncak abnormal, perawatan gas pembawa, pemotongan dan pengondisian kolom, serta kriteria validasi metode kromatografi gas.</p>
 <details><summary><h3>A. Diagnosis bentuk puncak: tailing, fronting, dan puncak terbelah</h3></summary>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung faktor asimetri puncak dan memetakan penyebab fisika-kimia di balik tailing atau fronting.</p>
-<h4>Poin bahasan</h4><ul><li>Tailing ($A_s > 1{,}2$) akibat situs aktif silanol di liner atau kolom yang terkontaminasi</li><li>Fronting ($A_s < 0{,}8$) akibat kelebihan beban sampel (column overload) pada fasa diam tipis</li><li>Puncak terbelah (split peak) akibat teknik injeksi manual tersendat atau ruang mati sambungan</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Faktor asimetri puncak ($A_s$) pada $10\%$ tinggi puncak adalah perbandingan lebar paruh kanan ($b$) terhadap lebar paruh kiri ($a > 0$) dari garis vertikal titik puncak.</p>
-<h4>Rumus &amp; prosedur</h4><p>$A_s = \frac{b}{a}$ ($a > 0$), sedangkan faktor tailing USP $T = \frac{a_{5\%} + b_{5\%}}{2 a_{5\%}}$ ($a_{5\%} > 0$).</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pada $10\%$ tinggi puncak, lebar kiri $a = 1{,}2\,\mathrm{s}$ dan lebar kanan $b = 2{,}4\,\mathrm{s}$. Maka $A_s = 2{,}4 / 1{,}2 = 2{,}00$ (indikasi tailing kuat). Latihan: Hitung $A_s$ dan klasifikasikan bentuk puncak bila $a = 2{,}5\,\mathrm{s}$ dan $b = 1{,}5\,\mathrm{s}$.</p>
+<h4>Tujuan</h4><p>Mendiagnosis penyebab puncak terbelah (split peak) serta membandingkan profil puncak sebelum dan sesudah pemeliharaan injector.</p>
+<h4>Poin bahasan</h4><ul><li>Evaluasi rasio asimetri ($A_s$) dan tailing ($T$) mengacu pada rumus Bab 2.D sebelum membongkar kolom</li><li>Identifikasi puncak terbelah akibat injeksi manual tersendat, ruang mati ferrule, atau kondensasi pelarut</li><li>Verifikasi pemulihan bentuk puncak melalui uji sebelum dan sesudah penggantian liner serta pemotongan kolom</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pemulihan asimetri relatif ($\Delta A_{s,\%}$) mengukur penurunan penyimpangan puncak terhadap bentuk simetris ideal ($A_s = 1{,}00$) memakai definisi $A_s$ dan $T$ dari Bab 2.D ($A_{s,\mathrm{awal}} - 1 > 0$).</p>
+<h4>Rumus &amp; prosedur</h4><p>$\Delta A_{s,\%} = \frac{A_{s,\mathrm{awal}} - A_{s,\mathrm{akhir}}}{A_{s,\mathrm{awal}} - 1} \times 100\%$ ($A_{s,\mathrm{awal}} > 1$); periksa juga jarak pemisahan puncak terbelah $\Delta t_{split}$ bila muncul dua bahu dari satu injeksi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum perawatan liner, puncak uji memberi $A_{s,\mathrm{awal}} = 2{,}20$ dan terbelah dengan $\Delta t_{split} = 0{,}06$ menit. Setelah penggantian liner dan ferrule, puncak tunggal diperoleh dengan $A_{s,\mathrm{akhir}} = 1{,}12$. Maka pemulihan $\Delta A_{s,\%} = (2{,}20 - 1{,}12)/(2{,}20 - 1{,}00) \times 100\% = 90{,}0\%$. Latihan: Hitung $\Delta A_{s,\%}$ bila $A_s$ turun dari $1{,}80$ menjadi $1{,}16$.</p>
 <h4>Batas Cakupan</h4><p>Evaluasi asimetri wajib memakai puncak yang tidak terpotong oleh saturasi detektor. Sumber: Rood (2007).</p>
 <h4>Keterkaitan</h4><p>Perawatan liner yang mengatasi tailing terkait erat dengan Bab 8 dan Bab 18.B.</p>
 <h4>Kesalahan umum</h4><p>Langsung mengganti kolom baru padahal penyebab tailing hanya berasal dari liner injector yang kotor.</p>
 </details>
 <details><summary><h3>B. Perangkap gas pembawa, deteksi kebocoran, dan kontrol oksigen</h3></summary>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mendiagnosis kebocoran udara dan mengevaluasi masa pakai perangkap pemurni oksigen dan uap air.</p>
-<h4>Poin bahasan</h4><ul><li>Penggunaan perangkap hidrokarbon, uap air, dan oksigen pada jalur gas pembawa</li><li>Uji kebocoran menggunakan detektor kebocoran elektronik dan hindari air sabun pada jalur panas</li><li>Dampak oksigen pada suhu tinggi yang mempercepat bleeding dan merusak fasa PEG</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Masa pakai teoretis perangkap pemurni gas ($t_{pakai}$, jam) bergantung pada kapasitas total sorben ($M_{kap}$, $\mathrm{mL\,O_2}$), laju alir gas ($Q$), dan konsentrasi pengotor ($C_{imp} > 0$).</p>
-<h4>Rumus &amp; prosedur</h4><p>$t_{pakai} = \frac{M_{kap}}{Q \cdot 60 \cdot C_{imp} \cdot 10^{-6}}$ ($Q > 0, C_{imp} > 0$, dengan $Q$ dalam $\mathrm{mL/menit}$ dan $C_{imp}$ dalam $\mathrm{ppm}$).</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Perangkap berkapasitas $M_{kap} = 100\,\mathrm{mL\,O_2}$ melayani aliran total $Q = 100\,\mathrm{mL/menit}$ gas berkadar oksigen $C_{imp} = 2\,\mathrm{ppm}$. Maka $t_{pakai} = 100 / (100 \times 60 \times 2 \times 10^{-6}) = 8333\,\mathrm{jam}$ ($\approx 347\,\mathrm{hari}$). Latihan: Hitung masa pakai jika terjadi kebocoran halus yang menaikkan $C_{imp}$ menjadi $20\,\mathrm{ppm}$.</p>
+<h4>Tujuan</h4><p>Melaksanakan alur diagnosis lapangan kebocoran jalur gas pembawa dan kejenuhan perangkap melalui uji penurunan tekanan serta drift garis dasar.</p>
+<h4>Poin bahasan</h4><ul><li>Alur pemeriksaan lapangan: pantau drift garis dasar FID/ECD dan perubahan indeks kebocoran tekanan</li><li>Estimasi umur pakai perangkap oksigen dan uap air mengacu pada rumus $t_{pakai}$ Bab 3.B</li><li>Pelaksanaan uji tahan tekanan (pressure drop test) saat instrumen terisolasi pada suhu ruang</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Laju kebocoran statis ($L_P$) adalah penurunan tekanan jalur gas tertutup ($P_1 - P_2$) per satuan waktu ($\Delta t > 0$), sedangkan kejenuhan perangkap ditandai kenaikan derau atau drift garis dasar di luar batas normal.</p>
+<h4>Rumus &amp; prosedur</h4><p>$L_P = \frac{P_1 - P_2}{\Delta t}$ ($\Delta t > 0$, satuan $\mathrm{psi/menit}$ atau $\mathrm{kPa/menit}$); sistem umumnya dinyatakan kedap bila $L_P < 0{,}05\,\mathrm{psi/menit}$ selama $10$ menit. Untuk masa pakai perangkap, gunakan rumus $t_{pakai}$ pada Bab 3.B.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada uji tahan tekanan tertutup, tekanan turun dari $P_1 = 30{,}00\,\mathrm{psi}$ menjadi $P_2 = 28{,}80\,\mathrm{psi}$ dalam $\Delta t = 10{,}0$ menit. Maka $L_P = (30{,}00 - 28{,}80)/10{,}0 = 0{,}12\,\mathrm{psi/menit}$ (melebihi batas $0{,}05\,\mathrm{psi/menit}$, indikasi kebocoran septum atau ferrule). Latihan: Tentukan kelayakan jalur gas jika tekanan turun dari $25{,}00$ menjadi $24{,}60\,\mathrm{psi}$ dalam $10{,}0$ menit.</p>
 <h4>Batas Cakupan</h4><p>Jangan memakai pipa plastik atau PTFE pada saluran gas menuju detektor ECD karena permeasi oksigen. Sumber: Rood (2007).</p>
-<h4>Keterkaitan</h4><p>Kualitas gas pembawa menjaga umur kolom PEG (Bab 6) dan kestabilan garis dasar ECD (Bab 13).</p>
+<h4>Keterkaitan</h4><p>Kualitas gas pembawa menjaga umur kolom PEG (Bab 8.B) dan kestabilan garis dasar ECD (Bab 13).</p>
 <h4>Kesalahan umum</h4><p>Mengoleskan cairan pendeteksi kebocoran berbasis sabun di dalam port injeksi atau sambungan kolom panas.</p>
 </details>
 <details><summary><h3>C. Pemotongan kolom (trimming), pengondisian, dan uji campuran Grob</h3></summary>
@@ -1183,7 +1183,7 @@
 <h4>Rumus &amp; prosedur</h4><p>$\%\Delta N = \frac{\Delta L}{L_0} \times 100\%$ ($L_0 > 0$).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pemotongan $\Delta L = 0{,}60\,\mathrm{m}$ dari kolom sepanjang $L_0 = 30{,}0\,\mathrm{m}$ mengurangi jumlah pelat maksimum sebesar $(0{,}60/30{,}0) \times 100\% = 2{,}0\%$ (masih dapat diterima). Latihan: Hitung sisa panjang dan $\%\Delta N$ setelah 3 kali pemotongan masing-masing $1{,}0\,\mathrm{m}$ pada kolom $30\,\mathrm{m}$.</p>
 <h4>Batas Cakupan</h4><p>Potongan berlebih menurunkan resolusi pasangan kritis dan mempercepat waktu retensi. Sumber: Grob &amp; Barry (2004).</p>
-<h4>Keterkaitan</h4><p>Pengukuran nilai $N$ dan efisiensi kolom mengacu pada teori pelat Bab 2.</p>
+<h4>Keterkaitan</h4><p>Pengukuran nilai $N$ dan efisiensi kolom mengacu pada teori pelat Bab 1.D dan kurva efisiensi Bab 2.A–B.</p>
 <h4>Kesalahan umum</h4><p>Memotong ujung kolom memakai gunting logam biasa sehingga menciptakan retakan miring dan situs aktif baru.</p>
 </details>
 <details><summary><h3>D. Uji kesesuaian sistem (SST) sebelum antrean analisis</h3></summary>
