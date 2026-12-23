@@ -1,4919 +1,2023 @@
 <h1>Rekayasa Serentak: Concurrent Engineering dan Tim Produk</h1>
 
+<h2>Identitas &amp; Ruang Lingkup Buku</h2>
+
+<p><strong>Bidang:</strong> 02. TEKNIK MESIN | <strong>Cabang:</strong> 01. Konstruksi dan Perancangan Mekanikal | <strong>Rumpun:</strong> Metodologi Perancangan Produk | <strong>Nomor Buku:</strong> 70</p>
+
+<p><strong>Batas Cakupan:</strong> Batasan pendekatan sekuensial versus concurrent (simultaneous) engineering; organisasi tim produk multidisiplin (desain, manufaktur, kualitas, pengadaan, purnajual); keterlibatan dini pemasok (early supplier involvement / ESI); DFMA dan QFD sebagai penggerak concurrent engineering; siklus hidup produk sebagai kerangka kerja tim; pengantar manajemen proyek produk (milestone bersama, pemetaan paralelisasi dasar DSM ringkas, long-lead items); keputusan paralel dengan informasi belum lengkap; prototipe dini sebagai bahasa bersama; konflik biaya vs kinerja; peran pemimpin tim dan eskalasi; umpan balik produksi awal; indikator keberhasilan; batas tim kecil skala bengkel (sekilas); serta dokumentasi keputusan bersama. TIDAK membahas manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), analisis DFMA rinci (milik <strong>Buku 64</strong>), statistik pengujian keandalan (milik <strong>Buku 67</strong>), maupun prosedur formal Design Review dan RFC/ECN (milik <strong>Buku 69</strong>).</p>
+
+<p><strong>Pembaca Sasaran &amp; Prasyarat:</strong> Pemimpin proyek produk, perancang mekanikal, insinyur manufaktur, penjaminan mutu, staf pengadaan teknis, dan pemilik usaha bengkel yang ingin memangkas waktu pengembangan produk sekaligus mencegah revisi terlambat. Pembaca diasumsikan memahami dasar siklus pengembangan produk.</p>
+
 <h2>Daftar Bab Buku 70</h2>
 
-<p><strong>Batas Cakupan:</strong> Batasan pendekatan sekuensial versus concurrent (simultaneous) engineering; organisasi tim produk multidisiplin (desain, manufaktur, kualitas, purnajual); early supplier involvement; DFMA dan QFD sebagai enabler concurrent engineering; siklus hidup produk sebagai kerangka kerja tim; pengantar manajemen proyek produk. TIDAK membahas manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur).</p>
 
 <details>
-<summary><h2>Bab 1: Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen; Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen; Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen; Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah kelemahan struktural alur pengembangan produk sekuensial klasik dan memperlihatkan mengapa perancangan produk serta proses harus dijalankan secara terpadu sejak dini.</p>
   <details>
-  <summary><h3>A. Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Anatomi Alur Sekuensial dan Biaya Pengulangan Lintas Departemen</h3></summary>
+  <p><strong>Catatan:</strong> Menggambarkan bagaimana penyerahan dokumen satu arah dari desain ke manufaktur memicu revisi berulang yang mahal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu mengidentifikasi titik macet dan pemborosan utama pada alur pengembangan produk sekuensial.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: lebar muka (mm), torsi terpasang (N·m), gaya tangensial (N)</li>
-  </ul>
-
+  <p>Ciri alur tembok-lempar (<em>over-the-wall</em>); putaran bolak-balik revisi antara R&amp;D, manufaktur, dan mutu; keterlambatan deteksi kendala produksi hingga tahap akhir.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Istilah penyusunnya — batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Sequential engineering</em>; <em>over-the-wall syndrome</em>; iterasi tak terencana (<em>rework loop</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: VDI 2221 menyusun perancangan dalam empat tahap kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan waktu siklus total sekuensial $T_{seq} = \sum_{i=1}^{n} t_i$ terhadap waktu siklus tumpang tindih $T_{CE} = \sum_{i=1}^{n} t_i - \sum_{j=1}^{m} o_j$, dengan $o_j$ durasi tumpang tindih terkelola antar-tahap [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen diambil kasus yang memuat batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Notasi, lalu batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem diagram blok fungsi memetakan aliran energi-material-sinyal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada proyek produk mekanikal lima tahap $[4, 6, 4, 3, 5]$ minggu diperoleh $T_{seq} = 22$ minggu; dengan tumpang tindih terkelola $[2, 1, 2]$ minggu, durasi turun menjadi $T_{CE} = 17$ minggu (penghematan $22.7\%$, terverifikasi Python). Latihan: Petakan tiga momen di proyek terakhir Anda ketika tim produksi baru melihat gambar saat desain sudah dikunci.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik penjadwalan jaringan kritis CPM/PERT penuh (ranah Matematika Terapan).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Ke depan, hasilnya diteruskan ke "Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen dengan pakem struktur fungsi diterjemahkan menjadi prinsip solusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: rentang putaran operasi, faktor beban aplikasi, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — VDI 2221 menyusun perancangan dalam empat tahap kerja. Unsur istilah yang menyusunnya (batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: diagram blok fungsi memetakan aliran energi-material-sinyal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen diambil kasus yang memuat batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Persamaan Kerja, lalu batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen dengan pakem daftar kebutuhan (requirements list) mengunci tugas desain; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pengulangan hitung bila margin tipis, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: VDI 2221 menyusun perancangan dalam empat tahap kerja. Istilah penyusunnya — batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem struktur fungsi diterjemahkan menjadi prinsip solusi pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem daftar kebutuhan (requirements list) mengunci tugas desain; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
+  <p>Menjadi landasan pembanding bagi struktur tim lintas fungsi pada Bab 2 dan pemetaan tugas paralel pada Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira percepatan waktu cukup dilakukan dengan memaksa tiap departemen bekerja lembur sambil tetap memisahkan mereka.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Definisi dan Manfaat Terukur Rekayasa Serentak</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan definisi klasik concurrent engineering dan rentang manfaat empiris yang dilaporkan dalam studi perintis IDA.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu menjelaskan konsep dasar rekayasa serentak beserta manfaat terukur dan batas penerapannya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: kolom putaran atau ukuran, kurva faktor koreksi, kurva faktor koreksi</li>
-  </ul>
-
+  <p>Definisi Winner dkk. (1988): pendekatan sistematis untuk perancangan produk dan proses terkait secara terintegrasi dan serentak; laporan rentang manfaat (reduksi waktu siklus 40–60%, pengurangan ECO &gt;50%, penurunan biaya manufaktur 30–40%, penurunan scrap/rework hingga 75%) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Unsur istilah yang menyusunnya (batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Concurrent Engineering</em> (CE); <em>Integrated Product and Process Development</em> (IPPD); <em>Engineering Change Order</em> (ECO).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: VDI 2221 menyusun perancangan dalam empat tahap kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan definisi operasional tiga pilar dalam mengevaluasi kesiapan CE perusahaan: (1) keterlibatan lintas fungsi sejak tahap konsep; (2) aliran informasi dua arah secara paralel; (3) fokus bersama pada siklus hidup produk sejak awal [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen yang memuat batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem struktur fungsi diterjemahkan menjadi prinsip solusi diterapkan pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Alih-alih menunggu gambar rumah kipas rampung baru bertanya ke bengkel cetak injeksi, tim membahas sudut tarik dan posisi garis pemisah cetakan bersamaan saat sketsa arsitektur dibuat. Latihan: Pilih dua dari empat metrik manfaat laporan IDA (1988) dan tentukan data dasar apa yang harus dicatat di organisasi Anda sebelum memulai.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Angka persentase manfaat IDA Report R-338 merupakan rentang historis dari studi kasus industri besar, bukan jaminan otomatis untuk setiap proyek skala kecil.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem seleksi varian konsep memakai kriteria berbobot terukur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan teori awal rekayasa serentak ke indikator keberhasilan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengartikan rekayasa serentak sebagai 'mengerjakan semua hal secara tergesa-gesa tanpa rencana'.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Mengapa Asumsi Informasi Lengkap Terlalu Mahal untuk Ditunggu</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan trade-off antara kepastian informasi dan kecepatan menuju pasar pada lingkungan kompetisi nyata.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Pada akhir subbab, pembaca sanggup membedakan batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen.</p>
-
+  <p>Mampu membedakan informasi yang benar-benar wajib beku sebelum paralelisasi dari informasi awal yang cukup berupa estimasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: kriteria kekakuan, faktor keamanan akibat gagal, kriteria kekakuan</li>
-  </ul>
-
+  <p>Biaya penundaan peluncuran (<em>cost of delay</em>); tingkat kestabilan informasi awal (<em>upstream evolution</em>); sensitivitas tugas hilir terhadap perubahan (<em>downstream sensitivity</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: seleksi varian konsep memakai kriteria berbobot terukur. Unsur istilah yang menyusunnya (batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Information evolution</em>; <em>downstream sensitivity</em>; <em>preliminary release</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: daftar kebutuhan (requirements list) mengunci tugas desain. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Terapkan matriks 2×2 kestabilan–sensitivitas: tugas hilir dengan sensitivitas rendah boleh langsung berjalan saat informasi hulu masih berevolusi; tugas dengan sensitivitas tinggi wajib menunggu informasi hulu cukup stabil atau memakai margin desain aman [S2][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pemesanan bahan baku baja lembaran umum dapat dimulai lebih awal karena sensitivitas perubahan bentuk rendah, sedangkan pembuatan cetakan baja akhir harus menunggu ukuran lubang baut stabil. Latihan: Kelompokkan 4 aktivitas pengembangan pompa ke dalam kategori 'aman diparalelkan dini' atau 'wajib tunggu kepastian'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemodelan stokastik keputusan di bawah ketidakpastian tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem VDI 2221 menyusun perancangan dalam empat tahap kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan dasar teori bagi Bab 7 (keputusan paralel dengan informasi belum lengkap).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menahan seluruh aktivitas pemasok sampai 100% detail kecil termasuk warna label selesai diputuskan.</p>
   </details>
-
   <details>
-  <summary><h3>F. Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Gejala Kultur Terisolasi (Silo) yang Menghambat Kolaborasi</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali sinyal komunikasi yang menandakan departemen masih bekerja dengan target lokal yang saling bertabrakan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu mengenali empat gejala silo fungsional yang merusak pelaksanaan rekayasa serentak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: keausan berlebih, bunyi tidak normal, bunyi tidak normal</li>
-  </ul>
-
+  <p>Optimasi lokal (R&amp;D hanya kejar performa, pembelian hanya kejar harga termurah); saling menyalahkan saat revisi terlambat; bahasa teknis berbeda antara desainer dan operator bengkel; kepemilikan data terpisah.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: seleksi varian konsep memakai kriteria berbobot terukur. Istilah penyusunnya — batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Functional silo</em>; <em>local sub-optimization</em>; tujuan bersama produk (<em>shared product objective</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: daftar kebutuhan (requirements list) mengunci tugas desain. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Lakukan pemeriksaan cepat dengan tiga pertanyaan: (1) apakah tiap fungsi diukur berdasarkan keberhasilan produk utuh atau hanya metrik departemen sendiri? (2) seberapa sering rapat lintas fungsi dilakukan sebelum CDR? (3) apakah keluhan bengkel langsung masuk ke revisi konsep? [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen yang memuat batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem struktur fungsi diterjemahkan menjadi prinsip solusi diterapkan pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bagian pembelian mengganti bahan paking demi hemat Rp3.000/unit tanpa memberi tahu R&amp;D sehingga pompa bocor saat uji pelanggan dan menimbulkan biaya garansi berlipat. Latihan: Identifikasi satu konflik metrik antar-departemen yang paling sering terjadi di tempat kerja atau proyek Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada interaksi kerja teknis pengembangan produk, bukan restrukturisasi HR perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batasan Pendekatan Sekuensial Tembok-Lempar (Over-the-Wall) antar Departemen untuk dipakai pada bab berikutnya, "Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendorong pembaca memasuki Bab 2 mengenai pembentukan tim produk multidisiplin.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalahkan karakter pribadi anggota tim padahal akar masalahnya adalah sasaran kerja departemen yang saling berlawanan.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Kapan Pendekatan Sekuensial Tetap Cukup dan Masuk Akal</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga objektivitas bahwa rekayasa serentak bukan solusi wajib untuk proyek sangat sederhana atau satu kali pakai.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu memutuskan kapan alur sekuensial sederhana lebih efisien daripada membentuk tim serentak penuh.</p>
+  <h4>Poin bahasan</h4>
+  <p>Proyek modifikasi sangat kecil (&lt;2 minggu); tidak ada perkakas khusus atau pemasok baru; dikerjakan oleh satu insinyur tunggal; biaya koordinasi melampaui penghematan waktu.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Coordination overhead</em>; ambang kompleksitas proyek.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan aturan praktis: jalankan pendekatan CE penuh bila proyek melibatkan $\ge 2$ disiplin teknis berbeda, perkakas khusus/biaya NRE berarti, atau tekanan tenggat waktu melampaui kapasitas pengerjaan berurutan [S3][S6].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Mengubah panjang braket standar sederhana di bengkel sendiri untuk satu pesanan pelanggan tidak memerlukan rapat tim lintas fungsi 6 orang; cukup tinjauan cepat satu desainer dan teknisi las. Latihan: Bandingkan dua proyek—revisi warna kotak vs pengembangan kipas industri baru—dan tentukan pendekatan yang tepat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak merendahkan disiplin ketelitian gambar; proyek kecil pun tetap wajib memenuhi verifikasi mutu dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan batas penerapan skala kecil yang akan diperdalam kembali di Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan birokrasi tim rekayasa serentak penuh pada modifikasi satu baut standar.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum; Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum; Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum; Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Tim Produk Multidisiplin dalam Satu Forum Bersama</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan cara merancang dan mengoperasikan tim produk inti (Integrated Product Team) yang menyatukan desain, manufaktur, kualitas, pengadaan, dan purnajual.</p>
   <details>
-  <summary><h3>A. Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Komposisi Inti Tim Produk Lintas Fungsi</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan peran wajib dalam satu forum agar setiap tahap siklus hidup produk terwakili sejak hari pertama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tim Produk Multidisiplin: Desain dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menyusun struktur tim produk inti yang ringkas dan proporsional untuk produk mekanikal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk tim Produk Multidisiplin: Desain</li>
-    <li>Pokok manufaktur pada subbab ini</li>
-    <li>Pokok kualitas pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: satuan kepala kolom, skala sumbu grafik, pembulatan ke arah aman</li>
-  </ul>
-
+  <p>Peran wajib: pemimpin proyek/produk, perancang mekanikal, insinyur manufaktur/proses, penjaminan mutu, pembelian/rantai pasok, dan perwakilan layanan purnajual; pembedaan anggota inti vs spesialis pendukung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Pembaca dikenalkan pada kosakata pokoknya — tim Produk Multidisiplin: Desain; manufaktur; kualitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>IPT (<em>Integrated Product Team</em>); anggota inti (<em>core team</em>); spesialis konsultatif (<em>extended team</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Batasi ukuran anggota inti sebanyak $5\text{–}8$ orang agar komunikasi tetap cepat dan keputusan tidak macet. Untuk keahlian khusus (mis. analisis termal lanjut atau regulasi hukum), libatkan sebagai anggota pendukung pada sesi yang relevan saja [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum yang memuat tim Produk Multidisiplin: Desain: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram blok fungsi memetakan aliran energi-material-sinyal diterapkan pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tim Produk Multidisiplin: Desain diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Tim inti proyek mesin pengering biji kopi berisi 6 peran: Ketua Produk, Desainer Mekanikal, Teknisi Fabrikasi, Insinyur Mutu, Pembeli Komponen, dan Koordinator Servis. Latihan: Susun daftar anggota inti dan 2 spesialis pendukung untuk proyek kursi roda mekanik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas skema kompensasi atau jenjang karier karyawan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Ke depan, hasilnya diteruskan ke "Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem seleksi varian konsep memakai kriteria berbobot terukur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tim Produk Multidisiplin: Desain — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk tim Produk Multidisiplin: Desain</li>
-    <li>Pokok manufaktur pada subbab ini</li>
-    <li>Pokok kualitas pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: margin terhadap beban puncak, margin terhadap beban puncak, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Pembaca dikenalkan pada kosakata pokoknya — tim Produk Multidisiplin: Desain; manufaktur; kualitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: seleksi varian konsep memakai kriteria berbobot terukur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum yang memuat tim Produk Multidisiplin: Desain: diketahui dan ditanyakan ditulis lebih dulu, pakem struktur fungsi diterjemahkan menjadi prinsip solusi diterapkan pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tim Produk Multidisiplin: Desain diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem diagram blok fungsi memetakan aliran energi-material-sinyal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tim Produk Multidisiplin: Desain dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk tim Produk Multidisiplin: Desain</li>
-    <li>Pokok manufaktur pada subbab ini</li>
-    <li>Pokok kualitas pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: deformasi permanen, pola kegagalan tipikal, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — daftar kebutuhan (requirements list) mengunci tugas desain. Pembaca dikenalkan pada kosakata pokoknya — tim Produk Multidisiplin: Desain; manufaktur; kualitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: struktur fungsi diterjemahkan menjadi prinsip solusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum diambil kasus yang memuat tim Produk Multidisiplin: Desain, lalu tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem seleksi varian konsep memakai kriteria berbobot terukur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tim Produk Multidisiplin: Desain dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum dengan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tim Produk Multidisiplin: Desain dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk tim Produk Multidisiplin: Desain</li>
-    <li>Pokok manufaktur pada subbab ini</li>
-    <li>Pokok kualitas pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: batas putaran katalog, kode seri katalog, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Istilah penyusunnya — tim Produk Multidisiplin: Desain; manufaktur; kualitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tim Produk Multidisiplin: Desain dari awal sampai akhir: rumusan soal, penerapan pakem seleksi varian konsep memakai kriteria berbobot terukur pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tim Produk Multidisiplin: Desain yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tim Produk Multidisiplin: Desain tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk tim Produk Multidisiplin: Desain</li>
-    <li>Pokok manufaktur pada subbab ini</li>
-    <li>Pokok kualitas pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, pembanding dua kriteria, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Istilah penyusunnya — tim Produk Multidisiplin: Desain; manufaktur; kualitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: seleksi varian konsep memakai kriteria berbobot terukur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tim Produk Multidisiplin: Desain dari awal sampai akhir: rumusan soal, penerapan pakem VDI 2221 menyusun perancangan dalam empat tahap kerja pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tim Produk Multidisiplin: Desain yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
+  <p>Memperkuat komposisi tinjauan konsep yang dibahas pada Buku 69.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem seleksi varian konsep memakai kriteria berbobot terukur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasukkan 18 orang dari seluruh divisi ke rapat inti mingguan sehingga diskusi melenceng dan keputusan selalu tertunda.</p>
   </details>
-
   <details>
-  <summary><h3>F. Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Menetapkan Sasaran Bersama (Shared Charter) Tim Produk</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan ekspektasi biaya, mutu, waktu, dan keselamatan agar seluruh fungsi bergerak ke satu arah yang sama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tim Produk Multidisiplin: Desain tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu merumuskan piagam tim produk satu halaman yang mengikat seluruh fungsi lintas disiplin.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk tim Produk Multidisiplin: Desain</li>
-    <li>Pokok manufaktur pada subbab ini</li>
-    <li>Pokok kualitas pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, satuan tertukar, koreksi setempat yang sah</li>
-  </ul>
-
+  <p>Isi piagam ringkas: sasaran kinerja utama, target biaya unit, tanggal peluncuran, batas keselamatan wajib, cakupan keputusan tim, dan aturan main rapat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Unsur istilah yang menyusunnya (tim Produk Multidisiplin: Desain; manufaktur; kualitas) diurai lebih dulu, sebab kekeliruan pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Team Charter</em>; <em>triple constraint + safety</em>; keselarasan prioritas (<em>trade-off hierarchy</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: seleksi varian konsep memakai kriteria berbobot terukur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tetapkan urutan prioritas resmi sejak awal (mis. 1. Keselamatan, 2. Kinerja inti, 3. Biaya unit, 4. Jadwal). Urutan ini menjadi penunjuk objektif ketika konflik target muncul di tengah proyek [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tim Produk Multidisiplin: Desain dari awal sampai akhir: rumusan soal, penerapan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tim Produk Multidisiplin: Desain yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Piagam tim kipas industri menetapkan keselamatan pelindung jari sebagai syarat mutlak tidak dapat ditawar, target biaya pokok maksimal Rp210.000/unit, dan jadwal rilis 17 minggu. Latihan: Tulis tiga kalimat prioritas produk yang jelas untuk proyek alat pemotong kertas kantor.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan pengganti kontrak bisnis perusahaan dengan pelanggan eksternal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem struktur fungsi diterjemahkan menjadi prinsip solusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
+  <p>Menjadi acuan langsung saat memecahkan konflik biaya vs kinerja pada Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem seleksi varian konsep memakai kriteria berbobot terukur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memulai proyek lintas fungsi tanpa kesepakatan prioritas tertulis sehingga setiap fungsi merasa targetnya adalah yang paling utama.</p>
   </details>
-
   <details>
-  <summary><h3>G. Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Irama Komunikasi dan Efisiensi Forum Bersama</h3></summary>
+  <p><strong>Catatan:</strong> Mengganti banyak rapat bilateral yang membingungkan dengan satu forum sinkronisasi teratur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tim Produk Multidisiplin: Desain tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu merancang jadwal komunikasi tim lintas fungsi yang hemat waktu namun berdaya tangkap tinggi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk tim Produk Multidisiplin: Desain</li>
-    <li>Pokok manufaktur pada subbab ini</li>
-    <li>Pokok kualitas pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: kemudahan pasang dan ganti, alasan kandidat gugur, alasan kandidat gugur</li>
-  </ul>
-
+  <p>Rapat koordinasi singkat mingguan (stand-up teknis); forum tinjauan isu mingguan 60–90 menit; papan visual isu terbuka dan status milestone.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Pembaca dikenalkan pada kosakata pokoknya — tim Produk Multidisiplin: Desain; manufaktur; kualitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Co-location</em> fisik/virtual; efisiensi waktu koordinasi $\eta_{kom} = \frac{T_{bilateral} - T_{joint}}{T_{bilateral}} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: seleksi varian konsep memakai kriteria berbobot terukur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan satu forum terpadu untuk membahas ketergantungan lintas fungsi agar semua anggota mendengar fakta dan keputusan yang sama pada saat yang sama [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum yang memuat tim Produk Multidisiplin: Desain: diketahui dan ditanyakan ditulis lebih dulu, pakem struktur fungsi diterjemahkan menjadi prinsip solusi diterapkan pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tim Produk Multidisiplin: Desain diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Menggantikan $4$ rapat bilateral terpisah (total $4.0$ jam/minggu) dengan $1$ forum lintas fungsi bersama ($1.5$ jam/minggu) menghemat $62.5\%$ waktu koordinasi sekaligus mencegah informasi berbeda antar-bagian (terverifikasi Python). Latihan: Susun agenda rutin 60 menit mingguan untuk tim produk mekanikal beranggotakan 5 orang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas metodologi Scrum harian terperinci untuk pengembangan perangkat lunak.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tim Produk Multidisiplin: Desain, Manufaktur, Kualitas, dan Purnajual dalam Satu Forum untuk dipakai pada bab berikutnya, "Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem diagram blok fungsi memetakan aliran energi-material-sinyal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Selaras dengan disiplin notulen dan daftar tindakan pada Buku 69.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membahas perubahan penting hanya lewat obrolan pribadi berdua lalu lupa mengabarkan anggota manufaktur dan mutu.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menyatukan Bahasa Teknis Desain, Bengkel, dan Purnajual</h3></summary>
+  <p><strong>Catatan:</strong> Menghilangkan salah tafsir istilah antar-spesialisasi saat meninjau desain awal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menggunakan alat bantu visual sederhana agar seluruh fungsi memahami implikasi desain yang sama.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan cara membaca informasi (desainer fokus CAD 3D, operator fokus jig/alat, mutu fokus cara ukur, servis fokus akses bongkar); peran sketsa penampang, model cetak 3D, dan daftar bagian terstruktur.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Boundary object</em> (artefak penghubung lintas disiplin); <em>shared technical vocabulary</em>.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat membahas isu kritis, wajib tampilkan objek visual konkret (sketsa diberi dimensi utama, foto sampel lama, atau maket fisik) daripada deskripsi kalimat abstrak semata [S3][S6].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Alih-alih berkata 'jarak ruang baut sudah cukup', desainer menampilkan tampilan penampang 1:1 dengan gambar siluet kunci pas standar sehingga teknisi perakitan langsung melihat adanya hambatan dinding samping. Latihan: Sebutkan satu artefak visual yang paling membantu menjelaskan urutan perakitan kepada tim bengkel.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penggunaan prototipe dini sebagai bahasa bersama dibahas lebih mendalam pada Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan praktis menuju Bab 3 (komunikasi dengan pemasok eksternal).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyajikan analisis tegangan warna-warni rumit kepada teknisi bengkel tanpa menerjemahkannya ke ukuran dan risiko nyata di mesin.</p>
+  </details>
+  <details>
+  <summary><h3>E. Evaluasi Kesehatan Kolaborasi Tim Lintas Fungsi</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan indikator sederhana untuk mengecek apakah forum bersama benar-benar bekerja atau sekadar formalitas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menilai keterlibatan nyata tiap fungsi dalam forum produk melalui tanda-tanda terukur.</p>
+  <h4>Poin bahasan</h4>
+  <p>Rasio kehadiran penentu keputusan; kecepatan penyelesaian isu lintas fungsi; keseimbangan suara dalam diskusi (bukan didominasi satu fungsi).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Cross-functional engagement</em>; waktu tunggu keputusan (<em>decision latency</em>).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan tinjauan singkat 10 menit setiap akhir fase: tanyakan dua hal—(1) isu apa yang berhasil dicegah berkat forum bersama? (2) fungsi mana yang masukannya masih terlalu terlambat diterima? [S1][S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Evaluasi akhir fase konsep menemukan masukan pengadaan selalu masuk terlambat karena wakilnya tidak diberi paket baca sebelum rapat; perbaikan langsung dilakukan dengan jadwal kirim H-2. Latihan: Rancang 3 pertanyaan refleksi singkat untuk memeriksa kesehatan forum tim Anda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan instrumen survei psikologi kepuasan kerja SDM.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kualitas tim dengan indikator pengurangan perubahan terlambat pada Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan fungsi mutu dan purnajual hanya hadir sebagai pendengar diam di ruang rapat.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli; Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli; Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli; Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Keterlibatan Dini Pemasok (Early Supplier Involvement / ESI)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan manfaat, metode seleksi, dan batasan risiko dalam mengajak pemasok komponen kritis ikut berdiskusi sejak tahap konsep.</p>
   <details>
-  <summary><h3>A. Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Nilai Strategis Mengajak Pemasok Sebelum Gambar Dikunci</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa keahlian proses pemasok sering kali menjadi sumber penghematan biaya dan perbaikan mutu terbesar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu mengenali komponen mana yang paling diuntungkan oleh keterlibatan dini pemasok (ESI).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: ketersediaan suku cadang, syarat pelumasan awal, kelas toleransi komponen</li>
-  </ul>
-
+  <p>Tiga kontribusi utama pemasok: kelayakan proses/toleransi realistis, usulan material atau komponen standar pengganti, dan penekanan waktu tunggu perkakas; rujukan temuan Ragatz dkk. (1997) [S5].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: struktur fungsi diterjemahkan menjadi prinsip solusi. Unsur istilah yang menyusunnya (keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>ESI (<em>Early Supplier Involvement</em>); komponen kotak abu-abu (<em>gray-box design</em>) vs kotak hitam (<em>black-box</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: daftar kebutuhan (requirements list) mengunci tugas desain. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prioritaskan ESI pada komponen yang menyumbang biaya besar (kelas A), membutuhkan perkakas khusus (cetakan/die), atau memiliki risiko waktu tunggu panjang. Hindari melibatkan pemasok untuk komponen standar murah yang sudah tersedia bebas di pasaran [S5].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Mengajak pembuat cetakan injeksi sejak tahap konsep penutup pompa memungkinkan penggabungan dua dinding pengaku sehingga menurunkan biaya cetakan sekitar 12% dan memangkas siklus pendinginan. Latihan: Pilih dua dari enam komponen rakitan bor tangan yang paling layak menerapkan ESI.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas negosiasi kontrak harga akhir atau strategi pembelian strategis tingkat korporasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli. Ke depan, hasilnya diteruskan ke "Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem VDI 2221 menyusun perancangan dalam empat tahap kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: toleransi selisih persen, sumber selisih utama, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — diagram blok fungsi memetakan aliran energi-material-sinyal. Pembaca dikenalkan pada kosakata pokoknya — keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli diambil kasus yang memuat keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan, lalu keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem daftar kebutuhan (requirements list) mengunci tugas desain sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli dengan pakem seleksi varian konsep memakai kriteria berbobot terukur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi kesiapan pemasok yang diperiksa pada gerbang CDR dan PRR di Buku 69.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengirim gambar final jadi ke pemasok dengan status 'tawar harga saja' lalu menyesal karena desain ternyata mahal dibuat di mesin mereka.</p>
   </details>
-
   <details>
-  <summary><h3>C. Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Memilih Pemasok yang Tepat untuk Kolaborasi Teknis Dini</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan kriteria kesiapan pemasok agar keterlibatan dini menghasilkan nilai teknis, bukan kebocoran waktu atau desain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu menilai kelayakan teknis dan kepercayaan pemasok sebelum diundang ke sesi desain.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: koreksi setempat yang sah, daftar periksa satu halaman, diameter dalam dan luar tertukar</li>
-  </ul>
-
+  <p>Kriteria seleksi: kapabilitas teknis rekayasa, rekam jejak mutu & ketepatan waktu, kesediaan berbagi umpan balik DFM secara terbuka, serta kejelasan perlindungan kerahasiaan (NDA).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Pembaca dikenalkan pada kosakata pokoknya — keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Supplier engineering capability</em>; NDA (<em>Non-Disclosure Agreement</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: daftar kebutuhan (requirements list) mengunci tugas desain. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan penyaringan 4 kriteria berbobot sederhana sebelum mengundang pemasok: (1) kemampuan proses relevan, (2) dukungan insinyur aplikasi, (3) riwayat mutu stabil, dan (4) kesiapan menandatangani NDA [S5].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem diagram blok fungsi memetakan aliran energi-material-sinyal pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk poros baja paduan dengan pengerasan induksi, tim memilih pemasok lokal yang memiliki insinyur proses dan mesin uji kekerasan internal meski harga per unitnya 3% lebih tinggi dari bengkel umum tanpa layanan teknis. Latihan: Sebutkan dua pertanyaan teknis yang wajib diajukan saat menyeleksi pemasok pengecoran aluminium untuk ESI.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aspek hukum penyusunan pasal NDA berada di luar cakupan buku teknik ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem VDI 2221 menyusun perancangan dalam empat tahap kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
+  <p>Berperan sebagai prasyarat penting sebelum memulai paralelisasi pemesanan perkakas pada Subbab 3.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem daftar kebutuhan (requirements list) mengunci tugas desain, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memilih mitra ESI semata-mata berdasarkan penawaran harga paling rendah tanpa mengecek kapabilitas teknik mereka.</p>
   </details>
-
   <details>
-  <summary><h3>D. Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Paralelisasi Waktu Tunggu Perkakas dan Material Khusus</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan cara memangkas waktu tunggu peluncuran dengan memulai aktivitas persiapan pemasok lebih awal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menghitung potensi penghematan waktu dari tumpang tindih aktivitas desain akhir dan persiapan perkakas pemasok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: rekaman alasan teknis, syarat pembatal keputusan, tanggal serta pemberi persetujuan</li>
-  </ul>
-
+  <p>Aktivitas yang dapat didorong maju: pemesanan blok baja cetakan awal (<em>rough block</em>), validasi alur pemesinan, serta uji coba sampel material; batas risiko perubahan ukuran akhir.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — daftar kebutuhan (requirements list) mengunci tugas desain. Istilah penyusunnya — keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Tooling lead-time compression</em>; $\Delta T_{ESI} = T_{tanpa\ ESI} - T_{dengan\ ESI}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pisahkan tahap persiapan pemasok yang tahan perubahan kecil (seperti pengadaan blok material kasar dan desain dasar dudukan cetakan) agar berjalan paralel saat detail kosmetik akhir masih disempurnakan [S1][S5].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli diambil kasus yang memuat keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Keputusan Desain Akhir, lalu keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem VDI 2221 menyusun perancangan dalam empat tahap kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dengan ESI, pemasok memesan blok baja cetakan dan menyiapkan program mesin dasar 3 minggu sebelum gambar detail akhir dirilis, memangkas waktu tunggu total dari $10$ minggu menjadi $7$ minggu (hemat $3$ minggu, terverifikasi Python). Latihan: Sebutkan satu risiko yang timbul jika pemasok sudah memotong rongga inti cetakan sebelum ukuran akhir disepakati.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penghematan waktu tetap wajib menjaga kendali persetujuan sampel pertama (FAI).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli dengan pakem seleksi varian konsep memakai kriteria berbobot terukur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terhubung dengan keputusan paralel berbasis risiko pada Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memerintahkan pemasok mulai memotong baja cetakan permanen ketika desain produk masih sering berubah-ubah.</p>
   </details>
-
   <details>
-  <summary><h3>E. Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Mengelola Risiko Ketergantungan Tunggal dan Hak Kekayaan Intelektual</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga keseimbangan antara kedekatan kolaborasi dengan perlindungan kebebasan pasokan perusahaan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu merumuskan langkah mitigasi agar ESI tidak menciptakan ketergantungan penuh pada satu pemasok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: jari-jari fillet (mm), kekasaran permukaan Ra (µm), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
+  <p>Risiko <em>single-source lock-in</em>; kepemilikan gambar/cetakan (<em>tooling ownership</em>); spesifikasi berbasis fungsi/antarmuka agar tetap ada peluang pemasok alternatif.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Unsur istilah yang menyusunnya (keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Lock-in risk</em>; kepemilikan IP (<em>Intellectual Property</em>); dokumentasi antarmuka terbuka.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: VDI 2221 menyusun perancangan dalam empat tahap kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tetapkan kesepakatan tertulis sebelum desain bersama dimulai: siapa pemilik fisik cetakan/jig, siapa pemilik gambar kerja final, serta syarat minimal dua pemasok terkualifikasi untuk komponen kritis jangka panjang [S5].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli yang memuat keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem daftar kebutuhan (requirements list) mengunci tugas desain diterapkan pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Perusahaan membiayai penuh cetakan rumah kipas dan memegang kontrak kepemilikan cetakan serta gambar 2D/3D final, sehingga bila pemasok pertama bermasalah kapasitas, cetakan dapat dipindahkan. Latihan: Identifikasi satu bahaya bisnis bila perusahaan membiarkan pemasok memegang seluruh gambar detail komponen utama tanpa salinan internal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan panduan hukum sengketa paten atau arbitrase pengadaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterlibatan Dini Pemasok (Early Supplier Involvement) dalam Keputusan Komponen Beli untuk dipakai pada bab berikutnya, "DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem diagram blok fungsi memetakan aliran energi-material-sinyal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sejalan dengan aturan pembekuan antarmuka pemasok pada Buku 69.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berbagi seluruh rahasia desain produk kepada pemasok baru sebelum adanya kesepakatan kerahasiaan dan kepemilikan cetakan.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Protokol Pertemuan Tinjauan DFM Bersama Pemasok</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur format diskusi teknis singkat bersama pemasok agar menghasilkan masukan yang langsung dapat dieksekusi desainer.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu memfasilitasi sesi tinjauan manufakturabilitas bersama pemasok secara terstruktur.</p>
+  <h4>Poin bahasan</h4>
+  <p>Paket input minimum (model 3D kasar, perkiraan volume tahunan, target harga kasar, toleransi kritis); pencatatan usulan pemasok dalam daftar perubahan terverifikasi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Joint DFM Review</em>; lembar usulan perbaikan proses pemasok.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jalankan sesi 60 menit dengan fokus tiga pertanyaan: (1) fitur mana yang paling menaikkan biaya atau risiko cacat? (2) toleransi mana yang bisa dilonggarkan tanpa merusak fungsi? (3) material/ukuran standar apa yang lebih mudah didapat? [S4][S5].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada sesi 60 menit bersama pemasok potong laser dan tekuk, desainer mengubah sudut tekuk dalam dan menyatukan 3 ukuran lubang berbeda menjadi 1 ukuran standar sehingga memangkas waktu setel mesin. Latihan: Tulis tiga informasi awal yang wajib Anda lampirkan saat mengundang pemasok ke tinjauan DFM awal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Metode perhitungan DFM/DFA terperinci merujuk pada Buku 64 (Dirancang Agar Mudah Dibuat).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani pembahasan ESI menuju Bab 4 (DFMA dan QFD sebagai penggerak CE).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengadakan rapat dengan pemasok tanpa memberi tahu perkiraan volume produksi tahunan sehingga rekomendasi proses pemasok meleset.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim; DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim; DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim; DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: DFMA dan QFD sebagai Penggerak Rekayasa Serentak</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menunjukkan bagaimana metode DFMA dan QFD bekerja sebagai alat penghubung nyata agar tim lintas fungsi dapat menerjemahkan suara pelanggan sekaligus kemudahan manufaktur dalam satu meja.</p>
   <details>
-  <summary><h3>A. DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Peran DFMA sebagai Jembatan Antara Tim Desain dan Produksi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana analisis kemudahan pembuatan dan perakitan menyatukan pandangan perancang dan operator.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil DFMA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menjelaskan kontribusi praktis DFMA dalam menurunkan biaya serta mempercepat alur kerja rekayasa serentak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk DFMA</li>
-    <li>Pokok QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: perbandingan antar-kandidat, biaya dan ketersediaan, biaya dan ketersediaan</li>
-  </ul>
-
+  <p>Tiga prinsip inti Boothroyd-Dewhurst: minimalkan jumlah komponen melalui uji 3 pertanyaan, rancang fitur swa-selaras untuk kemudahan rakit, dan selaraskan bentuk dengan proses manufaktur nyata [S4].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Istilah penyusunnya — DFMA; QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>DFMA (<em>Design for Manufacture and Assembly</em>); efisiensi perakitan; pengurangan komponen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan prinsip DFMA bersama tim lintas fungsi tepat sebelum desain detail dibekukan: setiap penggabungan dua komponen menjadi satu mengurangi sekaligus gambar, nomor part, pemasok, dan waktu perakitan [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim yang memuat DFMA: diketahui dan ditanyakan ditulis lebih dulu, pakem seleksi varian konsep memakai kriteria berbobot terukur diterapkan pada DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada DFMA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dengan menggabungkan braket dudukan dan klip kabel menjadi satu bagian pelat tekuk, tim menghilangkan 2 sekrup, 2 mur, dan mengurangi waktu rakit di lini sebanyak 18 detik per unit. Latihan: Ambil satu rakitan sederhana (mis. penjepit meja) dan identifikasi 1 komponen yang berpotensi digabung tanpa mengganggu fungsi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang tabel waktu perakitan Boothroyd-Dewhurst lengkap (dibahas penuh di Buku 64).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim. Ke depan, hasilnya diteruskan ke "DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok DFMA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk DFMA</li>
-    <li>Pokok QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: jari-jari fillet (mm), sudut tekan (derajat), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Unsur istilah yang menyusunnya (DFMA; QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: VDI 2221 menyusun perancangan dalam empat tahap kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus DFMA dari awal sampai akhir: rumusan soal, penerapan pakem seleksi varian konsep memakai kriteria berbobot terukur pada DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data DFMA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok DFMA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk DFMA</li>
-    <li>Pokok QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, batas tegangan izin, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: VDI 2221 menyusun perancangan dalam empat tahap kerja. Unsur istilah yang menyusunnya (DFMA; QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus DFMA dari awal sampai akhir: rumusan soal, penerapan pakem daftar kebutuhan (requirements list) mengunci tugas desain pada DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data DFMA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem seleksi varian konsep memakai kriteria berbobot terukur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim. Pada akhir subbab, pembaca sanggup membedakan DFMA dari QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk DFMA</li>
-    <li>Pokok QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pembulatan ukuran ke standar, data beban dan putaran, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — struktur fungsi diterjemahkan menjadi prinsip solusi. Pembaca dikenalkan pada kosakata pokoknya — DFMA; QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: diagram blok fungsi memetakan aliran energi-material-sinyal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim diambil kasus yang memuat DFMA, lalu DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem daftar kebutuhan (requirements list) mengunci tugas desain sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data DFMA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim dengan pakem VDI 2221 menyusun perancangan dalam empat tahap kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengaitkan disiplin tim lintas fungsi (Bab 2) dengan target biaya pada Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menjalankan DFMA sendirian setelah gambar detail rampung sehingga usulan penyederhanaan ditolak karena jadwal sudah mepet.</p>
   </details>
-
   <details>
-  <summary><h3>E. DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Peran QFD sebagai Jembatan Antara Suara Pelanggan dan Rekayasa</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana matriks House of Quality menjaga agar perubahan demi manufaktur tidak mengorbankan hal yang paling penting bagi pelanggan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim. Pada akhir subbab, pembaca sanggup membedakan DFMA dari QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim.</p>
-
+  <p>Mampu memanfaatkan matriks QFD ringkas untuk menguji dampak kompromi desain di forum tim serentak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk DFMA</li>
-    <li>Pokok QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: satuan kepala kolom, interpolasi antarbaris, catatan kaki tabel</li>
-  </ul>
-
+  <p>Hubungan antara kebutuhan pelanggan (<em>Voice of Customer</em> / VoC), spesifikasi teknis terukur, dan bobot kepentingan; pembacaan matriks korelasi antar-parameter (<em>roof matrix</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: VDI 2221 menyusun perancangan dalam empat tahap kerja. Unsur istilah yang menyusunnya (DFMA; QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>QFD (<em>Quality Function Deployment</em>); <em>House of Quality</em> (HoQ); korelasi positif/negatif antar-spesifikasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Sebelum tim menyetujui penghematan biaya atau penyederhanaan produksi, cek baris kebutuhan pelanggan bernilai bobot tertinggi di QFD: pastikan spesifikasi teknis yang menopang bobot tersebut tidak turun di bawah batas penerimaan [S3][S6].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus DFMA dari awal sampai akhir: rumusan soal, penerapan pakem struktur fungsi diterjemahkan menjadi prinsip solusi pada DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data DFMA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada kipas industri, bobot tertinggi pelanggan adalah 'aliran udara kencang' dan 'suara tidak berisik'; tim menolak usulan mengurangi jumlah bilah yang membuat suara mendengung di atas batas meski biaya cetakan turun sedikit. Latihan: Sebutkan satu konflik korelasi negatif klasik antara kebutuhan pelanggan dan kemudahan manufaktur pada produk vakum rumah tangga.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang tutorial lengkap pembuatan House of Quality 10-langkah (merujuk pada buku penjabaran kebutuhan pelanggan sebelumnya).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem daftar kebutuhan (requirements list) mengunci tugas desain; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <p>Menjadi landasan objektif dalam rapat konflik target biaya vs kinerja pada Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat matriks QFD sangat besar sekali di awal proyek lalu tidak pernah membukanya lagi saat pengambilan keputusan teknis.</p>
   </details>
-
   <details>
-  <summary><h3>F. DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Menggabungkan QFD dan DFMA dalam Satu Alur Keputusan</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun urutan penggunaan QFD terlebih dulu (menentukan apa yang penting) diikuti DFMA (menentukan cara paling sederhana mewujudkannya).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil DFMA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu merancang alur keputusan gabungan QFD–DFMA untuk satu proyek produk baru.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk DFMA</li>
-    <li>Pokok QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim pada subbab ini</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: margin terhadap beban puncak, faktor keamanan akibat gagal, kriteria kekakuan</li>
-  </ul>
-
+  <p>Siklus ringkas: QFD mengunci target kinerja & prioritas $\rightarrow$ konsep awal dipilih $\rightarrow$ DFMA menyederhanakan rakitan & komponen $\rightarrow$ cek ulang terhadap target QFD.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — seleksi varian konsep memakai kriteria berbobot terukur. Unsur istilah yang menyusunnya (DFMA; QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Value-preserving simplification</em>; gerbang sinkronisasi VoC–DFM.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: diagram blok fungsi memetakan aliran energi-material-sinyal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lakukan pemeriksaan bolak-balik dua langkah: setiap kali DFMA mengusulkan pengurangan fitur atau penggabungan komponen, verifikasi di baris QFD apakah ada kebutuhan bernilai bobot tinggi (skor 4–5) yang ikut terpengaruh [S3][S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim diambil kasus yang memuat DFMA, lalu DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem VDI 2221 menyusun perancangan dalam empat tahap kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data DFMA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Penggabungan dua bagian gagang plastik lulus uji DFMA (hemat 1 sekrup dan 12 detik rakit) dan tetap lulus uji QFD (kenyamanan genggaman serta kekuatan beban tidak berkurang). Latihan: Susun satu contoh di mana penghematan DFMA harus ditolak karena menurunkan nilai QFD pelanggan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Disajikan pada tingkat integrasi tim serentak, bukan perhitungan indeks biaya rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim untuk dipakai pada bab berikutnya, "Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan DFMA dan QFD sebagai Penggerak Rekayasa Serentak dalam Praktik Tim dengan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan metodologi perancangan konsep dengan tinjauan desain detail di Buku 69.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap DFMA hanya soal memotong biaya dengan cara menghapus fitur yang justru menjadi keunggulan utama produk.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menghindari Penggunaan DFMA dan QFD Secara Terpisah</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis kerugian bila pemasaran memakai QFD sendiri dan manufaktur memakai DFMA sendiri tanpa forum bersama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengidentifikasi dan memperbaiki pemisahan pemakaian alat bantu antar-departemen.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kasus QFD terisolasi (target sangat tinggi namun mustahil diproduksi murah); kasus DFMA terisolasi (murah dibuat namun tidak laku di pasar); integrasi data dalam satu lembar ringkas.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Tool isolation</em>; penyelarasan lintas fungsi berbasis data.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Wajibkan satu halaman ringkasan bersama yang memuat 5 kebutuhan pelanggan teratas (dari QFD) berdampingan dengan 5 pemicu biaya/rakit terbesar (dari DFMA) pada setiap rapat tim produk [S3][S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dalam satu halaman ringkasan kipas industri, tim langsung melihat bahwa kebisingan rendah (prioritas #1 pelanggan) dan pemasangan pelindung kawat (biaya rakit #1 pabrik) keduanya terpengaruh oleh desain bingkai depan sehingga diselesaikan sekaligus. Latihan: Gabungkan 3 kebutuhan pelanggan dan 2 isu manufaktur ke dalam satu ringkasan konflik desain.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memaksakan penggunaan perangkat lunak QFD/DFMA komersial khusus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi contoh praktis pengurangan silo fungsional yang dibahas pada Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghabiskan berminggu-minggu memperindah tampilan matriks tanpa pernah memakainya untuk mengambil keputusan nyata di rapat.</p>
+  </details>
+  <details>
+  <summary><h3>E. Alat Bantu Pelengkap Ringan: Daftar Periksa X (DfX) Terpilih</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan secara ringkas cara tim memilih sudut pandang DfX lain yang paling relevan tanpa membebani jadwal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu memilih 1–2 sudut pandang DfX tambahan sesuai jenis produk di luar DFMA.</p>
+  <h4>Poin bahasan</h4>
+  <p>Contoh DfX terpilih: DfS (<em>Design for Serviceability</em> untuk produk aus tinggi), DfR (<em>Design for Reliability</em> untuk tugas berat), dan DfE (<em>Design for Environment</em>/daur ulang).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>DfX prioritization</em>; aturan maksimal 2 fokus DfX tambahan per proyek.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih DfX tambahan berdasarkan pemicu risiko terbesar produk selama masa hidupnya (maksimal 2 fokus tambahan agar diskusi tim tidak melebar) [S4][S6].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk mesin cuci, selain DFMA, tim memilih DfS (kemudahan ganti pompa pembuangan) dan DfE (pengurangan bahan berbahaya serta pemisahan plastik). Latihan: Pilih 2 fokus DfX paling penting untuk produk alat cukur listrik bertenaga baterai.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulang uraian rinci seluruh varian DfX yang dibahas pada Buku 65.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kerangka DFMA ke pandangan siklus hidup produk penuh pada Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mengoptimalkan sepuluh tujuan DfX sekaligus secara agresif pada satu produk sederhana sehingga jadwal tidak pernah selesai.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi; Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi; Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi; Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Siklus Hidup Produk sebagai Kerangka Kerja Bersama</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyatukan sudut pandang seluruh fungsi ke dalam satu peta siklus hidup produk dari perencanaan hingga akhir pakai agar keputusan desain selalu mempertimbangkan akibat jangka panjang.</p>
   <details>
-  <summary><h3>A. Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Enam Fase Siklus Hidup Produk dalam Forum Tim</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan perjalanan lengkap produk sehingga tidak ada departemen yang hanya peduli pada fasenya sendiri.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu menjelaskan kontribusi masing-masing fungsi pada enam fase utama siklus hidup produk.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: pencatatan hasil antara, margin terhadap batas izin, pencatatan hasil antara</li>
-  </ul>
-
+  <p>Fase: (1) Perencanaan & Konsep, (2) Perancangan Detail, (3) Pengadaan & Perkakas, (4) Produksi & Perakitan, (5) Pemakaian & Servis Pelanggan, dan (6) Akhir Pakai/Daur Ulang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: VDI 2221 menyusun perancangan dalam empat tahap kerja. Istilah penyusunnya — siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Product Life Cycle</em> (PLC) rekayasa; <em>life-cycle ownership</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Buat tabel 6 baris (fase) $\times$ 3 kolom (tujuan utama, risiko terbesar, fungsi penanggung jawab utama) sebagai peta orientasi bersama pada rapat perdana proyek [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi yang memuat siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram blok fungsi memetakan aliran energi-material-sinyal diterapkan pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Di fase 5 (Pemakaian & Servis), keputusan baut tersembunyi yang tampak rapi di fase 2 ternyata menaikkan biaya teknisi servis 2 kali lipat. Latihan: Identifikasi satu keputusan di fase perancangan yang paling sering menyusahkan fase produksi dan satu yang menyusahkan fase servis.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berbeda dari siklus hidup pemasaran (perkenalan, tumbuh, matang, turun); bab ini berfokus pada siklus rekayasa fisik produk.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Ke depan, hasilnya diteruskan ke "Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem daftar kebutuhan (requirements list) mengunci tugas desain dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi kerangka payung bagi gerbang desain (Buku 69) dan penghentian produk EOL.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (struktur fungsi diterjemahkan menjadi prinsip solusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap tanggung jawab tim desain otomatis selesai begitu produk lolos uji pabrik pertama.</p>
   </details>
-
   <details>
-  <summary><h3>B. Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Menghitung Biaya Kepemilikan dan Keputusan Trade-off Awal</h3></summary>
+  <p><strong>Catatan:</strong> Mengingatkan tim bahwa biaya desain yang kecil di awal mengunci sebagian besar biaya selama seluruh masa hidup produk.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Pada akhir subbab, pembaca sanggup membedakan siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi.</p>
-
+  <p>Mampu menerapkan perspektif biaya siklus hidup sederhana dalam diskusi pilihan konsep.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: kolom putaran atau ukuran, nomor tabel dan edisi standar, interpolasi antarbaris</li>
-  </ul>
-
+  <p>Biaya akuisisi/produksi vs biaya operasi (energi/bahan habis), perawatan/suku cadang, dan pembuangan akhir; konsep <em>locked-in cost</em> (sekitar 70–80% biaya terikat di tahap konsep menurut literatur perancangan).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — VDI 2221 menyusun perancangan dalam empat tahap kerja. Pembaca dikenalkan pada kosakata pokoknya — siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>LCC (<em>Life-Cycle Cost</em>) konseptual; <em>cost commitment curve</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: diagram blok fungsi memetakan aliran energi-material-sinyal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan dua konsep desain tidak hanya dari harga jual/biaya buat unit awal, melainkan perkiraan kasar $LCC = C_{buat} + C_{energi} + C_{servis} + C_{akhir}$ selama umur rencana produk [S3][S6].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi diambil kasus yang memuat siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pembacaan Tabel, lalu siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem struktur fungsi diterjemahkan menjadi prinsip solusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Memilih motor efisiensi sedikit lebih tinggi pada kipas industri menaikkan biaya produksi Rp40.000/unit namun menghemat listrik pelanggan lebih dari Rp150.000 selama 3 tahun pemakaian. Latihan: Sebutkan dua contoh komponen di mana memilih bahan termurah justru menaikkan total biaya selama umur pakai produk.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Estimasi LCC di sini bersifat kualitatif/konseptual untuk mendukung keputusan tim serentak, bukan model akuntansi finansial rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi dengan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Pada akhir subbab, pembaca sanggup membedakan siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: tegangan luluh material, tegangan luluh material, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: struktur fungsi diterjemahkan menjadi prinsip solusi. Istilah penyusunnya — siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: seleksi varian konsep memakai kriteria berbobot terukur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem VDI 2221 menyusun perancangan dalam empat tahap kerja pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem diagram blok fungsi memetakan aliran energi-material-sinyal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, perubahan warna permukaan, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: VDI 2221 menyusun perancangan dalam empat tahap kerja. Unsur istilah yang menyusunnya (siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem diagram blok fungsi memetakan aliran energi-material-sinyal pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem seleksi varian konsep memakai kriteria berbobot terukur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Pada akhir subbab, pembaca sanggup membedakan siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: alternatif merek setara, alternatif merek setara, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: struktur fungsi diterjemahkan menjadi prinsip solusi. Unsur istilah yang menyusunnya (siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem VDI 2221 menyusun perancangan dalam empat tahap kerja pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem seleksi varian konsep memakai kriteria berbobot terukur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: sumber selisih utama, sumber selisih utama, kondisi batas idealisasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: struktur fungsi diterjemahkan menjadi prinsip solusi. Istilah penyusunnya — siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem VDI 2221 menyusun perancangan dalam empat tahap kerja pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan dasar pengambilan keputusan saat terjadi konflik biaya pada Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem diagram blok fungsi memetakan aliran energi-material-sinyal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya mengejar biaya material paling murah tanpa menghitung dampak kenaikan klaim garansi atau konsumsi listrik.</p>
   </details>
-
   <details>
-  <summary><h3>G. Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Umpan Balik Fase Pemakaian ke Perencanaan Produk Baru</h3></summary>
+  <p><strong>Catatan:</strong> Menutup lingkaran informasi agar data nyata dari pelanggan dan bengkel servis menjadi input desain generasi berikutnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Pada akhir subbab, pembaca sanggup membedakan siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi.</p>
-
+  <p>Mampu merancang saluran umpan balik sederhana dari layanan purnajual ke tim desain baru.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: arah beban terbalik, baris tabel bergeser, tanda tegangan terbalik</li>
-  </ul>
-
+  <p>Sumber data: keluhan pelanggan, komponen paling sering dipesan sebagai suku cadang, laporan gagal lapangan, dan catatan teknisi servis; penyaringan 3 masalah teratas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: struktur fungsi diterjemahkan menjadi prinsip solusi. Pembaca dikenalkan pada kosakata pokoknya — siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Closed-loop life-cycle feedback</em>; <em>field failure Pareto</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Setiap memulai proyek pengembangan generasi baru, wajib buka rapat dengan tinjauan 15 menit berisi 3 kegagalan lapangan teratas dan 3 keluhan perawatan terbesar dari produk sebelumnya [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem VDI 2221 menyusun perancangan dalam empat tahap kerja pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Data penjualan suku cadang menunjukkan sakelar putar kipas dipesan 4 kali lebih sering dibanding komponen lain; pada model generasi baru, tim langsung beralih ke sakelar bertingkat yang teruji siklus lebih panjang. Latihan: Daftarkan tiga sumber informasi lapangan internal yang paling cepat dapat diakses tanpa riset pasar mahal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pengolahan statistik besar-besaran (big data) keluhan media sosial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi untuk dipakai pada bab berikutnya, "Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem seleksi varian konsep memakai kriteria berbobot terukur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan pelajaran lapangan dengan umpan balik produksi awal pada Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam siklus Hidup Produk sebagai Kerangka Kerja Bersama Tim Lintas Fungsi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem diagram blok fungsi memetakan aliran energi-material-sinyal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Merancang produk generasi ke-2 dari nol hanya berdasarkan ide kreatif di ruang rapat tanpa pernah melihat data kerusakan generasi ke-1.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menyiapkan Kemudahan Servis dan Disassembly Sejak Tahap Konsep</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah jebakan desain tertutup mati yang memaksa pelanggan membuang seluruh produk hanya karena satu bagian kecil rusak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengevaluasi kemudahan bongkar-pasang komponen aus menggunakan aturan praktis sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <p>Akses alat standar tanpa perlu membuka bagian tidak terkait; pemisahan komponen aus (bantalan, segel, sikat, sekring); penggunaan sambungan lepas (baut/klip) dibanding lem/las mati pada area servis (Boothroyd, Dewhurst, &amp; Knight, 2011 [S4]; Pahl et al., 2007 [S6]).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Design for Disassembly</em> (DfD); akses komponen cepat aus (<em>wear-item access</em>).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji kemudahan servis di atas gambar konsep: hitung berapa langkah bongkar (dan jenis alat) yang diperlukan untuk mengganti komponen paling cepat aus. Targetkan akses cepat (&lt;5 langkah bila memungkinkan) [S4][S6].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Mengubah penutup filter udara dari pengikatan 6 sekrup tersembunyi menjadi kait jepit tanpa alat memangkas waktu pembersihan pelanggan dari 10 menit menjadi 30 detik. Latihan: Sebutkan dua sambungan permanen yang sebaiknya dihindari pada produk pompa air rumah tangga.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Untuk alasan keselamatan listrik tegangan tinggi tertentu, penutup justru wajib memerlukan alat khusus agar tidak mudah dibuka sembarangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sejalan dengan tinjauan fungsi purnajual pada Buku 69.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan lem permanen atau pengelasan penuh pada komponen yang harus diganti berkala setiap tahun.</p>
+  </details>
+  <details>
+  <summary><h3>E. Merencanakan Akhir Pakai dan Kepatuhan Material Berkelanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan kesadaran dasar tentang kemudahan pemisahan material dan penghindaran zat terlarang pada akhir masa pakai produk.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu memasukkan pertimbangan dasar akhir pakai ke dalam diskusi siklus hidup tim.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tanda jenis plastik (simbol daur ulang ISO); kemudahan pemisahan logam dari plastik; penghindaran pelapis atau zat berbahaya yang membatasi daur ulang dan ekspor.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Material identification marking</em>; <em>end-of-life recyclability</em>.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan daftar periksa 3 butir akhir pakai pada tinjauan konsep: (1) apakah komponen plastik besar diberi kode resin? (2) apakah logam dan plastik mudah dipisahkan? (3) apakah baterai atau komponen elektronik mudah dilepas terpisah? [S3][S6].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menempelkan stiker kertas permanen dengan lem kuat pada rangka plastik menyulitkan daur ulang, sedangkan mencetak embos simbol langsung di cetakan memudahkan pemilahan tanpa biaya tambahan per unit. Latihan: Sebutkan satu contoh komponen yang dapat dibuat lebih mudah didaur ulang dengan mengubah jenis sambungannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya sebagai pengantar kesadaran tim; tidak membahas analisis jejak karbon LCA penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup kerangka siklus hidup produk sebelum masuk ke pengelolaan proyek dan milestone pada Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur berbagai jenis plastik berbeda dengan lem kuat pada satu bagian tunggal sehingga tidak ekonomis didaur ulang.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama; Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama; Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama; Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Bersama</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan cara mengatur irama jadwal tim lintas fungsi melalui milestone bersama, gerbang keputusan, dan identifikasi jalur tugas paralel—tanpa masuk ke CPM/PERT penuh atau scrum detail.</p>
   <details>
-  <summary><h3>A. Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Menyusun Peta Milestone Utama Lintas Fungsi</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan seluruh departemen pada satu linimasa tunggal yang memuat tonggak keputusan bersama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengantar Manajemen Proyek Produk: Milestone dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menyusun peta milestone 5–6 titik utama untuk proyek pengembangan produk mekanikal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pengantar Manajemen Proyek Produk: Milestone</li>
-    <li>Pokok gerbang Keputusan Bersama pada subbab ini</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: panas berlebih, pitting atau skor, umur pakai tersisa</li>
-  </ul>
-
+  <p>Tonggak standar: Kick-off &amp; Piagam, Gerbang Konsep, Gerbang PDR, Gerbang CDR/Pembekuan Desain, Uji Batch Awal (<em>Pilot Run</em>), dan Rilis Produksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Istilah penyusunnya — pengantar Manajemen Proyek Produk: Milestone; gerbang Keputusan Bersama: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Cross-functional milestone</em>; linimasa induk satu halaman (<em>master schedule snapshot</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: struktur fungsi diterjemahkan menjadi prinsip solusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ikat setiap milestone pada keluaran nyata (<em>deliverable</em>) yang dapat diverifikasi lintas fungsi, bukan sekadar tanggal rapat atau persentase selesai subjektif [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama diambil kasus yang memuat pengantar Manajemen Proyek Produk: Milestone, lalu pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem daftar kebutuhan (requirements list) mengunci tugas desain sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengantar Manajemen Proyek Produk: Milestone dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Milestone 'Minggu 8: Gerbang CDR' ditandai keluaran nyata berupa paket gambar detail lengkap, EBOM final, dan status risiko DFMEA, bukan kalimat 'desain 80% selesai'. Latihan: Susun 5 milestone utama beserta satu bukti keluaran untuk proyek kipas meja berdurasi 16 minggu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik perhitungan lintasan kritis CPM/PERT matematis (milik Matematika Terapan).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama. Ke depan, hasilnya diteruskan ke "Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama dengan pakem seleksi varian konsep memakai kriteria berbobot terukur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengantar Manajemen Proyek Produk: Milestone — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pengantar Manajemen Proyek Produk: Milestone</li>
-    <li>Pokok gerbang Keputusan Bersama pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: perkakas pemasangan, kapasitas beban dinamis, kode seri katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Pembaca dikenalkan pada kosakata pokoknya — pengantar Manajemen Proyek Produk: Milestone; gerbang Keputusan Bersama: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: daftar kebutuhan (requirements list) mengunci tugas desain. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama yang memuat pengantar Manajemen Proyek Produk: Milestone: diketahui dan ditanyakan ditulis lebih dulu, pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail diterapkan pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengantar Manajemen Proyek Produk: Milestone diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem struktur fungsi diterjemahkan menjadi prinsip solusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengantar Manajemen Proyek Produk: Milestone — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pengantar Manajemen Proyek Produk: Milestone</li>
-    <li>Pokok gerbang Keputusan Bersama pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: toleransi selisih persen, keputusan terima atau hitung ulang, pembanding dua kriteria</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: struktur fungsi diterjemahkan menjadi prinsip solusi. Unsur istilah yang menyusunnya (pengantar Manajemen Proyek Produk: Milestone; gerbang Keputusan Bersama: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: seleksi varian konsep memakai kriteria berbobot terukur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama yang memuat pengantar Manajemen Proyek Produk: Milestone: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram blok fungsi memetakan aliran energi-material-sinyal diterapkan pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengantar Manajemen Proyek Produk: Milestone diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Selaras dengan sistem gerbang tinjauan yang diuraikan rinci pada Buku 69.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (seleksi varian konsep memakai kriteria berbobot terukur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membuat jadwal terpisah di mana tim desain punya tanggal selesai sendiri tanpa terhubung dengan jadwal pembelian cetakan pemasok.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Membedakan Tugas Berurutan, Paralel, dan Saling Bergantung (DSM Ringkas)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan Design Structure Matrix (DSM) sederhana untuk memvisualisasikan ketergantungan informasi antar-tugas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengantar Manajemen Proyek Produk: Milestone — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu membaca matriks DSM sederhana untuk melihat tugas mana yang bisa diparalelkan dan mana yang membentuk putaran umpan balik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pengantar Manajemen Proyek Produk: Milestone</li>
-    <li>Pokok gerbang Keputusan Bersama pada subbab ini</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: koreksi setempat yang sah, daftar periksa satu halaman, arah beban terbalik</li>
-  </ul>
-
+  <p>Representasi matriks persegi $N \times N$: baris menerima input, kolom memberi output; tanda di bawah diagonal (<em>feedforward</em> berurutan) vs tanda di atas diagonal (<em>feedback loop</em> yang memicu iterasi) [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — struktur fungsi diterjemahkan menjadi prinsip solusi. Pembaca dikenalkan pada kosakata pokoknya — pengantar Manajemen Proyek Produk: Milestone; gerbang Keputusan Bersama: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>DSM (<em>Design Structure Matrix</em>); kepadatan matriks $D = \frac{N_{maju} + N_{balik}}{N(N-1)} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Petakan 5–8 tugas utama proyek dalam satu kotak DSM. Tugas yang tidak saling bertanda dapat langsung dijalankan paralel; tanda di atas diagonal wajib dibahas di forum tim untuk diurutkan ulang atau dipantau intensif agar tidak memicu iterasi mahal [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama diambil kasus yang memuat pengantar Manajemen Proyek Produk: Milestone, lalu pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem seleksi varian konsep memakai kriteria berbobot terukur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengantar Manajemen Proyek Produk: Milestone dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada matriks $n = 5$ tugas ($20$ kemungkinan relasi di luar diagonal) dengan $6$ ketergantungan maju dan $2$ umpan balik, diperoleh kepadatan $D = 40.0\%$ (terverifikasi Python). Dua tanda di atas diagonal menjadi prioritas rapat sinkronisasi mingguan. Latihan: Gambar kotak DSM 4×4 sederhana untuk tugas: ukuran bilah, rumah kipas, motor penggerak, dan uji kebisingan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya memperkenalkan DSM tingkat dasar untuk komunikasi tim; algoritma pengklusteran dan <em>partitioning</em> DSM lanjutan berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama dengan pakem diagram blok fungsi memetakan aliran energi-material-sinyal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi alat bantu langsung dalam latihan paralelisasi pompa pada Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara pengantar Manajemen Proyek Produk: Milestone dan gerbang Keputusan Bersama: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memperlakukan semua tugas proyek sebagai daftar garis lurus yang hanya boleh dimulai setelah baris sebelumnya selesai 100%.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Mengenali Tumpuan Waktu Tunggu Panjang (Long-Lead Items)</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga jadwal keseluruhan proyek dengan mengidentifikasi komponen atau alat yang membutuhkan waktu pemesanan paling lama sejak awal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengantar Manajemen Proyek Produk: Milestone — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu memisahkan dan memprioritaskan aktivitas berwaktu tunggu panjang dalam jadwal tim serentak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pengantar Manajemen Proyek Produk: Milestone</li>
-    <li>Pokok gerbang Keputusan Bersama pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: rekaman alasan teknis, tanggal serta pemberi persetujuan, penentu akhir suku cadang</li>
-  </ul>
-
+  <p>Contoh item berwaktu tunggu panjang: cetakan injeksi/die casting, motor listrik kustom, pengujian laboratorium sertifikasi eksternal, dan pengiriman bahan baku impor.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Istilah penyusunnya — pengantar Manajemen Proyek Produk: Milestone; gerbang Keputusan Bersama: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Long-lead item</em>; strategi pembekuan dini parsial (<em>early partial freeze</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: VDI 2221 menyusun perancangan dalam empat tahap kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Buat daftar khusus 3–5 item berwaktu tunggu terpanjang pada minggu pertama proyek. Prioritaskan pembekuan spesifikasi antarmuka item tersebut lebih awal agar pemesanan bisa dilakukan jauh sebelum desain kosmetik selesai [S3][S5].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama yang memuat pengantar Manajemen Proyek Produk: Milestone: diketahui dan ditanyakan ditulis lebih dulu, pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail diterapkan pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengantar Manajemen Proyek Produk: Milestone diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Waktu tunggu motor DC khusus mencapai 8 minggu sementara perakitan rangka hanya 2 minggu; tim menetapkan spesifikasi torsi, daya, dan lubang dudukan motor pada minggu ke-3 agar pesanan segera jalan. Latihan: Sebutkan 2 item berwaktu tunggu panjang pada pengembangan mesin pembuat kopi otomatis.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas model matematika safety stock rantai pasok global.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengantar Manajemen Proyek Produk: Milestone dan Gerbang Keputusan Bersama untuk dipakai pada bab berikutnya, "Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem struktur fungsi diterjemahkan menjadi prinsip solusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berhubungan erat dengan paralelisasi perkakas pemasok pada Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyadari baru pada minggu ke-10 bahwa satu komponen khusus impor butuh waktu kirim 12 minggu sehingga peluncuran proyek mundur.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menjaga Ritme Keputusan pada Gerbang Bersama</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana rapat gerbang berfungsi sebagai titik sinkronisasi resmi untuk menyatukan pekerjaan yang berjalan paralel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menetapkan aturan main rapat gerbang agar keputusan paralel tetap terkendali.</p>
+  <h4>Poin bahasan</h4>
+  <p>Hubungan antara kerja paralel di antara gerbang dan pemeriksaan konvergensi di gerbang; menghindari kerja paralel tanpa batas yang berjalan ke arah berbeda.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Convergence gate</em>; penyelarasan <em>baseline</em> antar-cabang paralel.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan setiap akhir periode paralelisasi ditutup dengan satu pemeriksaan konvergensi singkat untuk memastikan keluaran desain, perkakas, dan pengujian masih mengacu pada ukuran serta spesifikasi yang sama [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Setelah desain rumah dan persiapan alat uji berjalan paralel selama 3 minggu, tim melakukan pemeriksaan konvergensi 30 menit di minggu ke-6 untuk mengunci posisi lubang baut pemasangan sensor. Latihan: Tentukan dua hal yang wajib dicocokkan saat menyatukan kembali kerja paralel antara tim desain dan tim kemasan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kriteria lulus/tahan dan notulen gerbang mengacu penuh pada Buku 69.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat Bab 10 mengenai hubungan rekayasa serentak dengan Design Review Buku 69.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan semua tim berlari paralel berminggu-minggu tanpa pernah mengadakan pertemuan penyelarasan tengah jalan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Batas Cakupan Manajemen Proyek Produk (Bukan Scrum/CPM Penuh)</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan porsi pembahasan manajemen proyek di dalam buku pengantar rekayasa serentak ini.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengenali kapan tim membutuhkan alat manajemen proyek tingkat lanjut di luar buku ini.</p>
+  <h4>Poin bahasan</h4>
+  <p>Fokus buku ini: koordinasi teknis lintas fungsi, milestone bersama, pemetaan paralelisasi dasar, dan pengelolaan risiko informasi belum lengkap; hal di luar cakupan: CPM/PERT matematis penuh dan kerangka Agile/Scrum rinci.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Scope boundary</em>; pemilihan alat bantu proporsional.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan peta milestone satu halaman dan matriks DSM ringkas untuk proyek mekanikal hingga skala menengah. Bila proyek tumbuh melibatkan banyak subsistem paralel dengan ratusan tugas, gabungkan dengan disiplin penjadwalan jaringan khusus [S2][S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Proyek kipas industri dengan 6 peran inti cukup dikelola dengan peta 6 milestone dan daftar isu mingguan, belum membutuhkan sistem tiket sprint dua mingguan perangkat lunak. Latihan: Sebutkan satu perbedaan mendasar antara pengembangan perangkat lunak murni dan produk mekanikal yang memakai cetakan baja.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas metodologi Agile/Scrum terperinci maupun analisis optimasi CPM/PERT penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembaca masuk ke inti tantangan CE: membuat keputusan paralel pada Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menyalin ritual perangkat lunak secara membabi buta pada proyek pabrik yang terikat oleh waktu tunggu fisik cetakan dan material.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola; Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola; Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola; Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko Terkelola</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas keterampilan terpenting dalam rekayasa serentak: berani memulai pekerjaan hilir lebih awal secara terukur dengan menghitung nilai ekspektasi risiko pengerjaan ulang.</p>
   <details>
-  <summary><h3>A. Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Membedakan Asumsi Kerja Aman dari Tebakan Berbahaya</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan syarat kapan sebuah asumsi sementara cukup aman dipakai sebagai dasar memulai pekerjaan hilir.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keputusan Paralel dengan Informasi Belum Lengkap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu merumuskan asumsi kerja terkelola (<em>bounded assumption</em>) dengan batas toleransi yang jelas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk keputusan Paralel dengan Informasi Belum Lengkap</li>
-    <li>Pokok risiko yang Dikelola pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: pembacaan alat ukur, pemeriksaan sebelum rakit, baris tabel bergeser</li>
-  </ul>
-
+  <p>Asumsi berbasis rentang (bukan satu angka tebakan kaku); pencatatan status 'SEMENTARA' secara terbuka; kesepakatan batas pembaruan bila nilai akhir bergeser.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Istilah penyusunnya — keputusan Paralel dengan Informasi Belum Lengkap; risiko yang Dikelola: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Bounded assumption</em>; <em>design margin</em>; pencatatan asumsi terbuka.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: VDI 2221 menyusun perancangan dalam empat tahap kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis setiap asumsi paralel dalam format 3 unsur: (1) nilai kerja sementara beserta rentang aman; (2) pemilik yang wajib mengonfirmasi; (3) tanggal paling lambat untuk mengunci angka akhir [S2][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola diambil kasus yang memuat keputusan Paralel dengan Informasi Belum Lengkap, lalu keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem diagram blok fungsi memetakan aliran energi-material-sinyal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keputusan Paralel dengan Informasi Belum Lengkap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Tim mulai merancang ruang dudukan motor memakai asumsi 'panjang motor $120 \pm 10\text{ mm}$' dengan ruang cadangan 15 mm sehingga sedikit perubahan vendor tidak memaksa rombak rangka utama. Latihan: Ubah kalimat kabur 'pakai ukuran baterai kira-kira standar' menjadi asumsi kerja terkelola.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi sementara tidak pernah boleh dipakai untuk melepaskan sertifikasi keselamatan akhir.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Ke depan, hasilnya diteruskan ke "Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola dengan pakem daftar kebutuhan (requirements list) mengunci tugas desain; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menerapkan konsep evolusi informasi yang diperkenalkan pada Bab 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara keputusan Paralel dengan Informasi Belum Lengkap dan risiko yang Dikelola: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyembunyikan fakta bahwa suatu ukuran masih perkiraan sehingga tim hilir langsung menguncinya sebagai angka final.</p>
   </details>
-
   <details>
-  <summary><h3>B. Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Menghitung Nilai Ekspektasi Risiko Pengerjaan Ulang (Rework Risk)</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan perhitungan kuantitatif sederhana untuk memutuskan apakah percepatan jadwal layak dibandingkan risiko revisi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keputusan Paralel dengan Informasi Belum Lengkap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu membandingkan penghematan biaya keterlambatan terhadap nilai ekspektasi biaya pengerjaan ulang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk keputusan Paralel dengan Informasi Belum Lengkap</li>
-    <li>Pokok risiko yang Dikelola pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: margin keamanan terpilih, margin keamanan terpilih, angka terpilih untuk gambar kerja</li>
-  </ul>
-
+  <p>Peluang terjadinya revisi ($p_r$), biaya pengerjaan ulang bila asumsi meleset ($C_{rw}$), penghematan waktu ($\Delta t$ minggu), dan nilai biaya keterlambatan per minggu ($c_d$).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Pembaca dikenalkan pada kosakata pokoknya — keputusan Paralel dengan Informasi Belum Lengkap; risiko yang Dikelola: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai ekspektasi risiko $E[C_{rw}] = p_r \cdot C_{rw}$; keuntungan bersih ekspektasi $G_{net} = (\Delta t \cdot c_d) - E[C_{rw}]$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jalankan tugas secara paralel hanya jika $G_{net} &gt; 0$ DAN risiko terburuknya masih dalam toleransi anggaran serta tidak menyangkut bahaya keselamatan [S2][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keputusan Paralel dengan Informasi Belum Lengkap dari awal sampai akhir: rumusan soal, penerapan pakem seleksi varian konsep memakai kriteria berbobot terukur pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keputusan Paralel dengan Informasi Belum Lengkap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Memulai desain jig lebih awal menghemat $\Delta t = 2$ minggu (nilai keterlambatan Rp6,000,000/minggu $\rightarrow$ manfaat kotor Rp12,000,000). Jika peluang perubahan lubang sebesar $p_r = 0.20$ dengan biaya revisi jig Rp15,000,000, maka $E[C_{rw}] = \text{Rp}3,000,000$ dan keuntungan bersih ekspektasi $G_{net} = \text{Rp}9,000,000$ (terverifikasi Python). Latihan: Tentukan keputusan bila peluang perubahan melonjak menjadi $p_r = 0{,}85$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan ekspektasi menggunakan estimasi peluang praktis; jika proyek tidak tahan risiko revisi sekali pun (mis. biaya modal terbatas), prioritaskan nilai kasus terburuk.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keputusan Paralel dengan Informasi Belum Lengkap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk keputusan Paralel dengan Informasi Belum Lengkap</li>
-    <li>Pokok risiko yang Dikelola pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: putaran poros (rpm), jari-jari fillet (mm), modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Pembaca dikenalkan pada kosakata pokoknya — keputusan Paralel dengan Informasi Belum Lengkap; risiko yang Dikelola: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: seleksi varian konsep memakai kriteria berbobot terukur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola yang memuat keputusan Paralel dengan Informasi Belum Lengkap: diketahui dan ditanyakan ditulis lebih dulu, pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail diterapkan pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan Paralel dengan Informasi Belum Lengkap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem diagram blok fungsi memetakan aliran energi-material-sinyal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keputusan Paralel dengan Informasi Belum Lengkap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk keputusan Paralel dengan Informasi Belum Lengkap</li>
-    <li>Pokok risiko yang Dikelola pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: faktor beban aplikasi, distribusi beban tidak merata, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — VDI 2221 menyusun perancangan dalam empat tahap kerja. Pembaca dikenalkan pada kosakata pokoknya — keputusan Paralel dengan Informasi Belum Lengkap; risiko yang Dikelola: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: diagram blok fungsi memetakan aliran energi-material-sinyal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola diambil kasus yang memuat keputusan Paralel dengan Informasi Belum Lengkap, lalu keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem daftar kebutuhan (requirements list) mengunci tugas desain sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keputusan Paralel dengan Informasi Belum Lengkap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola dengan pakem struktur fungsi diterjemahkan menjadi prinsip solusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Pada akhir subbab, pembaca sanggup membedakan keputusan Paralel dengan Informasi Belum Lengkap dari risiko yang Dikelola: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk keputusan Paralel dengan Informasi Belum Lengkap</li>
-    <li>Pokok risiko yang Dikelola pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: margin terhadap batas izin, margin terhadap batas izin, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Pembaca dikenalkan pada kosakata pokoknya — keputusan Paralel dengan Informasi Belum Lengkap; risiko yang Dikelola: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keputusan Paralel dengan Informasi Belum Lengkap dari awal sampai akhir: rumusan soal, penerapan pakem struktur fungsi diterjemahkan menjadi prinsip solusi pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keputusan Paralel dengan Informasi Belum Lengkap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem seleksi varian konsep memakai kriteria berbobot terukur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi perencanaan percepatan waktu tunggu pada Bab 3 dan Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem diagram blok fungsi memetakan aliran energi-material-sinyal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengejar penghematan jadwal 1 minggu dengan mengabaikan risiko kerugian cetakan ratusan juta rupiah saat posisi antarmuka masih spekulatif.</p>
   </details>
-
   <details>
-  <summary><h3>F. Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Menggunakan Konsep Desain Berbasis Himpunan (Set-Based Thinking)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan secara ringkas kebiasaan mempertahankan beberapa opsi yang masih mungkin sambil mempersempit ruang solusi berdasarkan bukti.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keputusan Paralel dengan Informasi Belum Lengkap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu mencegah penguncian prematur pada satu opsi kaku ketika data uji penting belum keluar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk keputusan Paralel dengan Informasi Belum Lengkap</li>
-    <li>Pokok risiko yang Dikelola pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kolom putaran atau ukuran, catatan kaki tabel, satuan kepala kolom</li>
-  </ul>
-
+  <p>Perbandingan <em>point-based</em> (langsung pilih satu titik ukuran lalu revisi bolak-balik) vs <em>set-based</em> (bawa 2–3 rentang opsi layak lalu pangkas yang terbukti gagal).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Istilah penyusunnya — keputusan Paralel dengan Informasi Belum Lengkap; risiko yang Dikelola: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Set-based concurrent engineering</em>; penyempitan ruang solusi bertahap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: VDI 2221 menyusun perancangan dalam empat tahap kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Saat data penting belum final, minta tiap fungsi menyatakan daerah batas yang dapat diterima (mis. bengkel sanggup menekuk tebal 2–4 mm, struktur butuh minimal 2,5 mm $\rightarrow$ himpunan irisan aman ialah 2,5–4 mm) [S3][S6].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola yang memuat keputusan Paralel dengan Informasi Belum Lengkap: diketahui dan ditanyakan ditulis lebih dulu, pakem struktur fungsi diterjemahkan menjadi prinsip solusi diterapkan pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan Paralel dengan Informasi Belum Lengkap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Alih-alih memilih satu nilai ketebalan langsung di minggu pertama lalu memicu revisi berulang, tim menyepakati rentang 2,5–3,5 mm sambil menunggu uji getaran minggu ke-4. Latihan: Tentukan daerah irisan layak antara batas berat maksimum produk (2,0 kg) dan batas kekakuan minimum rangka.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Disajikan pada tingkat konseptual pengantar; bukan pemrograman matematika optimasi multi-objektif.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keputusan Paralel dengan Informasi Belum Lengkap dan Risiko yang Dikelola untuk dipakai pada bab berikutnya, "Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem seleksi varian konsep memakai kriteria berbobot terukur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperkuat kemampuan mengambil keputusan saat data belum lengkap di tahap konsep.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa tim menetapkan satu angka final sangat awal hanya agar tampilan presentasi terlihat pasti.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menetapkan Pemicu Berhenti (Stop-Trigger) Bila Asumsi Meleset</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan pekerjaan paralel segera dihentikan terkendali bila perubahan hulu keluar dari rentang aman.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menulis batas pemicu berhenti sehingga kerugian pengerjaan ulang tidak membengkak.</p>
+  <h4>Poin bahasan</h4>
+  <p>Penetapan ambang perubahan yang memicu tinjauan ulang darurat; komunikasi cepat satu pesan ke semua pihak paralel; pembekuan sementara aktivitas hilir.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Assumption violation trigger</em>; mekanisme <em>freeze-and-realign</em>.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setiap kali asumsi sementara dibagikan, cantumkan satu kalimat batas pemicu: 'Jika parameter X bergeser lebih dari batas Y, hentikan segera aktivitas Z dan adakan sinkronisasi 15 menit' [S2][S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tim pembuat kemasan diberi tahu 'Mulai buat draf boks untuk tinggi produk 300 mm; hentikan dan hubungi desain bila tinggi berubah lebih dari $\pm 15\text{ mm}$'. Latihan: Rumuskan kalimat pemicu berhenti untuk tim pengadaan motor saat batas daya kipas masih diuji.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan prosedur RFC resmi setelah <em>Hard Freeze</em> (Buku 69).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan aturan paralelisasi dengan pengendalian perubahan formal pada Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Terus melanjutkan pekerjaan paralel berhari-hari setelah mengetahui asumsi awalnya sudah berubah tanpa memberi tahu tim lain.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mencatat Keputusan Sementara agar Mudah Dibersihkan</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah asumsi sementara terbawa tanpa sengaja ke dalam dokumen rilis produksi akhir.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu memantau dan menutup seluruh keputusan sementara sebelum gerbang rilis gambar.</p>
+  <h4>Poin bahasan</h4>
+  <p>Daftar pelacakan asumsi sementara (<em>open assumption log</em>); penanda visual jelas pada gambar kerja; aturan wajib nol asumsi terbuka saat gerbang rilis.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Temporary marker</em> (penanda sementara); audit kebersihan asumsi pra-rilis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Beri penanda eksplisit (mis. <code>[SEMENTARA — CEK]</code>) pada setiap ukuran atau material yang masih berbasis asumsi paralel. Sebelum gerbang CDR/Rilis diluluskan, lakukan pencarian teks untuk memastikan jumlah penanda sementara sama dengan nol [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di rapat CDR, tim memeriksa daftar 6 asumsi paralel awal; 5 sudah dikonfirmasi angka final dan 1 masih tertandai sementara (torsi pengencangan baut) sehingga ditahan sebagai syarat penutupan. Latihan: Sebutkan bahaya terbesar jika label 'sementara' dihapus dari gambar sebelum nilainya benar-benar terverifikasi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sejalan dengan aturan penandaan draf <em>PRELIMINARY</em> pada Buku 69.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi persiapan langsung menuju Bab 8 (prototipe dini untuk menutup asumsi).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap keputusan sementara otomatis menjadi final hanya karena tidak ada yang memprotes dalam rapat.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel; Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel; Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel; Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Prototipe Dini sebagai Bahasa Bersama Desain dan Bengkel</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penggunaan maket fisik cepat dan prototipe bertahap sebagai alat komunikasi nyata antara perancang di depan layar komputer dan teknisi di lantai produksi.</p>
   <details>
-  <summary><h3>A. Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Mengapa Model Fisik Menangkap Masalah yang Luput dari Layar CAD</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan keterbatasan persepsi ruang pada layar 2D/3D ketika mengevaluasi akses tangan, urutan rakit, dan kekakuan rasa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prototipe Dini sebagai Bahasa Bersama Tim Desain tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu memilih jenis prototipe cepat yang paling tepat untuk menjawab pertanyaan lintas fungsi tertentu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk prototipe Dini sebagai Bahasa Bersama Tim Desain</li>
-    <li>Pokok tim Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: batas tegangan izin, beban kerja terukur, distribusi beban tidak merata</li>
-  </ul>
-
+  <p>Lima pertanyaan yang cepat dijawab model fisik: keterjangkauan alat rakit, titik jepit jari, keseimbangan berat, rasa kekokohan pegangan, dan kemudahan pemasangan kabel.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Unsur istilah yang menyusunnya (prototipe Dini sebagai Bahasa Bersama Tim Desain; tim Bengkel: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Looks-like</em> vs <em>works-like</em> vs <em>assembly-mock-up</em>; pembelajaran cepat berbiaya rendah [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: VDI 2221 menyusun perancangan dalam empat tahap kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Selalu tentukan SATU pertanyaan kunci sebelum membuat prototipe agar tidak membuang biaya membuat model serba-lengkap untuk menguji hal sederhana [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prototipe Dini sebagai Bahasa Bersama Tim Desain dari awal sampai akhir: rumusan soal, penerapan pakem struktur fungsi diterjemahkan menjadi prinsip solusi pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prototipe Dini sebagai Bahasa Bersama Tim Desain yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Cetakan 3D kasar pegangan bor tangan seharga Rp120.000 langsung mengungkap posisi tombol pembalik arah sulit dijangkau jempol teknisi—sesuatu yang tampak nyaman di layar CAD. Latihan: Pilih bahan prototipe termurah untuk menguji ruang gerak kunci pas saat mengencangkan baut di dalam kotak sempit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pengoperasian mesin cetak 3D atau permesinan CNC secara teknis.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel. Ke depan, hasilnya diteruskan ke "Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem seleksi varian konsep memakai kriteria berbobot terukur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prototipe Dini sebagai Bahasa Bersama Tim Desain tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk prototipe Dini sebagai Bahasa Bersama Tim Desain</li>
-    <li>Pokok tim Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pencatatan hasil antara, data beban dan putaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — daftar kebutuhan (requirements list) mengunci tugas desain. Istilah penyusunnya — prototipe Dini sebagai Bahasa Bersama Tim Desain; tim Bengkel: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel diambil kasus yang memuat prototipe Dini sebagai Bahasa Bersama Tim Desain, lalu prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem diagram blok fungsi memetakan aliran energi-material-sinyal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prototipe Dini sebagai Bahasa Bersama Tim Desain dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel dengan pakem struktur fungsi diterjemahkan menjadi prinsip solusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperkuat penyatuan bahasa teknis antar-disiplin yang dimulai di Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara prototipe Dini sebagai Bahasa Bersama Tim Desain dan tim Bengkel: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menunggu produk jadi dari cetakan baja mahal sebagai model fisik pertama yang pernah dipegang oleh teknisi bengkel.</p>
   </details>
-
   <details>
-  <summary><h3>C. Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Sesi Bongkar-Pasang Bersama (Joint Teardown / Assembly Trial)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah pengujian prototipe dari kegiatan privat satu desainer menjadi forum belajar langsung bagi seluruh tim.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prototipe Dini sebagai Bahasa Bersama Tim Desain tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu memfasilitasi sesi perakitan prototipe bersama antara desainer, operator, dan tim servis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk prototipe Dini sebagai Bahasa Bersama Tim Desain</li>
-    <li>Pokok tim Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kolom putaran atau ukuran, interpolasi antarbaris, catatan kaki tabel</li>
-  </ul>
-
+  <p>Aturan sesi: biarkan operator perakitan (bukan pembuat CAD!) yang merakit pertama kali tanpa dibantu penjelasan lisan; amati titik ragu, alat yang terselip, dan bagian tajam; catat semua temuan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Pembaca dikenalkan pada kosakata pokoknya — prototipe Dini sebagai Bahasa Bersama Tim Desain; tim Bengkel: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Silent assembly observation</em>; umpan balik ergonomi perakitan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Amati tanpa mengintervensi selama 10 menit pertama: jika seorang operator terampil kebingungan memasang orientasi komponen, artinya desain masih belum swa-jelas (kurang fitur anti-salah) [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel yang memuat prototipe Dini sebagai Bahasa Bersama Tim Desain: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram blok fungsi memetakan aliran energi-material-sinyal diterapkan pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prototipe Dini sebagai Bahasa Bersama Tim Desain diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Saat operator merakit prototipe rangka konveyor, ia dua kali memasang pelat samping secara terbalik; tim langsung menambahkan satu takik pemandu asimetris agar tidak mungkin salah pasang di produksi. Latihan: Susun daftar 4 hal yang wajib diamati diam-diam saat teknisi pertama kali mencoba mengganti filter pada prototipe.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan uji keandalan durasi panjang (ranah Buku 67).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem struktur fungsi diterjemahkan menjadi prinsip solusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel. Pada akhir subbab, pembaca sanggup membedakan prototipe Dini sebagai Bahasa Bersama Tim Desain dari tim Bengkel: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk prototipe Dini sebagai Bahasa Bersama Tim Desain</li>
-    <li>Pokok tim Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: tegangan kerja terbesar, batas suhu operasi, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Unsur istilah yang menyusunnya (prototipe Dini sebagai Bahasa Bersama Tim Desain; tim Bengkel: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: seleksi varian konsep memakai kriteria berbobot terukur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prototipe Dini sebagai Bahasa Bersama Tim Desain dari awal sampai akhir: rumusan soal, penerapan pakem struktur fungsi diterjemahkan menjadi prinsip solusi pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prototipe Dini sebagai Bahasa Bersama Tim Desain yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem diagram blok fungsi memetakan aliran energi-material-sinyal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prototipe Dini sebagai Bahasa Bersama Tim Desain dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk prototipe Dini sebagai Bahasa Bersama Tim Desain</li>
-    <li>Pokok tim Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: bunyi tidak normal, deformasi permanen, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — daftar kebutuhan (requirements list) mengunci tugas desain. Pembaca dikenalkan pada kosakata pokoknya — prototipe Dini sebagai Bahasa Bersama Tim Desain; tim Bengkel: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: diagram blok fungsi memetakan aliran energi-material-sinyal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel diambil kasus yang memuat prototipe Dini sebagai Bahasa Bersama Tim Desain, lalu prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem VDI 2221 menyusun perancangan dalam empat tahap kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prototipe Dini sebagai Bahasa Bersama Tim Desain dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel dengan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel. Pada akhir subbab, pembaca sanggup membedakan prototipe Dini sebagai Bahasa Bersama Tim Desain dari tim Bengkel: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk prototipe Dini sebagai Bahasa Bersama Tim Desain</li>
-    <li>Pokok tim Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: ketersediaan suku cadang, kapasitas beban dinamis, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Unsur istilah yang menyusunnya (prototipe Dini sebagai Bahasa Bersama Tim Desain; tim Bengkel: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel yang memuat prototipe Dini sebagai Bahasa Bersama Tim Desain: diketahui dan ditanyakan ditulis lebih dulu, pakem seleksi varian konsep memakai kriteria berbobot terukur diterapkan pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prototipe Dini sebagai Bahasa Bersama Tim Desain diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel. Pada akhir subbab, pembaca sanggup membedakan prototipe Dini sebagai Bahasa Bersama Tim Desain dari tim Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk prototipe Dini sebagai Bahasa Bersama Tim Desain</li>
-    <li>Pokok tim Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: catatan pada lembar hitung, toleransi selisih persen, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — daftar kebutuhan (requirements list) mengunci tugas desain. Pembaca dikenalkan pada kosakata pokoknya — prototipe Dini sebagai Bahasa Bersama Tim Desain; tim Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: struktur fungsi diterjemahkan menjadi prinsip solusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel diambil kasus yang memuat prototipe Dini sebagai Bahasa Bersama Tim Desain, lalu prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem VDI 2221 menyusun perancangan dalam empat tahap kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prototipe Dini sebagai Bahasa Bersama Tim Desain dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel untuk dipakai pada bab berikutnya, "Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel dengan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan prinsip anti-salah DFMA (Bab 4) dengan persiapan instruksi kerja (Bab 15).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada prototipe Dini sebagai Bahasa Bersama Tim Desain dan Tim Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara prototipe Dini sebagai Bahasa Bersama Tim Desain dan tim Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Desainer ikut turun tangan merakit sambil menjelaskan 'trik khusus' sehingga masalah sulitnya perakitan tertutup dari pengamatan.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Mengukur Efektivitas Prototipe Sebelum Pemesanan Perkakas</h3></summary>
+  <p><strong>Catatan:</strong> Memantau apakah prototipe benar-benar dipakai untuk memutus ketidakpastian atau hanya sekadar barang pajangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghitung rasio penyelesaian pertanyaan teknis berbasis prototipe sebelum pembekuan perkakas.</p>
+  <h4>Poin bahasan</h4>
+  <p>Jumlah pertanyaan kritis/asumsi yang dirancang untuk dijawab ($N_{uji}$) vs jumlah yang berhasil tuntas disimpulkan sebelum rilis perkakas ($N_{tuntas}$).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Prototype Learning Efficiency</em>: $PLE = \frac{N_{tuntas}}{N_{uji}} \times 100\%$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan target keputusan lulus/gagal tertulis sebelum pengujian prototipe dimulai. Dokumentasikan foto singkat hasil pengujian langsung ke catatan keputusan tim [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari $N_{uji} = 8$ asumsi kritis kipas industri (getaran, celah bilah, panas motor, akses rakit, dll.), 7 berhasil terjawab tegas melalui prototipe dini sehingga $PLE = 87.5\%$ (terverifikasi Python), sementara 1 sisanya (umur bantalan penuh) dilanjutkan ke uji ketahanan. Latihan: Tulis 3 pertanyaan uji terukur sebelum mencetak prototipe penutup engsel pintu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Efektivitas belajar tidak diukur dari seberapa mulus dan mahal hasil akhir prototipe.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup asumsi terbuka paralel dari Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat prototipe mahal berpenampilan mengilap untuk presentasi manajemen tanpa menjawab satu pun pertanyaan teknis kritis.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menjaga Jarak Jujur Antara Prototipe dan Produk Massal</h3></summary>
+  <p><strong>Catatan:</strong> Mengingatkan tim bahwa komponen hasil cetak 3D atau bubut tunggal memiliki sifat berbeda dibanding produk cetakan injeksi massal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengidentifikasi batas validitas hasil pengujian prototipe terhadap kondisi produksi massal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan kekuatan anisotropik cetak 3D vs injeksi homogen; perbedaan toleransi pemesinan CNC tunggal vs cetakan/penekukan massal; perbedaan kualitas permukaan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Process-gap awareness</em>; kualifikasi representatif produksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setiap kali menyajikan hasil uji prototipe di rapat tim, wajib sertakan satu kalimat batasan: 'Uji ini memvalidasi geometri dan urutan rakit, namun belum memvalidasi kekuatan las/injeksi produksi massal' [S3][S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Klip pengunci plastik cetak 3D patah setelah 50 kali tekukan bukan berarti desain selalu gagal, karena lapisan cetak 3D jauh lebih getas pada arah vertikal dibanding resin nilon injeksi. Latihan: Sebutkan satu perbedaan penting antara rangka baja yang dipotong laser satuan vs dipotong dengan die press massal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Metode uji konfirmasi batch produksi awal (<em>pilot run</em>) dibahas pada Buku 69.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membantu tim menghindari salah kesimpulan saat mengevaluasi risiko pada Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim produk sudah pasti lolos uji jatuh massal hanya karena maket CNC aluminium padat tidak penyok.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mengubah Temuan Prototipe Menjadi Keputusan Resmi Cepat</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan temuan dari meja bengkel langsung mengalir ke pembaruan desain tanpa tertinggal di papan tulis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menetapkan mekanisme singkat untuk memprioritaskan dan menutup temuan hasil uji prototipe.</p>
+  <h4>Poin bahasan</h4>
+  <p>Foto + nomor bagian + usulan koreksi; pengelompokan temuan (wajib perbaiki sebelum alat cetak, cukup revisi kecil nanti, ditolak); batas waktu umpan balik 2 hari kerja.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Rapid feedback loop</em>; register temuan prototipe.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dokumentasikan sesi prototipe dalam 1 tabel ringkas berisi maksimal 10 temuan terpenting dengan kolom: Foto/Lokasi, Masalah, Dampak (Kritis/Minor), Keputusan Tim, dan Pemilik [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dalam 48 jam setelah sesi bongkar-pasang, seluruh 3 temuan kritis (kabel tersangkut, sudut tajam, dan akses baut) langsung masuk ke pembaruan model CAD sebelum rapat gerbang berikutnya. Latihan: Rancang format catatan 5 baris untuk merekam hasil uji prototipe di bengkel Anda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Temuan setelah desain berstatus <em>Hard Freeze</em> wajib dialihkan ke jalur RFC resmi (Buku 69).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan pengujian awal ke umpan balik produksi pada Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil banyak foto bagus saat uji bengkel namun tidak pernah menuliskannya menjadi tugas revisi dengan pemilik yang jelas.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas; Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas; Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas; Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas kegagalan organisasi paling umum saat menerapkan rekayasa serentak: orang-orang dikumpulkan dalam satu rapat, tetapi tidak diberi wewenang mengambil keputusan nyata.</p>
   <details>
-  <summary><h3>A. Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Gejala Tim 'Tanpa Gigi' yang Selalu Terhambat Persetujuan Atas</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali ciri forum lintas fungsi yang berubah menjadi sekadar tempat lapor status tanpa daya eksekusi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu mengidentifikasi tanda-tanda bahwa tim lintas fungsi kekurangan wewenang keputusan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: faktor keamanan akibat gagal, tegangan luluh material, syarat diterima atau ditolak</li>
-  </ul>
-
+  <p>Semua keputusan kecil harus menunggu tanda tangan manajer yang tidak hadir; wakil departemen tidak berani berkomitmen atas nama fungsinya; agenda berulang tanpa kemajuan antar-minggu.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: struktur fungsi diterjemahkan menjadi prinsip solusi. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Decision bottleneck</em>; <em>escalation paralysis</em>; wakil berwenang (<em>empowered representative</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung rasio keputusan tuntas di dalam rapat tim: jika lebih dari 40% isu teknis tingkat proyek harus ditunda karena menunggu izin pihak di luar ruangan, evaluasi ulang mandat kewenangan tim [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas yang memuat kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem seleksi varian konsep memakai kriteria berbobot terukur diterapkan pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Wakil manufaktur terus menjawab 'saya harus tanya kepala pabrik dulu' di setiap rapat selama 3 minggu berturut-turut sehingga keputusan jari-jari tekuk pelat tertahan tanpa kepastian. Latihan: Sebutkan dua keputusan teknis harian yang seharusnya boleh diselesaikan langsung oleh tim inti tanpa eskalasi ke direksi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kewenangan persetujuan pengeluaran keuangan perusahaan berskala besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas. Ke depan, hasilnya diteruskan ke "Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas. Pada akhir subbab, pembaca sanggup membedakan kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: retak permukaan, panas berlebih, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas yang memuat kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem seleksi varian konsep memakai kriteria berbobot terukur diterapkan pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: ukuran pasang dan suaian, ketersediaan suku cadang, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Istilah penyusunnya — kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem VDI 2221 menyusun perancangan dalam empat tahap kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas. Pada akhir subbab, pembaca sanggup membedakan kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: kondisi batas idealisasi, toleransi selisih persen, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem VDI 2221 menyusun perancangan dalam empat tahap kerja pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem daftar kebutuhan (requirements list) mengunci tugas desain; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi konsep struktur tim pada Bab 2 dan eskalasi pada Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem struktur fungsi diterjemahkan menjadi prinsip solusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membentuk tim lintas fungsi di atas kertas tetapi membiarkan setiap manajer departemen tetap memblokir keputusan di luar rapat.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Menetapkan Batas Kewenangan yang Jelas Sejak Hari Pertama</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan garis pemisah antara keputusan yang boleh diketok langsung oleh tim proyek dan yang wajib dieskalasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menyusun daftar tiga lapis kewenangan keputusan untuk tim produk serentak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: baris tabel bergeser, satuan tertukar, diameter dalam dan luar tertukar</li>
-  </ul>
-
+  <p>Lapis 1 (Otonomi Tim — tidak mengubah keselamatan, biaya target, atau jadwal rilis); Lapis 2 (Persetujuan Ketua Produk/CCB); Lapis 3 (Persetujuan Manajemen Puncak — melampaui anggaran/regulasi).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Istilah penyusunnya — kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Decision rights matrix</em>; batas toleransi otonomi (<em>guardrails</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Cantumkan batas angka konkret pada piagam tim: misalnya tim inti boleh menyetujui sendiri perubahan biaya per unit $\le \text{Rp}2.500$ dan pergeseran jadwal internal $\le 3$ hari kerja asalkan tidak mengganggu tanggal peluncuran maupun keselamatan [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem VDI 2221 menyusun perancangan dalam empat tahap kerja pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Tim produk langsung memutuskan mengganti jenis sekrup standar dari kepala datar ke kepala bulat tanpa menunggu rapat direksi karena selisih biaya hanya Rp150/unit dan keamanan justru meningkat. Latihan: Tetapkan batas wewenang biaya dan jadwal yang masuk akal untuk tim pengembangan produk berukuran kecil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perubahan keselamatan dan regulasi wajib tetap mematuhi hak veto mutu (Buku 69).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas untuk dipakai pada bab berikutnya, "Hubungan Rekayasa Serentak dengan Design Review Buku 69". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem daftar kebutuhan (requirements list) mengunci tugas desain; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
+  <p>Berperan sebagai fondasi kerja sama lintas departemen di Bab 13 dan Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Membentuk Tim Lintas Fungsi tanpa Wewenang Keputusan yang Jelas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem struktur fungsi diterjemahkan menjadi prinsip solusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memberi slogan 'tim diberi kebebasan penuh' tanpa menuliskan batas risiko dan anggaran yang jelas sehingga tim justru takut bertindak.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Tanggung Jawab Ganda (Dual Reporting) dan Konflik Prioritas Staf</h3></summary>
+  <p><strong>Catatan:</strong> Memahami ketegangan klasik saat anggota tim proyek tetap dinilai dan diberi tugas harian oleh manajer fungsionalnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu merancang kesepakatan alokasi waktu anggota agar tidak terjebak di antara dua atasan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Konflik waktu antara tugas operasional pabrik vs proyek produk baru; kejelasan persentase alokasi jam kerja; komunikasi rutin antara pemimpin proyek dan manajer fungsional.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Matrix organization tension</em>; alokasi kapasitas eksplisit (<em>dedicated hours</em>).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan setiap anggota tim inti memiliki alokasi jam kerja tertulis yang disepakati manajer asalnya (mis. 40% waktu kerja per minggu khusus untuk proyek kipas industri pada hari Selasa dan Kamis) [S1][S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Insinyur mutu yang dipinjam ke tim proyek baru kerap absen karena terus dipanggil mengurus keluhan lini produksi lama; setelah dibuat jadwal alokasi 2 hari khusus per minggu, tinjauan risiko proyek kembali lancar. Latihan: Identifikasi satu solusi praktis jika seorang insinyur harus membagi waktu antara 2 proyek dan tugas harian bengkel.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perubahan struktur organisasi matriks tingkat korporasi global.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan erat dengan batas tim kecil merangkap banyak fungsi pada Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menugaskan orang bergabung di tim proyek serentak tanpa pernah mengurangi sedikit pun beban kerja hariannya.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menghindari Budaya 'Setuju di Rapat, Tolak di Belakang'</h3></summary>
+  <p><strong>Catatan:</strong> Menangani perilaku penundaan tersembunyi di mana sebuah fungsi diam di rapat namun menolak mengeksekusi setelahnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu membangun norma kesepakatan tegas (<em>disagree and commit</em>) yang tetap menghargai bukti teknis.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kewajiban menyampaikan keberatan langsung di dalam forum saat bukti masih dibahas; pencatatan keberatan yang kalah dalam catatan keputusan; dukungan penuh pada eksekusi setelah keputusan sah diketok.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Disagree and commit</em>; transparansi keberatan teknis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sebelum menutup rapat keputusan penting, lakukan putaran cek cepat satu kalimat per fungsi: 'Apakah ada keberatan teknis yang menghalangi kita mengeksekusi keputusan ini?' Diam dianggap sepakat mendukung eksekusi [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Saat tim memutuskan memilih proses tekuk dibanding cor, insinyur pembelian mencatat keberatan mengenai harga pelat fluktuatif, namun tetap berkomitmen segera meminta penawaran 3 pemasok setelah keputusan disahkan. Latihan: Tulis aturan singkat 3 poin agar anggota tim merasa aman menyampaikan keberatan teknis secara terbuka.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Keberatan menyangkut bahaya keselamatan atau pelanggaran hukum tetap memiliki hak veto resmi dan tidak boleh dipaksakan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Selaras dengan prinsip catatan keberatan teknis pada Buku 69.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan peserta terus mengangguk di rapat padahal masih menyimpan keberatan besar hingga muncul sabotase pasif di tahap produksi.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menggunakan Contoh Keputusan Cepat untuk Membangun Kepercayaan</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana keputusan cepat pertama yang mendapat dukungan pimpinan langsung mengubah budaya kerja tim.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu merancang langkah awal agar dukungan manajemen puncak terasa nyata sejak awal proyek.</p>
+  <h4>Poin bahasan</h4>
+  <p>Dukungan nyata pimpinan (bukan sekadar pidato peluncuran); melindungi batas wewenang tim saat ada intervensi luar; merayakan penghindaran revisi mahal lebih awal.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Executive sponsorship</em>; penguatan perilaku kolaboratif [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Mintalah sponsor proyek hadir minimal pada 15 menit pembukaan piagam tim dan gerbang utama untuk menegaskan secara langsung kepada seluruh kepala departemen batas kewenangan tim [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ketika seorang manajer luar mencoba memaksa perubahan warna produk di tengah masa pembekuan desain, pimpinan langsung mengembalikan permintaan tersebut ke jalur RFC tim sehingga anggota tim percaya pada sistem yang ada. Latihan: Sebutkan satu bentuk dukungan nyata pimpinan proyek yang paling dibutuhkan tim di bulan pertama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teori kepemimpinan motivasional umum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan dasar bagi Bab 14 (peran pemimpin tim dan eskalasi buntu).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pimpinan hanya meluncurkan tim di hari pertama lalu membiarkannya berjuang sendiri saat konflik lintas divisi muncul.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Hubungan Rekayasa Serentak dengan Design Review Buku 69</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui hubungan Rekayasa Serentak dengan Design Review Buku 69; Hubungan Rekayasa Serentak dengan Design Review Buku 69; Hubungan Rekayasa Serentak dengan Design Review Buku 69; Hubungan Rekayasa Serentak dengan Design Review Buku 69. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mengaitkan secara tegas antara kebiasaan kolaborasi harian (Buku 70) dan gerbang keputusan formal (Buku 69) agar keduanya saling menguatkan tanpa saling mengulang.</p>
   <details>
-  <summary><h3>A. Hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Kolaborasi Harian vs Gerbang Tinjauan Formal</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan peran rekayasa serentak sebagai mesin pencegahan harian dari gerbang Design Review sebagai titik pemeriksaan resmi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian hubungan Rekayasa Serentak dengan Design Review Buku 69. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menjelaskan bagaimana kerja tim serentak mengurangi beban kejutan pada rapat gerbang Design Review.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk hubungan Rekayasa Serentak dengan Design Review Buku 69</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: toleransi selisih persen, rumus perkiraan kasar, rumus perkiraan kasar</li>
-  </ul>
-
+  <p>CE = arus komunikasi dan penyelarasan terus-menerus di sepanjang minggu; Design Review (Buku 69) = titik pemeriksaan formal berbukti pada akhir tiap fase.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Istilah penyusunnya — hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Rekayasa Serentak dengan Design Review Buku 69. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Continuous alignment</em> vs <em>formal phase gate</em>; prinsip 'tidak ada kejutan di rapat gerbang'.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: seleksi varian konsep memakai kriteria berbobot terukur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ukur kesehatan integrasi CE dan Design Review dengan satu aturan emas: 'Setiap temuan besar seharusnya sudah pernah dibahas tim serentak sebelumnya; rapat gerbang hanya memverifikasi kelengkapan bukti dan mengesahkan keputusan' [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Rekayasa Serentak dengan Design Review Buku 69 diambil kasus yang memuat hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan, lalu hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem VDI 2221 menyusun perancangan dalam empat tahap kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada tim tanpa CE, rapat CDR penuh perdebatan panas karena manufaktur baru pertama kali melihat gambar; pada tim dengan CE, rapat CDR berjalan tenang dan selesai tepat waktu karena isu besar sudah dibenahi bertahap selama berminggu-minggu. Latihan: Bandingkan dalam dua kalimat perbedaan fungsi rapat mingguan CE (Buku 70) dan rapat CDR (Buku 69).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada hubungan Rekayasa Serentak dengan Design Review Buku 69. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang kembali agenda 90 menit, skor $GRI$, atau alur RFC terperinci milik Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian hubungan Rekayasa Serentak dengan Design Review Buku 69. Ke depan, hasilnya diteruskan ke "Hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Rekayasa Serentak dengan Design Review Buku 69 dengan pakem daftar kebutuhan (requirements list) mengunci tugas desain; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi jembatan eksplisit antara Buku 70 dan Buku 69 di dalam rumpun Metodologi Perancangan Produk.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira karena sudah rapat mingguan CE secara akrab maka gerbang tinjauan formal dan bukti tanda tangan boleh dihapus.</p>
   </details>
-
   <details>
-  <summary><h3>B. Hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Menyiapkan Masukan Bukti Buku 69 dari Aktivitas Tim Buku 70</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana keluaran kerja harian tim otomatis menjadi paket bukti yang dibutuhkan saat gerbang tinjauan tiba.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hubungan Rekayasa Serentak dengan Design Review Buku 69. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu memetakan artefak harian tim serentak ke daftar bukti wajib gerbang konsep dan CDR.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk hubungan Rekayasa Serentak dengan Design Review Buku 69</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: pembacaan alat ukur, pemeriksaan sebelum rakit, baris tabel bergeser</li>
-  </ul>
-
+  <p>Pemetaan: catatan DFM bersama pemasok $\rightarrow$ bukti kesiapan manufaktur; hasil sesi prototipe bersama $\rightarrow$ bukti verifikasi awal; daftar asumsi paralel $\rightarrow$ risiko terbuka gerbang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Istilah penyusunnya — hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Rekayasa Serentak dengan Design Review Buku 69. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Artifact reuse</em>; pengurangan beban kerja dokumentasi ganda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: daftar kebutuhan (requirements list) mengunci tugas desain. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Simpan artefak kerja mingguan tim langsung di struktur folder arsip gerbang proyek agar tidak perlu mengetik ulang dua kali menjelang rapat PDR/CDR [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Rekayasa Serentak dengan Design Review Buku 69 yang memuat hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem VDI 2221 menyusun perancangan dalam empat tahap kerja diterapkan pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Tabel 10 temuan sesi bongkar-pasang prototipe (Bab 8) langsung dilampirkan sebagai bagian dari bukti kelayakan perakitan pada paket tinjauan desain detail Buku 69. Latihan: Petakan tiga artefak harian CE ke dokumen bukti resmi yang diminta di gerbang CDR.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk hubungan Rekayasa Serentak dengan Design Review Buku 69. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail penomoran revisi dan register induk tetap mengikuti panduan Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Rekayasa Serentak dengan Design Review Buku 69: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Rekayasa Serentak dengan Design Review Buku 69: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem seleksi varian konsep memakai kriteria berbobot terukur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengurangi kelelahan dokumentasi tim lintas fungsi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (daftar kebutuhan (requirements list) mengunci tugas desain); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengerjakan laporan presentasi dari nol setiap menjelang rapat gerbang karena hasil diskusi mingguan tidak pernah dirapikan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Hubungan Rekayasa Serentak dengan Design Review Buku 69: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Mengalihkan Perubahan Pasca-Pembekuan ke Jalur RFC Formal</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan batas tegas kapan diskusi informal tim serentak harus beralih menjadi pengajuan RFC tertulis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Rekayasa Serentak dengan Design Review Buku 69: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Rekayasa Serentak dengan Design Review Buku 69. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Rekayasa Serentak dengan Design Review Buku 69: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu mengenali batas waktu di mana kolaborasi bebas harus tunduk pada kontrol perubahan formal Buku 69.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk hubungan Rekayasa Serentak dengan Design Review Buku 69</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: biaya dan ketersediaan, margin keamanan terpilih, alasan kandidat gugur</li>
-  </ul>
-
+  <p>Sebelum <em>Hard Freeze</em>: diskusi cepat dan revisi iteratif bebas di dalam ruang tim; setelah <em>Hard Freeze</em>: setiap perubahan geometri/antarmuka/material wajib masuk jalur RFC/CCB.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Rekayasa Serentak dengan Design Review Buku 69: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Istilah penyusunnya — hubungan Rekayasa Serentak dengan Design Review Buku 69: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Rekayasa Serentak dengan Design Review Buku 69. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Informal iteration zone</em> vs <em>controlled change zone</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: seleksi varian konsep memakai kriteria berbobot terukur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Rekayasa Serentak dengan Design Review Buku 69: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan garis batas gerbang CDR/Hard Freeze sebagai sakelar: selama di sisi kiri garis, tim bebas bereksperimen cepat; begitu melewati sisi kanan garis, setiap revisi mengikuti prosedur formal RFC, klasifikasi dampak, dan penarikan gambar lama (Buku 69) [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Rekayasa Serentak dengan Design Review Buku 69 yang memuat hubungan Rekayasa Serentak dengan Design Review Buku 69: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram blok fungsi memetakan aliran energi-material-sinyal diterapkan pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Diskusi memperbesar radius tekuk pelat di minggu ke-3 cukup diputuskan langsung di rapat CE; namun perubahan yang sama di minggu ke-11 setelah cetakan dipesan wajib diajukan lewat RFC formal. Latihan: Tentukan apakah usulan perubahan ketebalan pelat pada dua waktu berbeda tersebut cukup dibahas informal atau wajib RFC.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Rekayasa Serentak dengan Design Review Buku 69 hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang rumus skor dampak perubahan ($CIS$) dari Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Rekayasa Serentak dengan Design Review Buku 69: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, hubungan Rekayasa Serentak dengan Design Review Buku 69: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Rekayasa Serentak dengan Design Review Buku 69: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Hubungan Rekayasa Serentak dengan Design Review Buku 69: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Rekayasa Serentak dengan Design Review Buku 69: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Rekayasa Serentak dengan Design Review Buku 69. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Rekayasa Serentak dengan Design Review Buku 69: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hubungan Rekayasa Serentak dengan Design Review Buku 69</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: diameter nominal (mm), putaran poros (rpm), sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Rekayasa Serentak dengan Design Review Buku 69: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Unsur istilah yang menyusunnya (hubungan Rekayasa Serentak dengan Design Review Buku 69: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada hubungan Rekayasa Serentak dengan Design Review Buku 69 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: seleksi varian konsep memakai kriteria berbobot terukur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Rekayasa Serentak dengan Design Review Buku 69: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Rekayasa Serentak dengan Design Review Buku 69 yang memuat hubungan Rekayasa Serentak dengan Design Review Buku 69: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail diterapkan pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada hubungan Rekayasa Serentak dengan Design Review Buku 69. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Rekayasa Serentak dengan Design Review Buku 69: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hubungan Rekayasa Serentak dengan Design Review Buku 69: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Rekayasa Serentak dengan Design Review Buku 69: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem VDI 2221 menyusun perancangan dalam empat tahap kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Hubungan Rekayasa Serentak dengan Design Review Buku 69: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Rekayasa Serentak dengan Design Review Buku 69: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hubungan Rekayasa Serentak dengan Design Review Buku 69. Pada akhir subbab, pembaca sanggup membedakan hubungan Rekayasa Serentak dengan Design Review Buku 69: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Rekayasa Serentak dengan Design Review Buku 69.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk hubungan Rekayasa Serentak dengan Design Review Buku 69</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: beban kerja terukur, sifat material pada suhu kerja, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Rekayasa Serentak dengan Design Review Buku 69: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — VDI 2221 menyusun perancangan dalam empat tahap kerja. Istilah penyusunnya — hubungan Rekayasa Serentak dengan Design Review Buku 69: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Rekayasa Serentak dengan Design Review Buku 69. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: daftar kebutuhan (requirements list) mengunci tugas desain. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Rekayasa Serentak dengan Design Review Buku 69: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Rekayasa Serentak dengan Design Review Buku 69 diambil kasus yang memuat hubungan Rekayasa Serentak dengan Design Review Buku 69: Persamaan Kerja, lalu hubungan Rekayasa Serentak dengan Design Review Buku 69: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem diagram blok fungsi memetakan aliran energi-material-sinyal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Rekayasa Serentak dengan Design Review Buku 69: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Rekayasa Serentak dengan Design Review Buku 69: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk hubungan Rekayasa Serentak dengan Design Review Buku 69. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Rekayasa Serentak dengan Design Review Buku 69: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hubungan Rekayasa Serentak dengan Design Review Buku 69: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Rekayasa Serentak dengan Design Review Buku 69 dengan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Rekayasa Serentak dengan Design Review Buku 69. Pada akhir subbab, pembaca sanggup membedakan hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Rekayasa Serentak dengan Design Review Buku 69.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Rekayasa Serentak dengan Design Review Buku 69</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: margin terhadap batas izin, pemilihan ukuran awal dari tabel, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Unsur istilah yang menyusunnya (hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada hubungan Rekayasa Serentak dengan Design Review Buku 69 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: seleksi varian konsep memakai kriteria berbobot terukur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Rekayasa Serentak dengan Design Review Buku 69 hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Rekayasa Serentak dengan Design Review Buku 69: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Rekayasa Serentak dengan Design Review Buku 69 untuk dipakai pada bab berikutnya, "Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem struktur fungsi diterjemahkan menjadi prinsip solusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
+  <p>Menjaga disiplin agar kelincahan CE tidak berubah menjadi kekacauan versi gambar.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan Rekayasa Serentak dengan Design Review Buku 69: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan Rekayasa Serentak dengan Design Review Buku 69. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem seleksi varian konsep memakai kriteria berbobot terukur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Terus melakukan revisi desain langsung di obrolan grup setelah desain dibekukan dan pemasok sudah mulai bekerja.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menjaga Independensi Penilai pada Gerbang Formal</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah keakraban tim lintas fungsi sehari-hari melemahkan ketajaman pemeriksaan saat gerbang tiba.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menghadirkan sudut pandang segar independen saat tim CE menghadapi gerbang formal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Risiko <em>groupthink</em> pada tim yang terlalu akrab; peran satu peninjau teknis independen dari luar tim inti pada PDR/CDR; menjaga kritik tetap berbasis bukti.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Groupthink mitigation</em>; <em>independent peer check</em>.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Undang minimal satu insinyur berpengalaman yang TIDAK terlibat dalam rapat mingguan tim untuk membaca paket pra-baca gerbang formal secara objektif [S1][S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Setelah 6 minggu bekerja sangat kompak, tim kipas melewatkan jarak aman celah jari pada kisi belakang; peninjau independen yang baru bergabung di rapat CDR langsung menangkap risiko tersebut. Latihan: Sebutkan satu keuntungan mengundang teknisi senior dari lini produk berbeda saat rapat CDR.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan peran wajib penjaminan mutu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sejalan dengan aturan independensi peninjau teknis pada Buku 69.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh anggota tim inti sudah pasti melihat semua cacat hanya karena mereka sudah sering bertemu tiap minggu.</p>
+  </details>
+  <details>
+  <summary><h3>E. Peta Tanggung Jawab Lengkap Rumpun Metodologi Perancangan</h3></summary>
+  <p><strong>Catatan:</strong> Memberi gambaran menyeluruh bagaimana buku-buku di rumpun ini saling melengkapi dari gagasan hingga peluncuran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu memposisikan Buku 70 secara tepat dibanding buku pendampingnya (DFMA, Pengujian, dan Design Review).</p>
+  <h4>Poin bahasan</h4>
+  <p>Kaitan: Buku 64 (DFM/DFA teknis), Buku 67 (Validasi/Verifikasi/Uji), Buku 69 (Design Review &amp; Manajemen Perubahan), dan Buku 70 (Organisasi Tim &amp; Rekayasa Serentak).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Series integration map</em>; penempatan tanpa tumpang tindih.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan prinsip rujukan lintas buku: bila rapat tim CE di Buku 70 menemukan pertanyaan metode teknis khusus, langsung rujuk prosedur rinci di buku pendamping yang sesuai tanpa menulis ulang definisinya [S3][S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rapat tim CE sepakat bahwa waktu rakit terlalu lama $\rightarrow$ merujuk Buku 64 untuk analisis penggabungan komponen; ragu soal bukti uji umur $\rightarrow$ merujuk Buku 67; butuh otorisasi ubah dimensi $\rightarrow$ merujuk Buku 69. Latihan: Petakan tiga isu pengembangan produk ke buku pendamping yang paling tepat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Peta merujuk pada susunan rumpun Metodologi Perancangan Produk bidang 02 Teknik Mesin saat penulisan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penegas batas cakupan sebelum masuk ke studi kasus penuh pada Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengulang penjelasan seluruh rumus keandalan atau formulir ECN di dalam buku pengantar tim serentak ini.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi; Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi; Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi; Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Studi Terpadu: Pengembangan Kipas Industri dengan Tim Lintas Fungsi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan simulasi menyeluruh pengembangan satu kipas industri oleh tim lintas fungsi dari penetapan piagam, paralelisasi tugas, penyelesaian konflik, hingga mencapai target biaya.</p>
   <details>
-  <summary><h3>A. Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Profil Proyek, Piagam Tim, dan Target Awal Kipas Industri</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan kondisi awal kipas industri yang harus dikembangkan dalam waktu singkat dengan target biaya ketat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi.</p>
-
+  <p>Mampu memahami konteks kebutuhan, batas waktu, dan sasaran biaya pada studi kasus kipas industri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), lebar muka (mm), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
+  <p>Spesifikasi ringkas (aliran udara, batas kebisingan, pelindung jari aman); target waktu 17 minggu (dibanding alur sekuensial lama 22 minggu); target biaya produksi Rp210.000/unit (estimasi awal Rp245.000/unit).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: struktur fungsi diterjemahkan menjadi prinsip solusi. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Studi kasus <code>KIP-180</code>; kesenjangan biaya awal $\Delta C = \text{Rp}35.000$/unit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Catat urutan prioritas piagam proyek: (1) keselamatan pelindung jari &amp; listrik; (2) aliran udara &amp; kebisingan sesuai spesifikasi; (3) biaya pokok $\le \text{Rp}210.000$/unit; (4) peluncuran 17 minggu [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi yang memuat studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem daftar kebutuhan (requirements list) mengunci tugas desain diterapkan pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Tim inti terdiri atas 6 peran (Ketua Produk, Desainer Mekanikal, Manufaktur, Mutu, Pengadaan, Purnajual) dengan jadwal pertemuan sinkronisasi tetap 1,5 jam setiap Selasa pagi. Latihan: Tentukan risiko terbesar bila tim langsung memotong biaya dari bahan pelindung jari tanpa mengecek standar keselamatan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Angka biaya dan ukuran proyek bersifat ilustratif edukatif untuk latihan penerapan rekayasa serentak.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi. Ke depan, hasilnya diteruskan ke "Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem VDI 2221 menyusun perancangan dalam empat tahap kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: asumsi beban statis ekivalen, asumsi beban statis ekivalen, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem VDI 2221 menyusun perancangan dalam empat tahap kerja pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, pemeriksaan satuan tiap langkah, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — struktur fungsi diterjemahkan menjadi prinsip solusi. Unsur istilah yang menyusunnya (studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: diagram blok fungsi memetakan aliran energi-material-sinyal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi diambil kasus yang memuat studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah, lalu studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem daftar kebutuhan (requirements list) mengunci tugas desain sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi dengan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengaplikasikan piagam tim (Bab 2) dan target efisiensi waktu (Bab 1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung menyuruh desainer menggambar ulang bilah tanpa terlebih dulu menyepakati berapa selisih biaya yang harus ditutup.</p>
   </details>
-
   <details>
-  <summary><h3>D. Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Penemuan Masalah Dini Melalui ESI dan Sesi Prototipe Bersama</h3></summary>
+  <p><strong>Catatan:</strong> Menceritakan bagaimana pelibatan pemasok cetak dan bengkel perakitan di minggu ke-3 langsung menangkap dua sumber pemborosan besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menelusuri bagaimana umpan balik manufaktur dini memangkas biaya sekaligus mencegah revisi terlambat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: skala sumbu grafik, interpolasi antarbaris, kurva faktor koreksi</li>
-  </ul>
-
+  <p>Temuan pemasok injeksi (dinding bingkai terlalu tebal memperlama waktu pendinginan cetakan); temuan bengkel rakit (kisi pelindung memakai 8 sekrup kecil yang memakan waktu rakit lama).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: struktur fungsi diterjemahkan menjadi prinsip solusi. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Early cost-saving intervention</em>; penyederhanaan pengikat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Evaluasi perubahan gabungan dengan cek QFD–DFMA: ganti 8 sekrup dengan 4 klip kait terintegrasi + 2 sekrup pengaman (tetap aman dibuka dengan alat untuk akses listrik) dan kurangi tebal dinding non-struktural dari 3,5 mm menjadi 2,5 mm disertai rusuk pengaku [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi yang memuat studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail diterapkan pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Perubahan dini di tahap konsep ini menurunkan estimasi biaya pokok sebesar Rp26.000/unit (material hemat Rp11.000 + waktu rakit/cetakan hemat Rp15.000) tanpa merusak aliran udara maupun keamanan. Latihan: Identifikasi satu potensi risiko dari penggantian sekrup ke klip kait pada kondisi getaran motor.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan biaya unit rinci merujuk pada pendekatan estimasi biaya dan DFMA.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem VDI 2221 menyusun perancangan dalam empat tahap kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperlihatkan kerja nyata ESI (Bab 3), DFMA (Bab 4), dan prototipe dini (Bab 8).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Baru menyadari bahwa 8 sekrup kecil memakan waktu perakitan sangat lama saat batch 500 unit pertama sudah berada di lini produksi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Mengelola Paralelisasi Motor Khusus dan Pengujian Awal</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana tim memangkas waktu siklus dari 22 minggu menjadi 17 minggu melalui tumpang tindih aktivitas terkendali.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu menjelaskan titik penguncian awal yang memungkinkan pemesanan motor dan persiapan perkakas berjalan paralel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: faktor keamanan akibat gagal, kriteria kekakuan, kriteria kekakuan</li>
-  </ul>
-
+  <p>Motor penggerak sebagai item berwaktu tunggu panjang dipesan setelah antarmuka lubang dan torsi dikunci pada minggu ke-4; cetakan dasar bingkai mulai dipesan menggunakan asumsi terbatas tinggi kotak kapasitor.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — struktur fungsi diterjemahkan menjadi prinsip solusi. Istilah penyusunnya — studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Overlapped execution</em>; pemantauan pemicu berhenti (<em>stop-trigger</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: diagram blok fungsi memetakan aliran energi-material-sinyal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lacak tiga jalur paralel (desain detail &amp; DFM bingkai, pengadaan motor/perkakas, penyiapan alat uji angin &amp; kebisingan) dalam satu papan status mingguan dengan pertemuan konvergensi setiap akhir fase [S2][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi diambil kasus yang memuat studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Kriteria Batas Aman, lalu studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem seleksi varian konsep memakai kriteria berbobot terukur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pengadaan motor berjalan 7 minggu paralel dengan penyelesaian gambar pelindung dan uji getaran maket sehingga saat prototipe bingkai keluar, motor asli sudah tersedia di meja uji. Latihan: Sebutkan satu dampak jika antarmuka lubang baut motor berubah 3 mm setelah pesanan masuk di minggu ke-4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kontrak logistik impor motor listrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi dengan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengaplikasikan Bab 6 (long-lead item) dan Bab 7 (asumsi kerja terkendali).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menunggu sampai gambar penutup belakang serta stiker merek selesai total baru memesan motor listrik.</p>
   </details>
-
   <details>
-  <summary><h3>F. Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Menutup Selisih Biaya Akhir Melalui Forum Konflik Konstruktif</h3></summary>
+  <p><strong>Catatan:</strong> Menampilkan cara tim menutup sisa selisih Rp9.000/unit tanpa mengorbankan suara kipas atau kekuatan pelindung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menganalisis negosiasi teknis berbasis data antara sasaran biaya dan sasaran kinerja di dalam forum tim.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: bunyi tidak normal, retak permukaan, deformasi permanen</li>
-  </ul>
-
+  <p>Usulan pengadaan (turunkan ukuran kawat pelindung $\rightarrow$ ditolak mutu karena defleksi gagal uji jari); usulan bersama tim (standardisasi diameter lubang dudukan motor dengan seri kipas lain sehingga volume pembelian naik dan dapat diskon bahan + optimasi panjang kabel).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Unsur istilah yang menyusunnya (studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Cross-functional value trade-off</em>; pemanfaatan komponen bersama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung pencapaian target biaya akhir: $\text{Persen celah biaya tertutup} = \frac{C_{awal} - C_{akhir}}{C_{awal} - C_{target}} \times 100\%$ dan periksa apakah seluruh target QFD wajib tetap terpenuhi [S3][S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem daftar kebutuhan (requirements list) mengunci tugas desain pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dari estimasi awal Rp245,000 menuju target Rp210,000, kombinasi perbaikan ESI/DFMA (hemat Rp26.000) dan standardisasi komponen/kabel (hemat Rp13.000) menghasilkan biaya akhir Rp206,000/unit (menutup $111.4\%$ kesenjangan biaya dan melampaui target Rp4.000/unit, terverifikasi Python). Latihan: Sebutkan satu contoh penghematan yang wajib ditolak karena melanggar prioritas #1 piagam tim.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Diskon volume pembelian aktual bergantung pada negosiasi dan jumlah pesanan tahunan nyata.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem seleksi varian konsep memakai kriteria berbobot terukur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <p>Menjadi pengantar langsung menuju pembahasan konflik biaya vs kinerja pada Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memotong biaya secara membabi buta pada komponen keselamatan demi sekadar mencapai angka target di atas kertas.</p>
   </details>
-
   <details>
-  <summary><h3>G. Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Evaluasi Akhir Proyek dan Pelajaran yang Dibawa ke Seri Berikutnya</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum hasil perbandingan proyek kipas industri sebelum dan sesudah menerapkan rekayasa serentak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu menyusun ringkasan <em>lessons learned</em> yang konkret dan terukur di akhir proyek.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: syarat pelumasan awal, alternatif merek setara, batas putaran katalog</li>
-  </ul>
-
+  <p>Perbandingan metrik akhir: waktu siklus (22 $\rightarrow$ 17 minggu), biaya pokok (Rp245.000 $\rightarrow$ Rp206.000), dan perubahan terlambat pasca-rilis (turun drastis dibanding seri lama).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Unsur istilah yang menyusunnya (studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Post-project retrospective</em>; arsip pembelajaran tim.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Catat tiga keberhasilan yang akan diulang (ESI di minggu ke-3, pemesanan motor dini, dan sesi bongkar-pasang buta) serta satu kesalahan kecil yang diperbaiki (pendaftaran awal perubahan panjang kabel) [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi yang memuat studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem VDI 2221 menyusun perancangan dalam empat tahap kerja diterapkan pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Laporan penutup 1 halaman langsung menjadi bahan pembuka ketika tim memulai pengembangan kipas generasi berikutnya 6 bulan kemudian. Latihan: Tulis 2 hal yang paling berperan memangkas waktu pengembangan pada studi kasus <code>KIP-180</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pencapaian nyata di industri bervariasi bergantung pada kedisiplinan tim dan stabilitas pemasok.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Pengembangan Kipas Industri dengan Tim Produk Lintas Fungsi untuk dipakai pada bab berikutnya, "Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan pembaca untuk mengerjakan latihan mandiri pada Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung membubarkan tim pada hari peluncuran tanpa pernah merekam apa yang berhasil dan apa yang hampir gagal.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa; Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa; Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa; Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Latihan Memetakan Keputusan Paralel pada Satu Produk Pompa</h2></summary>
+<p><strong>Catatan:</strong> Bab ini dirancang sebagai lokakarya terpandu agar pembaca dapat berlatih sendiri memecah satu proyek pompa sentrifugal kecil menjadi tugas berurutan, paralel aman, dan paralel berisiko terkelola.</p>
   <details>
-  <summary><h3>A. Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Daftar Aktivitas Proyek Pompa Sentrifugal Kecil</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan kumpulan 8 tugas utama pengembangan pompa kecil sebagai bahan dasar latihan pemetaan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu membaca ruang lingkup tiap tugas dan mengidentifikasi input informasi yang dibutuhkannya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kurva faktor koreksi, nomor tabel dan edisi standar, skala sumbu grafik</li>
-  </ul>
-
+  <p>Delapan tugas: (T1) spesifikasi head/debit, (T2) desain hidrolik impeler, (T3) desain rumah pompa, (T4) pemilihan motor &amp; segel mekanis, (T5) persiapan cetakan rumah, (T6) rancangan dudukan uji, (T7) instruksi perakitan awal, (T8) pemilihan kemasan karton.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Pembaca dikenalkan pada kosakata pokoknya — latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Task breakdown</em>; daftar ketergantungan masukan–keluaran (<em>input–output mapping</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk setiap tugas T1–T8, tuliskan dua pertanyaan: 'Data apa yang WAJIB ada sebelum saya mulai?' dan 'Data apa yang cukup memakai angka perkiraan sementara?' [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem daftar kebutuhan (requirements list) mengunci tugas desain pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: T6 (dudukan uji) hanya butuh debit/head puncak dan ukuran flensa pipa kasar sehingga bisa mulai paralel dengan T3; T5 (cetakan rumah) butuh geometri dinding dan ukuran ulir stabil sebelum pemotongan baja. Latihan: Tuliskan minimal satu input wajib untuk T4 (pemilihan motor dan segel mekanis).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Latihan fokus pada logika pemetaan ketergantungan informasi, bukan perhitungan hidrolik impeler pompa.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa. Ke depan, hasilnya diteruskan ke "Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem seleksi varian konsep memakai kriteria berbobot terukur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: tegangan kerja terbesar, batas defleksi fungsional, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — seleksi varian konsep memakai kriteria berbobot terukur. Istilah penyusunnya — latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: diagram blok fungsi memetakan aliran energi-material-sinyal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa diambil kasus yang memuat latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Kriteria Batas Aman, lalu latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa dengan pakem daftar kebutuhan (requirements list) mengunci tugas desain; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: pola kegagalan tipikal, pitting atau skor, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — diagram blok fungsi memetakan aliran energi-material-sinyal. Istilah penyusunnya — latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: struktur fungsi diterjemahkan menjadi prinsip solusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa diambil kasus yang memuat latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Mode Gagal yang Harus Dicegah, lalu latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa dengan pakem VDI 2221 menyusun perancangan dalam empat tahap kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: perkakas pemasangan, batas putaran katalog, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Pembaca dikenalkan pada kosakata pokoknya — latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: daftar kebutuhan (requirements list) mengunci tugas desain. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa yang memuat latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem seleksi varian konsep memakai kriteria berbobot terukur diterapkan pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: catatan pada lembar hitung, pembanding dua kriteria, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Unsur istilah yang menyusunnya (latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: VDI 2221 menyusun perancangan dalam empat tahap kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa yang memuat latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem struktur fungsi diterjemahkan menjadi prinsip solusi diterapkan pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa untuk dipakai pada bab berikutnya, "Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem daftar kebutuhan (requirements list) mengunci tugas desain dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengaplikasikan metode DSM ringkas dari Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Memetakan Keputusan yang Dapat Diparalelkan pada Satu Produk Pompa: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (VDI 2221 menyusun perancangan dalam empat tahap kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memulai pemetaan dengan langsung menggambar jadwal balok Gantt tanpa memahami informasi apa yang sebenarnya dibutuhkan tiap tugas.</p>
   </details>
-
+  <details>
+  <summary><h3>B. Menyusun Matriks Ketergantungan (DSM) Sederhana 8×8</h3></summary>
+  <p><strong>Catatan:</strong> Memandu pembaca menuangkan hubungan input–output kedelapan tugas pompa ke dalam satu matriks visual.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun dan membaca tanda hubungan di bawah dan di atas diagonal matriks DSM pompa.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pengisian baris (menerima) dan kolom (memberi); identifikasi pasangan tugas yang tidak saling bergantung; deteksi lingkaran umpan balik antara T2 (impeler), T3 (rumah), dan T4 (motor).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Task-based DSM</em>; pengurutan ulang tugas (<em>sequencing</em>) [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tandakan angka '1' atau 'X' di perpotongan baris penerima dan kolom pemberi informasi. Kelompokkan tugas yang saling tarik-menarik erat (seperti T2–T3) sebagai satu blok iterasi inti yang harus sering bertemu tiap minggu [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: T2 (impeler) dan T3 (rumah) memiliki tanda dua arah karena perubahan diameter luar impeler langsung mengubah ruang dalam rumah pompa—keduanya tidak boleh dipisahkan dalam departemen berbeda. Latihan: Identifikasi dua pasangan tugas dari daftar T1–T8 yang sama sekali tidak saling memengaruhi secara langsung.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengurutan matriks dilakukan manual untuk ukuran kecil (8×8) tanpa software optimasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar pemilahan jalur paralel aman pada Subbab 12.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan hubungan balik (<em>feedback</em>) dari pemilihan segel mekanis ke ukuran poros impeler.</p>
+  </details>
+  <details>
+  <summary><h3>C. Mengelompokkan Tugas ke Jalur Sekuensial, Paralel Aman, dan Berisiko</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah hasil matriks DSM menjadi keputusan rencana kerja tim yang konkret.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu membagi 8 tugas pompa ke dalam tiga tingkat kesiapan paralelisasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kelompok A (Wajib sekuensial/kritis), Kelompok B (Paralel aman sejak dini), Kelompok C (Paralel dengan asumsi sementara &amp; batas pemicu berhenti).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Parallelization tiering</em>; pemantauan batas toleransi asumsi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Masukkan tugas dengan dampak revisi tinggi dan ketergantungan kuat ke Kelompok A atau C (dengan syarat <em>stop-trigger</em>); dorong tugas berisiko rendah seperti rancangan dudukan uji (T6) dan kerangka SOP awal (T7) ke Kelompok B [S2][S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: T8 (kemasan karton) dapat disiapkan konsepnya di Kelompok C dengan asumsi selubung luar pompa, sambil menunggu ukuran final kaki dudukan sebelum memesan pisau potong karton. Latihan: Masukkan T1 sampai T8 ke dalam tabel 3 kelompok dan tulis satu alasan singkat per baris.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hasil pengelompokan bisa berbeda sedikit antar-perusahaan tergantung ketersediaan pemasok dan jenis alat uji.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji pemahaman Bab 7 tentang asumsi kerja aman dan risiko pengerjaan ulang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan pemotongan baja cetakan final ke dalam kelompok paralel bebas tanpa syarat pemicu berhenti.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menentukan Titik Konvergensi dan Pemilik Asumsi</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga agar tiga kelompok tugas paralel yang berjalan bersamaan tetap bertemu kembali secara teratur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menempatkan minimal 2 titik rapat konvergensi di tengah jadwal pompa beserta daftar hal yang disinkronkan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Penempatan titik konvergensi sebelum pemesanan perkakas; penetapan pemilik tunggal tiap asumsi sementara; pemeriksaan ulang antarmuka flensa dan poros.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Synchronization point</em>; daftar pemilik asumsi terbuka.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan sederhana: tidak boleh ada tugas paralel Kelompok C yang berjalan melampaui 3 minggu tanpa satu pertemuan sinkronisasi verifikasi dengan pemilik data hulunya [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di akhir minggu ke-4, desainer impeler (T2), desainer rumah (T3), dan pembeli motor (T4) melakukan sinkronisasi 30 menit untuk mengunci diameter poros dan jarak baut flensa sebelum T5 (persiapan cetakan) dimulai. Latihan: Tentukan siapa pemilik tunggal asumsi berat total pompa untuk tim kemasan (T8).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kriteria gerbang formal akhir mengacu pada Buku 69.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan pemetaan tugas pompa ke disiplin rapat konvergensi pada Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis daftar asumsi di papan rapat namun lupa menetapkan siapa yang bertanggung jawab mengonfirmasi nilainya.</p>
+  </details>
+  <details>
+  <summary><h3>E. Rubrik Evaluasi Mandiri Hasil Latihan Pemetaan Pompa</h3></summary>
+  <p><strong>Catatan:</strong> Membantu pembaca memeriksa sendiri apakah rencana paralelisasi yang disusun sudah realistis dan aman.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menilai kelengkapan dan keamanan rencana paralelisasi menggunakan 5 kriteria periksa.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kriteria evaluasi: (1) item berwaktu tunggu panjang teridentifikasi; (2) pasangan iterasi inti digabung dalam satu forum; (3) asumsi sementara punya rentang aman; (4) ada pemicu berhenti jelas; (5) waktu total terpangkas secara masuk akal tanpa melompati keselamatan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Self-assessment rubric</em>; kalibrasi realisme jadwal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Beri skor Ya/Belum pada kelima kriteria di atas. Jika masih ada satu 'Belum' pada butir 3 atau 4, perbaiki bagian asumsi dan pemicu berhenti sebelum rencana dijalankan [S2][S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rencana yang memangkas jadwal 10 minggu dengan langsung memotong cetakan di minggu ke-2 tanpa asumsi terkelola jelas gagal di kriteria 4 dan 5. Latihan: Tukarkan hasil latihan pemetaan pompa Anda dengan rekan satu tim dan minta ia menilai berdasarkan 5 kriteria rubrik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Merupakan latihan mandiri konseptual untuk membangun kepekaan koordinasi lintas fungsi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok latihan inti sebelum masuk ke topik manajemen konflik dan peran pemimpin pada Bab 13–14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai keberhasilan pemetaan hanya dari seberapa pendek total minggu yang didapat tanpa memeriksa kelayakan risiko revisinya.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim; Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim; Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim; Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Konflik Target Biaya Manufaktur dan Kinerja Desain di Forum Tim</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah ketegangan paling sering terjadi dalam tim rekayasa serentak: desainer ingin margin performa tertinggi, sementara manufaktur dan pengadaan menekan biaya serendah mungkin.</p>
   <details>
-  <summary><h3>A. Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Memahami Akar Konflik: Fungsi, Margin, dan Biaya Satuan</h3></summary>
+  <p><strong>Catatan:</strong> Melihat konflik bukan sebagai pertengkaran pribadi, melainkan benturan sehat antar-batasan produk nyata.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim. Pada akhir subbab, pembaca sanggup membedakan konflik Target Biaya Manufaktur dari target Kinerja Desain dalam Forum Tim: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim.</p>
-
+  <p>Mampu memetakan dua sisi argumen (performa vs biaya) secara objektif tanpa menghakimi fungsi lain.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk konflik Target Biaya Manufaktur</li>
-    <li>Pokok target Kinerja Desain dalam Forum Tim pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: alasan kandidat gugur, batas putaran katalog, batas putaran katalog</li>
-  </ul>
-
+  <p>Pendorong biaya oleh perancang (toleransi terlalu ketat, material eksotis, margin berlebih); dorongan penghematan pabrik (proses lebih cepat, toleransi lebih longgar, bahan murah); dampak tersembunyi bila salah satu sisi menang mutlak.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Pembaca dikenalkan pada kosakata pokoknya — konflik Target Biaya Manufaktur; target Kinerja Desain dalam Forum Tim: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Cost–performance trade-off</em>; <em>over-engineering</em> vs <em>under-design</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Visualisasikan setiap konflik di atas satu lembar kerja bersama dengan tiga kolom: Pilihan Awal Desain, Alternatif Hemat Manufaktur, dan Risiko Terukur terhadap Kebutuhan Pelanggan/Keselamatan [S3][S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim yang memuat konflik Target Biaya Manufaktur: diketahui dan ditanyakan ditulis lebih dulu, pakem VDI 2221 menyusun perancangan dalam empat tahap kerja diterapkan pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konflik Target Biaya Manufaktur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Desainer memasang toleransi $\pm 0{,}02\text{ mm}$ pada celah tutup kosmetik sehingga biaya pemesinan naik 40%; setelah ditanya, ternyata celah $\pm 0{,}20\text{ mm}$ sudah sangat rapat dan tidak terlihat mata. Latihan: Identifikasi satu contoh <em>over-engineering</em> umum yang sering ditemukan pada produk sehari-hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rumus estimasi akuntansi biaya rinci (dibahas dalam buku Value Engineering).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim. Ke depan, hasilnya diteruskan ke "Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem diagram blok fungsi memetakan aliran energi-material-sinyal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konflik Target Biaya Manufaktur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk konflik Target Biaya Manufaktur</li>
-    <li>Pokok target Kinerja Desain dalam Forum Tim pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, rumus perkiraan kasar, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — daftar kebutuhan (requirements list) mengunci tugas desain. Pembaca dikenalkan pada kosakata pokoknya — konflik Target Biaya Manufaktur; target Kinerja Desain dalam Forum Tim: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim diambil kasus yang memuat konflik Target Biaya Manufaktur, lalu konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem VDI 2221 menyusun perancangan dalam empat tahap kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konflik Target Biaya Manufaktur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim dengan pakem diagram blok fungsi memetakan aliran energi-material-sinyal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan prinsip QFD–DFMA (Bab 4) dengan resolusi konflik nyata seperti studi kasus Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara konflik Target Biaya Manufaktur dan target Kinerja Desain dalam Forum Tim: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyelesaikan perdebatan biaya vs kinerja dengan siapa yang suaranya paling keras atau jabatannya paling tinggi di ruangan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Menetapkan Ambang 'Cukup Baik' (Good Enough to Meet Spec)</h3></summary>
+  <p><strong>Catatan:</strong> Menghentikan pemborosan akibat mengejar kesempurnaan melampaui nilai yang mau dibayar pelanggan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim. Pada akhir subbab, pembaca sanggup membedakan konflik Target Biaya Manufaktur dari target Kinerja Desain dalam Forum Tim: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim.</p>
-
+  <p>Mampu membedakan spesifikasi wajib yang harus dipenuhi dari kelebihan fitur yang tidak dihargai pasar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk konflik Target Biaya Manufaktur</li>
-    <li>Pokok target Kinerja Desain dalam Forum Tim pada subbab ini</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: tanda tegangan terbalik, diameter dalam dan luar tertukar, pembacaan alat ukur</li>
-  </ul>
-
+  <p>Konsep <em>margin keamanan terhitung</em> vs <em>margin ketakutan tak terukur</em>; rujukan balik ke bobot QFD dan syarat keselamatan minimum; penghentian penyempurnaan saat target sudah tercapai.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — daftar kebutuhan (requirements list) mengunci tugas desain. Unsur istilah yang menyusunnya (konflik Target Biaya Manufaktur; target Kinerja Desain dalam Forum Tim: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Spec-driven boundary</em>; <em>value threshold</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan pertanyaan penyaring: 'Jika performa naik di atas target spesifikasi ini, apakah pelanggan merasakan manfaat nyata atau mau membayar lebih? Jika tidak, gunakan opsi biaya lebih rendah yang tetap aman' [S3][S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim diambil kasus yang memuat konflik Target Biaya Manufaktur, lalu konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem VDI 2221 menyusun perancangan dalam empat tahap kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konflik Target Biaya Manufaktur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika standar beban rak adalah 50 kg dan desain sekarang sanggup menahan 180 kg dengan biaya bahan sangat mahal, tim mengevaluasi opsi profil lebih ringan yang tetap aman menahan 100 kg (faktor keamanan 2,0). Latihan: Tentukan batas 'cukup baik' untuk tingkat kehalusan permukaan bagian dalam penutup mesin yang tidak pernah dilihat pelanggan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas keselamatan dan standar regulasi tetap wajib memiliki faktor keamanan sesuai disiplin rekayasa masing-masing.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim dengan pakem diagram blok fungsi memetakan aliran energi-material-sinyal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menunjang pencapaian target biaya terpadu pada Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara konflik Target Biaya Manufaktur dan target Kinerja Desain dalam Forum Tim: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyimpan banyak 'faktor aman tersembunyi' berlapis-lapis oleh desainer tanpa memberi tahu manufaktur sehingga biaya produk melambung.</p>
   </details>
-
   <details>
-  <summary><h3>D. Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Mencari Opsi Ketiga (Solusi Desain Baru) Sebelum Memilih Kompromi</h3></summary>
+  <p><strong>Catatan:</strong> Mendorong tim melampaui pilihan biner 'mahal &amp; kuat' vs 'murah &amp; lemah' melalui modifikasi arsitektur cerdas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konflik Target Biaya Manufaktur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menggunakan sesi curah pendapat singkat 20 menit untuk menemukan alternatif ketiga yang menjaga performa sekaligus menekan biaya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk konflik Target Biaya Manufaktur</li>
-    <li>Pokok target Kinerja Desain dalam Forum Tim pada subbab ini</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: biaya dan ketersediaan, biaya dan ketersediaan, alasan kandidat gugur</li>
-  </ul>
-
+  <p>Mengubah bentuk geometri (rusuk pengaku daripada penebalan penuh); mengganti proses (tekuk/stamping daripada las); menyatukan fungsi dua komponen; memindahkan toleransi ketat hanya ke area yang benar-benar bersinggungan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Istilah penyusunnya — konflik Target Biaya Manufaktur; target Kinerja Desain dalam Forum Tim: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Design-to-Cost innovation</em>; solusi <em>win–win</em> teknis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: VDI 2221 menyusun perancangan dalam empat tahap kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Berlakukan aturan rapat: sebelum memaksa pemungutan suara antara dua pilihan yang sama-sama tidak memuaskan, luangkan 15 menit mencari minimal satu opsi ketiga yang berbeda geometri atau proses [S4][S6].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konflik Target Biaya Manufaktur dari awal sampai akhir: rumusan soal, penerapan pakem diagram blok fungsi memetakan aliran energi-material-sinyal pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konflik Target Biaya Manufaktur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Alih-alih memilih antara pelat aluminium 4 mm (mahal) atau 2 mm (lentur), tim mengusulkan pelat 2 mm dengan tambahan dua tekukan rusuk pinggir yang kekakuannya setara 4 mm namun jauh lebih ringan dan murah. Latihan: Usulkan satu opsi ketiga saat menghadapi dilema 'dudukan baja tebal mahal' vs 'dudukan plastik lentur'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik kreativitas TRIZ lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <p>Mengaplikasikan prinsip sinergi lintas disiplin Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyerah pada kompromi kualitas hanya karena belum mencoba memikirkan perubahan kecil pada bentuk geometri.</p>
   </details>
-
   <details>
-  <summary><h3>E. Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Menghitung Biaya Jangka Panjang Bila Penghematan Memicu Masalah</h3></summary>
+  <p><strong>Catatan:</strong> Melindungi perusahaan dari 'hemat semu' yang menurunkan biaya produksi Rp5.000 tetapi menaikkan biaya garansi Rp50.000.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konflik Target Biaya Manufaktur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu mengevaluasi dampak total sebuah usulan penghematan biaya menggunakan sudut pandang biaya kualitas buruk.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk konflik Target Biaya Manufaktur</li>
-    <li>Pokok target Kinerja Desain dalam Forum Tim pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: jari-jari fillet (mm), kekasaran permukaan Ra (µm), jari-jari fillet (mm)</li>
-  </ul>
-
+  <p>Biaya kegagalan internal (<em>scrap</em>, <em>rework</em>, berhenti lini) dan kegagalan eksternal (klaim garansi, retur, kerusakan reputasi) akibat pengurangan mutu material atau proses.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Istilah penyusunnya — konflik Target Biaya Manufaktur; target Kinerja Desain dalam Forum Tim: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>False economy</em>; biaya kualitas buruk (COPQ: <em>Cost of Poor Quality</em>) konseptual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: VDI 2221 menyusun perancangan dalam empat tahap kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Setiap usulan penghematan biaya satuan wajib menyertakan satu baris cek risiko: 'Berapa persen tambahan potensi gagal lapangan/scrap jika opsi murah ini dipilih, dan apakah penghematan bersih masih positif?' [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim yang memuat konflik Target Biaya Manufaktur: diketahui dan ditanyakan ditulis lebih dulu, pakem diagram blok fungsi memetakan aliran energi-material-sinyal diterapkan pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konflik Target Biaya Manufaktur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Mengganti gemuk pelumas bantalan ke tipe murah menghemat Rp4.000/unit pada 1.000 unit (hemat Rp4 juta), tetapi memicu 5% klaim macet (50 unit × Rp250.000 = Rp12,5 juta)—sebuah rugi bersih Rp8,5 juta. Latihan: Hitung kerugian bersih bila penghematan baut Rp1.000/unit memicu 2% retur pengiriman dengan biaya perbaikan Rp120.000/retur.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Evaluasi angka kegagalan awal memakai data historis produk serupa atau uji keandalan terbatas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem struktur fungsi diterjemahkan menjadi prinsip solusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan keputusan biaya ke kerangka biaya siklus hidup pada Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memberi penghargaan pada pembeli atau insinyur yang menurunkan harga BOM tanpa memantau angka klaim garansi setahun berikutnya.</p>
   </details>
-
   <details>
-  <summary><h3>F. Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Mendokumentasikan Keputusan Trade-off agar Bebas Perdebatan Ulang</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga agar keputusan kompromi yang sudah diputuskan bersama berdasarkan bukti tidak terus digugat di rapat berikutnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim. Pada akhir subbab, pembaca sanggup membedakan konflik Target Biaya Manufaktur dari target Kinerja Desain dalam Forum Tim: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim.</p>
-
+  <p>Mampu menuliskan ringkasan keputusan trade-off biaya–kinerja yang jelas dan adil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk konflik Target Biaya Manufaktur</li>
-    <li>Pokok target Kinerja Desain dalam Forum Tim pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: kondisi tumpuan ujung, asumsi beban statis ekivalen, distribusi beban tidak merata</li>
-  </ul>
-
+  <p>Catatan: opsi yang dibandingkan, angka biaya &amp; performa keduanya, alasan keputusan final, dan syarat pemicu peninjauan ulang (mis. bila harga bahan baku naik &gt;20%).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — daftar kebutuhan (requirements list) mengunci tugas desain. Pembaca dikenalkan pada kosakata pokoknya — konflik Target Biaya Manufaktur; target Kinerja Desain dalam Forum Tim: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Trade-off record</em>; syarat pembukaan kembali keputusan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: VDI 2221 menyusun perancangan dalam empat tahap kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan templat 1 kalimat tegas: 'Tim memilih [Opsi X] seharga [Rp...] dengan kinerja [...] karena memenuhi prioritas piagam #1–#3 dibanding [Opsi Y]; keputusan hanya dibuka ulang jika [pemicu terukur].' [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim diambil kasus yang memuat konflik Target Biaya Manufaktur, lalu konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem struktur fungsi diterjemahkan menjadi prinsip solusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konflik Target Biaya Manufaktur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 'Tim memilih pelat 2 mm berusuk tekuk (Rp18.500, lendutan 0,8 mm) dibanding pelat 4 mm datar (Rp29.000, lendutan 0,7 mm) karena sama-sama di bawah batas 1,5 mm dan menghemat Rp10.500/unit.' Latihan: Tulis satu kalimat keputusan trade-off untuk pemilihan kabel standar vs kabel fleksibel tahan panas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Prinsip arsip panjang dan audit 3 tahun mengacu pada Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim untuk dipakai pada bab berikutnya, "Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan konflik Target Biaya Manufaktur dan Target Kinerja Desain dalam Forum Tim dengan pakem diagram blok fungsi memetakan aliran energi-material-sinyal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi landasan langsung bagi Bab 18 (dokumentasi keputusan bersama).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menutup perdebatan dengan sepakat lisan saja sehingga tiga minggu kemudian masalah yang sama kembali memakan waktu rapat 1 jam.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu; Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu; Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu; Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Peran Pemimpin Tim Produk dan Eskalasi Keputusan Buntu</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas peran unik pemimpin tim produk serentak (heavyweight project leader) sebagai penjaga ritme, penerjemah antar-fungsi, dan pengelola eskalasi saat rapat menemui jalan buntu.</p>
   <details>
-  <summary><h3>A. Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Pemimpin Tim sebagai Integrator, Bukan Bos Teknis Tunggal</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa pemimpin tim produk modern bekerja mengoordinasikan keahlian bersama, bukan mendikte setiap detail gambar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peran Pemimpin Tim Produk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu membedakan gaya kepemimpinan integrator lintas fungsi dari peran kepala departemen teknis tradisional.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk peran Pemimpin Tim Produk</li>
-    <li>Pokok eskalasi Keputusan yang Buntu pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: margin keamanan terpilih, penentu akhir suku cadang, biaya dan ketersediaan</li>
-  </ul>
-
+  <p>Empat fungsi inti pemimpin: menyelaraskan target produk, memastikan arus informasi tepat waktu, mengelola prioritas konflik, dan menghilangkan hambatan di luar tim; rujukan peran <em>heavyweight leader</em> [S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — daftar kebutuhan (requirements list) mengunci tugas desain. Istilah penyusunnya — peran Pemimpin Tim Produk; eskalasi Keputusan yang Buntu: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Product team leader</em>; <em>cross-functional integrator</em>; penghapusan hambatan (<em>unblocking</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: struktur fungsi diterjemahkan menjadi prinsip solusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pastikan pemimpin tim menghabiskan sebagian besar waktunya untuk mengelola antarmuka antar-fungsi dan risiko jadwal, sambil menyerahkan pilihan detail perhitungan teknis kepada spesialis berwenang [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu diambil kasus yang memuat peran Pemimpin Tim Produk, lalu peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peran Pemimpin Tim Produk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Saat desainer dan teknisi las berbeda pendapat tentang urutan pengelasan, pemimpin tim tidak menggambar sendiri solusi lasnya, melainkan meminta kedua pihak menguji satu sampel kecil dan memfasilitasi kesepakatan biaya/waktu. Latihan: Sebutkan 2 tugas harian pemimpin tim produk yang paling sering terabaikan saat ia terlalu sibuk mengerjakan CAD sendiri.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori manajemen SDM perusahaan secara luas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Ke depan, hasilnya diteruskan ke "Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu dengan pakem VDI 2221 menyusun perancangan dalam empat tahap kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peran Pemimpin Tim Produk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk peran Pemimpin Tim Produk</li>
-    <li>Pokok eskalasi Keputusan yang Buntu pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: putaran poros (rpm), sudut tekan (derajat), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Unsur istilah yang menyusunnya (peran Pemimpin Tim Produk; eskalasi Keputusan yang Buntu: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: seleksi varian konsep memakai kriteria berbobot terukur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peran Pemimpin Tim Produk dari awal sampai akhir: rumusan soal, penerapan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peran Pemimpin Tim Produk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem struktur fungsi diterjemahkan menjadi prinsip solusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peran Pemimpin Tim Produk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk peran Pemimpin Tim Produk</li>
-    <li>Pokok eskalasi Keputusan yang Buntu pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: sifat material pada suhu kerja, distribusi beban tidak merata, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: VDI 2221 menyusun perancangan dalam empat tahap kerja. Unsur istilah yang menyusunnya (peran Pemimpin Tim Produk; eskalasi Keputusan yang Buntu: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu yang memuat peran Pemimpin Tim Produk: diketahui dan ditanyakan ditulis lebih dulu, pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail diterapkan pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peran Pemimpin Tim Produk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem seleksi varian konsep memakai kriteria berbobot terukur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peran Pemimpin Tim Produk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk peran Pemimpin Tim Produk</li>
-    <li>Pokok eskalasi Keputusan yang Buntu pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: margin terhadap batas izin, pengulangan hitung bila margin tipis, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: VDI 2221 menyusun perancangan dalam empat tahap kerja. Istilah penyusunnya — peran Pemimpin Tim Produk; eskalasi Keputusan yang Buntu: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peran Pemimpin Tim Produk dari awal sampai akhir: rumusan soal, penerapan pakem diagram blok fungsi memetakan aliran energi-material-sinyal pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peran Pemimpin Tim Produk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem seleksi varian konsep memakai kriteria berbobot terukur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi konsep struktur tim produk pada Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menunjuk insinyur paling jago gambar sebagai pemimpin proyek tanpa memberinya waktu maupun pelatihan koordinasi lintas fungsi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Protokol Memecah Jalan Buntu (Deadlock) di Ruang Rapat</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan langkah praktis ketika dua fungsi memiliki argumen sama kuat dan diskusi mulai berputar di tempat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Pada akhir subbab, pembaca sanggup membedakan peran Pemimpin Tim Produk dari eskalasi Keputusan yang Buntu: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu.</p>
-
+  <p>Mampu menghentikan perdebatan berulang dan mengubahnya menjadi langkah verifikasi yang menghasilkan keputusan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk peran Pemimpin Tim Produk</li>
-    <li>Pokok eskalasi Keputusan yang Buntu pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: interpolasi antarbaris, baris beban terdekat, satuan kepala kolom</li>
-  </ul>
-
+  <p>Deteksi rapat buntu (argumen yang sama diulang &gt;2 kali tanpa data baru); teknik 'uji data penentu' (<em>deciding evidence</em>); penetapan batas waktu jeda sebelum eskalasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Istilah penyusunnya — peran Pemimpin Tim Produk; eskalasi Keputusan yang Buntu: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Technical deadlock</em>; <em>deciding experiment</em>; aturan dua kali ulang argumen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Saat argumen yang sama terulang ketiga kalinya: (1) hentikan debat; (2) tulis kedua opsi di papan beserta asumsi yang diperselisihkan; (3) tanyakan 'Data atau uji kecil apa yang dapat membuktikan asumsi ini benar dalam 48 jam?'; (4) jadwalkan keputusan ulang segera setelah data keluar [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peran Pemimpin Tim Produk dari awal sampai akhir: rumusan soal, penerapan pakem struktur fungsi diterjemahkan menjadi prinsip solusi pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peran Pemimpin Tim Produk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Rapat buntu 30 menit mengenai apakah tutup plastik tipis akan melengkung saat dijemur; pemimpin menghentikan debat dan menugaskan uji pemanasan ruang oven sederhana selama 24 jam keesokan paginya. Latihan: Rumuskan satu pertanyaan 'data penentu' untuk memecahkan kebuntuan antara dua pendapat mengenai kekuatan klip pengunci.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Untuk konflik etika atau keselamatan mutlak, aturan jeda diganti dengan penahanan langsung hingga standar aman terbukti.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem seleksi varian konsep memakai kriteria berbobot terukur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <p>Menunjang efisiensi rapat mingguan yang ditetapkan pada Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan dua kepala bagian berdebat panas hingga 1 jam di hadapan anggota tim lain tanpa pernah mencari jalan keluar berbasis data.</p>
   </details>
-
   <details>
-  <summary><h3>F. Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Mekanisme Eskalasi Berjenjang yang Cepat dan Tanpa Drama</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan eskalasi dipandang sebagai alat kerja profesional untuk menyelesaikan hambatan, bukan tindakan 'mengadu' yang merusak hubungan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Pada akhir subbab, pembaca sanggup membedakan peran Pemimpin Tim Produk dari eskalasi Keputusan yang Buntu: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu.</p>
-
+  <p>Mampu menyiapkan paket eskalasi ringkas satu halaman sehingga pimpinan dapat memutuskan dengan cepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk peran Pemimpin Tim Produk</li>
-    <li>Pokok eskalasi Keputusan yang Buntu pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: batas defleksi fungsional, pencatatan angka penentu, batas defleksi fungsional</li>
-  </ul>
-
+  <p>Kapan wajib eskalasi (melewati batas otoritas piagam, risiko keselamatan, atau buntu melewati tenggat 2–3 hari kerja); isi paket eskalasi (konteks, 2–3 opsi, konsekuensi tiap opsi, dan rekomendasi tim).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: seleksi varian konsep memakai kriteria berbobot terukur. Pembaca dikenalkan pada kosakata pokoknya — peran Pemimpin Tim Produk; eskalasi Keputusan yang Buntu: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Constructive escalation</em>; batas waktu keputusan pimpinan (<em>escalation SLA</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Selalu ajukan eskalasi SECARA BERSAMA oleh kedua pihak yang berbeda pandangan dengan menyertakan satu halaman ringkasan objektif berisi opsi A, opsi B, dampak biaya/waktu/risiko, dan permintaan keputusan spesifik [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peran Pemimpin Tim Produk dari awal sampai akhir: rumusan soal, penerapan pakem diagram blok fungsi memetakan aliran energi-material-sinyal pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peran Pemimpin Tim Produk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Saat anggaran proyek tidak cukup untuk menambah kapasitas cetakan baru, pemimpin proyek dan kepala pengadaan naik bersama membawa ringkasan dua opsi (tunda 3 minggu untuk revisi desain atau tambah biaya Rp25 juta untuk cetakan dua rongga) sehingga direksi langsung memilih dalam 10 menit. Latihan: Tulis kerangka 4 baris untuk eskalasi keterlambatan pengujian laboratorium eksternal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan prosedur pelaporan hukum atau pengaduan pelanggaran disiplin kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem struktur fungsi diterjemahkan menjadi prinsip solusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi batas tiga lapis kewenangan pada Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengeskalasi masalah ke pimpinan puncak secara sepihak di belakang rekan tim lain atau membawa keluhan panjang tanpa pilihan solusi.</p>
   </details>
-
   <details>
-  <summary><h3>G. Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Menjaga Fokus dan Energi Tim di Fase Tekanan Jadwal Akhir</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali pola penurunan komunikasi menjelang peluncuran saat setiap fungsi cenderung kembali menutup diri ke silo masing-masing.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peran Pemimpin Tim Produk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu mencegah kambuhnya perilaku tembok-lempar di minggu-minggu kritis menjelang produksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk peran Pemimpin Tim Produk</li>
-    <li>Pokok eskalasi Keputusan yang Buntu pada subbab ini</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: umur pakai tersisa, perubahan warna permukaan, umur pakai tersisa</li>
-  </ul>
-
+  <p>Gejala tekanan akhir (rapat bersama mulai dibatalkan karena 'sibuk', jalan pintas tanpa uji mulai digoda); langkah menjaga disiplin singkat 15 menit harian dan fokus prioritas keselamatan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: struktur fungsi diterjemahkan menjadi prinsip solusi. Istilah penyusunnya — peran Pemimpin Tim Produk; eskalasi Keputusan yang Buntu: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Crunch-time discipline</em>; risiko kembalinya perilaku silo (<em>silo relapse</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Saat tekanan jadwal meningkat, perpendek durasi rapat namun JANGAN batalkan forum koordinasi lintas fungsi—justru di fase akhir inilah risiko miskomunikasi paling mahal [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu yang memuat peran Pemimpin Tim Produk: diketahui dan ditanyakan ditulis lebih dulu, pakem daftar kebutuhan (requirements list) mengunci tugas desain diterapkan pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peran Pemimpin Tim Produk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Di 3 minggu terakhir sebelum peluncuran kipas, tim mengganti rapat 90 menit mingguan menjadi rapat berdiri (<em>stand-up</em>) 15 menit tiga kali seminggu hanya untuk membahas isu penghambat langsung. Latihan: Sebutkan satu kebiasaan buruk yang paling sering muncul di tim Anda ketika tenggat waktu tinggal 2 minggu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas manajemen stres psikologis atau kebijakan lembur perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peran Pemimpin Tim Produk dan Eskalasi Keputusan yang Buntu untuk dipakai pada bab berikutnya, "Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem VDI 2221 menyusun perancangan dalam empat tahap kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan stabilitas tim ke kesiapan produksi awal pada Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membatalkan rapat lintas fungsi tepat di saat jadwal mulai mepet dengan alasan 'biar semua orang fokus bekerja sendiri'.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Transisi Pemimpin dari Fase Desain ke Fase Produksi Stabil</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur serah terima tanggung jawab yang mulus ketika produk selesai diluncurkan dan memasuki operasi rutin pabrik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu merancang periode transisi kepemimpinan setelah produksi massal awal berjalan stabil.</p>
+  <h4>Poin bahasan</h4>
+  <p>Syarat serah terima: seluruh temuan kritis <em>pilot run</em> tuntas, stok dan pemasok stabil, panduan kerja &amp; layanan purnajual aktif; durasi masa kawal (30–90 hari pertama).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Launch-to-operations handoff</em>; masa pendampingan awal (<em>hypercare</em>).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan tanggal serah terima formal dari Pemimpin Proyek Produk ke Manajer Produksi/Operasi setelah minimal 1–2 batch awal lulus tanpa cacat kritis dan umpan balik pelanggan awal terpantau stabil [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Setelah 30 hari produksi rutin dengan hasil lulus pertama (FPY) di atas 95%, pemimpin proyek resmi menyerahkan kendali harian kepada kepala lini sambil tetap terbuka untuk tinjauan perubahan RFC melalui CCB. Latihan: Sebutkan 2 dokumen wajib yang harus diserahkan saat serah terima proyek ke tim operasi pabrik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur PRR formal dirujuk kembali ke Buku 69.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan dasar bagi Bab 15 (umpan balik produksi awal sebagai masukan putaran desain).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilang begitu pengiriman pertama keluar dari pabrik tanpa masa kawal sehingga masalah kecil pertama langsung berubah menjadi krisis lini.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya; Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya; Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya; Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Umpan Balik Produksi Awal ke Putaran Desain Berikutnya</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menutup lingkaran rekayasa serentak dengan menunjukkan cara menangkap pengalaman nyata dari batch produksi awal menjadi perbaikan langsung maupun pelajaran generasi berikutnya.</p>
   <details>
-  <summary><h3>A. Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Mencatat Gangguan Perakitan dan Mutu Selama Batch Awal</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan minggu-minggu pertama produksi sebagai sumber data paling jujur untuk menguji kualitas keputusan desain tim.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menyusun log gangguan produksi awal yang terstruktur untuk ditinjau bersama tim desain.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: data beban dan putaran, pemilihan ukuran awal dari tabel, pengulangan hitung bila margin tipis</li>
-  </ul>
-
+  <p>Jenis gangguan yang direkam: baut sulit masuk/miring, kabel terjepit, waktu siklus jauh melebihi rencana, cacat kosmetik berulang, dan keluhan alat bantu operator.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Istilah penyusunnya — umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Early production defect log</em>; selisih waktu siklus aktual vs target.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: VDI 2221 menyusun perancangan dalam empat tahap kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Minta perancang utama hadir langsung di lini perakitan pada hari pertama produksi batch awal untuk melihat dan mencatat gangguan dengan mata sendiri (bukan hanya membaca laporan angka mingguan) [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya yang memuat umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail diterapkan pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Desainer melihat langsung operator memukul pelan rumah kipas dengan palu karet agar tutup bisa masuk akibat toleransi terlalu ketat di sudut tekuk; masalah langsung dicatat untuk penyetelan ulang cetakan. Latihan: Tentukan tiga informasi penting yang harus direkam operator selama merakit 20 unit pertama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik analisis statistik pengendalian proses (SPC) jangka panjang.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya. Ke depan, hasilnya diteruskan ke "Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem diagram blok fungsi memetakan aliran energi-material-sinyal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan fase akhir pilot run (Buku 69) kembali ke awal siklus perancangan (Bab 5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (VDI 2221 menyusun perancangan dalam empat tahap kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap seluruh masalah kecil di lini produksi awal sebagai 'kebiasaan operator baru' tanpa mengecek apakah desainnya memang sulit dirakit.</p>
   </details>
-
   <details>
-  <summary><h3>B. Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Memilah Perbaikan Cepat Produksi vs Perubahan Desain Generasi Baru</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga fokus agar gangguan kecil tidak memicu perombakan besar yang mengganggu pengiriman pertama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya. Pada akhir subbab, pembaca sanggup membedakan umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya.</p>
-
+  <p>Mampu mengelompokkan temuan produksi awal ke dalam tiga jalur tindak lanjut yang proporsional.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: nomor tabel dan edisi standar, daerah larangan ekstrapolasi, baris beban terdekat</li>
-  </ul>
-
+  <p>Jalur 1 (Segera — risiko keselamatan atau menghambat perakitan total); Jalur 2 (Optimasi bertahap/<em>running change</em> saat jadwal revisi aman); Jalur 3 (Catatan arsip untuk desain generasi ke-2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Unsur istilah yang menyusunnya (umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Triage produksi awal</em>; <em>running change</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Nilai setiap gangguan dengan dua sumbu cepat: Dampak (Keselamatan/Berhenti Lini vs Ketidaknyamanan Kecil) dan Biaya Perbaikan (Tanpa Ubah Cetakan vs Ubah Cetakan Besar) [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya yang memuat umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem struktur fungsi diterjemahkan menjadi prinsip solusi diterapkan pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Kabel yang mudah terjepit masuk Jalur 1 (langsung diperbaiki dengan klip pengarah kabel tambahan); sudut boks dalam yang kurang rapi namun aman dan tertutup masuk Jalur 3 untuk diperbaiki pada cetakan generasi ke-2. Latihan: Kelompokkan 3 temuan hipotetis (suara decit ringan, baut kendor, label miring) ke Jalur 1, 2, atau 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Setiap perubahan yang memengaruhi gambar rilis tetap wajib mengikuti prosedur RFC Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem VDI 2221 menyusun perancangan dalam empat tahap kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sejalan dengan konsep perubahan terjadwal dan rencana stok pada Buku 69.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung merombak cetakan utama di hari ke-3 produksi untuk keluhan kosmetik minor yang tidak mengganggu fungsi maupun pelanggan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Rapat Tinjauan Pasca-Peluncuran (Post-Launch Review)</h3></summary>
+  <p><strong>Catatan:</strong> Menjadwalkan satu pertemuan evaluasi menyeluruh ketika produk sudah melewati masa awal produksi dan pemakaian pelanggan pertama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu memfasilitasi rapat evaluasi 60 menit pasca-peluncuran yang jujur dan bebas saling menyalahkan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: syarat diterima atau ditolak, margin terhadap beban puncak, faktor keamanan beban tak pasti</li>
-  </ul>
-
+  <p>Waktu pelaksanaan (30–90 hari setelah rilis produksi); perbandingan target awal piagam vs hasil nyata (biaya, jadwal, mutu, waktu rakit); penyusunan daftar pelajaran utama.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — seleksi varian konsep memakai kriteria berbobot terukur. Pembaca dikenalkan pada kosakata pokoknya — umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Post-Launch Review</em> (PLR); <em>blameless retrospective</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: daftar kebutuhan (requirements list) mengunci tugas desain. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Fokus pada 3 pertanyaan sederhana: (1) keputusan CE mana yang terbukti paling menghemat waktu/biaya? (2) masalah apa yang lolos dan seharusnya bisa tertangkap di tahap konsep? (3) satu perubahan aturan kerja apa yang akan diterapkan di proyek berikutnya? [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya diambil kasus yang memuat umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Kriteria Batas Aman, lalu umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem struktur fungsi diterjemahkan menjadi prinsip solusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dari PLR kipas industri, tim mencatat ESI pemasok injeksi berhasil hemat Rp15.000/unit, namun tinjauan pengemasan dimulai 2 minggu terlalu lambat sehingga pengiriman pertama sempat tertahan menunggu karton dalam. Latihan: Susun agenda 60 menit untuk rapat evaluasi pasca-peluncuran produk Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan sesi penilaian kinerja individu untuk kenaikan gaji.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya dengan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyatukan evaluasi proyek dengan indikator keberhasilan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyusun laporan evaluasi pasca-peluncuran yang penuh basa-basi positif namun menyembunyikan masalah besar yang terjadi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Menyalurkan Pelajaran ke Daftar Periksa dan Standar Desain Internal</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin bahwa pelajaran mahal dari satu proyek tidak hilang menguap begitu anggota tim berpindah proyek.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu mengubah pelajaran produksi awal menjadi pembaruan singkat yang langsung bisa dipakai tim desain berikutnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: perubahan warna permukaan, jadwal pemeriksaan berkala, perubahan warna permukaan</li>
-  </ul>
-
+  <p>Pembaruan aturan desain internal (<em>design guideline</em>), daftar periksa gerbang, dan templat estimasi waktu tunggu komponen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Unsur istilah yang menyusunnya (umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Institutional learning</em>; <em>design rule update</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: VDI 2221 menyusun perancangan dalam empat tahap kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Batasi keluaran PLR menjadi maksimal 3 aturan perbaikan praktis yang langsung dimasukkan ke daftar periksa tim—jangan menulis laporan panjang 40 halaman yang tidak akan pernah dibuka lagi [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya yang memuat umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail diterapkan pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Karena kotak karton sempat terlambat datang, tim menambahkan satu baris permanen di daftar periksa minggu ke-6: 'Konfirmasi waktu tunggu cetakan karton &amp; busa pelindung kepada pemasok kemasan'. Latihan: Tulis satu aturan praktis 1 kalimat untuk mencegah masalah paling menyebalkan di proyek terakhir Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sistem repositori pengetahuan berbasis AI perusahaan besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem seleksi varian konsep memakai kriteria berbobot terukur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terhubung erat dengan konsep daftar periksa hidup pada Buku 69.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan dokumen pelajaran proyek di sudut folder arsip lama yang tidak pernah dibaca saat proyek baru dimulai.</p>
   </details>
-
   <details>
-  <summary><h3>E. Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Menjaga Hubungan Umpan Balik Berkelanjutan ke Tim Servis</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan sinyal dari lini produksi awal digabungkan dengan laporan pemakaian nyata pelanggan selama 6–12 bulan pertama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya. Pada akhir subbab, pembaca sanggup membedakan umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya.</p>
-
+  <p>Mampu menyiapkan jalur pemantauan bersama antara produksi, mutu, dan layanan purnajual setelah peluncuran.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ukuran pasang dan suaian, alternatif merek setara, kapasitas beban dinamis</li>
-  </ul>
-
+  <p>Tinjauan bulanan klaim garansi awal; pencocokan masalah lapangan dengan catatan penyimpangan saat produksi awal; penentuan prioritas penyempurnaan produk.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Istilah penyusunnya — umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Early field monitoring</em>; korelasi cacat produksi–lapangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: seleksi varian konsep memakai kriteria berbobot terukur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bandingkan 3 keluhan pelanggan teratas dalam 90 hari pertama terhadap daftar gangguan produksi awal: bila penyebabnya sama, segera lakukan tindakan korektif permanen melalui CCB [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem diagram blok fungsi memetakan aliran energi-material-sinyal pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Laporan pelanggan tentang bunyi bergetar setelah 2 minggu pakai ternyata cocok dengan catatan produksi awal mengenai klip pengunci penutup belakang yang terlalu longgar di satu pemasok. Latihan: Tentukan dua metrik layanan purnajual awal yang perlu dipantau selama 3 bulan pertama peluncuran.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Prosedur pengaduan pelanggan dan klaim garansi detail di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya untuk dipakai pada bab berikutnya, "Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem VDI 2221 menyusun perancangan dalam empat tahap kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil umpan Balik Produksi Awal sebagai Masukan Putaran Desain Berikutnya: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <p>Menutup umpan balik siklus hidup yang dikenalkan pada Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memutuskan komunikasi total antara R&amp;D dan layanan purnajual segera setelah masa peluncuran selesai.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang; Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang; Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang; Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Indikator Keberhasilan Rekayasa Serentak</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan sekumpulan indikator sederhana untuk membuktikan secara objektif apakah penerapan rekayasa serentak benar-benar memangkas revisi terlambat, mempercepat peluncuran, dan menjaga biaya.</p>
   <details>
-  <summary><h3>A. Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Indikator Utama: Reduksi Perubahan Desain Terlambat (ECO)</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur apakah masalah memang tertangkap di awal alih-alih meledak sebagai perintah perubahan setelah cetakan dipesan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menghitung persentase penurunan perubahan desain terlambat dibanding proyek historis sekuensial.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: deformasi permanen, panas berlebih, bunyi tidak normal</li>
-  </ul>
-
+  <p>Definisi perubahan terlambat (revisi yang terjadi setelah CDR/pembekuan desain atau selama produksi awal); perbandingan jumlah perubahan proyek lama vs proyek baru berpendekatan CE.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: VDI 2221 menyusun perancangan dalam empat tahap kerja. Istilah penyusunnya — indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Late ECO reduction</em>: $R_{ECO} = \frac{ECO_{lama} - ECO_{baru}}{ECO_{lama}} \times 100\%$; rujukan manfaat IDA [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: seleksi varian konsep memakai kriteria berbobot terukur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan proyek yang memiliki kompleksitas setara (jumlah komponen atau skala perkakas serupa). Pantau tidak hanya jumlah total ECO, tetapi juga proporsi ECO Kelas I/Besar yang memakan biaya cetakan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang yang memuat indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem struktur fungsi diterjemahkan menjadi prinsip solusi diterapkan pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika produk generasi lama menghasilkan 18 ECO dalam 6 bulan pertama pasca-rilis dan produk baru berbasis tim serentak hanya menghasilkan 7 ECO, maka terjadi reduksi sebesar $R_{ECO} = 61.1\%$ (terverifikasi Python). Latihan: Mengapa membandingkan proyek 10 komponen terhadap proyek 100 komponen secara mentah bisa menyesatkan?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Klaim keberhasilan tetap harus memastikan tidak ada masalah yang sengaja disembunyikan agar jumlah ECO tampak rendah.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Ke depan, hasilnya diteruskan ke "Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: ketersediaan suku cadang, alternatif merek setara, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Unsur istilah yang menyusunnya (indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: daftar kebutuhan (requirements list) mengunci tugas desain. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem struktur fungsi diterjemahkan menjadi prinsip solusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Pada akhir subbab, pembaca sanggup membedakan indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: rumus perkiraan kasar, data ukur lapangan, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Istilah penyusunnya — indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: VDI 2221 menyusun perancangan dalam empat tahap kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang diambil kasus yang memuat indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan, lalu indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem daftar kebutuhan (requirements list) mengunci tugas desain sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang dengan pakem struktur fungsi diterjemahkan menjadi prinsip solusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan teori awal laporan IDA (Bab 1) dengan fakta evaluasi pasca-peluncuran (Bab 15).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menilai keberhasilan tim dari nol ECO sama sekali padahal justru mengindikasikan perubahan darurat disembunyikan di luar catatan resmi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Waktu Siklus Pengembangan (Time-to-Market) Aktual vs Rencana</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur efisiensi jadwal sejak pengesahan piagam konsep hingga kesiapan produksi batch awal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu melacak ketepatan dan pemendekan waktu pengembangan produk secara konsisten.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: arah beban terbalik, pemeriksaan sebelum rakit, arah beban terbalik</li>
-  </ul>
-
+  <p>Definisi titik awal (<em>kick-off charter</em>) dan titik akhir (<em>release to mass production</em>) yang tetap sama antar-proyek; perbandingan durasi sekuensial lama vs aktual CE.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Pembaca dikenalkan pada kosakata pokoknya — indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Time-to-Market</em> (TTM); ketepatan jadwal milestone (<em>on-time gate rate</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan definisi titik ukur yang sama persis di setiap proyek agar perbandingan adil. Pantau keterlambatan per fase agar terlihat jelas di titik mana waktu paling sering bocor [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem daftar kebutuhan (requirements list) mengunci tugas desain pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Proyek sejenis sebelumnya memakan rata-rata 22 minggu dari konsep ke produksi awal; proyek kipas industri selesai dalam 17 minggu (lebih cepat 5 minggu atau 22,7%). Latihan: Tentukan apakah waktu pengujian laboratorium eksternal seharusnya dimasukkan dalam hitungan TTM.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemendekan TTM tidak boleh mengorbankan kelengkapan bukti keselamatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem VDI 2221 menyusun perancangan dalam empat tahap kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi perbandingan matematis jadwal pada Bab 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem struktur fungsi diterjemahkan menjadi prinsip solusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggeser titik akhir pengukuran menjadi 'gambar selesai' padahal produksi sebenarnya masih molor berminggu-minggu.</p>
   </details>
-
   <details>
-  <summary><h3>E. Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Kepatuhan Biaya Produk dan Biaya Pengerjaan Ulang (Scrap/Rework)</h3></summary>
+  <p><strong>Catatan:</strong> Menilai apakah penghematan jadwal tidak dibayar mahal oleh pembengkakan biaya produksi atau cacat awal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menggunakan dua metrik biaya sederhana untuk menjaga keseimbangan mutu dan kecepatan tim serentak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, margin keamanan terpilih, kemudahan pasang dan ganti</li>
-  </ul>
-
+  <p>Selisih biaya pokok aktual terhadap target piagam ($C_{aktual} - C_{target}$); biaya <em>scrap/rework</em> dan perkakas selama produksi batch awal dibandingkan proyek sebelumnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — daftar kebutuhan (requirements list) mengunci tugas desain. Istilah penyusunnya — indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Unit Cost Variance</em>; <em>Early Launch Rework Cost</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa kedua metrik secara berpasangan: proyek dianggap berhasil secara utuh bila waktu siklus memendek TANPA menaikkan biaya pokok di atas target maupun melampaui batas wajar scrap produksi awal [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang diambil kasus yang memuat indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Keputusan Desain Akhir, lalu indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem VDI 2221 menyusun perancangan dalam empat tahap kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika proyek selesai 3 minggu lebih cepat tetapi biaya per unit meleset Rp15.000 di atas target atau scrap batch awal melonjak 20%, maka tim telah mengorbankan disiplin DFM demi kecepatan semu. Latihan: Sebutkan 2 metrik yang perlu dipantau bersamaan agar tim tidak melakukan jalan pintas berbahaya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan laporan laba-rugi akuntansi penuh perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang dengan pakem diagram blok fungsi memetakan aliran energi-material-sinyal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sejalan dengan tinjauan biaya siklus hidup Bab 5 dan target biaya Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Merayakan peluncuran lebih cepat tanpa pernah memeriksa berapa banyak komponen terbuang akibat revisi cetakan mendadak.</p>
   </details>
-
   <details>
-  <summary><h3>F. Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Tingkat Lulus Pertama (First-Pass Yield) Batch Produksi Awal</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan kualitas perakitan unit-unit pertama sebagai cermin nyata keberhasilan koordinasi desain dan manufaktur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Pada akhir subbab, pembaca sanggup membedakan indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang.</p>
-
+  <p>Mampu menafsirkan tren <em>First-Pass Yield</em> (FPY) batch awal sebagai indikator kesiapan desain untuk diproduksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: gaya tangensial (N), putaran poros (rpm), lebar muka (mm)</li>
-  </ul>
-
+  <p>Definisi FPY: persentase unit yang lolos seluruh inspeksi dan uji fungsi di percobaan pertama tanpa perlu perbaikan ulang; perbandingan FPY batch 1 proyek lama vs baru.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Pembaca dikenalkan pada kosakata pokoknya — indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>First-Pass Yield</em>: $FPY = \frac{U_{lulus\ pertama}}{U_{total\ dirakit}} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: VDI 2221 menyusun perancangan dalam empat tahap kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ukur FPY pada batch <em>pilot run</em> atau 100 unit pertama. Kenaikan FPY dibanding proyek terdahulu menunjukkan keberhasilan kolaborasi DFM, pemasok, dan pengujian awal [S1][S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang yang memuat indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem seleksi varian konsep memakai kriteria berbobot terukur diterapkan pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bila proyek lama hanya mencapai FPY 72% di minggu pertama produksi karena banyak salah rakit dan kabel terjepit, proyek berbasis CE yang mencapai FPY 92% jelas mengurangi biaya perbaikan dan stres operator secara drastis. Latihan: Hitung FPY bila dari 50 unit yang dirakit, 44 langsung lulus dan 6 perlu perbaikan ulang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>FPY tidak menggantikan uji keandalan umur pakai jangka panjang di lapangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal indikator Keberhasilan Rekayasa Serentak: Perubahan Terlambat yang Berkurang untuk dipakai pada bab berikutnya, "Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem daftar kebutuhan (requirements list) mengunci tugas desain dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terhubung langsung dengan evaluasi pilot run pada Buku 69 dan Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung unit yang berhasil diperbaiki setelah bongkar ulang sebagai unit 'lulus pertama' sehingga masalah desain tersembunyi.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Menyajikan Papan Indikator Ringkas (Maksimal 4–5 Metrik)</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah kelelahan pelaporan dengan membatasi jumlah indikator pada angka yang benar-benar menggerakkan tindakan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menyusun kartu skor ringkas 1 halaman untuk memantau perkembangan penerapan rekayasa serentak.</p>
+  <h4>Poin bahasan</h4>
+  <p>Lima metrik inti: TTM, reduksi ECO terlambat, kepatuhan biaya unit, FPY batch awal, dan ketepatan waktu gerbang; frekuensi tinjauan tiap akhir proyek atau triwulan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Balanced CE Scorecard</em>; menghindari <em>metric overload</em>.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tampilkan tren minimal 3 proyek berurutan (bukan satu titik angka tunggal) agar arah perbaikan budaya kerja tim terlihat jelas dan adil [S1][S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kartu skor 5 baris satu halaman memudahkan pimpinan melihat bahwa meski proyek pertama masih membutuhkan adaptasi, jumlah ECO terlambat dan waktu tunggu mulai membaik tajam di proyek ke-2 dan ke-3. Latihan: Pilih 3 indikator paling relevan bagi kondisi tim Anda saat ini sebagai langkah awal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memaksakan sistem dashboard otomatis BI untuk perusahaan kecil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengingatkan bahwa manfaat CE sering membutuhkan waktu adaptasi (laporan IDA menyebut 2–4 tahun untuk transformasi organisasi besar).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengumpulkan 25 indikator rumit yang akhirnya memakan lebih banyak waktu untuk diisi daripada waktu untuk memperbaiki desain.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas; Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas; Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas; Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Batas Tim Kecil Merangkap Banyak Fungsi di Usaha Bengkel (Sekilas)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas secara realistis bagaimana menerapkan inti prinsip rekayasa serentak ketika organisasi hanya terdiri atas 2–6 orang di usaha bengkel atau rintisan skala mikro.</p>
   <details>
-  <summary><h3>A. Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Realitas Usaha Kecil: Satu Orang Memegang Banyak Peran</h3></summary>
+  <p><strong>Catatan:</strong> Mengakui bahwa usaha bengkel kecil tidak mungkin meniru struktur 6 kepala departemen milik perusahaan besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menyederhanakan konsep tim lintas fungsi agar tetap berjalan tanpa menambah jumlah staf.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: arah beban terbalik, koreksi setempat yang sah, pemeriksaan sebelum rakit</li>
-  </ul>
-
+  <p>Pemisahan antara 'topi peran' (sudut pandang fungsi) dan 'jumlah kepala manusia'; contoh satu pemilik merangkap produk/pengadaan, satu insinyur merangkap desain/uji, satu kepala bengkel merangkap produksi/servis.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: struktur fungsi diterjemahkan menjadi prinsip solusi. Unsur istilah yang menyusunnya (batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Role-hat separation</em>; tim serentak ramping (<em>lean CE</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan teknik 'pergantian topi': dalam satu sesi tinjauan 45 menit, alokasikan 15 menit khusus memakai sudut pandang perancang, 15 menit murni sebagai operator perakitan bengkel, dan 15 menit sebagai pembeli/penjual layanan servis [S3][S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem VDI 2221 menyusun perancangan dalam empat tahap kerja pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Usaha pembuat alat kopi lokal beranggotakan 4 orang tetap menjalankan prinsip CE dengan mewajibkan teknisi las dan perakitan ikut memberi masukan sejak sketsa pertama dibuat di papan tulis. Latihan: Petakan 5 fungsi inti (desain, manufaktur, mutu, pengadaan, servis) ke jumlah orang yang benar-benar ada di tim kecil Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya sebagai panduan adaptasi skala mikro secara sekilas; bukan buku manajemen UMKM lengkap.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Ke depan, hasilnya diteruskan ke "Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi batasan proyek sederhana pada Bab 1 dan konflik peran ganda pada Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem diagram blok fungsi memetakan aliran energi-material-sinyal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menolak prinsip rekayasa serentak sama sekali hanya karena perusahaan tidak memiliki departemen mutu dan pengadaan terpisah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Menjaga Objektivitas Saat Perancang Sekaligus Pemilik Bengkel</h3></summary>
+  <p><strong>Catatan:</strong> Mengatasi bias titik buta ketika orang yang merancang gambar sekaligus menjadi pengambil keputusan akhir.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Pada akhir subbab, pembaca sanggup membedakan batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas.</p>
-
+  <p>Mampu memanfaatkan pihak luar ringan sebagai peninjau kedua berbiaya rendah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: penentu akhir suku cadang, biaya dan ketersediaan, kemudahan pasang dan ganti</li>
-  </ul>
-
+  <p>Blind spot pemilik–desainer; peran pemasok material, bengkel rekanan, atau teknisi senior sebagai penguji pendapat independen; uji pengguna nyata di lingkungan kerja sebenarnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Unsur istilah yang menyusunnya (batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>External sanity check</em>; pengurangan bias konfirmasi tim mikro.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Sebelum mengeluarkan modal besar untuk cetakan atau bahan baku batch pertama, selalu minta pendapat tertulis atau lisan dari minimal 1 pihak di luar pembuat gambar (mis. pemasok pemotong laser atau calon pengguna) [S4][S5].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas yang memuat batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem daftar kebutuhan (requirements list) mengunci tugas desain diterapkan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pemilik bengkel pemotong rumput kecil meminjamkan prototipe awal ke 2 tukang kebun selama akhir pekan; masukan sederhana mereka mengungkap pegangan terlalu pendek sebelum 50 rangka dipotong. Latihan: Sebutkan 2 sumber peninjau luar berbiaya rendah yang paling mudah diakses tim mikro.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jangan lupa menjaga kerahasiaan ide utama sebelum berbagi detail penuh ke pihak luar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem VDI 2221 menyusun perancangan dalam empat tahap kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: lebar muka (mm), tegangan izin (MPa), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Istilah penyusunnya — batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem seleksi varian konsep memakai kriteria berbobot terukur pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem daftar kebutuhan (requirements list) mengunci tugas desain; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: pengaruh beban kejut, koefisien gesek permukaan kontak, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: VDI 2221 menyusun perancangan dalam empat tahap kerja. Istilah penyusunnya — batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas yang memuat batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem struktur fungsi diterjemahkan menjadi prinsip solusi diterapkan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: margin terhadap batas izin, ukuran akhir siap gambar, data beban dan putaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Unsur istilah yang menyusunnya (batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas yang memuat batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail diterapkan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem daftar kebutuhan (requirements list) mengunci tugas desain dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjaga semangat peninjau independen yang dibahas pada Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (struktur fungsi diterjemahkan menjadi prinsip solusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Terlalu yakin pada intuisi sendiri lalu langsung memproduksi batch pertama tanpa pernah dicoba oleh orang lain.</p>
   </details>
-
   <details>
-  <summary><h3>F. Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Alat Kerja Minimum yang Cukup Efektif (Tanpa Perangkat Mahal)</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan paket alat paling sederhana agar prinsip dokumentasi dan paralelisasi tetap hidup di bengkel kecil.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu menyusun perangkat kerja ringan satu map atau satu folder bersama untuk menjalankan proyek kecil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: interpolasi antarbaris, catatan kaki tabel, kurva faktor koreksi</li>
-  </ul>
-
+  <p>Paket minimum 4 lembar: (1) satu halaman target spesifikasi &amp; biaya; (2) sketsa/daftar gambar bertanggal &amp; revisi; (3) daftar bahan &amp; waktu tunggu pemasok; (4) buku catatan keputusan serta temuan uji bengkel.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Unsur istilah yang menyusunnya (batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Minimum viable CE kit</em>; disiplin konsisten lebih penting daripada kecanggihan alat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Mulai dari 4 dokumen sederhana di atas yang selalu diperbarui tiap akhir minggu. Disiplin 15 menit merapikan catatan setiap Jumat jauh lebih efektif daripada perangkat lunak mahal yang tidak dipakai [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas yang memuat batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem VDI 2221 menyusun perancangan dalam empat tahap kerja diterapkan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sebuah tim 3 orang berhasil memangkas salah beli bahan hingga nol hanya dengan memakai satu papan tulis jadwal dan satu tabel Excel BOM yang memiliki kolom tanggal revisi jelas. Latihan: Evaluasi apakah keempat lembar minimum di atas sudah tersedia di proyek Anda saat ini.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jika skala tumbuh melewati batas manual, pertimbangkan peningkatan bertahap sesuai bahasan pada Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan realitas usaha kecil ke dokumentasi keputusan bersama pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghabiskan anggaran terbatas tim kecil untuk membeli lisensi sistem mahal sebelum kebiasaan dasar pencatatan berjalan.</p>
   </details>
-
   <details>
-  <summary><h3>G. Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Prioritas Investasi Waktu: Kapan Harus Rapi dan Kapan Harus Cepat</h3></summary>
+  <p><strong>Catatan:</strong> Membantu pemilik usaha kecil menempatkan ketelitian ekstra pada titik yang risikonya paling mahal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu memfokuskan disiplin tinjauan pada tiga titik kritis tanpa membekukan kelincahan usaha kecil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: tegangan luluh material, tegangan kerja terbesar, syarat diterima atau ditolak</li>
-  </ul>
-
+  <p>Tiga titik wajib rapi: (1) keselamatan pengguna, (2) ukuran antarmuka &amp; pesanan bahan baku mahal/cetakan, dan (3) instruksi untuk pemasok luar; area fleksibel: detail estetika awal dan sketsa internal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: seleksi varian konsep memakai kriteria berbobot terukur. Istilah penyusunnya — batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Risk-based rigor</em>; kelincahan terkendali.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: diagram blok fungsi memetakan aliran energi-material-sinyal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan aturan 80/20: terapkan daftar periksa ketat hanya pada 3 titik kritis berbiaya/berisiko tinggi; izinkan iterasi sangat cepat di atas sketsa kertas atau maket kayu untuk ide awal [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem struktur fungsi diterjemahkan menjadi prinsip solusi pada batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Sebelum membayar uang muka cetakan plastik, usaha kecil tetap mengadakan pengecekan teliti ukuran dan uji maket 3D; sedangkan pemilihan variasi warna stiker akhir cukup diputuskan dalam 5 menit. Latihan: Tentukan 2 keputusan di usaha/proyek Anda yang tidak boleh diambil terburu-buru.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Standar keselamatan hukum tidak pernah boleh dilonggarkan hanya karena skala usaha kecil.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas untuk dipakai pada bab berikutnya, "Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem daftar kebutuhan (requirements list) mengunci tugas desain; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Tim Kecil Merangkap Banyak Fungsi pada Usaha Bengkel Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <p>Sejalan dengan konsep pembekuan desain bertahap pada Buku 69.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan kelincahan usaha kecil dengan bekerja tanpa catatan sama sekali sampai uang modal habis oleh revisi berulang.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Tanda Kapan Tim Kecil Perlu Beralih ke Struktur Tim Produk Formal</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali momentum pertumbuhan ketika cara kerja informal 3 orang sudah mulai keteteran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengidentifikasi tiga sinyal bahwa organisasi perlu menaikkan tingkat formalitas koordinasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sinyal: jumlah staf teknis melampaui 8–10 orang, menangani &gt;2 proyek produk secara bersamaan, atau mulai muncul kesalahan berulang akibat komunikasi lisan yang terputus.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Growth transition trigger</em>; adopsi bertahap struktur IPT.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ketika dua dari tiga sinyal di atas muncul konsisten selama satu kuartal, mulailah menerapkan rapat forum mingguan terjadwal, piagam tim satu halaman, dan aturan batas wewenang tertulis sesuai Bab 2 dan Bab 9 [S1][S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Saat jumlah teknisi tumbuh dari 4 menjadi 11 orang untuk mengelola 3 varian produk berbeda, pemilik mulai menunjuk satu koordinator produk khusus dan menjalankan rapat lintas fungsi tetap setiap minggu. Latihan: Tandai posisi skala tim Anda saat ini berdasarkan ketiga sinyal pertumbuhan tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan singkat sekilas; bukan panduan manajemen ekspansi korporasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan realitas usaha kecil kembali ke kerangka tim formal di awal buku.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tetap mengandalkan instruksi lisan dari mulut ke mulut saat perusahaan sudah tumbuh menjadi dua belas orang dan tiga lini produk.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Rekayasa Serentak: Concurrent Engineering dan Tim Produk" (rumpun Metodologi Perancangan Produk). Isi bab bergerak melalui dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru; Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru; Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru; Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rekayasa serentak (concurrent engineering) sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab penutup ini mengunci hasil kerja keras tim rekayasa serentak melalui disiplin perekaman keputusan bersama yang ringkas, tahan terhadap pergantian personel, dan mencegah debat melingkar.</p>
   <details>
-  <summary><h3>A. Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Bahaya 'Debat Zombie' yang Terus Hidup Kembali di Proyek</h3></summary>
+  <p><strong>Catatan:</strong> Menggambarkan bagaimana keputusan penting yang sudah disepakati terus dibuka ulang dan menguras energi tim hanya karena tidak dicatat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu mengenali penyebab utama munculnya perdebatan ulang dan biaya waktu yang ditimbulkannya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: kondisi tumpuan ujung, koefisien gesek permukaan kontak, sifat material pada suhu kerja</li>
-  </ul>
-
+  <p>Tiga pemicu debat ulang: anggota baru tidak tahu sejarah keputusan, ingatan anggota lama mulai kabur, dan pihak yang kalah argumen mencoba mengajukan ulang tanpa bukti baru.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — VDI 2221 menyusun perancangan dalam empat tahap kerja. Unsur istilah yang menyusunnya (dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Decision churn</em> (debat melingkar); hilangnya memori kolektif proyek.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: struktur fungsi diterjemahkan menjadi prinsip solusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan aturan disiplin sederhana: setiap kali sebuah isu lama diangkat ulang di rapat, tanyakan satu kalimat sebelum berdiskusi—'Data atau kondisi baru apa yang berubah sejak keputusan sebelumnya dicatat?' Jika tidak ada data baru, tetap jalankan keputusan lama [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru diambil kasus yang memuat dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Persamaan Kerja, lalu dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem seleksi varian konsep memakai kriteria berbobot terukur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pemilihan penggerak sabuk vs rantai pada mesin penggiling dibahas ulang tiga kali dalam sebulan menghabiskan total 3 jam rapat hanya karena alasan penolakan rantai tidak pernah ditulis. Latihan: Hitung perkiraan jam kerja terbuang dalam sebulan bila 1 topik sama diperdebatkan ulang selama 30 menit oleh 6 orang tiap minggu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bila data keselamatan atau fakta lapangan baru benar-benar muncul, keputusan tentu wajib dibuka kembali secara bertanggung jawab.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru. Ke depan, hasilnya diteruskan ke "Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru dengan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan tegangan yang terjadi, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: diagram blok fungsi memetakan aliran energi-material-sinyal. Pembaca dikenalkan pada kosakata pokoknya — dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail pada dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem daftar kebutuhan (requirements list) mengunci tugas desain; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
+  <p>Memperkuat konsep <em>decision log</em> dan audit jejak keputusan pada Buku 69.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem struktur fungsi diterjemahkan menjadi prinsip solusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menolak mencatat hasil rapat dengan alasan 'kita semua masih ingat kok' lalu kaget saat muncul dua versi ingatan berbeda bulan depan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Templat Satu Baris Log Keputusan Tim Rekayasa Serentak</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan format catatan sangat ringan agar tim mau mengisinya secara rutin tepat saat rapat berakhir.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu mengisi entri log keputusan lintas fungsi yang lengkap, ringkas, dan dapat dipertanggungjawabkan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: pembulatan ke arah aman, satuan kepala kolom, baris beban terdekat</li>
-  </ul>
-
+  <p>Enam kolom ringkas: ID &amp; Tanggal, Topik/Opsi Dipilih, Alternatif Ditolak, Alasan Teknis/Data Kunci, Fungsi yang Sepakat, dan Syarat Pembukaan Ulang (<em>revisit trigger</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Metodologi Perancangan Produk — diagram blok fungsi memetakan aliran energi-material-sinyal. Pembaca dikenalkan pada kosakata pokoknya — dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Team Decision Log</em>; syarat pembukaan kembali berbasis bukti.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: Pahl dan Beitz: klarifikasi, konsep, embodiment, detail. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Batasi panjang setiap baris maksimal 2–3 kalimat padat. Tulis entri langsung di layar bersama selama 2 menit terakhir rapat sebelum peserta meninggalkan ruangan [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru diambil kasus yang memuat dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Pembacaan Tabel, lalu dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem struktur fungsi diterjemahkan menjadi prinsip solusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: <code>DEC-014 | 2026-12-20 | Tebal bilah baja 2,5 mm (bukan 3,0 mm) | Alasan: uji defleksi &amp; beban aman 2,1x lulus, hemat Rp7.000/unit | Sepakat: R&amp;D, Mfg, Mutu, Beli | Buka ulang jika: beban puncak naik &gt;15%</code>. Latihan: Tulis satu baris log keputusan lengkap untuk pemilihan jenis mur pengunci pada rangka mesin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Format arsip resmi tingkat perubahan pasca-rilis (RFC/ECN) tetap mengikuti standar Buku 69.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru dengan pakem daftar kebutuhan (requirements list) mengunci tugas desain; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi penutup operasional untuk diskusi trade-off pada Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis notulen naratif panjang 5 halaman di mana keputusan akhirnya justru terkubur di tengah paragraf.</p>
   </details>
-
   <details>
-  <summary><h3>D. Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Menjaga Satu Sumber Kebenaran (Single Source of Truth) Tim</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah perpecahan informasi akibat catatan keputusan tersebar di berbagai obrolan pesan, email pribadi, dan catatan kertas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru. Pada akhir subbab, pembaca sanggup membedakan dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru.</p>
-
+  <p>Mampu menyusun aturan penyimpanan tunggal agar setiap anggota selalu membaca keputusan terbaru yang sama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: margin terhadap beban puncak, tegangan luluh material, pencatatan angka penentu</li>
-  </ul>
-
+  <p>Satu lokasi indeks keputusan bersama; larangan menyimpan keputusan mengikat hanya di pesan pribadi; tautan ringkas dari ringkasan mingguan ke log induk.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: seleksi varian konsep memakai kriteria berbobot terukur. Unsur istilah yang menyusunnya (dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>SSOT (<em>Single Source of Truth</em>); keterbukaan akses lintas fungsi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: daftar kebutuhan (requirements list) mengunci tugas desain. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tetapkan aturan: 'Jika sebuah keputusan tidak tercatat di Log Keputusan Bersama, ia belum dianggap resmi mengikat kerja fungsi lain.' Setiap perubahan penting dari pesan singkat wajib disalin ke log induk di hari yang sama [S1][S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem diagram blok fungsi memetakan aliran energi-material-sinyal pada dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Ketika seorang teknisi baru bergabung di minggu ke-6, ia cukup membaca satu halaman Log Keputusan Bersama untuk langsung memahami 15 kesepakatan arsitektur utama proyek tanpa mengganggu seniornya seharian. Latihan: Sebutkan 2 tempat penyimpanan informal yang paling sering memecah informasi di proyek Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mempromosikan merek aplikasi kolaborasi atau basis data tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem VDI 2221 menyusun perancangan dalam empat tahap kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <p>Sejalan dengan disiplin register induk tunggal pada Buku 69.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan tim desain mencatat di satu file, tim pembelian mencatat di email masing-masing, dan tim bengkel mengandalkan ingatan lisan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Menyiapkan Ringkasan Serah Terima untuk Anggota Baru</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan kepergian atau rotasi satu anggota tim tidak menghentikan proyek maupun menghapus sejarah kesepakatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu memakai dokumentasi keputusan bersama sebagai alat orientasi cepat bagi anggota pengganti.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: retak permukaan, retak permukaan, pitting atau skor</li>
-  </ul>
-
+  <p>Paket orientasi 30 menit: piagam tim satu halaman, peta milestone &amp; status asumsi terbuka, serta 10 baris terpenting Log Keputusan Bersama.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Metodologi Perancangan Produk: daftar kebutuhan (requirements list) mengunci tugas desain. Istilah penyusunnya — dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Onboarding brief</em>; ketahanan tim terhadap pergantian personel.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: struktur fungsi diterjemahkan menjadi prinsip solusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji kecukupan dokumentasi dengan satu pertanyaan: 'Seandainya pemimpin proyek harus cuti mendadak dua minggu besok, apakah seluruh anggota tahu prioritas, keputusan terkunci, dan risiko terbesar proyek?' [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem Pahl dan Beitz: klarifikasi, konsep, embodiment, detail pada dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Saat seorang pembeli kunci mutasi kerja di tengah proyek pompa, penggantinya mampu langsung meneruskan negosiasi motor dengan pemasok dalam 1 hari berkat catatan spesifikasi antarmuka dan alasan pemilihan vendor di log keputusan. Latihan: Susun daftar 3 dokumen paling penting yang harus diserahkan bila seorang insinyur proyek berpindah tugas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru. Hal-hal di luar itu, termasuk perluasan ke manajemen proyek dengan CPM/PERT penuh (Matematika Terapan, rumpun Jaringan, Proyek, dan Pemrograman Dinamis), metodologi agile/scrum detail (di luar cakupan seri ini), dan organisasi manufaktur penuh (milik rumpun Manajemen Operasi Manufaktur), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas administrasi kepegawaian atau serah terima aset fisik kantor.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Metodologi Perancangan Produk. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem seleksi varian konsep memakai kriteria berbobot terukur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dokumentasi Keputusan Bersama agar Tidak Dibuka Ulang Tanpa Data Baru: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan stabilitas tim serentak dengan uji ketelusuran jangka panjang Buku 69.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan seluruh alasan pemilihan pemasok dan desain kritis hanya di kepala satu orang kunci.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Kapan Keputusan Lama Justru Wajib Dibuka Kembali dengan Cepat</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga keseimbangan agar aturan anti-debat ulang tidak berubah menjadi sikap keras kepala menolak fakta baru yang sah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu membedakan pembukaan ulang liar dari peninjauan ulang profesional berbasis bukti baru.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tiga bukti baru sah: hasil uji gagal tak terduga, perubahan regulasi/keselamatan wajib, atau lonjakan biaya/kelangkaan pasokan melewati ambang pemicu tercatat.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Evidence-based reopening</em>; fleksibilitas bertanggung jawab.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika syarat <em>revisit trigger</em> terpenuhi, pemimpin tim membuka kembali topik secara resmi, menandai keputusan lama sebagai <em>Superseded</em> (digantikan), dan mencatat entri keputusan baru yang merujuk ID keputusan lama [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Harga baja tahan karat melonjak 32% melampaui batas pemicu 20% yang tertulis pada <code>DEC-009</code>; tim secara sah membuka kembali keputusan material dengan evaluasi ulang biaya dan uji ketahanan korosi. Latihan: Sebutkan 1 situasi nyata di mana tetap bersikeras menjalankan keputusan lama justru berbahaya bagi produk.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Setelah <em>Hard Freeze</em>, pembukaan kembali keputusan wajib melalui prosedur RFC Buku 69.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga keadilan antara disiplin dan adaptasi dalam siklus hidup produk.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menutup telinga terhadap hasil uji gagal hanya dengan alasan 'kan kemarin sudah diputuskan lanjut'.</p>
+  </details>
+  <details>
+  <summary><h3>F. Ringkasan Enam Pilar Praktik Rekayasa Serentak</h3></summary>
+  <p><strong>Catatan:</strong> Menutup blueprint dengan sintesis enam pilar praktis agar pembaca dapat langsung memulai langkah pertama di timnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengevaluasi kesiapan tim dan memilih satu kebiasaan pertama rekayasa serentak untuk segera diterapkan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Enam pilar: (1) satu tim inti berwewenang &amp; berpiagam jelas; (2) libatkan pemasok &amp; bengkel sejak konsep; (3) pakai QFD–DFMA bersama dalam satu meja; (4) paralelkan tugas dengan asumsi terbatas &amp; pemicu berhenti; (5) gunakan prototipe cepat untuk menguji bersama; (6) rekam alasan keputusan agar tidak berdebat ulang.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Concurrent engineering maturity check</em>; langkah awal terukur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Beri nilai 1–5 pada masing-masing pilar di akhir proyek. Pilih SATU pilar dengan skor terendah untuk diperbaiki secara nyata pada proyek berikutnya agar perubahan terasa ringan namun berdampak besar [S1][S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah tim pemula memilih pilar #2 (mengajak operator bengkel &amp; pemasok utama saat konsep) sebagai langkah tunggal pertama; hasilnya pada proyek berikutnya waktu revisi gambar turun tajam tanpa biaya software tambahan. Latihan: Tentukan satu pilar dari daftar di atas yang akan Anda terapkan minggu ini pada proyek nyata.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Merupakan sintesis penutup utuh; seluruh prosedur teknis pendukung merujuk pada subbab terkait dan buku pendamping rumpun.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup keseluruhan 18 bab dan 91 subbab Blueprint Buku 70 sekaligus menuntaskan rumpun Metodologi Perancangan Produk.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba merombak seluruh enam pilar sekaligus dalam satu minggu sehingga tim kelelahan dan kembali ke kebiasaan lama.</p>
+  </details>
 </details>
+
+<h2>Daftar Pustaka &amp; Sumber Primer</h2>
+<ul>
+<li><strong>[S1]</strong> Winner, R. I., Pennell, J. P., Bertrand, H. E., &amp; Slusarczuk, M. M. G. (1988). <em>The Role of Concurrent Engineering in Weapons System Acquisition</em>, IDA Report R-338. Institute for Defense Analyses, Alexandria, VA.</li>
+<li><strong>[S2]</strong> Eppinger, S. D., &amp; Browning, T. R. (2012). <em>Design Structure Matrix Methods and Applications</em>. MIT Press. DOI: <code>10.7551/mitpress/8896.001.0001</code>.</li>
+<li><strong>[S3]</strong> Ulrich, K. T., Eppinger, S. D., &amp; Yang, M. C. (2020). <em>Product Design and Development</em> (ed. 7). McGraw-Hill Education.</li>
+<li><strong>[S4]</strong> Boothroyd, G., Dewhurst, P., &amp; Knight, W. A. (2011). <em>Product Design for Manufacture and Assembly</em> (ed. 3). CRC Press.</li>
+<li><strong>[S5]</strong> Ragatz, G. L., Handfield, R. B., &amp; Scannell, T. V. (1997). <em>Success factors for integrating suppliers into new product development</em>. Journal of Product Innovation Management, 14(3), 190–202 (dirujuk melalui literatur sekunder ESI).</li>
+<li><strong>[S6]</strong> Pahl, G., Beitz, W., Feldhusen, J., &amp; Grote, K.-H. (2007). <em>Engineering Design: A Systematic Approach</em> (ed. 3). Springer.</li>
+</ul>
