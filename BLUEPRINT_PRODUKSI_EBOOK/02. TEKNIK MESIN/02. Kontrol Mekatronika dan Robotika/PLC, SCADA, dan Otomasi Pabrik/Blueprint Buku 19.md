@@ -105,7 +105,7 @@
   <h4>Tujuan</h4><p>Menulis logika deteksi kabel putus, hubung singkat, dan nilai di luar rentang di program PLC.</p>
   <h4>Poin bahasan</h4><p>Bit diagnostik hardware modul; ambang perangkat lunak berbasis raw count; debounce timer untuk mencegah false alarm.</p>
   <h4>Definisi &amp; notasi</h4><p>Wire-Break Fault: kondisi arus mendekati 0 mA akibat konduktor putus, terminal longgar, atau sekring loop putus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>bWireBreak := (iRaw &lt; iMinValidRaw) AND TON(IN := TRUE, PT := T#200MS).Q.</p>
+  <h4>Rumus &amp; prosedur</h4><p>tonWireBreak(IN := (iRaw &lt; iMinValidRaw), PT := T#200MS); bWireBreak := tonWireBreak.Q.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada kartu Siemens nominal 0..27648, arus 3,6 mA setara raw sekitar -691; ambang fail-low dipasang pada raw &lt;= -691. Latihan: hitung raw untuk 3,6 mA dan 21,0 mA pada kartu 0..27648.</p>
   <h4>Batas Cakupan</h4><p>Bukan perbaikan listrik fisik atau pelacakan kabel menggunakan TDR.</p>
   <h4>Keterkaitan</h4><p>Mengandalkan struktur modul diagnostik dan watchdog di Buku 18. Sumber: NAMUR NE 43; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
@@ -767,7 +767,7 @@
   <h4>Tujuan</h4><p>Mengidentifikasi kondisi output PID tertahan di 0% atau 100% dalam waktu lama.</p>
   <h4>Poin bahasan</h4><p>Timer saturasi (mis. 60 s); indikasi pompa kurang kapasitas, katup macet, atau setpoint tidak realistis.</p>
   <h4>Definisi &amp; notasi</h4><p>Sustained Saturation Alarm: peringatan dini bahwa loop kendali telah kehilangan kendali karena aktuator mentok di batas.</p>
-  <h4>Rumus &amp; prosedur</h4><p>bSatAlarm := TON(IN := (u_out &gt;= 99.5 OR u_out &lt;= 0.5) AND bAutoMode, PT := tSatLimit).Q.</p>
+  <h4>Rumus &amp; prosedur</h4><p>tonSat(IN := (u_out &gt;= 99.5 OR u_out &lt;= 0.5) AND bAutoMode, PT := tSatLimit); bSatAlarm := tonSat.Q.</p>
   <h4>Contoh &amp; latihan</h4><p>Output katup uap bertahan 100% selama 5 menit namun suhu tetap 10 C di bawah SP -&gt; memicu alarm kemungkinan suplai uap kurang. Latihan: tentukan tSatLimit untuk loop level vs loop suhu.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas diagnosis kebocoran fisik pipa.</p>
   <h4>Keterkaitan</h4><p>Melengkapi pengawasan aktif terhadap anti-windup Bab 8D. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
@@ -779,7 +779,7 @@
   <h4>Tujuan</h4><p>Memberi peringatan dini saat variabel proses menyimpang terlalu jauh dari setpoint.</p>
   <h4>Poin bahasan</h4><p>Ambang deviasi absolut; delay agar perubahan SP normal tidak langsung memicu alarm; pemisahan Warning vs Trip.</p>
   <h4>Definisi &amp; notasi</h4><p>Deviation Alarm: alarm berbasis selisih |SP - PV| yang mendeteksi gangguan beban besar sebelum PV mencapai batas HH/LL.</p>
-  <h4>Rumus &amp; prosedur</h4><p>bDevAlarm := TON(IN := bAutoMode AND (ABS(SP - PV) &gt; rDevLimit), PT := tDevDelay).Q.</p>
+  <h4>Rumus &amp; prosedur</h4><p>tonDev(IN := bAutoMode AND (ABS(SP - PV) &gt; rDevLimit), PT := tDevDelay); bDevAlarm := tonDev.Q.</p>
   <h4>Contoh &amp; latihan</h4><p>Loop suhu dengan SP 75 C memicu peringatan jika |75 - PV| &gt; 5 C selama lebih dari 30 detik. Latihan: bedakan fungsi Deviation Alarm vs High/Low Alarm Bab 6D.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan strategi kendali adaptif lanjutan.</p>
   <h4>Keterkaitan</h4><p>Menambah lapisan keandalan pada pengoperasian Auto. Sumber: Petruzella (2023), ed. ke-6, Bab 13 &amp; 14.</p>
@@ -803,7 +803,7 @@
   <h4>Tujuan</h4><p>Membandingkan perintah output analog CO ke katup dengan sinyal umpan balik posisi katup (jika ada).</p>
   <h4>Poin bahasan</h4><p>Selisih |CO - ValvePosFB|; timer deteksi macet (stiction/stuck); alarm mismatch posisi.</p>
   <h4>Definisi &amp; notasi</h4><p>Command-Feedback Mismatch: perbedaan signifikan antara perintah keluaran PLC dan posisi aktual aktuator setelah waktu gerak terlampaui.</p>
-  <h4>Rumus &amp; prosedur</h4><p>bValveFault := TON(IN := ABS(rCmd_pct - rPosFB_pct) &gt; 5.0, PT := T#5S).Q.</p>
+  <h4>Rumus &amp; prosedur</h4><p>tonValve(IN := ABS(rCmd_pct - rPosFB_pct) &gt; 5.0, PT := T#5S); bValveFault := tonValve.Q.</p>
   <h4>Contoh &amp; latihan</h4><p>PLC memerintahkan bukaan katup 60% tetapi feedback posisi tetap di 12% selama 5 detik sehingga memicu alarm `Valve Stuck`. Latihan: hitung toleransi mismatch jika resolusi katup +/- 2%.</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku pada katup/aktuator yang dilengkapi transmitter posisi.</p>
   <h4>Keterkaitan</h4><p>Menutup lapisan diagnostik loop lengkap sebelum panduan penalaan praktis Bab 13. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
