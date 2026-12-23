@@ -235,7 +235,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu menyusun fungsi Lagrangian $L = T - V$ untuk mekanisme satu derajat kebebasan yang terdiri dari benda kaku translasi dan rotasi.</p>
   <h4>Poin bahasan</h4><p>Energi kinetik translasi pusat massa dan rotasi benda kaku; energi potensial gravitasi dan pegas linier/torsi; definisi Lagrangian $L(q, \dot{q})$ [S6].</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk benda kaku planar: $T_i = \frac{1}{2}m_i v_{Gi}^2 + \frac{1}{2}I_{Gi}\dot{\theta}_i^2$; $V_i = m_i g y_{Gi} + \frac{1}{2}k($\Delta s)^2$; dan $L = \sum T_i - \sum V_i$ [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk benda kaku planar: $T_i = \frac{1}{2}m_i v_{Gi}^2 + \frac{1}{2}I_{Gi}\dot{\theta}_i^2$; $V_i = m_i g y_{Gi} + \frac{1}{2}k(\Delta s)^2$; dan $L = \sum T_i - \sum V_i$ [S6].</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah penyusunan: (1) pilih satu koordinat bebas $q$ (misalnya sudut engkol $\theta$); (2) nyatakan posisi $y_{Gi}(q)$ dan kecepatan $v_{Gi}(q, \dot{q})$ tiap benda dalam $q$ dan $\dot{q}$; (3) susun $T$, $V$, lalu $L = T - V$ [S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pendulum kaku sederhana ($m = 2.0\text{ kg}$, $L = 0.5\text{ m}$, $I_O = 0.50\text{ kg}\cdot\text{m}^2$) pada $\theta = 30^\circ$ dan $\dot{\theta} = 2.0\text{ rad/s}$ memiliki $T = 1.000\text{ J}$ dan $V = 1.314\text{ J}$, sehingga $L = -0.314\text{ J}$. Latihan: Hitung $T$ dan $V$ jika ditambahkan pegas torsi $k_t = 5\text{ N}\cdot\text{m/rad}$ di engsel.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada mekanisme konservatif atau dengan gaya non-konservatif yang dinyatakan terpisah sebagai gaya umum $Q$.</p>
@@ -488,7 +488,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah estimasi awal: (1) jalankan simulasi tanpa gesekan sendi untuk memperoleh gaya reaksi puncak $R$; (2) hitung taksiran torsi gesek $M_f = \mu_k r_{\text{pin}} R$; (3) bandingkan $M_f$ terhadap torsi penggerak utama $\tau_d$; (4) aktifkan model gesek sendi hanya jika $M_f / \tau_d \gt 0{,}05$ [S4].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Engkol dengan jari-jari pin $r_{\text{pin}} = 0{,}01\text{ m}$, gaya reaksi $R = 500\text{ N}$, dan $\mu_k = 0{,}08$ menghasilkan $M_f = 0{,}40\text{ N}\cdot\text{m}$. Bila torsi motor $\tau_d = 40\text{ N}\cdot\text{m}$, gesekan pin hanya $1\%$ sehingga dapat diabaikan pada tahap awal. Latihan: Kapan gesekan pin wajib dimasukkan bila bantalan luncur kering ($\mu_k = 0{,}25$) dipakai?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pelumasan hidrodinamik atau keausan (dibahas pada rumpun Tribologi dan Pelumasan).</p>
-  <h4>Keterkaitan</h4><p>Menghindari model berlebihan sebelum validasi dasar dilakukan pada Bab 9 dan Bab 20.</p>
+  <h4>Keterkaitan</h4><p>Menghindari model berlebihan sebelum validasi dasar dilakukan pada Bab 9 dan Bab 19F.</p>
   <h4>Kesalahan umum</h4><p>Menghidupkan gesekan pada seluruh sendi tanpa menguji pengaruhnya terhadap konvergensi dan waktu hitung.</p>
   </details>
   <details>
@@ -600,7 +600,7 @@
   <h4>Poin bahasan</h4><p>Persamaan penutupan vektor loop (vector loop closure) planar; proyeksi komponen $X$ dan $Y$; penghitungan galat relatif terhadap keluaran perangkat lunak [S4][S5].</p>
   <h4>Definisi &amp; notasi</h4><p>Galat relatif: $\varepsilon = \frac{|y_{\text{sim}} - y_{\text{manual}}|}{|y_{\text{manual}}|} \times 100\%$. Ambang lulus verifikasi kinematik ideal adalah $\varepsilon \lt 0{,}1\%$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah audit kinematik: (1) tulis ulang persamaan loop vektor untuk mekanisme; (2) hitung $(x_G, y_G, \theta)$ dan turunannya di $\theta^*$; (3) tabulasikan hasil manual vs simulasi; (4) selidiki bila $\varepsilon \ge 0{,}1\%$ [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\theta_2 = 60^\circ$ ($r = 0{,}05\text{ m}$, $\ell = 0{,}15\text{ m}$, $\omega_2 = 10\text{ rad/s}$), hasil exact analitis memberi $x_p = 0.1686\text{ m}$ dan $v_p = -0.5084\text{ m/s}$. Jika simulasi membaca $0{,}1678\text{ m}$, maka $\varepsilon \lt 0{,}05\%$ (LULUS). Latihan: Hitung galat relatif bila simulasi membaca $v_p = -0{,}480\text{ m/s}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\theta_2 = 60^\circ$ ($r = 0{,}05\text{ m}$, $\ell = 0{,}15\text{ m}$, $\omega_2 = 10\text{ rad/s}$), hasil exact analitis memberi $x_p = 0.1686\text{ m}$ dan $v_p = -0.5084\text{ m/s}$. Jika simulasi membaca $0{,}1685\text{ m}$, maka $\varepsilon = |0{,}1685 - 0{,}1686| / 0{,}1686 \times 100\% \approx 0{,}06\% \lt 0{,}1\%$ (LULUS). Latihan: Hitung galat relatif bila simulasi membaca $v_p = -0{,}480\text{ m/s}$.</p>
   <h4>Batas Cakupan</h4><p>Hanya diterapkan pada mekanisme planar 1-DoF sederhana agar hitungan tangan tetap praktis dan minim salah aljabar.</p>
   <h4>Keterkaitan</h4><p>Prasyarat mutlak sebelum memeriksa gaya sendi (Bab 9C) karena percepatan yang salah pasti menghasilkan gaya yang salah.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan tanda positif/negatif kecepatan ketika membandingkan magnitudo, sehingga salah arah gerak luput terdeteksi.</p>
@@ -711,7 +711,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pohon keputusan error: (1) jika gagal di $t = 0$ $\to$ cek misalignment CAD dan tebakan awal; (2) jika muncul peringatan redundant $\to$ relaksasi sendi loop tertutup; (3) jika berhenti di tengah simulasi $\to$ cek titik mati mekanisme (toggle) atau benturan tanpa peredam [S2].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pesan 'Redundant constraint equation removed at Joint_3_Rz' pada mekanisme empat batang 3D menunjukkan bahwa sumbu rotasi z sudah dibatasi oleh kombinasi sendi lain dan aman untuk direlaksasi menjadi sendi bola. Latihan: Susun langkah perbaikan bila muncul 'Singular Jacobian at t = 1.42 s' pada engkol-peluncur.</p>
   <h4>Batas Cakupan</h4><p>Istilah pesan error bersifat umum lintas perangkat lunak komersial dan sumber terbuka (seperti ADAMS, Motion, atau MBDyn).</p>
-  <h4>Keterkaitan</h4><p>Menjadi daftar periksa pemecahan masalah saat menjalankan studi kasus pada Bab 12 dan Bab 20.</p>
+  <h4>Keterkaitan</h4><p>Menjadi daftar periksa pemecahan masalah saat menjalankan studi kasus pada Bab 12 dan Bab 19F.</p>
   <h4>Kesalahan umum</h4><p>Menekan tombol abaikan (ignore warning) berulang kali hingga menerima gaya reaksi bernilai ribuan kiloNewton yang tidak realistis.</p>
   </details>
 </details>
@@ -755,7 +755,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Kriteria cepat: (1) jika $n \le 4$ benda, planar, tanpa kontak rumit, gunakan rumus Buku 56; (2) bangun model MBD hanya bila geometri berulang, ada profil gerak kompleks, atau perlu animasi gangguan [S4].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menentukan bahwa memperpanjang batang hubung dari $r/\ell = 0{,}33$ ke $0{,}20$ langsung menekan percepatan harmonik kedua sebesar $39\%$ cukup dilakukan dengan satu baris rumus Buku 56 dalam hitungan detik. Latihan: Berikan satu contoh kasus lain yang lebih cepat diselesaikan dengan hitungan tangan.</p>
   <h4>Batas Cakupan</h4><p>Tidak menduplikasi derivasi poligon gaya atau superposisi Buku 56; hanya merujuknya sebagai tolok ukur.</p>
-  <h4>Keterkaitan</h4><p>Berkaitan erat dengan keputusan berhenti simulasi pada Bab 20.</p>
+  <h4>Keterkaitan</h4><p>Berkaitan erat dengan keputusan berhenti simulasi pada Bab 19F.</p>
   <h4>Kesalahan umum</h4><p>Memakai perangkat lunak MBD berat selama berjam-jam hanya untuk memeriksa satu gaya statik engkol sederhana.</p>
   </details>
   <details>
@@ -904,7 +904,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu mendiagnosis apakah selisih amplitudo ($\gt 3\%$) berasal dari penyederhanaan model manual atau kesalahan input/numerik di perangkat lunak.</p>
   <h4>Poin bahasan</h4><p>Daftar penyebab sistematis: perbedaan inersia rotasi $I_{G3}$, lokasi pusat massa batang hubung tidak tepat di tengah, penyaring frekuensi (filter) pada plot, atau langkah waktu terlalu besar yang 'memotong' puncak [S2][S4].</p>
-  <h4>Definisi &amp; notasi</h4><p>Uji konvergensi puncak: $\Delta F_{\text{grid}} = |F_{\max}($\Delta t/2) - F_{\max}($\Delta t)| / F_{\max}($\Delta t/2) \lt 0{,}5\%$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji konvergensi puncak: $\Delta F_{\text{grid}} = |F_{\max}(\Delta t/2) - F_{\max}(\Delta t)| / F_{\max}(\Delta t/2) \lt 0{,}5\%$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur diagnosis: (1) periksa apakah puncak grafik simulasi terpancung karena $\Delta t$ jarang; (2) periksa kembali apakah simulasi menyertakan gravitasi sementara hitungan tangan mengabaikannya; (3) periksa apakah $I_{G3}$ di MBD cocok dengan asumsi lumped mass; (4) catat semua sumber deviasi [S4].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada putaran $50\text{ rad/s}$, gravitasi $m_p g = 7{,}85\text{ N}$ adalah $7{,}85\%$ dari gaya TDC $100\text{ N}$; jika sumbu silinder vertikal dan hitungan tangan lupa gravitasi, akan muncul selisih konsisten sebesar $\pm 7{,}85\text{ N}$. Latihan: Rancang uji cepat untuk memisahkan kontribusi gravitasi dari kontribusi inersia di perangkat lunak.</p>
   <h4>Batas Cakupan</h4><p>Menekankan diagnostik praktis tingkat insinyur desain tanpa statistik inferensial kompleks.</p>
@@ -998,7 +998,7 @@
 
 <details>
 <summary><h2>Bab 15: Penalaan Langkah Waktu Simulasi untuk Mekanisme Berbenturan Cepat Sekilas</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memberi panduan praktis tingkat pengantar untuk memilih dan menala langkah waktu ($\Delta t$) serta toleransi numerik pada mekanisme yang memuat peristiwa tumbukan atau kontak cepat [S1][S2].</p>
+<p><strong>Catatan:</strong> Bab ini memberi panduan praktis tingkat pengantar untuk memilih dan menala langkah waktu (\Delta t$) serta toleransi numerik pada mekanisme yang memuat peristiwa tumbukan atau kontak cepat [S1][S2].</p>
   <details>
   <summary><h3>A. Skala Waktu Gerak Global vs Skala Waktu Benturan</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Skala Waktu Gerak Global vs Skala Waktu Benturan&rdquo; dalam kerangka pemodelan dinamika multibody benda kaku dan simulasi mekanisme pada satuan SI.</p>
@@ -1031,7 +1031,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu menjalankan protokol uji tiga tingkat ($\Delta t$, $\Delta t/2$, $\Delta t/4$) untuk membuktikan bahwa puncak gaya benturan tidak lagi bergantung pada pilihan $\Delta t$.</p>
   <h4>Poin bahasan</h4><p>Pengertian independensi grid waktu (time-step independence); perbandingan bentuk pulsa gaya kontak dan nilai puncak; kapan iterasi dipersempit dapat dihentikan [S2].</p>
-  <h4>Definisi &amp; notasi</h4><p>Kriteria konvergensi praktis: $\frac{|F_{\text{peak}}($\Delta t/2) - F_{\text{peak}}($\Delta t)|}{F_{\text{peak}}($\Delta t/2)} \lt 2\%$ (untuk kontak cepat).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kriteria konvergensi praktis: $\frac{|F_{\text{peak}}(\Delta t/2) - F_{\text{peak}}(\Delta t)|}{F_{\text{peak}}(\Delta t/2)} \lt 2\%$ (untuk kontak cepat).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah uji 3 tingkat: (1) jalankan dengan $\Delta t_1$ acuan dan catat $F_{\text{peak},1}$; (2) ulangi dengan $\Delta t_2 = \Delta t_1/2$; (3) jika deviasi masih $\gt 2\%$, ulangi dengan $\Delta t_3 = \Delta t_1/4$; (4) pilih langkah terbesar yang sudah memenuhi kriteria agar waktu hitung efisien [S2].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah simulasi pengait pegas memberikan gaya puncak $185\text{ N}$ pada $\Delta t = 1\text{ ms}$, $212\text{ N}$ pada $0{,}5\text{ ms}$ (beda $12{,}7\%$), dan $214\text{ N}$ pada $0{,}25\text{ ms}$ (beda $0{,}9\%$). Maka $\Delta t = 0{,}5\text{ ms}$ sudah memadai secara praktis. Latihan: Mengapa kurva puncak cenderung naik dulu sebelum mendatar saat $\Delta t$ diperkecil?</p>
   <h4>Batas Cakupan</h4><p>Fokus pada verifikasi numerik; tidak menggantikan verifikasi nilai kekakuan kontak $k_c$ terhadap eksperimen nyata.</p>
@@ -1061,7 +1061,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Daftar putus: (1) untuk kontak stopper mekanisme kecepatan rendah ($v \lt 5\text{ m/s}$, elastis), MBD dengan $\Delta t$ terukur cukup; (2) untuk impak kecepatan tinggi atau deformasi plastis, alihkan ke FEA eksplisit [S4].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Gerbang ayun yang menyentuh bantalan karet pada $0{,}8\text{ m/s}$ sangat cocok disimulasikan dalam MBD. Sebaliknya, uji tabrak bumper mobil pada $15\text{ m/s}$ yang melibatkan tekukan pelat besar wajib memakai FEA eksplisit. Latihan: Klasifikasikan kasus jatuh palu kecil pada landasan baja elastis.</p>
   <h4>Batas Cakupan</h4><p>Hanya memberi panduan pemilahan skala masalah tingkat pengantar.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan keputusan batas penggunaan simulasi pada Bab 17 dan Bab 20.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan keputusan batas penggunaan simulasi pada Bab 17 dan Bab 19F.</p>
   <h4>Kesalahan umum</h4><p>Menghabiskan berhari-hari menala langkah waktu MBD untuk peristiwa impak yang secara fisik menuntut deformasi plastis elemen hingga.</p>
   </details>
 </details>
@@ -1092,7 +1092,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah pencatatan: (1) kumpulkan semua asumsi dari tahap sketsa hingga solver; (2) kelompokkan menjadi asumsi geometri, material/inersia, gaya/kontak, dan numerik; (3) tandai asumsi paling berisiko (high sensitivity) agar mudah ditinjau atasan [S4].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Baris log asumsi: `Gesekan pin diabaikan | Estimasi awal Mf/tau = 1% (Bab 7D) | Torsi motor sedikit lebih rendah (underestimate) | Verifikasi ulang jika beban naik >2x`. Latihan: Tulis satu baris log asumsi untuk pengabaian hambatan udara pada lengan pengangkut.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan dokumen FMEA keselamatan penuh.</p>
-  <h4>Keterkaitan</h4><p>Mendukung transparansi batas model pada Bab 17 dan Bab 20.</p>
+  <h4>Keterkaitan</h4><p>Mendukung transparansi batas model pada Bab 17 dan Bab 19F.</p>
   <h4>Kesalahan umum</h4><p>Menulis asumsi dengan kalimat kabur seperti 'dibuat standar saja' tanpa nilai ambang atau alasan yang bisa diuji.</p>
   </details>
   <details>
@@ -1147,7 +1147,7 @@
   <h4>Poin bahasan</h4><p>Rumus defleksi balok kantilever dan tumpuan sederhana sebagai uji cepat; perbandingan rasio $\delta_{\max}/L$; efek pergeseran titik tangkap gaya akibat lenturan [S4].</p>
   <h4>Definisi &amp; notasi</h4><p>Defleksi ujung balok kantilever seragam: $\delta = \frac{FL^3}{3EI}$, dengan $E$ modulus elastisitas ($\text{Pa}$) dan $I = \frac{bh^3}{12}$ momen inersia penampang ($\text{m}^4$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: (1) ambil beban lentur puncak $F$ dari keluaran MBD; (2) hitung taksiran $\delta$; (3) evaluasi $\delta/L$ dan bandingkan $\delta$ dengan jarak bebas (clearance) mekanisme; (4) jika $\delta/L \gt 0{,}005$ atau mendekati jarak bebas mekanisme, tandai sebagai kandidat batang lentur [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Lengan baja pipih ($L = 0.50\text{ m}$, $b = 0{,}02\text{ m}$, $h = 0{,}01\text{ m}$, $E = 200\text{ GPa}$) menerima beban ujung $F = 150\text{ N}$ mengalami defleksi $\delta = 18.75\text{ mm}$, sehingga $\delta/L = 0.0375$ ($\approx 1{,}9\%$). Asumsi kaku mulai tidak akurat untuk penentuan posisi presisi! Latihan: Hitung defleksi jika tinggi penampang $h$ digandakan menjadi $0{,}02\text{ m}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Lengan baja pipih ($L = 0.50\text{ m}$, $b = 0{,}02\text{ m}$, $h = 0{,}01\text{ m}$, $E = 200\text{ GPa}$) menerima beban ujung $F = 150\text{ N}$ mengalami defleksi $\delta = 18.75\text{ mm}$, sehingga $\delta/L = 0.0375$ ($3{,}75\%$). Asumsi kaku mulai tidak akurat untuk penentuan posisi presisi! Latihan: Hitung defleksi jika tinggi penampang $h$ digandakan menjadi $0{,}02\text{ m}$.</p>
   <h4>Batas Cakupan</h4><p>Hanya menggunakan teori balok statik Euler-Bernoulli sederhana; getaran lentur dinamis kontinu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Memperluas kriteria awal benda kaku dari Bab 1A.</p>
   <h4>Kesalahan umum</h4><p>Mengira komponen berbahan baja selalu kaku sempurna padahal geometri tipis dan panjang memiliki nilai $I$ sangat kecil.</p>
@@ -1188,7 +1188,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah pemeriksaan praktis: (1) tanyakan apakah rangka terbuat dari pelat tipis yang mudah bergetar; (2) catat bahwa kelenturan rangka umumnya memperpanjang durasi benturan dan menurunkan frekuensi alami terukur dibanding simulasi kaku; (3) beri margin keamanan bila pengujian prototipe belum tersedia [S4].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika kekakuan batang $10^7\text{ N/m}$ namun dudukan rangka hanya $2 \times 10^6\text{ N/m}$, maka kekakuan total sistem $k_{\text{tot}} = 1{,}67 \times 10^6\text{ N/m}$ didominasi oleh rangka yang lebih lunak, bukan batangnya. Latihan: Hitung pengaruh kekakuan seri bila bantalan juga memiliki kekakuan $5 \times 10^6\text{ N/m}$.</p>
   <h4>Batas Cakupan</h4><p>Hanya berupa panduan kehati-hatian desain; detail kekakuan bantalan gelinding ada di Elemen Mesin.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pemahaman batas pemodelan sebelum keputusan stop-simulasi pada Bab 20.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman batas pemodelan sebelum keputusan stop-simulasi pada Bab 19F.</p>
   <h4>Kesalahan umum</h4><p>Mengharapkan frekuensi getaran terukur pada prototipe fisik sama persis hingga dua desimal dengan model benda kaku berangka mutlak.</p>
   </details>
   <details>
@@ -1201,7 +1201,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Panduan pemilihan: (1) jika $\delta/L \lt 0{,}001$ dan $\omega_{\text{kerja}} \lt 0{,}2\omega_{n,1}$ $\to$ Rigid MBD; (2) jika butuh goyangan awal ujung lengan $\to$ PRB; (3) jika tegangan dinamis, resonansi, atau getaran tinggi menentukan kegagalan $\to$ Flexible MBD/FEA [S1].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk engkol mesin tempa berdinding tebal putaran rendah, Rigid MBD sudah cukup tepat. Untuk lengan robot pengecat panjang ramping berkecepatan tinggi, pemodelan fleksibel diperlukan agar presisi ujung terjaga. Latihan: Tentukan tingkat pemodelan ideal bagi engsel pintu lemari rumah tangga.</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada keputusan strategis rekayasa, bukan tutorial software flexible multibody.</p>
-  <h4>Keterkaitan</h4><p>Menjadi landasan ilmiah bagi diskusi penghentian simulasi pada Bab 20.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan ilmiah bagi diskusi penghentian simulasi pada Bab 19F.</p>
   <h4>Kesalahan umum</h4><p>Selalu melompat ke pemodelan fleksibel termahal sejak hari pertama proyek ketika dimensi dasar bahkan belum stabil.</p>
   </details>
 </details>
@@ -1353,7 +1353,7 @@
   <h4>Definisi &amp; notasi</h4><p>Prinsip keputusan: Hentikan penambahan detail simulasi bila ketidakpastian data masukan ($\Delta k, \Delta \mu, \Delta m$) sudah jauh lebih besar dari galat model ($\Delta_{\text{model}} \ll \Delta_{\text{input}}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Checklist penghentian simulasi 5 pertanyaan: (1) Apakah tujuan desain (ukuran motor/pegas/pin) sudah terjawab? (2) Apakah validasi dasar (energi, D'Alembert, langkah waktu) sudah lulus? (3) Apakah perubahan parameter berikutnya hanya menggeser hasil $\lt 5\%$? (4) Apakah data fisik nyata yang dibutuhkan belum tersedia? (5) Apakah sudah lebih cepat membangun prototipe fisik atau kembali ke hitungan tangan? [S4].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pintu berpegas, bila nilai koefisien gesek engsel aktual bervariasi antara $0{,}10$–$0{,}30$ akibat debu dan pelumasan, menghabiskan dua hari memodelkan bentuk geometri 3D ulir pegas di perangkat lunak tidak akan memperbaiki akurasi prediksi waktu tutup; satu uji langsung atau hitungan tangan $c_c$ jauh lebih andal. Latihan: Tentukan tiga kondisi di proyek mekanisme lain saat Anda wajib menghentikan simulasi dan kembali ke hitungan kertas.</p>
-  <h4>Batas Cakupan</h4><p>Menyatukan kesimpulan asli Bab 20 versi awal langsung sebagai puncak penutup Bab 19F yang ringkas dan tegas.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada kriteria penghentian simulasi tingkat pengantar; analisis pengambilan keputusan berbasis risiko kuantitatif lanjutan berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Menutup seluruh alur pembelajaran Buku 58 dari fondasi benda kaku (Bab 1) hingga kearifan pemodelan rekayasa.</p>
   <h4>Kesalahan umum</h4><p>Mengejar kompleksitas simulasi tanpa batas padahal parameter input dasar (kekakuan karet, gesekan lapangan) belum pernah diukur.</p>
   </details>
