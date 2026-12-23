@@ -58,7 +58,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\mathbf{e}_1 \times \mathbf{e}_2 = \mathbf{e}_3$; untuk presesi tunak ortogonal berlaku $\mathbf{M} = \boldsymbol{\Omega}_p \times (I_s \boldsymbol{\omega}_s)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika sumbu spin rotor menunjuk ke arah $+\mathbf{i}$ (timur) dan kopel eksternal diterapkan sepanjang $+\mathbf{j}$ (utara), tentukan arah sumbu presesi $\boldsymbol{\Omega}_p$ menggunakan kaidah tangan kanan → Contoh terhitung: $I_s=0{,}01\,\text{kg}\cdot\text{m}^2$, $\boldsymbol{\omega}_s=200\mathbf{i}\,\text{rad/s}$, $\mathbf{M}=0{,}5\mathbf{j}\,\text{N}\cdot\text{m}$ → hasil: $\boldsymbol{\Omega}_p = -0{,}25\mathbf{k}\,\text{rad/s}$.</p>
+  <p>Jika sumbu spin rotor menunjuk ke arah $+\mathbf{i}$ (timur) dan kopel eksternal diterapkan sepanjang $+\mathbf{j}$ (utara), tentukan arah sumbu presesi $\boldsymbol{\Omega}_p$ menggunakan kaidah tangan kanan → Contoh terhitung: $I_s=0{,}01\,\text{kg}\cdot\text{m}^2$, $\boldsymbol{\omega}_s=200\mathbf{i}\,\text{rad/s}$, $\mathbf{M}=0{,}5\mathbf{j}\,\text{N}\cdot\text{m}$ → hasil: $\boldsymbol{\Omega}_p = +0{,}25\mathbf{k}\,\text{rad/s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada konfigurasi ortogonal ideal di titik awal analisis; kasus sudut miring $\theta \neq 90^\circ$ dibahas di Bab 3.</p>
   <h4>Keterkaitan</h4>
@@ -334,7 +334,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\frac{d\mathbf{H}}{dt} = \mathbf{M} \implies$ arah gerak ujung $\mathbf{H}$ searah dengan $\mathbf{M}$ lokal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah rotor di ujung kiri poros horizontal berputar berlawanan arah jarum jam bila dilihat dari sisi kanan. Tentukan apakah ujung poros berpresesi mendekati atau menjauhi pengamat akibat gaya berat → Contoh angka: $H_s=1{,}5\,\text{N}\cdot\text{m}\cdot\text{s}$ arah $+\mathbf{i}$, torsi berat $M=0{,}6\,\text{N}\cdot\text{m}$ arah $+\mathbf{j}$ → hasil: $\Omega_p = 0{,}4\,\text{rad/s}$ (ujung poros berpresesi menuju arah $\mathbf{M}$).</p>
+  <p>Sebuah rotor di ujung kiri poros horizontal berputar berlawanan arah jarum jam bila dilihat dari sisi kanan. Tentukan apakah ujung poros berpresesi mendekati atau menjauhi pengamat akibat gaya berat → Contoh angka: $H_s=1{,}5\,\text{N}\cdot\text{m}\cdot\text{s}$ arah $+\mathbf{j}$, torsi berat $M=0{,}6\,\text{N}\cdot\text{m}$ arah $+\mathbf{k}$ → hasil: $\boldsymbol{\Omega}_p = +0{,}4\mathbf{i}\,\text{rad/s}$ (karena $\mathbf{i}\times\mathbf{j}=+\mathbf{k}$).</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada kondisi presesi tunak murni; bila poros dipaksa berputar berlawanan arah presesi alami, gaya reaksi muncul di bantalan (lihat Bab 5).</p>
   <h4>Keterkaitan</h4>
@@ -356,7 +356,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Berlaku untuk $0^\circ \le \theta \lt 90^\circ$ ($\cos\theta \gt 0$): $\Omega_{p1,2} = \frac{I_s\omega_s \pm \sqrt{(I_s\omega_s)^2 - 4 I_t mg\ell \cos\theta}}{2 I_t \cos\theta}$; syarat nyata: $\omega_s \ge \frac{2}{I_s}\sqrt{I_t mg\ell \cos\theta}$. Untuk $\theta \gt 90^\circ$ ($\cos\theta \lt 0$), diskriminan selalu positif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Gasing simetris dengan $I_s = 4\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $I_t = 3\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $m=0,2\,\text{kg}$, $\ell=0,04\,\text{m}$, $\theta=30^\circ$, $\omega_s=200\,\text{rad/s}$. Hitung $\Omega_{p1}$ dan $\Omega_{p2}$, lalu bandingkan $\Omega_{p1}$ dengan rumus aproksimasi $mg\ell/(I_s\omega_s)$ → hasil: $\Delta=0{,}00632$, $\Omega_{p1} \approx 0{,}986\,\text{rad/s}$ vs aproksimasi $0{,}981\,\text{rad/s}$, $\Omega_{p2} \approx 152{,}97\,\text{rad/s}$.</p>
+  <p>Gasing simetris dengan $I_s = 4\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $I_t = 3\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $m=0,2\,\text{kg}$, $\ell=0,04\,\text{m}$, $\theta=30^\circ$, $\omega_s=200\,\text{rad/s}$. Hitung $\Omega_{p1}$ dan $\Omega_{p2}$, lalu bandingkan $\Omega_{p1}$ dengan rumus aproksimasi $mg\ell/(I_s\omega_s)$ → hasil: $\Delta=0{,}00632$, $\Omega_{p1} \approx 0{,}984\,\text{rad/s}$ vs aproksimasi $0{,}981\,\text{rad/s}$, $\Omega_{p2} \approx 306{,}94\,\text{rad/s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Presesi cepat biasanya membutuhkan impuls awal besar dan sulit muncul secara spontan pada pelepasan dari diam.</p>
   <h4>Keterkaitan</h4>
@@ -566,7 +566,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\mathbf{M}_r = - \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \\ \Omega_{px} & \Omega_{py} & \Omega_{pz} \\ H_{sx} & H_{sy} & H_{sz} \end{vmatrix}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Selesaikan contoh rotor yang berputar miring $30^\circ$ di bidang $xz$ sementara seluruh dudukan diputar mengelilingi sumbu $+z$ dengan laju $\Omega_p = 2\,\text{rad/s}$ menggunakan determinan $3\times 3$ → Contoh angka: $H_s=10\,\text{N}\cdot\text{m}\cdot\text{s}$ miring $30^\circ$, $\boldsymbol{\Omega}_p=(0,0,2)\,\text{rad/s}$ → hasil: $\mathbf{M}_r = -17{,}32\mathbf{j}\,\text{N}\cdot\text{m}$.</p>
+  <p>Selesaikan contoh rotor yang berputar miring $30^\circ$ terhadap sumbu $+x$ di bidang $xz$ sementara seluruh dudukan diputar mengelilingi sumbu $+z$ dengan laju $\Omega_p = 2\,\text{rad/s}$ menggunakan determinan $3\times 3$ → Contoh angka: $H_s=10\,\text{N}\cdot\text{m}\cdot\text{s}$ miring $30^\circ$, $\boldsymbol{\Omega}_p=(0,0,2)\,\text{rad/s}$ → hasil: $\mathbf{M}_r = -17{,}32\mathbf{j}\,\text{N}\cdot\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup kasus presesi berubah terhadap waktu ($\dot{\boldsymbol{\Omega}}_p \neq 0$) kecuali dibahas di subbab 5.D.</p>
   <h4>Keterkaitan</h4>
@@ -1676,7 +1676,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Berlaku untuk $0^\circ \lt \theta \lt 90^\circ$ ($\cos\theta \gt 0$): $\Omega_{p1,2} = \frac{I_s\omega_s \pm \sqrt{(I_s\omega_s)^2 - 4 I_t mg\ell \cos\theta}}{2 I_t \cos\theta}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $I_s = 6\times 10^{-4}$, $I_t = 4\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $m=0,3\,\text{kg}$, $\ell=0,05\,\text{m}$, dan $\theta=45^\circ$, hitung $\omega_{s,\min}$ dan cari kedua akar ketika $\omega_s = 2\omega_{s,\min}$ → hasil: $\omega_{s,\min} = 21{,}5\,\text{rad/s}$; pada $2\omega_{s,\min}$, $\Omega_{p1} \approx 11{,}8\,\text{rad/s}$, $\Omega_{p2} \approx 164{,}6\,\text{rad/s}$.</p>
+  <p>Untuk $I_s = 6\times 10^{-4}$, $I_t = 4\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $m=0,3\,\text{kg}$, $\ell=0,05\,\text{m}$, dan $\theta=45^\circ$, hitung $\omega_{s,\min}$ dan cari kedua akar ketika $\omega_s = 2\omega_{s,\min}$ → hasil: $\omega_{s,\min} = 21{,}5\,\text{rad/s}$; pada $2\omega_{s,\min}$, $\Omega_{p1} \approx 6{,}11\,\text{rad/s}$, $\Omega_{p2} \approx 85{,}12\,\text{rad/s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi kontak titik sempurna tanpa gesekan slip ujung gasing.</p>
   <h4>Keterkaitan</h4>
