@@ -207,7 +207,7 @@
   <h4>Poin bahasan</h4><p>Delay relatif (vTaskDelay) terhadap waktu pemanggilan vs delay absolut (vTaskDelayUntil) terhadap waktu bangkit sebelumnya; akumulasi jitter eksekusi pada loop kendali. (Barry, 2016; Laplante &amp; Ovaska, 2011)</p>
   <h4>Definisi &amp; notasi</h4><p>Dengan vTaskDelay, periode aktual T_act = T_delay + C_exec + T_preempt (terjadi drift positif). Dengan vTaskDelayUntil, T_act rata-rata tepat sama dengan T_period selama C_exec + T_preempt &lt; T_period.</p>
   <h4>Rumus &amp; prosedur</h4><p>Inisialisasi xLastWakeTime = xTaskGetTickCount() sekali sebelum loop, lalu panggil vTaskDelayUntil(&amp;xLastWakeTime, xPeriod) di akhir setiap iterasi loop kendali.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Loop PID membutuhkan eksekusi 2 ms dan dipanggil setiap 10 ms. Memakai vTaskDelay(10) menghasilkan periode nyata 12 ms (kesalahan frekuensi 20% yang merusak gain integral). Memakai vTaskDelayUntil dengan xPeriod = 10 menjaga periode tetap 10 ms. Latihan: Hitung akumulasi error waktu setelah 1000 iterasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Loop PID membutuhkan eksekusi 2 ms dan dipanggil setiap 10 ms. Memakai vTaskDelay(10) menghasilkan periode nyata 12 ms (kesalahan periode +20% atau penurunan frekuensi 16,7% dari 100 Hz ke 83,33 Hz yang merusak gain integral). Memakai vTaskDelayUntil dengan xPeriod = 10 menjaga periode tetap 10 ms. Latihan: Hitung akumulasi error waktu setelah 1000 iterasi.</p>
   <h4>Batas Cakupan</h4><p>Penurunan persamaan diskrit PID (ZOH/Tustin) tidak dibahas di buku ini dan merujuk pada buku kontrol digital terkait.</p>
   <h4>Keterkaitan</h4><p>Menjadi pola dasar task kontrol periodik pada studi kasus Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Memperbarui xLastWakeTime dengan memanggil xTaskGetTickCount() di dalam loop, yang justru mengubah vTaskDelayUntil kembali menjadi delay relatif.</p>
@@ -264,7 +264,7 @@
   <h4>Poin bahasan</h4><p>configUSE_TIME_SLICING = 1; rotasi daftar Ready pada setiap interupsi tick; pembagian bandwidth CPU adil namun meningkatkan overhead context switch. (Barry, 2016)</p>
   <h4>Definisi &amp; notasi</h4><p>Jika N task berbagi prioritas tertinggi dan siap terus, tiap task menerima jatah 1 T_tick lalu menunggu (N - 1) × T_tick sebelum berjalan lagi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan prioritas sama hanya untuk tugas non-kritis setara (seperti beberapa pekerja pemrosesan batch). Pastikan waktu eksekusi kritis tidak bergantung pada giliran time slicing.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tiga task diagnostik prioritas 1 (tanpa blocking) dengan f_tick = 1000 Hz masing-masing mendapat CPU 1 ms setiap 3 ms, dengan total overhead context switch 3000 kali lebih kecil dibanding tanpa slice bila mereka berinteraksi singkat. Latihan: Hitung jitter respons jika salah satu task memblokir 0,4 ms sebelum tick berakhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tiga task diagnostik prioritas 1 (tanpa blocking) dengan f_tick = 1000 Hz masing-masing mendapat CPU 1 ms setiap 3 ms, dengan tambahan 1000 context switch per detik (sekitar 2,0 ms total overhead per detik bila C_cs = 2 µs, atau 0,2% CPU) dibanding mode tanpa time slicing di mana satu task dapat memonopoli CPU. Latihan: Hitung jitter respons jika salah satu task memblokir 0,4 ms sebelum tick berakhir.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup algoritma proportional-share atau weighted fair queueing.</p>
   <h4>Keterkaitan</h4><p>Terkait langsung dengan pengukuran overhead context switch pada Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Menganggap task yang baru bangun tepat sebelum batas tick pasti mendapatkan penuh 1 ms waktu CPU.</p>
@@ -777,7 +777,7 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah hierarki penguncian global (lock ordering) dalam konteks RTOS dari Dalam: Task, Scheduler, dan Sinkronisasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan penomoran urutan tetap bagi seluruh mutex dalam sistem untuk memutus kondisi circular wait secara matematis.</p>
-  <h4>Poin bahasan</h4><p>Indeks peringkat mutex R(m_k); kewajiban akuisisi menaik R(m_1) kurang dari R(m_2) hingga R(m_n); dokumentasi grafik urutan kunci pada arsitektur proyek. (White, 2024; Laplante, 2011)</p>
+  <h4>Poin bahasan</h4><p>Indeks peringkat mutex R(m_k); kewajiban akuisisi menaik R(m_1) kurang dari R(m_2) hingga R(m_n); dokumentasi grafik urutan kunci pada arsitektur proyek. (White, 2024; Laplante &amp; Ovaska, 2011)</p>
   <h4>Definisi &amp; notasi</h4><p>Jika setiap task selalu mengambil mutex dalam urutan indeks menaik yang ketat, mustahil terbentuk siklus tertutup pada graf tunggu.</p>
   <h4>Rumus &amp; prosedur</h4><p>Daftarkan semua mutex dalam satu tabel enum terpusat beserta peringkatnya; tinjau setiap fungsi yang memegang lebih dari satu mutex pada sesi code review untuk memverifikasi urutan menaik.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tetapkan peringkat: 1=MTX_CONFIG, 2=MTX_I2C, 3=MTX_SPI, 4=MTX_LOG. Seluruh task wajib mengunci MTX_I2C sebelum MTX_SPI dan melepasnya dalam urutan terbalik (MTX_SPI lalu MTX_I2C). Latihan: Perbaiki tiga fungsi yang melanggar aturan peringkat tersebut.</p>
@@ -1309,7 +1309,7 @@
   <h4>Poin bahasan</h4><p>Pemasukan nilai C_i terukur dari DWT cycle counter, C_cs = 10 µs, C_tick = 15 µs; uji kelulusan R_i ≤ D_i untuk seluruh task kritis. (Buttazzo, 2011; Laplante &amp; Ovaska, 2011)</p>
   <h4>Definisi &amp; notasi</h4><p>R_i^(k+1) = (C_i + 2C_cs) + B_i + ceil(R_i^(k)/T_tick)×C_tick + Σ_{j∈hp(i)} ceil(R_i^(k)/T_j)×(C_j + 2C_cs).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung waktu respons satu per satu mulai dari task prioritas tertinggi hingga terendah; sisakan margin minimal 25% antara R_i akhir dan tenggat D_i untuk menyerap variasi masa depan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Task Safety (C=60 µs, T=10 ms, p=7) memberi R=95 µs (margin 99%). Task Control (C=180 µs, T=1 ms, p=6) dipreempti Safety maksimal sekali memberi R=295 µs ≤ 1000 µs (margin 70,5%). Task Sensor (C=200 µs, T=2 ms, p=5) memberi R=595 µs ≤ 2000 µs (margin 70,2%). Latihan: Hitung batas maksimum C_control sebelum sistem gagal schedulable.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Task Safety (C=60 µs, T=10 ms, p=7) memberi R=95 µs (margin 99%). Task Control (C=180 µs, T=1 ms, p=6) dipreempti Safety maksimal sekali memberi R=295 µs ≤ 1000 µs (margin 70,5%). Task Sensor (C=200 µs, T=2 ms, p=5) dengan C_eff=220 µs, tick 15 µs, Control C_eff=200 µs, dan Safety C_eff=80 µs konvergen pada R=515 µs ≤ 2000 µs (margin 74,25%). Latihan: Hitung batas maksimum C_control sebelum sistem gagal schedulable.</p>
   <h4>Batas Cakupan</h4><p>Skenario ekstrem cache miss penuh diasumsikan sudah masuk dalam pengukuran WCET C_i.</p>
   <h4>Keterkaitan</h4><p>Menerapkan rumus akhir dari Bab 4D, Bab 5E, dan Bab 10D.</p>
   <h4>Kesalahan umum</h4><p>Meluluskan analisis waktu hanya dengan melihat total utilisasi 45% tanpa memverifikasi respons masing-masing task terhadap tenggatnya.</p>
