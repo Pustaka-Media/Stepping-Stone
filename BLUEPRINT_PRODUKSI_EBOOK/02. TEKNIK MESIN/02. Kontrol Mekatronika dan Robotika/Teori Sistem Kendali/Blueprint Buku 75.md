@@ -325,7 +325,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur audit numerik: (1) hitung rasio skala waktu max|λ|/min|λ|; (2) periksa κ(C_o); (3) lakukan penskalaan diagonal D_s^(-1) A D_s sebelum transformasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika λ_1 = -1 rad/s dan λ_2 = -1000 rad/s, kolom B dan AB berbeda 3 orde magnitudo. Dengan skala waktu τ = 100 t, matriks A terskala memiliki rasio lebih teratur sehingga κ(C_o) turun drastis. Latihan: bandingkan determinan C_o sebelum dan sesudah skala.</p>
+  <p>Contoh: tinjau A = diag(−1, −1000) dan B = [1, 1]^T (λ_1 = −1 rad/s, λ_2 = −1000 rad/s). Sebelum penskalaan, C_o = [B, AB] = [[1, −1], [1, −1000]] memiliki bilangan kondisi κ_2(C_o) ≈ 1.001,00 dan |det(C_o)| = 999. Dengan penskalaan waktu τ = 100 t (d/dt = 100 d/dτ), diperoleh A_τ = A/100 = diag(−0,01, −10) dan B_τ = B/100 = [0,01, 0,01]^T sehingga C_o,τ = [[0,01, −0,0001], [0,01, −0,1]] memiliki κ_2(C_o,τ) ≈ 10,11 (turun hampir 100 kali lipat). Dengan skala τ = 1.000 t dan penskalaan masukan ū = u/1.000 (B̄ = [1, 1]^T), κ_2 turun lagi menjadi ≈ 2,62. Latihan: hitung κ_2(C_o) dan det(C_o) untuk skala waktu τ = 31,6 t (≈ √1.000 t).</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada diagnostik skala dasar, bukan analisis galat mundur (backward error analysis) formal.</p>
   <h4>Keterkaitan</h4>
@@ -1878,13 +1878,13 @@
   <ul>
     <li>Persamaan (μ_i I - A) v_i = -B w_i dengan w_i = K v_i.</li>
     <li>Setiap eigenvector v_i harus berada di dalam subruang kolom (μ_i I - A)^(-1) B.</li>
-    <li>Rekonstruksi K = -[w_1, ..., w_n] [v_1, ..., v_n]^(-1).</li>
+    <li>Rekonstruksi K = [w_1, ..., w_n] [v_1, ..., v_n]^(-1).</li>
     <li>Tujuan fisik: meminimalkan interaksi silang antara kanal pitch dan yaw atau x dan y.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>w_i = K v_i ∈ R^m; matriks modal V = [v_1, ..., v_n].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) pilih target μ_i; (2) pilih pasangan (v_i, w_i) dari kerangka (μ_i I - A) v_i + B w_i = 0; (3) pastikan V invertible; (4) hitung K = -W V^(-1).</p>
+  <p>Langkah: (1) pilih target μ_i; (2) pilih pasangan (v_i, w_i) dari kerangka (μ_i I - A) v_i + B w_i = 0; (3) pastikan V invertible; (4) hitung K = W V^(-1).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk A = [[-1, 0], [0, -2]], B = I, jika diinginkan decoupling penuh pada pole {-4, -5}, pilih v_1 = [1, 0]^T dan v_2 = [0, 1]^T. Persamaan memberi w_1 = -[-3, 0]^T = [3, 0]^T dan w_2 = [0, 3]^T, sehingga K = diag(3, 3) → A - BK = diag(-4, -5). Latihan: rancang K agar v_1 = [1, 1]^T.</p>
   <h4>Batas Cakupan</h4>
