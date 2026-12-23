@@ -6,157 +6,157 @@
 
 <details>
 <summary><h2>Bab 1: Gagasan jumlah dua sudut</h2></summary>
-<p><strong>Catatan:</strong> Membangun intuisi mengapa fungsi trigonometri tidak bersifat linear terhadap penjumlahan sudut sebelum menurunkan rumus bakunya.</p>
+<p><strong>Catatan:</strong> Membangun intuisi geometris bahwa fungsi trigonometri tidak bersifat linear terhadap penjumlahan sudut sebelum menurunkan rumus bakunya.</p>
 
   <details>
   <summary><h3>A. Dua sudut digabung di lingkaran satuan</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 1A: Dua sudut digabung di lingkaran satuan (30°, 45°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 1A membahas menempatkan dua busur berurutan 30° dan 45° dari sumbu-x positif hingga membentuk 75° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 1A tampak lewat ketelitian dua sudut digabung di lingkaran satuan (30° dengan 45°).</p>
+  <p>Sasaran 1A melatih ketepatan menghitung dua sudut digabung di lingkaran satuan memakai pasangan 30° serta 45°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 1A: dua sudut digabung di lingkaran satuan bagi sudut 30° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 30°+sin 45°≈1,2071</li>
+    <li>Fokus utama: menempatkan dua busur berurutan 30° dan 45° dari sumbu-x positif hingga membentuk 75°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 30° dan 45° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa menjumlahkan langsung nilai sinus 30° dan sinus 45° tanpa memperhitungkan perubahan arah vektor</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=30° terhadap β=45°; batas: semua real.</p>
+  <p>Notasi memakai ukuran derajat α (30°) serta β (45°); ketentuan domain: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 30° serta 45°. Kedua: hitung sin α cos β + cos α sin β memakai rumus sinus jumlah. Ketiga: cek tanda 75° (Abramson, 2015, Bab 9.2).</p>
+  <p>Tahap awal ambil komponen 30°–45°; tahap inti operasikan identitas sinus jumlah yakni sin(α+β) = sin α cos β + cos α sin β; tahap penutup validasi di 75° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(30°+45°)=(0,5000)(0,7071)+(0,8660)(0,7071)≈0,9659 (=sin 75°). Uji #1: cos 75°≈0,2588.</p>
+  <p>Contoh: sin(30°+45°) = (0,5000)(0,7071) + (0,8660)(0,7071) ≈ 0,9659, cocok dengan sin 75° ≈ 0,9659. Latihan: hitung nilai cos(30°+45°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 75°. Jawab latihan: cos 75° ≈ 0,2588.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya dua sudut digabung di lingkaran satuan (30° vs 45°) dibahas pada 1A, bukan integral kalkulus.</p>
+  <p>Subbab 1A dibatasi khusus pada visualisasi penjumlahan busur di kuadran I sebelum rumus analitik diturunkan; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 1A berada di antara Buku 10 serta 1B.</p>
+  <p>Prasyarat langsung 1A ialah Buku 10 (identitas dasar), lalu alur berlanjut ke 1B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 1A, yakni linearisasi salah sin 30°+sin 45°≈1,2071.</p>
+  <p>Kesalahan khas di 1A berupa menjumlahkan langsung nilai sinus 30° dan sinus 45° tanpa memperhitungkan perubahan arah vektor.</p>
   </details>
   <details>
   <summary><h3>B. Uji penyangkal sin(30°+60°) melawan sin 30°+sin 60°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 1B: Uji penyangkal sin(30°+60°) melawan sin 30°+sin 60° (30°, 60°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 1B membahas membuktikan bahwa sin 90° = 1 jauh berbeda dari sin 30° + sin 60° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 1B: menuntaskan uji penyangkal sin(30°+60°) melawan sin 30°+sin 60° memakai 30° serta 60°.</p>
+  <p>Target utama 1B: menuntaskan analisis uji penyangkal sin(30°+60°) melawan sin 30°+sin 60° berdasarkan sudut 30° terhadap 60°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 1B: uji penyangkal sin(30°+60°) melawan sin 30°+sin 60° bagi sudut 30° dan 60°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat menerima nilai sinus melampaui selang [−</li>
+    <li>Fokus utama: membuktikan bahwa sin 90° = 1 jauh berbeda dari sin 30° + sin 60°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 30° dan 60° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa menerima hasil taksiran sinus yang melampaui nilai maksimum satu pada selang [−1, 1]</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=30° bersama β=60°; syarat: penyangkal non-linear.</p>
+  <p>Pada model koordinat bidang, tetapkan α=30° dan β=60° dengan syarat pengujian contoh penyangkal non-linearitas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 30° dan 60°; (ii) operasikan |sin(α+β) − (sin α+sin β)| sesuai uji penyangkal; (iii) verifikasi hasil di 90° (Abramson, 2015, Bab 9.2).</p>
+  <p>Langkah pertama siapkan rasio sudut 30° serta 60°. Kedua substitusikan Δ = |sin(α+β) − (sin α + sin β)| (uji galat linearisasi). Ketiga cocokkan tanda kuadran 90° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Benar: sin 90°≈1,0000; salah: sin 30°+sin 60°≈1,3660 (galat≈0,3660). Uji #2: maks=1.</p>
+  <p>Contoh: nilai benar sin 90° ≈ 1,0000, sedangkan tebakan linear sin 30° + sin 60° ≈ 1,3660 dengan galat ≈ 0,3660. Latihan: jelaskan mengapa nilai sinus sudut real tidak pernah melebihi satu. Jawab latihan: karena koordinat y titik pada lingkaran satuan selalu berada di selang [−1, 1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 1B: hanya uji penyangkal sin(30°+60°) melawan sin 30°+sin 60° (30°/60°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 1B dibatasi khusus pada pengujian contoh penyangkal non-linearitas untuk fungsi sinus pada sudut siku-siku; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 1B yakni 1A; kelanjutannya langsung ke 1C.</p>
+  <p>Keterkaitan 1B: meneruskan bahasan 1A sekaligus menyiapkan 1C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 1B yaitu menerima nilai sinus melampaui selang [−1, 1].</p>
+  <p>Cermati potensi salah langkah 1B: menerima hasil taksiran sinus yang melampaui nilai maksimum satu pada selang [−1, 1].</p>
   </details>
   <details>
   <summary><h3>C. Ketaksamaan linear pada fungsi kosinus (20°+40°)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 1C: Ketaksamaan linear pada fungsi kosinus (20°+40°) (20°, 40°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 1C membahas menunjukkan bahwa cos 60° = 0,5000 lebih kecil dari cos 20° + cos 40° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 1C ialah pembuktian ketaksamaan linear pada fungsi kosinus (20°+40°) pada (20°, 40°).</p>
+  <p>Sasaran 1C melatih ketepatan menghitung ketaksamaan linear pada fungsi kosinus (20°+40°) memakai pasangan 20° serta 40°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 1C: ketaksamaan linear pada fungsi kosinus (20°+40°) bagi sudut 20° dan 40°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: menunjukkan bahwa cos 60° = 0,5000 lebih kecil dari cos 20° + cos 40°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 20° dan 40° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengasumsikan kosinus bersifat aditif seperti fungsi linear f(x) = mx</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (20°) dan β (40°); lingkup: α, β real.</p>
+  <p>Notasi memakai ukuran derajat α (20°) serta β (40°); ketentuan domain: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 20° serta 40°. Kedua: hitung cos α cos β − sin α sin β memakai rumus kosinus jumlah. Ketiga: cek tanda 60° (Abramson, 2015, Bab 9.2).</p>
+  <p>1. Hitung nilai fungsi dasar di 20° dan 40°. 2. Terapkan identitas kosinus jumlah (cos(α+β) = cos α cos β − sin α sin β). 3. Periksa tanda akhir pada sudut 60° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(20°+40°)=(0,9397)(0,7660)−(0,3420)(0,6428)≈0,5000 (=cos 60°). Uji #3: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(20°+40°) = (0,9397)(0,7660) − (0,3420)(0,6428) ≈ 0,5000, cocok dengan cos 60° ≈ 0,5000. Latihan: verifikasi konsistensi hasil dengan menghitung sin²60° + cos²60°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 1C berhenti di ketaksamaan linear pada fungsi kosinus (20°+40°) (20°, 40°), belum masuk Buku 14.</p>
+  <p>Subbab 1C dibatasi khusus pada perbandingan nilai kosinus sudut jumlah terhadap jumlah masing-masing kosinus di kuadran I; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal 1B dipakai 1C sebelum berpindah menuju 1D.</p>
+  <p>Prasyarat langsung 1C ialah 1B, lalu alur berlanjut ke 1D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 1C: menaruh tanda tambah di tengah sehingga menjadi cos -20°.</p>
+  <p>Kesalahan khas di 1C berupa mengasumsikan kosinus bersifat aditif seperti fungsi linear f(x) = mx.</p>
   </details>
   <details>
   <summary><h3>D. Membaca posisi busur α+β secara geometris</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 1D: Membaca posisi busur α+β secara geometris (20°, 40°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 1D membahas menentukan proyeksi vertikal titik terminal busur total 60° pada lingkaran satuan (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 1D tampak lewat ketelitian membaca posisi busur α+β secara geometris (20° dengan 40°).</p>
+  <p>Target utama 1D: menuntaskan analisis membaca posisi busur α+β secara geometris berdasarkan sudut 22° terhadap 38°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 1D: membaca posisi busur α+β secara geometris bagi sudut 20° dan 40°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 20°+sin 40°≈0,9848</li>
+    <li>Fokus utama: menentukan proyeksi vertikal titik terminal busur total 60° pada lingkaran satuan</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 22° dan 38° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengabaikan perubahan sudut acuan ketika dua busur lancip digabungkan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=20° terhadap β=40°; batas: semua real.</p>
+  <p>Pada model koordinat bidang, tetapkan α=22° dan β=38° dengan syarat seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 20° dan 40°; (ii) operasikan sin α cos β + cos α sin β sesuai rumus sinus jumlah; (iii) verifikasi hasil di 60° (Abramson, 2015, Bab 9.2).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 22° maupun 38°, hitung identitas sinus jumlah (sin(α+β) = sin α cos β + cos α sin β), kemudian uji tanda sudut 60° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(20°+40°)=(0,3420)(0,7660)+(0,9397)(0,6428)≈0,8660 (=sin 60°). Uji #4: cos 60°≈0,5000.</p>
+  <p>Contoh: sin(22°+38°) = (0,3746)(0,7880) + (0,9272)(0,6157) ≈ 0,8660, cocok dengan sin 60° ≈ 0,8660. Latihan: hitung nilai cos(22°+38°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 60°. Jawab latihan: cos 60° ≈ 0,5000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membaca posisi busur α+β secara geometris (20° vs 40°) dibahas pada 1D, bukan integral kalkulus.</p>
+  <p>Subbab 1D dibatasi khusus pada pembacaan koordinat vertikal titik akhir dari penjumlahan dua sudut lancip; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 1D berada di antara 1C serta 1E.</p>
+  <p>Keterkaitan 1D: meneruskan bahasan 1C sekaligus menyiapkan 1E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 1D, yakni linearisasi salah sin 20°+sin 40°≈0,9848.</p>
+  <p>Cermati potensi salah langkah 1D: mengabaikan perubahan sudut acuan ketika dua busur lancip digabungkan.</p>
   </details>
   <details>
   <summary><h3>E. Batas nilai fungsi jumlah cos(75°+30°) di [−1, 1]</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 1E: Batas nilai fungsi jumlah cos(75°+30°) di [−1, 1] (75°, 30°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 1E membahas memeriksa bahwa hasil kosinus 105° tetap bernilai negatif di dalam selang [−1, 1] (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 1E: menuntaskan batas nilai fungsi jumlah cos(75°+30°) di [−1, 1] memakai 75° serta 30°.</p>
+  <p>Sasaran 1E melatih ketepatan menghitung batas nilai fungsi jumlah cos(75°+30°) di [−1, 1] memakai pasangan 75° serta 30°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 1E: batas nilai fungsi jumlah cos(75°+30°) di [−1, 1] bagi sudut 75° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: memeriksa bahwa hasil kosinus 105° tetap bernilai negatif di dalam selang [−1, 1]</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 75° dan 30° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa menduga nilai kosinus tetap positif ketika kedua sudut masukan berada di kuadran I</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=75° bersama β=30°; syarat: α, β real.</p>
+  <p>Notasi memakai ukuran derajat α (75°) serta β (30°); ketentuan domain: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 75° serta 30°. Kedua: hitung cos α cos β − sin α sin β memakai rumus kosinus jumlah. Ketiga: cek tanda 105° (Abramson, 2015, Bab 9.2).</p>
+  <p>Urutan hitung: (i) catat nilai di 75° dan 30°; (ii) jalankan cos(α+β) = cos α cos β − sin α sin β sesuai identitas kosinus jumlah; (iii) cek kuadran 105° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(75°+30°)=(0,2588)(0,8660)−(0,9659)(0,5000)≈-0,2588 (=cos 105°). Uji #5: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(75°+30°) = (0,2588)(0,8660) − (0,9659)(0,5000) ≈ -0,2588, cocok dengan cos 105° ≈ -0,2588. Latihan: verifikasi konsistensi hasil dengan menghitung sin²105° + cos²105°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 1E: hanya batas nilai fungsi jumlah cos(75°+30°) di [−1, 1] (75°/30°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 1E dibatasi khusus pada penentuan tanda negatif saat jumlah dua sudut lancip melewati 90° menuju kuadran II; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 1E yakni 1D; kelanjutannya langsung ke 1F.</p>
+  <p>Prasyarat langsung 1E ialah 1D, lalu alur berlanjut ke 1F.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 1E yaitu menaruh tanda tambah di tengah sehingga menjadi cos 45°.</p>
+  <p>Kesalahan khas di 1E berupa menduga nilai kosinus tetap positif ketika kedua sudut masukan berada di kuadran I.</p>
   </details>
   <details>
   <summary><h3>F. Kapan hampiran linear tampak dekat pada sudut kecil</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 1F: Kapan hampiran linear tampak dekat pada sudut kecil (3°, 5°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 1F membahas mengamati bahwa sin(3°+5°) cukup dekat dengan sin 3° + sin 5° namun tetap berbeda (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 1F ialah pembuktian kapan hampiran linear tampak dekat pada sudut kecil pada (3°, 5°).</p>
+  <p>Target utama 1F: menuntaskan analisis kapan hampiran linear tampak dekat pada sudut kecil berdasarkan sudut 3° terhadap 5°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 1F: kapan hampiran linear tampak dekat pada sudut kecil bagi sudut 3° dan 5°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 3°+sin 5°≈0,1395</li>
+    <li>Fokus utama: mengamati bahwa sin(3°+5°) cukup dekat dengan sin 3° + sin 5° namun tetap berbeda</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 3° dan 5° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa menggeneralisasi kemiripan sudut kecil ke sudut sedang atau tumpul</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (3°) dan β (5°); lingkup: semua real.</p>
+  <p>Pada model koordinat bidang, tetapkan α=3° dan β=5° dengan syarat seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 3° dan 5°; (ii) operasikan sin α cos β + cos α sin β sesuai rumus sinus jumlah; (iii) verifikasi hasil di 8° (Abramson, 2015, Bab 9.2).</p>
+  <p>Mula-mula evaluasi sudut 3° beserta 5°, lalu masukkan ke identitas sinus jumlah (sin(α+β) = sin α cos β + cos α sin β), dan pastikan kewajaran di 8° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(3°+5°)=(0,0523)(0,9962)+(0,9986)(0,0872)≈0,1392 (=sin 8°). Uji #6: cos 8°≈0,9903.</p>
+  <p>Contoh: sin(3°+5°) = (0,0523)(0,9962) + (0,9986)(0,0872) ≈ 0,1392, cocok dengan sin 8° ≈ 0,1392. Latihan: hitung nilai cos(3°+5°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 8°. Jawab latihan: cos 8° ≈ 0,9903.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 1F berhenti di kapan hampiran linear tampak dekat pada sudut kecil (3°, 5°), belum masuk Buku 14.</p>
+  <p>Subbab 1F dibatasi khusus pada analisis selisih absolut kecil pada penjumlahan dua sudut di bawah sepuluh derajat; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal 1E dipakai 1F sebelum berpindah menuju Bab 2.</p>
+  <p>Keterkaitan 1F: meneruskan bahasan 1E sekaligus menyiapkan Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 1F: linearisasi salah sin 3°+sin 5°≈0,1395.</p>
+  <p>Cermati potensi salah langkah 1F: menggeneralisasi kemiripan sudut kecil ke sudut sedang atau tumpul.</p>
   </details>
 </details>
 <details>
@@ -165,283 +165,283 @@
 
   <details>
   <summary><h3>A. Bentuk baku sin(α+β) dan arti tiap suku</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 2A: Bentuk baku sin(α+β) dan arti tiap suku (30°, 45°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 2A membahas menguraikan peran kedua suku perkalian silang sin α cos β dan cos α sin β (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 2A: cek tanda maupun besaran bentuk baku sin(α+β) dan arti tiap suku sudut 30°–45°.</p>
+  <p>Kompetensi yang dituju di 2A ialah pembuktian bentuk baku sin(α+β) dan arti tiap suku dengan nilai uji 34°–26°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 2A: bentuk baku sin(α+β) dan arti tiap suku bagi sudut 30° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 30°+sin 45°≈1,2071</li>
+    <li>Fokus utama: menguraikan peran kedua suku perkalian silang sin α cos β dan cos α sin β</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 34° dan 26° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa memasangkan sinus dengan sinus alih-alih sinus dengan kosinus</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=30° dan β=45° (semua real).</p>
+  <p>Argumen sudut bernilai α=34° bersama β=26° dalam derajat baku; batas sah: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 30°–45°; tahap inti terapkan rumus sinus jumlah yakni sin α cos β + cos α sin β; tahap akhir uji kuadran 75° (Abramson, 2015, Bab 9.2).</p>
+  <p>Urutan hitung: (i) catat nilai di 34° dan 26°; (ii) jalankan sin(α+β) = sin α cos β + cos α sin β sesuai identitas sinus jumlah; (iii) cek kuadran 60° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(30°+45°)=(0,5000)(0,7071)+(0,8660)(0,7071)≈0,9659 (=sin 75°). Uji #7: cos 75°≈0,2588.</p>
+  <p>Contoh: sin(34°+26°) = (0,5592)(0,8988) + (0,8290)(0,4384) ≈ 0,8660, cocok dengan sin 60° ≈ 0,8660. Latihan: hitung nilai cos(34°+26°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 60°. Jawab latihan: cos 60° ≈ 0,5000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 2A: bentuk baku sin(α+β) dan arti tiap suku sudut 30° dan 45°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 2A dibatasi khusus pada struktur suku dan urutan pengalian pada identitas sinus jumlah; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 2A: meneruskan Bab 1 guna menyiapkan 2B.</p>
+  <p>Pemahaman Bab 1 dimanfaatkan pada 2A sebelum berpindah menuju 2B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 2A ialah linearisasi salah sin 30°+sin 45°≈1,2071.</p>
+  <p>Hindari jebakan umum 2A yakni memasangkan sinus dengan sinus alih-alih sinus dengan kosinus.</p>
   </details>
   <details>
-  <summary><h3>B. Evaluasi eksak sin 75° dari 30° dan 45°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 2B: Evaluasi eksak sin 75° dari 30° dan 45° (45°, 30°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <summary><h3>B. Evaluasi eksak sin 75° dari 45° dan 30°</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 2B membahas memperoleh bentuk akar (√6+√2)/4 dengan menguraikan 75° menjadi 45° ditambah 30° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai evaluasi eksak sin 75° dari 30° dan 45° (uji 45°, 30°) di 2B.</p>
+  <p>Keberhasilan 2B tampak dari pengerjaan mandiri evaluasi eksak sin 75° dari 45° dan 30° pada kombinasi 45° dan 30°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 2B: evaluasi eksak sin 75° dari 30° dan 45° bagi sudut 45° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 45°+sin 30°≈1,2071</li>
+    <li>Fokus utama: memperoleh bentuk akar (√6+√2)/4 dengan menguraikan 75° menjadi 45° ditambah 30°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 45° dan 30° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa membulatkan akar dua dan akar enam terlalu awal sebelum pembagian empat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=45° serta β=30° (semua real).</p>
+  <p>Variabel sudut diwakili α=45° terhadap β=30° (derajat); ketentuan: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 45° maupun 30°, uraikan lewat rumus sinus jumlah (sin α cos β + cos α sin β), kemudian periksa tanda 75° (Abramson, 2015, Bab 9.2).</p>
+  <p>Mula-mula evaluasi sudut 45° beserta 30°, lalu masukkan ke identitas sinus jumlah (sin(α+β) = sin α cos β + cos α sin β), dan pastikan kewajaran di 75° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(45°+30°)=(0,7071)(0,8660)+(0,7071)(0,5000)≈0,9659 (=sin 75°). Uji #8: cos 75°≈0,2588.</p>
+  <p>Contoh: sin(45°+30°) = (0,7071)(0,8660) + (0,7071)(0,5000) ≈ 0,9659, cocok dengan sin 75° ≈ 0,9659. Latihan: hitung nilai cos(45°+30°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 75°. Jawab latihan: cos 75° ≈ 0,2588.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 2B terbatas evaluasi eksak sin 75° dari 30° dan 45° (45°, 30°); sudut ganda di Buku 12.</p>
+  <p>Subbab 2B dibatasi khusus pada perhitungan nilai eksak sinus 75° memakai sudut istimewa kuadran I; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari 2A, 2B membuka jalur menuju 2C.</p>
+  <p>Posisi materi 2B menghubungkan 2A langsung ke 2C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 2B: linearisasi salah sin 45°+sin 30°≈1,2071.</p>
+  <p>Perhatikan galat yang kerap muncul di 2B: membulatkan akar dua dan akar enam terlalu awal sebelum pembagian empat.</p>
   </details>
   <details>
   <summary><h3>C. Menghitung sin 105° dari sudut kuadran I dan II</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 2C: Menghitung sin 105° dari sudut kuadran I dan II (60°, 45°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 2C membahas menggabungkan 60° dan 45° untuk menentukan nilai positif sinus di kuadran II (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah menghitung sin 105° dari sudut kuadran i dan ii bagi 60° dan 45° (2C).</p>
+  <p>Kompetensi yang dituju di 2C ialah pembuktian menghitung sin 105° dari sudut kuadran i dan ii dengan nilai uji 60°–45°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 2C: menghitung sin 105° dari sudut kuadran i dan ii bagi sudut 60° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 60°+sin 45°≈1,5731</li>
+    <li>Fokus utama: menggabungkan 60° dan 45° untuk menentukan nilai positif sinus di kuadran II</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 60° dan 45° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa menulis tanda negatif pada sinus 105° karena mengira semua fungsi negatif di kuadran II</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=60°, β=45° dengan semua real.</p>
+  <p>Argumen sudut bernilai α=60° bersama β=45° dalam derajat baku; batas sah: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 60°–45°; tahap inti terapkan rumus sinus jumlah yakni sin α cos β + cos α sin β; tahap akhir uji kuadran 105° (Abramson, 2015, Bab 9.2).</p>
+  <p>Tahap awal ambil komponen 60°–45°; tahap inti operasikan identitas sinus jumlah yakni sin(α+β) = sin α cos β + cos α sin β; tahap penutup validasi di 105° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(60°+45°)=(0,8660)(0,7071)+(0,5000)(0,7071)≈0,9659 (=sin 105°). Uji #9: cos 105°≈-0,2588.</p>
+  <p>Contoh: sin(60°+45°) = (0,8660)(0,7071) + (0,5000)(0,7071) ≈ 0,9659, cocok dengan sin 105° ≈ 0,9659. Latihan: hitung nilai cos(60°+45°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 105°. Jawab latihan: cos 105° ≈ -0,2588.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 2C mencakup menghitung sin 105° dari sudut kuadran i dan ii 60° serta 45°; produktif di Buku 13.</p>
+  <p>Subbab 2C dibatasi khusus pada evaluasi sinus sudut tumpul 105° menggunakan pasangan istimewa 60° dan 45°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 2C menyambungkan 2B dengan 2D.</p>
+  <p>Pemahaman 2B dimanfaatkan pada 2C sebelum berpindah menuju 2D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 2C berupa linearisasi salah sin 60°+sin 45°≈1,5731.</p>
+  <p>Hindari jebakan umum 2C yakni menulis tanda negatif pada sinus 105° karena mengira semua fungsi negatif di kuadran II.</p>
   </details>
   <details>
   <summary><h3>D. Pengujian sin(α+β) saat salah satu sudut 90°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 2D: Pengujian sin(α+β) saat salah satu sudut 90° (90°, 25°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 2D membahas memverifikasi bahwa sin(90°+25°) tereduksi rapi menjadi cos 25° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 2D: cek tanda maupun besaran pengujian sin(α+β) saat salah satu sudut 90° sudut 90°–25°.</p>
+  <p>Keberhasilan 2D tampak dari pengerjaan mandiri pengujian sin(α+β) saat salah satu sudut 90° pada kombinasi 90° dan 25°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 2D: pengujian sin(α+β) saat salah satu sudut 90° bagi sudut 90° dan 25°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 90°+sin 25°≈1,4226</li>
+    <li>Fokus utama: memverifikasi bahwa sin(90°+25°) tereduksi rapi menjadi cos 25°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 90° dan 25° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa menukar nilai sin 90° = 1 dengan cos 90° = 0 saat menyubstitusi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=90° dan β=25° (semua real).</p>
+  <p>Variabel sudut diwakili α=90° terhadap β=25° (derajat); ketentuan: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 90° maupun 25°, uraikan lewat rumus sinus jumlah (sin α cos β + cos α sin β), kemudian periksa tanda 115° (Abramson, 2015, Bab 9.2).</p>
+  <p>Langkah pertama siapkan rasio sudut 90° serta 25°. Kedua substitusikan sin(α+β) = sin α cos β + cos α sin β (identitas sinus jumlah). Ketiga cocokkan tanda kuadran 115° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(90°+25°)=(1,0000)(0,9063)+(0,0000)(0,4226)≈0,9063 (=sin 115°). Uji #10: cos 115°≈-0,4226.</p>
+  <p>Contoh: sin(90°+25°) = (1,0000)(0,9063) + (0,0000)(0,4226) ≈ 0,9063, cocok dengan sin 115° ≈ 0,9063. Latihan: hitung nilai cos(90°+25°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 115°. Jawab latihan: cos 115° ≈ -0,4226.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 2D: pengujian sin(α+β) saat salah satu sudut 90° sudut 90° dan 25°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 2D dibatasi khusus pada pemeriksaan konsistensi rumus sinus jumlah pada batas kuadrantal 90°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 2D: meneruskan 2C guna menyiapkan 2E.</p>
+  <p>Posisi materi 2D menghubungkan 2C langsung ke 2E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 2D ialah linearisasi salah sin 90°+sin 25°≈1,4226.</p>
+  <p>Perhatikan galat yang kerap muncul di 2D: menukar nilai sin 90° = 1 dengan cos 90° = 0 saat menyubstitusi.</p>
   </details>
   <details>
   <summary><h3>E. Menyederhanakan ekspresi sin u cos v + cos u sin v</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 2E: Menyederhanakan ekspresi sin u cos v + cos u sin v (22°, 38°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 2E membahas membaca rumus dari kanan ke kiri untuk meringkas dua suku menjadi sin 60° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai menyederhanakan ekspresi sin u cos v + cos u sin v (uji 22°, 38°) di 2E.</p>
+  <p>Kompetensi yang dituju di 2E ialah pembuktian menyederhanakan ekspresi sin u cos v + cos u sin v dengan nilai uji 21°–39°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 2E: menyederhanakan ekspresi sin u cos v + cos u sin v bagi sudut 22° dan 38°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 22°+sin 38°≈0,9903</li>
+    <li>Fokus utama: membaca rumus dari kanan ke kiri untuk meringkas dua suku menjadi sin 60°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 21° dan 39° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengira tanda tambah pada ruas kanan menghasilkan selisih sudut</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=22° serta β=38° (semua real).</p>
+  <p>Argumen sudut bernilai α=21° bersama β=39° dalam derajat baku; batas sah: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 22°–38°; tahap inti terapkan rumus sinus jumlah yakni sin α cos β + cos α sin β; tahap akhir uji kuadran 60° (Abramson, 2015, Bab 9.2).</p>
+  <p>1. Hitung nilai fungsi dasar di 21° dan 39°. 2. Terapkan identitas sinus jumlah (sin(α+β) = sin α cos β + cos α sin β). 3. Periksa tanda akhir pada sudut 60° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(22°+38°)=(0,3746)(0,7880)+(0,9272)(0,6157)≈0,8660 (=sin 60°). Uji #11: cos 60°≈0,5000.</p>
+  <p>Contoh: sin(21°+39°) = (0,3584)(0,7771) + (0,9336)(0,6293) ≈ 0,8660, cocok dengan sin 60° ≈ 0,8660. Latihan: hitung nilai cos(21°+39°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 60°. Jawab latihan: cos 60° ≈ 0,5000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 2E terbatas menyederhanakan ekspresi sin u cos v + cos u sin v (22°, 38°); sudut ganda di Buku 12.</p>
+  <p>Subbab 2E dibatasi khusus pada penyederhanaan bentuk terurai sinus jumlah kembali ke satu fungsi tunggal; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari 2D, 2E membuka jalur menuju Bab 3.</p>
+  <p>Pemahaman 2D dimanfaatkan pada 2E sebelum berpindah menuju Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 2E: linearisasi salah sin 22°+sin 38°≈0,9903.</p>
+  <p>Hindari jebakan umum 2E yakni mengira tanda tambah pada ruas kanan menghasilkan selisih sudut.</p>
   </details>
 </details>
 <details>
 <summary><h2>Bab 3: Rumus sinus selisih</h2></summary>
-<p><strong>Catatan:</strong> Menurunkan sin(α−β) = sin α cos β − cos α sin β dari substitusi β menjadi −β serta sifat paritas sinus dan kosinus.</p>
+<p><strong>Catatan:</strong> Menurunkan sin(α−β) = sin α cos β − cos α sin β melalui substitusi β menjadi −β serta sifat paritas sinus dan kosinus.</p>
 
   <details>
-  <summary><h3>A. Penurunan sin(α−β) lewat substitusi −β (75°−30°)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 3A: Penurunan sin(α−β) lewat substitusi −β (75°−30°) (75°, 30°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <summary><h3>A. Penurunan sin(α−β) lewat substitusi −β pada 75°−30°</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 3A membahas memakai sifat ganjil sin(−β) = −sin β dan sifat genap cos(−β) = cos β (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 3A ialah pembuktian penurunan sin(α−β) lewat substitusi −β (75°−30°) pada (75°, 30°).</p>
+  <p>Setelah mempelajari 3A, pembaca mampu memverifikasi tanda dan besaran penurunan sin(α−β) lewat substitusi −β pada 75°−30° (75°, 30°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 3A: penurunan sin(α−β) lewat substitusi −β (75°−30°) bagi sudut 75° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat tanda tengah tertukar menjadi tambah seh</li>
+    <li>Fokus utama: memakai sifat ganjil sin(−β) = −sin β dan sifat genap cos(−β) = cos β</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 75° dan 30° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengubah tanda cos(−β) menjadi negatif seperti halnya sinus</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (75°) dan β (30°); lingkup: bilangan real.</p>
+  <p>Digunakan pasangan bilangan real α=75° dan β=30°; syarat berlaku: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 75° beserta 30°. Lanjut substitusi sin α cos β − cos α sin β (rumus sinus selisih). Tutup dengan cek sudut 45° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>1. Hitung nilai fungsi dasar di 75° dan 30°. 2. Terapkan identitas sinus selisih (sin(α−β) = sin α cos β − cos α sin β). 3. Periksa tanda akhir pada sudut 45° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(75°−30°)=(0,9659)(0,8660)−(0,2588)(0,5000)≈0,7071 (=sin 45°). Uji #12: sin(30°−75°)≈-0,7071.</p>
+  <p>Contoh: sin(75°−30°) = (0,9659)(0,8660) − (0,2588)(0,5000) ≈ 0,7071, cocok dengan sin 45° ≈ 0,7071. Latihan: tentukan nilai sin(30°−75°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(-45°) ≈ -0,7071.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 3A berhenti di penurunan sin(α−β) lewat substitusi −β (75°−30°) (75°, 30°), belum masuk Buku 14.</p>
+  <p>Subbab 3A dibatasi khusus pada penurunan aljabar rumus sinus selisih langsung dari rumus sinus jumlah; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal Bab 2 dipakai 3A sebelum berpindah menuju 3B.</p>
+  <p>Bagian 3A merangkai konsep Bab 2 menjadi bekal untuk 3B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 3A: tanda tengah tertukar menjadi tambah sehingga keluar sin 105°.</p>
+  <p>Kesilapan berulang pada 3A adalah mengubah tanda cos(−β) menjadi negatif seperti halnya sinus.</p>
   </details>
   <details>
   <summary><h3>B. Nilai eksak sin 15° melalui selisih 45°−30°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 3B: Nilai eksak sin 15° melalui selisih 45°−30° (45°, 30°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 3B membahas memperoleh nilai positif (√6−√2)/4 dengan mengurangkan 30° dari 45° (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 3B tampak lewat ketelitian nilai eksak sin 15° melalui selisih 45°−30° (45° dengan 30°).</p>
+  <p>Pembelajar sanggup menerapkan nilai eksak sin 15° melalui selisih 45°−30° untuk sudut 45° dan 30° pada subbab 3B.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 3B: nilai eksak sin 15° melalui selisih 45°−30° bagi sudut 45° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat tanda tengah tertukar menjadi tambah seh</li>
+    <li>Fokus utama: memperoleh nilai positif (√6−√2)/4 dengan mengurangkan 30° dari 45°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 45° dan 30° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menukar posisi √6 dan √2 sehingga nilainya tampak negatif di kuadran I</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=45° terhadap β=30°; batas: bilangan real.</p>
+  <p>Dua sudut uji ditetapkan α=45° dan β=30° pada lingkaran satuan; syarat: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 45° dan 30°. 2. Masukkan ke rumus sinus selisih: sin α cos β − cos α sin β. 3. Jumlahkan suku lalu validasi kuadran 15° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 45° maupun 30°, hitung identitas sinus selisih (sin(α−β) = sin α cos β − cos α sin β), kemudian uji tanda sudut 15° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(45°−30°)=(0,7071)(0,8660)−(0,7071)(0,5000)≈0,2588 (=sin 15°). Uji #13: sin(30°−45°)≈-0,2588.</p>
+  <p>Contoh: sin(45°−30°) = (0,7071)(0,8660) − (0,7071)(0,5000) ≈ 0,2588, cocok dengan sin 15° ≈ 0,2588. Latihan: tentukan nilai sin(30°−45°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(-15°) ≈ -0,2588.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya nilai eksak sin 15° melalui selisih 45°−30° (45° vs 30°) dibahas pada 3B, bukan integral kalkulus.</p>
+  <p>Subbab 3B dibatasi khusus pada penentuan bentuk akar eksak sinus 15° menggunakan dua sudut istimewa kuadran I; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 3B berada di antara 3A serta 3C.</p>
+  <p>Subbab 3B bertumpu pada 3A dan menjembatani pembaca menuju 3C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 3B, yakni tanda tengah tertukar menjadi tambah sehingga keluar sin 75°.</p>
+  <p>Waspadai kekeliruan pada 3B, yaitu menukar posisi √6 dan √2 sehingga nilainya tampak negatif di kuadran I.</p>
   </details>
   <details>
   <summary><h3>C. Evaluasi sin 15° lewat alternatif 150°−135°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 3C: Evaluasi sin 15° lewat alternatif 150°−135° (150°, 135°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 3C membahas membuktikan bahwa pasangan sudut kuadran II memberikan hasil 15° yang identik (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 3C: menuntaskan evaluasi sin 15° lewat alternatif 150°−135° memakai 150° serta 135°.</p>
+  <p>Setelah mempelajari 3C, pembaca mampu memverifikasi tanda dan besaran evaluasi sin 15° lewat alternatif 150°−135° (150°, 135°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 3C: evaluasi sin 15° lewat alternatif 150°−135° bagi sudut 150° dan 135°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat tanda tengah tertukar menjadi tambah seh</li>
+    <li>Fokus utama: membuktikan bahwa pasangan sudut kuadran II memberikan hasil 15° yang identik</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 150° dan 135° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa lupa tanda negatif kosinus pada sudut 150° dan 135° di kuadran II</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=150° bersama β=135°; syarat: bilangan real.</p>
+  <p>Digunakan pasangan bilangan real α=150° dan β=135°; syarat berlaku: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 150° beserta 135°. Lanjut substitusi sin α cos β − cos α sin β (rumus sinus selisih). Tutup dengan cek sudut 15° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Urutan hitung: (i) catat nilai di 150° dan 135°; (ii) jalankan sin(α−β) = sin α cos β − cos α sin β sesuai identitas sinus selisih; (iii) cek kuadran 15° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(150°−135°)=(0,5000)(-0,7071)−(-0,8660)(0,7071)≈0,2588 (=sin 15°). Uji #14: sin(135°−150°)≈-0,2588.</p>
+  <p>Contoh: sin(150°−135°) = (0,5000)(-0,7071) − (-0,8660)(0,7071) ≈ 0,2588, cocok dengan sin 15° ≈ 0,2588. Latihan: tentukan nilai sin(135°−150°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(-15°) ≈ -0,2588.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 3C: hanya evaluasi sin 15° lewat alternatif 150°−135° (150°/135°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 3C dibatasi khusus pada verifikasi silang nilai sinus 15° dari pengurangan dua sudut tumpul; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 3C yakni 3B; kelanjutannya langsung ke 3D.</p>
+  <p>Bagian 3C merangkai konsep 3B menjadi bekal untuk 3D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 3C yaitu tanda tengah tertukar menjadi tambah sehingga keluar sin 285°.</p>
+  <p>Kesilapan berulang pada 3C adalah lupa tanda negatif kosinus pada sudut 150° dan 135° di kuadran II.</p>
   </details>
   <details>
   <summary><h3>D. Sifat antisimetri saat α dan β dipertukarkan</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 3D: Sifat antisimetri saat α dan β dipertukarkan (35°, 70°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 3D membahas memeriksa bahwa sin(35°−70°) bernilai negatif dari sin(70°−35°) (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 3D ialah pembuktian sifat antisimetri saat α dan β dipertukarkan pada (35°, 70°).</p>
+  <p>Pembelajar sanggup menerapkan sifat antisimetri saat α dan β dipertukarkan untuk sudut 35° dan 70° pada subbab 3D.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 3D: sifat antisimetri saat α dan β dipertukarkan bagi sudut 35° dan 70°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat tanda tengah tertukar menjadi tambah seh</li>
+    <li>Fokus utama: memeriksa bahwa sin(35°−70°) bernilai negatif dari sin(70°−35°)</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 35° dan 70° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menganggap pengurangan sudut bersifat komutatif sehingga tanda tidak berubah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (35°) dan β (70°); lingkup: bilangan real.</p>
+  <p>Dua sudut uji ditetapkan α=35° dan β=70° pada lingkaran satuan; syarat: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 35° dan 70°. 2. Masukkan ke rumus sinus selisih: sin α cos β − cos α sin β. 3. Jumlahkan suku lalu validasi kuadran -35° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Mula-mula evaluasi sudut 35° beserta 70°, lalu masukkan ke identitas sinus selisih (sin(α−β) = sin α cos β − cos α sin β), dan pastikan kewajaran di -35° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(35°−70°)=(0,5736)(0,3420)−(0,8192)(0,9397)≈-0,5736 (=sin -35°). Uji #15: sin(70°−35°)≈0,5736.</p>
+  <p>Contoh: sin(35°−70°) = (0,5736)(0,3420) − (0,8192)(0,9397) ≈ -0,5736, cocok dengan sin -35° ≈ -0,5736. Latihan: tentukan nilai sin(70°−35°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(35°) ≈ 0,5736.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 3D berhenti di sifat antisimetri saat α dan β dipertukarkan (35°, 70°), belum masuk Buku 14.</p>
+  <p>Subbab 3D dibatasi khusus pada uji perubahan tanda ketika urutan kedua sudut pada sinus selisih dibalik; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal 3C dipakai 3D sebelum berpindah menuju 3E.</p>
+  <p>Subbab 3D bertumpu pada 3C dan menjembatani pembaca menuju 3E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 3D: tanda tengah tertukar menjadi tambah sehingga keluar sin 105°.</p>
+  <p>Waspadai kekeliruan pada 3D, yaitu menganggap pengurangan sudut bersifat komutatif sehingga tanda tidak berubah.</p>
   </details>
   <details>
   <summary><h3>E. Meringkas bentuk sin u cos v − cos u sin v</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 3E: Meringkas bentuk sin u cos v − cos u sin v (80°, 35°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 3E membahas mengubah ekspresi dua suku menjadi satu fungsi sin(82°−37°) = sin 45° (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 3E tampak lewat ketelitian meringkas bentuk sin u cos v − cos u sin v (80° dengan 35°).</p>
+  <p>Setelah mempelajari 3E, pembaca mampu memverifikasi tanda dan besaran meringkas bentuk sin u cos v − cos u sin v (82°, 37°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 3E: meringkas bentuk sin u cos v − cos u sin v bagi sudut 80° dan 35°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat tanda tengah tertukar menjadi tambah seh</li>
+    <li>Fokus utama: mengubah ekspresi dua suku menjadi satu fungsi sin(82°−37°) = sin 45°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 82° dan 37° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menjumlahkan kedua sudut alih-alih mengurangkannya saat membaca mundur</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=80° terhadap β=35°; batas: bilangan real.</p>
+  <p>Digunakan pasangan bilangan real α=82° dan β=37°; syarat berlaku: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 80° beserta 35°. Lanjut substitusi sin α cos β − cos α sin β (rumus sinus selisih). Tutup dengan cek sudut 45° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Tahap awal ambil komponen 82°–37°; tahap inti operasikan identitas sinus selisih yakni sin(α−β) = sin α cos β − cos α sin β; tahap penutup validasi di 45° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(80°−35°)=(0,9848)(0,8192)−(0,1736)(0,5736)≈0,7071 (=sin 45°). Uji #16: sin(35°−80°)≈-0,7071.</p>
+  <p>Contoh: sin(82°−37°) = (0,9903)(0,7986) − (0,1392)(0,6018) ≈ 0,7071, cocok dengan sin 45° ≈ 0,7071. Latihan: tentukan nilai sin(37°−82°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(-45°) ≈ -0,7071.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya meringkas bentuk sin u cos v − cos u sin v (80° vs 35°) dibahas pada 3E, bukan integral kalkulus.</p>
+  <p>Subbab 3E dibatasi khusus pada penggabungan kembali ekspresi sinus selisih menjadi bentuk tunggal; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 3E berada di antara 3D serta 3F.</p>
+  <p>Bagian 3E merangkai konsep 3D menjadi bekal untuk 3F.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 3E, yakni tanda tengah tertukar menjadi tambah sehingga keluar sin 115°.</p>
+  <p>Kesilapan berulang pada 3E adalah menjumlahkan kedua sudut alih-alih mengurangkannya saat membaca mundur.</p>
   </details>
   <details>
   <summary><h3>F. Uji tanda kuadran ketika α lebih kecil dari β</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 3F: Uji tanda kuadran ketika α lebih kecil dari β (25°, 65°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 3F membahas menelusuri posisi sudut negatif −42° yang jatuh pada kuadran IV (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 3F: menuntaskan uji tanda kuadran ketika α lebih kecil dari β memakai 25° serta 65°.</p>
+  <p>Pembelajar sanggup menerapkan uji tanda kuadran ketika α lebih kecil dari β untuk sudut 24° dan 66° pada subbab 3F.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 3F: uji tanda kuadran ketika α lebih kecil dari β bagi sudut 25° dan 65°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat tanda tengah tertukar menjadi tambah seh</li>
+    <li>Fokus utama: menelusuri posisi sudut negatif −42° yang jatuh pada kuadran IV</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 24° dan 66° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menghilangkan tanda minus pada hasil akhir sinus sudut di kuadran IV</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=25° bersama β=65°; syarat: bilangan real.</p>
+  <p>Dua sudut uji ditetapkan α=24° dan β=66° pada lingkaran satuan; syarat: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 25° dan 65°. 2. Masukkan ke rumus sinus selisih: sin α cos β − cos α sin β. 3. Jumlahkan suku lalu validasi kuadran -40° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Langkah pertama siapkan rasio sudut 24° serta 66°. Kedua substitusikan sin(α−β) = sin α cos β − cos α sin β (identitas sinus selisih). Ketiga cocokkan tanda kuadran -42° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(25°−65°)=(0,4226)(0,4226)−(0,9063)(0,9063)≈-0,6428 (=sin -40°). Uji #17: sin(65°−25°)≈0,6428.</p>
+  <p>Contoh: sin(24°−66°) = (0,4067)(0,4067) − (0,9135)(0,9135) ≈ -0,6691, cocok dengan sin -42° ≈ -0,6691. Latihan: tentukan nilai sin(66°−24°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(42°) ≈ 0,6691.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 3F: hanya uji tanda kuadran ketika α lebih kecil dari β (25°/65°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 3F dibatasi khusus pada analisis tanda sinus selisih untuk sudut negatif satu putaran awal; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 3F yakni 3E; kelanjutannya langsung ke Bab 4.</p>
+  <p>Subbab 3F bertumpu pada 3E dan menjembatani pembaca menuju Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 3F yaitu tanda tengah tertukar menjadi tambah sehingga keluar sin 90°.</p>
+  <p>Waspadai kekeliruan pada 3F, yaitu menghilangkan tanda minus pada hasil akhir sinus sudut di kuadran IV.</p>
   </details>
 </details>
 <details>
@@ -450,128 +450,128 @@
 
   <details>
   <summary><h3>A. Penurunan cos(α+β) dari rumus kosinus selisih</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 4A: Penurunan cos(α+β) dari rumus kosinus selisih (60°, 30°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 4A membahas mengganti β dengan −β pada rumus cos(α−β) sehingga tanda tengah berubah minus (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah penurunan cos(α+β) dari rumus kosinus selisih bagi 60° dan 30° (4A).</p>
+  <p>Target utama 4A: menuntaskan analisis penurunan cos(α+β) dari rumus kosinus selisih berdasarkan sudut 62° terhadap 28°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 4A: penurunan cos(α+β) dari rumus kosinus selisih bagi sudut 60° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: mengganti β dengan −β pada rumus cos(α−β) sehingga tanda tengah berubah minus</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 62° dan 28° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa mempertahankan tanda tambah di tengah sehingga hasilnya menjadi cos(α−β)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=60°, β=30° dengan α, β real.</p>
+  <p>Pada model koordinat bidang, tetapkan α=62° dan β=28° dengan syarat seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 60° dan 30°; (ii) operasikan cos α cos β − sin α sin β sesuai rumus kosinus jumlah; (iii) verifikasi hasil di 90° (Abramson, 2015, Bab 9.2).</p>
+  <p>Mula-mula evaluasi sudut 62° beserta 28°, lalu masukkan ke identitas kosinus jumlah (cos(α+β) = cos α cos β − sin α sin β), dan pastikan kewajaran di 90° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(60°+30°)=(0,5000)(0,8660)−(0,8660)(0,5000)≈0,0000 (=cos 90°). Uji #18: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(62°+28°) = (0,4695)(0,8829) − (0,8829)(0,4695) ≈ 0,0000, cocok dengan cos 90° ≈ 0,0000. Latihan: verifikasi konsistensi hasil dengan menghitung sin²90° + cos²90°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 4A mencakup penurunan cos(α+β) dari rumus kosinus selisih 60° serta 30°; produktif di Buku 13.</p>
+  <p>Subbab 4A dibatasi khusus pada penurunan aljabar rumus kosinus jumlah dari identitas kosinus selisih; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 4A menyambungkan Bab 3 dengan 4B.</p>
+  <p>Keterkaitan 4A: meneruskan bahasan Bab 3 sekaligus menyiapkan 4B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 4A berupa menaruh tanda tambah di tengah sehingga menjadi cos 30°.</p>
+  <p>Cermati potensi salah langkah 4A: mempertahankan tanda tambah di tengah sehingga hasilnya menjadi cos(α−β).</p>
   </details>
   <details>
   <summary><h3>B. Nilai eksak cos 75° dari 30°+45°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 4B: Nilai eksak cos 75° dari 30°+45° (30°, 45°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 4B membahas menghitung (√6−√2)/4 serta mengaitkannya sebagai komplemen dari sin 15° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 4B: cek tanda maupun besaran nilai eksak cos 75° dari 30°+45° sudut 30°–45°.</p>
+  <p>Sasaran 4B melatih ketepatan menghitung nilai eksak cos 75° dari 30°+45° memakai pasangan 30° serta 45°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 4B: nilai eksak cos 75° dari 30°+45° bagi sudut 30° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: menghitung (√6−√2)/4 serta mengaitkannya sebagai komplemen dari sin 15°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 30° dan 45° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengira cos 75° sama dengan sin 75° karena keduanya di kuadran I</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=30° dan β=45° (α, β real).</p>
+  <p>Notasi memakai ukuran derajat α (30°) serta β (45°); ketentuan domain: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 30° serta 45°. Kedua: hitung cos α cos β − sin α sin β memakai rumus kosinus jumlah. Ketiga: cek tanda 75° (Abramson, 2015, Bab 9.2).</p>
+  <p>Tahap awal ambil komponen 30°–45°; tahap inti operasikan identitas kosinus jumlah yakni cos(α+β) = cos α cos β − sin α sin β; tahap penutup validasi di 75° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(30°+45°)=(0,8660)(0,7071)−(0,5000)(0,7071)≈0,2588 (=cos 75°). Uji #19: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(30°+45°) = (0,8660)(0,7071) − (0,5000)(0,7071) ≈ 0,2588, cocok dengan cos 75° ≈ 0,2588. Latihan: verifikasi konsistensi hasil dengan menghitung sin²75° + cos²75°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 4B: nilai eksak cos 75° dari 30°+45° sudut 30° dan 45°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 4B dibatasi khusus pada evaluasi bentuk akar eksak kosinus 75° memakai penjumlahan 30° dan 45°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 4B: meneruskan 4A guna menyiapkan 4C.</p>
+  <p>Prasyarat langsung 4B ialah 4A, lalu alur berlanjut ke 4C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 4B ialah menaruh tanda tambah di tengah sehingga menjadi cos -15°.</p>
+  <p>Kesalahan khas di 4B berupa mengira cos 75° sama dengan sin 75° karena keduanya di kuadran I.</p>
   </details>
   <details>
   <summary><h3>C. Evaluasi eksak cos 105° di kuadran II</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 4C: Evaluasi eksak cos 105° di kuadran II (60°, 45°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 4C membahas memperoleh nilai negatif (√2−√6)/4 yang sesuai posisi kuadran II (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai evaluasi eksak cos 105° di kuadran ii (uji 60°, 45°) di 4C.</p>
+  <p>Target utama 4C: menuntaskan analisis evaluasi eksak cos 105° di kuadran ii berdasarkan sudut 60° terhadap 45°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 4C: evaluasi eksak cos 105° di kuadran ii bagi sudut 60° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: memperoleh nilai negatif (√2−√6)/4 yang sesuai posisi kuadran II</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 60° dan 45° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa menghilangkan tanda negatif karena kedua sudut pembentuknya berada di kuadran I</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=60° serta β=45° (α, β real).</p>
+  <p>Pada model koordinat bidang, tetapkan α=60° dan β=45° dengan syarat seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 60° dan 45°; (ii) operasikan cos α cos β − sin α sin β sesuai rumus kosinus jumlah; (iii) verifikasi hasil di 105° (Abramson, 2015, Bab 9.2).</p>
+  <p>Langkah pertama siapkan rasio sudut 60° serta 45°. Kedua substitusikan cos(α+β) = cos α cos β − sin α sin β (identitas kosinus jumlah). Ketiga cocokkan tanda kuadran 105° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(60°+45°)=(0,5000)(0,7071)−(0,8660)(0,7071)≈-0,2588 (=cos 105°). Uji #20: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(60°+45°) = (0,5000)(0,7071) − (0,8660)(0,7071) ≈ -0,2588, cocok dengan cos 105° ≈ -0,2588. Latihan: verifikasi konsistensi hasil dengan menghitung sin²105° + cos²105°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 4C terbatas evaluasi eksak cos 105° di kuadran ii (60°, 45°); sudut ganda di Buku 12.</p>
+  <p>Subbab 4C dibatasi khusus pada penentuan nilai eksak kosinus 105° dari jumlah sudut 60° dan 45°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari 4B, 4C membuka jalur menuju 4D.</p>
+  <p>Keterkaitan 4C: meneruskan bahasan 4B sekaligus menyiapkan 4D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 4C: menaruh tanda tambah di tengah sehingga menjadi cos 15°.</p>
+  <p>Cermati potensi salah langkah 4C: menghilangkan tanda negatif karena kedua sudut pembentuknya berada di kuadran I.</p>
   </details>
   <details>
   <summary><h3>D. Uji cos(α+β) untuk sudut siku-siku 90°+θ</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 4D: Uji cos(α+β) untuk sudut siku-siku 90°+θ (90°, 35°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 4D membahas membuktikan relasi sudut berelasi cos(90°+35°) = −sin 35° secara langsung (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah uji cos(α+β) untuk sudut siku-siku 90°+θ bagi 90° dan 35° (4D).</p>
+  <p>Sasaran 4D melatih ketepatan menghitung uji cos(α+β) untuk sudut siku-siku 90°+θ memakai pasangan 90° serta 35°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 4D: uji cos(α+β) untuk sudut siku-siku 90°+θ bagi sudut 90° dan 35°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: membuktikan relasi sudut berelasi cos(90°+35°) = −sin 35° secara langsung</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 90° dan 35° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa menulis cos(90°+θ) = sin θ tanpa tanda minus kuadran II</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=90°, β=35° dengan α, β real.</p>
+  <p>Notasi memakai ukuran derajat α (90°) serta β (35°); ketentuan domain: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 90° serta 35°. Kedua: hitung cos α cos β − sin α sin β memakai rumus kosinus jumlah. Ketiga: cek tanda 125° (Abramson, 2015, Bab 9.2).</p>
+  <p>1. Hitung nilai fungsi dasar di 90° dan 35°. 2. Terapkan identitas kosinus jumlah (cos(α+β) = cos α cos β − sin α sin β). 3. Periksa tanda akhir pada sudut 125° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(90°+35°)=(0,0000)(0,8192)−(1,0000)(0,5736)≈-0,5736 (=cos 125°). Uji #21: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(90°+35°) = (0,0000)(0,8192) − (1,0000)(0,5736) ≈ -0,5736, cocok dengan cos 125° ≈ -0,5736. Latihan: verifikasi konsistensi hasil dengan menghitung sin²125° + cos²125°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 4D mencakup uji cos(α+β) untuk sudut siku-siku 90°+θ 90° serta 35°; produktif di Buku 13.</p>
+  <p>Subbab 4D dibatasi khusus pada penerapan rumus kosinus jumlah untuk menurunkan identitas sudut 90°+θ; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 4D menyambungkan 4C dengan 4E.</p>
+  <p>Prasyarat langsung 4D ialah 4C, lalu alur berlanjut ke 4E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 4D berupa menaruh tanda tambah di tengah sehingga menjadi cos 55°.</p>
+  <p>Kesalahan khas di 4D berupa menulis cos(90°+θ) = sin θ tanpa tanda minus kuadran II.</p>
   </details>
   <details>
   <summary><h3>E. Menyederhanakan cos u cos v − sin u sin v</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 4E: Menyederhanakan cos u cos v − sin u sin v (50°, 25°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 4E membahas menggabungkan dua suku perkalian sejenis menjadi satu nilai cos 75° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 4E: cek tanda maupun besaran menyederhanakan cos u cos v − sin u sin v sudut 50°–25°.</p>
+  <p>Target utama 4E: menuntaskan analisis menyederhanakan cos u cos v − sin u sin v berdasarkan sudut 48° terhadap 27°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 4E: menyederhanakan cos u cos v − sin u sin v bagi sudut 50° dan 25°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: menggabungkan dua suku perkalian sejenis menjadi satu nilai cos 75°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 48° dan 27° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengurangkan argumen 48° dan 27° karena melihat tanda minus di tengah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=50° dan β=25° (α, β real).</p>
+  <p>Pada model koordinat bidang, tetapkan α=48° dan β=27° dengan syarat seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 50° dan 25°; (ii) operasikan cos α cos β − sin α sin β sesuai rumus kosinus jumlah; (iii) verifikasi hasil di 75° (Abramson, 2015, Bab 9.2).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 48° maupun 27°, hitung identitas kosinus jumlah (cos(α+β) = cos α cos β − sin α sin β), kemudian uji tanda sudut 75° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(50°+25°)=(0,6428)(0,9063)−(0,7660)(0,4226)≈0,2588 (=cos 75°). Uji #22: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(48°+27°) = (0,6691)(0,8910) − (0,7431)(0,4540) ≈ 0,2588, cocok dengan cos 75° ≈ 0,2588. Latihan: verifikasi konsistensi hasil dengan menghitung sin²75° + cos²75°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 4E: menyederhanakan cos u cos v − sin u sin v sudut 50° dan 25°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 4E dibatasi khusus pada penyederhanaan bentuk terurai kosinus jumlah menjadi fungsi tunggal; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 4E: meneruskan 4D guna menyiapkan Bab 5.</p>
+  <p>Keterkaitan 4E: meneruskan bahasan 4D sekaligus menyiapkan Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 4E ialah menaruh tanda tambah di tengah sehingga menjadi cos 25°.</p>
+  <p>Cermati potensi salah langkah 4E: mengurangkan argumen 48° dan 27° karena melihat tanda minus di tengah.</p>
   </details>
 </details>
 <details>
@@ -580,153 +580,153 @@
 
   <details>
   <summary><h3>A. Jarak tali busur dua titik pada lingkaran satuan</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 5A: Jarak tali busur dua titik pada lingkaran satuan (60°, 30°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 5A membahas menyatakan koordinat kedua titik sudut sebagai (cos α, sin α) dan (cos β, sin β) (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 5A: menuntaskan jarak tali busur dua titik pada lingkaran satuan memakai 60° serta 30°.</p>
+  <p>Pembelajar sanggup menerapkan jarak tali busur dua titik pada lingkaran satuan untuk sudut 64° dan 24° pada subbab 5A.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 5A: jarak tali busur dua titik pada lingkaran satuan bagi sudut 60° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat mengurangkan suku alih-alih menjumlahkan</li>
+    <li>Fokus utama: menyatakan koordinat kedua titik sudut sebagai (cos α, sin α) dan (cos β, sin β)</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 64° dan 24° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa lupa mengkuadratkan selisih koordinat saat memakai rumus jarak Euklides</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=60° bersama β=30°; syarat: lingkaran satuan.</p>
+  <p>Dua sudut uji ditetapkan α=64° dan β=24° pada lingkaran satuan; syarat: titik pada lingkaran satuan berjari-jari 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 60° maupun 30°, uraikan lewat rumus kosinus selisih (cos α cos β + sin α sin β), kemudian periksa tanda 30° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 64° maupun 24°, hitung identitas kosinus selisih (cos(α−β) = cos α cos β + sin α sin β), kemudian uji tanda sudut 40° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(60°−30°)=(0,5000)(0,8660)+(0,8660)(0,5000)≈0,8660 (=cos 30°). Uji #23: cos 90°≈0,0000.</p>
+  <p>Contoh: cos(64°−24°) = (0,4384)(0,9135) + (0,8988)(0,4067) ≈ 0,7660, cocok dengan cos 40° ≈ 0,7660. Latihan: hitung pula nilai cos(64°+24°) dengan ketelitian empat desimal. Jawab latihan: cos 88° ≈ 0,0349.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 5A: hanya jarak tali busur dua titik pada lingkaran satuan (60°/30°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 5A dibatasi khusus pada tahap persiapan pembuktian geometris rumus jarak pada lingkaran berjari-jari satu; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 5A yakni Bab 4; kelanjutannya langsung ke 5B.</p>
+  <p>Subbab 5A bertumpu pada Bab 4 dan menjembatani pembaca menuju 5B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 5A yaitu mengurangkan suku alih-alih menjumlahkan sesuai bukti jarak tali busur.</p>
+  <p>Waspadai kekeliruan pada 5A, yaitu lupa mengkuadratkan selisih koordinat saat memakai rumus jarak Euklides.</p>
   </details>
   <details>
   <summary><h3>B. Menyamakan kuadrat jarak untuk memperoleh cos(α−β)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 5B: Menyamakan kuadrat jarak untuk memperoleh cos(α−β) (75°, 45°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 5B membahas memutar kedua titik sebesar −β tanpa mengubah panjang tali busurnya (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 5B ialah pembuktian menyamakan kuadrat jarak untuk memperoleh cos(α−β) pada (75°, 45°).</p>
+  <p>Setelah mempelajari 5B, pembaca mampu memverifikasi tanda dan besaran menyamakan kuadrat jarak untuk memperoleh cos(α−β) (78°, 33°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 5B: menyamakan kuadrat jarak untuk memperoleh cos(α−β) bagi sudut 75° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat mengurangkan suku alih-alih menjumlahkan</li>
+    <li>Fokus utama: memutar kedua titik sebesar −β tanpa mengubah panjang tali busurnya</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 78° dan 33° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa menukar tanda tengah menjadi minus saat memindah ruas persamaan kuadrat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (75°) dan β (45°); lingkup: lingkaran satuan.</p>
+  <p>Digunakan pasangan bilangan real α=78° dan β=33°; syarat berlaku: titik pada lingkaran satuan berjari-jari 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 75°–45°; tahap inti terapkan rumus kosinus selisih yakni cos α cos β + sin α sin β; tahap akhir uji kuadran 30° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Urutan hitung: (i) catat nilai di 78° dan 33°; (ii) jalankan cos(α−β) = cos α cos β + sin α sin β sesuai identitas kosinus selisih; (iii) cek kuadran 45° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(75°−45°)=(0,2588)(0,7071)+(0,9659)(0,7071)≈0,8660 (=cos 30°). Uji #24: cos 120°≈-0,5000.</p>
+  <p>Contoh: cos(78°−33°) = (0,2079)(0,8387) + (0,9781)(0,5446) ≈ 0,7071, cocok dengan cos 45° ≈ 0,7071. Latihan: hitung pula nilai cos(78°+33°) dengan ketelitian empat desimal. Jawab latihan: cos 111° ≈ -0,3584.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 5B berhenti di menyamakan kuadrat jarak untuk memperoleh cos(α−β) (75°, 45°), belum masuk Buku 14.</p>
+  <p>Subbab 5B dibatasi khusus pada penjabaran aljabar kesamaan jarak dua tali busur kongruen; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal 5A dipakai 5B sebelum berpindah menuju 5C.</p>
+  <p>Bagian 5B merangkai konsep 5A menjadi bekal untuk 5C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 5B: mengurangkan suku alih-alih menjumlahkan sesuai bukti jarak tali busur.</p>
+  <p>Kesilapan berulang pada 5B adalah menukar tanda tengah menjadi minus saat memindah ruas persamaan kuadrat.</p>
   </details>
   <details>
   <summary><h3>C. Nilai eksak cos 15° dari 45°−30°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 5C: Nilai eksak cos 15° dari 45°−30° (45°, 30°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 5C membahas memperoleh (√6+√2)/4 dengan menjumlahkan cos 45° cos 30° dan sin 45° sin 30° (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 5C tampak lewat ketelitian nilai eksak cos 15° dari 45°−30° (45° dengan 30°).</p>
+  <p>Pembelajar sanggup menerapkan nilai eksak cos 15° dari 45°−30° untuk sudut 45° dan 30° pada subbab 5C.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 5C: nilai eksak cos 15° dari 45°−30° bagi sudut 45° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat mengurangkan suku alih-alih menjumlahkan</li>
+    <li>Fokus utama: memperoleh (√6+√2)/4 dengan menjumlahkan cos 45° cos 30° dan sin 45° sin 30°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 45° dan 30° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa mengurangkan kedua hasil kali sehingga keluar nilai cos 75°</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=45° terhadap β=30°; batas: lingkaran satuan.</p>
+  <p>Dua sudut uji ditetapkan α=45° dan β=30° pada lingkaran satuan; syarat: titik pada lingkaran satuan berjari-jari 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 45° maupun 30°, uraikan lewat rumus kosinus selisih (cos α cos β + sin α sin β), kemudian periksa tanda 15° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Mula-mula evaluasi sudut 45° beserta 30°, lalu masukkan ke identitas kosinus selisih (cos(α−β) = cos α cos β + sin α sin β), dan pastikan kewajaran di 15° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(45°−30°)=(0,7071)(0,8660)+(0,7071)(0,5000)≈0,9659 (=cos 15°). Uji #25: cos 75°≈0,2588.</p>
+  <p>Contoh: cos(45°−30°) = (0,7071)(0,8660) + (0,7071)(0,5000) ≈ 0,9659, cocok dengan cos 15° ≈ 0,9659. Latihan: hitung pula nilai cos(45°+30°) dengan ketelitian empat desimal. Jawab latihan: cos 75° ≈ 0,2588.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya nilai eksak cos 15° dari 45°−30° (45° vs 30°) dibahas pada 5C, bukan integral kalkulus.</p>
+  <p>Subbab 5C dibatasi khusus pada perhitungan eksak kosinus 15° melalui pengurangan 45° dan 30°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 5C berada di antara 5B serta 5D.</p>
+  <p>Subbab 5C bertumpu pada 5B dan menjembatani pembaca menuju 5D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 5C, yakni mengurangkan suku alih-alih menjumlahkan sesuai bukti jarak tali busur.</p>
+  <p>Waspadai kekeliruan pada 5C, yaitu mengurangkan kedua hasil kali sehingga keluar nilai cos 75°.</p>
   </details>
   <details>
   <summary><h3>D. Bukti cos(−θ) = cos θ sebagai kasus khusus</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 5D: Bukti cos(−θ) = cos θ sebagai kasus khusus (0°, 52°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 5D membahas menyetel α = 0° dan β = 52° sehingga cos(−52°) = cos 52° (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 5D: menuntaskan bukti cos(−θ) = cos θ sebagai kasus khusus memakai 0° serta 52°.</p>
+  <p>Setelah mempelajari 5D, pembaca mampu memverifikasi tanda dan besaran bukti cos(−θ) = cos θ sebagai kasus khusus (0°, 52°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 5D: bukti cos(−θ) = cos θ sebagai kasus khusus bagi sudut 0° dan 52°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat mengurangkan suku alih-alih menjumlahkan</li>
+    <li>Fokus utama: menyetel α = 0° dan β = 52° sehingga cos(−52°) = cos 52°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 0° dan 52° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa mengira kosinus bersifat ganjil sehingga memberi tanda minus pada sudut negatif</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=0° bersama β=52°; syarat: lingkaran satuan.</p>
+  <p>Digunakan pasangan bilangan real α=0° dan β=52°; syarat berlaku: titik pada lingkaran satuan berjari-jari 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 0°–52°; tahap inti terapkan rumus kosinus selisih yakni cos α cos β + sin α sin β; tahap akhir uji kuadran -52° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Tahap awal ambil komponen 0°–52°; tahap inti operasikan identitas kosinus selisih yakni cos(α−β) = cos α cos β + sin α sin β; tahap penutup validasi di -52° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(0°−52°)=(1,0000)(0,6157)+(0,0000)(0,7880)≈0,6157 (=cos -52°). Uji #26: cos 52°≈0,6157.</p>
+  <p>Contoh: cos(0°−52°) = (1,0000)(0,6157) + (0,0000)(0,7880) ≈ 0,6157, cocok dengan cos -52° ≈ 0,6157. Latihan: hitung pula nilai cos(0°+52°) dengan ketelitian empat desimal. Jawab latihan: cos 52° ≈ 0,6157.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 5D: hanya bukti cos(−θ) = cos θ sebagai kasus khusus (0°/52°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 5D dibatasi khusus pada penurunan sifat genap fungsi kosinus langsung dari rumus kosinus selisih; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 5D yakni 5C; kelanjutannya langsung ke 5E.</p>
+  <p>Bagian 5D merangkai konsep 5C menjadi bekal untuk 5E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 5D yaitu mengurangkan suku alih-alih menjumlahkan sesuai bukti jarak tali busur.</p>
+  <p>Kesilapan berulang pada 5D adalah mengira kosinus bersifat ganjil sehingga memberi tanda minus pada sudut negatif.</p>
   </details>
   <details>
   <summary><h3>E. Evaluasi cos 195° dari 240°−45°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 5E: Evaluasi cos 195° dari 240°−45° (240°, 45°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 5E membahas menentukan nilai negatif kosinus 195° di kuadran III dari sudut 240° dan 45° (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 5E ialah pembuktian evaluasi cos 195° dari 240°−45° pada (240°, 45°).</p>
+  <p>Pembelajar sanggup menerapkan evaluasi cos 195° dari 240°−45° untuk sudut 240° dan 45° pada subbab 5E.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 5E: evaluasi cos 195° dari 240°−45° bagi sudut 240° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat mengurangkan suku alih-alih menjumlahkan</li>
+    <li>Fokus utama: menentukan nilai negatif kosinus 195° di kuadran III dari sudut 240° dan 45°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 240° dan 45° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa salah menandai sinus 240° sebagai positif saat menyubstitusi ke rumus</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (240°) dan β (45°); lingkup: lingkaran satuan.</p>
+  <p>Dua sudut uji ditetapkan α=240° dan β=45° pada lingkaran satuan; syarat: titik pada lingkaran satuan berjari-jari 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 240° maupun 45°, uraikan lewat rumus kosinus selisih (cos α cos β + sin α sin β), kemudian periksa tanda 195° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Langkah pertama siapkan rasio sudut 240° serta 45°. Kedua substitusikan cos(α−β) = cos α cos β + sin α sin β (identitas kosinus selisih). Ketiga cocokkan tanda kuadran 195° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(240°−45°)=(-0,5000)(0,7071)+(-0,8660)(0,7071)≈-0,9659 (=cos 195°). Uji #27: cos 285°≈0,2588.</p>
+  <p>Contoh: cos(240°−45°) = (-0,5000)(0,7071) + (-0,8660)(0,7071) ≈ -0,9659, cocok dengan cos 195° ≈ -0,9659. Latihan: hitung pula nilai cos(240°+45°) dengan ketelitian empat desimal. Jawab latihan: cos 285° ≈ 0,2588.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 5E berhenti di evaluasi cos 195° dari 240°−45° (240°, 45°), belum masuk Buku 14.</p>
+  <p>Subbab 5E dibatasi khusus pada evaluasi nilai eksak kosinus sudut kuadran III lewat selisih 240°−45°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal 5D dipakai 5E sebelum berpindah menuju 5F.</p>
+  <p>Subbab 5E bertumpu pada 5D dan menjembatani pembaca menuju 5F.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 5E: mengurangkan suku alih-alih menjumlahkan sesuai bukti jarak tali busur.</p>
+  <p>Waspadai kekeliruan pada 5E, yaitu salah menandai sinus 240° sebagai positif saat menyubstitusi ke rumus.</p>
   </details>
   <details>
   <summary><h3>F. Meringkas bentuk cos u cos v + sin u sin v</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 5F: Meringkas bentuk cos u cos v + sin u sin v (110°, 20°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 5F membahas mengenali pola penjumlahan kosinus-kosinus dan sinus-sinus sebagai cos(90°) = 0 (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 5F tampak lewat ketelitian meringkas bentuk cos u cos v + sin u sin v (110° dengan 20°).</p>
+  <p>Setelah mempelajari 5F, pembaca mampu memverifikasi tanda dan besaran meringkas bentuk cos u cos v + sin u sin v (112°, 22°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 5F: meringkas bentuk cos u cos v + sin u sin v bagi sudut 110° dan 20°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat mengurangkan suku alih-alih menjumlahkan</li>
+    <li>Fokus utama: mengenali pola penjumlahan kosinus-kosinus dan sinus-sinus sebagai cos(90°) = 0</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 112° dan 22° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa menjumlahkan kedua sudut 112° dan 22° karena melihat tanda tambah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=110° terhadap β=20°; batas: lingkaran satuan.</p>
+  <p>Digunakan pasangan bilangan real α=112° dan β=22°; syarat berlaku: titik pada lingkaran satuan berjari-jari 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 110°–20°; tahap inti terapkan rumus kosinus selisih yakni cos α cos β + sin α sin β; tahap akhir uji kuadran 90° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>1. Hitung nilai fungsi dasar di 112° dan 22°. 2. Terapkan identitas kosinus selisih (cos(α−β) = cos α cos β + sin α sin β). 3. Periksa tanda akhir pada sudut 90° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(110°−20°)=(-0,3420)(0,9397)+(0,9397)(0,3420)≈0,0000 (=cos 90°). Uji #28: cos 130°≈-0,6428.</p>
+  <p>Contoh: cos(112°−22°) = (-0,3746)(0,9272) + (0,9272)(0,3746) ≈ -0,0000, cocok dengan cos 90° ≈ 0,0000. Latihan: hitung pula nilai cos(112°+22°) dengan ketelitian empat desimal. Jawab latihan: cos 134° ≈ -0,6947.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya meringkas bentuk cos u cos v + sin u sin v (110° vs 20°) dibahas pada 5F, bukan integral kalkulus.</p>
+  <p>Subbab 5F dibatasi khusus pada pembacaan mundur identitas kosinus selisih untuk menyederhanakan ekspresi; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 5F berada di antara 5E serta Bab 6.</p>
+  <p>Bagian 5F merangkai konsep 5E menjadi bekal untuk Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 5F, yakni mengurangkan suku alih-alih menjumlahkan sesuai bukti jarak tali busur.</p>
+  <p>Kesilapan berulang pada 5F adalah menjumlahkan kedua sudut 112° dan 22° karena melihat tanda tambah.</p>
   </details>
 </details>
 <details>
@@ -735,128 +735,128 @@
 
   <details>
   <summary><h3>A. Membagi pembilang dan penyebut dengan cos α cos β</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 6A: Membagi pembilang dan penyebut dengan cos α cos β (30°, 45°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 6A membahas menyederhanakan pecahan sin(α+β)/cos(α+β) menjadi ekspresi murni tangen (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai membagi pembilang dan penyebut dengan cos α cos β (uji 30°, 45°) di 6A.</p>
+  <p>Sasaran 6A melatih ketepatan menghitung membagi pembilang dan penyebut dengan cos α cos β memakai pasangan 32° serta 28°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 6A: membagi pembilang dan penyebut dengan cos α cos β bagi sudut 30° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat mengabaikan syarat penyebut tak nol keti</li>
+    <li>Fokus utama: menyederhanakan pecahan sin(α+β)/cos(α+β) menjadi ekspresi murni tangen</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 32° dan 28° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa membagi hanya salah satu suku pembilang ketika melakukan penyederhanaan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=30° serta β=45° (1−tan α tan β ≠ 0).</p>
+  <p>Notasi memakai ukuran derajat α (32°) serta β (28°); ketentuan domain: cos α ≠ 0, cos β ≠ 0, dan 1 − tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 30° dan 45°. 2. Masukkan ke rumus tangen jumlah: (tan α+tan β)/(1−tan α tan β). 3. Jumlahkan suku lalu validasi kuadran 75° (Abramson, 2015, Bab 9.2).</p>
+  <p>Langkah pertama siapkan rasio sudut 32° serta 28°. Kedua substitusikan tan(α+β) = (tan α+tan β)/(1−tan α tan β) (identitas tangen jumlah). Ketiga cocokkan tanda kuadran 60° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(30°+45°)=(0,5774+1,0000)/(1−0,5774·1,0000)≈3,7321 (=tan 75°). Uji #29: cot 75°≈0,2679.</p>
+  <p>Contoh: tan(32°+28°) = (0,6249 + 0,5317)/(1 − 0,6249·0,5317) ≈ 1,7321, cocok dengan tan 60° ≈ 1,7321. Latihan: tentukan nilai kebalikannya cot 60° dalam empat angka desimal. Jawab latihan: cot 60° ≈ 0,5774.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 6A terbatas membagi pembilang dan penyebut dengan cos α cos β (30°, 45°); sudut ganda di Buku 12.</p>
+  <p>Subbab 6A dibatasi khusus pada derivasi aljabar rumus tangen jumlah dengan pembagian cos α cos β; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari Bab 5, 6A membuka jalur menuju 6B.</p>
+  <p>Prasyarat langsung 6A ialah Bab 5, lalu alur berlanjut ke 6B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 6A: mengabaikan syarat penyebut tak nol ketika α+β mendekati 90°.</p>
+  <p>Kesalahan khas di 6A berupa membagi hanya salah satu suku pembilang ketika melakukan penyederhanaan.</p>
   </details>
   <details>
   <summary><h3>B. Rasionalisasi nilai eksak tan 75° = 2 + √3</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 6B: Rasionalisasi nilai eksak tan 75° = 2 + √3 (45°, 30°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 6B membahas mengalikan pecahan dengan sekawan (√3+1) untuk menghapus bentuk akar di penyebut (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah rasionalisasi nilai eksak tan 75° = 2 + √3 bagi 45° dan 30° (6B).</p>
+  <p>Target utama 6B: menuntaskan analisis rasionalisasi nilai eksak tan 75° = 2 + √3 berdasarkan sudut 45° terhadap 30°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 6B: rasionalisasi nilai eksak tan 75° = 2 + √3 bagi sudut 45° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat mengabaikan syarat penyebut tak nol keti</li>
+    <li>Fokus utama: mengalikan pecahan dengan sekawan (√3+1) untuk menghapus bentuk akar di penyebut</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 45° dan 30° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa salah menguadratkan suku tengah pada perkalian (√3+1)²</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=45°, β=30° dengan 1−tan α tan β ≠ 0.</p>
+  <p>Pada model koordinat bidang, tetapkan α=45° dan β=30° dengan syarat cos α ≠ 0, cos β ≠ 0, dan 1 − tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 45° beserta 30°. Lanjut substitusi (tan α+tan β)/(1−tan α tan β) (rumus tangen jumlah). Tutup dengan cek sudut 75° (Abramson, 2015, Bab 9.2).</p>
+  <p>1. Hitung nilai fungsi dasar di 45° dan 30°. 2. Terapkan identitas tangen jumlah (tan(α+β) = (tan α+tan β)/(1−tan α tan β)). 3. Periksa tanda akhir pada sudut 75° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(45°+30°)=(1,0000+0,5774)/(1−1,0000·0,5774)≈3,7321 (=tan 75°). Uji #30: cot 75°≈0,2679.</p>
+  <p>Contoh: tan(45°+30°) = (1,0000 + 0,5774)/(1 − 1,0000·0,5774) ≈ 3,7321, cocok dengan tan 75° ≈ 3,7321. Latihan: tentukan nilai kebalikannya cot 75° dalam empat angka desimal. Jawab latihan: cot 75° ≈ 0,2679.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 6B mencakup rasionalisasi nilai eksak tan 75° = 2 + √3 45° serta 30°; produktif di Buku 13.</p>
+  <p>Subbab 6B dibatasi khusus pada perhitungan eksak dan rasionalisasi penyebut nilai tangen 75°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 6B menyambungkan 6A dengan 6C.</p>
+  <p>Keterkaitan 6B: meneruskan bahasan 6A sekaligus menyiapkan 6C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 6B berupa mengabaikan syarat penyebut tak nol ketika α+β mendekati 90°.</p>
+  <p>Cermati potensi salah langkah 6B: salah menguadratkan suku tengah pada perkalian (√3+1)².</p>
   </details>
   <details>
   <summary><h3>C. Pemeriksaan domain ketika α+β mendekati 90°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 6C: Pemeriksaan domain ketika α+β mendekati 90° (50°, 32°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 6C membahas mengamati nilai tan(82°) membesar tajam saat penyebut mendekati nol (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 6C: cek tanda maupun besaran pemeriksaan domain ketika α+β mendekati 90° sudut 50°–32°.</p>
+  <p>Sasaran 6C melatih ketepatan menghitung pemeriksaan domain ketika α+β mendekati 90° memakai pasangan 50° serta 32°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 6C: pemeriksaan domain ketika α+β mendekati 90° bagi sudut 50° dan 32°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat mengabaikan syarat penyebut tak nol keti</li>
+    <li>Fokus utama: mengamati nilai tan(82°) membesar tajam saat penyebut mendekati nol</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 50° dan 32° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa memaksakan rumus tangen pada titik asimtot 90° tanpa memeriksa penyebut</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=50° dan β=32° (1−tan α tan β ≠ 0).</p>
+  <p>Notasi memakai ukuran derajat α (50°) serta β (32°); ketentuan domain: cos α ≠ 0, cos β ≠ 0, dan 1 − tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 50° dan 32°. 2. Masukkan ke rumus tangen jumlah: (tan α+tan β)/(1−tan α tan β). 3. Jumlahkan suku lalu validasi kuadran 82° (Abramson, 2015, Bab 9.2).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 50° maupun 32°, hitung identitas tangen jumlah (tan(α+β) = (tan α+tan β)/(1−tan α tan β)), kemudian uji tanda sudut 82° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(50°+32°)=(1,1918+0,6249)/(1−1,1918·0,6249)≈7,1154 (=tan 82°). Uji #31: cot 82°≈0,1405.</p>
+  <p>Contoh: tan(50°+32°) = (1,1918 + 0,6249)/(1 − 1,1918·0,6249) ≈ 7,1154, cocok dengan tan 82° ≈ 7,1154. Latihan: tentukan nilai kebalikannya cot 82° dalam empat angka desimal. Jawab latihan: cot 82° ≈ 0,1405.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 6C: pemeriksaan domain ketika α+β mendekati 90° sudut 50° dan 32°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 6C dibatasi khusus pada analisis perilaku penyebut 1 − tan α tan β di dekat batas kuadran I; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 6C: meneruskan 6B guna menyiapkan 6D.</p>
+  <p>Prasyarat langsung 6C ialah 6B, lalu alur berlanjut ke 6D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 6C ialah mengabaikan syarat penyebut tak nol ketika α+β mendekati 90°.</p>
+  <p>Kesalahan khas di 6C berupa memaksakan rumus tangen pada titik asimtot 90° tanpa memeriksa penyebut.</p>
   </details>
   <details>
   <summary><h3>D. Menerapkan tan(α+β) pada dua sudut lancip tak istimewa</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 6D: Menerapkan tan(α+β) pada dua sudut lancip tak istimewa (20°, 35°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 6D membahas menghitung tan 55° menggunakan nilai empat desimal tan 19° dan tan 36° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai menerapkan tan(α+β) pada dua sudut lancip tak istimewa (uji 20°, 35°) di 6D.</p>
+  <p>Target utama 6D: menuntaskan analisis menerapkan tan(α+β) pada dua sudut lancip tak istimewa berdasarkan sudut 19° terhadap 36°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 6D: menerapkan tan(α+β) pada dua sudut lancip tak istimewa bagi sudut 20° dan 35°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat mengabaikan syarat penyebut tak nol keti</li>
+    <li>Fokus utama: menghitung tan 55° menggunakan nilai empat desimal tan 19° dan tan 36°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 19° dan 36° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa membulatkan nilai tan 19° dan tan 36° hanya dua desimal di langkah tengah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=20° serta β=35° (1−tan α tan β ≠ 0).</p>
+  <p>Pada model koordinat bidang, tetapkan α=19° dan β=36° dengan syarat cos α ≠ 0, cos β ≠ 0, dan 1 − tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 20° beserta 35°. Lanjut substitusi (tan α+tan β)/(1−tan α tan β) (rumus tangen jumlah). Tutup dengan cek sudut 55° (Abramson, 2015, Bab 9.2).</p>
+  <p>Urutan hitung: (i) catat nilai di 19° dan 36°; (ii) jalankan tan(α+β) = (tan α+tan β)/(1−tan α tan β) sesuai identitas tangen jumlah; (iii) cek kuadran 55° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(20°+35°)=(0,3640+0,7002)/(1−0,3640·0,7002)≈1,4281 (=tan 55°). Uji #32: cot 55°≈0,7002.</p>
+  <p>Contoh: tan(19°+36°) = (0,3443 + 0,7265)/(1 − 0,3443·0,7265) ≈ 1,4281, cocok dengan tan 55° ≈ 1,4281. Latihan: tentukan nilai kebalikannya cot 55° dalam empat angka desimal. Jawab latihan: cot 55° ≈ 0,7002.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 6D terbatas menerapkan tan(α+β) pada dua sudut lancip tak istimewa (20°, 35°); sudut ganda di Buku 12.</p>
+  <p>Subbab 6D dibatasi khusus pada evaluasi numerik tangen jumlah pada dua sudut lancip non-istimewa; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari 6C, 6D membuka jalur menuju 6E.</p>
+  <p>Keterkaitan 6D: meneruskan bahasan 6C sekaligus menyiapkan 6E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 6D: mengabaikan syarat penyebut tak nol ketika α+β mendekati 90°.</p>
+  <p>Cermati potensi salah langkah 6D: membulatkan nilai tan 19° dan tan 36° hanya dua desimal di langkah tengah.</p>
   </details>
   <details>
   <summary><h3>E. Menyederhanakan pecahan (tan u + tan v)/(1 − tan u tan v)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 6E: Menyederhanakan pecahan (tan u + tan v)/(1 − tan u tan v) (18°, 27°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 6E membahas membaca ruas kanan secara ringkas menjadi tan(18°+27°) = tan 45° = 1 (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah menyederhanakan pecahan (tan u + tan v)/(1 − tan u tan v) bagi 18° dan 27° (6E).</p>
+  <p>Sasaran 6E melatih ketepatan menghitung menyederhanakan pecahan (tan u + tan v)/(1 − tan u tan v) memakai pasangan 18° serta 27°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 6E: menyederhanakan pecahan (tan u + tan v)/(1 − tan u tan v) bagi sudut 18° dan 27°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat mengabaikan syarat penyebut tak nol keti</li>
+    <li>Fokus utama: membaca ruas kanan secara ringkas menjadi tan(18°+27°) = tan 45° = 1</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 18° dan 27° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengabaikan tanda minus pada penyebut sehingga salah memilih rumus</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=18°, β=27° dengan 1−tan α tan β ≠ 0.</p>
+  <p>Notasi memakai ukuran derajat α (18°) serta β (27°); ketentuan domain: cos α ≠ 0, cos β ≠ 0, dan 1 − tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 18° dan 27°. 2. Masukkan ke rumus tangen jumlah: (tan α+tan β)/(1−tan α tan β). 3. Jumlahkan suku lalu validasi kuadran 45° (Abramson, 2015, Bab 9.2).</p>
+  <p>Mula-mula evaluasi sudut 18° beserta 27°, lalu masukkan ke identitas tangen jumlah (tan(α+β) = (tan α+tan β)/(1−tan α tan β)), dan pastikan kewajaran di 45° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(18°+27°)=(0,3249+0,5095)/(1−0,3249·0,5095)≈1,0000 (=tan 45°). Uji #33: cot 45°≈1,0000.</p>
+  <p>Contoh: tan(18°+27°) = (0,3249 + 0,5095)/(1 − 0,3249·0,5095) ≈ 1,0000, cocok dengan tan 45° ≈ 1,0000. Latihan: tentukan nilai kebalikannya cot 45° dalam empat angka desimal. Jawab latihan: cot 45° ≈ 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 6E mencakup menyederhanakan pecahan (tan u + tan v)/(1 − tan u tan v) 18° serta 27°; produktif di Buku 13.</p>
+  <p>Subbab 6E dibatasi khusus pada penyederhanaan pecahan tangen jumlah kembali ke satu fungsi tangen tunggal; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 6E menyambungkan 6D dengan Bab 7.</p>
+  <p>Prasyarat langsung 6E ialah 6D, lalu alur berlanjut ke Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 6E berupa mengabaikan syarat penyebut tak nol ketika α+β mendekati 90°.</p>
+  <p>Kesalahan khas di 6E berupa mengabaikan tanda minus pada penyebut sehingga salah memilih rumus.</p>
   </details>
 </details>
 <details>
@@ -865,128 +865,128 @@
 
   <details>
   <summary><h3>A. Substitusi β menjadi −β pada identitas tangen jumlah</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 7A: Substitusi β menjadi −β pada identitas tangen jumlah (60°, 45°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 7A membahas memakai sifat ganjil tangen untuk membalik tanda pembilang dan penyebut sekaligus (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 7A tampak lewat ketelitian substitusi β menjadi −β pada identitas tangen jumlah (60° dengan 45°).</p>
+  <p>Kompetensi yang dituju di 7A ialah pembuktian substitusi β menjadi −β pada identitas tangen jumlah dengan nilai uji 62°–32°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 7A: substitusi β menjadi −β pada identitas tangen jumlah bagi sudut 60° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat membalik tanda pembilang dengan penyebut</li>
+    <li>Fokus utama: memakai sifat ganjil tangen untuk membalik tanda pembilang dan penyebut sekaligus</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 62° dan 32° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa hanya membalik tanda pada pembilang tetapi membiarkan penyebut tetap negatif</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=60° terhadap β=45°; batas: 1+tan α tan β ≠ 0.</p>
+  <p>Argumen sudut bernilai α=62° bersama β=32° dalam derajat baku; batas sah: cos α ≠ 0, cos β ≠ 0, dan 1 + tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 60° serta 45°. Kedua: hitung (tan α−tan β)/(1+tan α tan β) memakai rumus tangen selisih. Ketiga: cek tanda 15° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Mula-mula evaluasi sudut 62° beserta 32°, lalu masukkan ke identitas tangen selisih (tan(α−β) = (tan α−tan β)/(1+tan α tan β)), dan pastikan kewajaran di 30° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(60°−45°)=(1,7321−1,0000)/(1+1,7321·1,0000)≈0,2679 (=tan 15°). Uji #34: tan(45°−60°)≈-0,2679.</p>
+  <p>Contoh: tan(62°−32°) = (1,8807 − 0,6249)/(1 + 1,8807·0,6249) ≈ 0,5774, cocok dengan tan 30° ≈ 0,5774. Latihan: hitung nilai tan(32°−62°) dan periksa sifat ganjilnya. Jawab latihan: tan(-30°) ≈ -0,5774.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya substitusi β menjadi −β pada identitas tangen jumlah (60° vs 45°) dibahas pada 7A, bukan integral kalkulus.</p>
+  <p>Subbab 7A dibatasi khusus pada penurunan rumus tangen selisih langsung dari rumus tangen jumlah; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 7A berada di antara Bab 6 serta 7B.</p>
+  <p>Pemahaman Bab 6 dimanfaatkan pada 7A sebelum berpindah menuju 7B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 7A, yakni membalik tanda pembilang dengan penyebut sehingga hasil kebalikan.</p>
+  <p>Hindari jebakan umum 7A yakni hanya membalik tanda pada pembilang tetapi membiarkan penyebut tetap negatif.</p>
   </details>
   <details>
   <summary><h3>B. Nilai eksak tan 15° = 2 − √3 dari 45°−30°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 7B: Nilai eksak tan 15° = 2 − √3 dari 45°−30° (45°, 30°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 7B membahas merasionali penyebut (√3+1) sehingga memperoleh 2 − √3 ≈ 0,2679 (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 7B: menuntaskan nilai eksak tan 15° = 2 − √3 dari 45°−30° memakai 45° serta 30°.</p>
+  <p>Keberhasilan 7B tampak dari pengerjaan mandiri nilai eksak tan 15° = 2 − √3 dari 45°−30° pada kombinasi 45° dan 30°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 7B: nilai eksak tan 15° = 2 − √3 dari 45°−30° bagi sudut 45° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat membalik tanda pembilang dengan penyebut</li>
+    <li>Fokus utama: merasionali penyebut (√3+1) sehingga memperoleh 2 − √3 ≈ 0,2679</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 45° dan 30° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menghasilkan 2 + √3 akibat membalik tanda sekawan saat rasionalisasi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=45° bersama β=30°; syarat: 1+tan α tan β ≠ 0.</p>
+  <p>Variabel sudut diwakili α=45° terhadap β=30° (derajat); ketentuan: cos α ≠ 0, cos β ≠ 0, dan 1 + tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 45° dan 30°; (ii) operasikan (tan α−tan β)/(1+tan α tan β) sesuai rumus tangen selisih; (iii) verifikasi hasil di 15° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Tahap awal ambil komponen 45°–30°; tahap inti operasikan identitas tangen selisih yakni tan(α−β) = (tan α−tan β)/(1+tan α tan β); tahap penutup validasi di 15° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(45°−30°)=(1,0000−0,5774)/(1+1,0000·0,5774)≈0,2679 (=tan 15°). Uji #35: tan(30°−45°)≈-0,2679.</p>
+  <p>Contoh: tan(45°−30°) = (1,0000 − 0,5774)/(1 + 1,0000·0,5774) ≈ 0,2679, cocok dengan tan 15° ≈ 0,2679. Latihan: hitung nilai tan(30°−45°) dan periksa sifat ganjilnya. Jawab latihan: tan(-15°) ≈ -0,2679.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 7B: hanya nilai eksak tan 15° = 2 − √3 dari 45°−30° (45°/30°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 7B dibatasi khusus pada perhitungan eksak tangen 15° melalui pengurangan 45° dan 30°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 7B yakni 7A; kelanjutannya langsung ke 7C.</p>
+  <p>Posisi materi 7B menghubungkan 7A langsung ke 7C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 7B yaitu membalik tanda pembilang dengan penyebut sehingga hasil kebalikan.</p>
+  <p>Perhatikan galat yang kerap muncul di 7B: menghasilkan 2 + √3 akibat membalik tanda sekawan saat rasionalisasi.</p>
   </details>
   <details>
   <summary><h3>C. Sudut apit dua garis bergradien m1 dan m2</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 7C: Sudut apit dua garis bergradien m1 dan m2 (65°, 25°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 7C membahas menghubungkan m1 = tan 65° dan m2 = tan 25° untuk mencari sudut apit 40° (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 7C ialah pembuktian sudut apit dua garis bergradien m1 dan m2 pada (65°, 25°).</p>
+  <p>Kompetensi yang dituju di 7C ialah pembuktian sudut apit dua garis bergradien m1 dan m2 dengan nilai uji 65°–25°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 7C: sudut apit dua garis bergradien m1 dan m2 bagi sudut 65° dan 25°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat membalik tanda pembilang dengan penyebut</li>
+    <li>Fokus utama: menghubungkan m1 = tan 65° dan m2 = tan 25° untuk mencari sudut apit 40°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 65° dan 25° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa tertukar urutan pengurangan sehingga menghasilkan sudut negatif tanpa nilai mutlak</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (65°) dan β (25°); lingkup: 1+tan α tan β ≠ 0.</p>
+  <p>Argumen sudut bernilai α=65° bersama β=25° dalam derajat baku; batas sah: cos α ≠ 0, cos β ≠ 0, dan 1 + tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 65° serta 25°. Kedua: hitung (tan α−tan β)/(1+tan α tan β) memakai rumus tangen selisih. Ketiga: cek tanda 40° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Langkah pertama siapkan rasio sudut 65° serta 25°. Kedua substitusikan tan(α−β) = (tan α−tan β)/(1+tan α tan β) (identitas tangen selisih). Ketiga cocokkan tanda kuadran 40° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(65°−25°)=(2,1445−0,4663)/(1+2,1445·0,4663)≈0,8391 (=tan 40°). Uji #36: tan(25°−65°)≈-0,8391.</p>
+  <p>Contoh: tan(65°−25°) = (2,1445 − 0,4663)/(1 + 2,1445·0,4663) ≈ 0,8391, cocok dengan tan 40° ≈ 0,8391. Latihan: hitung nilai tan(25°−65°) dan periksa sifat ganjilnya. Jawab latihan: tan(-40°) ≈ -0,8391.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 7C berhenti di sudut apit dua garis bergradien m1 dan m2 (65°, 25°), belum masuk Buku 14.</p>
+  <p>Subbab 7C dibatasi khusus pada penerapan tangen selisih untuk menentukan besar sudut di antara dua garis lurus; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal 7B dipakai 7C sebelum berpindah menuju 7D.</p>
+  <p>Pemahaman 7B dimanfaatkan pada 7C sebelum berpindah menuju 7D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 7C: membalik tanda pembilang dengan penyebut sehingga hasil kebalikan.</p>
+  <p>Hindari jebakan umum 7C yakni tertukar urutan pengurangan sehingga menghasilkan sudut negatif tanpa nilai mutlak.</p>
   </details>
   <details>
   <summary><h3>D. Sifat ganjil tangen pada pertukaran α dan β</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 7D: Sifat ganjil tangen pada pertukaran α dan β (30°, 55°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 7D membahas memastikan tan(29°−54°) bernilai tepat negatif dari tan(54°−29°) (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 7D tampak lewat ketelitian sifat ganjil tangen pada pertukaran α dan β (30° dengan 55°).</p>
+  <p>Keberhasilan 7D tampak dari pengerjaan mandiri sifat ganjil tangen pada pertukaran α dan β pada kombinasi 29° dan 54°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 7D: sifat ganjil tangen pada pertukaran α dan β bagi sudut 30° dan 55°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat membalik tanda pembilang dengan penyebut</li>
+    <li>Fokus utama: memastikan tan(29°−54°) bernilai tepat negatif dari tan(54°−29°)</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 29° dan 54° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menganggap penyebut 1 + tan α tan β ikut berubah tanda saat sudut ditukar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=30° terhadap β=55°; batas: 1+tan α tan β ≠ 0.</p>
+  <p>Variabel sudut diwakili α=29° terhadap β=54° (derajat); ketentuan: cos α ≠ 0, cos β ≠ 0, dan 1 + tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 30° dan 55°; (ii) operasikan (tan α−tan β)/(1+tan α tan β) sesuai rumus tangen selisih; (iii) verifikasi hasil di -25° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>1. Hitung nilai fungsi dasar di 29° dan 54°. 2. Terapkan identitas tangen selisih (tan(α−β) = (tan α−tan β)/(1+tan α tan β)). 3. Periksa tanda akhir pada sudut -25° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(30°−55°)=(0,5774−1,4281)/(1+0,5774·1,4281)≈-0,4663 (=tan -25°). Uji #37: tan(55°−30°)≈0,4663.</p>
+  <p>Contoh: tan(29°−54°) = (0,5543 − 1,3764)/(1 + 0,5543·1,3764) ≈ -0,4663, cocok dengan tan -25° ≈ -0,4663. Latihan: hitung nilai tan(54°−29°) dan periksa sifat ganjilnya. Jawab latihan: tan(25°) ≈ 0,4663.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya sifat ganjil tangen pada pertukaran α dan β (30° vs 55°) dibahas pada 7D, bukan integral kalkulus.</p>
+  <p>Subbab 7D dibatasi khusus pada pemeriksaan sifat antisimetri tangen selisih terhadap urutan kedua sudut; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 7D berada di antara 7C serta 7E.</p>
+  <p>Posisi materi 7D menghubungkan 7C langsung ke 7E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 7D, yakni membalik tanda pembilang dengan penyebut sehingga hasil kebalikan.</p>
+  <p>Perhatikan galat yang kerap muncul di 7D: menganggap penyebut 1 + tan α tan β ikut berubah tanda saat sudut ditukar.</p>
   </details>
   <details>
   <summary><h3>E. Uji numerik tan 105° dari 135°−30°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 7E: Uji numerik tan 105° dari 135°−30° (135°, 30°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 7E membahas menghitung tan 105° memakai nilai tan 135° = −1 dan tan 30° ≈ 0,5774 (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 7E: menuntaskan uji numerik tan 105° dari 135°−30° memakai 135° serta 30°.</p>
+  <p>Kompetensi yang dituju di 7E ialah pembuktian uji numerik tan 105° dari 135°−30° dengan nilai uji 135°–30°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 7E: uji numerik tan 105° dari 135°−30° bagi sudut 135° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat membalik tanda pembilang dengan penyebut</li>
+    <li>Fokus utama: menghitung tan 105° memakai nilai tan 135° = −1 dan tan 30° ≈ 0,5774</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 135° dan 30° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa lupa tanda negatif pada tan 135° yang berada di kuadran II</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=135° bersama β=30°; syarat: 1+tan α tan β ≠ 0.</p>
+  <p>Argumen sudut bernilai α=135° bersama β=30° dalam derajat baku; batas sah: cos α ≠ 0, cos β ≠ 0, dan 1 + tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 135° serta 30°. Kedua: hitung (tan α−tan β)/(1+tan α tan β) memakai rumus tangen selisih. Ketiga: cek tanda 105° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 135° maupun 30°, hitung identitas tangen selisih (tan(α−β) = (tan α−tan β)/(1+tan α tan β)), kemudian uji tanda sudut 105° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(135°−30°)=(-1,0000−0,5774)/(1+-1,0000·0,5774)≈-3,7321 (=tan 105°). Uji #38: tan(30°−135°)≈3,7321.</p>
+  <p>Contoh: tan(135°−30°) = (-1,0000 − 0,5774)/(1 + -1,0000·0,5774) ≈ -3,7321, cocok dengan tan 105° ≈ -3,7321. Latihan: hitung nilai tan(30°−135°) dan periksa sifat ganjilnya. Jawab latihan: tan(-105°) ≈ 3,7321.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 7E: hanya uji numerik tan 105° dari 135°−30° (135°/30°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 7E dibatasi khusus pada evaluasi tangen sudut tumpul 105° lewat selisih 135° dikurangi 30°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 7E yakni 7D; kelanjutannya langsung ke Bab 8.</p>
+  <p>Pemahaman 7D dimanfaatkan pada 7E sebelum berpindah menuju Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 7E yaitu membalik tanda pembilang dengan penyebut sehingga hasil kebalikan.</p>
+  <p>Hindari jebakan umum 7E yakni lupa tanda negatif pada tan 135° yang berada di kuadran II.</p>
   </details>
 </details>
 <details>
@@ -995,153 +995,153 @@
 
   <details>
   <summary><h3>A. Konstruksi dua segitiga siku-siku bersusun (α di bawah β)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 8A: Konstruksi dua segitiga siku-siku bersusun (α di bawah β) (32°, 24°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 8A membahas menyusun dua segitiga bersudut lancip saling menempel dengan sisi miring sepuluh satuan (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 8A: cek tanda maupun besaran konstruksi dua segitiga siku-siku bersusun (α di bawah β) sudut 32°–24°.</p>
+  <p>Setelah mempelajari 8A, pembaca mampu memverifikasi tanda dan besaran konstruksi dua segitiga siku-siku bersusun (α di bawah β) (32°, 24°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 8A: konstruksi dua segitiga siku-siku bersusun (α di bawah β) bagi sudut 32° dan 24°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat lupa faktor ½ atau salah memproyeksikan </li>
+    <li>Fokus utama: menyusun dua segitiga bersudut lancip saling menempel dengan sisi miring sepuluh satuan</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 32° dan 24° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa menganggap kedua sisi tegak segitiga bertumpuk sejajar sumbu koordinat yang sama</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=32° dan β=24° (sisi apit 10).</p>
+  <p>Digunakan pasangan bilangan real α=32° dan β=24°; syarat berlaku: segitiga dengan dua sisi apit 10 satuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 32°–24°; tahap inti terapkan luas segitiga gabungan yakni ½·r₁·r₂·sin(α+β); tahap akhir uji kuadran 56° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>1. Hitung nilai fungsi dasar di 32° dan 24°. 2. Terapkan rumus luas segitiga gabungan (L = ½·r₁·r₂·sin(α+β)). 3. Periksa tanda akhir pada sudut 56° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>L=50·0,8290≈41,4519 satuan luas. Uji #39: jika r=6 maka L≈14,9227.</p>
+  <p>Contoh: L = ½·10·10·sin(32°+24°) = 50·0,8290 ≈ 41,4519 satuan luas. Latihan: hitung luas segitiga tersebut bila kedua sisi apit diperkecil menjadi 6 satuan. Jawab latihan: L = 18·sin 56° ≈ 14,9227 satuan luas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 8A: konstruksi dua segitiga siku-siku bersusun (α di bawah β) sudut 32° dan 24°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 8A dibatasi khusus pada penataan diagram geometris untuk visualisasi sudut gabungan 56°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 8A: meneruskan Bab 7 guna menyiapkan 8B.</p>
+  <p>Bagian 8A merangkai konsep Bab 7 menjadi bekal untuk 8B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 8A ialah lupa faktor ½ atau salah memproyeksikan tinggi.</p>
+  <p>Kesilapan berulang pada 8A adalah menganggap kedua sisi tegak segitiga bertumpuk sejajar sumbu koordinat yang sama.</p>
   </details>
   <details>
   <summary><h3>B. Menghitung tinggi total sebagai sin(α+β)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 8B: Menghitung tinggi total sebagai sin(α+β) (28°, 36°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 8B membahas memecah tinggi total menjadi segmen bawah dan segmen proyeksi segitiga atas (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai menghitung tinggi total sebagai sin(α+β) (uji 28°, 36°) di 8B.</p>
+  <p>Pembelajar sanggup menerapkan menghitung tinggi total sebagai sin(α+β) untuk sudut 28° dan 36° pada subbab 8B.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 8B: menghitung tinggi total sebagai sin(α+β) bagi sudut 28° dan 36°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat lupa faktor ½ atau salah memproyeksikan </li>
+    <li>Fokus utama: memecah tinggi total menjadi segmen bawah dan segmen proyeksi segitiga atas</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 28° dan 36° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa memakai cos α pada kedua segmen tanpa membedakan sudut yang berhadapan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=28° serta β=36° (sisi apit 10).</p>
+  <p>Dua sudut uji ditetapkan α=28° dan β=36° pada lingkaran satuan; syarat: segitiga dengan dua sisi apit 10 satuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 28° maupun 36°, uraikan lewat luas segitiga gabungan (½·r₁·r₂·sin(α+β)), kemudian periksa tanda 64° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 28° maupun 36°, hitung rumus luas segitiga gabungan (L = ½·r₁·r₂·sin(α+β)), kemudian uji tanda sudut 64° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>L=50·0,8988≈44,9397 satuan luas. Uji #40: jika r=6 maka L≈16,1783.</p>
+  <p>Contoh: L = ½·10·10·sin(28°+36°) = 50·0,8988 ≈ 44,9397 satuan luas. Latihan: hitung luas segitiga tersebut bila kedua sisi apit diperkecil menjadi 6 satuan. Jawab latihan: L = 18·sin 64° ≈ 16,1783 satuan luas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 8B terbatas menghitung tinggi total sebagai sin(α+β) (28°, 36°); sudut ganda di Buku 12.</p>
+  <p>Subbab 8B dibatasi khusus pada pembacaan tinggi proyeksi vertikal untuk menurunkan rumus sinus jumlah; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari 8A, 8B membuka jalur menuju 8C.</p>
+  <p>Subbab 8B bertumpu pada 8A dan menjembatani pembaca menuju 8C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 8B: lupa faktor ½ atau salah memproyeksikan tinggi.</p>
+  <p>Waspadai kekeliruan pada 8B, yaitu memakai cos α pada kedua segmen tanpa membedakan sudut yang berhadapan.</p>
   </details>
   <details>
   <summary><h3>C. Menghitung alas bersih sebagai cos(α+β)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 8C: Menghitung alas bersih sebagai cos(α+β) (28°, 36°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 8C membahas mengurangkan panjang alas segitiga kecil dari alas segitiga dasar (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah menghitung alas bersih sebagai cos(α+β) bagi 28° dan 36° (8C).</p>
+  <p>Setelah mempelajari 8C, pembaca mampu memverifikasi tanda dan besaran menghitung alas bersih sebagai cos(α+β) (28°, 36°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 8C: menghitung alas bersih sebagai cos(α+β) bagi sudut 28° dan 36°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: mengurangkan panjang alas segitiga kecil dari alas segitiga dasar</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 28° dan 36° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa menjumlahkan kedua segmen alas sehingga memperoleh nilai lebih besar dari satu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=28°, β=36° dengan α, β real.</p>
+  <p>Digunakan pasangan bilangan real α=28° dan β=36°; syarat berlaku: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 28°–36°; tahap inti terapkan rumus kosinus jumlah yakni cos α cos β − sin α sin β; tahap akhir uji kuadran 64° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Urutan hitung: (i) catat nilai di 28° dan 36°; (ii) jalankan cos(α+β) = cos α cos β − sin α sin β sesuai identitas kosinus jumlah; (iii) cek kuadran 64° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(28°+36°)=(0,8829)(0,8090)−(0,4695)(0,5878)≈0,4384 (=cos 64°). Uji #41: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(28°+36°) = (0,8829)(0,8090) − (0,4695)(0,5878) ≈ 0,4384, cocok dengan cos 64° ≈ 0,4384. Latihan: verifikasi konsistensi hasil dengan menghitung sin²64° + cos²64°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 8C mencakup menghitung alas bersih sebagai cos(α+β) 28° serta 36°; produktif di Buku 13.</p>
+  <p>Subbab 8C dibatasi khusus pada pembacaan proyeksi horizontal untuk menurunkan rumus kosinus jumlah; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 8C menyambungkan 8B dengan 8D.</p>
+  <p>Bagian 8C merangkai konsep 8B menjadi bekal untuk 8D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 8C berupa menaruh tanda tambah di tengah sehingga menjadi cos -8°.</p>
+  <p>Kesilapan berulang pada 8C adalah menjumlahkan kedua segmen alas sehingga memperoleh nilai lebih besar dari satu.</p>
   </details>
   <details>
   <summary><h3>D. Bukti alternatif memakai luas segitiga ½ab sin C</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 8D: Bukti alternatif memakai luas segitiga ½ab sin C (40°, 22°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 8D membahas menyamakan luas segitiga besar dengan jumlah luas dua segitiga bagian (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 8D: cek tanda maupun besaran bukti alternatif memakai luas segitiga ½ab sin c sudut 40°–22°.</p>
+  <p>Pembelajar sanggup menerapkan bukti alternatif memakai luas segitiga ½ab sin c untuk sudut 41° dan 23° pada subbab 8D.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 8D: bukti alternatif memakai luas segitiga ½ab sin c bagi sudut 40° dan 22°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat lupa faktor ½ atau salah memproyeksikan </li>
+    <li>Fokus utama: menyamakan luas segitiga besar dengan jumlah luas dua segitiga bagian</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 41° dan 23° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa melupakan faktor setengah pada salah satu ruas persamaan luas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=40° dan β=22° (sisi apit 10).</p>
+  <p>Dua sudut uji ditetapkan α=41° dan β=23° pada lingkaran satuan; syarat: segitiga dengan dua sisi apit 10 satuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 40° maupun 22°, uraikan lewat luas segitiga gabungan (½·r₁·r₂·sin(α+β)), kemudian periksa tanda 62° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Mula-mula evaluasi sudut 41° beserta 23°, lalu masukkan ke rumus luas segitiga gabungan (L = ½·r₁·r₂·sin(α+β)), dan pastikan kewajaran di 64° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>L=50·0,8829≈44,1474 satuan luas. Uji #42: jika r=6 maka L≈15,8931.</p>
+  <p>Contoh: L = ½·10·10·sin(41°+23°) = 50·0,8988 ≈ 44,9397 satuan luas. Latihan: hitung luas segitiga tersebut bila kedua sisi apit diperkecil menjadi 6 satuan. Jawab latihan: L = 18·sin 64° ≈ 16,1783 satuan luas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 8D: bukti alternatif memakai luas segitiga ½ab sin c sudut 40° dan 22°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 8D dibatasi khusus pada penurunan identitas sinus jumlah dengan metode kesamaan luas dua bagian; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 8D: meneruskan 8C guna menyiapkan 8E.</p>
+  <p>Subbab 8D bertumpu pada 8C dan menjembatani pembaca menuju 8E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 8D ialah lupa faktor ½ atau salah memproyeksikan tinggi.</p>
+  <p>Waspadai kekeliruan pada 8D, yaitu melupakan faktor setengah pada salah satu ruas persamaan luas.</p>
   </details>
   <details>
   <summary><h3>E. Adaptasi diagram persegi panjang untuk kasus selisih α−β</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 8E: Adaptasi diagram persegi panjang untuk kasus selisih α−β (58°, 26°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 8E membahas membungkus dua segitiga di dalam persegi panjang bantu untuk melihat selisih tinggi (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai adaptasi diagram persegi panjang untuk kasus selisih α−β (uji 58°, 26°) di 8E.</p>
+  <p>Setelah mempelajari 8E, pembaca mampu memverifikasi tanda dan besaran adaptasi diagram persegi panjang untuk kasus selisih α−β (58°, 26°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 8E: adaptasi diagram persegi panjang untuk kasus selisih α−β bagi sudut 58° dan 26°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat tanda tengah tertukar menjadi tambah seh</li>
+    <li>Fokus utama: membungkus dua segitiga di dalam persegi panjang bantu untuk melihat selisih tinggi</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 58° dan 26° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa tertukar antara panjang sisi miring persegi panjang dan proyeksi alasnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=58° serta β=26° (bilangan real).</p>
+  <p>Digunakan pasangan bilangan real α=58° dan β=26°; syarat berlaku: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 58°–26°; tahap inti terapkan rumus sinus selisih yakni sin α cos β − cos α sin β; tahap akhir uji kuadran 32° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Tahap awal ambil komponen 58°–26°; tahap inti operasikan identitas sinus selisih yakni sin(α−β) = sin α cos β − cos α sin β; tahap penutup validasi di 32° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(58°−26°)=(0,8480)(0,8988)−(0,5299)(0,4384)≈0,5299 (=sin 32°). Uji #43: sin(26°−58°)≈-0,5299.</p>
+  <p>Contoh: sin(58°−26°) = (0,8480)(0,8988) − (0,5299)(0,4384) ≈ 0,5299, cocok dengan sin 32° ≈ 0,5299. Latihan: tentukan nilai sin(26°−58°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(-32°) ≈ -0,5299.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 8E terbatas adaptasi diagram persegi panjang untuk kasus selisih α−β (58°, 26°); sudut ganda di Buku 12.</p>
+  <p>Subbab 8E dibatasi khusus pada rekonstruksi geometris rumus sinus selisih untuk pasangan 58° dan 26°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari 8D, 8E membuka jalur menuju 8F.</p>
+  <p>Bagian 8E merangkai konsep 8D menjadi bekal untuk 8F.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 8E: tanda tengah tertukar menjadi tambah sehingga keluar sin 84°.</p>
+  <p>Kesilapan berulang pada 8E adalah tertukar antara panjang sisi miring persegi panjang dan proyeksi alasnya.</p>
   </details>
   <details>
   <summary><h3>F. Keterbatasan gambar sudut lancip dan perluasan kuadran</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 8F: Keterbatasan gambar sudut lancip dan perluasan kuadran (125°, 40°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 8F membahas menjelaskan mengapa bukti segitiga hanya sah pada kuadran I sebelum diperluas ke lingkaran satuan (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah keterbatasan gambar sudut lancip dan perluasan kuadran bagi 125° dan 40° (8F).</p>
+  <p>Pembelajar sanggup menerapkan keterbatasan gambar sudut lancip dan perluasan kuadran untuk sudut 125° dan 40° pada subbab 8F.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 8F: keterbatasan gambar sudut lancip dan perluasan kuadran bagi sudut 125° dan 40°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat mengurangkan suku alih-alih menjumlahkan</li>
+    <li>Fokus utama: menjelaskan mengapa bukti segitiga hanya sah pada kuadran I sebelum diperluas ke lingkaran satuan</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 125° dan 40° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa menganggap konstruksi segitiga siku-siku langsung berlaku untuk sudut tumpul</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=125°, β=40° dengan lingkaran satuan.</p>
+  <p>Dua sudut uji ditetapkan α=125° dan β=40° pada lingkaran satuan; syarat: titik pada lingkaran satuan berjari-jari 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 125° maupun 40°, uraikan lewat rumus kosinus selisih (cos α cos β + sin α sin β), kemudian periksa tanda 85° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Langkah pertama siapkan rasio sudut 125° serta 40°. Kedua substitusikan cos(α−β) = cos α cos β + sin α sin β (identitas kosinus selisih). Ketiga cocokkan tanda kuadran 85° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(125°−40°)=(-0,5736)(0,7660)+(0,8192)(0,6428)≈0,0872 (=cos 85°). Uji #44: cos 165°≈-0,9659.</p>
+  <p>Contoh: cos(125°−40°) = (-0,5736)(0,7660) + (0,8192)(0,6428) ≈ 0,0872, cocok dengan cos 85° ≈ 0,0872. Latihan: hitung pula nilai cos(125°+40°) dengan ketelitian empat desimal. Jawab latihan: cos 165° ≈ -0,9659.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 8F mencakup keterbatasan gambar sudut lancip dan perluasan kuadran 125° serta 40°; produktif di Buku 13.</p>
+  <p>Subbab 8F dibatasi khusus pada batasan metode diagram dan transisi ke bukti koordinat lingkaran satuan; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 8F menyambungkan 8E dengan Bab 9.</p>
+  <p>Subbab 8F bertumpu pada 8E dan menjembatani pembaca menuju Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 8F berupa mengurangkan suku alih-alih menjumlahkan sesuai bukti jarak tali busur.</p>
+  <p>Waspadai kekeliruan pada 8F, yaitu menganggap konstruksi segitiga siku-siku langsung berlaku untuk sudut tumpul.</p>
   </details>
 </details>
 <details>
@@ -1150,258 +1150,258 @@
 
   <details>
   <summary><h3>A. Strategi dekomposisi sudut menjadi pasangan istimewa</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 9A: Strategi dekomposisi sudut menjadi pasangan istimewa (120°, 45°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 9A membahas memilih pasangan sudut yang memiliki nilai akar sederhana di kuadran I–II (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 9A ialah pembuktian strategi dekomposisi sudut menjadi pasangan istimewa pada (120°, 45°).</p>
+  <p>Target utama 9A: menuntaskan analisis strategi dekomposisi sudut menjadi pasangan istimewa berdasarkan sudut 120° terhadap 45°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 9A: strategi dekomposisi sudut menjadi pasangan istimewa bagi sudut 120° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 120°+sin 45°≈1,573</li>
+    <li>Fokus utama: memilih pasangan sudut yang memiliki nilai akar sederhana di kuadran I–II</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 120° dan 45° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa memecah sudut menjadi pasangan yang justru tidak istimewa seperti 100° dan 65°</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (120°) dan β (45°); lingkup: semua real.</p>
+  <p>Pada model koordinat bidang, tetapkan α=120° dan β=45° dengan syarat seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 120° beserta 45°. Lanjut substitusi sin α cos β + cos α sin β (rumus sinus jumlah). Tutup dengan cek sudut 165° (Abramson, 2015, Bab 9.2).</p>
+  <p>Tahap awal ambil komponen 120°–45°; tahap inti operasikan identitas sinus jumlah yakni sin(α+β) = sin α cos β + cos α sin β; tahap penutup validasi di 165° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(120°+45°)=(0,8660)(0,7071)+(-0,5000)(0,7071)≈0,2588 (=sin 165°). Uji #45: cos 165°≈-0,9659.</p>
+  <p>Contoh: sin(120°+45°) = (0,8660)(0,7071) + (-0,5000)(0,7071) ≈ 0,2588, cocok dengan sin 165° ≈ 0,2588. Latihan: hitung nilai cos(120°+45°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 165°. Jawab latihan: cos 165° ≈ -0,9659.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 9A berhenti di strategi dekomposisi sudut menjadi pasangan istimewa (120°, 45°), belum masuk Buku 14.</p>
+  <p>Subbab 9A dibatasi khusus pada kriteria pemilihan dekomposisi paling ringkas untuk sudut kelipatan 15°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal Bab 8 dipakai 9A sebelum berpindah menuju 9B.</p>
+  <p>Keterkaitan 9A: meneruskan bahasan Bab 8 sekaligus menyiapkan 9B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 9A: linearisasi salah sin 120°+sin 45°≈1,5731.</p>
+  <p>Cermati potensi salah langkah 9A: memecah sudut menjadi pasangan yang justru tidak istimewa seperti 100° dan 65°.</p>
   </details>
   <details>
   <summary><h3>B. Nilai eksak sin 165° dari 135°+30°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 9B: Nilai eksak sin 165° dari 135°+30° (135°, 30°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 9B membahas menggabungkan sin 135° = √2/2 dan cos 135° = −√2/2 dengan sudut 30° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 9B tampak lewat ketelitian nilai eksak sin 165° dari 135°+30° (135° dengan 30°).</p>
+  <p>Sasaran 9B melatih ketepatan menghitung nilai eksak sin 165° dari 135°+30° memakai pasangan 135° serta 30°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 9B: nilai eksak sin 165° dari 135°+30° bagi sudut 135° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 135°+sin 30°≈1,207</li>
+    <li>Fokus utama: menggabungkan sin 135° = √2/2 dan cos 135° = −√2/2 dengan sudut 30°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 135° dan 30° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa menulis tanda negatif pada sin 135° padahal kuadran II bernilai positif</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=135° terhadap β=30°; batas: semua real.</p>
+  <p>Notasi memakai ukuran derajat α (135°) serta β (30°); ketentuan domain: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 135° dan 30°. 2. Masukkan ke rumus sinus jumlah: sin α cos β + cos α sin β. 3. Jumlahkan suku lalu validasi kuadran 165° (Abramson, 2015, Bab 9.2).</p>
+  <p>Langkah pertama siapkan rasio sudut 135° serta 30°. Kedua substitusikan sin(α+β) = sin α cos β + cos α sin β (identitas sinus jumlah). Ketiga cocokkan tanda kuadran 165° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(135°+30°)=(0,7071)(0,8660)+(-0,7071)(0,5000)≈0,2588 (=sin 165°). Uji #46: cos 165°≈-0,9659.</p>
+  <p>Contoh: sin(135°+30°) = (0,7071)(0,8660) + (-0,7071)(0,5000) ≈ 0,2588, cocok dengan sin 165° ≈ 0,2588. Latihan: hitung nilai cos(135°+30°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 165°. Jawab latihan: cos 165° ≈ -0,9659.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya nilai eksak sin 165° dari 135°+30° (135° vs 30°) dibahas pada 9B, bukan integral kalkulus.</p>
+  <p>Subbab 9B dibatasi khusus pada evaluasi bentuk akar eksak sinus 165° lewat penjumlahan 135° dan 30°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 9B berada di antara 9A serta 9C.</p>
+  <p>Prasyarat langsung 9B ialah 9A, lalu alur berlanjut ke 9C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 9B, yakni linearisasi salah sin 135°+sin 30°≈1,2071.</p>
+  <p>Kesalahan khas di 9B berupa menulis tanda negatif pada sin 135° padahal kuadran II bernilai positif.</p>
   </details>
   <details>
   <summary><h3>C. Nilai eksak cos 255° dari 210°+45°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 9C: Nilai eksak cos 255° dari 210°+45° (210°, 45°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 9C membahas menentukan nilai negatif kosinus di kuadran III menggunakan sudut acuan 30° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 9C: menuntaskan nilai eksak cos 255° dari 210°+45° memakai 210° serta 45°.</p>
+  <p>Target utama 9C: menuntaskan analisis nilai eksak cos 255° dari 210°+45° berdasarkan sudut 210° terhadap 45°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 9C: nilai eksak cos 255° dari 210°+45° bagi sudut 210° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: menentukan nilai negatif kosinus di kuadran III menggunakan sudut acuan 30°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 210° dan 45° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa salah menuliskan cos 210° sebagai positif sehingga membalik tanda hasil</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=210° bersama β=45°; syarat: α, β real.</p>
+  <p>Pada model koordinat bidang, tetapkan α=210° dan β=45° dengan syarat seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 210° beserta 45°. Lanjut substitusi cos α cos β − sin α sin β (rumus kosinus jumlah). Tutup dengan cek sudut 255° (Abramson, 2015, Bab 9.2).</p>
+  <p>1. Hitung nilai fungsi dasar di 210° dan 45°. 2. Terapkan identitas kosinus jumlah (cos(α+β) = cos α cos β − sin α sin β). 3. Periksa tanda akhir pada sudut 255° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(210°+45°)=(-0,8660)(0,7071)−(-0,5000)(0,7071)≈-0,2588 (=cos 255°). Uji #47: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(210°+45°) = (-0,8660)(0,7071) − (-0,5000)(0,7071) ≈ -0,2588, cocok dengan cos 255° ≈ -0,2588. Latihan: verifikasi konsistensi hasil dengan menghitung sin²255° + cos²255°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 9C: hanya nilai eksak cos 255° dari 210°+45° (210°/45°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 9C dibatasi khusus pada evaluasi nilai eksak kosinus 255° dari penjumlahan 210° dan 45°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 9C yakni 9B; kelanjutannya langsung ke 9D.</p>
+  <p>Keterkaitan 9C: meneruskan bahasan 9B sekaligus menyiapkan 9D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 9C yaitu menaruh tanda tambah di tengah sehingga menjadi cos 165°.</p>
+  <p>Cermati potensi salah langkah 9C: salah menuliskan cos 210° sebagai positif sehingga membalik tanda hasil.</p>
   </details>
   <details>
   <summary><h3>D. Nilai eksak tan 165° dari 120°+45°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 9D: Nilai eksak tan 165° dari 120°+45° (120°, 45°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 9D membahas memperoleh nilai negatif tan 165° = √3 − 2 setelah merasionalkan penyebut (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 9D ialah pembuktian nilai eksak tan 165° dari 120°+45° pada (120°, 45°).</p>
+  <p>Sasaran 9D melatih ketepatan menghitung nilai eksak tan 165° dari 120°+45° memakai pasangan 120° serta 45°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 9D: nilai eksak tan 165° dari 120°+45° bagi sudut 120° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat mengabaikan syarat penyebut tak nol keti</li>
+    <li>Fokus utama: memperoleh nilai negatif tan 165° = √3 − 2 setelah merasionalkan penyebut</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 120° dan 45° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa lupa tanda negatif pada tan 120° di kuadran II</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (120°) dan β (45°); lingkup: 1−tan α tan β ≠ 0.</p>
+  <p>Notasi memakai ukuran derajat α (120°) serta β (45°); ketentuan domain: cos α ≠ 0, cos β ≠ 0, dan 1 − tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 120° dan 45°. 2. Masukkan ke rumus tangen jumlah: (tan α+tan β)/(1−tan α tan β). 3. Jumlahkan suku lalu validasi kuadran 165° (Abramson, 2015, Bab 9.2).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 120° maupun 45°, hitung identitas tangen jumlah (tan(α+β) = (tan α+tan β)/(1−tan α tan β)), kemudian uji tanda sudut 165° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(120°+45°)=(-1,7321+1,0000)/(1−-1,7321·1,0000)≈-0,2679 (=tan 165°). Uji #48: cot 165°≈-3,7321.</p>
+  <p>Contoh: tan(120°+45°) = (-1,7321 + 1,0000)/(1 − -1,7321·1,0000) ≈ -0,2679, cocok dengan tan 165° ≈ -0,2679. Latihan: tentukan nilai kebalikannya cot 165° dalam empat angka desimal. Jawab latihan: cot 165° ≈ -3,7321.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 9D berhenti di nilai eksak tan 165° dari 120°+45° (120°, 45°), belum masuk Buku 14.</p>
+  <p>Subbab 9D dibatasi khusus pada perhitungan bentuk akar eksak tangen 165° melalui 120° ditambah 45°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal 9C dipakai 9D sebelum berpindah menuju 9E.</p>
+  <p>Prasyarat langsung 9D ialah 9C, lalu alur berlanjut ke 9E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 9D: mengabaikan syarat penyebut tak nol ketika α+β mendekati 90°.</p>
+  <p>Kesalahan khas di 9D berupa lupa tanda negatif pada tan 120° di kuadran II.</p>
   </details>
   <details>
   <summary><h3>E. Memilih dekomposisi paling ringkas untuk 285°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 9E: Memilih dekomposisi paling ringkas untuk 285° (240°, 45°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 9E membahas menentukan nilai negatif sinus 285° di kuadran IV memakai pasangan 240°+45° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 9E tampak lewat ketelitian memilih dekomposisi paling ringkas untuk 285° (240° dengan 45°).</p>
+  <p>Target utama 9E: menuntaskan analisis memilih dekomposisi paling ringkas untuk 285° berdasarkan sudut 240° terhadap 45°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 9E: memilih dekomposisi paling ringkas untuk 285° bagi sudut 240° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 240°+sin 45°≈-0,15</li>
+    <li>Fokus utama: menentukan nilai negatif sinus 285° di kuadran IV memakai pasangan 240°+45°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 240° dan 45° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengira sinus bernilai positif di kuadran IV</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=240° terhadap β=45°; batas: semua real.</p>
+  <p>Pada model koordinat bidang, tetapkan α=240° dan β=45° dengan syarat seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 240° beserta 45°. Lanjut substitusi sin α cos β + cos α sin β (rumus sinus jumlah). Tutup dengan cek sudut 285° (Abramson, 2015, Bab 9.2).</p>
+  <p>Urutan hitung: (i) catat nilai di 240° dan 45°; (ii) jalankan sin(α+β) = sin α cos β + cos α sin β sesuai identitas sinus jumlah; (iii) cek kuadran 285° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(240°+45°)=(-0,8660)(0,7071)+(-0,5000)(0,7071)≈-0,9659 (=sin 285°). Uji #49: cos 285°≈0,2588.</p>
+  <p>Contoh: sin(240°+45°) = (-0,8660)(0,7071) + (-0,5000)(0,7071) ≈ -0,9659, cocok dengan sin 285° ≈ -0,9659. Latihan: hitung nilai cos(240°+45°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 285°. Jawab latihan: cos 285° ≈ 0,2588.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya memilih dekomposisi paling ringkas untuk 285° (240° vs 45°) dibahas pada 9E, bukan integral kalkulus.</p>
+  <p>Subbab 9E dibatasi khusus pada evaluasi sinus 285° dengan membandingkan dekomposisi kuadran III dan I; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 9E berada di antara 9D serta Bab 10.</p>
+  <p>Keterkaitan 9E: meneruskan bahasan 9D sekaligus menyiapkan Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 9E, yakni linearisasi salah sin 240°+sin 45°≈-0,1589.</p>
+  <p>Cermati potensi salah langkah 9E: mengira sinus bernilai positif di kuadran IV.</p>
   </details>
 </details>
 <details>
 <summary><h2>Bab 10: Menyusun tabel nilai baru</h2></summary>
-<p><strong>Catatan:</strong> Menyusun tabel nilai eksak dan hampiran empat desimal kelipatan 15° pada selang satu putaran dengan cek simetri.</p>
+<p><strong>Catatan:</strong> Menyusun tabel nilai eksak dan hampiran empat desimal kelipatan 15° pada selang satu putaran dengan pemeriksaan simetri.</p>
 
   <details>
   <summary><h3>A. Menetapkan baris dasar 15° dan 75° di kuadran I</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 10A: Menetapkan baris dasar 15° dan 75° di kuadran I (45°, 30°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 10A membahas mencatat pola pembulatan empat desimal yang konsisten sebagai acuan tabel (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah menetapkan baris dasar 15° dan 75° di kuadran i bagi 45° dan 30° (10A).</p>
+  <p>Pembelajar sanggup menerapkan menetapkan baris dasar 15° dan 75° di kuadran i untuk sudut 47° dan 32° pada subbab 10A.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 10A: menetapkan baris dasar 15° dan 75° di kuadran i bagi sudut 45° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat tanda tengah tertukar menjadi tambah seh</li>
+    <li>Fokus utama: mencatat pola pembulatan empat desimal yang konsisten sebagai acuan tabel</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 47° dan 32° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa mencampur ketelitian dua desimal dengan empat desimal dalam satu tabel</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=45°, β=30° dengan bilangan real.</p>
+  <p>Dua sudut uji ditetapkan α=47° dan β=32° pada lingkaran satuan; syarat: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 45° dan 30°; (ii) operasikan sin α cos β − cos α sin β sesuai rumus sinus selisih; (iii) verifikasi hasil di 15° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Urutan hitung: (i) catat nilai di 47° dan 32°; (ii) jalankan sin(α−β) = sin α cos β − cos α sin β sesuai identitas sinus selisih; (iii) cek kuadran 15° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(45°−30°)=(0,7071)(0,8660)−(0,7071)(0,5000)≈0,2588 (=sin 15°). Uji #50: sin(30°−45°)≈-0,2588.</p>
+  <p>Contoh: sin(47°−32°) = (0,7314)(0,8480) − (0,6820)(0,5299) ≈ 0,2588, cocok dengan sin 15° ≈ 0,2588. Latihan: tentukan nilai sin(32°−47°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(-15°) ≈ -0,2588.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 10A mencakup menetapkan baris dasar 15° dan 75° di kuadran i 45° serta 30°; produktif di Buku 13.</p>
+  <p>Subbab 10A dibatasi khusus pada penyusunan format baku baris pertama tabel sudut kelipatan 15°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 10A menyambungkan Bab 9 dengan 10B.</p>
+  <p>Subbab 10A bertumpu pada Bab 9 dan menjembatani pembaca menuju 10B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 10A berupa tanda tengah tertukar menjadi tambah sehingga keluar sin 75°.</p>
+  <p>Waspadai kekeliruan pada 10A, yaitu mencampur ketelitian dua desimal dengan empat desimal dalam satu tabel.</p>
   </details>
   <details>
   <summary><h3>B. Mengisi kelipatan 15° kuadran II (105° dan 165°)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 10B: Mengisi kelipatan 15° kuadran II (105° dan 165°) (60°, 45°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 10B membahas menerapkan aturan tanda ASTC agar nilai kosinus di kuadran II bertanda negatif (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 10B: cek tanda maupun besaran mengisi kelipatan 15° kuadran ii (105° dan 165°) sudut 60°–45°.</p>
+  <p>Setelah mempelajari 10B, pembaca mampu memverifikasi tanda dan besaran mengisi kelipatan 15° kuadran ii (105° dan 165°) (61°, 44°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 10B: mengisi kelipatan 15° kuadran ii (105° dan 165°) bagi sudut 60° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: menerapkan aturan tanda ASTC agar nilai kosinus di kuadran II bertanda negatif</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 61° dan 44° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menyalin mentah nilai kuadran I tanpa mengubah tanda kosinus dan tangen</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=60° dan β=45° (α, β real).</p>
+  <p>Digunakan pasangan bilangan real α=61° dan β=44°; syarat berlaku: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 60° serta 45°. Kedua: hitung cos α cos β − sin α sin β memakai rumus kosinus jumlah. Ketiga: cek tanda 105° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Mula-mula evaluasi sudut 61° beserta 44°, lalu masukkan ke identitas kosinus jumlah (cos(α+β) = cos α cos β − sin α sin β), dan pastikan kewajaran di 105° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(60°+45°)=(0,5000)(0,7071)−(0,8660)(0,7071)≈-0,2588 (=cos 105°). Uji #51: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(61°+44°) = (0,4848)(0,7193) − (0,8746)(0,6947) ≈ -0,2588, cocok dengan cos 105° ≈ -0,2588. Latihan: verifikasi konsistensi hasil dengan menghitung sin²105° + cos²105°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 10B: mengisi kelipatan 15° kuadran ii (105° dan 165°) sudut 60° dan 45°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 10B dibatasi khusus pada pengisian kolom sinus dan kosinus untuk sudut 105° serta 165°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 10B: meneruskan 10A guna menyiapkan 10C.</p>
+  <p>Bagian 10B merangkai konsep 10A menjadi bekal untuk 10C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 10B ialah menaruh tanda tambah di tengah sehingga menjadi cos 15°.</p>
+  <p>Kesilapan berulang pada 10B adalah menyalin mentah nilai kuadran I tanpa mengubah tanda kosinus dan tangen.</p>
   </details>
   <details>
   <summary><h3>C. Mengisi kelipatan 15° kuadran III (195° dan 255°)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 10C: Mengisi kelipatan 15° kuadran III (195° dan 255°) (180°, 75°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 10C membahas memanfaatkan relasi 180° ditambah sudut lancip sehingga sinus dan kosinus negatif (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai mengisi kelipatan 15° kuadran iii (195° dan 255°) (uji 180°, 75°) di 10C.</p>
+  <p>Pembelajar sanggup menerapkan mengisi kelipatan 15° kuadran iii (195° dan 255°) untuk sudut 180° dan 75° pada subbab 10C.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 10C: mengisi kelipatan 15° kuadran iii (195° dan 255°) bagi sudut 180° dan 75°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat linearisasi salah sin 180°+sin 75°≈0,965</li>
+    <li>Fokus utama: memanfaatkan relasi 180° ditambah sudut lancip sehingga sinus dan kosinus negatif</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 180° dan 75° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa membiarkan nilai sinus positif ketika sudut sudah memasuki kuadran III</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=180° serta β=75° (semua real).</p>
+  <p>Dua sudut uji ditetapkan α=180° dan β=75° pada lingkaran satuan; syarat: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 180° dan 75°; (ii) operasikan sin α cos β + cos α sin β sesuai rumus sinus jumlah; (iii) verifikasi hasil di 255° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Tahap awal ambil komponen 180°–75°; tahap inti operasikan identitas sinus jumlah yakni sin(α+β) = sin α cos β + cos α sin β; tahap penutup validasi di 255° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(180°+75°)=(0,0000)(0,2588)+(-1,0000)(0,9659)≈-0,9659 (=sin 255°). Uji #52: cos 255°≈-0,2588.</p>
+  <p>Contoh: sin(180°+75°) = (0,0000)(0,2588) + (-1,0000)(0,9659) ≈ -0,9659, cocok dengan sin 255° ≈ -0,9659. Latihan: hitung nilai cos(180°+75°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 255°. Jawab latihan: cos 255° ≈ -0,2588.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 10C terbatas mengisi kelipatan 15° kuadran iii (195° dan 255°) (180°, 75°); sudut ganda di Buku 12.</p>
+  <p>Subbab 10C dibatasi khusus pada pengisian baris sudut 195° dan 255° memakai pergeseran 180°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari 10B, 10C membuka jalur menuju 10D.</p>
+  <p>Subbab 10C bertumpu pada 10B dan menjembatani pembaca menuju 10D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 10C: linearisasi salah sin 180°+sin 75°≈0,9659.</p>
+  <p>Waspadai kekeliruan pada 10C, yaitu membiarkan nilai sinus positif ketika sudut sudah memasuki kuadran III.</p>
   </details>
   <details>
   <summary><h3>D. Mengisi kelipatan 15° kuadran IV (285° dan 345°)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 10D: Mengisi kelipatan 15° kuadran IV (285° dan 345°) (360°, 15°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 10D membahas menggunakan relasi 360° dikurangi sudut lancip sehingga hanya kosinus yang positif (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah mengisi kelipatan 15° kuadran iv (285° dan 345°) bagi 360° dan 15° (10D).</p>
+  <p>Setelah mempelajari 10D, pembaca mampu memverifikasi tanda dan besaran mengisi kelipatan 15° kuadran iv (285° dan 345°) (360°, 15°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 10D: mengisi kelipatan 15° kuadran iv (285° dan 345°) bagi sudut 360° dan 15°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat mengurangkan suku alih-alih menjumlahkan</li>
+    <li>Fokus utama: menggunakan relasi 360° dikurangi sudut lancip sehingga hanya kosinus yang positif</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 360° dan 15° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa tertukar antara tanda sinus dan kosinus pada sudut mendekati satu putaran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=360°, β=15° dengan lingkaran satuan.</p>
+  <p>Digunakan pasangan bilangan real α=360° dan β=15°; syarat berlaku: titik pada lingkaran satuan berjari-jari 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 360° serta 15°. Kedua: hitung cos α cos β + sin α sin β memakai rumus kosinus selisih. Ketiga: cek tanda 345° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Langkah pertama siapkan rasio sudut 360° serta 15°. Kedua substitusikan cos(α−β) = cos α cos β + sin α sin β (identitas kosinus selisih). Ketiga cocokkan tanda kuadran 345° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(360°−15°)=(1,0000)(0,9659)+(-0,0000)(0,2588)≈0,9659 (=cos 345°). Uji #53: cos 375°≈0,9659.</p>
+  <p>Contoh: cos(360°−15°) = (1,0000)(0,9659) + (-0,0000)(0,2588) ≈ 0,9659, cocok dengan cos 345° ≈ 0,9659. Latihan: hitung pula nilai cos(360°+15°) dengan ketelitian empat desimal. Jawab latihan: cos 375° ≈ 0,9659.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 10D mencakup mengisi kelipatan 15° kuadran iv (285° dan 345°) 360° serta 15°; produktif di Buku 13.</p>
+  <p>Subbab 10D dibatasi khusus pada pengisian baris sudut kuadran IV untuk melengkapi tabel 0°–360°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 10D menyambungkan 10C dengan 10E.</p>
+  <p>Bagian 10D merangkai konsep 10C menjadi bekal untuk 10E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 10D berupa mengurangkan suku alih-alih menjumlahkan sesuai bukti jarak tali busur.</p>
+  <p>Kesilapan berulang pada 10D adalah tertukar antara tanda sinus dan kosinus pada sudut mendekati satu putaran.</p>
   </details>
   <details>
   <summary><h3>E. Pemeriksaan silang identitas sin²θ + cos²θ = 1 per baris</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 10E: Pemeriksaan silang identitas sin²θ + cos²θ = 1 per baris (75°, 15°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 10E membahas memastikan jumlah kuadrat sinus dan kosinus pada setiap baris mendekati 1,0000 (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 10E: cek tanda maupun besaran pemeriksaan silang identitas sin²θ + cos²θ = 1 per baris sudut 75°–15°.</p>
+  <p>Pembelajar sanggup menerapkan pemeriksaan silang identitas sin²θ + cos²θ = 1 per baris untuk sudut 73° dan 17° pada subbab 10E.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 10E: pemeriksaan silang identitas sin²θ + cos²θ = 1 per baris bagi sudut 75° dan 15°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat salah tanda pada kuadran II/III sebelum </li>
+    <li>Fokus utama: memastikan jumlah kuadrat sinus dan kosinus pada setiap baris mendekati 1,0000</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 73° dan 17° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengabaikan penyimpangan lebih dari 0,001 akibat salah ketik tanda akar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=75° dan β=15° (cek S²+C²=1).</p>
+  <p>Dua sudut uji ditetapkan α=73° dan β=17° pada lingkaran satuan; syarat: pemeriksaan identitas Pythagoras sin²θ+cos²θ=1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 75° dan 15°; (ii) operasikan sin²(α+β) + cos²(α+β) sesuai identitas Pythagoras; (iii) verifikasi hasil di 90° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>1. Hitung nilai fungsi dasar di 73° dan 17°. 2. Terapkan uji konsistensi Pythagoras (sin²(α+β) + cos²(α+β) = 1). 3. Periksa tanda akhir pada sudut 90° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>S≈1,0000, C≈0,0000, S²+C²≈1,0000. Uji #54: 75°−15° juga bernilai 1.</p>
+  <p>Contoh: S = sin 90° ≈ 1,0000 dan C = cos 90° ≈ 0,0000, sehingga S² + C² ≈ 1,0000 (= 1). Latihan: lakukan pemeriksaan serupa untuk sudut selisih 73°−17°. Jawab latihan: jumlah kuadratnya tetap 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 10E: pemeriksaan silang identitas sin²θ + cos²θ = 1 per baris sudut 75° dan 15°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 10E dibatasi khusus pada validasi otomatis keakuratan setiap baris tabel menggunakan identitas Pythagoras; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 10E: meneruskan 10D guna menyiapkan Bab 11.</p>
+  <p>Subbab 10E bertumpu pada 10D dan menjembatani pembaca menuju Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 10E ialah salah tanda pada kuadran II/III sebelum pemeriksaan kuadrat.</p>
+  <p>Waspadai kekeliruan pada 10E, yaitu mengabaikan penyimpangan lebih dari 0,001 akibat salah ketik tanda akar.</p>
   </details>
 </details>
 <details>
@@ -1410,153 +1410,153 @@
 
   <details>
   <summary><h3>A. Segitiga terbelah garis tinggi menjadi sudut 28° dan 37°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 11A: Segitiga terbelah garis tinggi menjadi sudut 28° dan 37° (28°, 37°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 11A membahas membagi sudut puncak 65° menjadi dua sudut lancip berdampingan (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 11A: menuntaskan segitiga terbelah garis tinggi menjadi sudut 28° dan 37° memakai 28° serta 37°.</p>
+  <p>Sasaran 11A melatih ketepatan menghitung segitiga terbelah garis tinggi menjadi sudut 28° dan 37° memakai pasangan 28° serta 37°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 11A: segitiga terbelah garis tinggi menjadi sudut 28° dan 37° bagi sudut 28° dan 37°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat lupa faktor ½ atau salah memproyeksikan </li>
+    <li>Fokus utama: membagi sudut puncak 65° menjadi dua sudut lancip berdampingan</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 28° dan 37° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa mengira garis tinggi selalu membagi dua sudut puncak sama besar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=28° bersama β=37°; syarat: sisi apit 10.</p>
+  <p>Notasi memakai ukuran derajat α (28°) serta β (37°); ketentuan domain: segitiga dengan dua sisi apit 10 satuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 28° maupun 37°, uraikan lewat luas segitiga gabungan (½·r₁·r₂·sin(α+β)), kemudian periksa tanda 65° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>1. Hitung nilai fungsi dasar di 28° dan 37°. 2. Terapkan rumus luas segitiga gabungan (L = ½·r₁·r₂·sin(α+β)). 3. Periksa tanda akhir pada sudut 65° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>L=50·0,9063≈45,3154 satuan luas. Uji #55: jika r=6 maka L≈16,3135.</p>
+  <p>Contoh: L = ½·10·10·sin(28°+37°) = 50·0,9063 ≈ 45,3154 satuan luas. Latihan: hitung luas segitiga tersebut bila kedua sisi apit diperkecil menjadi 6 satuan. Jawab latihan: L = 18·sin 65° ≈ 16,3135 satuan luas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 11A: hanya segitiga terbelah garis tinggi menjadi sudut 28° dan 37° (28°/37°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 11A dibatasi khusus pada analisis geometri segitiga sembarang yang dipecah garis tinggi menjadi dua bagian; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 11A yakni Bab 10; kelanjutannya langsung ke 11B.</p>
+  <p>Prasyarat langsung 11A ialah Bab 10, lalu alur berlanjut ke 11B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 11A yaitu lupa faktor ½ atau salah memproyeksikan tinggi.</p>
+  <p>Kesalahan khas di 11A berupa mengira garis tinggi selalu membagi dua sudut puncak sama besar.</p>
   </details>
   <details>
   <summary><h3>B. Menentukan panjang sisi miring dari sudut 20°+55°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 11B: Menentukan panjang sisi miring dari sudut 20°+55° (20°, 55°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 11B membahas menghitung rasio sinus sudut total 75° untuk menemukan proyeksi tinggi (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 11B ialah pembuktian menentukan panjang sisi miring dari sudut 20°+55° pada (20°, 55°).</p>
+  <p>Target utama 11B: menuntaskan analisis menentukan panjang sisi miring dari sudut 20°+55° berdasarkan sudut 20° terhadap 55°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 11B: menentukan panjang sisi miring dari sudut 20°+55° bagi sudut 20° dan 55°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat linearisasi salah sin 20°+sin 55°≈1,1612</li>
+    <li>Fokus utama: menghitung rasio sinus sudut total 75° untuk menemukan proyeksi tinggi</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 20° dan 55° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa memakai sudut 20° saja tanpa memasukkan tambahan sudut 55°</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (20°) dan β (55°); lingkup: semua real.</p>
+  <p>Pada model koordinat bidang, tetapkan α=20° dan β=55° dengan syarat seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 20°–55°; tahap inti terapkan rumus sinus jumlah yakni sin α cos β + cos α sin β; tahap akhir uji kuadran 75° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 20° maupun 55°, hitung identitas sinus jumlah (sin(α+β) = sin α cos β + cos α sin β), kemudian uji tanda sudut 75° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(20°+55°)=(0,3420)(0,5736)+(0,9397)(0,8192)≈0,9659 (=sin 75°). Uji #56: cos 75°≈0,2588.</p>
+  <p>Contoh: sin(20°+55°) = (0,3420)(0,5736) + (0,9397)(0,8192) ≈ 0,9659, cocok dengan sin 75° ≈ 0,9659. Latihan: hitung nilai cos(20°+55°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 75°. Jawab latihan: cos 75° ≈ 0,2588.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 11B berhenti di menentukan panjang sisi miring dari sudut 20°+55° (20°, 55°), belum masuk Buku 14.</p>
+  <p>Subbab 11B dibatasi khusus pada penerapan identitas sinus jumlah dalam perhitungan elemen segitiga; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal 11A dipakai 11B sebelum berpindah menuju 11C.</p>
+  <p>Keterkaitan 11B: meneruskan bahasan 11A sekaligus menyiapkan 11C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 11B: linearisasi salah sin 20°+sin 55°≈1,1612.</p>
+  <p>Cermati potensi salah langkah 11B: memakai sudut 20° saja tanpa memasukkan tambahan sudut 55°.</p>
   </details>
   <details>
   <summary><h3>C. Menghitung luas segitiga bersudut puncak 75°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 11C: Menghitung luas segitiga bersudut puncak 75° (45°, 30°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 11C membahas memanfaatkan rumus ½ r1 r2 sin 75° dengan sisi apit dua segmen sama panjang (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 11C tampak lewat ketelitian menghitung luas segitiga bersudut puncak 75° (45° dengan 30°).</p>
+  <p>Sasaran 11C melatih ketepatan menghitung menghitung luas segitiga bersudut puncak 75° memakai pasangan 45° serta 30°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 11C: menghitung luas segitiga bersudut puncak 75° bagi sudut 45° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat lupa faktor ½ atau salah memproyeksikan </li>
+    <li>Fokus utama: memanfaatkan rumus ½ r1 r2 sin 75° dengan sisi apit dua segmen sama panjang</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 45° dan 30° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa melupakan faktor setengah sehingga luas tercatat dua kali lipat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=45° terhadap β=30°; batas: sisi apit 10.</p>
+  <p>Notasi memakai ukuran derajat α (45°) serta β (30°); ketentuan domain: segitiga dengan dua sisi apit 10 satuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 45° maupun 30°, uraikan lewat luas segitiga gabungan (½·r₁·r₂·sin(α+β)), kemudian periksa tanda 75° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Urutan hitung: (i) catat nilai di 45° dan 30°; (ii) jalankan L = ½·r₁·r₂·sin(α+β) sesuai rumus luas segitiga gabungan; (iii) cek kuadran 75° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>L=50·0,9659≈48,2963 satuan luas. Uji #57: jika r=6 maka L≈17,3867.</p>
+  <p>Contoh: L = ½·10·10·sin(45°+30°) = 50·0,9659 ≈ 48,2963 satuan luas. Latihan: hitung luas segitiga tersebut bila kedua sisi apit diperkecil menjadi 6 satuan. Jawab latihan: L = 18·sin 75° ≈ 17,3867 satuan luas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya menghitung luas segitiga bersudut puncak 75° (45° vs 30°) dibahas pada 11C, bukan integral kalkulus.</p>
+  <p>Subbab 11C dibatasi khusus pada perhitungan luas segitiga bersudut puncak 75° lewat rumus sinus jumlah; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 11C berada di antara 11B serta 11D.</p>
+  <p>Prasyarat langsung 11C ialah 11B, lalu alur berlanjut ke 11D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 11C, yakni lupa faktor ½ atau salah memproyeksikan tinggi.</p>
+  <p>Kesalahan khas di 11C berupa melupakan faktor setengah sehingga luas tercatat dua kali lipat.</p>
   </details>
   <details>
   <summary><h3>D. Mencari sudut dalam ketiga memakai suplemen 180°−(α+β)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 11D: Mencari sudut dalam ketiga memakai suplemen 180°−(α+β) (180°, 105°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 11D membahas membuktikan bahwa sinus sudut ketiga sama dengan sinus jumlah dua sudut lainnya (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 11D: menuntaskan mencari sudut dalam ketiga memakai suplemen 180°−(α+β) memakai 180° serta 105°.</p>
+  <p>Target utama 11D: menuntaskan analisis mencari sudut dalam ketiga memakai suplemen 180°−(α+β) berdasarkan sudut 180° terhadap 105°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 11D: mencari sudut dalam ketiga memakai suplemen 180°−(α+β) bagi sudut 180° dan 105°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat tanda tengah tertukar menjadi tambah seh</li>
+    <li>Fokus utama: membuktikan bahwa sinus sudut ketiga sama dengan sinus jumlah dua sudut lainnya</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 180° dan 105° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa mengira kosinus sudut ketiga juga bertanda sama seperti sinusnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=180° bersama β=105°; syarat: bilangan real.</p>
+  <p>Pada model koordinat bidang, tetapkan α=180° dan β=105° dengan syarat seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 180°–105°; tahap inti terapkan rumus sinus selisih yakni sin α cos β − cos α sin β; tahap akhir uji kuadran 75° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Mula-mula evaluasi sudut 180° beserta 105°, lalu masukkan ke identitas sinus selisih (sin(α−β) = sin α cos β − cos α sin β), dan pastikan kewajaran di 75° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(180°−105°)=(0,0000)(-0,2588)−(-1,0000)(0,9659)≈0,9659 (=sin 75°). Uji #58: sin(105°−180°)≈-0,9659.</p>
+  <p>Contoh: sin(180°−105°) = (0,0000)(-0,2588) − (-1,0000)(0,9659) ≈ 0,9659, cocok dengan sin 75° ≈ 0,9659. Latihan: tentukan nilai sin(105°−180°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(-75°) ≈ -0,9659.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 11D: hanya mencari sudut dalam ketiga memakai suplemen 180°−(α+β) (180°/105°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 11D dibatasi khusus pada penggunaan relasi jumlah sudut dalam segitiga sama dengan 180°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 11D yakni 11C; kelanjutannya langsung ke 11E.</p>
+  <p>Keterkaitan 11D: meneruskan bahasan 11C sekaligus menyiapkan 11E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 11D yaitu tanda tengah tertukar menjadi tambah sehingga keluar sin 285°.</p>
+  <p>Cermati potensi salah langkah 11D: mengira kosinus sudut ketiga juga bertanda sama seperti sinusnya.</p>
   </details>
   <details>
   <summary><h3>E. Menentukan panjang segmen alas menggunakan tan(α+β)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 11E: Menentukan panjang segmen alas menggunakan tan(α+β) (25°, 35°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 11E membahas menghitung rentang alas horizontal dari dua sudut elevasi terhadap puncak (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 11E ialah pembuktian menentukan panjang segmen alas menggunakan tan(α+β) pada (25°, 35°).</p>
+  <p>Sasaran 11E melatih ketepatan menghitung menentukan panjang segmen alas menggunakan tan(α+β) memakai pasangan 25° serta 35°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 11E: menentukan panjang segmen alas menggunakan tan(α+β) bagi sudut 25° dan 35°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat mengabaikan syarat penyebut tak nol keti</li>
+    <li>Fokus utama: menghitung rentang alas horizontal dari dua sudut elevasi terhadap puncak</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 25° dan 35° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa menjumlahkan langsung nilai tangen tanpa penyebut 1 − tan α tan β</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (25°) dan β (35°); lingkup: 1−tan α tan β ≠ 0.</p>
+  <p>Notasi memakai ukuran derajat α (25°) serta β (35°); ketentuan domain: cos α ≠ 0, cos β ≠ 0, dan 1 − tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 25° maupun 35°, uraikan lewat rumus tangen jumlah ((tan α+tan β)/(1−tan α tan β)), kemudian periksa tanda 60° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Tahap awal ambil komponen 25°–35°; tahap inti operasikan identitas tangen jumlah yakni tan(α+β) = (tan α+tan β)/(1−tan α tan β); tahap penutup validasi di 60° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(25°+35°)=(0,4663+0,7002)/(1−0,4663·0,7002)≈1,7321 (=tan 60°). Uji #59: cot 60°≈0,5774.</p>
+  <p>Contoh: tan(25°+35°) = (0,4663 + 0,7002)/(1 − 0,4663·0,7002) ≈ 1,7321, cocok dengan tan 60° ≈ 1,7321. Latihan: tentukan nilai kebalikannya cot 60° dalam empat angka desimal. Jawab latihan: cot 60° ≈ 0,5774.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 11E berhenti di menentukan panjang segmen alas menggunakan tan(α+β) (25°, 35°), belum masuk Buku 14.</p>
+  <p>Subbab 11E dibatasi khusus pada perhitungan alas segitiga majemuk dengan rumus tangen jumlah; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal 11D dipakai 11E sebelum berpindah menuju 11F.</p>
+  <p>Prasyarat langsung 11E ialah 11D, lalu alur berlanjut ke 11F.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 11E: mengabaikan syarat penyebut tak nol ketika α+β mendekati 90°.</p>
+  <p>Kesalahan khas di 11E berupa menjumlahkan langsung nilai tangen tanpa penyebut 1 − tan α tan β.</p>
   </details>
   <details>
   <summary><h3>F. Verifikasi kewajaran segitiga terhadap ketaksamaan sisi</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 11F: Verifikasi kewajaran segitiga terhadap ketaksamaan sisi (70°, 28°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 11F membahas memeriksa bahwa nilai kosinus sudut selisih tetap konsisten dengan ukuran sisi (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 11F tampak lewat ketelitian verifikasi kewajaran segitiga terhadap ketaksamaan sisi (70° dengan 28°).</p>
+  <p>Target utama 11F: menuntaskan analisis verifikasi kewajaran segitiga terhadap ketaksamaan sisi berdasarkan sudut 70° terhadap 28°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 11F: verifikasi kewajaran segitiga terhadap ketaksamaan sisi bagi sudut 70° dan 28°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat mengurangkan suku alih-alih menjumlahkan</li>
+    <li>Fokus utama: memeriksa bahwa nilai kosinus sudut selisih tetap konsisten dengan ukuran sisi</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 70° dan 28° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa tidak memeriksa apakah sudut hasil masih lebih kecil dari 180°</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=70° terhadap β=28°; batas: lingkaran satuan.</p>
+  <p>Pada model koordinat bidang, tetapkan α=70° dan β=28° dengan syarat titik pada lingkaran satuan berjari-jari 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 70°–28°; tahap inti terapkan rumus kosinus selisih yakni cos α cos β + sin α sin β; tahap akhir uji kuadran 42° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Langkah pertama siapkan rasio sudut 70° serta 28°. Kedua substitusikan cos(α−β) = cos α cos β + sin α sin β (identitas kosinus selisih). Ketiga cocokkan tanda kuadran 42° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(70°−28°)=(0,3420)(0,8829)+(0,9397)(0,4695)≈0,7431 (=cos 42°). Uji #60: cos 98°≈-0,1392.</p>
+  <p>Contoh: cos(70°−28°) = (0,3420)(0,8829) + (0,9397)(0,4695) ≈ 0,7431, cocok dengan cos 42° ≈ 0,7431. Latihan: hitung pula nilai cos(70°+28°) dengan ketelitian empat desimal. Jawab latihan: cos 98° ≈ -0,1392.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya verifikasi kewajaran segitiga terhadap ketaksamaan sisi (70° vs 28°) dibahas pada 11F, bukan integral kalkulus.</p>
+  <p>Subbab 11F dibatasi khusus pada uji validitas fisik hasil penyelesaian segitiga non-istimewa; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 11F berada di antara 11E serta Bab 12.</p>
+  <p>Keterkaitan 11F: meneruskan bahasan 11E sekaligus menyiapkan Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 11F, yakni mengurangkan suku alih-alih menjumlahkan sesuai bukti jarak tali busur.</p>
+  <p>Cermati potensi salah langkah 11F: tidak memeriksa apakah sudut hasil masih lebih kecil dari 180°.</p>
   </details>
 </details>
 <details>
@@ -1565,128 +1565,128 @@
 
   <details>
   <summary><h3>A. Pola pasangan fungsi pada sinus versus kosinus</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 12A: Pola pasangan fungsi pada sinus versus kosinus (40°, 20°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 12A membahas mengontraskan sifat campuran sinus-kosinus dengan pasangan sejenis pada kosinus (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai pola pasangan fungsi pada sinus versus kosinus (uji 40°, 20°) di 12A.</p>
+  <p>Kompetensi yang dituju di 12A ialah pembuktian pola pasangan fungsi pada sinus versus kosinus dengan nilai uji 41°–19°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 12A: pola pasangan fungsi pada sinus versus kosinus bagi sudut 40° dan 20°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 40°+sin 20°≈0,9848</li>
+    <li>Fokus utama: mengontraskan sifat campuran sinus-kosinus dengan pasangan sejenis pada kosinus</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 41° dan 19° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa memakai pola sin α sin β pada rumus sinus jumlah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=40° serta β=20° (semua real).</p>
+  <p>Argumen sudut bernilai α=41° bersama β=19° dalam derajat baku; batas sah: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 40° dan 20°. 2. Masukkan ke rumus sinus jumlah: sin α cos β + cos α sin β. 3. Jumlahkan suku lalu validasi kuadran 60° (Abramson, 2015, Bab 9.2).</p>
+  <p>Mula-mula evaluasi sudut 41° beserta 19°, lalu masukkan ke identitas sinus jumlah (sin(α+β) = sin α cos β + cos α sin β), dan pastikan kewajaran di 60° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(40°+20°)=(0,6428)(0,9397)+(0,7660)(0,3420)≈0,8660 (=sin 60°). Uji #61: cos 60°≈0,5000.</p>
+  <p>Contoh: sin(41°+19°) = (0,6561)(0,9455) + (0,7547)(0,3256) ≈ 0,8660, cocok dengan sin 60° ≈ 0,8660. Latihan: hitung nilai cos(41°+19°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 60°. Jawab latihan: cos 60° ≈ 0,5000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 12A terbatas pola pasangan fungsi pada sinus versus kosinus (40°, 20°); sudut ganda di Buku 12.</p>
+  <p>Subbab 12A dibatasi khusus pada pemetaan struktur suku untuk memudahkan penghafalan konseptual keenam rumus; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari Bab 11, 12A membuka jalur menuju 12B.</p>
+  <p>Pemahaman Bab 11 dimanfaatkan pada 12A sebelum berpindah menuju 12B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 12A: linearisasi salah sin 40°+sin 20°≈0,9848.</p>
+  <p>Hindari jebakan umum 12A yakni memakai pola sin α sin β pada rumus sinus jumlah.</p>
   </details>
   <details>
   <summary><h3>B. Pola tanda tengah ± dan ∓ pada keenam rumus</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 12B: Pola tanda tengah ± dan ∓ pada keenam rumus (40°, 20°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 12B membahas menandai bahwa tanda tengah sinus tetap sementara kosinus selalu berlawanan (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah pola tanda tengah ± dan ∓ pada keenam rumus bagi 40° dan 20° (12B).</p>
+  <p>Keberhasilan 12B tampak dari pengerjaan mandiri pola tanda tengah ± dan ∓ pada keenam rumus pada kombinasi 43° dan 17°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 12B: pola tanda tengah ± dan ∓ pada keenam rumus bagi sudut 40° dan 20°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: menandai bahwa tanda tengah sinus tetap sementara kosinus selalu berlawanan</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 43° dan 17° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa menyamaratakan semua rumus memakai tanda yang sama dengan argumennya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=40°, β=20° dengan α, β real.</p>
+  <p>Variabel sudut diwakili α=43° terhadap β=17° (derajat); ketentuan: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 40° beserta 20°. Lanjut substitusi cos α cos β − sin α sin β (rumus kosinus jumlah). Tutup dengan cek sudut 60° (Abramson, 2015, Bab 9.2).</p>
+  <p>Tahap awal ambil komponen 43°–17°; tahap inti operasikan identitas kosinus jumlah yakni cos(α+β) = cos α cos β − sin α sin β; tahap penutup validasi di 60° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(40°+20°)=(0,7660)(0,9397)−(0,6428)(0,3420)≈0,5000 (=cos 60°). Uji #62: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(43°+17°) = (0,7314)(0,9563) − (0,6820)(0,2924) ≈ 0,5000, cocok dengan cos 60° ≈ 0,5000. Latihan: verifikasi konsistensi hasil dengan menghitung sin²60° + cos²60°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 12B mencakup pola tanda tengah ± dan ∓ pada keenam rumus 40° serta 20°; produktif di Buku 13.</p>
+  <p>Subbab 12B dibatasi khusus pada ringkasan perbedaan pola tanda tengah pada sinus, kosinus, dan tangen; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 12B menyambungkan 12A dengan 12C.</p>
+  <p>Posisi materi 12B menghubungkan 12A langsung ke 12C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 12B berupa menaruh tanda tambah di tengah sehingga menjadi cos 20°.</p>
+  <p>Perhatikan galat yang kerap muncul di 12B: menyamaratakan semua rumus memakai tanda yang sama dengan argumennya.</p>
   </details>
   <details>
   <summary><h3>C. Ringkasan domain dan titik larangan tangen</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 12C: Ringkasan domain dan titik larangan tangen (35°, 40°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 12C membahas mencatat semua kondisi yang membuat penyebut tangen jumlah maupun selisih bernilai nol (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 12C: cek tanda maupun besaran ringkasan domain dan titik larangan tangen sudut 35°–40°.</p>
+  <p>Kompetensi yang dituju di 12C ialah pembuktian ringkasan domain dan titik larangan tangen dengan nilai uji 35°–40°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 12C: ringkasan domain dan titik larangan tangen bagi sudut 35° dan 40°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat mengabaikan syarat penyebut tak nol keti</li>
+    <li>Fokus utama: mencatat semua kondisi yang membuat penyebut tangen jumlah maupun selisih bernilai nol</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 35° dan 40° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengabaikan syarat sudut α maupun β tidak boleh kelipatan ganjil 90°</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=35° dan β=40° (1−tan α tan β ≠ 0).</p>
+  <p>Argumen sudut bernilai α=35° bersama β=40° dalam derajat baku; batas sah: cos α ≠ 0, cos β ≠ 0, dan 1 − tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 35° dan 40°. 2. Masukkan ke rumus tangen jumlah: (tan α+tan β)/(1−tan α tan β). 3. Jumlahkan suku lalu validasi kuadran 75° (Abramson, 2015, Bab 9.2).</p>
+  <p>Langkah pertama siapkan rasio sudut 35° serta 40°. Kedua substitusikan tan(α+β) = (tan α+tan β)/(1−tan α tan β) (identitas tangen jumlah). Ketiga cocokkan tanda kuadran 75° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(35°+40°)=(0,7002+0,8391)/(1−0,7002·0,8391)≈3,7321 (=tan 75°). Uji #63: cot 75°≈0,2679.</p>
+  <p>Contoh: tan(35°+40°) = (0,7002 + 0,8391)/(1 − 0,7002·0,8391) ≈ 3,7321, cocok dengan tan 75° ≈ 3,7321. Latihan: tentukan nilai kebalikannya cot 75° dalam empat angka desimal. Jawab latihan: cot 75° ≈ 0,2679.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 12C: ringkasan domain dan titik larangan tangen sudut 35° dan 40°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 12C dibatasi khusus pada rekapitulasi pembatas domain untuk penggunaan rumus tangen secara aman; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 12C: meneruskan 12B guna menyiapkan 12D.</p>
+  <p>Pemahaman 12B dimanfaatkan pada 12C sebelum berpindah menuju 12D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 12C ialah mengabaikan syarat penyebut tak nol ketika α+β mendekati 90°.</p>
+  <p>Hindari jebakan umum 12C yakni mengabaikan syarat sudut α maupun β tidak boleh kelipatan ganjil 90°.</p>
   </details>
   <details>
   <summary><h3>D. Tabel identitas kofungsi dari 90°−θ</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 12D: Tabel identitas kofungsi dari 90°−θ (90°, 28°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 12D membahas menunjukkan cara seluruh enam rumus mereduksi sudut komplemen menjadi kofungsinya (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai tabel identitas kofungsi dari 90°−θ (uji 90°, 28°) di 12D.</p>
+  <p>Keberhasilan 12D tampak dari pengerjaan mandiri tabel identitas kofungsi dari 90°−θ pada kombinasi 90° dan 28°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 12D: tabel identitas kofungsi dari 90°−θ bagi sudut 90° dan 28°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat menyamakan identitas kofungsi dengan sif</li>
+    <li>Fokus utama: menunjukkan cara seluruh enam rumus mereduksi sudut komplemen menjadi kofungsinya</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 90° dan 28° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa tertukar antara sifat kofungsi komplemen dengan sifat suplemen 180°−θ</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=90° serta β=28° (komplemen 90°−θ).</p>
+  <p>Variabel sudut diwakili α=90° terhadap β=28° (derajat); ketentuan: pasangan sudut berkomplemen 90°−θ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 90° beserta 28°. Lanjut substitusi cos 90° cos θ + sin 90° sin θ (kofungsi kosinus). Tutup dengan cek sudut 62° (Abramson, 2015, Bab 9.2).</p>
+  <p>1. Hitung nilai fungsi dasar di 90° dan 28°. 2. Terapkan identitas kofungsi kosinus (cos(90°−θ) = cos 90° cos θ + sin 90° sin θ). 3. Periksa tanda akhir pada sudut 62° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(90°−28°)=0·0,8829+1·0,4695≈0,4695 (=sin 28°). Uji #64: sin(90°−28°)≈0,8829.</p>
+  <p>Contoh: cos(90°−28°) = (0)(0,8829) + (1)(0,4695) ≈ 0,4695 (= sin 28°). Latihan: buktikan pula nilai sin(90°−28°) menggunakan rumus sinus selisih. Jawab latihan: diperoleh cos 28° ≈ 0,8829.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 12D terbatas tabel identitas kofungsi dari 90°−θ (90°, 28°); sudut ganda di Buku 12.</p>
+  <p>Subbab 12D dibatasi khusus pada penyusunan daftar identitas kofungsi turunan dari rumus selisih 90°−θ; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari 12C, 12D membuka jalur menuju 12E.</p>
+  <p>Posisi materi 12D menghubungkan 12C langsung ke 12E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 12D: menyamakan identitas kofungsi dengan sifat fungsi genap.</p>
+  <p>Perhatikan galat yang kerap muncul di 12D: tertukar antara sifat kofungsi komplemen dengan sifat suplemen 180°−θ.</p>
   </details>
   <details>
   <summary><h3>E. Kartu rujukan cepat pemilihan rumus sesuai data soal</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 12E: Kartu rujukan cepat pemilihan rumus sesuai data soal (75°, 30°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 12E membahas memilih identitas paling langsung berdasarkan apakah data berupa sinus, kosinus, atau tangen (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah kartu rujukan cepat pemilihan rumus sesuai data soal bagi 75° dan 30° (12E).</p>
+  <p>Kompetensi yang dituju di 12E ialah pembuktian kartu rujukan cepat pemilihan rumus sesuai data soal dengan nilai uji 76°–31°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 12E: kartu rujukan cepat pemilihan rumus sesuai data soal bagi sudut 75° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat tanda tengah tertukar menjadi tambah seh</li>
+    <li>Fokus utama: memilih identitas paling langsung berdasarkan apakah data berupa sinus, kosinus, atau tangen</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 76° dan 31° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa memakai rumus tangen padahal data soal tidak menjamin penyebut tak nol</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=75°, β=30° dengan bilangan real.</p>
+  <p>Argumen sudut bernilai α=76° bersama β=31° dalam derajat baku; batas sah: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 75° dan 30°. 2. Masukkan ke rumus sinus selisih: sin α cos β − cos α sin β. 3. Jumlahkan suku lalu validasi kuadran 45° (Abramson, 2015, Bab 9.2).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 76° maupun 31°, hitung identitas sinus selisih (sin(α−β) = sin α cos β − cos α sin β), kemudian uji tanda sudut 45° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(75°−30°)=(0,9659)(0,8660)−(0,2588)(0,5000)≈0,7071 (=sin 45°). Uji #65: sin(30°−75°)≈-0,7071.</p>
+  <p>Contoh: sin(76°−31°) = (0,9703)(0,8572) − (0,2419)(0,5150) ≈ 0,7071, cocok dengan sin 45° ≈ 0,7071. Latihan: tentukan nilai sin(31°−76°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(-45°) ≈ -0,7071.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 12E mencakup kartu rujukan cepat pemilihan rumus sesuai data soal 75° serta 30°; produktif di Buku 13.</p>
+  <p>Subbab 12E dibatasi khusus pada panduan pengambilan keputusan memilih satu dari enam rumus inti; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 12E menyambungkan 12D dengan Bab 13.</p>
+  <p>Pemahaman 12D dimanfaatkan pada 12E sebelum berpindah menuju Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 12E berupa tanda tengah tertukar menjadi tambah sehingga keluar sin 105°.</p>
+  <p>Hindari jebakan umum 12E yakni memakai rumus tangen padahal data soal tidak menjamin penyebut tak nol.</p>
   </details>
 </details>
 <details>
@@ -1695,283 +1695,283 @@
 
   <details>
   <summary><h3>A. Salah kaprah linearitas sin(α+β) = sin α + sin β</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 13A: Salah kaprah linearitas sin(α+β) = sin α + sin β (45°, 45°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 13A membahas memperlihatkan seberapa besar galat distribusi linear saat jumlah sudut mencapai 90° (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 13A tampak lewat ketelitian salah kaprah linearitas sin(α+β) = sin α + sin β (45° dengan 45°).</p>
+  <p>Setelah mempelajari 13A, pembaca mampu memverifikasi tanda dan besaran salah kaprah linearitas sin(α+β) = sin α + sin β (42°, 48°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 13A: salah kaprah linearitas sin(α+β) = sin α + sin β bagi sudut 45° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat menerima nilai sinus melampaui selang [−</li>
+    <li>Fokus utama: memperlihatkan seberapa besar galat distribusi linear saat jumlah sudut mencapai 90°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 42° dan 48° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menyamakan sifat operator fungsi trigonometri dengan perkalian distributif aljabar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=45° terhadap β=45°; batas: penyangkal non-linear.</p>
+  <p>Digunakan pasangan bilangan real α=42° dan β=48°; syarat berlaku: pengujian contoh penyangkal non-linearitas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 45° serta 45°. Kedua: hitung |sin(α+β) − (sin α+sin β)| memakai uji penyangkal. Ketiga: cek tanda 90° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 42° maupun 48°, hitung uji galat linearisasi (Δ = |sin(α+β) − (sin α + sin β)|), kemudian uji tanda sudut 90° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Benar: sin 90°≈1,0000; salah: sin 45°+sin 45°≈1,4142 (galat≈0,4142). Uji #66: maks=1.</p>
+  <p>Contoh: nilai benar sin 90° ≈ 1,0000, sedangkan tebakan linear sin 42° + sin 48° ≈ 1,4123 dengan galat ≈ 0,4123. Latihan: jelaskan mengapa nilai sinus sudut real tidak pernah melebihi satu. Jawab latihan: karena koordinat y titik pada lingkaran satuan selalu berada di selang [−1, 1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya salah kaprah linearitas sin(α+β) = sin α + sin β (45° vs 45°) dibahas pada 13A, bukan integral kalkulus.</p>
+  <p>Subbab 13A dibatasi khusus pada audit kesalahan linearisasi paling umum pada perhitungan sinus jumlah; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 13A berada di antara Bab 12 serta 13B.</p>
+  <p>Bagian 13A merangkai konsep Bab 12 menjadi bekal untuk 13B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 13A, yakni menerima nilai sinus melampaui selang [−1, 1].</p>
+  <p>Kesilapan berulang pada 13A adalah menyamakan sifat operator fungsi trigonometri dengan perkalian distributif aljabar.</p>
   </details>
   <details>
   <summary><h3>B. Tertukarnya tanda tengah pada cos(α+β)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 13B: Tertukarnya tanda tengah pada cos(α+β) (50°, 40°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 13B membahas membuktikan perbedaan tanda negatif dan positif pada evaluasi cos 90° (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 13B: menuntaskan tertukarnya tanda tengah pada cos(α+β) memakai 50° serta 40°.</p>
+  <p>Pembelajar sanggup menerapkan tertukarnya tanda tengah pada cos(α+β) untuk sudut 51° dan 39° pada subbab 13B.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 13B: tertukarnya tanda tengah pada cos(α+β) bagi sudut 50° dan 40°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: membuktikan perbedaan tanda negatif dan positif pada evaluasi cos 90°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 51° dan 39° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menggunakan tanda tambah di tengah rumus kosinus jumlah sehingga nilai tidak nol</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=50° bersama β=40°; syarat: α, β real.</p>
+  <p>Dua sudut uji ditetapkan α=51° dan β=39° pada lingkaran satuan; syarat: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 50° dan 40°; (ii) operasikan cos α cos β − sin α sin β sesuai rumus kosinus jumlah; (iii) verifikasi hasil di 90° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Urutan hitung: (i) catat nilai di 51° dan 39°; (ii) jalankan cos(α+β) = cos α cos β − sin α sin β sesuai identitas kosinus jumlah; (iii) cek kuadran 90° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(50°+40°)=(0,6428)(0,7660)−(0,7660)(0,6428)≈0,0000 (=cos 90°). Uji #67: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(51°+39°) = (0,6293)(0,7771) − (0,7771)(0,6293) ≈ 0,0000, cocok dengan cos 90° ≈ 0,0000. Latihan: verifikasi konsistensi hasil dengan menghitung sin²90° + cos²90°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 13B: hanya tertukarnya tanda tengah pada cos(α+β) (50°/40°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 13B dibatasi khusus pada koreksi salah tanda yang sering terjadi saat menguraikan kosinus jumlah; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 13B yakni 13A; kelanjutannya langsung ke 13C.</p>
+  <p>Subbab 13B bertumpu pada 13A dan menjembatani pembaca menuju 13C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 13B yaitu menaruh tanda tambah di tengah sehingga menjadi cos 10°.</p>
+  <p>Waspadai kekeliruan pada 13B, yaitu menggunakan tanda tambah di tengah rumus kosinus jumlah sehingga nilai tidak nol.</p>
   </details>
   <details>
   <summary><h3>C. Salah menganggap tan(60°+30°) bernilai nol</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 13C: Salah menganggap tan(60°+30°) bernilai nol (60°, 30°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 13C membahas menegaskan bahwa pada 90° fungsi tangen tidak terdefinisi bukan bernilai nol (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 13C ialah pembuktian salah menganggap tan(60°+30°) bernilai nol pada (60°, 30°).</p>
+  <p>Setelah mempelajari 13C, pembaca mampu memverifikasi tanda dan besaran salah menganggap tan(60°+30°) bernilai nol (60°, 30°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 13C: salah menganggap tan(60°+30°) bernilai nol bagi sudut 60° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat menerima nilai sinus melampaui selang [−</li>
+    <li>Fokus utama: menegaskan bahwa pada 90° fungsi tangen tidak terdefinisi bukan bernilai nol</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 60° dan 30° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menyamakan pembagian dengan nol sebagai hasil nol pada kalkulasi tangen</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (60°) dan β (30°); lingkup: penyangkal non-linear.</p>
+  <p>Digunakan pasangan bilangan real α=60° dan β=30°; syarat berlaku: pengujian contoh penyangkal non-linearitas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 60° serta 30°. Kedua: hitung |sin(α+β) − (sin α+sin β)| memakai uji penyangkal. Ketiga: cek tanda 90° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Mula-mula evaluasi sudut 60° beserta 30°, lalu masukkan ke uji galat linearisasi (Δ = |sin(α+β) − (sin α + sin β)|), dan pastikan kewajaran di 90° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Benar: sin 90°≈1,0000; salah: sin 60°+sin 30°≈1,3660 (galat≈0,3660). Uji #68: maks=1.</p>
+  <p>Contoh: nilai benar sin 90° ≈ 1,0000, sedangkan tebakan linear sin 60° + sin 30° ≈ 1,3660 dengan galat ≈ 0,3660. Latihan: jelaskan mengapa nilai sinus sudut real tidak pernah melebihi satu. Jawab latihan: karena koordinat y titik pada lingkaran satuan selalu berada di selang [−1, 1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 13C berhenti di salah menganggap tan(60°+30°) bernilai nol (60°, 30°), belum masuk Buku 14.</p>
+  <p>Subbab 13C dibatasi khusus pada pencegahan kesalahan asimtot vertikal tangen di sekitar jumlah sudut 90°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal 13B dipakai 13C sebelum berpindah menuju 13D.</p>
+  <p>Bagian 13C merangkai konsep 13B menjadi bekal untuk 13D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 13C: menerima nilai sinus melampaui selang [−1, 1].</p>
+  <p>Kesilapan berulang pada 13C adalah menyamakan pembagian dengan nol sebagai hasil nol pada kalkulasi tangen.</p>
   </details>
   <details>
   <summary><h3>D. Kesalahan urutan suku saat mengurangkan sin(α−β)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 13D: Kesalahan urutan suku saat mengurangkan sin(α−β) (30°, 60°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 13D membahas menunjukkan bahwa menukar posisi cos α sin β dan sin α cos β membalik tanda akhir (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 13D tampak lewat ketelitian kesalahan urutan suku saat mengurangkan sin(α−β) (30° dengan 60°).</p>
+  <p>Pembelajar sanggup menerapkan kesalahan urutan suku saat mengurangkan sin(α−β) untuk sudut 27° dan 57° pada subbab 13D.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 13D: kesalahan urutan suku saat mengurangkan sin(α−β) bagi sudut 30° dan 60°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat tanda tengah tertukar menjadi tambah seh</li>
+    <li>Fokus utama: menunjukkan bahwa menukar posisi cos α sin β dan sin α cos β membalik tanda akhir</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 27° dan 57° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menulis cos α sin β terlebih dahulu tanpa menjaga tanda negatifnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=30° terhadap β=60°; batas: bilangan real.</p>
+  <p>Dua sudut uji ditetapkan α=27° dan β=57° pada lingkaran satuan; syarat: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 30° dan 60°; (ii) operasikan sin α cos β − cos α sin β sesuai rumus sinus selisih; (iii) verifikasi hasil di -30° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Tahap awal ambil komponen 27°–57°; tahap inti operasikan identitas sinus selisih yakni sin(α−β) = sin α cos β − cos α sin β; tahap penutup validasi di -30° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(30°−60°)=(0,5000)(0,5000)−(0,8660)(0,8660)≈-0,5000 (=sin -30°). Uji #69: sin(60°−30°)≈0,5000.</p>
+  <p>Contoh: sin(27°−57°) = (0,4540)(0,5446) − (0,8910)(0,8387) ≈ -0,5000, cocok dengan sin -30° ≈ -0,5000. Latihan: tentukan nilai sin(57°−27°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(30°) ≈ 0,5000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya kesalahan urutan suku saat mengurangkan sin(α−β) (30° vs 60°) dibahas pada 13D, bukan integral kalkulus.</p>
+  <p>Subbab 13D dibatasi khusus pada audit urutan pengurangan suku pada identitas sinus selisih; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 13D berada di antara 13C serta 13E.</p>
+  <p>Subbab 13D bertumpu pada 13C dan menjembatani pembaca menuju 13E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 13D, yakni tanda tengah tertukar menjadi tambah sehingga keluar sin 90°.</p>
+  <p>Waspadai kekeliruan pada 13D, yaitu menulis cos α sin β terlebih dahulu tanpa menjaga tanda negatifnya.</p>
   </details>
   <details>
   <summary><h3>E. Mengabaikan tanda kuadran ketika sudut α tumpul</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 13E: Mengabaikan tanda kuadran ketika sudut α tumpul (130°, 40°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 13E membahas memeriksa nilai negatif cos 130° sebelum menyubstitusikannya ke rumus selisih (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 13E: menuntaskan mengabaikan tanda kuadran ketika sudut α tumpul memakai 130° serta 40°.</p>
+  <p>Setelah mempelajari 13E, pembaca mampu memverifikasi tanda dan besaran mengabaikan tanda kuadran ketika sudut α tumpul (130°, 40°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 13E: mengabaikan tanda kuadran ketika sudut α tumpul bagi sudut 130° dan 40°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat mengurangkan suku alih-alih menjumlahkan</li>
+    <li>Fokus utama: memeriksa nilai negatif cos 130° sebelum menyubstitusikannya ke rumus selisih</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 130° dan 40° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengambil nilai absolut cos 130° seolah semua rasio bernilai positif</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=130° bersama β=40°; syarat: lingkaran satuan.</p>
+  <p>Digunakan pasangan bilangan real α=130° dan β=40°; syarat berlaku: titik pada lingkaran satuan berjari-jari 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 130° serta 40°. Kedua: hitung cos α cos β + sin α sin β memakai rumus kosinus selisih. Ketiga: cek tanda 90° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Langkah pertama siapkan rasio sudut 130° serta 40°. Kedua substitusikan cos(α−β) = cos α cos β + sin α sin β (identitas kosinus selisih). Ketiga cocokkan tanda kuadran 90° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(130°−40°)=(-0,6428)(0,7660)+(0,7660)(0,6428)≈-0,0000 (=cos 90°). Uji #70: cos 170°≈-0,9848.</p>
+  <p>Contoh: cos(130°−40°) = (-0,6428)(0,7660) + (0,7660)(0,6428) ≈ -0,0000, cocok dengan cos 90° ≈ 0,0000. Latihan: hitung pula nilai cos(130°+40°) dengan ketelitian empat desimal. Jawab latihan: cos 170° ≈ -0,9848.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 13E: hanya mengabaikan tanda kuadran ketika sudut α tumpul (130°/40°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 13E dibatasi khusus pada penanganan tanda kuadran II pada perhitungan selisih sudut tumpul; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 13E yakni 13D; kelanjutannya langsung ke Bab 14.</p>
+  <p>Bagian 13E merangkai konsep 13D menjadi bekal untuk Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 13E yaitu mengurangkan suku alih-alih menjumlahkan sesuai bukti jarak tali busur.</p>
+  <p>Kesilapan berulang pada 13E adalah mengambil nilai absolut cos 130° seolah semua rasio bernilai positif.</p>
   </details>
 </details>
 <details>
 <summary><h2>Bab 14: Latihan sinus</h2></summary>
-<p><strong>Catatan:</strong> Menyajikan variasi soal berjenjang khusus sinus jumlah dan selisih, dari nilai eksak hingga sudut dengan nilai pecahan.</p>
+<p><strong>Catatan:</strong> Menyajikan variasi soal berjenjang khusus sinus jumlah dan selisih, dari nilai eksak hingga sudut pada berbagai kuadran.</p>
 
   <details>
   <summary><h3>A. Latihan evaluasi langsung sin(α+β) untuk 135°+45°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 14A: Latihan evaluasi langsung sin(α+β) untuk 135°+45° (135°, 45°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 14A membahas menguji apakah hasil kembali tepat bernilai nol pada sudut pelurus 180° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 14A: cek tanda maupun besaran latihan evaluasi langsung sin(α+β) untuk 135°+45° sudut 135°–45°.</p>
+  <p>Target utama 14A: menuntaskan analisis latihan evaluasi langsung sin(α+β) untuk 135°+45° berdasarkan sudut 135° terhadap 45°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 14A: latihan evaluasi langsung sin(α+β) untuk 135°+45° bagi sudut 135° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 135°+sin 45°≈1,414</li>
+    <li>Fokus utama: menguji apakah hasil kembali tepat bernilai nol pada sudut pelurus 180°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 135° dan 45° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa salah memberikan tanda negatif pada sin 135° atau sin 45°</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=135° dan β=45° (semua real).</p>
+  <p>Pada model koordinat bidang, tetapkan α=135° dan β=45° dengan syarat seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 135°–45°; tahap inti terapkan rumus sinus jumlah yakni sin α cos β + cos α sin β; tahap akhir uji kuadran 180° (Abramson, 2015, Bab 9.2).</p>
+  <p>Langkah pertama siapkan rasio sudut 135° serta 45°. Kedua substitusikan sin(α+β) = sin α cos β + cos α sin β (identitas sinus jumlah). Ketiga cocokkan tanda kuadran 180° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(135°+45°)=(0,7071)(0,7071)+(-0,7071)(0,7071)≈0,0000 (=sin 180°). Uji #71: cos 180°≈-1,0000.</p>
+  <p>Contoh: sin(135°+45°) = (0,7071)(0,7071) + (-0,7071)(0,7071) ≈ 0,0000, cocok dengan sin 180° ≈ 0,0000. Latihan: hitung nilai cos(135°+45°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 180°. Jawab latihan: cos 180° ≈ -1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 14A: latihan evaluasi langsung sin(α+β) untuk 135°+45° sudut 135° dan 45°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 14A dibatasi khusus pada latihan pembuktian numerik sinus 180° memakai dua sudut kuadran II dan I; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 14A: meneruskan Bab 13 guna menyiapkan 14B.</p>
+  <p>Keterkaitan 14A: meneruskan bahasan Bab 13 sekaligus menyiapkan 14B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 14A ialah linearisasi salah sin 135°+sin 45°≈1,4142.</p>
+  <p>Cermati potensi salah langkah 14A: salah memberikan tanda negatif pada sin 135° atau sin 45°.</p>
   </details>
   <details>
   <summary><h3>B. Latihan evaluasi sin(α−β) pada kuadran I dan II</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 14B: Latihan evaluasi sin(α−β) pada kuadran I dan II (135°, 30°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 14B membahas menghitung sinus 105° dari pengurangan sudut kuadran II dengan sudut lancip 30° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai latihan evaluasi sin(α−β) pada kuadran i dan ii (uji 135°, 30°) di 14B.</p>
+  <p>Sasaran 14B melatih ketepatan menghitung latihan evaluasi sin(α−β) pada kuadran i dan ii memakai pasangan 135° serta 30°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 14B: latihan evaluasi sin(α−β) pada kuadran i dan ii bagi sudut 135° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat tanda tengah tertukar menjadi tambah seh</li>
+    <li>Fokus utama: menghitung sinus 105° dari pengurangan sudut kuadran II dengan sudut lancip 30°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 135° dan 30° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengira cos 135° bernilai positif saat menghitung suku kedua</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=135° serta β=30° (bilangan real).</p>
+  <p>Notasi memakai ukuran derajat α (135°) serta β (30°); ketentuan domain: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 135° maupun 30°, uraikan lewat rumus sinus selisih (sin α cos β − cos α sin β), kemudian periksa tanda 105° (Abramson, 2015, Bab 9.2).</p>
+  <p>1. Hitung nilai fungsi dasar di 135° dan 30°. 2. Terapkan identitas sinus selisih (sin(α−β) = sin α cos β − cos α sin β). 3. Periksa tanda akhir pada sudut 105° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(135°−30°)=(0,7071)(0,8660)−(-0,7071)(0,5000)≈0,9659 (=sin 105°). Uji #72: sin(30°−135°)≈-0,9659.</p>
+  <p>Contoh: sin(135°−30°) = (0,7071)(0,8660) − (-0,7071)(0,5000) ≈ 0,9659, cocok dengan sin 105° ≈ 0,9659. Latihan: tentukan nilai sin(30°−135°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(-105°) ≈ -0,9659.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 14B terbatas latihan evaluasi sin(α−β) pada kuadran i dan ii (135°, 30°); sudut ganda di Buku 12.</p>
+  <p>Subbab 14B dibatasi khusus pada latihan selisih sudut lintas kuadran II ke kuadran I; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari 14A, 14B membuka jalur menuju 14C.</p>
+  <p>Prasyarat langsung 14B ialah 14A, lalu alur berlanjut ke 14C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 14B: tanda tengah tertukar menjadi tambah sehingga keluar sin 165°.</p>
+  <p>Kesalahan khas di 14B berupa mengira cos 135° bernilai positif saat menghitung suku kedua.</p>
   </details>
   <details>
   <summary><h3>C. Menyelesaikan sin(α+β) dari pasangan tripel Pythagoras 3-4-5</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 14C: Menyelesaikan sin(α+β) dari pasangan tripel Pythagoras 3-4-5 (37°, 53°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 14C membahas memanfaatkan pendekatan sudut 37° dan 53° yang saling berkomplemen menuju 90° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah menyelesaikan sin(α+β) dari pasangan tripel pythagoras 3-4-5 bagi 37° dan 53° (14C).</p>
+  <p>Target utama 14C: menuntaskan analisis menyelesaikan sin(α+β) dari pasangan tripel pythagoras 3-4-5 berdasarkan sudut 37° terhadap 53°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 14C: menyelesaikan sin(α+β) dari pasangan tripel pythagoras 3-4-5 bagi sudut 37° dan 53°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat salah tanda pada kuadran II/III sebelum </li>
+    <li>Fokus utama: memanfaatkan pendekatan sudut 37° dan 53° yang saling berkomplemen menuju 90°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 37° dan 53° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa lupa mencocokkan apakah jumlah kuadrat sinus dan kosinus tetap satu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=37°, β=53° dengan cek S²+C²=1.</p>
+  <p>Pada model koordinat bidang, tetapkan α=37° dan β=53° dengan syarat pemeriksaan identitas Pythagoras sin²θ+cos²θ=1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 37°–53°; tahap inti terapkan identitas Pythagoras yakni sin²(α+β) + cos²(α+β); tahap akhir uji kuadran 90° (Abramson, 2015, Bab 9.2).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 37° maupun 53°, hitung uji konsistensi Pythagoras (sin²(α+β) + cos²(α+β) = 1), kemudian uji tanda sudut 90° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>S≈1,0000, C≈0,0000, S²+C²≈1,0000. Uji #73: 37°−53° juga bernilai 1.</p>
+  <p>Contoh: S = sin 90° ≈ 1,0000 dan C = cos 90° ≈ 0,0000, sehingga S² + C² ≈ 1,0000 (= 1). Latihan: lakukan pemeriksaan serupa untuk sudut selisih 37°−53°. Jawab latihan: jumlah kuadratnya tetap 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 14C mencakup menyelesaikan sin(α+β) dari pasangan tripel pythagoras 3-4-5 37° serta 53°; produktif di Buku 13.</p>
+  <p>Subbab 14C dibatasi khusus pada verifikasi identitas sinus jumlah dengan sudut segitiga siku-siku 3-4-5; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 14C menyambungkan 14B dengan 14D.</p>
+  <p>Keterkaitan 14C: meneruskan bahasan 14B sekaligus menyiapkan 14D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 14C berupa salah tanda pada kuadran II/III sebelum pemeriksaan kuadrat.</p>
+  <p>Cermati potensi salah langkah 14C: lupa mencocokkan apakah jumlah kuadrat sinus dan kosinus tetap satu.</p>
   </details>
   <details>
   <summary><h3>D. Menyederhanakan penjumlahan sin(x+y)+sin(x−y)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 14D: Menyederhanakan penjumlahan sin(x+y)+sin(x−y) (42°, 18°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 14D membahas mengamati bahwa suku −cos x sin y dan +cos x sin y saling meniadakan (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 14D: cek tanda maupun besaran menyederhanakan penjumlahan sin(x+y)+sin(x−y) sudut 42°–18°.</p>
+  <p>Sasaran 14D melatih ketepatan menghitung menyederhanakan penjumlahan sin(x+y)+sin(x−y) memakai pasangan 42° serta 18°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 14D: menyederhanakan penjumlahan sin(x+y)+sin(x−y) bagi sudut 42° dan 18°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 42°+sin 18°≈0,9781</li>
+    <li>Fokus utama: mengamati bahwa suku −cos x sin y dan +cos x sin y saling meniadakan</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 42° dan 18° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa menjumlahkan keempat suku tanpa memperhatikan tanda berlawanan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=42° dan β=18° (semua real).</p>
+  <p>Notasi memakai ukuran derajat α (42°) serta β (18°); ketentuan domain: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 42° maupun 18°, uraikan lewat rumus sinus jumlah (sin α cos β + cos α sin β), kemudian periksa tanda 60° (Abramson, 2015, Bab 9.2).</p>
+  <p>Urutan hitung: (i) catat nilai di 42° dan 18°; (ii) jalankan sin(α+β) = sin α cos β + cos α sin β sesuai identitas sinus jumlah; (iii) cek kuadran 60° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(42°+18°)=(0,6691)(0,9511)+(0,7431)(0,3090)≈0,8660 (=sin 60°). Uji #74: cos 60°≈0,5000.</p>
+  <p>Contoh: sin(42°+18°) = (0,6691)(0,9511) + (0,7431)(0,3090) ≈ 0,8660, cocok dengan sin 60° ≈ 0,8660. Latihan: hitung nilai cos(42°+18°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 60°. Jawab latihan: cos 60° ≈ 0,5000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 14D: menyederhanakan penjumlahan sin(x+y)+sin(x−y) sudut 42° dan 18°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 14D dibatasi khusus pada latihan aljabar penyederhanaan gabungan dua identitas sinus; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 14D: meneruskan 14C guna menyiapkan 14E.</p>
+  <p>Prasyarat langsung 14D ialah 14C, lalu alur berlanjut ke 14E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 14D ialah linearisasi salah sin 42°+sin 18°≈0,9781.</p>
+  <p>Kesalahan khas di 14D berupa menjumlahkan keempat suku tanpa memperhatikan tanda berlawanan.</p>
   </details>
   <details>
   <summary><h3>E. Soal tantangan selisih sudut tumpul di kuadran II–III</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 14E: Soal tantangan selisih sudut tumpul di kuadran II–III (210°, 120°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 14E membahas menghitung sin 90° = 1 dari pengurangan dua sudut besar di kuadran III dan II (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai soal tantangan selisih sudut tumpul di kuadran ii–iii (uji 210°, 120°) di 14E.</p>
+  <p>Target utama 14E: menuntaskan analisis soal tantangan selisih sudut tumpul di kuadran ii–iii berdasarkan sudut 210° terhadap 120°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 14E: soal tantangan selisih sudut tumpul di kuadran ii–iii bagi sudut 210° dan 120°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat tanda tengah tertukar menjadi tambah seh</li>
+    <li>Fokus utama: menghitung sin 90° = 1 dari pengurangan dua sudut besar di kuadran III dan II</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 210° dan 120° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa tertukar tanda sinus dan kosinus di kuadran III sehingga tidak keluar 1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=210° serta β=120° (bilangan real).</p>
+  <p>Pada model koordinat bidang, tetapkan α=210° dan β=120° dengan syarat seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 210°–120°; tahap inti terapkan rumus sinus selisih yakni sin α cos β − cos α sin β; tahap akhir uji kuadran 90° (Abramson, 2015, Bab 9.2).</p>
+  <p>Mula-mula evaluasi sudut 210° beserta 120°, lalu masukkan ke identitas sinus selisih (sin(α−β) = sin α cos β − cos α sin β), dan pastikan kewajaran di 90° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(210°−120°)=(-0,5000)(-0,5000)−(-0,8660)(0,8660)≈1,0000 (=sin 90°). Uji #75: sin(120°−210°)≈-1,0000.</p>
+  <p>Contoh: sin(210°−120°) = (-0,5000)(-0,5000) − (-0,8660)(0,8660) ≈ 1,0000, cocok dengan sin 90° ≈ 1,0000. Latihan: tentukan nilai sin(120°−210°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(-90°) ≈ -1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 14E terbatas soal tantangan selisih sudut tumpul di kuadran ii–iii (210°, 120°); sudut ganda di Buku 12.</p>
+  <p>Subbab 14E dibatasi khusus pada latihan penguasaan tanda kuadran II dan III pada sinus selisih; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari 14D, 14E membuka jalur menuju 14F.</p>
+  <p>Keterkaitan 14E: meneruskan bahasan 14D sekaligus menyiapkan 14F.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 14E: tanda tengah tertukar menjadi tambah sehingga keluar sin 330°.</p>
+  <p>Cermati potensi salah langkah 14E: tertukar tanda sinus dan kosinus di kuadran III sehingga tidak keluar 1.</p>
   </details>
   <details>
   <summary><h3>F. Verifikasi numerik soal cerita fase sinus bertahap</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 14F: Verifikasi numerik soal cerita fase sinus bertahap (52°, 23°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 14F membahas mengukur amplitudo sesaat sinyal ketika pergeseran fase bertambah 24° dari posisi awal 54° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah verifikasi numerik soal cerita fase sinus bertahap bagi 52° dan 23° (14F).</p>
+  <p>Sasaran 14F melatih ketepatan menghitung verifikasi numerik soal cerita fase sinus bertahap memakai pasangan 54° serta 24°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 14F: verifikasi numerik soal cerita fase sinus bertahap bagi sudut 52° dan 23°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat linearisasi salah sin 52°+sin 23°≈1,1787</li>
+    <li>Fokus utama: mengukur amplitudo sesaat sinyal ketika pergeseran fase bertambah 24° dari posisi awal 54°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 54° dan 24° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa menjumlahkan langsung amplitudo sesaat tanpa memakai rumus sinus jumlah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=52°, β=23° dengan semua real.</p>
+  <p>Notasi memakai ukuran derajat α (54°) serta β (24°); ketentuan domain: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 52° maupun 23°, uraikan lewat rumus sinus jumlah (sin α cos β + cos α sin β), kemudian periksa tanda 75° (Abramson, 2015, Bab 9.2).</p>
+  <p>Tahap awal ambil komponen 54°–24°; tahap inti operasikan identitas sinus jumlah yakni sin(α+β) = sin α cos β + cos α sin β; tahap penutup validasi di 78° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(52°+23°)=(0,7880)(0,9205)+(0,6157)(0,3907)≈0,9659 (=sin 75°). Uji #76: cos 75°≈0,2588.</p>
+  <p>Contoh: sin(54°+24°) = (0,8090)(0,9135) + (0,5878)(0,4067) ≈ 0,9781, cocok dengan sin 78° ≈ 0,9781. Latihan: hitung nilai cos(54°+24°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 78°. Jawab latihan: cos 78° ≈ 0,2079.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 14F mencakup verifikasi numerik soal cerita fase sinus bertahap 52° serta 23°; produktif di Buku 13.</p>
+  <p>Subbab 14F dibatasi khusus pada penerapan numerik sinus jumlah pada masalah pergeseran fase sederhana; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 14F menyambungkan 14E dengan Bab 15.</p>
+  <p>Prasyarat langsung 14F ialah 14E, lalu alur berlanjut ke Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 14F berupa linearisasi salah sin 52°+sin 23°≈1,1787.</p>
+  <p>Kesalahan khas di 14F berupa menjumlahkan langsung amplitudo sesaat tanpa memakai rumus sinus jumlah.</p>
   </details>
 </details>
 <details>
@@ -1980,128 +1980,128 @@
 
   <details>
   <summary><h3>A. Latihan evaluasi eksak cos(α+β) kuadran I–II</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 15A: Latihan evaluasi eksak cos(α+β) kuadran I–II (45°, 60°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 15A membahas menghitung cos 105° dari dua sudut berdekatan di kuadran I (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 15A ialah pembuktian latihan evaluasi eksak cos(α+β) kuadran i–ii pada (45°, 60°).</p>
+  <p>Pembelajar sanggup menerapkan latihan evaluasi eksak cos(α+β) kuadran i–ii untuk sudut 44° dan 61° pada subbab 15A.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 15A: latihan evaluasi eksak cos(α+β) kuadran i–ii bagi sudut 45° dan 60°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: menghitung cos 105° dari dua sudut berdekatan di kuadran I</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 44° dan 61° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menulis tanda tambah di tengah rumus kosinus jumlah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (45°) dan β (60°); lingkup: α, β real.</p>
+  <p>Dua sudut uji ditetapkan α=44° dan β=61° pada lingkaran satuan; syarat: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 45° beserta 60°. Lanjut substitusi cos α cos β − sin α sin β (rumus kosinus jumlah). Tutup dengan cek sudut 105° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Mula-mula evaluasi sudut 44° beserta 61°, lalu masukkan ke identitas kosinus jumlah (cos(α+β) = cos α cos β − sin α sin β), dan pastikan kewajaran di 105° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(45°+60°)=(0,7071)(0,5000)−(0,7071)(0,8660)≈-0,2588 (=cos 105°). Uji #77: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(44°+61°) = (0,7193)(0,4848) − (0,6947)(0,8746) ≈ -0,2588, cocok dengan cos 105° ≈ -0,2588. Latihan: verifikasi konsistensi hasil dengan menghitung sin²105° + cos²105°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 15A berhenti di latihan evaluasi eksak cos(α+β) kuadran i–ii (45°, 60°), belum masuk Buku 14.</p>
+  <p>Subbab 15A dibatasi khusus pada latihan evaluasi numerik empat desimal kosinus jumlah lintas 90°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal Bab 14 dipakai 15A sebelum berpindah menuju 15B.</p>
+  <p>Subbab 15A bertumpu pada Bab 14 dan menjembatani pembaca menuju 15B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 15A: menaruh tanda tambah di tengah sehingga menjadi cos -15°.</p>
+  <p>Waspadai kekeliruan pada 15A, yaitu menulis tanda tambah di tengah rumus kosinus jumlah.</p>
   </details>
   <details>
   <summary><h3>B. Latihan evaluasi eksak cos(α−β) kuadran II–III</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 15B: Latihan evaluasi eksak cos(α−β) kuadran II–III (225°, 60°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 15B membahas memperoleh cos 165° bernilai negatif menggunakan sudut 225° dan 60° (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 15B tampak lewat ketelitian latihan evaluasi eksak cos(α−β) kuadran ii–iii (225° dengan 60°).</p>
+  <p>Setelah mempelajari 15B, pembaca mampu memverifikasi tanda dan besaran latihan evaluasi eksak cos(α−β) kuadran ii–iii (225°, 60°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 15B: latihan evaluasi eksak cos(α−β) kuadran ii–iii bagi sudut 225° dan 60°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat mengurangkan suku alih-alih menjumlahkan</li>
+    <li>Fokus utama: memperoleh cos 165° bernilai negatif menggunakan sudut 225° dan 60°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 225° dan 60° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa memakai nilai positif untuk sin 225° dan cos 225° di kuadran III</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=225° terhadap β=60°; batas: lingkaran satuan.</p>
+  <p>Digunakan pasangan bilangan real α=225° dan β=60°; syarat berlaku: titik pada lingkaran satuan berjari-jari 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 225° dan 60°. 2. Masukkan ke rumus kosinus selisih: cos α cos β + sin α sin β. 3. Jumlahkan suku lalu validasi kuadran 165° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Tahap awal ambil komponen 225°–60°; tahap inti operasikan identitas kosinus selisih yakni cos(α−β) = cos α cos β + sin α sin β; tahap penutup validasi di 165° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(225°−60°)=(-0,7071)(0,5000)+(-0,7071)(0,8660)≈-0,9659 (=cos 165°). Uji #78: cos 285°≈0,2588.</p>
+  <p>Contoh: cos(225°−60°) = (-0,7071)(0,5000) + (-0,7071)(0,8660) ≈ -0,9659, cocok dengan cos 165° ≈ -0,9659. Latihan: hitung pula nilai cos(225°+60°) dengan ketelitian empat desimal. Jawab latihan: cos 285° ≈ 0,2588.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya latihan evaluasi eksak cos(α−β) kuadran ii–iii (225° vs 60°) dibahas pada 15B, bukan integral kalkulus.</p>
+  <p>Subbab 15B dibatasi khusus pada latihan pengurangan sudut kuadran III oleh sudut istimewa kuadran I; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 15B berada di antara 15A serta 15C.</p>
+  <p>Bagian 15B merangkai konsep 15A menjadi bekal untuk 15C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 15B, yakni mengurangkan suku alih-alih menjumlahkan sesuai bukti jarak tali busur.</p>
+  <p>Kesilapan berulang pada 15B adalah memakai nilai positif untuk sin 225° dan cos 225° di kuadran III.</p>
   </details>
   <details>
   <summary><h3>C. Menghitung cos(α+β) dari nilai sin α dan sin β diketahui</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 15C: Menghitung cos(α+β) dari nilai sin α dan sin β diketahui (53°, 37°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 15C membahas mencari nilai pasangan kosinus terlebih dahulu sebelum menyubstitusi ke rumus (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 15C: menuntaskan menghitung cos(α+β) dari nilai sin α dan sin β diketahui memakai 53° serta 37°.</p>
+  <p>Pembelajar sanggup menerapkan menghitung cos(α+β) dari nilai sin α dan sin β diketahui untuk sudut 53° dan 37° pada subbab 15C.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 15C: menghitung cos(α+β) dari nilai sin α dan sin β diketahui bagi sudut 53° dan 37°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat salah tanda pada kuadran II/III sebelum </li>
+    <li>Fokus utama: mencari nilai pasangan kosinus terlebih dahulu sebelum menyubstitusi ke rumus</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 53° dan 37° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa memakai langsung nilai sinus tanpa menurunkan kosinus pelengkapnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=53° bersama β=37°; syarat: cek S²+C²=1.</p>
+  <p>Dua sudut uji ditetapkan α=53° dan β=37° pada lingkaran satuan; syarat: pemeriksaan identitas Pythagoras sin²θ+cos²θ=1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 53° beserta 37°. Lanjut substitusi sin²(α+β) + cos²(α+β) (identitas Pythagoras). Tutup dengan cek sudut 90° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Langkah pertama siapkan rasio sudut 53° serta 37°. Kedua substitusikan sin²(α+β) + cos²(α+β) = 1 (uji konsistensi Pythagoras). Ketiga cocokkan tanda kuadran 90° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>S≈1,0000, C≈0,0000, S²+C²≈1,0000. Uji #79: 53°−37° juga bernilai 1.</p>
+  <p>Contoh: S = sin 90° ≈ 1,0000 dan C = cos 90° ≈ 0,0000, sehingga S² + C² ≈ 1,0000 (= 1). Latihan: lakukan pemeriksaan serupa untuk sudut selisih 53°−37°. Jawab latihan: jumlah kuadratnya tetap 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 15C: hanya menghitung cos(α+β) dari nilai sin α dan sin β diketahui (53°/37°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 15C dibatasi khusus pada latihan dua tahap mencari kosinus jumlah dari data tripel Pythagoras; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 15C yakni 15B; kelanjutannya langsung ke 15D.</p>
+  <p>Subbab 15C bertumpu pada 15B dan menjembatani pembaca menuju 15D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 15C yaitu salah tanda pada kuadran II/III sebelum pemeriksaan kuadrat.</p>
+  <p>Waspadai kekeliruan pada 15C, yaitu memakai langsung nilai sinus tanpa menurunkan kosinus pelengkapnya.</p>
   </details>
   <details>
   <summary><h3>D. Menyederhanakan bentuk cos(x+30°)+cos(x−30°)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 15D: Menyederhanakan bentuk cos(x+30°)+cos(x−30°) (45°, 30°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 15D membahas memperhatikan suku sinus saling meniadakan sehingga tersisa dua kali kosinus (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 15D ialah pembuktian menyederhanakan bentuk cos(x+30°)+cos(x−30°) pada (45°, 30°).</p>
+  <p>Setelah mempelajari 15D, pembaca mampu memverifikasi tanda dan besaran menyederhanakan bentuk cos(x+30°)+cos(x−30°) (46°, 29°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 15D: menyederhanakan bentuk cos(x+30°)+cos(x−30°) bagi sudut 45° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: memperhatikan suku sinus saling meniadakan sehingga tersisa dua kali kosinus</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 46° dan 29° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa tidak menyederhanakan tanda minus pada penjumlahan dua ekspresi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (45°) dan β (30°); lingkup: α, β real.</p>
+  <p>Digunakan pasangan bilangan real α=46° dan β=29°; syarat berlaku: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 45° dan 30°. 2. Masukkan ke rumus kosinus jumlah: cos α cos β − sin α sin β. 3. Jumlahkan suku lalu validasi kuadran 75° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>1. Hitung nilai fungsi dasar di 46° dan 29°. 2. Terapkan identitas kosinus jumlah (cos(α+β) = cos α cos β − sin α sin β). 3. Periksa tanda akhir pada sudut 75° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(45°+30°)=(0,7071)(0,8660)−(0,7071)(0,5000)≈0,2588 (=cos 75°). Uji #80: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(46°+29°) = (0,6947)(0,8746) − (0,7193)(0,4848) ≈ 0,2588, cocok dengan cos 75° ≈ 0,2588. Latihan: verifikasi konsistensi hasil dengan menghitung sin²75° + cos²75°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 15D berhenti di menyederhanakan bentuk cos(x+30°)+cos(x−30°) (45°, 30°), belum masuk Buku 14.</p>
+  <p>Subbab 15D dibatasi khusus pada latihan penyederhanaan simetris gabungan kosinus jumlah dan selisih; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal 15C dipakai 15D sebelum berpindah menuju 15E.</p>
+  <p>Bagian 15D merangkai konsep 15C menjadi bekal untuk 15E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 15D: menaruh tanda tambah di tengah sehingga menjadi cos 15°.</p>
+  <p>Kesilapan berulang pada 15D adalah tidak menyederhanakan tanda minus pada penjumlahan dua ekspresi.</p>
   </details>
   <details>
   <summary><h3>E. Uji tanda akhir kosinus untuk jumlah dua sudut tumpul</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 15E: Uji tanda akhir kosinus untuk jumlah dua sudut tumpul (120°, 110°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 15E membahas memverifikasi bahwa cos 230° berada di kuadran III dan bertanda negatif (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 15E tampak lewat ketelitian uji tanda akhir kosinus untuk jumlah dua sudut tumpul (120° dengan 110°).</p>
+  <p>Pembelajar sanggup menerapkan uji tanda akhir kosinus untuk jumlah dua sudut tumpul untuk sudut 120° dan 110° pada subbab 15E.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 15E: uji tanda akhir kosinus untuk jumlah dua sudut tumpul bagi sudut 120° dan 110°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat menaruh tanda tambah di tengah sehingga </li>
+    <li>Fokus utama: memverifikasi bahwa cos 230° berada di kuadran III dan bertanda negatif</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 120° dan 110° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengira perkalian dua kosinus negatif selalu menghasilkan cos total positif</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=120° terhadap β=110°; batas: α, β real.</p>
+  <p>Dua sudut uji ditetapkan α=120° dan β=110° pada lingkaran satuan; syarat: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 120° beserta 110°. Lanjut substitusi cos α cos β − sin α sin β (rumus kosinus jumlah). Tutup dengan cek sudut 230° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 120° maupun 110°, hitung identitas kosinus jumlah (cos(α+β) = cos α cos β − sin α sin β), kemudian uji tanda sudut 230° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(120°+110°)=(-0,5000)(-0,3420)−(0,8660)(0,9397)≈-0,6428 (=cos 230°). Uji #81: cek Pythagoras = 1.</p>
+  <p>Contoh: cos(120°+110°) = (-0,5000)(-0,3420) − (0,8660)(0,9397) ≈ -0,6428, cocok dengan cos 230° ≈ -0,6428. Latihan: verifikasi konsistensi hasil dengan menghitung sin²230° + cos²230°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya uji tanda akhir kosinus untuk jumlah dua sudut tumpul (120° vs 110°) dibahas pada 15E, bukan integral kalkulus.</p>
+  <p>Subbab 15E dibatasi khusus pada audit tanda akhir kosinus ketika kedua sudut pembentuknya tumpul; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 15E berada di antara 15D serta Bab 16.</p>
+  <p>Subbab 15E bertumpu pada 15D dan menjembatani pembaca menuju Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 15E, yakni menaruh tanda tambah di tengah sehingga menjadi cos 10°.</p>
+  <p>Waspadai kekeliruan pada 15E, yaitu mengira perkalian dua kosinus negatif selalu menghasilkan cos total positif.</p>
   </details>
 </details>
 <details>
@@ -2110,128 +2110,128 @@
 
   <details>
   <summary><h3>A. Latihan nilai eksak tan(α+β) pada 135°+30°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 16A: Latihan nilai eksak tan(α+β) pada 135°+30° (135°, 30°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 16A membahas menghitung tan 165° memakai nilai tan 135° = −1 dan tan 30° = √3/3 (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah latihan nilai eksak tan(α+β) pada 135°+30° bagi 135° dan 30° (16A).</p>
+  <p>Sasaran 16A melatih ketepatan menghitung latihan nilai eksak tan(α+β) pada 135°+30° memakai pasangan 135° serta 30°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 16A: latihan nilai eksak tan(α+β) pada 135°+30° bagi sudut 135° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat mengabaikan syarat penyebut tak nol keti</li>
+    <li>Fokus utama: menghitung tan 165° memakai nilai tan 135° = −1 dan tan 30° = √3/3</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 135° dan 30° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengubah tanda penyebut sebelum menyubstitusikan tan 135° negatif</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=135°, β=30° dengan 1−tan α tan β ≠ 0.</p>
+  <p>Notasi memakai ukuran derajat α (135°) serta β (30°); ketentuan domain: cos α ≠ 0, cos β ≠ 0, dan 1 − tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 135° dan 30°; (ii) operasikan (tan α+tan β)/(1−tan α tan β) sesuai rumus tangen jumlah; (iii) verifikasi hasil di 165° (Abramson, 2015, Bab 9.2).</p>
+  <p>1. Hitung nilai fungsi dasar di 135° dan 30°. 2. Terapkan identitas tangen jumlah (tan(α+β) = (tan α+tan β)/(1−tan α tan β)). 3. Periksa tanda akhir pada sudut 165° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(135°+30°)=(-1,0000+0,5774)/(1−-1,0000·0,5774)≈-0,2679 (=tan 165°). Uji #82: cot 165°≈-3,7321.</p>
+  <p>Contoh: tan(135°+30°) = (-1,0000 + 0,5774)/(1 − -1,0000·0,5774) ≈ -0,2679, cocok dengan tan 165° ≈ -0,2679. Latihan: tentukan nilai kebalikannya cot 165° dalam empat angka desimal. Jawab latihan: cot 165° ≈ -3,7321.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 16A mencakup latihan nilai eksak tan(α+β) pada 135°+30° 135° serta 30°; produktif di Buku 13.</p>
+  <p>Subbab 16A dibatasi khusus pada latihan rasionalisasi tangen jumlah dengan salah satu sudut di kuadran II; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 16A menyambungkan Bab 15 dengan 16B.</p>
+  <p>Prasyarat langsung 16A ialah Bab 15, lalu alur berlanjut ke 16B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 16A berupa mengabaikan syarat penyebut tak nol ketika α+β mendekati 90°.</p>
+  <p>Kesalahan khas di 16A berupa mengubah tanda penyebut sebelum menyubstitusikan tan 135° negatif.</p>
   </details>
   <details>
   <summary><h3>B. Latihan nilai eksak tan(α−β) sudut berbeda kuadran</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 16B: Latihan nilai eksak tan(α−β) sudut berbeda kuadran (135°, 60°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 16B membahas menentukan nilai tan 75° = 2 + √3 melalui pengurangan 135° dan 60° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 16B: cek tanda maupun besaran latihan nilai eksak tan(α−β) sudut berbeda kuadran sudut 135°–60°.</p>
+  <p>Target utama 16B: menuntaskan analisis latihan nilai eksak tan(α−β) sudut berbeda kuadran berdasarkan sudut 135° terhadap 60°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 16B: latihan nilai eksak tan(α−β) sudut berbeda kuadran bagi sudut 135° dan 60°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat membalik tanda pembilang dengan penyebut</li>
+    <li>Fokus utama: menentukan nilai tan 75° = 2 + √3 melalui pengurangan 135° dan 60°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 135° dan 60° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa menukar urutan pengurangan sehingga menghasilkan tanda negatif</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=135° dan β=60° (1+tan α tan β ≠ 0).</p>
+  <p>Pada model koordinat bidang, tetapkan α=135° dan β=60° dengan syarat cos α ≠ 0, cos β ≠ 0, dan 1 + tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 135° serta 60°. Kedua: hitung (tan α−tan β)/(1+tan α tan β) memakai rumus tangen selisih. Ketiga: cek tanda 75° (Abramson, 2015, Bab 9.2).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 135° maupun 60°, hitung identitas tangen selisih (tan(α−β) = (tan α−tan β)/(1+tan α tan β)), kemudian uji tanda sudut 75° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(135°−60°)=(-1,0000−1,7321)/(1+-1,0000·1,7321)≈3,7321 (=tan 75°). Uji #83: tan(60°−135°)≈-3,7321.</p>
+  <p>Contoh: tan(135°−60°) = (-1,0000 − 1,7321)/(1 + -1,0000·1,7321) ≈ 3,7321, cocok dengan tan 75° ≈ 3,7321. Latihan: hitung nilai tan(60°−135°) dan periksa sifat ganjilnya. Jawab latihan: tan(-75°) ≈ -3,7321.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 16B: latihan nilai eksak tan(α−β) sudut berbeda kuadran sudut 135° dan 60°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 16B dibatasi khusus pada verifikasi tangen 75° dari selisih sudut kuadran II dan kuadran I; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 16B: meneruskan 16A guna menyiapkan 16C.</p>
+  <p>Keterkaitan 16B: meneruskan bahasan 16A sekaligus menyiapkan 16C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 16B ialah membalik tanda pembilang dengan penyebut sehingga hasil kebalikan.</p>
+  <p>Cermati potensi salah langkah 16B: menukar urutan pengurangan sehingga menghasilkan tanda negatif.</p>
   </details>
   <details>
-  <summary><h3>C. Mencari tangen sudut antara dua gradien rasional (berbeda sudut)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 16C: Mencari tangen sudut antara dua gradien rasional (berbeda sudut) (63°, 26°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <summary><h3>C. Mencari tangen sudut antara dua gradien berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 16C membahas menghitung tan 37° dari gradien dua garis yang membentuk sudut 63° dan 26° (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai mencari tangen sudut antara dua gradien rasional (berbeda sudut) (uji 63°, 26°) di 16C.</p>
+  <p>Sasaran 16C melatih ketepatan menghitung mencari tangen sudut antara dua gradien berbeda memakai pasangan 63° serta 26°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 16C: mencari tangen sudut antara dua gradien rasional (berbeda sudut) bagi sudut 63° dan 26°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat membalik tanda pembilang dengan penyebut</li>
+    <li>Fokus utama: menghitung tan 37° dari gradien dua garis yang membentuk sudut 63° dan 26°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 63° dan 26° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa memakai rumus penjumlahan alih-alih pengurangan untuk selisih kemiringan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=63° serta β=26° (1+tan α tan β ≠ 0).</p>
+  <p>Notasi memakai ukuran derajat α (63°) serta β (26°); ketentuan domain: cos α ≠ 0, cos β ≠ 0, dan 1 + tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 63° dan 26°; (ii) operasikan (tan α−tan β)/(1+tan α tan β) sesuai rumus tangen selisih; (iii) verifikasi hasil di 37° (Abramson, 2015, Bab 9.2).</p>
+  <p>Urutan hitung: (i) catat nilai di 63° dan 26°; (ii) jalankan tan(α−β) = (tan α−tan β)/(1+tan α tan β) sesuai identitas tangen selisih; (iii) cek kuadran 37° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(63°−26°)=(1,9626−0,4877)/(1+1,9626·0,4877)≈0,7536 (=tan 37°). Uji #84: tan(26°−63°)≈-0,7536.</p>
+  <p>Contoh: tan(63°−26°) = (1,9626 − 0,4877)/(1 + 1,9626·0,4877) ≈ 0,7536, cocok dengan tan 37° ≈ 0,7536. Latihan: hitung nilai tan(26°−63°) dan periksa sifat ganjilnya. Jawab latihan: tan(-37°) ≈ -0,7536.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 16C terbatas mencari tangen sudut antara dua gradien rasional (berbeda sudut) (63°, 26°); sudut ganda di Buku 12.</p>
+  <p>Subbab 16C dibatasi khusus pada latihan perhitungan sudut apit dua garis bergradien berbeda di bidang datar; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari 16B, 16C membuka jalur menuju 16D.</p>
+  <p>Prasyarat langsung 16C ialah 16B, lalu alur berlanjut ke 16D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 16C: membalik tanda pembilang dengan penyebut sehingga hasil kebalikan.</p>
+  <p>Kesalahan khas di 16C berupa memakai rumus penjumlahan alih-alih pengurangan untuk selisih kemiringan.</p>
   </details>
   <details>
   <summary><h3>D. Menyederhanakan ekspresi tan(x+45°) dalam bentuk pecahan</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 16D: Menyederhanakan ekspresi tan(x+45°) dalam bentuk pecahan (28°, 45°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 16D membahas memanfaatkan tan 45° = 1 untuk mengubah bentuk menjadi (1+tan x)/(1−tan x) (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah menyederhanakan ekspresi tan(x+45°) dalam bentuk pecahan bagi 28° dan 45° (16D).</p>
+  <p>Target utama 16D: menuntaskan analisis menyederhanakan ekspresi tan(x+45°) dalam bentuk pecahan berdasarkan sudut 28° terhadap 45°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 16D: menyederhanakan ekspresi tan(x+45°) dalam bentuk pecahan bagi sudut 28° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat mengabaikan syarat penyebut tak nol keti</li>
+    <li>Fokus utama: memanfaatkan tan 45° = 1 untuk mengubah bentuk menjadi (1+tan x)/(1−tan x)</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 28° dan 45° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengganti tan 45° menjadi nol sehingga salah menyederhanakan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=28°, β=45° dengan 1−tan α tan β ≠ 0.</p>
+  <p>Pada model koordinat bidang, tetapkan α=28° dan β=45° dengan syarat cos α ≠ 0, cos β ≠ 0, dan 1 − tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 28° serta 45°. Kedua: hitung (tan α+tan β)/(1−tan α tan β) memakai rumus tangen jumlah. Ketiga: cek tanda 73° (Abramson, 2015, Bab 9.2).</p>
+  <p>Mula-mula evaluasi sudut 28° beserta 45°, lalu masukkan ke identitas tangen jumlah (tan(α+β) = (tan α+tan β)/(1−tan α tan β)), dan pastikan kewajaran di 73° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(28°+45°)=(0,5317+1,0000)/(1−0,5317·1,0000)≈3,2709 (=tan 73°). Uji #85: cot 73°≈0,3057.</p>
+  <p>Contoh: tan(28°+45°) = (0,5317 + 1,0000)/(1 − 0,5317·1,0000) ≈ 3,2709, cocok dengan tan 73° ≈ 3,2709. Latihan: tentukan nilai kebalikannya cot 73° dalam empat angka desimal. Jawab latihan: cot 73° ≈ 0,3057.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 16D mencakup menyederhanakan ekspresi tan(x+45°) dalam bentuk pecahan 28° serta 45°; produktif di Buku 13.</p>
+  <p>Subbab 16D dibatasi khusus pada latihan penyederhanaan tangen jumlah dengan satu sudut bernilai 45°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 16D menyambungkan 16C dengan 16E.</p>
+  <p>Keterkaitan 16D: meneruskan bahasan 16C sekaligus menyiapkan 16E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 16D berupa mengabaikan syarat penyebut tak nol ketika α+β mendekati 90°.</p>
+  <p>Cermati potensi salah langkah 16D: mengganti tan 45° menjadi nol sehingga salah menyederhanakan.</p>
   </details>
   <details>
   <summary><h3>E. Memeriksa kondisi penyebut nol pada tan(55°+35°)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 16E: Memeriksa kondisi penyebut nol pada tan(55°+35°) (55°, 35°), rujukan Abramson, 2015, Bab 9.2.</p>
+  <p><strong>Catatan:</strong> Subbab 16E membahas mengidentifikasi asimtot vertikal di 90° saat hasil kali kedua tangen tepat satu (rujukan Abramson, 2015, Bab 9.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 16E: cek tanda maupun besaran memeriksa kondisi penyebut nol pada tan(55°+35°) sudut 55°–35°.</p>
+  <p>Sasaran 16E melatih ketepatan menghitung memeriksa kondisi penyebut nol pada tan(55°+35°) memakai pasangan 55° serta 35°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 16E: memeriksa kondisi penyebut nol pada tan(55°+35°) bagi sudut 55° dan 35°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.2</li>
-    <li>Kendali galat menerima nilai sinus melampaui selang [−</li>
+    <li>Fokus utama: mengidentifikasi asimtot vertikal di 90° saat hasil kali kedua tangen tepat satu</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 55° dan 35° (Abramson, 2015, Bab 9.2)</li>
+    <li>Pencegahan kesalahan umum berupa melaporkan hasil nol atau satu pada pembagian dengan nol</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=55° dan β=35° (penyangkal non-linear).</p>
+  <p>Notasi memakai ukuran derajat α (55°) serta β (35°); ketentuan domain: pengujian contoh penyangkal non-linearitas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 55° dan 35°; (ii) operasikan |sin(α+β) − (sin α+sin β)| sesuai uji penyangkal; (iii) verifikasi hasil di 90° (Abramson, 2015, Bab 9.2).</p>
+  <p>Tahap awal ambil komponen 55°–35°; tahap inti operasikan uji galat linearisasi yakni Δ = |sin(α+β) − (sin α + sin β)|; tahap penutup validasi di 90° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Benar: sin 90°≈1,0000; salah: sin 55°+sin 35°≈1,3927 (galat≈0,3927). Uji #86: maks=1.</p>
+  <p>Contoh: nilai benar sin 90° ≈ 1,0000, sedangkan tebakan linear sin 55° + sin 35° ≈ 1,3927 dengan galat ≈ 0,3927. Latihan: jelaskan mengapa nilai sinus sudut real tidak pernah melebihi satu. Jawab latihan: karena koordinat y titik pada lingkaran satuan selalu berada di selang [−1, 1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 16E: memeriksa kondisi penyebut nol pada tan(55°+35°) sudut 55° dan 35°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 16E dibatasi khusus pada latihan mengenali titik tidak terdefinisi pada rumus tangen jumlah; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 16E: meneruskan 16D guna menyiapkan Bab 17.</p>
+  <p>Prasyarat langsung 16E ialah 16D, lalu alur berlanjut ke Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 16E ialah menerima nilai sinus melampaui selang [−1, 1].</p>
+  <p>Kesalahan khas di 16E berupa melaporkan hasil nol atau satu pada pembagian dengan nol.</p>
   </details>
 </details>
 <details>
@@ -2240,153 +2240,153 @@
 
   <details>
   <summary><h3>A. Mengukur tinggi puncak tiang dari sudut 30° ditambah 45°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 17A: Mengukur tinggi puncak tiang dari sudut 30° ditambah 45° (30°, 45°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 17A membahas memodelkan posisi puncak tiang pada jarak datar 20 m dengan dua segmen sudut (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 17A: menuntaskan mengukur tinggi puncak tiang dari sudut 30° ditambah 45° memakai 30° serta 45°.</p>
+  <p>Kompetensi yang dituju di 17A ialah pembuktian mengukur tinggi puncak tiang dari sudut 30° ditambah 45° dengan nilai uji 30°–45°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 17A: mengukur tinggi puncak tiang dari sudut 30° ditambah 45° bagi sudut 30° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat menghitung Δh=d·tan β langsung tanpa men</li>
+    <li>Fokus utama: memodelkan posisi puncak tiang pada jarak datar 20 m dengan dua segmen sudut</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 30° dan 45° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menghitung tinggi atas langsung sebagai 20 tan 45° tanpa mengurangi dasar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=30° bersama β=45°; syarat: jarak datar d=20 m.</p>
+  <p>Argumen sudut bernilai α=30° bersama β=45° dalam derajat baku; batas sah: jarak pengamatan horizontal d = 20 m.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 30° maupun 45°, uraikan lewat selisih tinggi bertahap (d·tan(α+β) − d·tan α), kemudian periksa tanda 75° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Tahap awal ambil komponen 30°–45°; tahap inti operasikan perhitungan tinggi bertahap yakni Δh = d·tan(α+β) − d·tan α; tahap penutup validasi di 75° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>h1≈11,5470 m, h_tot≈74,6410 m, Δh≈63,0940 m. Uji #87: bila d=10 m maka Δh≈31,5470 m.</p>
+  <p>Contoh: pada d = 20 m, h₁ = 20·tan 30° ≈ 11,5470 m dan h_total = 20·tan 75° ≈ 74,6410 m, sehingga Δh ≈ 63,0940 m. Latihan: hitung nilai Δh bila pengamat maju hingga berjarak 10 m. Jawab latihan: Δh ≈ 31,5470 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 17A: hanya mengukur tinggi puncak tiang dari sudut 30° ditambah 45° (30°/45°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 17A dibatasi khusus pada pemodelan tinggi tiang vertikal bertingkat dari satu titik pengamat; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 17A yakni Bab 16; kelanjutannya langsung ke 17B.</p>
+  <p>Pemahaman Bab 16 dimanfaatkan pada 17A sebelum berpindah menuju 17B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 17A yaitu menghitung Δh=d·tan β langsung tanpa mengurangi h1.</p>
+  <p>Hindari jebakan umum 17A yakni menghitung tinggi atas langsung sebagai 20 tan 45° tanpa mengurangi dasar.</p>
   </details>
   <details>
-  <summary><h3>B. Menghitung tinggi menara dari selisih sudut pandang 60° dan 45°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 17B: Menghitung tinggi menara dari selisih sudut pandang 60° dan 45° (60°, 45°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <summary><h3>B. Menghitung tinggi menara dari selisih sudut 75° dan 45°</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 17B membahas menggunakan identitas tangen selisih untuk memeriksa selisih sudut bidik 30° (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 17B ialah pembuktian menghitung tinggi menara dari selisih sudut pandang 60° dan 45° pada (60°, 45°).</p>
+  <p>Keberhasilan 17B tampak dari pengerjaan mandiri menghitung tinggi menara dari selisih sudut 75° dan 45° pada kombinasi 75° dan 45°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 17B: menghitung tinggi menara dari selisih sudut pandang 60° dan 45° bagi sudut 60° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat membalik tanda pembilang dengan penyebut</li>
+    <li>Fokus utama: menggunakan identitas tangen selisih untuk memeriksa selisih sudut bidik 30°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 75° dan 45° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menyamakan tan(75°−45°) dengan tan 75° − tan 45°</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (60°) dan β (45°); lingkup: 1+tan α tan β ≠ 0.</p>
+  <p>Variabel sudut diwakili α=75° terhadap β=45° (derajat); ketentuan: cos α ≠ 0, cos β ≠ 0, dan 1 + tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 60°–45°; tahap inti terapkan rumus tangen selisih yakni (tan α−tan β)/(1+tan α tan β); tahap akhir uji kuadran 15° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Langkah pertama siapkan rasio sudut 75° serta 45°. Kedua substitusikan tan(α−β) = (tan α−tan β)/(1+tan α tan β) (identitas tangen selisih). Ketiga cocokkan tanda kuadran 30° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(60°−45°)=(1,7321−1,0000)/(1+1,7321·1,0000)≈0,2679 (=tan 15°). Uji #88: tan(45°−60°)≈-0,2679.</p>
+  <p>Contoh: tan(75°−45°) = (3,7321 − 1,0000)/(1 + 3,7321·1,0000) ≈ 0,5774, cocok dengan tan 30° ≈ 0,5774. Latihan: hitung nilai tan(45°−75°) dan periksa sifat ganjilnya. Jawab latihan: tan(-30°) ≈ -0,5774.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 17B berhenti di menghitung tinggi menara dari selisih sudut pandang 60° dan 45° (60°, 45°), belum masuk Buku 14.</p>
+  <p>Subbab 17B dibatasi khusus pada analisis selisih sudut pandang antara puncak menara dan atap podium; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal 17A dipakai 17B sebelum berpindah menuju 17C.</p>
+  <p>Posisi materi 17B menghubungkan 17A langsung ke 17C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 17B: membalik tanda pembilang dengan penyebut sehingga hasil kebalikan.</p>
+  <p>Perhatikan galat yang kerap muncul di 17B: menyamakan tan(75°−45°) dengan tan 75° − tan 45°.</p>
   </details>
   <details>
   <summary><h3>C. Pemodelan kemiringan atap bertingkat (sudut α+β)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 17C: Pemodelan kemiringan atap bertingkat (sudut α+β) (22°, 18°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 17C membahas menentukan tinggi bubungan atap saat kemiringan kedua bertambah 18° dari atap bawah (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 17C tampak lewat ketelitian pemodelan kemiringan atap bertingkat (sudut α+β) (22° dengan 18°).</p>
+  <p>Kompetensi yang dituju di 17C ialah pembuktian pemodelan kemiringan atap bertingkat (sudut α+β) dengan nilai uji 22°–18°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 17C: pemodelan kemiringan atap bertingkat (sudut α+β) bagi sudut 22° dan 18°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat menghitung Δh=d·tan β langsung tanpa men</li>
+    <li>Fokus utama: menentukan tinggi bubungan atap saat kemiringan kedua bertambah 18° dari atap bawah</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 22° dan 18° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengabaikan perubahan titik acuan horizontal di tingkat kedua</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=22° terhadap β=18°; batas: jarak datar d=20 m.</p>
+  <p>Argumen sudut bernilai α=22° bersama β=18° dalam derajat baku; batas sah: jarak pengamatan horizontal d = 20 m.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 22° maupun 18°, uraikan lewat selisih tinggi bertahap (d·tan(α+β) − d·tan α), kemudian periksa tanda 40° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>1. Hitung nilai fungsi dasar di 22° dan 18°. 2. Terapkan perhitungan tinggi bertahap (Δh = d·tan(α+β) − d·tan α). 3. Periksa tanda akhir pada sudut 40° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>h1≈8,0805 m, h_tot≈16,7820 m, Δh≈8,7015 m. Uji #89: bila d=10 m maka Δh≈4,3507 m.</p>
+  <p>Contoh: pada d = 20 m, h₁ = 20·tan 22° ≈ 8,0805 m dan h_total = 20·tan 40° ≈ 16,7820 m, sehingga Δh ≈ 8,7015 m. Latihan: hitung nilai Δh bila pengamat maju hingga berjarak 10 m. Jawab latihan: Δh ≈ 4,3507 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya pemodelan kemiringan atap bertingkat (sudut α+β) (22° vs 18°) dibahas pada 17C, bukan integral kalkulus.</p>
+  <p>Subbab 17C dibatasi khusus pada penerapan sudut gabungan pada desain potongan atap dua jenjang; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 17C berada di antara 17B serta 17D.</p>
+  <p>Pemahaman 17B dimanfaatkan pada 17C sebelum berpindah menuju 17D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 17C, yakni menghitung Δh=d·tan β langsung tanpa mengurangi h1.</p>
+  <p>Hindari jebakan umum 17C yakni mengabaikan perubahan titik acuan horizontal di tingkat kedua.</p>
   </details>
   <details>
   <summary><h3>D. Menentukan jarak horizontal pengamat dari dua patok ukur</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 17D: Menentukan jarak horizontal pengamat dari dua patok ukur (35°, 25°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 17D membahas memeriksa perbandingan tinggi gedung bila jarak pengamat ditetapkan 20 m (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 17D: menuntaskan menentukan jarak horizontal pengamat dari dua patok ukur memakai 35° serta 25°.</p>
+  <p>Keberhasilan 17D tampak dari pengerjaan mandiri menentukan jarak horizontal pengamat dari dua patok ukur pada kombinasi 35° dan 25°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 17D: menentukan jarak horizontal pengamat dari dua patok ukur bagi sudut 35° dan 25°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat menghitung Δh=d·tan β langsung tanpa men</li>
+    <li>Fokus utama: memeriksa perbandingan tinggi gedung bila jarak pengamat ditetapkan 20 m</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 35° dan 25° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa tertukar antara fungsi tangen dan kotangen saat mencari jarak datar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=35° bersama β=25°; syarat: jarak datar d=20 m.</p>
+  <p>Variabel sudut diwakili α=35° terhadap β=25° (derajat); ketentuan: jarak pengamatan horizontal d = 20 m.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 35°–25°; tahap inti terapkan selisih tinggi bertahap yakni d·tan(α+β) − d·tan α; tahap akhir uji kuadran 60° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 35° maupun 25°, hitung perhitungan tinggi bertahap (Δh = d·tan(α+β) − d·tan α), kemudian uji tanda sudut 60° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>h1≈14,0042 m, h_tot≈34,6410 m, Δh≈20,6369 m. Uji #90: bila d=10 m maka Δh≈10,3184 m.</p>
+  <p>Contoh: pada d = 20 m, h₁ = 20·tan 35° ≈ 14,0042 m dan h_total = 20·tan 60° ≈ 34,6410 m, sehingga Δh ≈ 20,6369 m. Latihan: hitung nilai Δh bila pengamat maju hingga berjarak 10 m. Jawab latihan: Δh ≈ 10,3184 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 17D: hanya menentukan jarak horizontal pengamat dari dua patok ukur (35°/25°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 17D dibatasi khusus pada perhitungan geometris jarak dan tinggi pada pengukuran lapangan sederhana; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 17D yakni 17C; kelanjutannya langsung ke 17E.</p>
+  <p>Posisi materi 17D menghubungkan 17C langsung ke 17E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 17D yaitu menghitung Δh=d·tan β langsung tanpa mengurangi h1.</p>
+  <p>Perhatikan galat yang kerap muncul di 17D: tertukar antara fungsi tangen dan kotangen saat mencari jarak datar.</p>
   </details>
   <details>
   <summary><h3>E. Menghitung koreksi tinggi mata pengamat pada teodolit</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 17E: Menghitung koreksi tinggi mata pengamat pada teodolit (40°, 20°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 17E membahas menambahkan tinggi alat pengamat ke hasil selisih tinggi trigonometri (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 17E ialah pembuktian menghitung koreksi tinggi mata pengamat pada teodolit pada (40°, 20°).</p>
+  <p>Kompetensi yang dituju di 17E ialah pembuktian menghitung koreksi tinggi mata pengamat pada teodolit dengan nilai uji 40°–20°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 17E: menghitung koreksi tinggi mata pengamat pada teodolit bagi sudut 40° dan 20°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat menghitung Δh=d·tan β langsung tanpa men</li>
+    <li>Fokus utama: menambahkan tinggi alat pengamat ke hasil selisih tinggi trigonometri</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 40° dan 20° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa lupa menambahkan tinggi tripod sehingga tinggi bangunan kurang sekitar 1,5 m</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (40°) dan β (20°); lingkup: jarak datar d=20 m.</p>
+  <p>Argumen sudut bernilai α=40° bersama β=20° dalam derajat baku; batas sah: jarak pengamatan horizontal d = 20 m.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 40° maupun 20°, uraikan lewat selisih tinggi bertahap (d·tan(α+β) − d·tan α), kemudian periksa tanda 60° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Urutan hitung: (i) catat nilai di 40° dan 20°; (ii) jalankan Δh = d·tan(α+β) − d·tan α sesuai perhitungan tinggi bertahap; (iii) cek kuadran 60° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>h1≈16,7820 m, h_tot≈34,6410 m, Δh≈17,8590 m. Uji #91: bila d=10 m maka Δh≈8,9295 m.</p>
+  <p>Contoh: pada d = 20 m, h₁ = 20·tan 40° ≈ 16,7820 m dan h_total = 20·tan 60° ≈ 34,6410 m, sehingga Δh ≈ 17,8590 m. Latihan: hitung nilai Δh bila pengamat maju hingga berjarak 10 m. Jawab latihan: Δh ≈ 8,9295 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 17E berhenti di menghitung koreksi tinggi mata pengamat pada teodolit (40°, 20°), belum masuk Buku 14.</p>
+  <p>Subbab 17E dibatasi khusus pada koreksi praktis titik bidik pengamat dalam pemodelan survei ketinggian; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal 17D dipakai 17E sebelum berpindah menuju 17F.</p>
+  <p>Pemahaman 17D dimanfaatkan pada 17E sebelum berpindah menuju 17F.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 17E: menghitung Δh=d·tan β langsung tanpa mengurangi h1.</p>
+  <p>Hindari jebakan umum 17E yakni lupa menambahkan tinggi tripod sehingga tinggi bangunan kurang sekitar 1,5 m.</p>
   </details>
   <details>
   <summary><h3>F. Memeriksa sensitivitas tinggi jika sudut bergeser 1° (28°+31°)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 17F: Memeriksa sensitivitas tinggi jika sudut bergeser 1° (28°+31°) (28°, 31°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 17F membahas melihat seberapa besar perubahan tinggi terukur akibat ralat bidik satu derajat (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 17F tampak lewat ketelitian memeriksa sensitivitas tinggi jika sudut bergeser 1° (28°+31°) (28° dengan 31°).</p>
+  <p>Keberhasilan 17F tampak dari pengerjaan mandiri memeriksa sensitivitas tinggi jika sudut bergeser 1° (28°+31°) pada kombinasi 28° dan 31°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 17F: memeriksa sensitivitas tinggi jika sudut bergeser 1° (28°+31°) bagi sudut 28° dan 31°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat menghitung Δh=d·tan β langsung tanpa men</li>
+    <li>Fokus utama: melihat seberapa besar perubahan tinggi terukur akibat ralat bidik satu derajat</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 28° dan 31° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menganggap ralat kecil satu derajat selalu menghasilkan selisih tinggi dapat diabaikan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=28° terhadap β=31°; batas: jarak datar d=20 m.</p>
+  <p>Variabel sudut diwakili α=28° terhadap β=31° (derajat); ketentuan: jarak pengamatan horizontal d = 20 m.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 28°–31°; tahap inti terapkan selisih tinggi bertahap yakni d·tan(α+β) − d·tan α; tahap akhir uji kuadran 59° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Mula-mula evaluasi sudut 28° beserta 31°, lalu masukkan ke perhitungan tinggi bertahap (Δh = d·tan(α+β) − d·tan α), dan pastikan kewajaran di 59° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>h1≈10,6342 m, h_tot≈33,2856 m, Δh≈22,6514 m. Uji #92: bila d=10 m maka Δh≈11,3257 m.</p>
+  <p>Contoh: pada d = 20 m, h₁ = 20·tan 28° ≈ 10,6342 m dan h_total = 20·tan 59° ≈ 33,2856 m, sehingga Δh ≈ 22,6514 m. Latihan: hitung nilai Δh bila pengamat maju hingga berjarak 10 m. Jawab latihan: Δh ≈ 11,3257 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya memeriksa sensitivitas tinggi jika sudut bergeser 1° (28°+31°) (28° vs 31°) dibahas pada 17F, bukan integral kalkulus.</p>
+  <p>Subbab 17F dibatasi khusus pada uji kepekaan hasil pengukuran tinggi terhadap galat pembacaan sudut; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 17F berada di antara 17E serta Bab 18.</p>
+  <p>Posisi materi 17F menghubungkan 17E langsung ke Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 17F, yakni menghitung Δh=d·tan β langsung tanpa mengurangi h1.</p>
+  <p>Perhatikan galat yang kerap muncul di 17F: menganggap ralat kecil satu derajat selalu menghasilkan selisih tinggi dapat diabaikan.</p>
   </details>
 </details>
 <details>
@@ -2395,128 +2395,128 @@
 
   <details>
   <summary><h3>A. Hampiran √2 dan √6 untuk sin 15° dari 60°−45°</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 18A: Hampiran √2 dan √6 untuk sin 15° dari 60°−45° (60°, 45°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 18A membahas membandingkan nilai akar eksak (√6−√2)/4 terhadap pembulatan empat desimal 0,2588 (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai hampiran √2 dan √6 untuk sin 15° dari 60°−45° (uji 60°, 45°) di 18A.</p>
+  <p>Setelah mempelajari 18A, pembaca mampu memverifikasi tanda dan besaran hampiran √2 dan √6 untuk sin 15° dari 60°−45° (60°, 45°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 18A: hampiran √2 dan √6 untuk sin 15° dari 60°−45° bagi sudut 60° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat tanda tengah tertukar menjadi tambah seh</li>
+    <li>Fokus utama: membandingkan nilai akar eksak (√6−√2)/4 terhadap pembulatan empat desimal 0,2588</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 60° dan 45° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa membulatkan √6 menjadi 2,4 dan √2 menjadi 1,4 di awal sehingga galat membesar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=60° serta β=45° (bilangan real).</p>
+  <p>Digunakan pasangan bilangan real α=60° dan β=45°; syarat berlaku: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 60° dan 45°. 2. Masukkan ke rumus sinus selisih: sin α cos β − cos α sin β. 3. Jumlahkan suku lalu validasi kuadran 15° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Urutan hitung: (i) catat nilai di 60° dan 45°; (ii) jalankan sin(α−β) = sin α cos β − cos α sin β sesuai identitas sinus selisih; (iii) cek kuadran 15° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(60°−45°)=(0,8660)(0,7071)−(0,5000)(0,7071)≈0,2588 (=sin 15°). Uji #93: sin(45°−60°)≈-0,2588.</p>
+  <p>Contoh: sin(60°−45°) = (0,8660)(0,7071) − (0,5000)(0,7071) ≈ 0,2588, cocok dengan sin 15° ≈ 0,2588. Latihan: tentukan nilai sin(45°−60°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(-15°) ≈ -0,2588.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 18A terbatas hampiran √2 dan √6 untuk sin 15° dari 60°−45° (60°, 45°); sudut ganda di Buku 12.</p>
+  <p>Subbab 18A dibatasi khusus pada evaluasi ketelitian numerik sinus 15° memakai selisih sudut 60°−45°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari Bab 17, 18A membuka jalur menuju 18B.</p>
+  <p>Bagian 18A merangkai konsep Bab 17 menjadi bekal untuk 18B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 18A: tanda tengah tertukar menjadi tambah sehingga keluar sin 105°.</p>
+  <p>Kesilapan berulang pada 18A adalah membulatkan √6 menjadi 2,4 dan √2 menjadi 1,4 di awal sehingga galat membesar.</p>
   </details>
   <details>
   <summary><h3>B. Menghitung galat absolut bila akar dibulatkan 2 desimal</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 18B: Menghitung galat absolut bila akar dibulatkan 2 desimal (45°, 30°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 18B membahas mengukur selisih pembulatan kasar terhadap nilai presisi empat desimal (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah menghitung galat absolut bila akar dibulatkan 2 desimal bagi 45° dan 30° (18B).</p>
+  <p>Pembelajar sanggup menerapkan menghitung galat absolut bila akar dibulatkan 2 desimal untuk sudut 46° dan 29° pada subbab 18B.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 18B: menghitung galat absolut bila akar dibulatkan 2 desimal bagi sudut 45° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat menerima nilai sinus melampaui selang [−</li>
+    <li>Fokus utama: mengukur selisih pembulatan kasar terhadap nilai presisi empat desimal</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 46° dan 29° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa mengabaikan efek propagasi galat pada pengurangan dua bilangan berdekatan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=45°, β=30° dengan penyangkal non-linear.</p>
+  <p>Dua sudut uji ditetapkan α=46° dan β=29° pada lingkaran satuan; syarat: pengujian contoh penyangkal non-linearitas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 45° beserta 30°. Lanjut substitusi |sin(α+β) − (sin α+sin β)| (uji penyangkal). Tutup dengan cek sudut 75° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Mula-mula evaluasi sudut 46° beserta 29°, lalu masukkan ke uji galat linearisasi (Δ = |sin(α+β) − (sin α + sin β)|), dan pastikan kewajaran di 75° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Benar: sin 75°≈0,9659; salah: sin 45°+sin 30°≈1,2071 (galat≈0,2412). Uji #94: maks=1.</p>
+  <p>Contoh: nilai benar sin 75° ≈ 0,9659, sedangkan tebakan linear sin 46° + sin 29° ≈ 1,2041 dengan galat ≈ 0,2382. Latihan: jelaskan mengapa nilai sinus sudut real tidak pernah melebihi satu. Jawab latihan: karena koordinat y titik pada lingkaran satuan selalu berada di selang [−1, 1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 18B mencakup menghitung galat absolut bila akar dibulatkan 2 desimal 45° serta 30°; produktif di Buku 13.</p>
+  <p>Subbab 18B dibatasi khusus pada analisis galat numerik akibat pemotongan angka di belakang koma; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 18B menyambungkan 18A dengan 18C.</p>
+  <p>Subbab 18B bertumpu pada 18A dan menjembatani pembaca menuju 18C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 18B berupa menerima nilai sinus melampaui selang [−1, 1].</p>
+  <p>Waspadai kekeliruan pada 18B, yaitu mengabaikan efek propagasi galat pada pengurangan dua bilangan berdekatan.</p>
   </details>
   <details>
   <summary><h3>C. Perbandingan sin 75° = (√6+√2)/4 dengan nilai kalkulator</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 18C: Perbandingan sin 75° = (√6+√2)/4 dengan nilai kalkulator (45°, 30°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 18C membahas memastikan kesesuaian (2,4495+1,4142)/4 ≈ 0,9659 terhadap nilai kalkulator (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 18C: cek tanda maupun besaran perbandingan sin 75° = (√6+√2)/4 dengan nilai kalkulator sudut 45°–30°.</p>
+  <p>Setelah mempelajari 18C, pembaca mampu memverifikasi tanda dan besaran perbandingan sin 75° = (√6+√2)/4 dengan nilai kalkulator (45°, 30°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 18C: perbandingan sin 75° = (√6+√2)/4 dengan nilai kalkulator bagi sudut 45° dan 30°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat linearisasi salah sin 45°+sin 30°≈1,2071</li>
+    <li>Fokus utama: memastikan kesesuaian (2,4495+1,4142)/4 ≈ 0,9659 terhadap nilai kalkulator</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 45° dan 30° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa memakai tanda pengurangan di pembilang sehingga keluar sin 15°</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=45° dan β=30° (semua real).</p>
+  <p>Digunakan pasangan bilangan real α=45° dan β=30°; syarat berlaku: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 45° dan 30°. 2. Masukkan ke rumus sinus jumlah: sin α cos β + cos α sin β. 3. Jumlahkan suku lalu validasi kuadran 75° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Tahap awal ambil komponen 45°–30°; tahap inti operasikan identitas sinus jumlah yakni sin(α+β) = sin α cos β + cos α sin β; tahap penutup validasi di 75° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(45°+30°)=(0,7071)(0,8660)+(0,7071)(0,5000)≈0,9659 (=sin 75°). Uji #95: cos 75°≈0,2588.</p>
+  <p>Contoh: sin(45°+30°) = (0,7071)(0,8660) + (0,7071)(0,5000) ≈ 0,9659, cocok dengan sin 75° ≈ 0,9659. Latihan: hitung nilai cos(45°+30°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 75°. Jawab latihan: cos 75° ≈ 0,2588.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 18C: perbandingan sin 75° = (√6+√2)/4 dengan nilai kalkulator sudut 45° dan 30°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 18C dibatasi khusus pada verifikasi silang bentuk akar eksak sinus 75° dan nilai desimalnya; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 18C: meneruskan 18B guna menyiapkan 18D.</p>
+  <p>Bagian 18C merangkai konsep 18B menjadi bekal untuk 18D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 18C ialah linearisasi salah sin 45°+sin 30°≈1,2071.</p>
+  <p>Kesilapan berulang pada 18C adalah memakai tanda pengurangan di pembilang sehingga keluar sin 15°.</p>
   </details>
   <details>
   <summary><h3>D. Uji simetri cos 15° = sin 75° pada empat desimal</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 18D: Uji simetri cos 15° = sin 75° pada empat desimal (90°, 15°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 18D membahas membuktikan kesamaan numerik cos 15° dan sin 75° melalui relasi komplemen 90° (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai uji simetri cos 15° = sin 75° pada empat desimal (uji 90°, 15°) di 18D.</p>
+  <p>Pembelajar sanggup menerapkan uji simetri cos 15° = sin 75° pada empat desimal untuk sudut 90° dan 15° pada subbab 18D.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 18D: uji simetri cos 15° = sin 75° pada empat desimal bagi sudut 90° dan 15°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat menyamakan identitas kofungsi dengan sif</li>
+    <li>Fokus utama: membuktikan kesamaan numerik cos 15° dan sin 75° melalui relasi komplemen 90°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 90° dan 15° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa mengira cos 15° bernilai sama dengan sin 15°</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=90° serta β=15° (komplemen 90°−θ).</p>
+  <p>Dua sudut uji ditetapkan α=90° dan β=15° pada lingkaran satuan; syarat: pasangan sudut berkomplemen 90°−θ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula tentukan rasio dasar untuk 90° beserta 15°. Lanjut substitusi cos 90° cos θ + sin 90° sin θ (kofungsi kosinus). Tutup dengan cek sudut 75° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>Langkah pertama siapkan rasio sudut 90° serta 15°. Kedua substitusikan cos(90°−θ) = cos 90° cos θ + sin 90° sin θ (identitas kofungsi kosinus). Ketiga cocokkan tanda kuadran 75° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(90°−15°)=0·0,9659+1·0,2588≈0,2588 (=sin 15°). Uji #96: sin(90°−15°)≈0,9659.</p>
+  <p>Contoh: cos(90°−15°) = (0)(0,9659) + (1)(0,2588) ≈ 0,2588 (= sin 15°). Latihan: buktikan pula nilai sin(90°−15°) menggunakan rumus sinus selisih. Jawab latihan: diperoleh cos 15° ≈ 0,9659.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 18D terbatas uji simetri cos 15° = sin 75° pada empat desimal (90°, 15°); sudut ganda di Buku 12.</p>
+  <p>Subbab 18D dibatasi khusus pada pemeriksaan sifat kofungsi pasangan sudut 15° dan 75°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari 18C, 18D membuka jalur menuju 18E.</p>
+  <p>Subbab 18D bertumpu pada 18C dan menjembatani pembaca menuju 18E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 18D: menyamakan identitas kofungsi dengan sifat fungsi genap.</p>
+  <p>Waspadai kekeliruan pada 18D, yaitu mengira cos 15° bernilai sama dengan sin 15°.</p>
   </details>
   <details>
   <summary><h3>E. Estimasi cepat tan 15° = tan(60°−45°) ≈ 2−√3</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 18E: Estimasi cepat tan 15° = tan(60°−45°) ≈ 2−√3 (60°, 45°), rujukan Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Catatan:</strong> Subbab 18E membahas memeriksa pendekatan cepat 2 − 1,7321 ≈ 0,2679 terhadap nilai langsung tan 15° (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah estimasi cepat tan 15° = tan(60°−45°) ≈ 2−√3 bagi 60° dan 45° (18E).</p>
+  <p>Setelah mempelajari 18E, pembaca mampu memverifikasi tanda dan besaran estimasi cepat tan 15° = tan(60°−45°) ≈ 2−√3 (60°, 45°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 18E: estimasi cepat tan 15° = tan(60°−45°) ≈ 2−√3 bagi sudut 60° dan 45°</li>
-    <li>Verifikasi angka empat desimal serta sumber Gelfand & Saul, 2001, Bab 5</li>
-    <li>Kendali galat membalik tanda pembilang dengan penyebut</li>
+    <li>Fokus utama: memeriksa pendekatan cepat 2 − 1,7321 ≈ 0,2679 terhadap nilai langsung tan 15°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 60° dan 45° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa mengira nilai tan 15° mendekati 1/2 karena 15° sepertiga dari 45°</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=60°, β=45° dengan 1+tan α tan β ≠ 0.</p>
+  <p>Digunakan pasangan bilangan real α=60° dan β=45°; syarat berlaku: cos α ≠ 0, cos β ≠ 0, dan 1 + tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi 60° dan 45°. 2. Masukkan ke rumus tangen selisih: (tan α−tan β)/(1+tan α tan β). 3. Jumlahkan suku lalu validasi kuadran 15° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>1. Hitung nilai fungsi dasar di 60° dan 45°. 2. Terapkan identitas tangen selisih (tan(α−β) = (tan α−tan β)/(1+tan α tan β)). 3. Periksa tanda akhir pada sudut 15° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(60°−45°)=(1,7321−1,0000)/(1+1,7321·1,0000)≈0,2679 (=tan 15°). Uji #97: tan(45°−60°)≈-0,2679.</p>
+  <p>Contoh: tan(60°−45°) = (1,7321 − 1,0000)/(1 + 1,7321·1,0000) ≈ 0,2679, cocok dengan tan 15° ≈ 0,2679. Latihan: hitung nilai tan(45°−60°) dan periksa sifat ganjilnya. Jawab latihan: tan(-15°) ≈ -0,2679.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 18E mencakup estimasi cepat tan 15° = tan(60°−45°) ≈ 2−√3 60° serta 45°; produktif di Buku 13.</p>
+  <p>Subbab 18E dibatasi khusus pada penaksiran cepat nilai tangen 15° tanpa kalkulator grafik; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 18E menyambungkan 18D dengan Bab 19.</p>
+  <p>Bagian 18E merangkai konsep 18D menjadi bekal untuk Bab 19.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 18E berupa membalik tanda pembilang dengan penyebut sehingga hasil kebalikan.</p>
+  <p>Kesilapan berulang pada 18E adalah mengira nilai tan 15° mendekati 1/2 karena 15° sepertiga dari 45°.</p>
   </details>
 </details>
 <details>
@@ -2525,128 +2525,128 @@
 
   <details>
   <summary><h3>A. Membuktikan identitas kofungsi cos(90°−θ) = sin θ</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 19A: Membuktikan identitas kofungsi cos(90°−θ) = sin θ (90°, 34°), rujukan Abramson, 2015, Bab 9.1.</p>
+  <p><strong>Catatan:</strong> Subbab 19A membahas menyederhanakan ruas kiri murni dengan menyubstitusikan cos 90° = 0 dan sin 90° = 1 (rujukan Abramson, 2015, Bab 9.1).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 19A tampak lewat ketelitian membuktikan identitas kofungsi cos(90°−θ) = sin θ (90° dengan 34°).</p>
+  <p>Target utama 19A: menuntaskan analisis membuktikan identitas kofungsi cos(90°−θ) = sin θ berdasarkan sudut 90° terhadap 34°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 19A: membuktikan identitas kofungsi cos(90°−θ) = sin θ bagi sudut 90° dan 34°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.1</li>
-    <li>Kendali galat menyamakan identitas kofungsi dengan sif</li>
+    <li>Fokus utama: menyederhanakan ruas kiri murni dengan menyubstitusikan cos 90° = 0 dan sin 90° = 1</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 90° dan 34° (Abramson, 2015, Bab 9.1)</li>
+    <li>Pencegahan kesalahan umum berupa memanipulasi kedua ruas sekaligus seperti menyelesaikan persamaan bersyarat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=90° terhadap β=34°; batas: komplemen 90°−θ.</p>
+  <p>Pada model koordinat bidang, tetapkan α=90° dan β=34° dengan syarat pasangan sudut berkomplemen 90°−θ.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 90° serta 34°. Kedua: hitung cos 90° cos θ + sin 90° sin θ memakai kofungsi kosinus. Ketiga: cek tanda 56° (Abramson, 2015, Bab 9.1).</p>
+  <p>1. Hitung nilai fungsi dasar di 90° dan 34°. 2. Terapkan identitas kofungsi kosinus (cos(90°−θ) = cos 90° cos θ + sin 90° sin θ). 3. Periksa tanda akhir pada sudut 56° (Abramson, 2015, Bab 9.1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(90°−34°)=0·0,8290+1·0,5592≈0,5592 (=sin 34°). Uji #98: sin(90°−34°)≈0,8290.</p>
+  <p>Contoh: cos(90°−34°) = (0)(0,8290) + (1)(0,5592) ≈ 0,5592 (= sin 34°). Latihan: buktikan pula nilai sin(90°−34°) menggunakan rumus sinus selisih. Jawab latihan: diperoleh cos 34° ≈ 0,8290.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membuktikan identitas kofungsi cos(90°−θ) = sin θ (90° vs 34°) dibahas pada 19A, bukan integral kalkulus.</p>
+  <p>Subbab 19A dibatasi khusus pada bukti deduktif satu ruas identitas kofungsi pada sudut uji 34°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 19A berada di antara Bab 18 serta 19B.</p>
+  <p>Keterkaitan 19A: meneruskan bahasan Bab 18 sekaligus menyiapkan 19B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 19A, yakni menyamakan identitas kofungsi dengan sifat fungsi genap.</p>
+  <p>Cermati potensi salah langkah 19A: memanipulasi kedua ruas sekaligus seperti menyelesaikan persamaan bersyarat.</p>
   </details>
   <details>
   <summary><h3>B. Membuktikan sifat periodik sin(θ+180°) = −sin θ</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 19B: Membuktikan sifat periodik sin(θ+180°) = −sin θ (180°, 42°), rujukan Abramson, 2015, Bab 9.1.</p>
+  <p><strong>Catatan:</strong> Subbab 19B membahas memanfaatkan cos 180° = −1 dan sin 180° = 0 untuk membalik tanda sinus (rujukan Abramson, 2015, Bab 9.1).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 19B: menuntaskan membuktikan sifat periodik sin(θ+180°) = −sin θ memakai 180° serta 42°.</p>
+  <p>Sasaran 19B melatih ketepatan menghitung membuktikan sifat periodik sin(θ+180°) = −sin θ memakai pasangan 180° serta 42°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 19B: membuktikan sifat periodik sin(θ+180°) = −sin θ bagi sudut 180° dan 42°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.1</li>
-    <li>Kendali galat linearisasi salah sin 180°+sin 42°≈0,669</li>
+    <li>Fokus utama: memanfaatkan cos 180° = −1 dan sin 180° = 0 untuk membalik tanda sinus</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 180° dan 42° (Abramson, 2015, Bab 9.1)</li>
+    <li>Pencegahan kesalahan umum berupa menuliskan cos 180° = 1 sehingga gagal memperoleh tanda negatif</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=180° bersama β=42°; syarat: semua real.</p>
+  <p>Notasi memakai ukuran derajat α (180°) serta β (42°); ketentuan domain: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 180° dan 42°; (ii) operasikan sin α cos β + cos α sin β sesuai rumus sinus jumlah; (iii) verifikasi hasil di 222° (Abramson, 2015, Bab 9.1).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 180° maupun 42°, hitung identitas sinus jumlah (sin(α+β) = sin α cos β + cos α sin β), kemudian uji tanda sudut 222° (Abramson, 2015, Bab 9.1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(180°+42°)=(0,0000)(0,7431)+(-1,0000)(0,6691)≈-0,6691 (=sin 222°). Uji #99: cos 222°≈-0,7431.</p>
+  <p>Contoh: sin(180°+42°) = (0,0000)(0,7431) + (-1,0000)(0,6691) ≈ -0,6691, cocok dengan sin 222° ≈ -0,6691. Latihan: hitung nilai cos(180°+42°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 222°. Jawab latihan: cos 222° ≈ -0,7431.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 19B: hanya membuktikan sifat periodik sin(θ+180°) = −sin θ (180°/42°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 19B dibatasi khusus pada pembuktian aljabar perubahan tanda sinus setelah rotasi setengah putaran; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 19B yakni 19A; kelanjutannya langsung ke 19C.</p>
+  <p>Prasyarat langsung 19B ialah 19A, lalu alur berlanjut ke 19C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 19B yaitu linearisasi salah sin 180°+sin 42°≈0,6691.</p>
+  <p>Kesalahan khas di 19B berupa menuliskan cos 180° = 1 sehingga gagal memperoleh tanda negatif.</p>
   </details>
   <details>
   <summary><h3>C. Membuktikan relasi cos(180°−θ) = −cos θ</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 19C: Membuktikan relasi cos(180°−θ) = −cos θ (180°, 50°), rujukan Abramson, 2015, Bab 9.1.</p>
+  <p><strong>Catatan:</strong> Subbab 19C membahas menurunkan aturan suplemen kosinus di kuadran II memakai rumus selisih (rujukan Abramson, 2015, Bab 9.1).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Sasaran 19C ialah pembuktian membuktikan relasi cos(180°−θ) = −cos θ pada (180°, 50°).</p>
+  <p>Target utama 19C: menuntaskan analisis membuktikan relasi cos(180°−θ) = −cos θ berdasarkan sudut 180° terhadap 50°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 19C: membuktikan relasi cos(180°−θ) = −cos θ bagi sudut 180° dan 50°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.1</li>
-    <li>Kendali galat mengurangkan suku alih-alih menjumlahkan</li>
+    <li>Fokus utama: menurunkan aturan suplemen kosinus di kuadran II memakai rumus selisih</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 180° dan 50° (Abramson, 2015, Bab 9.1)</li>
+    <li>Pencegahan kesalahan umum berupa memakai tanda minus di tengah sehingga kedua suku tidak tersederhana benar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran derajat α (180°) dan β (50°); lingkup: lingkaran satuan.</p>
+  <p>Pada model koordinat bidang, tetapkan α=180° dan β=50° dengan syarat titik pada lingkaran satuan berjari-jari 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 180° serta 50°. Kedua: hitung cos α cos β + sin α sin β memakai rumus kosinus selisih. Ketiga: cek tanda 130° (Abramson, 2015, Bab 9.1).</p>
+  <p>Urutan hitung: (i) catat nilai di 180° dan 50°; (ii) jalankan cos(α−β) = cos α cos β + sin α sin β sesuai identitas kosinus selisih; (iii) cek kuadran 130° (Abramson, 2015, Bab 9.1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(180°−50°)=(-1,0000)(0,6428)+(0,0000)(0,7660)≈-0,6428 (=cos 130°). Uji #100: cos 230°≈-0,6428.</p>
+  <p>Contoh: cos(180°−50°) = (-1,0000)(0,6428) + (0,0000)(0,7660) ≈ -0,6428, cocok dengan cos 130° ≈ -0,6428. Latihan: hitung pula nilai cos(180°+50°) dengan ketelitian empat desimal. Jawab latihan: cos 230° ≈ -0,6428.</p>
   <h4>Batas Cakupan</h4>
-  <p>Materi 19C berhenti di membuktikan relasi cos(180°−θ) = −cos θ (180°, 50°), belum masuk Buku 14.</p>
+  <p>Subbab 19C dibatasi khusus pada pembuktian satu ruas sifat kosinus sudut pelurus; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal 19B dipakai 19C sebelum berpindah menuju 19D.</p>
+  <p>Keterkaitan 19C: meneruskan bahasan 19B sekaligus menyiapkan 19D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan umum 19C: mengurangkan suku alih-alih menjumlahkan sesuai bukti jarak tali busur.</p>
+  <p>Cermati potensi salah langkah 19C: memakai tanda minus di tengah sehingga kedua suku tidak tersederhana benar.</p>
   </details>
   <details>
   <summary><h3>D. Membuktikan sin(270°+θ) = −cos θ secara satu ruas</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 19D: Membuktikan sin(270°+θ) = −cos θ secara satu ruas (270°, 33°), rujukan Abramson, 2015, Bab 9.1.</p>
+  <p><strong>Catatan:</strong> Subbab 19D membahas menggunakan nilai kuadrantal sin 270° = −1 dan cos 270° = 0 (rujukan Abramson, 2015, Bab 9.1).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Penguasaan 19D tampak lewat ketelitian membuktikan sin(270°+θ) = −cos θ secara satu ruas (270° dengan 33°).</p>
+  <p>Sasaran 19D melatih ketepatan menghitung membuktikan sin(270°+θ) = −cos θ secara satu ruas memakai pasangan 270° serta 33°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 19D: membuktikan sin(270°+θ) = −cos θ secara satu ruas bagi sudut 270° dan 33°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.1</li>
-    <li>Kendali galat linearisasi salah sin 270°+sin 33°≈-0,45</li>
+    <li>Fokus utama: menggunakan nilai kuadrantal sin 270° = −1 dan cos 270° = 0</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 270° dan 33° (Abramson, 2015, Bab 9.1)</li>
+    <li>Pencegahan kesalahan umum berupa menukar tanda sin 270° menjadi positif satu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Argumen dipilih α=270° terhadap β=33°; batas: semua real.</p>
+  <p>Notasi memakai ukuran derajat α (270°) serta β (33°); ketentuan domain: seluruh bilangan real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan: (i) catat besaran 270° dan 33°; (ii) operasikan sin α cos β + cos α sin β sesuai rumus sinus jumlah; (iii) verifikasi hasil di 303° (Abramson, 2015, Bab 9.1).</p>
+  <p>Mula-mula evaluasi sudut 270° beserta 33°, lalu masukkan ke identitas sinus jumlah (sin(α+β) = sin α cos β + cos α sin β), dan pastikan kewajaran di 303° (Abramson, 2015, Bab 9.1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>sin(270°+33°)=(-1,0000)(0,8387)+(-0,0000)(0,5446)≈-0,8387 (=sin 303°). Uji #101: cos 303°≈0,5446.</p>
+  <p>Contoh: sin(270°+33°) = (-1,0000)(0,8387) + (-0,0000)(0,5446) ≈ -0,8387, cocok dengan sin 303° ≈ -0,8387. Latihan: hitung nilai cos(270°+33°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 303°. Jawab latihan: cos 303° ≈ 0,5446.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya membuktikan sin(270°+θ) = −cos θ secara satu ruas (270° vs 33°) dibahas pada 19D, bukan integral kalkulus.</p>
+  <p>Subbab 19D dibatasi khusus pada verifikasi identitas rotasi tiga perempat putaran pada sudut uji 33°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Posisi 19D berada di antara 19C serta 19E.</p>
+  <p>Prasyarat langsung 19D ialah 19C, lalu alur berlanjut ke 19E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Cermati potensi salah 19D, yakni linearisasi salah sin 270°+sin 33°≈-0,4554.</p>
+  <p>Kesalahan khas di 19D berupa menukar tanda sin 270° menjadi positif satu.</p>
   </details>
   <details>
   <summary><h3>E. Menyusun alur bukti tanpa memanipulasi kedua ruas sekaligus</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 19E: Menyusun alur bukti tanpa memanipulasi kedua ruas sekaligus (60°, 25°), rujukan Abramson, 2015, Bab 9.1.</p>
+  <p><strong>Catatan:</strong> Subbab 19E membahas menunjukkan disiplin memilih ruas yang lebih rumit lalu mengarahkannya ke ruas sederhana (rujukan Abramson, 2015, Bab 9.1).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Kompetensi 19E: menuntaskan menyusun alur bukti tanpa memanipulasi kedua ruas sekaligus memakai 60° serta 25°.</p>
+  <p>Target utama 19E: menuntaskan analisis menyusun alur bukti tanpa memanipulasi kedua ruas sekaligus berdasarkan sudut 60° terhadap 25°.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 19E: menyusun alur bukti tanpa memanipulasi kedua ruas sekaligus bagi sudut 60° dan 25°</li>
-    <li>Verifikasi angka empat desimal serta sumber Abramson, 2015, Bab 9.1</li>
-    <li>Kendali galat salah tanda pada kuadran II/III sebelum </li>
+    <li>Fokus utama: menunjukkan disiplin memilih ruas yang lebih rumit lalu mengarahkannya ke ruas sederhana</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 60° dan 25° (Abramson, 2015, Bab 9.1)</li>
+    <li>Pencegahan kesalahan umum berupa mengalikan kedua ruas dengan ekspresi yang berpotensi bernilai nol</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tetapkan α=60° bersama β=25°; syarat: cek S²+C²=1.</p>
+  <p>Pada model koordinat bidang, tetapkan α=60° dan β=25° dengan syarat pemeriksaan identitas Pythagoras sin²θ+cos²θ=1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pertama: siapkan nilai di 60° serta 25°. Kedua: hitung sin²(α+β) + cos²(α+β) memakai identitas Pythagoras. Ketiga: cek tanda 85° (Abramson, 2015, Bab 9.1).</p>
+  <p>Tahap awal ambil komponen 60°–25°; tahap inti operasikan uji konsistensi Pythagoras yakni sin²(α+β) + cos²(α+β) = 1; tahap penutup validasi di 85° (Abramson, 2015, Bab 9.1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>S≈0,9962, C≈0,0872, S²+C²≈1,0000. Uji #102: 60°−25° juga bernilai 1.</p>
+  <p>Contoh: S = sin 85° ≈ 0,9962 dan C = cos 85° ≈ 0,0872, sehingga S² + C² ≈ 1,0000 (= 1). Latihan: lakukan pemeriksaan serupa untuk sudut selisih 60°−25°. Jawab latihan: jumlah kuadratnya tetap 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 19E: hanya menyusun alur bukti tanpa memanipulasi kedua ruas sekaligus (60°/25°), tanpa turun pangkat Buku 12.</p>
+  <p>Subbab 19E dibatasi khusus pada kaidah logika pembuktian identitas trigonometri satu ruas yang sah; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyarat 19E yakni 19D; kelanjutannya langsung ke Bab 20.</p>
+  <p>Keterkaitan 19E: meneruskan bahasan 19D sekaligus menyiapkan Bab 20.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesilapan khas 19E yaitu salah tanda pada kuadran II/III sebelum pemeriksaan kuadrat.</p>
+  <p>Cermati potensi salah langkah 19E: mengalikan kedua ruas dengan ekspresi yang berpotensi bernilai nol.</p>
   </details>
 </details>
 <details>
@@ -2655,153 +2655,153 @@
 
   <details>
   <summary><h3>A. Deskripsi geometri menara bertingkat dan titik bidik</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 20A: Deskripsi geometri menara bertingkat dan titik bidik (25°, 20°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 20A membahas menetapkan sketsa pengamatan jarak datar 20 m dengan dua jenjang sudut 25° dan 20° (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 20A: cek tanda maupun besaran deskripsi geometri menara bertingkat dan titik bidik sudut 25°–20°.</p>
+  <p>Pembelajar sanggup menerapkan deskripsi geometri menara bertingkat dan titik bidik untuk sudut 25° dan 20° pada subbab 20A.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 20A: deskripsi geometri menara bertingkat dan titik bidik bagi sudut 25° dan 20°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat menghitung Δh=d·tan β langsung tanpa men</li>
+    <li>Fokus utama: menetapkan sketsa pengamatan jarak datar 20 m dengan dua jenjang sudut 25° dan 20°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 25° dan 20° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menggambar sudut jenjang kedua dari garis horizontal bukan dari garis bidik pertama</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=25° dan β=20° (jarak datar d=20 m).</p>
+  <p>Dua sudut uji ditetapkan α=25° dan β=20° pada lingkaran satuan; syarat: jarak pengamatan horizontal d = 20 m.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 25°–20°; tahap inti terapkan selisih tinggi bertahap yakni d·tan(α+β) − d·tan α; tahap akhir uji kuadran 45° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Mula-mula evaluasi sudut 25° beserta 20°, lalu masukkan ke perhitungan tinggi bertahap (Δh = d·tan(α+β) − d·tan α), dan pastikan kewajaran di 45° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>h1≈9,3262 m, h_tot≈20,0000 m, Δh≈10,6738 m. Uji #103: bila d=10 m maka Δh≈5,3369 m.</p>
+  <p>Contoh: pada d = 20 m, h₁ = 20·tan 25° ≈ 9,3262 m dan h_total = 20·tan 45° ≈ 20,0000 m, sehingga Δh ≈ 10,6738 m. Latihan: hitung nilai Δh bila pengamat maju hingga berjarak 10 m. Jawab latihan: Δh ≈ 5,3369 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 20A: deskripsi geometri menara bertingkat dan titik bidik sudut 25° dan 20°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 20A dibatasi khusus pada perumusan model geometri awal kajian kasus menara bertingkat; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 20A: meneruskan Bab 19 guna menyiapkan 20B.</p>
+  <p>Subbab 20A bertumpu pada Bab 19 dan menjembatani pembaca menuju 20B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 20A ialah menghitung Δh=d·tan β langsung tanpa mengurangi h1.</p>
+  <p>Waspadai kekeliruan pada 20A, yaitu menggambar sudut jenjang kedua dari garis horizontal bukan dari garis bidik pertama.</p>
   </details>
   <details>
   <summary><h3>B. Menentukan sudut puncak total α+β dan cek domain</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 20B: Menentukan sudut puncak total α+β dan cek domain (25°, 20°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 20B membahas memastikan penyebut 1 − tan 25° tan 20° bernilai positif dan jauh dari nol (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai menentukan sudut puncak total α+β dan cek domain (uji 25°, 20°) di 20B.</p>
+  <p>Setelah mempelajari 20B, pembaca mampu memverifikasi tanda dan besaran menentukan sudut puncak total α+β dan cek domain (25°, 20°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 20B: menentukan sudut puncak total α+β dan cek domain bagi sudut 25° dan 20°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat mengabaikan syarat penyebut tak nol keti</li>
+    <li>Fokus utama: memastikan penyebut 1 − tan 25° tan 20° bernilai positif dan jauh dari nol</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 25° dan 20° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa langsung memakai rumus tangen jumlah tanpa memeriksa syarat penyebut</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=25° serta β=20° (1−tan α tan β ≠ 0).</p>
+  <p>Digunakan pasangan bilangan real α=25° dan β=20°; syarat berlaku: cos α ≠ 0, cos β ≠ 0, dan 1 − tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 25° maupun 20°, uraikan lewat rumus tangen jumlah ((tan α+tan β)/(1−tan α tan β)), kemudian periksa tanda 45° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Tahap awal ambil komponen 25°–20°; tahap inti operasikan identitas tangen jumlah yakni tan(α+β) = (tan α+tan β)/(1−tan α tan β); tahap penutup validasi di 45° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(25°+20°)=(0,4663+0,3640)/(1−0,4663·0,3640)≈1,0000 (=tan 45°). Uji #104: cot 45°≈1,0000.</p>
+  <p>Contoh: tan(25°+20°) = (0,4663 + 0,3640)/(1 − 0,4663·0,3640) ≈ 1,0000, cocok dengan tan 45° ≈ 1,0000. Latihan: tentukan nilai kebalikannya cot 45° dalam empat angka desimal. Jawab latihan: cot 45° ≈ 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 20B terbatas menentukan sudut puncak total α+β dan cek domain (25°, 20°); sudut ganda di Buku 12.</p>
+  <p>Subbab 20B dibatasi khusus pada penentuan tangen sudut elevasi total 45° dari dua sudut bidik bertahap; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari 20A, 20B membuka jalur menuju 20C.</p>
+  <p>Bagian 20B merangkai konsep 20A menjadi bekal untuk 20C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 20B: mengabaikan syarat penyebut tak nol ketika α+β mendekati 90°.</p>
+  <p>Kesilapan berulang pada 20B adalah langsung memakai rumus tangen jumlah tanpa memeriksa syarat penyebut.</p>
   </details>
   <details>
   <summary><h3>C. Menghitung tinggi segmen pertama dan kedua (30°+40°)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 20C: Menghitung tinggi segmen pertama dan kedua (30°+40°) (30°, 40°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 20C membahas memperoleh tinggi masing-masing lantai menara lewat selisih dua hasil tangen (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah menghitung tinggi segmen pertama dan kedua (30°+40°) bagi 30° dan 40° (20C).</p>
+  <p>Pembelajar sanggup menerapkan menghitung tinggi segmen pertama dan kedua (30°+40°) untuk sudut 30° dan 40° pada subbab 20C.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 20C: menghitung tinggi segmen pertama dan kedua (30°+40°) bagi sudut 30° dan 40°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat menghitung Δh=d·tan β langsung tanpa men</li>
+    <li>Fokus utama: memperoleh tinggi masing-masing lantai menara lewat selisih dua hasil tangen</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 30° dan 40° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa menganggap tinggi kedua jenjang sama besar karena sudutnya sebanding</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=30°, β=40° dengan jarak datar d=20 m.</p>
+  <p>Dua sudut uji ditetapkan α=30° dan β=40° pada lingkaran satuan; syarat: jarak pengamatan horizontal d = 20 m.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 30°–40°; tahap inti terapkan selisih tinggi bertahap yakni d·tan(α+β) − d·tan α; tahap akhir uji kuadran 70° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Langkah pertama siapkan rasio sudut 30° serta 40°. Kedua substitusikan Δh = d·tan(α+β) − d·tan α (perhitungan tinggi bertahap). Ketiga cocokkan tanda kuadran 70° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>h1≈11,5470 m, h_tot≈54,9495 m, Δh≈43,4025 m. Uji #105: bila d=10 m maka Δh≈21,7013 m.</p>
+  <p>Contoh: pada d = 20 m, h₁ = 20·tan 30° ≈ 11,5470 m dan h_total = 20·tan 70° ≈ 54,9495 m, sehingga Δh ≈ 43,4025 m. Latihan: hitung nilai Δh bila pengamat maju hingga berjarak 10 m. Jawab latihan: Δh ≈ 21,7013 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 20C mencakup menghitung tinggi segmen pertama dan kedua (30°+40°) 30° serta 40°; produktif di Buku 13.</p>
+  <p>Subbab 20C dibatasi khusus pada perhitungan numerik terperinci kedua segmen ketinggian menara; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 20C menyambungkan 20B dengan 20D.</p>
+  <p>Subbab 20C bertumpu pada 20B dan menjembatani pembaca menuju 20D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 20C berupa menghitung Δh=d·tan β langsung tanpa mengurangi h1.</p>
+  <p>Waspadai kekeliruan pada 20C, yaitu menganggap tinggi kedua jenjang sama besar karena sudutnya sebanding.</p>
   </details>
   <details>
   <summary><h3>D. Verifikasi selisih sudut bidik menggunakan tan(α_tot − α_1)</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 20D: Verifikasi selisih sudut bidik menggunakan tan(α_tot − α_1) (45°, 25°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 20D membahas menguji balik bahwa pengurangan sudut puncak 45° oleh 25° kembali memberi 20° (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Target 20D: cek tanda maupun besaran verifikasi selisih sudut bidik menggunakan tan(α_tot − α_1) sudut 45°–25°.</p>
+  <p>Setelah mempelajari 20D, pembaca mampu memverifikasi tanda dan besaran verifikasi selisih sudut bidik menggunakan tan(α_tot − α_1) (45°, 25°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 20D: verifikasi selisih sudut bidik menggunakan tan(α_tot − α_1) bagi sudut 45° dan 25°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat membalik tanda pembilang dengan penyebut</li>
+    <li>Fokus utama: menguji balik bahwa pengurangan sudut puncak 45° oleh 25° kembali memberi 20°</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 45° dan 25° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa membulatkan nilai antara terlalu kasar sehingga sudut balik bergeser</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Model lingkaran satuan α=45° dan β=25° (1+tan α tan β ≠ 0).</p>
+  <p>Digunakan pasangan bilangan real α=45° dan β=25°; syarat berlaku: cos α ≠ 0, cos β ≠ 0, dan 1 + tan α tan β ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 45° maupun 25°, uraikan lewat rumus tangen selisih ((tan α−tan β)/(1+tan α tan β)), kemudian periksa tanda 20° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>1. Hitung nilai fungsi dasar di 45° dan 25°. 2. Terapkan identitas tangen selisih (tan(α−β) = (tan α−tan β)/(1+tan α tan β)). 3. Periksa tanda akhir pada sudut 20° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>tan(45°−25°)=(1,0000−0,4663)/(1+1,0000·0,4663)≈0,3640 (=tan 20°). Uji #106: tan(25°−45°)≈-0,3640.</p>
+  <p>Contoh: tan(45°−25°) = (1,0000 − 0,4663)/(1 + 1,0000·0,4663) ≈ 0,3640, cocok dengan tan 20° ≈ 0,3640. Latihan: hitung nilai tan(25°−45°) dan periksa sifat ganjilnya. Jawab latihan: tan(-20°) ≈ -0,3640.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus 20D: verifikasi selisih sudut bidik menggunakan tan(α_tot − α_1) sudut 45° dan 25°; kelanjutan ada di Buku 12–13.</p>
+  <p>Subbab 20D dibatasi khusus pada pemeriksaan konsistensi model tinggi memakai rumus tangen selisih; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Kaitan 20D: meneruskan 20C guna menyiapkan 20E.</p>
+  <p>Bagian 20D merangkai konsep 20C menjadi bekal untuk 20E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan berulang 20D ialah membalik tanda pembilang dengan penyebut sehingga hasil kebalikan.</p>
+  <p>Kesilapan berulang pada 20D adalah membulatkan nilai antara terlalu kasar sehingga sudut balik bergeser.</p>
   </details>
   <details>
   <summary><h3>E. Uji konsistensi trigonometri terhadap panjang garis miring</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 20E: Uji konsistensi trigonometri terhadap panjang garis miring (45°, 20°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 20E membahas memastikan sin²65° + cos²65° = 1 sebagai cek akhir tidak adanya galat tanda (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Peserta didik menguasai uji konsistensi trigonometri terhadap panjang garis miring (uji 45°, 20°) di 20E.</p>
+  <p>Pembelajar sanggup menerapkan uji konsistensi trigonometri terhadap panjang garis miring untuk sudut 45° dan 20° pada subbab 20E.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 20E: uji konsistensi trigonometri terhadap panjang garis miring bagi sudut 45° dan 20°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat salah tanda pada kuadran II/III sebelum </li>
+    <li>Fokus utama: memastikan sin²65° + cos²65° = 1 sebagai cek akhir tidak adanya galat tanda</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 45° dan 20° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa melewatkan pemeriksaan akhir kesesuaian koordinat sisi miring</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sudut α=45° serta β=20° (cek S²+C²=1).</p>
+  <p>Dua sudut uji ditetapkan α=45° dan β=20° pada lingkaran satuan; syarat: pemeriksaan identitas Pythagoras sin²θ+cos²θ=1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen sudut 45°–20°; tahap inti terapkan identitas Pythagoras yakni sin²(α+β) + cos²(α+β); tahap akhir uji kuadran 65° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Prosedur kerja: kumpulkan data sudut 45° maupun 20°, hitung uji konsistensi Pythagoras (sin²(α+β) + cos²(α+β) = 1), kemudian uji tanda sudut 65° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>S≈0,9063, C≈0,4226, S²+C²≈1,0000. Uji #107: 45°−20° juga bernilai 1.</p>
+  <p>Contoh: S = sin 65° ≈ 0,9063 dan C = cos 65° ≈ 0,4226, sehingga S² + C² ≈ 1,0000 (= 1). Latihan: lakukan pemeriksaan serupa untuk sudut selisih 45°−20°. Jawab latihan: jumlah kuadratnya tetap 1,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus 20E terbatas uji konsistensi trigonometri terhadap panjang garis miring (45°, 20°); sudut ganda di Buku 12.</p>
+  <p>Subbab 20E dibatasi khusus pada verifikasi identitas Pythagoras pada tahap akhir kajian kasus; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bertolak dari 20D, 20E membuka jalur menuju 20F.</p>
+  <p>Subbab 20E bertumpu pada 20D dan menjembatani pembaca menuju 20F.</p>
   <h4>Kesalahan umum</h4>
-  <p>Waspadai galat 20E: salah tanda pada kuadran II/III sebelum pemeriksaan kuadrat.</p>
+  <p>Waspadai kekeliruan pada 20E, yaitu melewatkan pemeriksaan akhir kesesuaian koordinat sisi miring.</p>
   </details>
   <details>
   <summary><h3>F. Ringkasan batas model datar dan transisi ke Buku 12</h3></summary>
-  <p><strong>Catatan:</strong> Catatan 20F: Ringkasan batas model datar dan transisi ke Buku 12 (45°, 25°), rujukan Stewart et al., 2016, Bab 7.2.</p>
+  <p><strong>Catatan:</strong> Subbab 20F membahas menyatakan asumsi permukaan tanah datar serta menutup rangkaian identitas jumlah-selisih (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar tepat mengolah ringkasan batas model datar dan transisi ke buku 12 bagi 45° dan 25° (20F).</p>
+  <p>Setelah mempelajari 20F, pembaca mampu memverifikasi tanda dan besaran ringkasan batas model datar dan transisi ke buku 12 (45°, 25°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok 20F: ringkasan batas model datar dan transisi ke buku 12 bagi sudut 45° dan 25°</li>
-    <li>Verifikasi angka empat desimal serta sumber Stewart et al., 2016, Bab 7.2</li>
-    <li>Kendali galat mengurangkan suku alih-alih menjumlahkan</li>
+    <li>Fokus utama: menyatakan asumsi permukaan tanah datar serta menutup rangkaian identitas jumlah-selisih</li>
+    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 45° dan 25° (Stewart et al., 2016, Bab 7.2)</li>
+    <li>Pencegahan kesalahan umum berupa mengabaikan kemiringan tanah saat menerapkan model ke medan berbukit</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel bernilai α=45°, β=25° dengan lingkaran satuan.</p>
+  <p>Digunakan pasangan bilangan real α=45° dan β=25°; syarat berlaku: titik pada lingkaran satuan berjari-jari 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur ringkas: cari nilai pada 45° maupun 25°, uraikan lewat rumus kosinus selisih (cos α cos β + sin α sin β), kemudian periksa tanda 20° (Stewart et al., 2016, Bab 7.2).</p>
+  <p>Urutan hitung: (i) catat nilai di 45° dan 25°; (ii) jalankan cos(α−β) = cos α cos β + sin α sin β sesuai identitas kosinus selisih; (iii) cek kuadran 20° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>cos(45°−25°)=(0,7071)(0,9063)+(0,7071)(0,4226)≈0,9397 (=cos 20°). Uji #108: cos 70°≈0,3420.</p>
+  <p>Contoh: cos(45°−25°) = (0,7071)(0,9063) + (0,7071)(0,4226) ≈ 0,9397, cocok dengan cos 20° ≈ 0,9397. Latihan: hitung pula nilai cos(45°+25°) dengan ketelitian empat desimal. Jawab latihan: cos 70° ≈ 0,3420.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batasan 20F mencakup ringkasan batas model datar dan transisi ke buku 12 45° serta 25°; produktif di Buku 13.</p>
+  <p>Subbab 20F dibatasi khusus pada penegasan batas model lapangan dan jembatan menuju sudut ganda Buku 12; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Bagian 20F menyambungkan 20E dengan Buku 12.</p>
+  <p>Bagian 20F merangkai konsep 20E menjadi bekal untuk Buku 12 (sudut ganda).</p>
   <h4>Kesalahan umum</h4>
-  <p>Hindari kekeliruan 20F berupa mengurangkan suku alih-alih menjumlahkan sesuai bukti jarak tali busur.</p>
+  <p>Kesilapan berulang pada 20F adalah mengabaikan kemiringan tanah saat menerapkan model ke medan berbukit.</p>
   </details>
 </details>
 
