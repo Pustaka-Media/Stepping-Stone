@@ -699,7 +699,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Taksir tiap suku oleh $M_n=4^{-n}/2$; 2) Hitung deret geometri $\sum_{n=0}^\infty M_n=2/3\lt\infty$; 3) Simpulkan kekontinuan $W(x)$ di seluruh $\mathbb{R}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: agar aproksimasi $W_m$ akurat hingga $10^{-4}$, cukup pilih $m$ sehingga $\frac{1}{6}4^{-m}\le 10^{-4}$, yaitu $m=7$; latihan: cari batas galat serupa untuk fungsi Takagi.</p>
+  <p>Contoh: agar aproksimasi $W_m$ akurat hingga $10^{-4}$, cukup pilih $m$ sehingga $\frac{1}{6}4^{-m}\le 10^{-4}$, yaitu $m=6$ ($\frac{1}{6}4^{-6} \approx 4{,}07\times 10^{-5} \le 10^{-4}$); latihan: cari batas galat serupa untuk fungsi Takagi.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas sifat keterukuran atau integral $\int_0^1 T(x)\,dx=1/4$.</p>
   <h4>Keterkaitan</h4>
@@ -813,11 +813,11 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk setiap $0\le n\le m$, karena $(4^n u_m, 4^n v_m)$ tidak memuat kelipatan $1/2$, fungsi $\phi$ linear penuh dengan kemiringan konstan $s_n\in\{+1,-1\}$ sehingga $\frac{\phi(4^n v_m)-\phi(4^n u_m)}{4^n(v_m-u_m)}=s_n$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Jumlahkan $s_n$ dari $n=0$ sampai $m$; 2) Pastikan tiap $s_n$ bernilai $+1$ atau $-1$ bila $h_m$ dipilih berjarak tepat; 3) Catat bahwa perubahan indeks dari $m-1$ ke $m$ selalu mengubah paritas jumlah.</p>
+  <p>1) Jumlahkan $s_n$ dari $n=0$ sampai $m$; 2) Pastikan tiap $s_n$ bernilai $+1$ atau $-1$ karena selang terbuka $(4^n u_m, 4^n v_m)$ tidak memuat kelipatan $1/2$; 3) Catat bahwa perubahan indeks dari $m-1$ ke $m$ selalu mengubah paritas jumlah.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: saat $m=2$, jumlah 3 suku $\pm 1$ harus bernilai salah satu dari $\{-3,-1,1,3\}$ (ganjil); latihan: verifikasi untuk $x=1/3$ dan $m=0,1,2$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Perlu kehati-hatian khusus pada $n\lt m$ agar $x$ dan $x+h_m$ tidak melompati puncak $k/2$ pada skala $n$.</p>
+  <p>Perlu kehati-hatian khusus pada $n\lt m$ agar selang grid $(u_m, v_m)$ tidak melompati kelipatan $1/(2\cdot 4^n)$ pada skala $n$.</p>
   <h4>Keterkaitan</h4>
   <p>Mengantar pada pembuktian paritas di subbab D.</p>
   <h4>Kesalahan umum</h4>
