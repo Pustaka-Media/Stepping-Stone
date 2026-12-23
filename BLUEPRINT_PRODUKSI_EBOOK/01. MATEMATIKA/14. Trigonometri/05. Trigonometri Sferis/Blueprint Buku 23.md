@@ -1,1309 +1,2557 @@
 <h1>Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran</h1>
 
-<p><strong>Identitas Buku:</strong> Bidang 01 (Matematika) | Cabang: 14. Trigonometri | Rumpun: 05. Trigonometri Sferis | Nomor: Buku 23 | Level: Menengah–Lanjut (SMA Akhir / Tahun Pertama Universitas / Praktisi Navigasi Dasar) | Bahasa: Indonesia baku.</p>
-<p><strong>Batas Cakupan Buku:</strong> Mencakup penerapan jarak dan jalur lingkaran besar (ortodrom) untuk navigasi geografis bumi: konversi koordinat lintang–bujur, bantalan sejati, hukum kosinus sferis dan rumus haversine, haluan awal–akhir, invarian Clairaut, titik puncak (vertex) dan rute komposit, perbandingan loxodrom vs ortodrom, proyeksi peta, interpolasi waypoint slerp, estimasi waktu tempuh/UTC, serta kajian kasus penerbangan antarbenua. Definisi dan pembuktian dasar segitiga bola dibahas di Buku 20; vektor bidang di Buku 18; koordinat langit dan posisi benda langit di Buku 24.</p>
-
 <h2>Daftar Bab Buku 23</h2>
-<ol>
-<li>Bab 1: Gagasan Navigasi Lingkaran Besar</li>
-<li>Bab 2: Sistem Koordinat Bumi (Lintang dan Bujur)</li>
-<li>Bab 3: Arah Mata Angin, Azimuth, dan Bantalan</li>
-<li>Bab 4: Menghitung Jarak Lingkaran Besar</li>
-<li>Bab 5: Menentukan Arah Awal Lintasan (Initial Bearing)</li>
-<li>Bab 6: Menentukan Arah Akhir Lintasan (Final Bearing)</li>
-<li>Bab 7: Titik Puncak Lintasan (Vertex) dan Batas Lintang</li>
-<li>Bab 8: Loxodrom (Rhumb Line) vs Ortodrom</li>
-<li>Bab 9: Peta, Proyeksi, dan Bentuk Jalur Pelayaran</li>
-<li>Bab 10: Tabel Rute dan Titik Antara (Waypoint)</li>
-<li>Bab 11: Kesalahan Umum dalam Navigasi Lingkaran Besar</li>
-<li>Bab 12: Latihan Terstruktur Perhitungan Jarak Lingkaran Besar</li>
-<li>Bab 13: Latihan Terstruktur Penentuan Arah dan Bantalan</li>
-<li>Bab 14: Soal Cerita Rencana Pelayaran Kapal</li>
-<li>Bab 15: Menaksir Waktu Tempuh dan Efek Zona Waktu</li>
-<li>Bab 16: Gabungan Navigasi dan Geometri Sferis</li>
-<li>Bab 17: Protokol Pemeriksaan Rencana Lintasan</li>
-<li>Bab 18: Kajian Kasus Penerbangan Antarbenua</li>
-</ol>
+
+<p><strong>Batas Cakupan:</strong> penerapan jarak dan jalur lingkaran besar untuk pelayaran dan penerbangan — rumus haversine, hukum kosinus sferis, haluan awal dan akhir, titik puncak lintasan (vertex), pelayaran gabungan (composite sailing), perbandingan loxodrom (rhumb line), proyeksi Gnomonik dan Mercator, tabel waypoint, estimasi waktu tempuh (ETA), serta audit rencana lintasan di atas model bumi bola; definisi dan teorema dasar segitiga sferis menjadi milik Buku 20–22, sistem koordinat polar bidang menjadi milik Geometri Buku 12, vektor bidang menjadi milik Buku 18, sedangkan koordinat langit dan astronomi posisi menjadi milik Buku 24.</p>
 
 <details>
-<summary><h2>Bab 1: Gagasan Navigasi Lingkaran Besar</h2></summary>
-<p><strong>Catatan:</strong> Bab pembuka membangun intuisi mengapa rute terpendek di permukaan bumi berbentuk busur lingkaran besar (ortodrom), bukan garis lurus pada peta datar.</p>
+<summary><h2>Bab 1: Landasan Navigasi Lingkaran Besar di Permukaan Bola</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka membangun intuisi geometris mengapa lintasan terpendek antara dua titik di bumi berupa busur lingkaran besar (ortodrom), bukan garis lurus pada peta datar.</p>
   <details>
   <summary><h3>A. Pengertian lingkaran besar dan lingkaran kecil</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Pengertian lingkaran besar dan lingkaran kecil&rdquo; dalam rangkaian Gagasan Navigasi Lingkaran Besar.</p>
+  <p><strong>Catatan:</strong> Membedakan perpotongan bidang melalui pusat bumi dengan bidang yang tidak melalui pusat bumi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan irisan bidang melalui pusat bumi dari irisan bidang tidak melalui pusat bumi pada model bola.</p>
-  <h4>Poin bahasan</h4><p>Definisi bola $R=6.371\text{ km}$; ekuator dan seluruh meridian sebagai lingkaran besar; garis lintang selain $0^\circ$ sebagai lingkaran kecil.</p>
-  <h4>Definisi &amp; notasi</h4><p>Lingkaran besar: jari-jari sama dengan jari-jari bumi $R$. Lingkaran kecil lintang $\phi$: jari-jari $r = R\cos\phi$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji apakah bidang irisan memuat titik pusat $(0,0,0)$; jika ya maka termasuk lingkaran besar (ortodrom) [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada lintang $60^\circ\text{ U}$, keliling lingkaran paralel hanya $2\pi(6371)\cos 60^\circ\approx 20.015\text{ km}$ (separuh ekuator $40.030\text{ km}$). Latihan: hitung jari-jari paralel pada lintang $45^\circ\text{ S}$.</p>
-  <h4>Batas Cakupan</h4><p>Memakai model bumi bulat rata-rata ($R=6.371\text{ km}$); elipsoid WGS84 hanya disinggung sebagai catatan presisi tinggi.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat: dasar segitiga sferis (Buku 20); menopang perhitungan jarak Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap garis sejajar lintang $40^\circ\text{ U}$ adalah jalur terpendek antara dua kota berlintang sama.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan lingkaran besar dan lingkaran kecil pada bola bumi beserta implikasinya bagi panjang lintasan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bidang potong melalui pusat bumi menghasilkan lingkaran besar berjari-jari R.</li>
+    <li>Equator dan seluruh pasang meridian berlawanan termasuk lingkaran besar.</li>
+    <li>Garis lintang paralel selain khatulistiwa merupakan lingkaran kecil berjari-jari R cos φ.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lingkaran besar adalah irisan permukaan bola oleh bidang yang melewati titik pusat bola, sehingga membagi bumi menjadi dua belahan sama besar. Lingkaran kecil adalah irisan bidang yang tidak melewati pusat bumi. Jari-jari paralel pada lintang φ memenuhi r = R cos φ. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji apakah pusat bola berada pada bidang kurva. 2. Hitung jari-jari paralel r = R cos φ menggunakan R = 6.371,0 km atau 3.440,1 mil laut. 3. Bandingkan keliling paralel 2πr terhadap keliling khatulistiwa 2πR.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada lintang φ = 60° LU, jari-jari paralel r = 6.371,0 × cos(60°) = 3.185,5 km, sehingga kelilingnya tepat setengah keliling khatulistiwa (20.015,1 km berbanding 40.030,2 km). Latihan: Hitung jari-jari dan keliling lingkaran paralel pada lintang φ = 45° LS dalam satuan km dan mil laut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan bumi berupa bola sempurna berjari-jari rata-rata R = 6.371,0088 km (3.440,065 mil laut), belum mencakup koreksi elipsoid WGS 84.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi fondasi bagi seluruh bab navigasi jarak dan jalur di Buku 23, merujuk kembali sifat lingkaran besar dari Buku 20.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira semua garis lintang adalah lingkaran besar karena tampak lurus mendatar pada proyeksi Mercator.</p>
   </details>
   <details>
-  <summary><h3>B. Paradoks garis lurus peta datar vs busur bola</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Paradoks garis lurus peta datar vs busur bola&rdquo; dalam rangkaian Gagasan Navigasi Lingkaran Besar.</p>
+  <summary><h3>B. Ortodrom sebagai lintasan geodesik terpendek</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa dua titik tidak antipodal dihubungkan secara unik oleh satu busur minor lingkaran besar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mengapa penerbangan Jakarta–Tokyo atau London–New York melengkung ke arah kutub pada proyeksi Mercator.</p>
-  <h4>Poin bahasan</h4><p>Perbandingan panjang busur lintang tetap vs busur lingkaran besar pada belahan bumi utara; pembesaran skala kutub pada peta silinder.</p>
-  <h4>Definisi &amp; notasi</h4><p>Selisih jarak $\Delta d = d_{\text{paralel}} - d_{\text{ortodrom}} \ge 0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jarak sepanjang paralel $\Delta\lambda\cdot R\cos\phi$ terhadap jarak sudut pusat lingkaran besar $R\Delta\sigma$ [S6].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dua titik di lintang $60^\circ\text{ U}$ berselisih bujur $60^\circ$: paralel memberi $60^\circ\cdot\frac{\pi}{180}\cdot 6371\cdot 0{,}5\approx 3.336\text{ km}$, sedangkan ortodrom hanya $\approx 3.220\text{ km}$ (hemat $116\text{ km}$). Latihan: uji penghematan serupa pada lintang $50^\circ\text{ U}$ dengan $\Delta\lambda=90^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Perbandingan rinci loxodrom vs ortodrom diperdalam di Bab 8.</p>
-  <h4>Keterkaitan</h4><p>Memotivasi seluruh metode rumus jarak dan bantalan di Bab 4–7.</p>
-  <h4>Kesalahan umum</h4><p>Menarik penggaris di atas peta Mercator lalu mengklaim panjang garis tersebut adalah jarak terpendek.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan sifat keunikan dan panjang minimum busur minor ortodrom.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua titik tidak antipodal menentukan tepat satu lingkaran besar melalui pusat bumi.</li>
+    <li>Busur terpendek (busur minor) memiliki sudut pusat σ di antara 0 dan π radian.</li>
+    <li>Pasangan titik antipodal memiliki tak terhingga banyak jalur terpendek sepanjang setengah keliling bola.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ortodrom (great-circle track) adalah busur minor lingkaran besar yang menghubungkan dua posisi geografis dengan jarak tempuh paling singkat di permukaan bola. Untuk sudut pusat σ (radian), panjang busur s = R·σ. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan vektor posisi satuan kedua titik di pusat bumi. 2. Pastikan kedua titik tidak antipodal (dot product ≠ −1). 3. Pilih busur dengan σ ≤ π radian (≤ 180°).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rute Tokyo (35,68° LU, 139,77° BT) menuju San Francisco (37,77° LU, 122,42° BB) melengkung ke utara mendekati Kepulauan Aleut dengan sudut pusat σ = 74,34°, panjang 4.463,2 mil laut (8.265,8 km). Latihan: Jelaskan mengapa pada bola tidak ada rute tunggal terpendek dari (0°, 0°) ke (0°, 180°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pembuktian kalkulus variasi persamaan Euler-Lagrange pada permukaan lengkung umum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan geometri ruang dengan pemilihan jalur kapal samudra dan penerbangan jarak jauh di Bab 8 dan Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih busur mayor (360° − σ) ketika mengonversi hasil sudut pusat dari fungsi trigonometri invers.</p>
   </details>
   <details>
-  <summary><h3>C. Konsep sudut pusat dan jarak dalam mil laut</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Konsep sudut pusat dan jarak dalam mil laut&rdquo; dalam rangkaian Gagasan Navigasi Lingkaran Besar.</p>
+  <summary><h3>C. Satuan sudut, radian, dan mil laut</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan konversi derajat-menit-detik (DMS), derajat desimal, radian, mil laut internasional, dan kilometer.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengonversi sudut busur lingkaran besar langsung ke satuan mil laut (NM) dan kilometer.</p>
-  <h4>Poin bahasan</h4><p>Hubungan historis $1'$ (satu menit busur lingkaran besar) $= 1\text{ NM} = 1{,}852\text{ km}$; konversi derajat ke NM.</p>
-  <h4>Definisi &amp; notasi</h4><p>$1^\circ = 60\text{ NM} = 111{,}12\text{ km}$ (berdasar $1\text{ NM}=1{,}852\text{ km}$ internasional).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ubah sudut pusat $\Delta\sigma$ (derajat) menjadi mil laut via $60\,\Delta\sigma$, atau kilometer via $R\,\Delta\sigma_{\text{rad}}$ [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Busur lingkaran besar sebesar $12{,}5^\circ$ setara dengan $12{,}5\times 60 = 750\text{ NM} = 1.389\text{ km}$ (bila memakai $R=6.371\text{ km}$ didapat $1.389{,}9\text{ km}$). Latihan: konversikan jarak $2.450\text{ NM}$ menjadi sudut pusat derajat dan kilometer.</p>
-  <h4>Batas Cakupan</h4><p>Perbedaan kecil ($0{,}07\%$) antara $R=6.371\text{ km}$ dan definisi $1\text{ NM}=1{,}852\text{ km}$ dicatat konsisten.</p>
-  <h4>Keterkaitan</h4><p>Menjadi satuan kerja standar di Bab 4, 10, 12, dan 15.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan $1\text{ mil laut}$ ($1{,}852\text{ km}$) dengan $1\text{ mil darat}$ ($1{,}609\text{ km}$).</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengonversi sudut pusat ke mil laut dan kilometer secara akurat tanpa galat pembulatan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi 1 mil laut (nm) internasional tepat 1.852 meter.</li>
+    <li>Satu menit busur pada lingkaran besar setara sekitar 1 mil laut (60 nm per derajat).</li>
+    <li>Hubungan radian σ (rad) = σ (°) × π/180 untuk seluruh rumus trigonometri.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mil laut internasional (nm atau M) ditetapkan tepat 1.852 m. Pada model bola rata-rata dengan R = 6.371,0088 km (3.440,065 nm), 1° busur lingkaran besar setara 60,04 nm (sering dibulatkan 60 nm untuk estimasi cepat pelayaran) atau 111,195 km. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah format DMS ke derajat desimal: DD = D + M/60 + S/3600. 2. Konversi derajat ke radian: rad = DD × π/180. 3. Hitung jarak: s = 6.371,0088 × rad (km) atau 3.440,065 × rad (nm).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jarak sudut Surabaya–Makassar σ = 6,97° = 418,1 menit busur, menghasilkan jarak akurat s = 774,8 km (418,3 nm). Estimasi cepat 60 nm/derajat memberi 418,1 nm. Latihan: Konversi 52° 22' 12" menjadi derajat desimal, radian, dan mil laut busur lingkaran besar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas mil laut geografis historis atau mil darat (statute mile = 1.609,344 m) secara mendalam selain sebagai pembanding konversi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan di setiap perhitungan jarak Bab 4–18 sehingga bebas dari galat satuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan angka derajat langsung ke fungsi sinus/kosinus dalam mode radian atau memakai faktor 1,609 km alih-alih 1,852 km untuk mil laut.</p>
   </details>
   <details>
-  <summary><h3>D. Keunikan lingkaran besar dan kasus titik antipoda</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Keunikan lingkaran besar dan kasus titik antipoda&rdquo; dalam rangkaian Gagasan Navigasi Lingkaran Besar.</p>
+  <summary><h3>D. Peran navigasi lingkaran besar dalam pelayaran dan penerbangan</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan penghematan jarak ortodrom dengan efisiensi bahan bakar serta batasan cuaca dan wilayah udara.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan bahwa dua titik non-antipoda menentukan tepat satu lingkaran besar, sedangkan dua titik antipoda memiliki tak hingga jalur.</p>
-  <h4>Poin bahasan</h4><p>Syarat kolinearitas dengan pusat bumi; contoh pasangan antipoda (kutub utara–selatan; $(\phi,\lambda)$ dan $(-\phi,\lambda\pm 180^\circ)$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Titik antipoda dari $(\phi,\lambda)$ adalah $(-\phi, \lambda-180^\circ)$ (untuk $\lambda \gt 0^\circ$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah $\Delta\sigma = 180^\circ$; jika ya, arah awal tidak unik dan semua jarak bernilai $\pi R\approx 20.015\text{ km}$ [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Titik antipoda Jakarta ($6{,}2^\circ\text{ S}, 106{,}8^\circ\text{ T}$) adalah ($6{,}2^\circ\text{ U}, 73{,}2^\circ\text{ B}$). Latihan: tentukan koordinat antipoda Banda Aceh ($5{,}55^\circ\text{ U}, 95{,}32^\circ\text{ T}$).</p>
-  <h4>Batas Cakupan</h4><p>Hanya analisis topologis bola ideal.</p>
-  <h4>Keterkaitan</h4><p>Mencegah kesalahan pembagian oleh nol saat mencari bantalan Bab 5.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung bantalan awal antara dua titik antipoda memakai rumus $\operatorname{atan2}$ tanpa mengecek $\Delta\sigma=180^\circ$.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan keuntungan praktis ortodrom pada rute jarak pendek, menengah, dan antarbenua.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rute kurang dari 500 nm menunjukkan selisih jarak sangat kecil terhadap garis haluan tetap.</li>
+    <li>Rute lintas samudra pada lintang menengah-tinggi menghemat ratusan mil laut.</li>
+    <li>Kendala es, angin, arus laut, dan koridor lalu lintas dapat memaksa modifikasi jalur.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penghematan jarak Δs = s_lox − s_ort meningkat cepat terhadap bentang bujur Δλ dan lintang rata-rata φ. Pada rute pendek di sekitar khatulistiwa, ortodrom dan loxodrom hampir berimpit. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung jarak ortodrom s_ort dan jarak loxodrom s_lox. 2. Hitung selisih absolut Δs = s_lox − s_ort. 3. Hitung persentase penghematan (Δs / s_lox) × 100%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rute Amsterdam–Tokyo memiliki ortodrom 9.292,3 km dan loxodrom 10.833,1 km sehingga menghemat 1.540,8 km (14,2%). Sebaliknya Jakarta–Singapura (902,4 km) selisihnya kurang dari 0,1 km. Latihan: Hitung persentase penghematan rute London–New York dari data ortodrom 5.570,5 km dan loxodrom 5.794,4 km.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memodelkan optimasi cuaca dinamis, angin jet stream, atau tarif navigasi udara.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan perbandingan loxodrom vs ortodrom secara rinci pada Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kapal laut selalu dapat berlayar tepat di jalur ortodrom tanpa memeriksa batas es lintang tinggi atau pulau penghalang.</p>
   </details>
   <details>
-  <summary><h3>E. Batas cakupan Buku 23 terhadap Buku 20 dan 24</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Batas cakupan Buku 23 terhadap Buku 20 dan 24&rdquo; dalam rangkaian Gagasan Navigasi Lingkaran Besar.</p>
+  <summary><h3>E. Pengertian segitiga navigasi P-A-B di bola bumi</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan titik keberangkatan A, tujuan B, dan kutub terdekat P menjadi satu segitiga sferis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menegaskan fokus buku pada navigasi geografis bumi (jarak, bantalan, titik puncak, rute pelayaran/penerbangan).</p>
-  <h4>Poin bahasan</h4><p>Peta pembagian rumpun 05: Buku 20 (dasar trigonometri bola), Buku 23 (navigasi lingkaran besar), Buku 24 (astronomi sferis).</p>
-  <h4>Definisi &amp; notasi</h4><p>Koordinat utama Buku 23: lintang $\phi$, bujur $\lambda$, jarak $d$, haluan awal $\theta_i$, haluan akhir $\theta_f$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pastikan setiap studi kasus memakai pasangan koordinat bumi $(\phi,\lambda)$ dan tujuan perutean [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Menghitung jarak dan haluan kapal Surabaya–Makassar termasuk Buku 23; menentukan tinggi bintang Polaris termasuk Buku 24. Latihan: klasifikasikan 4 masalah bola ke Buku 20, 23, atau 24.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulang pembuktian aksiomatik segitiga bola (Buku 20) atau koordinat langit ekuatorial (Buku 24).</p>
-  <h4>Keterkaitan</h4><p>Menjaga disiplin non-overlap di seluruh rumpun 05.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan sudut waktu (hour angle) dan deklinasi benda langit ke dalam rencana rute kapal.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 2: Sistem Koordinat Bumi (Lintang dan Bujur)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menstandarkan konvensi tanda lintang–bujur, konversi derajat–menit–detik (DMS), selisih bujur terpendek, dan transformasi ke koordinat Kartesius 3D.</p>
-  <details>
-  <summary><h3>A. Konvensi tanda lintang Utara/Selatan dan bujur Timur/Barat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Konvensi tanda lintang Utara/Selatan dan bujur Timur/Barat&rdquo; dalam rangkaian Sistem Koordinat Bumi (Lintang dan Bujur).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menetapkan aturan tanda baku agar seluruh rumus trigonometri berjalan tanpa kesalahan kuadran.</p>
-  <h4>Poin bahasan</h4><p>Lintang $\phi \in [-90^\circ, +90^\circ]$ (U positif, S negatif); bujur $\lambda \in (-180^\circ, +180^\circ]$ (T positif, B negatif).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pasangan terurut $(\phi, \lambda)$ dengan Utara/Timur bertanda $+$, Selatan/Barat bertanda $-$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ubah seluruh label U/S/T/B ke angka bertanda sebelum masuk ke rumus kosinus atau haversine [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Koordinat Banda Aceh ($5{,}55^\circ\text{ U}, 95{,}32^\circ\text{ T}$) ditulis $(+5{,}55^\circ, +95{,}32^\circ)$; Sydney ($33{,}87^\circ\text{ S}, 151{,}21^\circ\text{ T}$) ditulis $(-33{,}87^\circ, +151{,}21^\circ)$. Latihan: ubah koordinat New York ($40{,}71^\circ\text{ U}, 74{,}01^\circ\text{ B}$) dan Rio de Janeiro ($22{,}91^\circ\text{ S}, 43{,}17^\circ\text{ B}$) ke notasi bertanda.</p>
-  <h4>Batas Cakupan</h4><p>Standar navigasi modern; tidak membahas datum geodetik historis lokal.</p>
-  <h4>Keterkaitan</h4><p>Menjadi fondasi input seluruh rumus Bab 4–7 dan 12–18.</p>
-  <h4>Kesalahan umum</h4><p>Menulis bujur Barat (B) sebagai positif sehingga jarak melintasi meridian Greenwich menjadi salah.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melabeli seluruh sisi dan sudut segitiga navigasi kutub P-A-B secara konsisten.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik P adalah kutub terdekat (kutub utara untuk rute belahan utara).</li>
+    <li>Sisi PA dan PB adalah kolintang (90° − φA) dan (90° − φB).</li>
+    <li>Sudut di kutub P adalah selisih bujur Δλ (0° hingga 180°).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Segitiga navigasi P-A-B dibentuk oleh tiga busur lingkaran besar: meridian A ke P (sisi b = 90° − φA), meridian B ke P (sisi a = 90° − φB), dan jalur ortodrom AB (sisi c = σ). Sudut di A memberi haluan awal, sedangkan sudut di P sama dengan |Δλ|. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan kutub acuan P. 2. Ubah lintang selatan menjadi bertanda negatif (sehingga kolintang = 90° − (−|φ|) lebih dari 90°). 3. Hitung sudut kutub Δλ paling besar 180°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk London (51,51° LU, 0,13° BB) ke New York (40,71° LU, 74,01° BB), sisi PA = 38,49°, sisi PB = 49,29°, dan sudut kutub P = Δλ = 73,88°. Latihan: Tuliskan sisi PA, PB, dan sudut P untuk rute Cape Town (33,92° LS, 18,42° BT) ke Perth (31,95° LS, 115,86° BT) dengan P = kutub utara.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada geometri bola standar; tidak membahas proyeksi stereografik segitiga kutub.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan langsung dari teorema segitiga sferis Buku 20–21 ke perhitungan haluan Bab 5–7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil nilai kolintang sebagai lintang langsung φA alih-alih 90° − φA.</p>
   </details>
   <details>
-  <summary><h3>B. Konversi format DMS ke derajat desimal dan radian</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Konversi format DMS ke derajat desimal dan radian&rdquo; dalam rangkaian Sistem Koordinat Bumi (Lintang dan Bujur).</p>
+  <summary><h3>F. Peta jalan komputasi dan verifikasi mandiri</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun alur kerja standar dari input koordinat mentah hingga tabel waypoint siap pakai.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjalankan konversi presisi antara derajat–menit–detik, derajat desimal, dan radian untuk komputasi.</p>
-  <h4>Poin bahasan</h4><p>Rumus $\text{DD} = d + m/60 + s/3600$ (mempertahankan tanda); konversi $\text{rad} = \text{DD}\cdot\pi/180$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$1^\circ = 60' = 3.600''$; $\pi\text{ rad} = 180^\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung nilai magnitudo $|d|+|m|/60+|s|/3600$ dulu, baru tempelkan tanda negatif untuk lintang Selatan atau bujur Barat [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Koordinat $6^\circ 12' 36''\text{ S}$ dikonversi menjadi $-(6 + 12/60 + 36/3600) = -6{,}2100^\circ \approx -0{,}10838\text{ rad}$. Latihan: ubah $106^\circ 50' 42''\text{ T}$ ke derajat desimal dan radian (4–5 angka penting).</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengkaji format UTM atau MGRS.</p>
-  <h4>Keterkaitan</h4><p>Mencegah galat pembulatan kecil yang berujung puluhan kilometer di bumi.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung $-6 + 12/60 + 36/3600 = -5{,}79^\circ$ akibat salah menempatkan tanda minus.</p>
-  </details>
-  <details>
-  <summary><h3>C. Menghitung selisih bujur terpendek melintasi garis tanggal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung selisih bujur terpendek melintasi garis tanggal&rdquo; dalam rangkaian Sistem Koordinat Bumi (Lintang dan Bujur).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan $\Delta\lambda = \lambda_2 - \lambda_1$ selalu dinormalisasi ke interval $[-180^\circ, +180^\circ]$ ketika rute menyeberangi meridian $180^\circ$.</p>
-  <h4>Poin bahasan</h4><p>Normalisasi $\Delta\lambda$: bila $\Delta\lambda \gt 180^\circ$ kurangi $360^\circ$; bila $\Delta\lambda \lt -180^\circ$ tambah $360^\circ$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\Delta\lambda \in [-180^\circ, +180^\circ]$ menyatakan arah Timur ($+$) atau Barat ($-$) terpendek.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji nilai mutlak selisih bujur sebelum dimasukkan ke rumus bantalan maupun titik puncak [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari Tokyo ($+139{,}7^\circ$) ke San Francisco ($-122{,}4^\circ$): selisih mentah $-262{,}1^\circ$, dinormalisasi $+360^\circ$ menjadi $+97{,}9^\circ$ (ke arah Timur melintasi Pasifik!). Latihan: normalisasi $\Delta\lambda$ dari Honolulu ($-157{,}9^\circ$) ke Manila ($+121{,}0^\circ$).</p>
-  <h4>Batas Cakupan</h4><p>Hanya selisih bujur pada bola standar.</p>
-  <h4>Keterkaitan</h4><p>Krusial untuk penerbangan lintas Pasifik Bab 14 dan 18.</p>
-  <h4>Kesalahan umum</h4><p>Mengira rute Tokyo–San Francisco harus terbang ke arah Barat melewati Eropa ($262{,}1^\circ$).</p>
-  </details>
-  <details>
-  <summary><h3>D. Kolintang (co-latitude) dan segitiga kutub navigasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Kolintang (co-latitude) dan segitiga kutub navigasi&rdquo; dalam rangkaian Sistem Koordinat Bumi (Lintang dan Bujur).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghubungkan lintang $\phi$ dengan jarak sudut ke Kutub Utara $p = 90^\circ - \phi$ yang menjadi sisi segitiga sferis.</p>
-  <h4>Poin bahasan</h4><p>Pembentukan segitiga navigasi $PAB$ dengan kutub utara $P$ dan dua titik bumi $A, B$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sisi kutub: $b = 90^\circ - \phi_A$, $a = 90^\circ - \phi_B$, sudut puncak di $P$ adalah $\Delta\lambda$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan kolintang untuk menerjemahkan langsung hukum kosinus sferis Buku 20 ke koordinat bumi [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Titik $A$ pada $30^\circ\text{ U}$ memiliki kolintang $60^\circ$; titik $B$ pada $15^\circ\text{ S}$ ($-15^\circ$) memiliki kolintang $90^\circ - (-15^\circ) = 105^\circ$. Latihan: tentukan ketiga elemen awal segitiga kutub $PAB$ untuk Jakarta–Singapura.</p>
-  <h4>Batas Cakupan</h4><p>Memakai Kutub Utara sebagai acuan standar; penggunaan Kutub Selatan analog dengan tanda berlawanan.</p>
-  <h4>Keterkaitan</h4><p>Jembatan deduktif langsung dari Bab 2 ke penurunan rumus jarak Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung kolintang lintang selatan $15^\circ\text{ S}$ sebagai $75^\circ$ alih-alih $105^\circ$.</p>
-  </details>
-  <details>
-  <summary><h3>E. Transformasi koordinat geografis ke vektor Kartesius 3D</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Transformasi koordinat geografis ke vektor Kartesius 3D&rdquo; dalam rangkaian Sistem Koordinat Bumi (Lintang dan Bujur).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah $(\phi,\lambda)$ menjadi vektor satuan $\hat{r}=(x,y,z)$ untuk verifikasi produk titik dan titik tengah busur.</p>
-  <h4>Poin bahasan</h4><p>Rumus $x=\cos\phi\cos\lambda$, $y=\cos\phi\sin\lambda$, $z=\sin\phi$; uji normalitas $x^2+y^2+z^2=1$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sumbu-$x$ menuju $(0^\circ, 0^\circ)$, sumbu-$y$ menuju $(0^\circ, 90^\circ\text{ T})$, sumbu-$z$ menuju Kutub Utara.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Konversi $(\phi,\lambda)$ ke radian, hitung $(x,y,z)$, lalu cek norm vektor sama dengan $1{,}0000$ [S5].</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk Singapura ($1{,}35^\circ\text{ U}, 103{,}82^\circ\text{ T}$): $x\approx -0{,}2388, y\approx +0{,}9708, z\approx +0{,}0236$ ($x^2+y^2+z^2\approx 1{,}0000$). Latihan: hitung vektor satuan London ($51{,}51^\circ\text{ U}, 0{,}13^\circ\text{ B}$).</p>
-  <h4>Batas Cakupan</h4><p>Pratinjau vektor 3D terbatas untuk verifikasi jarak dan interpolasi rute.</p>
-  <h4>Keterkaitan</h4><p>Berguna untuk memeriksa ulang hasil Bab 4 dan interpolasi titik rute Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Menukar posisi fungsi $\cos\phi$ dan $\sin\phi$ sehingga z bernilai $\cos\phi$.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 3: Arah Mata Angin, Azimuth, dan Bantalan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan sistem bantalan sejati (true bearing), konversi arah kuadran ke $000^\circ$–$360^\circ$, serta perbedaan sudut haluan terhadap arah utara sejati.</p>
-  <details>
-  <summary><h3>A. Sistem bantalan tiga digit searah jarum jam</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Sistem bantalan tiga digit searah jarum jam&rdquo; dalam rangkaian Arah Mata Angin, Azimuth, dan Bantalan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyatakan setiap arah navigasi dalam rentang $[000^\circ, 360^\circ)$ relatif terhadap meridian Utara sejati.</p>
-  <h4>Poin bahasan</h4><p>Utara $000^\circ$, Timur $090^\circ$, Selatan $180^\circ$, Barat $270^\circ$; penulisan baku tiga digit.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bantalan $\theta \in [000^\circ, 360^\circ)$; sudut balik loxodrom adalah $(\theta + 180^\circ) \bmod 360^\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selalu tambahkan nol di depan untuk arah di bawah $100^\circ$ (contoh $045^\circ$, bukan $45^\circ$) [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Arah Timur Laut tepat bernilai $045^\circ$; arah Barat Daya $225^\circ$; arah Barat Laut $315^\circ$. Latihan: tuliskan dalam notasi 3 digit arah TTG (Timur Tenggara) dan BBD (Barat Barat Daya).</p>
-  <h4>Batas Cakupan</h4><p>Mengacu pada Utara sejati (true north), bukan Utara magnetik.</p>
-  <h4>Keterkaitan</h4><p>Menjadi standar penulisan arah pada Bab 5, 6, 13, dan 18.</p>
-  <h4>Kesalahan umum</h4><p>Mengukur sudut berlawanan arah jarum jam dari sumbu Timur seperti sistem koordinat Kartesius.</p>
-  </details>
-  <details>
-  <summary><h3>B. Konversi arah kuadran (N/S–E/W) ke azimuth</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Konversi arah kuadran (N/S–E/W) ke azimuth&rdquo; dalam rangkaian Arah Mata Angin, Azimuth, dan Bantalan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah format arah kuadran tradisional (misalnya $\text{U }32^\circ\text{ T}$ atau $\text{S }48^\circ\text{ B}$) menjadi azimuth tiga digit dan sebaliknya.</p>
-  <h4>Poin bahasan</h4><p>Aturan empat kuadran: UT ($\alpha$), ST ($180^\circ-\alpha$), SB ($180^\circ+\alpha$), UB ($360^\circ-\alpha$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut lancip kuadran $\alpha \in [0^\circ, 90^\circ]$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Identifikasi huruf awalan (U/S) dan akhiran (T/B) sebelum menjalankan penjumlahan/pengurangan terhadap $180^\circ$ atau $360^\circ$ [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>$\text{U }32^\circ\text{ T} = 032^\circ$; $\text{S }48^\circ\text{ B} = 180^\circ+48^\circ = 228^\circ$; $\text{U }25^\circ\text{ B} = 360^\circ-25^\circ = 335^\circ$. Latihan: konversi $142^\circ$, $215^\circ$, dan $308^\circ$ kembali ke bentuk kuadran.</p>
-  <h4>Batas Cakupan</h4><p>Khusus konversi sudut datar lokal.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani literatur navigasi klasik [S5] dengan perangkat lunak modern.</p>
-  <h4>Kesalahan umum</h4><p>Menukar aturan kuadran ST ($180^\circ-\alpha$) menjadi $90^\circ+\alpha$.</p>
-  </details>
-  <details>
-  <summary><h3>C. Mengapa arah balik ortodrom tidak selalu $\theta+180^\circ$</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Mengapa arah balik ortodrom tidak selalu $\theta+180^\circ$&rdquo; dalam rangkaian Arah Mata Angin, Azimuth, dan Bantalan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami efek konvergensi meridian yang membuat bantalan awal $A\to B$ berbeda dari bantalan balik $B\to A \pm 180^\circ$.</p>
-  <h4>Poin bahasan</h4><p>Pada peta datar dua garis meridian digambar sejajar, padahal di bola semua meridian bertemu di kutub.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kovergensi meridian kira-kira $\Delta\lambda\sin\bar{\phi}$ untuk jarak pendek.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bila melintasi bujur cukup jauh di luar ekuator, hitung ulang bantalan akhir secara eksplisit di Bab 6 [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada rute ekuator ke Timur ($090^\circ$), arah balik tepat $270^\circ$; tetapi pada lintang $50^\circ\text{ U}$ rute melengkung sehingga haluan berubah terus menerus sepanjang lintasan. Latihan: jelaskan secara kualitatif mengapa haluan berubah menuju Selatan setelah melewati titik puncak utara.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan eksak bantalan akhir dilakukan di Bab 6.</p>
-  <h4>Keterkaitan</h4><p>Mencegah kesalahan besar saat merencanakan penerbangan pulang pergi.</p>
-  <h4>Kesalahan umum</h4><p>Mengira jika pesawat terbang ke arah $065^\circ$, ia cukup berputar balik ke $245^\circ$ di sepanjang lintasan.</p>
-  </details>
-  <details>
-  <summary><h3>D. Penggunaan fungsi $\operatorname{atan2}(y, x)$ untuk kuadran tepat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Penggunaan fungsi $\operatorname{atan2}(y, x)$ untuk kuadran tepat&rdquo; dalam rangkaian Arah Mata Angin, Azimuth, dan Bantalan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghilangkan keambiguan kuadran fungsi $\arctan$ biasa dengan memanfaatkan tanda pembilang dan penyebut sekaligus.</p>
-  <h4>Poin bahasan</h4><p>Perbedaan $\arctan(y/x)$ (rentang $(-90^\circ, 90^\circ)$) vs $\operatorname{atan2}(y, x)$ (rentang $(-180^\circ, +180^\circ]$).</p>
-  <h4>Definisi &amp; notasi</h4><p>$\theta = (\operatorname{atan2}(y, x) + 360^\circ) \bmod 360^\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Masukkan komponen Timur ($y$) dan komponen Utara ($x$) terpisah ke $\operatorname{atan2}(y, x)$ [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika $y=-1, x=-1$ (arah Barat Daya): $\arctan((-1)/(-1)) = +45^\circ$ (SALAH, arah Timur Laut!), sedangkan $\operatorname{atan2}(-1,-1) = -135^\circ \to 225^\circ$ (BENAR!). Latihan: evaluasi kuadran yang benar untuk $(y=1, x=-\sqrt{3})$.</p>
-  <h4>Batas Cakupan</h4><p>Konvensi argumen $\operatorname{atan2}(\text{timur}, \text{utara})$ khusus untuk azimuth navigasi.</p>
-  <h4>Keterkaitan</h4><p>Kunci keakuratan perhitungan arah pada Bab 5, 6, dan 13.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan argumen $(x,y)$ terbalik ke dalam $\operatorname{atan2}$ sehingga arah terputar $90^\circ$.</p>
-  </details>
-  <details>
-  <summary><h3>E. Ringkasan Utara sejati, magnetik, dan deklinasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Ringkasan Utara sejati, magnetik, dan deklinasi&rdquo; dalam rangkaian Arah Mata Angin, Azimuth, dan Bantalan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyadari perbedaan antara arah matematis peta (Utara sejati) dan jarum kompas (Utara magnetik) secara konseptual.</p>
-  <h4>Poin bahasan</h4><p>Hubungan $M = T - D$ (dengan deklinasi Timur bertanda positif); catatan bahwa seluruh perhitungan buku memakai Utara sejati.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bantalan sejati ($T$), bantalan magnetik ($M$), deklinasi ($D$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tambahkan atau kurangkan koreksi deklinasi setempat hanya pada tahap akhir ketika mentransfer ke kemudi kompas [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika haluan sejati $082^\circ$ dan deklinasi lokal $2^\circ\text{ T}$ ($+2^\circ$), maka haluan magnetik adalah $080^\circ$. Latihan: hitung haluan magnetik jika $T=215^\circ$ dan deklinasi $4^\circ\text{ B}$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengkaji model medan magnet bumi IGRF secara mendalam.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan teori Buku 23 dengan praktik kompas lapangan.</p>
-  <h4>Kesalahan umum</h4><p>Menambahkan deklinasi Timur ke haluan sejati alih-alih mengurangkannya.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merencanakan langkah hitung dan uji konsistensi bagi setiap soal navigasi di buku ini.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Validasi rentang lintang (−90° hingga +90°) dan bujur (−180° hingga +180°).</li>
+    <li>Pemilihan rumus haversine untuk jarak serta aturan atan2 untuk haluan.</li>
+    <li>Uji balik jarak (A ke B sama dengan B ke A) dan batas ketidaksamaan segitiga sferis.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Alur verifikasi navigasi menjamin tidak ada galat tanda kuadran, pembulatan dini, atau kesalahan penyeberangan meridian tanggal 180°. Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Normalisasi koordinat ke derajat desimal bertanda. 2. Hitung σ dan s via haversine. 3. Hitung haluan awal dan akhir via atan2. 4. Cek simetri jarak d(A,B) = d(B,A).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk Jakarta (−6,20°, 106,80°) dan Singapura (1,35°, 103,82°), d(A,B) = d(B,A) = 902,4 km dan haluan awal dari Jakarta (338,4°) hampir berlawanan 180° dengan haluan awal dari Singapura (158,5°). Latihan: Sebutkan tiga uji kewajaran sebelum menyetujui rencana pelayaran antarbenua.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup pemrograman GIS atau pustaka perangkat lunak berlisensi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi standar pemeriksaan yang akan diaudit penuh pada Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan nilai antara trigonometri menjadi 2 angka desimal sebelum menyelesaikan perhitungan sudut balik.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Menghitung Jarak Lingkaran Besar</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menurunkan dan menerapkan dua rumus utama jarak lingkaran besar: hukum kosinus sferis dan rumus haversine yang stabil untuk jarak dekat.</p>
+<summary><h2>Bab 2: Sistem Koordinat Geografis dan Konvensi Tanda</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menetapkan aturan penulisan lintang, bujur, selisih bujur terpendek, dan penanganan meridian penanggalan internasional 180°.</p>
   <details>
-  <summary><h3>A. Hukum kosinus sferis dalam koordinat lintang–bujur</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Hukum kosinus sferis dalam koordinat lintang–bujur&rdquo; dalam rangkaian Menghitung Jarak Lingkaran Besar.</p>
+  <summary><h3>A. Lintang geografis dan kolintang</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur konvensi tanda positif utara, negatif selatan, serta hubungan kolintang dengan kutub utara.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menurunkan rumus $\cos\Delta\sigma = \sin\phi_1\sin\phi_2 + \cos\phi_1\cos\phi_2\cos\Delta\lambda$ dari segitiga kutub.</p>
-  <h4>Poin bahasan</h4><p>Substitusi kolintang $b=90^\circ-\phi_1$, $a=90^\circ-\phi_2$ ke dalam hukum kosinus sisi Buku 20.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut pusat $\Delta\sigma \in [0, \pi]$; jarak $d = R\,\Delta\sigma_{\text{rad}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung produk sinus lintang ditambah produk kosinus lintang dan $\cos\Delta\lambda$, lalu panggil $\arccos$ [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari Jakarta ($-6{,}20^\circ, 106{,}85^\circ$) ke Singapura ($+1{,}35^\circ, 103{,}82^\circ$): $\Delta\lambda=-3{,}03^\circ$, $\cos\Delta\sigma\approx 0{,}98996 \to \Delta\sigma\approx 8{,}13^\circ \to d\approx 904\text{ km}$. Latihan: hitung jarak Jakarta–Medan ($3{,}59^\circ\text{ U}, 98{,}67^\circ\text{ T}$) memakai rumus ini.</p>
-  <h4>Batas Cakupan</h4><p>Model bola sempurna $R=6.371\text{ km}$.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan langsung konsep kolintang Bab 2/D.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengubah hasil $\arccos$ ke radian sebelum mengalikannya dengan $R=6.371\text{ km}$.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan lintang dalam format DMS, DD bertanda, dan kolintang secara bebas galat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lintang utara (LU/N) bernilai positif dari 0° hingga +90°.</li>
+    <li>Lintang selatan (LS/S) bernilai negatif dari 0° hingga −90°.</li>
+    <li>Kolintang kutub utara ψ = 90° − φ berada dalam rentang [0°, 180°].</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lintang geografis φ adalah sudut yang dibentuk garis jari-jari dari pusat bumi ke titik permukaan terhadap bidang khatulistiwa. Kolintang ψ = 90° − φ menyatakan jarak sudut dari Kutub Utara. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Beri tanda + untuk LU dan − untuk LS. 2. Hitung ψ = 90° − φ. 3. Pastikan 0° ≤ ψ ≤ 180°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sydney terletak di 33° 52' 12" LS = −33,87°, sehingga kolintangnya terhadap Kutub Utara adalah ψ = 90° − (−33,87°) = 123,87°. Latihan: Ubah 6° 12' 00" LS dan 52° 22' 12" LU ke format desimal dan tentukan kolintang masing-masing.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membedakan lintang geodetik dan lintang geosentrik pada elipsoid bumi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menentukan dua sisi segitiga navigasi P-A-B yang diperkenalkan di Bab 1.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan tanda negatif pada lintang selatan saat mensubstitusi ke sin φ atau cos φ.</p>
   </details>
   <details>
-  <summary><h3>B. Penurunan dan keunggulan numerik rumus haversine</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Penurunan dan keunggulan numerik rumus haversine&rdquo; dalam rangkaian Menghitung Jarak Lingkaran Besar.</p>
+  <summary><h3>B. Bujur geografis dan meridian utama</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan konvensi Greenwich sebagai bujur 0° serta rentang bujur timur (+) dan bujur barat (−).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami mengapa rumus haversine menghindari pembatalan angka penting (catastrophic cancellation) pada jarak pendek.</p>
-  <h4>Poin bahasan</h4><p>Identitas $\operatorname{hav}(\theta)=\sin^2(\theta/2)=(1-\cos\theta)/2$; tidak memakai $\arccos$ di dekat $1$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$a = \sin^2\!\left(\frac{\Delta\phi}{2}\right) + \cos\phi_1\cos\phi_2\sin^2\!\left(\frac{\Delta\lambda}{2}\right)$, $\Delta\sigma = 2\arcsin(\min(1,\sqrt{a}))$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus haversine sebagai metode utama untuk seluruh jarak pendek maupun jauh pada kalkulator maupun kode [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk jarak sangat dekat ($\Delta\phi=0{,}01^\circ, \Delta\lambda=0$): $\sin^2(0{,}005^\circ)\approx 7{,}62\times 10^{-9}$ tetap akurat, memberi $d\approx 1{,}112\text{ km}$, tanpa terpotong seperti $\cos\Delta\sigma\approx 0{,}99999998$. Latihan: buktikan kesetaraan aljabar haversine dengan hukum kosinus sferis.</p>
-  <h4>Batas Cakupan</h4><p>Catatan: tetap memiliki sedikit kerawanan saat $\Delta\sigma \approx 180^\circ$ (antipoda), ditangani lewat $\operatorname{atan2}(\sqrt{a},\sqrt{1-a})$.</p>
-  <h4>Keterkaitan</h4><p>Standar industri utama di seluruh Bab 12, 14, dan 18.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengalikan hasil $\arcsin(\sqrt{a})$ dengan faktor $2$ sehingga jarak tepat separuh nilai benar.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengonversi penulisan bujur BT/BB ke format angka bertanda dalam rentang [−180°, +180°].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Meridian Greenwich berperan sebagai garis acuan bujur λ = 0°.</li>
+    <li>Bujur timur (BT/E) bernilai positif hingga +180°.</li>
+    <li>Bujur barat (BB/W) bernilai negatif hingga −180°.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bujur geografis λ adalah sudut dihedral antara bidang meridian Greenwich dan bidang meridian titik tersebut, diukur sepanjang khatulistiwa. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi arah BT (+) atau BB (−). 2. Konversi DMS ke desimal. 3. Pastikan hasil berada dalam [−180°, +180°].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: San Francisco berada di 122° 25' 12" BB = −122,42°, sedangkan Tokyo berada di 139° 46' 12" BT = +139,77°. Latihan: Konversi 74° 00' 36" BB dan 151° 12' 36" BT menjadi bujur bertanda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sistem bujur astronomis atau konvensi 0°–360° ke arah barat masa lampau.</p>
+  <h4>Keterkaitan</h4>
+  <p>Diperlukan sebelum menghitung selisih bujur Δλ pada subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan langsung dua bujur berbeda belahan tanpa memperhatikan tanda positif/negatif.</p>
   </details>
   <details>
-  <summary><h3>C. Bentuk aman antipoda memakai $2\operatorname{atan2}(\sqrt{a},\sqrt{1-a})$</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Bentuk aman antipoda memakai $2\operatorname{atan2}(\sqrt{a},\sqrt{1-a})$&rdquo; dalam rangkaian Menghitung Jarak Lingkaran Besar.</p>
+  <summary><h3>C. Menghitung selisih bujur Δλ terpendek</h3></summary>
+  <p><strong>Catatan:</strong> Menangani kasus pelintasan antimeridian 180° agar |Δλ| tidak melebihi 180°.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyempurnakan rumus haversine agar tetap stabil dan bebas galat domain bahkan untuk titik hampir antipoda.</p>
-  <h4>Poin bahasan</h4><p>Penggantian $\arcsin(\sqrt{a})$ oleh $\operatorname{atan2}(\sqrt{a}, \sqrt{\max(0, 1-a)})$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\Delta\sigma = 2\operatorname{atan2}(\sqrt{a}, \sqrt{1-a})$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pastikan nilai $1-a$ dijepit $\ge 0$ akibat pembulatan desimal saat $a \approx 1{,}00000001$ [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji pada pasangan hampir antipoda ($0^\circ, 0^\circ$) dan ($0^\circ, 179{,}99^\circ$): $a\approx 0{,}999999992$, $\sqrt{1-a}\approx 8{,}7\times 10^{-5}$, memberi $d\approx 20.014{,}0\text{ km}$. Latihan: bandingkan hasil terhadap rumus kosinus pada pasangan tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Tetap berada di model bola $R=6.371\text{ km}$.</p>
-  <h4>Keterkaitan</h4><p>Menutup celah numerik kedua ujung interval $[0, \pi]$.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan `sqrt(1 - a)` gagal dengan error domain saat `a = 1.0000000000000002`.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan Δλ bertanda (arah timur/barat) dan besar sudut kutub |Δλ| ≤ 180°.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Selisih mentah Δλ = λ₂ − λ₁ dapat keluar dari rentang [−180°, +180°].</li>
+    <li>Jika Δλ lebih dari +180°, kurangkan 360° (lintasan lebih pendek lewat barat).</li>
+    <li>Jika Δλ kurang dari −180°, tambahkan 360° (lintasan lebih pendek lewat timur).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selisih bujur terpendek (DLo) antara λ₁ dan λ₂ selalu memenuhi −180° ≤ Δλ ≤ +180°. Tanda positif berarti perjalanan ke arah timur, negatif berarti ke barat. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung d = λ₂ − λ₁. 2. Jika d lebih dari 180°, ganti dengan d − 360°. 3. Jika d kurang dari −180°, ganti dengan d + 360°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tokyo (+139,77°) ke San Francisco (−122,42°): d = −122,42° − 139,77° = −262,19°. Karena kurang dari −180°, tambahkan 360° menjadi Δλ = +97,81° (ke timur melintasi Samudra Pasifik!). Latihan: Tentukan Δλ terpendek dari Los Angeles (−118,24°) ke Sydney (+151,21°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada bumi bola; belum memperhitungkan larangan lintas zona udara tertentu di Samudra Pasifik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Kritis untuk menentukan arah awal lintasan di Bab 5 dan mencegah rute memutar bumi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan Δλ = −262,19° sehingga arah awal kapal menghadap ke barat melintasi Eurasia alih-alih ke timur melintasi Pasifik.</p>
   </details>
   <details>
-  <summary><h3>D. Menghitung jarak memakai produk titik vektor 3D</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung jarak memakai produk titik vektor 3D&rdquo; dalam rangkaian Menghitung Jarak Lingkaran Besar.</p>
+  <summary><h3>D. Lintang tengah dan konversi format koordinat</h3></summary>
+  <p><strong>Catatan:</strong> Melatih ketelitian penukaran format DMS, DM (derajat-menit desimal yang umum di GPS laut), dan DD.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memverifikasi hasil haversine dengan metode independen $\Delta\sigma = \arccos(\hat{r}_1 \cdot \hat{r}_2)$.</p>
-  <h4>Poin bahasan</h4><p>Penggunaan vektor satuan $(x,y,z)$ Bab 2/E; perbandingan lintas metode.</p>
-  <h4>Definisi &amp; notasi</h4><p>$d = R\arccos(x_1 x_2 + y_1 y_2 + z_1 z_2)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung kedua vektor satuan lalu ambil produk titiknya sebagai uji silang cepat [S5].</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji jarak Jakarta–Singapura dari Subbab A menghasilkan $d\approx 904\text{ km}$ yang identik dengan hukum kosinus dan haversine. Latihan: verifikasi jarak Tokyo–Honolulu memakai ketiga rumus.</p>
-  <h4>Batas Cakupan</h4><p>Hanya dipakai sebagai pemeriksa independen.</p>
-  <h4>Keterkaitan</h4><p>Menguatkan protokol verifikasi Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan koordinat derajat tanpa mengubahnya ke vektor satuan.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menukar format posisi maritim DM ke DD tanpa kehilangan presisi menit busur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Format navigator laut umumnya memakai derajat dan menit desimal (contoh: 06° 12,5' LS).</li>
+    <li>1 menit desimal = 0,1' ≈ 0,1 nm ≈ 185,2 m di permukaan bumi.</li>
+    <li>Pembulatan berlebihan pada menit desimal menimbulkan geseran posisi beberapa kilometer.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konversi presisi antarformat: DD = D + M/60 (untuk DM) dan M = (DD − D) × 60. Di laut, posisi wajib dicatat minimal sampai 0,1 menit busur. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pisahkan bagian derajat bulat D dan menit M. 2. Bagi M dengan 60 dan gabungkan dengan D. 3. Terapkan tanda belahan bumi di akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Posisi kapal 07° 15,6' LS, 112° 45,3' BT menjadi φ = −(7 + 15,6/60) = −7,260° dan λ = +(112 + 45,3/60) = +112,755°. Latihan: Ubah (−33,920°, +18,420°) ke format DM dengan ketelitian 0,1'.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup sistem koordinat proyeksi UTM atau MGRS.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi input bersih untuk seluruh contoh komputasi di Bab 4 hingga Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap 07° 30' sama dengan 7,30° alih-alih 7,50°.</p>
   </details>
   <details>
-  <summary><h3>E. Catatan ketelitian bola vs elipsoid WGS84</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Catatan ketelitian bola vs elipsoid WGS84&rdquo; dalam rangkaian Menghitung Jarak Lingkaran Besar.</p>
+  <summary><h3>E. Titik antipodal dan kasus batas kutub</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi keunikan koordinat titik berseberangan bumi serta sifat singularitas di kutub.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengetahui kapan pendekatan bola $R=6.371\text{ km}$ memadai dan seberapa besar selisihnya terhadap elipsoid bumi nyata.</p>
-  <h4>Poin bahasan</h4><p>Jari-jari ekuator $6.378{,}1\text{ km}$ vs kutub $6.356{,}8\text{ km}$ (kepepatan $\approx 1/298{,}257$); galat maksimum bola $\approx 0{,}5\%$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Selisih tipikal $|d_{\text{bola}}-d_{\text{WGS84}}| / d \le 0{,}3\%$ hingga $0{,}5\%$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan model bola untuk perencanaan rute makro; rujuk metode Vincenty/geodesik bila memerlukan presisi sub-meter [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada jarak $10.000\text{ km}$, selisih model bola vs WGS84 berkisar $20\text{–}30\text{ km}$ (cukup kecil untuk estimasi awal penerbangan namun tidak untuk batas wilayah negara). Latihan: hitung selisih keliling ekuator vs meridian bumi menggunakan kedua jari-jari tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan iterasi Vincenty atau Karney.</p>
-  <h4>Keterkaitan</h4><p>Memberikan kejujuran ilmiah atas batas asumsi model bola.</p>
-  <h4>Kesalahan umum</h4><p>Mengklaim perhitungan haversine akurat hingga hitungan sentimeter pada jarak ribuan kilometer.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 5: Menentukan Arah Awal Lintasan (Initial Bearing)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan penurunan dan penggunaan rumus haluan awal (initial bearing) agar kapal atau pesawat mengarah tepat sepanjang busur lingkaran besar dari titik berangkat.</p>
-  <details>
-  <summary><h3>A. Penurunan rumus haluan awal dari hukum sinus dan kotangen</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Penurunan rumus haluan awal dari hukum sinus dan kotangen&rdquo; dalam rangkaian Menentukan Arah Awal Lintasan (Initial Bearing).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menurunkan $\theta_i = \operatorname{atan2}(\sin\Delta\lambda\cos\phi_2, \cos\phi_1\sin\phi_2 - \sin\phi_1\cos\phi_2\cos\Delta\lambda)$ dari segitiga kutub.</p>
-  <h4>Poin bahasan</h4><p>Komponen Timur $y=\sin\Delta\lambda\cos\phi_2$ dan komponen Utara $x=\cos\phi_1\sin\phi_2 - \sin\phi_1\cos\phi_2\cos\Delta\lambda$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\theta_i = (\operatorname{atan2}(y, x)_{\text{deg}} + 360^\circ) \bmod 360^\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $y$ dan $x$ secara terpisah dalam radian, masukkan ke $\operatorname{atan2}(y,x)$, konversi ke derajat lalu normalisasi $[0^\circ, 360^\circ)$ [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk rute Jakarta ($-6{,}20^\circ, 106{,}85^\circ$) ke Singapura ($+1{,}35^\circ, 103{,}82^\circ$): $\Delta\lambda=-3{,}03^\circ$, memberi $y\approx -0{,}05285, x\approx +0{,}13021 \to \theta_i\approx 338{,}1^\circ$ (Utara-Barat Laut). Latihan: hitung haluan awal dari Singapura kembali ke Jakarta.</p>
-  <h4>Batas Cakupan</h4><p>Menghasilkan haluan sejati (true bearing) saat berangkat di titik $A$.</p>
-  <h4>Keterkaitan</h4><p>Memakai langsung konvensi $\operatorname{atan2}$ dari Bab 3/D.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan $\Delta\lambda = \lambda_1 - \lambda_2$ terbalik sehingga arah timur dan barat tertukar.</p>
-  </details>
-  <details>
-  <summary><h3>B. Menghitung arah awal untuk rute sepanjang meridian</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung arah awal untuk rute sepanjang meridian&rdquo; dalam rangkaian Menentukan Arah Awal Lintasan (Initial Bearing).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memverifikasi hasil rumus terhadap kasus sederhana $\Delta\lambda=0^\circ$ (murni Utara $000^\circ$ atau Selatan $180^\circ$).</p>
-  <h4>Poin bahasan</h4><p>Saat $\Delta\lambda=0^\circ$: $y=0$, dan tanda $x=\sin(\phi_2-\phi_1)$ langsung menentukan Utara vs Selatan.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\phi_2 \gt \phi_1 \implies 000^\circ$; $\phi_2 \lt \phi_1 \implies 180^\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Lakukan uji kasus meridian ini setiap kali mengimplementasikan rumus bantalan di kalkulator/skrip [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari Banda Aceh ($5{,}55^\circ\text{ U}, 95{,}32^\circ\text{ T}$) lurus ke Utara ($15{,}55^\circ\text{ U}, 95{,}32^\circ\text{ T}$): $y=0, x\gt 0 \to \theta_i=000^\circ$. Latihan: uji kasus $\Delta\lambda=180^\circ$ melewati Kutub Utara.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup kasus titik berangkat tepat di Kutub Utara/Selatan.</p>
-  <h4>Keterkaitan</h4><p>Menjadi kasus uji unit sederhana pada Bab 13 dan 17.</p>
-  <h4>Kesalahan umum</h4><p>Membagi oleh $\sin\Delta\lambda = 0$ pada rumus hukum sinus sferis mentah.</p>
-  </details>
-  <details>
-  <summary><h3>C. Uji kasus khusus sepanjang ekuator ($\phi_1=\phi_2=0^\circ$)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Uji kasus khusus sepanjang ekuator ($\phi_1=\phi_2=0^\circ$)&rdquo; dalam rangkaian Menentukan Arah Awal Lintasan (Initial Bearing).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan arah awal rute di ekuator selalu murni $090^\circ$ (Timur) atau $270^\circ$ (Barat).</p>
-  <h4>Poin bahasan</h4><p>Substitusi $\phi_1=\phi_2=0^\circ$ memberi $x=0$ dan $y=\sin\Delta\lambda$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\Delta\lambda \in (0^\circ,180^\circ) \implies 090^\circ$; $\Delta\lambda \in (-180^\circ,0^\circ) \implies 270^\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan normalisasi $\Delta\lambda$ Bab 2/C agar arah terpendek selalu terpilih [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari $(0^\circ, 10^\circ\text{ T})$ ke $(0^\circ, 100^\circ\text{ T})$: $x=0, y\gt 0 \to 090^\circ$. Latihan: uji dari $(0^\circ, 170^\circ\text{ T})$ ke $(0^\circ, 170^\circ\text{ B})$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya di lintang $0^\circ$.</p>
-  <h4>Keterkaitan</h4><p>Menegaskan mengapa ekuator satu-satunya paralel yang sekaligus ortodrom.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan normalisasi $\Delta\lambda$ sehingga arah terpilih memutar jauh ke belakang.</p>
-  </details>
-  <details>
-  <summary><h3>D. Perilaku haluan awal di dekat lintang tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Perilaku haluan awal di dekat lintang tinggi&rdquo; dalam rangkaian Menentukan Arah Awal Lintasan (Initial Bearing).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami mengapa rute timur–barat di lintang $55^\circ\text{ U}$ selalu dimulai agak menghadap ke arah Utara (kutub).</p>
-  <h4>Poin bahasan</h4><p>Evaluasi $x = \cos\phi\sin\phi(1-\cos\Delta\lambda) \gt 0$ ketika $\phi_1=\phi_2=\phi \gt 0^\circ$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tanda $x$ selalu positif di belahan utara (tarikan kutub utara) dan negatif di belahan selatan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa tanda $x$: di belahan utara, haluan ke timur harus $< 090^\circ$ dan ke barat harus $> 270^\circ$ [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari ($50^\circ\text{ U}, 0^\circ$) ke ($50^\circ\text{ U}, 60^\circ\text{ T}$): $x\gt 0$ sehingga haluan awal bernilai $\approx 066{,}1^\circ$ (bukan $090^\circ$!). Latihan: buktikan bahwa pada lintang $50^\circ\text{ S}$ haluan awal ke Timur bernilai $\approx 113{,}9^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya interpretasi tanda tanpa menurunkan titik puncak (Bab 7).</p>
-  <h4>Keterkaitan</h4><p>Persiapan langsung menuju konsep titik puncak (vertex) pada Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap dua kota berlintang sama selalu mempunyai haluan awal $090^\circ$ atau $270^\circ$.</p>
-  </details>
-  <details>
-  <summary><h3>E. Singularitas di titik kutub dan jarak nol</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Singularitas di titik kutub dan jarak nol&rdquo; dalam rangkaian Menentukan Arah Awal Lintasan (Initial Bearing).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menangani kasus batas ketika titik berangkat tepat berada di Kutub Utara ($+90^\circ$), Kutub Selatan ($-90^\circ$), atau $A=B$.</p>
-  <h4>Poin bahasan</h4><p>Dari Kutub Utara semua arah mengarah ke $180^\circ$ (Selatan); dari Kutub Selatan semua arah $000^\circ$ (Utara).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $d=0$ maka haluan tak terdefinisi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tambahkan cabang pemeriksaan awal `if abs(lat1) == 90` sebelum menjalankan rumus $\operatorname{atan2}$ [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari Kutub Utara ke lokasi mana pun di bumi selatan, haluan awal selalu $180^\circ$ karena seluruh meridian memancar ke selatan. Latihan: tuliskan logika cek batas lengkap untuk fungsi `initial_bearing(A, B)`.</p>
-  <h4>Batas Cakupan</h4><p>Hanya penanganan kasus batas analitik.</p>
-  <h4>Keterkaitan</h4><p>Menjamin algoritma navigasi bebas error pembagian nol.</p>
-  <h4>Kesalahan umum</h4><p>Tetap melaporkan haluan $000^\circ$ ketika titik awal dan titik tujuan identik ($d=0$).</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung koordinat antipoda dan mengenali singularitas haluan di φ = ±90°.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Antipoda dari (φ, λ) adalah (−φ, λ ± 180°).</li>
+    <li>Di Kutub Utara, seluruh arah meninggalkan kutub bernilai haluan 180° (Selatan).</li>
+    <li>Jarak antara dua titik antipodal tepat πR ≈ 20.015,1 km (10.807,3 nm).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua titik disebut antipodal apabila vektor posisi keduanya saling berlawanan di pusat bumi, sehingga sudut pusat σ = 180° dan pembagi pada rumus haluan awal menjadi tidak terdefinisi. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Balik tanda lintang: φ_ant = −φ. 2. Geser bujur 180° agar tetap dalam [−180°, +180°]. 3. Periksa jarak σ harus mendekati 180°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Antipoda Jakarta (−6,20°, +106,80°) berada di (+6,20°, −73,20°), dekat perbatasan Kolombia. Jaraknya tepat π × 6.371,01 = 20.015,1 km. Latihan: Tentukan koordinat antipoda London (51,51° LU, 0,13° BB).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Model bola mengabaikan perbedaan kecil radius kutub dan khatulistiwa pada elipsoid.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghindari kegagalan pembagian nol saat merancang perangkat hitung di Bab 11 dan Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan rumus haluan biasa untuk titik awal tepat di Kutub Utara atau Kutub Selatan.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Menentukan Arah Akhir Lintasan (Final Bearing)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengajarkan cara menghitung haluan saat tiba di tujuan ($\theta_f$) serta menjelaskan besarnya perubahan sudut haluan total sepanjang perjalanan.</p>
+<summary><h2>Bab 3: Arah Mata Angin, Azimut, dan Konvensi Haluan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menghubungkan notasi haluan kuadran maritim tradisional dengan notasi haluan tiga angka (000°–360°) yang dipakai pada perhitungan modern.</p>
   <details>
-  <summary><h3>A. Metode pembalikan haluan awal dari $B$ ke $A$</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Metode pembalikan haluan awal dari $B$ ke $A$&rdquo; dalam rangkaian Menentukan Arah Akhir Lintasan (Final Bearing).</p>
+  <summary><h3>A. Haluan sejati, magnetik, dan pedoman</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan arah acuan utara geografis (sejati) dari koreksi variasi magnetik dan deviasi kompas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung haluan akhir $\theta_f$ secara sederhana dengan membalik haluan awal rute terbalik $B\to A$ sebesar $180^\circ$.</p>
-  <h4>Poin bahasan</h4><p>Geometri busur lingkaran besar yang sama: arah tiba di $B$ tepat berlawanan dengan arah berangkat dari $B$ menuju $A$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\theta_f(A\to B) = (\theta_i(B\to A) + 180^\circ) \bmod 360^\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan fungsi haluan awal Bab 5 dengan menukar titik $(A, B) \to (B, A)$, lalu tambah $180^\circ$ modulo $360^\circ$ [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada rute Jakarta ke Singapura: $\theta_i(B\to A)\approx 158{,}2^\circ$, sehingga haluan tiba $\theta_f=(158{,}2^\circ+180^\circ)\bmod 360^\circ = 338{,}2^\circ$. Latihan: hitung haluan akhir rute dari Tokyo ke San Francisco.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup perubahan arah akibat angin samping atau arus laut.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pasangan dua besaran arah pada Bab 5.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan $\theta_i(A\to B) + 180^\circ$ sebagai haluan akhir alih-alih menukar titik $A$ dan $B$.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan koreksi variasi dan deviasi untuk memperoleh haluan sejati sebelum menghitung ortodrom.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Seluruh rumus trigonometri sferis selalu memakai haluan sejati (True Bearing).</li>
+    <li>Variasi magnetik bergantung pada lokasi dan waktu (declination).</li>
+    <li>Deviasi pedoman disebabkan oleh medan magnet logam di atas kapal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hubungan konversi arah: Haluan Sejati (T) = Haluan Magnetik (M) + Variasi (E+, W−) = Haluan Pedoman (C) + Deviasi (E+, W−) + Variasi (E+, W−). Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca haluan kompas (C). 2. Tambahkan deviasi bertanda (timur +, barat −) menjadi haluan magnetik (M). 3. Tambahkan variasi bertanda menjadi haluan sejati (T).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah kapal berlayar dengan haluan pedoman C = 085°, deviasi 3° E (+3°), dan variasi 2° W (−2°). Maka haluan magnetiknya 088° dan haluan sejatinya T = 085° + 3° − 2° = 086°. Latihan: Hitung haluan sejati bila C = 242°, deviasi 4° W, dan variasi 6° E.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memodelkan peta isogonik global atau perubahan variasi magnetik tahunan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjamin arah hasil perhitungan Bab 5–6 diterjemahkan dengan benar oleh juru mudi di anjungan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan variasi barat sebagai angka positif sehingga kapal menyimpang dua kali lipat nilai variasi.</p>
   </details>
   <details>
-  <summary><h3>B. Menghitung selisih belok haluan total sepanjang rute</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung selisih belok haluan total sepanjang rute&rdquo; dalam rangkaian Menentukan Arah Akhir Lintasan (Final Bearing).</p>
+  <summary><h3>B. Konversi haluan kuadran ke format tiga angka</h3></summary>
+  <p><strong>Catatan:</strong> Menukar penulisan N 54° E atau S 60° W menjadi format standar azimut 000°–360°.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengukur besarnya perubahan arah $\Delta\theta = \theta_f - \theta_i$ (dinormalisasi ke $[-180^\circ, +180^\circ]$) akibat konvergensi meridian.</p>
-  <h4>Poin bahasan</h4><p>Haluan terus berbelok ke kanan (searah jarum jam) saat terbang ke Timur di belahan utara.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\Delta\theta = \theta_f - \theta_i$ dinormalisasi ke $(-180^\circ, +180^\circ]$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan $\theta_f$ dan $\theta_i$; semakin dekat lintasan ke kutub, semakin besar $|\Delta\theta|$ [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk rute lintang $50^\circ\text{ U}$ sepanjang $\Delta\lambda=60^\circ$ ke Timur: $\theta_i\approx 066{,}1^\circ$, $\theta_f\approx 113{,}9^\circ$, sehingga total perubahan haluan sebesar $+47{,}8^\circ$ ke kanan. Latihan: hitung $\Delta\theta$ untuk rute sebaliknya (ke Barat).</p>
-  <h4>Batas Cakupan</h4><p>Perubahan kontinu sepanjang ortodrom; pemecahan menjadi segmen pendek dibahas di Bab 10.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan alasan praktis perlunya waypoint berkala di laut/udara.</p>
-  <h4>Kesalahan umum</h4><p>Mengurangkan $350^\circ$ dan $010^\circ$ menjadi $-340^\circ$ alih-alih $+20^\circ$.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengonversi kedua notasi arah secara cepat dan akurat di keempat kuadran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kuadran I (N θ E): azimut = θ.</li>
+    <li>Kuadran II (S θ E): azimut = 180° − θ.</li>
+    <li>Kuadran III (S θ W): azimut = 180° + θ; Kuadran IV (N θ W): azimut = 360° − θ.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi haluan kuadran mengukur sudut lancip θ (0° hingga 90°) dari sumbu Utara (N) atau Selatan (S) ke arah Timur (E) atau Barat (W). Notasi tiga angka mengukur searah jarum jam dari Utara Sejati (000°). Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kenali huruf awal (N/S) dan akhir (E/W). 2. Terapkan aturan penjumlahan/pengurangan dari 0°, 180°, atau 360°. 3. Tulis selalu dalam 3 digit (misal 054°).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Haluan awal Tokyo–San Francisco N 54,4° E setara 054,4°, sedangkan haluan akhir S 56,7° E setara 180° − 56,7° = 123,3°. Latihan: Konversi N 71,7° W dan S 51,2° W ke format tiga angka.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas azimut geografis searah jarum jam dari utara, bukan sudut kartesian standar dari sumbu-x timur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Esensial saat menafsirkan hasil tabel Bowditch maupun fungsi trigonometri invers pada Bab 5–6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus 180° + θ untuk kuadran II (S θ E) sehingga arah berbalik ke barat daya.</p>
   </details>
   <details>
-  <summary><h3>C. Uji simetri untuk rute dua kota berlintang sama</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Uji simetri untuk rute dua kota berlintang sama&rdquo; dalam rangkaian Menentukan Arah Akhir Lintasan (Final Bearing).</p>
+  <summary><h3>C. Haluan resiprokal dan simetri arah</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan arah maju dengan arah berlawanan tepat 180° pada titik yang sama.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan bahwa jika $\phi_1=\phi_2$, maka $\theta_i + \theta_f = 180^\circ$ (arah Timur) atau $540^\circ$ (arah Barat).</p>
-  <h4>Poin bahasan</h4><p>Simetri cermin terhadap meridian tengah $(\lambda_1+\lambda_2)/2$ yang sekaligus menjadi lokasi titik puncak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk $\phi_1=\phi_2$ ke Timur: $\sin\theta_f = \sin\theta_i$ dan $\cos\theta_f = -\cos\theta_i$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan sifat simetri ini sebagai verifikasi instan untuk semua latihan berlintang kembar [S5].</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika $\theta_i = 066{,}1^\circ$ ke Timur, simetri langsung memprediksi $\theta_f = 180^\circ - 67{,}5^\circ = 113{,}9^\circ$ tanpa menghitung ulang $\operatorname{atan2}$. Latihan: buktikan aturan $\theta_i + \theta_f = 540^\circ$ untuk rute ke Barat.</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku bila kedua titik sama lintangnya.</p>
-  <h4>Keterkaitan</h4><p>Pengantar langsung menuju pencarian bujur titik puncak Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan $\theta_i + \theta_f = 180^\circ$ untuk dua titik yang berbeda lintang.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung arah balik lokal dan memahami mengapa haluan akhir tidak sama dengan resiprokal haluan awal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Di titik yang sama, haluan resiprokal = (B + 180°) mod 360°.</li>
+    <li>Pada loxodrom, haluan A ke B tepat resiprokal haluan B ke A.</li>
+    <li>Pada ortodrom, konvergensi meridian membuat haluan akhir berbeda dari haluan awal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk suatu azimut awal B_AB di A, azimut balik di A adalah (B_AB + 180°) mod 360°. Sebaliknya, di B, haluan kedatangan ortodrom memenuhi B_akhir = (B_BA + 180°) mod 360°. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jika B kurang dari 180°, tambahkan 180°. 2. Jika B paling sedikit 180°, kurangkan 180°. 3. Gunakan relasi ini untuk menghitung haluan akhir dari B_BA.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute London–New York, haluan awal dari New York ke London adalah 051,2°; maka haluan kedatangan (final bearing) dari London ke New York adalah (051,2° + 180°) = 231,2°, jauh berubah dari haluan awal 288,3°. Latihan: Hitung haluan resiprokal dari 288,3° dan 035,4°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas haluan relatif terhadap lunas kapal (relative bearing).</p>
+  <h4>Keterkaitan</h4>
+  <p>Langsung dipakai untuk mengekstrak haluan akhir di Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira haluan tiba di pelabuhan tujuan selalu sama dengan haluan keberangkatan seperti pada rute garis lurus.</p>
   </details>
   <details>
-  <summary><h3>D. Hubungan haluan dengan aturan Clairaut</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Hubungan haluan dengan aturan Clairaut&rdquo; dalam rangkaian Menentukan Arah Akhir Lintasan (Final Bearing).</p>
+  <summary><h3>D. Konvergensi meridian di lintang tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan secara kualitatif dan kuantitatif mengapa arah ortodrom terus berputar saat memotong meridian.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memperkenalkan invarian Clairaut $\cos\phi\sin\theta = \text{konstan}$ di sepanjang seluruh busur lingkaran besar.</p>
-  <h4>Poin bahasan</h4><p>Konstanta $K = \cos\phi_1\sin\theta_i = \cos\phi_2\sin\theta_f$ bernilai sama di setiap titik ortodrom.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\cos\phi\sin\theta = \cos\phi_v$ (dengan $\phi_v$ lintang titik puncak di mana $\sin\theta=\pm 1$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan hukum Clairaut untuk mengecek konsistensi pasangan $(\phi_1,\theta_i)$ dan $(\phi_2,\theta_f)$ secara instan [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada contoh Subbab A (Jakarta–Singapura): $K_1=\cos(-6{,}20^\circ)\sin 338{,}1^\circ\approx -0{,}3740$ dan $K_2=\cos(1{,}35^\circ)\sin 338{,}0^\circ\approx -0{,}3745$ (cocok!). Latihan: verifikasi invarian Clairaut pada rute Jakarta–Tokyo.</p>
-  <h4>Batas Cakupan</h4><p>Invarian bola murni; tidak mencakup bentuk elipsoid Clairaut.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar rumus paling elegan untuk Bab 7 (titik puncak).</p>
-  <h4>Kesalahan umum</h4><p>Memakai $\sin\phi\cos\theta$ alih-alih $\cos\phi\sin\theta$.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir perubahan sudut haluan per derajat pergeseran bujur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Garis meridian tidak sejajar, melainkan bertemu di kutub.</li>
+    <li>Perubahan azimut mendekati Δλ·sin(φ_rata-rata) untuk segmen pendek.</li>
+    <li>Di khatulistiwa (φ = 0°), konvergensi nol sehingga ortodrom timur-barat memiliki haluan tetap.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konvergensi meridian γ ≈ Δλ·sin(φ_m) mengukur selisih arah utara sejati di dua titik yang berdekatan pada lintang tengah φ_m. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung lintang tengah φ_m = (φ₁ + φ₂)/2. 2. Hitung Δλ. 3. Taksir γ ≈ Δλ·sin(φ_m).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada lintang tengah 46,1° LU antara London dan New York dengan Δλ = 73,88°, taksiran konvergensi ≈ 73,88° × sin(46,1°) ≈ 53,2° (dibandingkan selisih eksak haluan awal dan akhir |288,3° − 231,2°| = 57,1°). Latihan: Hitung taksiran konvergensi untuk dua titik berjarak bujur 20° pada lintang 30° LU.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rumus pendekatan γ ≈ Δλ·sin(φ_m) paling akurat untuk segmen Δλ kecil hingga sedang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan intuitif Bab 5, Bab 6, dan perubahan haluan per waypoint di Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap perubahan haluan selalu nol pada jalur timur-barat di luar khatulistiwa.</p>
   </details>
   <details>
-  <summary><h3>E. Latihan singkat membedakan haluan awal, akhir, dan tengah</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan singkat membedakan haluan awal, akhir, dan tengah&rdquo; dalam rangkaian Menentukan Arah Akhir Lintasan (Final Bearing).</p>
+  <summary><h3>E. Ringkasan tanda kuadran atan2 dalam navigasi</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur penggunaan fungsi atan2(y, x) agar tidak pernah kehilangan informasi kuadran.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan pembaca mampu menafsirkan ketiga nilai arah pada satu tabel rencana pelayaran.</p>
-  <h4>Poin bahasan</h4><p>Pola perubahan monoton haluan saat melintasi lintang tinggi tanpa melewati ekuator.</p>
-  <h4>Definisi &amp; notasi</h4><p>Urutan sepanjang lintasan: $\theta_i \to \theta_{\text{tengah}} \to \theta_f$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun tiga baris ringkas lengkap dengan arah kompas kuadran dan cek invarian Clairaut [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada rute ($50^\circ\text{ U}, 0^\circ$) ke ($50^\circ\text{ U}, 60^\circ\text{ T}$), haluan berawal $066{,}1^\circ$, mendatar tepat $090{,}0^\circ$ di tengah ($30^\circ\text{ T}$), dan tiba di $113{,}9^\circ$. Latihan: jelaskan nilai haluan di tengah untuk rute ke arah Barat.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan koordinat titik antara penuh dijelaskan pada Bab 10.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan latihan terpadu Bab 13 dan 18.</p>
-  <h4>Kesalahan umum</h4><p>Mengira haluan tepat di titik tengah bujur selalu rata-rata $\frac{\theta_i+\theta_f}{2}$ saat kedua lintang berbeda.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 7: Titik Puncak Lintasan (Vertex) dan Batas Lintang</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mempelajari cara menghitung lintang paling tinggi ($\phi_v$) dan bujur ($\lambda_v$) yang dicapai sebuah ortodrom—sangat penting bagi keselamatan pelayaran dari zona es.</p>
-  <details>
-  <summary><h3>A. Pengertian vertex dan hubungannya dengan Clairaut</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Pengertian vertex dan hubungannya dengan Clairaut&rdquo; dalam rangkaian Titik Puncak Lintasan (Vertex) dan Batas Lintang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendefinisikan titik puncak (vertex) sebagai titik lintang maksimum tempat busur lingkaran besar sejajar sementara dengan garis lintang ($\theta=090^\circ/270^\circ$).</p>
-  <h4>Poin bahasan</h4><p>Substitusi $\sin\theta=\pm 1$ pada invarian Clairaut $\cos\phi\sin\theta = \cos\phi_v$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\cos\phi_v = |\cos\phi_1\sin\theta_i|$, dengan $\phi_v \in [0^\circ, 90^\circ]$ (dua vertex antipodal: utara dan selatan).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $|\cos\phi_1\sin\theta_i|$ lalu ambil $\arccos$ untuk memperoleh lintang puncak maksimum [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Rute dari ($40^\circ\text{ U}, 0^\circ$) dengan haluan awal $045^\circ$: $\cos\phi_v = \cos 40^\circ\sin 45^\circ\approx 0{,}5417$, maka $\phi_v\approx 57{,}20^\circ\text{ U}$ (dan antipoda selatan $57{,}20^\circ\text{ S}$). Latihan: hitung $\phi_v$ jika haluan awal $060^\circ$ dari lintang $50^\circ\text{ U}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya lingkaran besar geometri ideal; batas laut es dibahas sebagai kendala di Subbab E.</p>
-  <h4>Keterkaitan</h4><p>Penerapan langsung invarian Clairaut Bab 6/D.</p>
-  <h4>Kesalahan umum</h4><p>Mengira vertex pasti selalu berada di dalam segmen rute antara $A$ dan $B$.</p>
-  </details>
-  <details>
-  <summary><h3>B. Menentukan selisih bujur menuju vertex ($\Delta\lambda_v$)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menentukan selisih bujur menuju vertex ($\Delta\lambda_v$)&rdquo; dalam rangkaian Titik Puncak Lintasan (Vertex) dan Batas Lintang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung posisi bujur titik puncak memakai aturan Napier pada segitiga kutub siku-siku $PV A$.</p>
-  <h4>Poin bahasan</h4><p>Karena sudut di vertex $V$ tepat $90^\circ$, berlaku $\cos(\Delta\lambda_v) = \tan\phi_1\cot\phi_v$ atau $\tan(\Delta\lambda_v) = \frac{1}{\sin\phi_1\tan\theta_i}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\lambda_v = \lambda_1 + \Delta\lambda_v$ (normalisasi ke $(-180^\circ, +180^\circ]$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pakai $\sin\phi_1$ dan tanda $\cos\theta_i$ untuk mengetahui apakah puncak berada di depan titik berangkat atau di belakang [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada contoh Subbab A ($40^\circ\text{ U}, 0^\circ, \theta_i=045^\circ, \phi_v=57{,}20^\circ$): $\cos(\Delta\lambda_v)=\tan 40^\circ\cot 57{,}20^\circ\approx 0{,}5408 \to \Delta\lambda_v\approx 57{,}26^\circ\text{ T}$. Latihan: periksa apakah rute sepanjang $40^\circ$ ke Timur melewati vertex tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Khusus vertex di belahan bumi yang sama dengan titik awal.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi koordinat $(\phi_v, \lambda_v)$.</p>
-  <h4>Kesalahan umum</h4><p>Lupa memeriksa apakah titik berangkat sedang menuju ke kutub ($\cos\theta_i \gt 0$ di utara) atau menjauhi kutub.</p>
-  </details>
-  <details>
-  <summary><h3>C. Uji apakah vertex terletak di dalam atau di luar rute $AB$</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Uji apakah vertex terletak di dalam atau di luar rute $AB$&rdquo; dalam rangkaian Titik Puncak Lintasan (Vertex) dan Batas Lintang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan apakah lintang ekstrem sebenarnya dilalui kapal atau hanya jatuh pada perpanjangan busur lingkaran besar.</p>
-  <h4>Poin bahasan</h4><p>Bandingkan tanda komponen Utara haluan awal ($\cos\theta_i$) dan haluan akhir ($\cos\theta_f$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk belahan utara: vertex di dalam rute $\iff$ berangkat ke arah Utara ($\cos\theta_i \gt 0$) dan tiba ke arah Selatan ($\cos\theta_f \lt 0$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek perubahan tanda $x=\cos\theta$ di $A$ dan $B$ sebelum melaporkan lintang maksimum yang benar-benar ditempuh [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada rute ($50^\circ\text{ U}, 0^\circ$) ke ($50^\circ\text{ U}, 60^\circ\text{ T}$), $\theta_i=066{,}1^\circ$ ($\cos\gt 0$) dan $\theta_f=113{,}9^\circ$ ($\cos\lt 0$), sehingga vertex dilewati tepat di bujur $30^\circ\text{ T}$. Latihan: uji kondisi untuk rute yang melewati ekuator.</p>
-  <h4>Batas Cakupan</h4><p>Tidak berlaku jika titik berangkat/tiba tepat berada di vertex.</p>
-  <h4>Keterkaitan</h4><p>Mencegah salah lapor bahaya es saat vertex berada di luar jalur perjalanan.</p>
-  <h4>Kesalahan umum</h4><p>Melaporkan lintang puncak $\phi_v=78^\circ\text{ U}$ untuk pelayaran pendek tropis yang hanya berhenti di $15^\circ\text{ U}$.</p>
-  </details>
-  <details>
-  <summary><h3>D. Menghitung titik potong ekuator oleh lingkaran besar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung titik potong ekuator oleh lingkaran besar&rdquo; dalam rangkaian Titik Puncak Lintasan (Vertex) dan Batas Lintang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menemukan bujur $\lambda_0$ di mana busur ortodrom menyeberangi garis khatulistiwa ($\phi=0^\circ$).</p>
-  <h4>Poin bahasan</h4><p>Hubungan geometri: titik potong ekuator selalu berjarak tepat $90^\circ$ bujur dari titik puncak (vertex).</p>
-  <h4>Definisi &amp; notasi</h4><p>$\lambda_0 = (\lambda_v \pm 90^\circ)$ (dinormalisasi ke $(-180^\circ, +180^\circ]$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tentukan bujur vertex dulu lalu geser $\pm 90^\circ$ bujur; periksa haluan saat memotong ekuator bernilai $\arcsin(\pm\cos\phi_v)$ [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada contoh Subbab A–B ($\lambda_v = 57{,}26^\circ\text{ T}$), kedua titik potong ekuator berada di bujur $57{,}26^\circ - 90^\circ = 32{,}74^\circ\text{ B}$ dan $147{,}26^\circ\text{ T}$. Latihan: hitung lintasan sudut potong ekuator dari $\phi_v=57{,}20^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk lingkaran besar non-ekuator.</p>
-  <h4>Keterkaitan</h4><p>Membantu pemetaan global dan transisi ke astronomi bola (Buku 24).</p>
-  <h4>Kesalahan umum</h4><p>Menggeser $90^\circ$ pada nilai lintang alih-alih nilai bujur.</p>
-  </details>
-  <details>
-  <summary><h3>E. Rute komposit ketika lintang puncak melebihi batas es</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Rute komposit ketika lintang puncak melebihi batas es&rdquo; dalam rangkaian Titik Puncak Lintasan (Vertex) dan Batas Lintang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang rute gabungan (ortodrom $\to$ paralel batas $\to$ ortodrom) jika vertex memotong lintang terlarang seperti $60^\circ\text{ U}$.</p>
-  <h4>Poin bahasan</h4><p>Prinsip rute komposit: berangkat menyinggung lintang batas $\phi_{\text{lim}}$ pada haluan $090^\circ/270^\circ$, melayar paralel, lalu turun menyinggung tujuan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bujur singgung $\Delta\lambda_1$ dihitung dengan $\cos\Delta\lambda_1 = \tan\phi_1\cot\phi_{\text{lim}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan rute komposit apabila $\phi_v \gt \phi_{\text{lim}}$ dan vertex berada di dalam segmen rute [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika batas aman es adalah $55^\circ\text{ U}$ namun ortodrom mencapai $62^\circ\text{ U}$, kapal menyinggung $55^\circ\text{ U}$ lalu menyusuri paralel $55^\circ\text{ U}$ hingga titik turun. Latihan: uraikan tiga segmen jarak total rute komposit secara simbolik.</p>
-  <h4>Batas Cakupan</h4><p>Hanya konsep perutean standar tanpa prakiraan cuaca real-time.</p>
-  <h4>Keterkaitan</h4><p>Aplikasi maritim klasik terpenting dari teori vertex.</p>
-  <h4>Kesalahan umum</h4><p>Menarik garis lurus memotong zona bahaya es hanya untuk menghemat beberapa puluh mil laut.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih urutan argumen atan2(y, x) yang tepat dan menormalisasi keluarannya ke [0°, 360°).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi arctan biasa hanya mengembalikan sudut pada (−90°, +90°).</li>
+    <li>Fungsi atan2(y, x) otomatis memeriksa tanda pembilang dan penyebut.</li>
+    <li>Normalisasi modulo: B = (deg(atan2(y, x)) + 360°) mod 360°.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan sumbu-x mengarah ke utara dan sumbu-y mengarah ke timur, azimut memenuhi tan B = y/x sehingga B = atan2(y, x) (dalam derajat, lalu dimodulo 360°). Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung komponen timur y dan komponen utara x. 2. Evaluasi θ = deg(atan2(y, x)). 3. Jika θ negatif, tambahkan 360°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bila y = −0,80 dan x = +0,27, maka atan2(−0,80; 0,27) = −71,3°, setelah ditambah 360° menjadi haluan 288,7° (barat-barat laut). Latihan: Tentukan haluan tiga angka untuk pasangan (y, x) = (+0,5; −0,5) dan (−0,5; −0,5).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas urutan argumen terbalik pada beberapa perangkat lunak lembar kerja (Excel memakai atan2(x, y)).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah bug kuadran paling sering pada Bab 5, Bab 6, dan Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar urutan x dan y pada fungsi atan2 atau lupa menambahkan 360° untuk sudut negatif.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Loxodrom (Rhumb Line) vs Ortodrom</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membandingkan lintasan berhaluan tetap (loxodrom/rhumb line) terhadap lintasan terpendek (ortodrom) dalam hal jarak, kemudahan kemudi, dan tampilan pada peta.</p>
+<summary><h2>Bab 4: Menghitung Jarak Lingkaran Besar dengan Hukum Kosinus dan Haversine</h2></summary>
+<p><strong>Catatan:</strong> Bab inti ini membandingkan hukum kosinus sferis dengan rumus haversine yang jauh lebih stabil secara numerik untuk jarak pendek.</p>
   <details>
-  <summary><h3>A. Definisi loxodrom dan sifat spiral menuju kutub</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Definisi loxodrom dan sifat spiral menuju kutub&rdquo; dalam rangkaian Loxodrom (Rhumb Line) vs Ortodrom.</p>
+  <summary><h3>A. Hukum kosinus sferis untuk jarak sudut</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan jarak sudut σ langsung dari segitiga navigasi kutub P-A-B.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami bahwa garis berhaluan tetap memotong seluruh meridian pada sudut yang sama namun membentuk spiral logaritmik ke arah kutub.</p>
-  <h4>Poin bahasan</h4><p>Mengapa loxodrom tampak lurus di peta Mercator tetapi lebih panjang daripada ortodrom di atas permukaan bola.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bantalan loxodrom $\theta_L$ konstan di seluruh titik perjalanan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bedakan tujuan: pilih loxodrom untuk kemudahan kemudi jarak pendek, pilih ortodrom untuk efisiensi jarak jauh [S6].</p>
-  <h4>Contoh &amp; latihan</h4><p>Kapal yang terus berlayar pada haluan tetap $045^\circ$ dari ekuator akan berputar mengitari Kutub Utara tanpa pernah berhenti namun dengan panjang lintasan berhingga ($\pi R / (2\cos 45^\circ)$). Latihan: hitung panjang spiral total untuk haluan $060^\circ$ dari ekuator ke kutub.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada sifat bola sempurna.</p>
-  <h4>Keterkaitan</h4><p>Menjadi tandingan utama bagi ortodrom Bab 1–7.</p>
-  <h4>Kesalahan umum</h4><p>Mengira garis lurus di peta Mercator adalah lintasan terpendek antara dua benua.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan hukum kosinus sferis untuk menghitung jarak ortodrom jarak jauh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>cos σ = sin φ₁ sin φ₂ + cos φ₁ cos φ₂ cos Δλ.</li>
+    <li>Panjang busur s = R·σ dengan σ dalam radian.</li>
+    <li>Sangat ringkas untuk kalkulator ilmiah dengan presisi tinggi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dari hukum kosinus segitiga sferis pada sisi c = σ dengan kolintang b = 90° − φ₁ dan a = 90° − φ₂, diperoleh cos σ = sin φ₁ sin φ₂ + cos φ₁ cos φ₂ cos Δλ. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Konversi φ₁, φ₂, dan Δλ ke radian. 2. Evaluasi nilai cos σ. 3. Pastikan nilai dijepit pada [−1, +1] sebelum arccos. 4. Kalikan σ (radian) dengan R.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tokyo (35,68°, 139,77°) ke San Francisco (37,77°, −122,42°) memiliki Δλ = +97,81°. Diperoleh cos σ = 0,2700, σ = 1,2974 rad (74,34°), sehingga s = 8.265,8 km (4.463,2 nm). Latihan: Hitung jarak Surabaya (−7,25°, 112,75°) ke Makassar (−5,14°, 119,43°) dengan hukum kosinus sferis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rentan kehilangan angka bermakna (cancellation) untuk jarak sangat pendek di bawah beberapa kilometer bila memakai presisi tunggal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pasangan pembanding langsung bagi rumus haversine pada subbab 4.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan hasil cos σ = 1,0000002 akibat galat pembulatan masuk ke arccos sehingga menghasilkan NaN.</p>
   </details>
   <details>
-  <summary><h3>B. Menghitung bagian lintang (meridional parts) pada bola</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung bagian lintang (meridional parts) pada bola&rdquo; dalam rangkaian Loxodrom (Rhumb Line) vs Ortodrom.</p>
+  <summary><h3>B. Rumus haversine dan kestabilan numerik</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan fungsi half-versed-sine hav(θ) = sin²(θ/2) agar jarak pendek tetap presisi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memperkenalkan proyeksi lintang teregang $\psi = \ln\tan\left(\frac{\pi}{4}+\frac{\phi}{2}\right)$ untuk rumus loxodrom eksak.</p>
-  <h4>Poin bahasan</h4><p>Perhitungan $\Delta\psi = \psi_2 - \psi_1$; haluan loxodrom $\theta_L = \operatorname{atan2}(\Delta\lambda_{\text{rad}}, \Delta\psi)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\psi(\phi) = \ln\!\left(\tan\left(\frac{\pi}{4} + \frac{\phi_{\text{rad}}}{2}\right)\right)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $\Delta\psi$ dalam satuan radian menggunakan logaritma natural sebelum memanggil $\operatorname{atan2}$ [S6].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $\phi=0^\circ$, $\psi=0$; pada $\phi=45^\circ$, $\psi=\ln\tan(67{,}5^\circ)\approx 0{,}8814$; pada $\phi=60^\circ$, $\psi\approx 1{,}3170$. Latihan: hitung $\Delta\psi$ antara lintang $30^\circ\text{ U}$ dan $50^\circ\text{ U}$.</p>
-  <h4>Batas Cakupan</h4><p>Rumus meridional parts bola (bukan seri eksentrisitas elipsoid).</p>
-  <h4>Keterkaitan</h4><p>Diperlukan untuk Subbab C dan perbandingan numerik Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Memakai $\log_{10}$ alih-alih $\ln$ sehingga sudut haluan loxodrom meleset jauh.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggunakan rumus haversine untuk menghitung jarak dari skala meter hingga antarbenua.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi hav(θ) = (1 − cos θ)/2 = sin²(θ/2).</li>
+    <li>Bentuk standar: hav(σ) = hav(Δφ) + cos φ₁ cos φ₂ hav(Δλ).</li>
+    <li>Menghindari pengurangan dua bilangan hampir sama ketika σ mendekati nol.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus haversine menyatakan a = sin²(Δφ/2) + cos φ₁ cos φ₂ sin²(Δλ/2), lalu σ = 2 arcsin(√a) atau σ = 2 atan2(√a, √(1 − a)). Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung Δφ = φ₂ − φ₁ dan Δλ = λ₂ − λ₁ dalam radian. 2. Evaluasi a = sin²(Δφ/2) + cos φ₁ cos φ₂ sin²(Δλ/2). 3. Hitung σ = 2 arcsin(√a). 4. Kalikan s = R·σ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jakarta (−6,20°, 106,80°) ke Singapura (1,35°, 103,82°): Δφ = +7,55°, Δλ = −2,98°, a = 0,004998, σ = 0,1416 rad (8,12°), jarak s = 902,4 km (487,2 nm). Latihan: Verifikasi jarak London (51,51°, −0,13°) ke New York (40,71°, −74,01°) menggunakan rumus haversine.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bentuk 2 arcsin(√a) masih memiliki sedikit galat untuk titik hampir antipodal (a ≈ 1); gunakan 2 atan2(√a, √(1 − a)) bila dibutuhkan ketelitian ekstrem.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi metode perhitungan jarak utama di seluruh Bab 10, Bab 12, Bab 14, dan Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi Δφ dan Δλ dengan 2 di dalam fungsi sinus kuadrat.</p>
   </details>
   <details>
-  <summary><h3>C. Rumus jarak loxodrom dan kasus sejajar lintang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Rumus jarak loxodrom dan kasus sejajar lintang&rdquo; dalam rangkaian Loxodrom (Rhumb Line) vs Ortodrom.</p>
+  <summary><h3>C. Bentuk Vincenty sferis untuk jarak antipodal</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan alternatif berbasis atan2 yang stabil di kedua ekstrem (jarak nol maupun antipodal).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung panjang busur loxodrom eksak melalui $d_L = R\,\frac{|\Delta\phi_{\text{rad}}|}{\cos\theta_L}$ (atau $R|\Delta\lambda_{\text{rad}}|\cos\phi$ bila $\Delta\phi=0$).</p>
-  <h4>Poin bahasan</h4><p>Penggunaan faktor skala $q = \Delta\phi / \Delta\psi$ untuk menghindari pembagian oleh $\cos 90^\circ=0$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$d_L = R\sqrt{\Delta\phi_{\text{rad}}^2 + (q\,\Delta\lambda_{\text{rad}})^2}$ dengan $q=\cos\phi$ saat $\Delta\phi=0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selalu tangani kasus $\Delta\phi=0$ (barat-timur murni) secara terpisah dengan $q=\cos\phi$ [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dua titik di lintang $60^\circ\text{ U}$ dengan $\Delta\lambda=60^\circ$ memiliki jarak loxodrom $6371(\pi/3)(0{,}5)\approx 3.335{,}8\text{ km}$, dibanding jarak ortodrom $3.219{,}7\text{ km}$. Latihan: hitung jarak dan haluan loxodrom London–New York.</p>
-  <h4>Batas Cakupan</h4><p>Model bola $R=6.371\text{ km}$.</p>
-  <h4>Keterkaitan</h4><p>Menghasilkan angka pembanding eksak terhadap ortodrom Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Memakai $d_L = R\Delta\phi / \cos\theta_L$ pada rute timur-barat murni lalu gagal pembagian nol.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih rumus jarak sferis berdasarkan posisi relatif kedua titik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hukum kosinus bermasalah di dekat σ = 0°.</li>
+    <li>Haversine arcsin sensitif di dekat σ = 180°.</li>
+    <li>Bentuk atan2 menjaga akurasi penuh pada seluruh rentang [0°, 180°].</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus jarak sferis berbasis atan2 menghitung σ = atan2(√[(cos φ₂ sin Δλ)² + (cos φ₁ sin φ₂ − sin φ₁ cos φ₂ cos Δλ)²], sin φ₁ sin φ₂ + cos φ₁ cos φ₂ cos Δλ). Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung penyebut d = sin φ₁ sin φ₂ + cos φ₁ cos φ₂ cos Δλ. 2. Hitung pembilang n sebagai akar jumlah kuadrat komponen ortogonal. 3. Evaluasi σ = atan2(n, d).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk dua titik hampir antipodal (0°, 0°) dan (0,01°, 179,99°), nilai d = −1,0000 dan n ≈ 0,0002468, memberi σ ≈ 179,9859° (jarak ≈ 20.013,5 km) tanpa risiko error domain. Latihan: Sebutkan kondisi kapan Anda memilih haversine sederhana dibandingkan bentuk atan2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas algoritma elipsoid iteratif Vincenty (1975) penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi keandalan numerik Bab 4 sebelum memasuki perhitungan haluan di Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan kondisi antipodal saat menguji perangkat hitung otomatis.</p>
   </details>
   <details>
-  <summary><h3>D. Menentukan ambang jarak kapan ortodrom menghemat signifikan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menentukan ambang jarak kapan ortodrom menghemat signifikan&rdquo; dalam rangkaian Loxodrom (Rhumb Line) vs Ortodrom.</p>
+  <summary><h3>D. Menaksir galat pendekatan bola vs elipsoid WGS 84</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan seberapa besar penyimpangan jarak akibat pengabaian kegepengan bumi f ≈ 1/298,257.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengevaluasi persentase penghematan $(d_L - d_O)/d_L$ untuk rute pendek tropis vs rute panjang lintang tinggi.</p>
-  <h4>Poin bahasan</h4><p>Pada jarak $\lt 500\text{ NM}$ di lintang rendah, selisih kedua rute biasanya $\lt 1\text{ NM}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Hemat (%) $= \frac{d_L - d_O}{d_L}\times 100\%$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung kedua jarak $d_O$ dan $d_L$ untuk membenarkan secara kuantitatif pilihan rute [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Rute Jakarta–Singapura ($\approx 904\text{ km}$) di sekitar ekuator memiliki selisih ortodrom vs loxodrom kurang dari $0{,}2\text{ km}$, sehingga loxodrom jauh lebih praktis! Latihan: bandingkan selisih untuk rute Sydney–Los Angeles.</p>
-  <h4>Batas Cakupan</h4><p>Asumsi tanpa memperhitungkan angin jetstream.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pedoman praktis pada Bab 14 dan 18.</p>
-  <h4>Kesalahan umum</h4><p>Memaksakan perubahan haluan tiap derajat pada penyeberangan selat pendek.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir batas ketidakpastian model bola pada rute pendek maupun panjang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jari-jari khatulistiwa a = 6.378,137 km; jari-jari kutub b = 6.356,752 km.</li>
+    <li>Galat maksimum model bola rata-rata terhadap elipsoid WGS 84 sekitar 0,3% hingga 0,5%.</li>
+    <li>Untuk rute 10.000 km, galat bisa mencapai 30–50 km.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pendekatan bola rata-rata IUGG menggunakan R = (2a + b)/3 = 6.371,0088 km (3.440,065 nm). Selisih terhadap geodesik elipsoid dapat diabaikan untuk perencanaan awal, namun diperhitungkan pada survei presisi. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung jarak bola s_bola. 2. Taksir batas ketidakpastian ±0,5% × s_bola. 3. Catat bila proyek membutuhkan koreksi elipsoid penuh.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute London–New York (5.570,5 km), batas galat 0,5% model bola paling besar sekitar ±27,9 km. Latihan: Berapa batas ketidakpastian dalam mil laut untuk rute Tokyo–San Francisco (4.463,2 nm) bila galat maksimum diambil 0,3%?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyajikan penurunan matematis rumus geodesik Karney atau Vincenty elipsoid.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberikan kesadaran batas asumsi yang wajib ditulis pada setiap pemeriksaan rencana lintasan di Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan jarak model bola sampai ketelitian 1 meter seolah bumi merupakan bola sempurna.</p>
   </details>
   <details>
-  <summary><h3>E. Aproksimasi ortodrom lewat rangkaian segmen loxodrom</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Aproksimasi ortodrom lewat rangkaian segmen loxodrom&rdquo; dalam rangkaian Loxodrom (Rhumb Line) vs Ortodrom.</p>
+  <summary><h3>E. Latihan cepat cek kewajaran jarak</h3></summary>
+  <p><strong>Catatan:</strong> Melatih teknik estimasi mental jarak sudut untuk segera menangkap salah ketik koordinat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menunjukkan bagaimana navigator membagi satu lintasan lingkaran besar menjadi 5–10 segmen pendek berhaluan tetap (waypoint).</p>
-  <h4>Poin bahasan</h4><p>Setiap segmen pendek antara waypoint dihitung sebagai loxodrom sehingga juru mudi cukup menjaga haluan konstan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Total jarak segmen: $d_O \le \sum d_{L,k} \le d_L$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tentukan titik waypoint tiap selang $\Delta\lambda=5^\circ$ atau $10^\circ$ menggunakan Bab 10, lalu hubungkan dengan loxodrom [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Membagi rute London–New York ($\Delta\lambda\approx 74^\circ$) menjadi 7 segmen loxodrom memangkas kelebihan jarak dari ratusan kilometer menjadi kurang dari $3\text{ km}$. Latihan: jelaskan trade-off jumlah waypoint terhadap beban kerja navigasi.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan koordinat waypoint terinci dibahas di Bab 10.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan teori murni dengan praktik kokpit dan anjungan kapal.</p>
-  <h4>Kesalahan umum</h4><p>Menempatkan waypoint dengan interval terlalu lebar di dekat lintang tinggi.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 9: Peta, Proyeksi, dan Bentuk Jalur Pelayaran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menganalisis bagaimana berbagai proyeksi peta—Mercator, Gnomonik, Azimuthal Equidistant, dan Silinder—menggambarkan busur lingkaran besar.</p>
-  <details>
-  <summary><h3>A. Sifat peta Mercator dan distorsi kutub</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Sifat peta Mercator dan distorsi kutub&rdquo; dalam rangkaian Peta, Proyeksi, dan Bentuk Jalur Pelayaran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami bahwa proyeksi Mercator bersifat konformal (sudut benar) sehingga loxodrom lurus, tetapi membesarkan area lintang tinggi sebesar $\sec^2\phi$.</p>
-  <h4>Poin bahasan</h4><p>Faktor pembesaran skala linier $\sec\phi$; ketidakmungkinan menampilkan Kutub Utara/Selatan ($\sec 90^\circ=\infty$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Skala lokal Mercator $s(\phi) = s_0\sec\phi$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan peta Mercator untuk membaca arah kompas lokal, tetapi jangan pernah mengukur jarak antar lintang jauh dengan satu skala tunggal [S6].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada lintang $60^\circ$, faktor skala linier adalah $2\times$ dan distorsi luas $4\times$ lipat dibandingkan ekuator. Latihan: hitung faktor pembesaran panjang dan luas pada lintang $75^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya analisis proyeksi matematis dasar tanpa rumus kartografi elipsoid.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan secara visual fenomena Bab 1/B dan Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Mengukur jarak lintang $60^\circ$ memakai batang skala yang terletak di garis ekuator.</p>
-  </details>
-  <details>
-  <summary><h3>B. Proyeksi Gnomonik tempat ortodrom tampak lurus</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Proyeksi Gnomonik tempat ortodrom tampak lurus&rdquo; dalam rangkaian Peta, Proyeksi, dan Bentuk Jalur Pelayaran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenal proyeksi gnomonik (pusat proyeksi di inti bumi) sebagai satu-satunya proyeksi di mana seluruh lingkaran besar tergambar sebagai garis lurus.</p>
-  <h4>Poin bahasan</h4><p>Pemindahan titik potong lintang–bujur dari peta gnomonik ke peta Mercator untuk memperoleh waypoint pelayaran.</p>
-  <h4>Definisi &amp; notasi</h4><p>Seluruh busur lingkaran besar $\to$ ruas garis lurus di peta gnomonik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tarik garis lurus dari $A$ ke $B$ pada peta gnomonik, catat koordinat tiap perpotongan meridian, lalu plot ke peta Mercator [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Langkah klasik navigasi: pada peta gnomonik Atlantik Utara, garis lurus New York–London memotong meridian $50^\circ\text{ B}, 40^\circ\text{ B}, 30^\circ\text{ B}$ dan langsung menghasilkan waypoint rute. Latihan: jelaskan mengapa peta gnomonik tidak dapat menampilkan seluruh belahan bumi sekaligus.</p>
-  <h4>Batas Cakupan</h4><p>Proyeksi gnomonik sangat mendistorsi sudut dan luas di tepi peta.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani metode grafis klasik dan komputasi digital Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Membaca sudut bantalan langsung dari peta gnomonik menggunakan busur derajat.</p>
-  </details>
-  <details>
-  <summary><h3>C. Proyeksi Azimuthal Equidistant (pusat jarak sejati)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Proyeksi Azimuthal Equidistant (pusat jarak sejati)&rdquo; dalam rangkaian Peta, Proyeksi, dan Bentuk Jalur Pelayaran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan peta berpusat di titik pengamat $A$ di mana jarak dan arah awal ke setiap kota lain terbaca akurat secara radial.</p>
-  <h4>Poin bahasan</h4><p>Kegunaan peta ini bagi navigasi udara, antena radio, dan pemetaan arah kiblat global.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak dari pusat peta ke titik mana pun sebanding langsung dengan $d_O$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pakai proyeksi ini bila seluruh analisis berpusat pada satu titik asal tetap [S6].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada peta Azimuthal Equidistant berpusat di Jakarta, lingkaran-lingkaran konsentris tiap $2.000\text{ km}$ langsung menunjukkan kota dalam jangkauan pesawat. Latihan: sebutkan dua kelemahan peta ini untuk rute antar dua titik yang sama-sama jauh dari pusat.</p>
-  <h4>Batas Cakupan</h4><p>Hanya pengenalan sifat geometris utama.</p>
-  <h4>Keterkaitan</h4><p>Berguna untuk memvisualisasikan jangkauan Bab 15 dan 18.</p>
-  <h4>Kesalahan umum</h4><p>Mengira jarak antara dua kota tepi peta tetap akurat diukur dengan penggaris lurus.</p>
-  </details>
-  <details>
-  <summary><h3>D. Perbandingan konformal, ekuidistan, dan ekuivalen</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Perbandingan konformal, ekuidistan, dan ekuivalen&rdquo; dalam rangkaian Peta, Proyeksi, dan Bentuk Jalur Pelayaran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun tabel ringkas sifat terjaga dan sifat terdistorsi pada tiga proyeksi utama navigasi.</p>
-  <h4>Poin bahasan</h4><p>Tidak ada satu peta datar yang sekaligus menjaga sudut, jarak, luas, dan kelurusan ortodrom (Teorema Egregium Gauss secara intuitif).</p>
-  <h4>Definisi &amp; notasi</h4><p>Mercator (sudut/loxodrom), Gnomonik (ortodrom lurus), Azimuthal Equidistant (jarak dari pusat).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pilih peta sesuai pertanyaan navigasi: jarak, haluan, atau visualisasi rute [S6].</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk menghitung jarak dan arah secara presisi tanpa distorsi peta sama sekali, gunakan rumus trigonometri sferis Bab 4–6. Latihan: pilihkan proyeksi paling cocok untuk 3 kebutuhan operasional penerbangan.</p>
-  <h4>Batas Cakupan</h4><p>Teorema Egregium disebut hanya secara konseptual tanpa pembuktian geometri diferensial.</p>
-  <h4>Keterkaitan</h4><p>Menutup blok teori peta sebelum tabel rute komputasional Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Berusaha mencari satu proyeksi peta datar bebas seluruh distorsi untuk seluruh permukaan bumi.</p>
-  </details>
-  <details>
-  <summary><h3>E. Latihan membaca skala lintang vs bujur pada peta</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan membaca skala lintang vs bujur pada peta&rdquo; dalam rangkaian Peta, Proyeksi, dan Bentuk Jalur Pelayaran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Melatih pengecekan cepat rasio panjang $1^\circ$ bujur terhadap $1^\circ$ lintang di berbagai wilayah dunia.</p>
-  <h4>Poin bahasan</h4><p>Pada bola bumi, $1^\circ$ lintang selalu $\approx 60\text{ NM}$, sedangkan $1^\circ$ bujur bernilai $60\cos\phi\text{ NM}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$d_{\text{1 derajat bujur}} = 60\cos\phi\text{ NM}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Di peta Mercator, selalu gunakan skala lintang di sisi kanan/kiri sejajar posisi kapal saat mengukur jarak pendek [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada lintang $60^\circ$, panjang $1^\circ$ bujur tepat setengah panjang $1^\circ$ lintang ($30\text{ NM}$). Latihan: hitung panjang $1^\circ$ bujur dalam km pada lintang Jakarta ($6{,}2^\circ\text{ S}$) dan London ($51{,}5^\circ\text{ U}$).</p>
-  <h4>Batas Cakupan</h4><p>Skala pendek lokal saja.</p>
-  <h4>Keterkaitan</h4><p>Membantu pengecekan kewajaran angka pada Bab 12 dan 14.</p>
-  <h4>Kesalahan umum</h4><p>Memakai nilai $111\text{ km}$ per derajat bujur pada lintang $50^\circ$.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengecek apakah hasil perhitungan haversine masuk akal dengan aturan 60 nm per derajat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada meridian sama: s ≈ 60 × |Δφ| nm.</li>
+    <li>Pada khatulistiwa sama: s ≈ 60 × |Δλ| nm.</li>
+    <li>Pada lintang φ sama (jarak pendek): s ≈ 60 × |Δλ| × cos φ nm.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan praktis maritim menyatakan setiap 1° sudut pusat sama dengan 60 mil laut atau sekitar 111,2 km. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Taksir selisih lintang dan bujur terkoreksi cos φ_m. 2. Terapkan teorema Pythagoras kasar untuk jarak pendek. 3. Bandingkan dengan hasil eksak haversine.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Surabaya–Makassar memiliki Δφ = +2,11° dan Δλ = +6,68° pada φ_m ≈ −6,2°. Estimasi: √(2,11² + (6,68 cos 6,2°)²) × 60 ≈ √(4,45 + 44,10) × 60 ≈ 418 nm (hasil eksak 418,3 nm). Latihan: Taksir jarak antara dua pelabuhan di lintang 40° LU dengan Δφ = 0° dan Δλ = 5°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aproksimasi Pythagoras datar hanya valid untuk jarak pendek di bawah sekitar 500–600 nm.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi uji cepat yang diwajibkan pada Bab 12 dan Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan aproksimasi bujur datar tanpa faktor pengali cos φ di lintang tinggi.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Tabel Rute dan Titik Antara (Waypoint)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengajarkan algoritma penyusunan waypoint sepanjang busur lingkaran besar menggunakan interpolasi bola (slerp) dan koordinat titik tengah.</p>
+<summary><h2>Bab 5: Menentukan Arah Awal (Initial Bearing) Lintasan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan cara menghitung sudut keberangkatan ortodrom yang harus diambil kapal atau pesawat dari titik awal A menuju titik tujuan B.</p>
   <details>
-  <summary><h3>A. Menentukan titik tengah tepat antara dua lokasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menentukan titik tengah tepat antara dua lokasi&rdquo; dalam rangkaian Tabel Rute dan Titik Antara (Waypoint).</p>
+  <summary><h3>A. Rumus haluan awal dari segitiga P-A-B</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan sudut A (initial bearing) menggunakan hukum kosinus dan sinus sferis serta bentuk atan2.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung koordinat titik tengah busur lingkaran besar menggunakan penjumlahan vektor satuan 3D.</p>
-  <h4>Poin bahasan</h4><p>Rata-rata vektor $\vec{m} = \hat{r}_1 + \hat{r}_2$ lalu normalisasi kembali ke lintang–bujur.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\phi_m = \operatorname{atan2}(z_1+z_2, \sqrt{(x_1+x_2)^2+(y_1+y_2)^2})$, $\lambda_m = \operatorname{atan2}(y_1+y_2, x_1+x_2)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus ini alih-alih rata-rata aritmetika $(\phi_1+\phi_2)/2$ yang melenceng ke arah ekuator [S5].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada ($50^\circ\text{ U}, 0^\circ$) dan ($50^\circ\text{ U}, 60^\circ\text{ T}$), titik tengah aritmetika tetap $50^\circ\text{ U}$, sedangkan titik tengah ortodrom sesungguhnya naik ke $\phi_m\approx 54{,}0^\circ\text{ U}$! Latihan: hitung titik tengah rute Jakarta–Tokyo.</p>
-  <h4>Batas Cakupan</h4><p>Gagal hanya untuk titik tepat antipoda di mana $\hat{r}_1+\hat{r}_2=\vec{0}$.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar pembagian rute berulang (rekursif).</p>
-  <h4>Kesalahan umum</h4><p>Merata-ratakan bujur $170^\circ\text{ T}$ dan $-170^\circ\text{ B}$ menjadi $0^\circ$ di Greenwich alih-alih $180^\circ$ di Pasifik.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung haluan awal tiga angka dengan rumus bebas ambiguitas kuadran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>y = sin(Δλ) · cos(φ₂).</li>
+    <li>x = cos(φ₁) · sin(φ₂) − sin(φ₁) · cos(φ₂) · cos(Δλ).</li>
+    <li>θ_awal = (deg(atan2(y, x)) + 360°) mod 360°.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dari aturan sinus dan kosinus segitiga navigasi P-A-B, sudut azimut keberangkatan θ_awal memenuhi tan θ_awal = y/x dengan vektor arah lokal (utara = x, timur = y). Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan Δλ terpendek bertanda (+ timur, − barat). 2. Evaluasi y dan x dalam radian. 3. Hitung θ = deg(atan2(y, x)). 4. Normalisasi ke [0°, 360°).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rute Tokyo (35,68°, 139,77°) ke San Francisco (37,77°, −122,42°) memiliki Δλ = +97,81°. Diperoleh haluan awal θ_awal = 54,4° (timur laut, bukan timur lurus!). Latihan: Hitung haluan awal dari Surabaya (−7,25°, 112,75°) ke Makassar (−5,14°, 119,43°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak terdefinisi jika titik awal tepat berada di kutub atau kedua titik berimpit/antipodal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar penentuan titik puncak lintasan di Bab 7 dan penyusunan waypoint di Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan tanda positif/negatif Δλ sehingga arah keberangkatan terbalik timur-barat.</p>
   </details>
   <details>
-  <summary><h3>B. Interpolasi titik pada fraksi jarak $f \in [0, 1]$ (slerp)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Interpolasi titik pada fraksi jarak $f \in [0, 1]$ (slerp)&rdquo; dalam rangkaian Tabel Rute dan Titik Antara (Waypoint).</p>
+  <summary><h3>B. Menafsirkan haluan awal melengkung ke kutub</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan secara geometris mengapa rute timur-barat selalu berangkat condong ke kutub di belahan bumi masing-masing.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menemukan koordinat pesawat atau kapal setelah menempuh fraksi $f$ dari total jarak sudut $\Delta\sigma$.</p>
-  <h4>Poin bahasan</h4><p>Bobot bola $a=\frac{\sin((1-f)\Delta\sigma)}{\sin\Delta\sigma}$ dan $b=\frac{\sin(f\Delta\sigma)}{\sin\Delta\sigma}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\vec{p}(f) = a\,\hat{r}_1 + b\,\hat{r}_2$, lalu konversi kembali ke $(\phi, \lambda)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $\Delta\sigma$ dari haversine, evaluasi $a,b$ untuk $f=0{,}2; 0{,}4; 0{,}6; 0{,}8$, lalu susun tabel waypoint [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada rute berjarak sudut $60^\circ$, fraksi $f=0{,}5$ memberi bobot $a=b=\sin 30^\circ/\sin 60^\circ\approx 0{,}5774$ sehingga vektor hasil tepat berpanjang $1$. Latihan: hitung bobot $(a,b)$ untuk $f=0{,}25$ pada $\Delta\sigma=80^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Mensyaratkan $\Delta\sigma \in (0, \pi)$ agar $\sin\Delta\sigma \gt 0$.</p>
-  <h4>Keterkaitan</h4><p>Algoritma standar di balik peta pelacakan penerbangan modern.</p>
-  <h4>Kesalahan umum</h4><p>Memakai interpolasi linear $(1-f)\hat{r}_1 + f\hat{r}_2$ tanpa bobot sinus sehingga laju sudut tidak seragam.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memprediksi arah lengkungan awal sebelum menjalankan perhitungan numerik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Di belahan bumi utara, ortodrom melengkung ke utara (menuju kutub utara).</li>
+    <li>Di belahan bumi selatan, ortodrom melengkung ke selatan (menuju kutub selatan).</li>
+    <li>Rute khatulistiwa tetap lurus ke timur (090°) atau barat (270°).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena lingkaran besar selalu harus memotong belahan bumi sama rata, jalur terpendek antara dua titik berlintang sama φ ≠ 0° bergeser menjauhi khatulistiwa ke arah kutub terdekat. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa tanda lintang kedua titik. 2. Bandingkan haluan awal ortodrom terhadap haluan tetap loxodrom. 3. Pastikan selisih arah mengarah ke kutub.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute London–New York, arah loxodrom adalah 258,0° (barat-barat daya), tetapi haluan awal ortodrom adalah 288,3° (barat-barat laut) karena melengkung ke utara. Latihan: Prediksi apakah haluan awal Cape Town ke Perth lebih kecil atau lebih besar dari 090°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memberi prediksi kualitatif arah lengkungan, bukan besar sudut eksak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan untuk deteksi kesalahan kuadran pada Bab 13 dan Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira rute barat-timur di belahan bumi selatan harus berangkat ke utara karena peta datar terlihat melengkung ke atas.</p>
   </details>
   <details>
-  <summary><h3>C. Menghitung titik tujuan dari titik awal, haluan, dan jarak</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung titik tujuan dari titik awal, haluan, dan jarak&rdquo; dalam rangkaian Tabel Rute dan Titik Antara (Waypoint).</p>
+  <summary><h3>C. Haluan awal dengan metode kuadran klasik</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali rumus kotangen/kosinus yang tercantum dalam tabel navigasi tradisional Bowditch.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyelesaikan masalah navigasi maju (forward/direct problem): diketahui $(\phi_1,\lambda_1)$, $\theta_i$, dan jarak $d$.</p>
-  <h4>Poin bahasan</h4><p>Rumus $\phi_2 = \arcsin(\sin\phi_1\cos\delta + \cos\phi_1\sin\delta\cos\theta_i)$ dengan $\delta = d/R$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\lambda_2 = \lambda_1 + \operatorname{atan2}(\sin\theta_i\sin\delta\cos\phi_1, \cos\delta - \sin\phi_1\sin\phi_2)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ubah $d$ ke sudut radian $\delta=d/R$, hitung $\phi_2$ lebih dulu, baru hitung $\lambda_2$ dan normalisasi $(-180^\circ, 180^\circ]$ [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Berangkat dari ($0^\circ, 0^\circ$) pada haluan $090^\circ$ sejauh $1.112\text{ km}$ ($\delta\approx 10^\circ$): $\phi_2=0^\circ, \lambda_2\approx 10{,}0^\circ\text{ T}$. Latihan: hitung posisi akhir jika berangkat dari Jakarta pada haluan $045^\circ$ sejauh $1.000\text{ km}$.</p>
-  <h4>Batas Cakupan</h4><p>Model bola sempurna $R=6.371\text{ km}$.</p>
-  <h4>Keterkaitan</h4><p>Berguna pada pelacakan dead reckoning dan penentuan jangkauan radar.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengubah jarak kilometer menjadi sudut radian $\delta=d/R$.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami dan memverifikasi rumus haluan awal buku navigasi klasik terhadap atan2.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>cos C = (sin φ₂ − sin φ₁ cos σ) / (cos φ₁ sin σ).</li>
+    <li>Beri awalan N/S sesuai posisi relatif dan akhiran E/W sesuai tanda Δλ.</li>
+    <li>Peka terhadap pembulatan saat σ sangat kecil.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam tabel klasik, sudut haluan kuadran C dihitung dari hukum kosinus sisi PB pada segitiga navigasi: cos C = (sin φ₂ − sin φ₁ cos σ)/(cos φ₁ sin σ). Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung jarak sudut σ terlebih dahulu. 2. Evaluasi cos C dan jepit ke [−1, +1]. 3. Tentukan awalan N jika φ₁ di utara atau dari rumus sudut positif; akhiran E bila Δλ lebih dari 0, W bila kurang dari 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk Cape Town (−33,92°, 18,42°) ke Perth (−31,95°, 115,86°), Δλ = +97,44°, hasil kuadran adalah S 59,3° E yang setara 120,7°. Latihan: Jelaskan mengapa hasil C harus selalu dilengkapi arah E atau W berdasarkan Δλ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kurang disarankan untuk pemrograman otomatis karena rentan galat saat σ mendekati 0° atau 180°.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membantu pembaca yang menggunakan tabel tercetak Pub. No. 9 selain kalkulator ilmiah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil awalan N secara otomatis tanpa memeriksa tanda pembilang cos C ketika kapal berbelok ke selatan.</p>
   </details>
   <details>
-  <summary><h3>D. Menyusun tabel waypoint per interval bujur tetap</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menyusun tabel waypoint per interval bujur tetap&rdquo; dalam rangkaian Tabel Rute dan Titik Antara (Waypoint).</p>
+  <summary><h3>D. Kasus khusus: meridian sama dan khatulistiwa</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan haluan awal pada lintasan utara-selatan murni dan lintasan sepanjang khatulistiwa.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung lintang $\phi$ tempat ortodrom memotong garis meridian $\lambda$ yang dipilih (misalnya tiap $10^\circ$).</p>
-  <h4>Poin bahasan</h4><p>Dari dua titik $(A, B)$ dan titik puncak $(\phi_v, \lambda_v)$, berlaku $\tan\phi = \tan\phi_v\cos(\lambda - \lambda_v)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\phi(\lambda) = \arctan(\tan\phi_v\cos(\lambda - \lambda_v))$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung vertex sekali saja, lalu evaluasi $\phi(\lambda)$ secara cepat untuk setiap meridian bulat sepanjang rute [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk $\phi_v=57{,}20^\circ\text{ U}$ dan $\lambda_v=57{,}26^\circ\text{ T}$: di meridian $\lambda=30^\circ\text{ T}$, $\tan\phi = \tan 57{,}20^\circ\cos(-27{,}26^\circ)\approx 1{,}379 \to \phi\approx 54{,}05^\circ\text{ U}$. Latihan: isi 4 titik meridian antara $10^\circ\text{ T}$ dan $40^\circ\text{ T}$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak berlaku bila rute tepat sepanjang meridian.</p>
-  <h4>Keterkaitan</h4><p>Standar klasik tabel rencana pelayaran kapal samudra [S3].</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan $\sin(\lambda-\lambda_v)$ alih-alih $\cos(\lambda-\lambda_v)$.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan rute khusus ini secara instan tanpa rumus umum.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Meridian sama (Δλ = 0°): menuju utara = 000°, menuju selatan = 180°.</li>
+    <li>Khatulistiwa sama (φ₁ = φ₂ = 0°): menuju timur = 090°, menuju barat = 270°.</li>
+    <li>Berlaku pula untuk lintasan melewati kutub (Δλ = 180°).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada kasus degenerasi di mana segitiga navigasi meruntuh menjadi satu garis busur lingkaran besar, arah haluan bernilai konstan tepat pada empat arah kardinal. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa apakah Δλ = 0° atau φ₁ = φ₂ = 0°. 2. Tentukan arah kardinal langsung. 3. Lewati evaluasi pembagian oleh sin σ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari (10° LU, 110° BT) ke (30° LS, 110° BT) sepanjang meridian yang sama, haluan awal dan akhir konstan 180° dengan jarak 40° × 60 = 2.400 nm. Latihan: Tentukan haluan awal dan jarak dari (0°, 120° BT) ke (0°, 135° BT).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jika Δλ = 180° di luar khatulistiwa, jalur terpendek melewati salah satu kutub terdekat (arah 000° atau 180°).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi kasus uji unit untuk memeriksa kebenaran perangkat hitung di Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan rumus hukum sinus saat sin Δλ = 0 tanpa memeriksa tanda cos φ.</p>
   </details>
   <details>
-  <summary><h3>E. Format baku tabel rencana lintasan navigasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Format baku tabel rencana lintasan navigasi&rdquo; dalam rangkaian Tabel Rute dan Titik Antara (Waypoint).</p>
+  <summary><h3>E. Latihan singkat penentuan haluan awal lintas samudra</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan konversi koordinat, Δλ terpendek, dan atan2 untuk rute antarbenua.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengintegrasikan waypoint, jarak antar-segmen, jarak kumulatif, dan haluan awal tiap segmen dalam satu tabel siap pakai.</p>
-  <h4>Poin bahasan</h4><p>Kolom wajib: No. Waypoint | Lintang | Bujur | Jarak Segmen (NM/km) | Jarak Sisa | Haluan Loxodrom.</p>
-  <h4>Definisi &amp; notasi</h4><p>Penjumlahan cek: $\sum d_{\text{segmen}} = d_{\text{total}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun tabel terurut dari titik berangkat hingga tiba, lengkap dengan verifikasi jumlah jarak kumulatif [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Tabel 5 titik dari Jakarta ke Tokyo memuat 4 segmen jarak dan perubahan haluan bertahap ke Timur Laut. Latihan: rancang template kolom tabel serupa untuk pelayaran 1.500 NM.</p>
-  <h4>Batas Cakupan</h4><p>Tidak memuat kolom perkiraan konsumsi bahan bakar aktual maskapai.</p>
-  <h4>Keterkaitan</h4><p>Dipakai penuh pada kajian kasus Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Mencantumkan haluan ortodrom tanpa menandai apakah kemudi memakai segmen loxodrom.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 11: Kesalahan Umum dalam Navigasi Lingkaran Besar</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengaudit kekeliruan paling sering muncul dalam pemodelan koordinat bumi, pemilihan rumus jarak, dan pembacaan bantalan.</p>
-  <details>
-  <summary><h3>A. Salah tanda lintang Selatan dan bujur Barat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Salah tanda lintang Selatan dan bujur Barat&rdquo; dalam rangkaian Kesalahan Umum dalam Navigasi Lingkaran Besar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memperlihatkan lonjakan kesalahan ribuan kilometer akibat lupa memberi tanda negatif pada koordinat S atau B.</p>
-  <h4>Poin bahasan</h4><p>Contoh tandingan menghitung jarak Jakarta–Sydney jika Jakarta ditulis $+6{,}2^\circ$ alih-alih $-6{,}2^\circ$.</p>
-  <h4>Definisi &amp; notasi</h4><p>U ($+$), S ($-$); T ($+$), B ($-$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis ulang koordinat soal dalam format numerik bertanda sebelum mulai menekan kalkulator [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Menukar Jakarta $-6{,}2^\circ$ menjadi $+6{,}2^\circ$ saat mengukur ke Singapura ($+1{,}35^\circ$) menggeser jarak dari $\approx 904\text{ km}$ menjadi $\approx 636\text{ km}$ (meleset $267\text{ km}$!). Latihan: deteksi salah tanda pada dua tabel perhitungan rute.</p>
-  <h4>Batas Cakupan</h4><p>Hanya audit input koordinat.</p>
-  <h4>Keterkaitan</h4><p>Menegakkan kembali aturan Bab 2/A.</p>
-  <h4>Kesalahan umum</h4><p>Menyalin nilai bujur Barat sebagai positif ketika menyalin dari tabel kota dunia.</p>
-  </details>
-  <details>
-  <summary><h3>B. Lupa mengonversi derajat ke radian pada fungsi trigonometri</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Lupa mengonversi derajat ke radian pada fungsi trigonometri&rdquo; dalam rangkaian Kesalahan Umum dalam Navigasi Lingkaran Besar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendeteksi kesalahan satuan sudut saat menggunakan rumus haversine atau hukum kosinus di spreadsheet/skrip.</p>
-  <h4>Poin bahasan</h4><p>Hampir seluruh bahasa pemrograman dan Excel memakai radian untuk `SIN`, `COS`, dan `ATAN2`.</p>
-  <h4>Definisi &amp; notasi</h4><p>$d = R \cdot \text{sudut dalam radian}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tambahkan uji satuan baku (`Jakarta–Singapura ≈ 903 km`) tiap kali membuat skrip atau lembar hitung baru [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Kesalahan lupa mengalikan $\Delta\sigma=8{,}12^\circ$ dengan $\pi/180$ menghasilkan jarak $6371 \times 8{,}12 = 51.732\text{ km}$ (melebihi keliling bumi!). Latihan: periksa apakah rumus spreadsheet Anda memakai `RADIANS()`.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pencegahan galat satuan perangkat lunak/kalkulator.</p>
-  <h4>Keterkaitan</h4><p>Mencegah kesalahan magnitudo di Bab 12–18.</p>
-  <h4>Kesalahan umum</h4><p>Melihat angka jarak melebihi $20.015\text{ km}$ namun tidak segera curiga.</p>
-  </details>
-  <details>
-  <summary><h3>C. Menggunakan jarak garis lurus peta datar (Pythagoras)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menggunakan jarak garis lurus peta datar (Pythagoras)&rdquo; dalam rangkaian Kesalahan Umum dalam Navigasi Lingkaran Besar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menunjukkan seberapa besar galat rumus $\sqrt{\Delta\phi^2+\Delta\lambda^2}\cdot 111$ pada lintang menengah dan tinggi.</p>
-  <h4>Poin bahasan</h4><p>Pada lintang $60^\circ$, panjang $1^\circ$ bujur hanya separuh $1^\circ$ lintang sehingga Pythagoras melebih-lebihkan jarak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Galat membesar seiring $\cos\phi$ mengecil dan saat melintasi bujur jauh.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hentikan pemakaian Pythagoras koordinat mentah kecuali jarak sangat pendek ($\lt 10\text{ km}$) dengan koreksi $\cos\bar{\phi}$ [S6].</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk ($60^\circ\text{ U}, 0^\circ$) ke ($60^\circ\text{ U}, 30^\circ\text{ T}$): Pythagoras mentah memberi $30\times 111{,}2 = 3.336\text{ km}$, padahal jarak ortodrom sebenarnya hanya $\approx 1.654\text{ km}$ (meleset lebih dari $100\%$!). Latihan: hitung persen galat untuk lintang $45^\circ$ dengan $\Delta\lambda=20^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mencakup rumus proyeksi bidang lokal UTM.</p>
-  <h4>Keterkaitan</h4><p>Menguatkan alasan memakai Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap bumi datar berlaku cukup akurat pada skala antarprovinsi atau antarnegara.</p>
-  </details>
-  <details>
-  <summary><h3>D. Salah menangani arah balik dan lompatan meridian $180^\circ$</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Salah menangani arah balik dan lompatan meridian $180^\circ$&rdquo; dalam rangkaian Kesalahan Umum dalam Navigasi Lingkaran Besar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengoreksi kekeliruan saat menghitung selisih bujur rute Pasifik tanpa normalisasi ke $[-180^\circ, 180^\circ]$.</p>
-  <h4>Poin bahasan</h4><p>Efek lompatan dari $+179^\circ$ ke $-179^\circ$: jarak nyata $2^\circ$, bukan $358^\circ$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Normalisasi wajib: $\Delta\lambda = ((\lambda_2 - \lambda_1 + 540^\circ) \bmod 360^\circ) - 180^\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan satu formula modulo universal tersebut dalam setiap perhitungan otomatis [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Antara ($0^\circ, 179^\circ\text{ T}$) dan ($0^\circ, 179^\circ\text{ B}$), selisih mentah $-358^\circ$ harus diubah menjadi $+2^\circ$ ($\approx 222\text{ km}$ ke Timur). Latihan: uji formula modulo pada tiga pasang titik Pasifik.</p>
-  <h4>Batas Cakupan</h4><p>Khusus garis batas tanggal bujur $\pm 180^\circ$.</p>
-  <h4>Keterkaitan</h4><p>Mencegah bug rute panjang pada Bab 14 dan 18.</p>
-  <h4>Kesalahan umum</h4><p>Memakai fungsi absolut `abs(lon2 - lon1)` yang tetap menghasilkan $358^\circ$.</p>
-  </details>
-  <details>
-  <summary><h3>E. Menukar argumen `(y, x)` pada fungsi `atan2`</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menukar argumen `(y, x)` pada fungsi `atan2`&rdquo; dalam rangkaian Kesalahan Umum dalam Navigasi Lingkaran Besar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan gejala terputarnya arah haluan sebesar $90^\circ$ atau pencerminan Timur–Utara akibat salah urutan argumen.</p>
-  <h4>Poin bahasan</h4><p>Standar matematika `atan2(y, x)` diukur dari sumbu-$x$, sedangkan navigasi diukur searah jarum jam dari Utara.</p>
-  <h4>Definisi &amp; notasi</h4><p>Navigasi: `atan2(sin(dlon)*cos(lat2), cos(lat1)*sin(lat2)-sin(lat1)*cos(lat2)*cos(dlon))`.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji cepat dengan titik tepat di sebelah Timur ($\phi_1=\phi_2=0, \Delta\lambda=+10^\circ$): wajib keluar $090^\circ$ [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika argumen tertukar, perjalanan ke Timur justru mengeluarkan $000^\circ$ (Utara!). Latihan: buat 4 kasus uji arah mata angin utama ($000^\circ, 090^\circ, 180^\circ, 270^\circ$).</p>
-  <h4>Batas Cakupan</h4><p>Konvensi kode bervariasi antar bahasa (Excel `ATAN2(x, y)` kebalikan dari Python `math.atan2(y, x)`!).</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan ketelitian penuh memasuki Bab 12–13.</p>
-  <h4>Kesalahan umum</h4><p>Menyalin urutan argumen Python langsung ke Excel tanpa menukar posisi kedua argumennya.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengerjakan satu perhitungan haluan awal utuh tanpa kesalahan tanda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi tanda φ dan λ kedua kota.</li>
+    <li>Periksa apakah rute melintasi meridian 180°.</li>
+    <li>Uji hasil terhadap prediksi arah lengkungan ke kutub.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kombinasi uji kualitatif dan komputasi atan2 merupakan praktik baku sebelum menyusun daftar titik belok pelayaran. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Normalisasi koordinat. 2. Hitung Δλ. 3. Evaluasi y dan x lalu atan2(y, x). 4. Uji apakah arah condong ke kutub.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rute Amsterdam (52,37°, 4,90°) ke Tokyo (35,68°, 139,77°) memiliki Δλ = +134,87° dan menghasilkan haluan awal 35,4° (timur laut melewati Rusia utara). Latihan: Hitung haluan awal untuk rute Sydney (−33,87°, 151,21°) ke Los Angeles (34,05°, −118,24°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum memasukkan penghindaran wilayah udara terlarang atau perairan dangkal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Diteruskan langsung ke perhitungan haluan akhir di Bab 6 dan titik puncak di Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa rute Amsterdam–Tokyo berangkat jauh ke utara (035°) bukan ke timur (090°).</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Latihan Terstruktur Perhitungan Jarak Lingkaran Besar</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyediakan latihan berjenjang menghitung jarak dalam km dan NM melintasi rute domestik, regional, lintang tinggi, hingga lintas ekuator.</p>
+<summary><h2>Bab 6: Menentukan Arah Akhir (Final Bearing) Lintasan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menunjukkan cara menghitung sudut kedatangan di pelabuhan tujuan serta mengkuantifikasi total perputaran haluan sepanjang rute.</p>
   <details>
-  <summary><h3>A. Latihan jarak regional pendek dan menengah</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan jarak regional pendek dan menengah&rdquo; dalam rangkaian Latihan Terstruktur Perhitungan Jarak Lingkaran Besar.</p>
+  <summary><h3>A. Metode balik dari titik tujuan B ke A</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung haluan akhir sebagai arah resiprokal dari haluan awal yang diukur dari B kembali ke A.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Melatih konsistensi konversi tanda, radian, dan hasil km/NM pada rute Asia Tenggara.</p>
-  <h4>Poin bahasan</h4><p>Perhitungan memakai rumus haversine dan perbandingan terhadap hukum kosinus sferis.</p>
-  <h4>Definisi &amp; notasi</h4><p>$R=6.371\text{ km}$, $1\text{ NM}=1{,}852\text{ km}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selesaikan tiap pasang kota dalam km dan mil laut, lalu bandingkan dengan peta atlas [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Rute Jakarta ($-6{,}20^\circ, 106{,}85^\circ$) ke Denpasar ($-8{,}65^\circ, 115{,}22^\circ$) berjarak $\approx 962\text{ km}$ ($520\text{ NM}$). Latihan mandiri: hitung jarak Surabaya ($-7{,}25^\circ, 112{,}75^\circ$) ke Makassar ($-5{,}14^\circ, 119{,}42^\circ$) dan Medan ke Singapura.</p>
-  <h4>Batas Cakupan</h4><p>Model bola $R=6.371\text{ km}$; bukan jarak jalan darat.</p>
-  <h4>Keterkaitan</h4><p>Latihan operasional Bab 4/A–B.</p>
-  <h4>Kesalahan umum</h4><p>Membulatkan koordinat kota menjadi bilangan bulat sehingga jarak meleset puluhan kilometer.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung haluan akhir ortodrom secara konsisten menggunakan kembali fungsi haluan awal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hitung θ_BA = haluan awal dari tujuan B menuju asal A.</li>
+    <li>Tambahkan 180° lalu ambil modulo 360°.</li>
+    <li>Berlaku umum di kedua belahan bumi tanpa rumus tambahan baru.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena jalur ortodrom AB dan BA terletak pada lingkaran besar yang sama, sudut kedatangan di B adalah arah berlawanan dari arah keberangkatan B menuju A: θ_akhir = (θ_BA + 180°) mod 360°. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tukar posisi (φ₁, λ₁) dan (φ₂, λ₂). 2. Hitung Δλ_balik = −Δλ. 3. Evaluasi θ_BA dengan atan2. 4. Hitung θ_akhir = (θ_BA + 180°) mod 360°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute Tokyo ke San Francisco, θ_BA (San Francisco ke Tokyo) adalah 303,3°; sehingga haluan tiba di San Francisco adalah (303,3° + 180°) mod 360° = 123,3° (tenggara!). Latihan: Hitung haluan akhir untuk rute Amsterdam–Tokyo jika haluan awal dari Tokyo ke Amsterdam diketahui 334,2°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Metode ini memerlukan dua kali pemanggilan rumus haluan awal (satu maju, satu balik).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan langsung perhitungan Bab 5 dengan profil perubahan arah sepanjang jalur di Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil langsung θ_BA sebagai haluan kedatangan tanpa memutarnya 180°.</p>
   </details>
   <details>
-  <summary><h3>B. Latihan jarak antarbenua melintasi belahan bumi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan jarak antarbenua melintasi belahan bumi&rdquo; dalam rangkaian Latihan Terstruktur Perhitungan Jarak Lingkaran Besar.</p>
+  <summary><h3>B. Menghitung total perubahan haluan sepanjang rute</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur selisih sudut terpendek antara haluan awal dan haluan akhir.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguatkan ketelitian tanda lintang berlawanan (U vs S) dan bujur berlawanan (T vs B).</p>
-  <h4>Poin bahasan</h4><p>Rute lintas ekuator dan melintasi meridian Greenwich ($0^\circ$).</p>
-  <h4>Definisi &amp; notasi</h4><p>$\Delta\lambda$ dihitung hati-hati di sekitar $0^\circ$ dan $\pm 180^\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji silang jarak memakai vektor satuan 3D (Bab 4/D) agar salah tanda segera terlihat [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Rute London ($51{,}51^\circ\text{ U}, 0{,}13^\circ\text{ B}$) ke New York ($40{,}71^\circ\text{ U}, 74{,}01^\circ\text{ B}$) berjarak $\approx 5.570\text{ km}$ ($3.008\text{ NM}$). Latihan: hitung jarak Jakarta ke London dan Sydney ke Cape Town.</p>
-  <h4>Batas Cakupan</h4><p>Asumsi bumi bulat ideal.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan perhitungan penerbangan antarbenua Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Mengurangkan $74{,}01^\circ$ dengan $-0{,}13^\circ$ secara keliru sehingga menganggap keduanya satu tanda.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai seberapa besar kapal atau pesawat harus terus membelok saat mengikuti jalur terpendek.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Selisih arah ΔB = θ_akhir − θ_awal (dinormalisasi ke [−180°, +180°]).</li>
+    <li>Tanda positif berarti berbelok ke kanan (searah jarum jam).</li>
+    <li>Tanda negatif berarti berbelok ke kiri (berlawanan arah jarum jam).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Besarnya perputaran total ΔB sepanjang busur ortodrom mencerminkan kuatnya efek konvergensi meridian yang dilalui lintasan tersebut. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung θ_awal dan θ_akhir. 2. Hitung d = θ_akhir − θ_awal. 3. Sesuaikan ke [−180°, +180°].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tokyo–San Francisco berubah dari 54,4° ke 123,3°, artinya pesawat membelok ke kanan sebesar +68,9°. Sebaliknya Cape Town–Perth berubah dari 120,7° ke 57,2° (berbelok ke kiri -63,5°). Latihan: Hitung besar dan arah perputaran haluan rute Amsterdam–Tokyo.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memperhitungkan belokan lokal saat menghindari badai atau pulau.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar pembagian jumlah waypoint: semakin besar |ΔB|, semakin rapat titik belok yang diperlukan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan selisih mutlak tanpa normalisasi 360° ketika rute melintasi arah Utara (misal 355° ke 010° dianggap berubah 345°).</p>
   </details>
   <details>
-  <summary><h3>C. Latihan rute melintasi garis tanggal internasional ($180^\circ$)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan rute melintasi garis tanggal internasional ($180^\circ$)&rdquo; dalam rangkaian Latihan Terstruktur Perhitungan Jarak Lingkaran Besar.</p>
+  <summary><h3>C. Hubungan haluan awal, akhir, dan lokasi titik puncak</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa apakah titik lintang tertinggi (vertex) berada di dalam atau di luar segmen AB.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan normalisasi $\Delta\lambda$ berjalan benar untuk seluruh rute lintas Samudra Pasifik.</p>
-  <h4>Poin bahasan</h4><p>Penerapan formula modulo $\Delta\lambda$ sebelum memasukkan ke rumus haversine.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\Delta\lambda \in [-180^\circ, +180^\circ]$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek apakah jarak hasil kurang dari setengah keliling bumi ($20.015\text{ km}$) [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Rute Tokyo ($35{,}68^\circ\text{ U}, 139{,}77^\circ\text{ T}$) ke Honolulu ($21{,}31^\circ\text{ U}, 157{,}86^\circ\text{ B}$): $\Delta\lambda=+62{,}37^\circ$ (bukan $-297{,}63^\circ$), jarak $\approx 6.198\text{ km}$ ($3.347\text{ NM}$). Latihan: hitung jarak Auckland ke Los Angeles.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perubahan hari/tanggal waktu lokal.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 2/C dan 11/D.</p>
-  <h4>Kesalahan umum</h4><p>Memilih busur panjang Pasifik tanpa normalisasi sudut.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi keberadaan titik puncak di antara A dan B cukup dari kuadran θ_awal dan θ_akhir.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika haluan melewati 090° atau 270° sepanjang perjalanan, maka vertex terletak di antara A dan B.</li>
+    <li>Jika kedua haluan sama-sama di kuadran utara atau sama-sama di selatan, vertex berada di luar segmen.</li>
+    <li>Uji cepat yang sangat efektif untuk rute lintang menengah.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada titik puncak (vertex) di belahan bumi utara, jalur ortodrom berjalan tepat mendatar ke timur (090°) atau ke barat (270°). Oleh karena itu, perubahan komponen haluan utara-selatan menandai keberadaan vertex internal. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan cos(θ_awal) dan cos(θ_akhir). 2. Jika tandanya berlawanan (misal satu menuju utara, satu menuju selatan), vertex berada di antara A dan B. 3. Jika tandanya sama, vertex berada di perpanjangan lintasan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tokyo–San Francisco berangkat pada 54,4° (utara, cos lebih dari 0) dan tiba pada 123,3° (selatan, cos kurang dari 0), sehingga vertex berada di antara kedua kota. Sebaliknya Jakarta–Singapura berangkat 338,4° dan tiba 338,5° (keduanya utara). Latihan: Uji apakah rute Amsterdam–Tokyo memuat vertex di dalam segmen AB.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menentukan lokasi relatif vertex terhadap segmen AB, belum menghitung koordinat pastinya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi langkah seleksi wajib sebelum menerapkan aturan Napier pada Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan setiap rute jarak jauh pasti melewati titik puncak di tengah perjalanan.</p>
   </details>
   <details>
-  <summary><h3>D. Latihan jarak sangat pendek dan kestabilan haversine</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan jarak sangat pendek dan kestabilan haversine&rdquo; dalam rangkaian Latihan Terstruktur Perhitungan Jarak Lingkaran Besar.</p>
+  <summary><h3>D. Perubahan haluan per 100 mil laut</h3></summary>
+  <p><strong>Catatan:</strong> Menaksir laju perubahan arah rata-rata untuk membantu perwira jaga mengatur frekuensi koreksi kemudi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengamati presisi sub-meter rumus haversine pada dua titik berjarak ratusan meter hingga beberapa kilometer.</p>
-  <h4>Poin bahasan</h4><p>Perbandingan kestabilan desimal antara haversine vs hukum kosinus pada sudut sangat kecil.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\Delta\sigma \ll 1\text{ rad}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan kalkulator/skrip presisi ganda dan laporkan hingga 1 desimal meter [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dua pelampung berjarak $\Delta\phi=0{,}002^\circ, \Delta\lambda=0{,}002^\circ$ di ekuator memiliki jarak $\approx 314{,}5\text{ m}$. Latihan: bandingkan hasil pada lintang $60^\circ\text{ U}$ (diharapkan lebih pendek karena penyempitan bujur).</p>
-  <h4>Batas Cakupan</h4><p>Diabaikannya koreksi elipsoid untuk jarak lokal sub-kilometer.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan keunggulan praktis Bab 4/B.</p>
-  <h4>Kesalahan umum</h4><p>Membulatkan nilai $\cos\Delta\sigma$ di kalkulator hingga lima angka sehingga jarak menjadi nol.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung laju belok rata-rata (°/100 nm dan °/jam).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Laju belok jarak = |ΔB| / (s_nm / 100).</li>
+    <li>Laju belok waktu = laju belok jarak × (kecepatan dalam knot / 100).</li>
+    <li>Menentukan apakah sistem autopilot perlu penyesuaian tiap jam atau tiap jaga 4 jam.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada pelayaran laut nyata, kapal tidak terus-menerus memutar kemudi secara kontinu, melainkan memotong ortodrom menjadi segmen loxodrom pendek dengan perubahan haluan berkala. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung total |ΔB| dan jarak s_nm. 2. Bagi |ΔB| dengan (s_nm/100). 3. Kalikan dengan V/100 untuk laju per jam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute London–New York (|ΔB| = 57,1°, s = 3.007,8 nm), laju perubahan rata-rata adalah 1,90° per 100 nm. Untuk kapal 20 knot, arah berubah hanya sekitar 0,38° per jam. Latihan: Hitung perubahan haluan per jam untuk kapal 15 knot pada rute Tokyo–San Francisco.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Laju perubahan sebenarnya tidak seragam; paling cepat terjadi di dekat lintang tertinggi (vertex).</p>
+  <h4>Keterkaitan</h4>
+  <p>Diterapkan langsung saat merancang interval waypoint pada Bab 10 dan Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan jarak dalam kilometer saat menghitung kecepatan dalam satuan knot.</p>
   </details>
   <details>
-  <summary><h3>E. Latihan membandingkan jarak ortodrom vs loxodrom</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan membandingkan jarak ortodrom vs loxodrom&rdquo; dalam rangkaian Latihan Terstruktur Perhitungan Jarak Lingkaran Besar.</p>
+  <summary><h3>E. Ringkasan uji silang arah awal dan akhir</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa konsistensi simetri aturan sinus sferis: cos φ₁ sin θ_awal = cos φ₂ sin θ_akhir.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung persentase penghematan jarak lingkaran besar pada tiga lintang berbeda ($0^\circ, 30^\circ, 60^\circ$).</p>
-  <h4>Poin bahasan</h4><p>Peningkatan penghematan seiring bertambahnya lintang dan selisih bujur.</p>
-  <h4>Definisi &amp; notasi</h4><p>Hemat $= d_L - d_O$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun tabel tiga baris yang membandingkan $d_O$, $d_L$, selisih (km), dan persen penghematan [S6].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $\Delta\lambda=60^\circ$: di ekuator hemat $0\text{ km}$; di lintang $30^\circ$ hemat $\approx 93\text{ km}$; di lintang $60^\circ$ hemat $\approx 116\text{ km}$. Latihan: hitung penghematan untuk $\Delta\lambda=90^\circ$ pada ketiga lintang tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Perbandingan murni geometris tanpa pengaruh angin.</p>
-  <h4>Keterkaitan</h4><p>Menguatkan pemahaman Bab 8/C–D.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan penghematan jarak selalu terbesar di garis ekuator.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 13: Latihan Terstruktur Penentuan Arah dan Bantalan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih perhitungan haluan awal, haluan akhir, perubahan belok total, dan titik puncak (vertex) pada beragam orientasi geografis.</p>
-  <details>
-  <summary><h3>A. Latihan haluan awal di keempat kuadran</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan haluan awal di keempat kuadran&rdquo; dalam rangkaian Latihan Terstruktur Penentuan Arah dan Bantalan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Melatih akurasi fungsi $\operatorname{atan2}(y, x)$ untuk rute ke arah Timur Laut, Tenggara, Barat Daya, dan Barat Laut.</p>
-  <h4>Poin bahasan</h4><p>Empat rute uji dari satu titik asal menuju empat penjuru kuadran berbeda.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\theta_i \in [000^\circ, 360^\circ)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa tanda $y$ (Timur $+$, Barat $-$) dan $x$ (Utara $+$, Selatan $-$) sebelum membaca hasil sudut [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari Jakarta ($-6{,}20^\circ, 106{,}85^\circ$) ke Tokyo ($35{,}68^\circ, 139{,}77^\circ$): $y\gt 0, x\gt 0$, haluan awal $\approx 034{,}0^\circ$ (Timur Laut). Latihan: hitung haluan awal dari Jakarta ke Sydney, Cape Town, dan Banda Aceh.</p>
-  <h4>Batas Cakupan</h4><p>Hanya Utara sejati (true bearing).</p>
-  <h4>Keterkaitan</h4><p>Latihan langsung Bab 5/A.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan penambahan $360^\circ$ ketika keluaran $\operatorname{atan2}$ bernilai negatif.</p>
-  </details>
-  <details>
-  <summary><h3>B. Latihan haluan akhir dan total perubahan arah</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan haluan akhir dan total perubahan arah&rdquo; dalam rangkaian Latihan Terstruktur Penentuan Arah dan Bantalan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung $\theta_f$ lewat pembalikan haluan $B\to A$ lalu menentukan besar dan arah belok total $\Delta\theta$.</p>
-  <h4>Poin bahasan</h4><p>Konvensi tanda: belok kanan (searah jarum jam) positif, belok kiri negatif.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\theta_f = (\theta_i(B\to A) + 180^\circ) \bmod 360^\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selalu konfirmasi hasil memakai invarian Clairaut $\cos\phi_1\sin\theta_i = \cos\phi_2\sin\theta_f$ [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada rute London ke New York: haluan awal $\approx 288{,}3^\circ$ (Barat-Barat Laut), haluan tiba $\approx 231{,}2^\circ$ (Barat Daya), belok kiri $\approx 57{,}1^\circ$ sepanjang penerbangan! Latihan: hitung $\theta_i, \theta_f, \Delta\theta$ untuk rute New York ke London.</p>
-  <h4>Batas Cakupan</h4><p>Arah matematis murni di atas bola.</p>
-  <h4>Keterkaitan</h4><p>Mempraktikkan langsung Bab 6/A–D.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap haluan akhir sama dengan haluan awal ditambah $180^\circ$.</p>
-  </details>
-  <details>
-  <summary><h3>C. Latihan menentukan koordinat vertex (titik puncak)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan menentukan koordinat vertex (titik puncak)&rdquo; dalam rangkaian Latihan Terstruktur Penentuan Arah dan Bantalan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menemukan lintang maksimum $\phi_v$, bujur $\lambda_v$, dan menguji apakah vertex benar dilalui di dalam segmen rute.</p>
-  <h4>Poin bahasan</h4><p>Penggunaan $\cos\phi_v = |\cos\phi_1\sin\theta_i|$ dan uji tanda $\cos\theta_i$ vs $\cos\theta_f$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\phi_v \in [0^\circ, 90^\circ]$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Nyatakan secara tegas apakah vertex berstatus 'DI DALAM RUTE' atau 'DI LUAR RUTE' [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada rute London–New York ($\theta_i\approx 288{,}3^\circ, \theta_f\approx 231{,}2^\circ$): $\cos\phi_v = \cos 51{,}51^\circ\sin 288{,}3^\circ$ memberi $\phi_v\approx 53{,}79^\circ\text{ U}$ (DI DALAM RUTE, sebab $\cos\theta_i \gt 0$ dan $\cos\theta_f \lt 0$). Latihan: hitung vertex rute Tokyo–San Francisco.</p>
-  <h4>Batas Cakupan</h4><p>Khusus vertex belahan bumi utara/selatan yang dilalui rute.</p>
-  <h4>Keterkaitan</h4><p>Latihan langsung Bab 7/A–C.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengambil nilai mutlak saat menghitung $\cos\phi_v$ pada haluan arah Barat ($\sin\theta_i \lt 0$).</p>
-  </details>
-  <details>
-  <summary><h3>D. Latihan masalah navigasi maju (dead reckoning)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan masalah navigasi maju (dead reckoning)&rdquo; dalam rangkaian Latihan Terstruktur Penentuan Arah dan Bantalan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memprediksi posisi baru $(\phi_2,\lambda_2)$ setelah menempuh jarak $d$ pada haluan awal tertentu.</p>
-  <h4>Poin bahasan</h4><p>Aplikasi rumus forward problem Bab 10/C untuk pelacakan kapal/pesawat tiap jam.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\delta = d/R$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Verifikasi jawaban dengan menghitung kembali jarak haversine antara titik awal dan titik prediksi (wajib sama dengan $d$) [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Kapal meninggalkan ($10^\circ\text{ U}, 110^\circ\text{ T}$) pada haluan $060^\circ$ sejauh $556\text{ km}$ ($\delta\approx 5{,}0^\circ$): posisi prediksi sekitar ($12{,}46^\circ\text{ U}, 114{,}43^\circ\text{ T}$). Latihan: lakukan verifikasi jarak balik haversine dan uji satu langkah lagi sejauh $500\text{ km}$.</p>
-  <h4>Batas Cakupan</h4><p>Tanpa koreksi arus laut atau angin.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 10/C dengan verifikasi Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Mengubah lintang dengan $d\cos\theta/111$ lalu lupa membagi pergeseran bujur oleh $\cos\phi$.</p>
-  </details>
-  <details>
-  <summary><h3>E. Latihan konversi arah sejati, magnetik, dan kuadran</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan konversi arah sejati, magnetik, dan kuadran&rdquo; dalam rangkaian Latihan Terstruktur Penentuan Arah dan Bantalan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengubah keluaran haluan sejati rumus menjadi instruksi kemudi kompas kuadran dengan memperhitungkan deklinasi.</p>
-  <h4>Poin bahasan</h4><p>Alur: azimuth sejati $\to$ koreksi deklinasi $\to$ haluan magnetik $\to$ format kuadran.</p>
-  <h4>Definisi &amp; notasi</h4><p>$M = T - D$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tuliskan tanda deklinasi Timur ($+$) atau Barat ($-$) secara eksplisit pada setiap langkah [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Haluan sejati $338{,}1^\circ$ dengan deklinasi lokal $1^\circ\text{ T}$ menghasilkan haluan magnetik $337{,}1^\circ$ (atau $\text{U }22{,}9^\circ\text{ B}$). Latihan: konversi tiga haluan hasil Subbab A dengan deklinasi $3{,}5^\circ\text{ B}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya konversi sudut dasar.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi kesiapan operasional Bab 3/E.</p>
-  <h4>Kesalahan umum</h4><p>Menambahkan deklinasi Barat dengan tanda yang salah sehingga kemudi menjauh dari tujuan.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji ketepatan haluan awal dan akhir menggunakan invariansi Clairaut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Relasi Clairaut: cos φ₁ sin θ_awal = cos φ₂ sin θ_akhir = konstan = cos φ_vertex.</li>
+    <li>Dapat dipakai untuk mendeteksi kesalahan hitung satu angka pun.</li>
+    <li>Berlaku sepanjang seluruh titik pada satu lingkaran besar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Invariansi Clairaut menyatakan bahwa pada setiap titik (φ, λ) sepanjang suatu ortodrom dengan sudut haluan lokal θ, hasil kali cos φ · |sin θ| bernilai tetap dan sama dengan kosinus lintang titik puncaknya. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung K₁ = cos φ₁ · sin θ_awal. 2. Hitung K₂ = cos φ₂ · sin θ_akhir. 3. Pastikan |K₁ − K₂| mendekati nol (dalam batas pembulatan).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: London–New York: cos(51,51°) sin(288,3°) ≈ −0,591 dan cos(40,71°) sin(231,2°) ≈ −0,591 (identik!). Latihan: Gunakan invariansi Clairaut untuk memeriksa pasangan θ_awal = 54,4° dan θ_akhir = 123,3° pada rute Tokyo–San Francisco.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menguji besar sinus, sehingga tidak membedakan θ dari 180° − θ (tetap butuh cek kuadran).</p>
+  <h4>Keterkaitan</h4>
+  <p>Langsung melahirkan rumus lintang titik puncak pada Bab 7.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai sinus haluan tanpa memeriksa kesesuaian tanda timur (+) dan barat (−).</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Soal Cerita Rencana Pelayaran Kapal</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memadukan seluruh konsep jarak, haluan, waypoint, loxodrom, dan kendala batas es ke dalam skenario pelayaran samudra realistis.</p>
+<summary><h2>Bab 7: Titik Puncak Lintasan (Vertex) dan Pelayaran Gabungan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penentuan titik lintang paling utara atau paling selatan pada ortodrom beserta penerapannya untuk menghindari batas es kutub.</p>
   <details>
-  <summary><h3>A. Merencanakan penyeberangan laut lepas dengan waypoint</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Merencanakan penyeberangan laut lepas dengan waypoint&rdquo; dalam rangkaian Soal Cerita Rencana Pelayaran Kapal.</p>
+  <summary><h3>A. Menentukan lintang vertex dengan aturan Napier</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung lintang tertinggi |φ_v| menggunakan segitiga siku-siku sferis di titik puncak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membagi rute panjang kapal kargo menjadi rangkaian segmen loxodrom berhaluan tetap.</p>
-  <h4>Poin bahasan</h4><p>Pemilihan jumlah waypoint optimal (misal tiap $12\text{–}24\text{ jam}$ pelayaran); pengecekan jarak total segmen.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak per segmen $\approx 250\text{–}400\text{ NM}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung waypoint dengan interpolasi slerp (Bab 10/B), lalu hitung haluan dan jarak tiap segmen [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pelayaran $2.400\text{ NM}$ pada laju $15\text{ knot}$ ($160\text{ jam}$) dibagi menjadi 6 waypoint berjarak $\approx 400\text{ NM}$ tiap $\approx 27\text{ jam}$ agar mualim cukup mengubah haluan sekali sehari. Latihan: tentukan interval fraksi $f$ untuk 8 segmen seragam.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada geometri rute tanpa prakiraan gelombang tinggi.</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan Bab 8/E dan Bab 10/B.</p>
-  <h4>Kesalahan umum</h4><p>Mengubah haluan secara kontinu pada peta kertas setiap 5 menit saat jarak masih ribuan mil laut.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung lintang vertex secara cepat langsung dari titik awal dan haluan awal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada vertex V, sudut jalur terhadap meridian tepat 90°.</li>
+    <li>Dari aturan Napier / Clairaut: cos φ_v = |cos φ₁ · sin θ_awal|.</li>
+    <li>Makin kecil |sin θ_awal|, makin dekat jalur melintas ke kutub.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Segitiga sferis P-A-V memiliki sudut siku-siku di V (karena ortodrom tegak lurus meridian di puncaknya). Menurut aturan Napier, sin(90° − φ_v) = cos φ_v = cos φ₁ · |sin θ_awal|. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi k = |cos φ₁ · sin θ_awal|. 2. Hitung |φ_v| = arccos(k). 3. Beri tanda sesuai kutub terdekat yang dilengkungi lintasan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk rute London–New York (φ₁ = 51,51°, θ_awal = 288,3°), diperoleh cos φ_v = 0,6224 × 0,9494 = 0,5909, sehingga φ_v = 53,78° LU. Latihan: Hitung lintang vertex untuk rute Tokyo (35,68° LU) ke San Francisco (θ_awal = 54,4°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Setiap lingkaran besar selalu memiliki dua vertex antipodal (satu di utara, satu di selatan).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi acuan pembatasan lintang es pada subbab pelayaran gabungan (7.D).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar cos φ₁ dengan sin φ₁ sehingga lintang puncak jatuh jauh di bawah lintang kota asal.</p>
   </details>
   <details>
-  <summary><h3>B. Menghindari zona es dengan rute komposit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghindari zona es dengan rute komposit&rdquo; dalam rangkaian Soal Cerita Rencana Pelayaran Kapal.</p>
+  <summary><h3>B. Menentukan bujur vertex</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung selisih bujur Δλ_v dari titik keberangkatan A menuju titik puncak V.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung ulang jalur kapal di Atlantik Utara atau Pasifik Utara apabila titik puncak ortodrom memasuki zona batas es.</p>
-  <h4>Poin bahasan</h4><p>Tiga tahap rute komposit: busur naik ke paralel batas $\to$ pelayaran paralel $\to$ busur turun ke tujuan.</p>
-  <h4>Definisi &amp; notasi</h4><p>$d_{\text{komposit}} = d_1 + d_{\text{paralel}} + d_2$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jarak total rute komposit terhadap ortodrom bebas dan loxodrom langsung [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila rute ortodrom mencapai $58^\circ\text{ U}$ sementara batas es $52^\circ\text{ U}$, kapal menyinggung paralel $52^\circ\text{ U}$, menyusurinya ke Timur, lalu turun menuju pelabuhan tujuan. Latihan: jelaskan mengapa rute komposit selalu berada di antara $d_O$ dan $d_L$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya geometri bola tanpa data satelit es harian.</p>
-  <h4>Keterkaitan</h4><p>Aplikasi nyata langsung dari Bab 7/E.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap pelayaran paralel di batas es lebih jauh daripada loxodrom penuh.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan koordinat penuh (φ_v, λ_v) dari titik puncak ortodrom.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dari aturan Napier: cos Δλ_v = tan φ₁ / tan φ_v (dengan tanda kutub yang sesuai).</li>
+    <li>Jika perjalanan ke timur (sin θ_awal lebih dari 0), λ_v = λ₁ + Δλ_v.</li>
+    <li>Jika perjalanan ke barat (sin θ_awal kurang dari 0), λ_v = λ₁ − Δλ_v.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada segitiga siku-siku P-A-V, sudut di kutub Δλ_v memenuhi cos Δλ_v = tan φ₁ · cot φ_v. Normalisasi akhir memastikan λ_v berada dalam [−180°, +180°]. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan φ_v ≠ 0° dan bukan jalur meridian murni. 2. Evaluasi Δλ_v = arccos(tan φ₁ / tan φ_v). 3. Tambahkan ke λ₁ untuk haluan timur atau kurangkan untuk haluan barat, lalu normalisasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk rute London (51,51° LU, −0,13°) menuju New York dengan φ_v = 53,78° LU dan haluan ke barat: Δλ_v = arccos(tan 51,51° / tan 53,78°) = 22,87°. Jadi λ_v = −0,13° − 22,87° = −23,00° (23° BB, di Atlantik Utara!). Latihan: Hitung bujur vertex untuk rute Amsterdam–Tokyo.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pada rute tepat di khatulistiwa, rumus tidak berlaku karena tan φ₁ / tan φ_v = 0/0.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi titik patokan utama untuk menghitung koordinat titik-titik antara (waypoints) di Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Selalu menambahkan Δλ_v tanpa memperhatikan apakah kapal berlayar ke timur atau ke barat.</p>
   </details>
   <details>
-  <summary><h3>C. Mengatur rute menghindari gugusan pulau atau rintangan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Mengatur rute menghindari gugusan pulau atau rintangan&rdquo; dalam rangkaian Soal Cerita Rencana Pelayaran Kapal.</p>
+  <summary><h3>C. Titik persilangan khatulistiwa (nodes)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung bujur tempat suatu lingkaran besar lintas belahan memotong garis khatulistiwa.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memecah pelayaran menjadi dua busur lingkaran besar yang bertemu di satu titik belok (waypoint paksa) di luar zona dangkal.</p>
-  <h4>Poin bahasan</h4><p>Jalur $A\to W\to B$ selalu lebih panjang daripada $A\to B$ akibat ketaksamaan segitiga sferis.</p>
-  <h4>Definisi &amp; notasi</h4><p>$d(A,W) + d(W,B) \ge d(A,B)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji tambahan jarak penalti $(d_{AW}+d_{WB}-d_{AB})$ untuk memilih titik belok paling hemat [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila sebuah kapal harus memutar melalui selat di titik $W$ sehingga jarak bertambah $180\text{ NM}$ pada laju $15\text{ knot}$, tambahan waktu tempuh adalah $12\text{ jam}$. Latihan: bandingkan dua alternatif titik belok $W_1$ dan $W_2$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya perbandingan jarak geometris.</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan ketaksamaan segitiga sferis Buku 20 dengan perutean laut.</p>
-  <h4>Kesalahan umum</h4><p>Mengira titik belok yang tampak lurus di peta Mercator tidak memberi penalti jarak.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan posisi lintang 0° yang dilalui jalur penerbangan antarbelahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Setiap lingkaran besar memotong khatulistiwa di dua titik bujur berjarak tepat 180°.</li>
+    <li>Titik potong khatulistiwa selalu berjarak bujur tepat 90° dari bujur vertex.</li>
+    <li>Arah jalur di khatulistiwa berimpit dengan sudut inklinasi i = |φ_v|.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Node (simpul khatulistiwa) terletak tepat pada λ_node = λ_v ± 90° (dinormalisasi ke [−180°, +180°]). Sudut potongnya terhadap khatulistiwa adalah inklinasi i = φ_v. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung bujur vertex λ_v. 2. Tambahkan dan kurangkan 90° untuk memperoleh dua bujur node. 3. Pilih node yang berada di antara λ₁ dan λ₂.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bila vertex suatu penerbangan terletak pada (52° LU, 140° BT), kedua titik potong khatulistiwanya berada di bujur 50° BT dan 130° BB. Latihan: Tentukan kedua bujur node apabila vertex sebuah rute berada di bujur 23° BB.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berlaku bagi jalur ortodrom yang seluruhnya berada tepat di atas khatulistiwa.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memudahkan penentuan pergantian belahan bumi serta konversi zona waktu di Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira titik potong khatulistiwa selalu berada di tengah-tengah rata-rata aritmetika λ₁ dan λ₂.</p>
   </details>
   <details>
-  <summary><h3>D. Menentukan jarak dari kapal ke pelabuhan darurat terdekat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menentukan jarak dari kapal ke pelabuhan darurat terdekat&rdquo; dalam rangkaian Soal Cerita Rencana Pelayaran Kapal.</p>
+  <summary><h3>D. Pelayaran gabungan (composite sailing)</h3></summary>
+  <p><strong>Catatan:</strong> Membatasi lintang maksimum pelayaran kapal laut dengan menyisipkan segmen paralel di antara dua busur ortodrom.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memakai jarak haversine untuk memilih pelabuhan evakuasi terdekat saat terjadi gangguan cuaca di tengah laut.</p>
-  <h4>Poin bahasan</h4><p>Perhitungan jarak serentak dari posisi saat ini ke 3 kandidat pelabuhan beserta haluan awalnya.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\arg\min_{k} d(P_{\text{kapal}}, P_k)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung haversine ke seluruh kandidat, urutkan dari terdekat, dan cantumkan waktu tiba darurat pada laju aman [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari posisi kapal di ($5{,}0^\circ\text{ S}, 115{,}0^\circ\text{ T}$), jarak ke Denpasar ($\approx 406\text{ km}$), Surabaya ($\approx 353\text{ km}$), dan Makassar ($\approx 490\text{ km}$) menunjukkan Surabaya sebagai opsi terdekat secara geometris. Latihan: tentukan haluan awal ke pelabuhan terdekat tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Tidak memperhitungkan kedalaman alur atau kesiapan dermaga.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan nilai kecepatan komputasi haversine dalam situasi darurat.</p>
-  <h4>Kesalahan umum</h4><p>Memilih pelabuhan terdekat hanya dari selisih bujur terkecil di peta.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun strategi rute gabungan ketika vertex asli melewati batas es atau cuaca ekstrem.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Terdiri atas tiga segmen: ortodrom A ke V₁, paralel batas φ_max dari V₁ ke V₂, dan ortodrom V₂ ke B.</li>
+    <li>Pada V₁ dan V₂, jalur ortodrom menyinggung tepat paralel φ_max (haluan 090° atau 270°).</li>
+    <li>Lebih pendek dari loxodrom penuh, namun lebih aman daripada ortodrom murni.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pelayaran gabungan (composite great-circle sailing) ditetapkan ketika |φ_v| melebihi batas lintang aman φ_max. Jarak total s_gab = s(A→V₁) + R·cos(φ_max)·|Δλ(V₁→V₂)| + s(V₂→B). Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung cos(Δλ₁) = tan φ₁ / tan φ_max dan cos(σ₁) = sin φ₁ / sin φ_max. 2. Lakukan hal yang sama untuk tujuan B (memperoleh Δλ₂ dan σ₂). 3. Hitung sisa selisih bujur paralel Δλ_p = |Δλ| − Δλ₁ − Δλ₂ dan jaraknya = R·cos(φ_max)·Δλ_p. 4. Jumlahkan ketiga segmen.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika kapal bertolak dari φ₁ = 40° LU ke φ₂ = 40° LU dengan Δλ = 90° tetapi dibatasi φ_max = 45° LU, maka tiap sisi ortodrom memiliki Δλ₁ = arccos(tan 40°/tan 45°) = 32,96° dan σ₁ = arccos(sin 40°/sin 45°) = 24,62° (1.477 nm), menyisakan paralel Δλ_p = 24,08° sepanjang 1.022 nm. Total s_gab = 3.976 nm. Latihan: Jelaskan syarat agar segmen paralel V₁V₂ benar-benar muncul.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi batas lintang konstan (sederhana); rute es nyata mengikuti batas musiman yang melengkung.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani teori ortodrom murni dengan kajian kasus rencana pelayaran di Bab 14 dan Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan Δλ_p dengan cos(φ_max) ketika menghitung panjang segmen lintasan paralel.</p>
   </details>
   <details>
-  <summary><h3>E. Evaluasi penghematan bahan bakar dari jalur terpendek</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Evaluasi penghematan bahan bakar dari jalur terpendek&rdquo; dalam rangkaian Soal Cerita Rencana Pelayaran Kapal.</p>
+  <summary><h3>E. Ringkasan perbandingan vertex internal vs eksternal</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan panduan cepat membaca posisi vertex terhadap rentang rute perjalanan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung dampak selisih jarak ortodrom vs loxodrom dalam jam layar dan ton bahan bakar.</p>
-  <h4>Poin bahasan</h4><p>Proporsionalitas sederhana konsumsi bahan bakar harian terhadap waktu tempuh di laju jelajah konstan.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\Delta \text{BBM} = \frac{d_L - d_O}{v} \cdot c_{\text{jam}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung selisih jarak dalam NM, bagi kecepatan dalam knot untuk memperoleh jam hemat, lalu kalikan laju konsumsi [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada pelayaran Pasifik di mana ortodrom menghemat $240\text{ NM}$ pada laju $20\text{ knot}$ ($12\text{ jam}$ lebih cepat) dan konsumsi $2{,}5\text{ ton/jam}$, kapal menghemat $30\text{ ton}$ bahan bakar per pelayaran. Latihan: hitung penghematan untuk 12 pelayaran pulang-pergi dalam setahun.</p>
-  <h4>Batas Cakupan</h4><p>Asumsi tanpa efek arus laut/angin sakal.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri bola dengan efisiensi ekonomi transportasi.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan kecepatan dalam km/jam saat membagi jarak dalam mil laut (NM).</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 15: Menaksir Waktu Tempuh dan Efek Zona Waktu</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengintegrasikan perhitungan jarak bola dengan kecepatan jelajah (knot/km per jam), angin/arus sederhana, dan perubahan zona waktu UTC.</p>
-  <details>
-  <summary><h3>A. Menghitung waktu tempuh dasar dari jarak dan kecepatan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung waktu tempuh dasar dari jarak dan kecepatan&rdquo; dalam rangkaian Menaksir Waktu Tempuh dan Efek Zona Waktu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengonversi jarak lingkaran besar (NM atau km) menjadi estimasi durasi perjalanan (ETA) dalam jam dan menit.</p>
-  <h4>Poin bahasan</h4><p>Rumus $t = d/v$ dengan keseragaman satuan NM–knot atau km–km/jam; konversi desimal jam ke jam:menit.</p>
-  <h4>Definisi &amp; notasi</h4><p>$1\text{ knot} = 1\text{ NM/jam} = 1{,}852\text{ km/jam}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bulatkan durasi akhir ke menit terdekat; simpan desimal penuh di langkah antara [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Jarak London–New York $3.008\text{ NM}$ pada laju jelajah $480\text{ knot}$ memberi waktu terbang dasar $6{,}267\text{ jam} = 6\text{ jam } 16\text{ menit}$. Latihan: hitung waktu tempuh kapal $16\text{ knot}$ untuk jarak Jakarta–Denpasar ($520\text{ NM}$).</p>
-  <h4>Batas Cakupan</h4><p>Belum memperhitungkan waktu lepas landas/pendaratan atau angin.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan perhitungan jadwal pada Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Mengonversi $6{,}27\text{ jam}$ menjadi $6\text{ jam } 27\text{ menit}$ alih-alih $6\text{ jam } 16\text{ menit}$.</p>
-  </details>
-  <details>
-  <summary><h3>B. Koreksi waktu tempuh akibat angin belakang atau angin sakal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Koreksi waktu tempuh akibat angin belakang atau angin sakal&rdquo; dalam rangkaian Menaksir Waktu Tempuh dan Efek Zona Waktu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung kecepatan gerak terhadap tanah (ground speed) saat ada komponen angin searah atau berlawanan lintasan.</p>
-  <h4>Poin bahasan</h4><p>Model 1D: $v_g = v_a + v_w$ (ekor/tailwind) atau $v_g = v_a - v_w$ (sakal/headwind).</p>
-  <h4>Definisi &amp; notasi</h4><p>$t_{\text{aktual}} = \frac{d}{v_a + v_{w,\parallel}}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perhatikan efek asimetri: waktu yang hilang akibat angin sakal selalu lebih besar daripada waktu yang dihemat angin ekor yang sama [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Jarak $3.000\text{ NM}$ pada laju udara $500\text{ knot}$: tanpa angin $6{,}00\text{ jam}$; dengan angin ekor $+50\text{ knot}$ menjadi $5{,}45\text{ jam}$ ($-33\text{ mnt}$); dengan angin sakal $-50\text{ knot}$ menjadi $6{,}67\text{ jam}$ ($+40\text{ mnt}$). Latihan: hitung waktu total pulang-pergi saat ada angin tetap $50\text{ knot}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya komponen angin sejajar lintasan; angin silang (crosswind) memerlukan vektor segitiga angin.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan selisih durasi penerbangan Barat ke Timur vs Timur ke Barat.</p>
-  <h4>Kesalahan umum</h4><p>Mengira angin $+50\text{ knot}$ dan $-50\text{ knot}$ saling meniadakan waktu tempuh pulang-pergi.</p>
-  </details>
-  <details>
-  <summary><h3>C. Menghitung waktu tiba lokal memakai UTC</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung waktu tiba lokal memakai UTC&rdquo; dalam rangkaian Menaksir Waktu Tempuh dan Efek Zona Waktu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memisahkan durasi terbang fisik dari loncatan zona waktu lokal dan penyeberangan garis tanggal.</p>
-  <h4>Poin bahasan</h4><p>Ubah waktu berangkat lokal ke UTC, tambahkan durasi terbang $t$, lalu konversi UTC tiba ke zona waktu tujuan.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\text{UTC} = \text{Lokal} - \text{Offset}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan UTC sebagai patokan tunggal agar tidak bingung dengan tanda plus/minus saat menyeberangi garis tanggal [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Terbang dari Jakarta (UTC+7) pukul 23.00 menuju Tokyo (UTC+9) berdurasi $7\text{ jam } 15\text{ menit}$: berangkat 16.00 UTC, tiba 23.15 UTC, setara pukul 08.15 waktu Tokyo keesokan harinya. Latihan: hitung waktu tiba lokal penerbangan Tokyo–San Francisco (UTC-8) selama $9\text{ jam } 30\text{ menit}$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak memasukkan perubahan musiman Daylight Saving Time (DST) kecuali disebutkan.</p>
-  <h4>Keterkaitan</h4><p>Sangat berguna pada studi kasus penerbangan antarbenua Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Menambahkan selisih zona waktu langsung tanpa membedakan arah Timur vs Barat.</p>
-  </details>
-  <details>
-  <summary><h3>D. Waktu matahari lokal dari selisih bujur</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Waktu matahari lokal dari selisih bujur&rdquo; dalam rangkaian Menaksir Waktu Tempuh dan Efek Zona Waktu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami hubungan historis bahwa setiap $15^\circ$ bujur setara dengan $1\text{ jam}$ ($4\text{ menit per derajat}$).</p>
-  <h4>Poin bahasan</h4><p>Pergeseran jam matahari murni $\Delta t_{\text{bujur}} = \Delta\lambda / 15^\circ$ jam.</p>
-  <h4>Definisi &amp; notasi</h4><p>$15^\circ = 1\text{ jam}$; $1^\circ = 4\text{ menit}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan selisih bujur dengan zona waktu resmi untuk memahami mengapa waktu lokal kadang mendahului/tertinggal dari matahari [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Beda bujur Banda Aceh ($95{,}32^\circ\text{ T}$) dan Jayapura ($140{,}72^\circ\text{ T}$) adalah $45{,}40^\circ$, setara $3\text{ jam } 2\text{ menit}$ waktu matahari (resmi WIB vs WIT = $2\text{ jam}$). Latihan: hitung selisih waktu matahari antara London dan New York.</p>
-  <h4>Batas Cakupan</h4><p>Jembatan konseptual menuju sudut waktu matahari (Buku 24).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan akhir Bab 15 dengan tema astronomi Buku 24.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan $15^\circ$ bujur pada lintang tinggi sebagai batas zona jarak tempuh tetap.</p>
-  </details>
-  <details>
-  <summary><h3>E. Cadangan bahan bakar dan penentuan titik kembali aman</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Cadangan bahan bakar dan penentuan titik kembali aman&rdquo; dalam rangkaian Menaksir Waktu Tempuh dan Efek Zona Waktu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung Point of No Return (PNR) yaitu jarak maksimum sepanjang rute agar pesawat masih mampu pulang jika cuaca tujuan tertutup.</p>
-  <h4>Poin bahasan</h4><p>Rumus PNR 1D dengan laju keluar $v_{\text{out}}$ dan pulang $v_{\text{home}}$: $d_{\text{PNR}} = T_{\text{fuel}} \cdot \frac{v_{\text{out}} v_{\text{home}}}{v_{\text{out}} + v_{\text{home}}}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$T_{\text{fuel}}$ adalah durasi bahan bakar aman tanpa cadangan akhir.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $v_{\text{out}}$ dan $v_{\text{home}}$ memakai koreksi angin Subbab B sebelum memasukkan ke rumus PNR [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika bahan bakar aman $8\text{ jam}$, laju keluar $450\text{ knot}$ (angin sakal), dan pulang $550\text{ knot}$ (angin ekor): $d_{\text{PNR}} = 8\cdot\frac{450\cdot 550}{1000} = 1.980\text{ NM}$. Latihan: hitung $d_{\text{PNR}}$ saat tidak ada angin.</p>
-  <h4>Batas Cakupan</h4><p>Model perencanaan konseptual, bukan standar regulasi ETOPS penerbangan sipil.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan aplikasi nyata dari kecepatan efektif Subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap PNR selalu berada tepat di setengah jarak total meskipun ada angin kencang.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan apakah φ_max memengaruhi rute suatu pasangan kota.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Vertex internal: lintang tertinggi dicapai di tengah rute.</li>
+    <li>Vertex eksternal: lintang tertinggi dicapai di salah satu ujung (A atau B).</li>
+    <li>Bila |φ_max| lebih besar dari |φ_v|, jalur gabungan tidak diperlukan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai lintang puncak rute pada segmen AB adalah maksimum antara |φ₁|, |φ₂|, dan (bila vertex internal) |φ_v|. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji keberadaan vertex internal via tanda cos θ_awal dan cos θ_akhir. 2. Bandingkan nilai maksimum tersebut dengan φ_max. 3. Pilih ortodrom murni atau pelayaran gabungan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute Sydney (−33,87°) ke Los Angeles (+34,05°), kedua titik di belahan berbeda sehingga tidak pernah mencapai lintang kutub di atas 34,1° selama di antara kedua kota. Latihan: Sebutkan dua contoh pasangan pelabuhan di Atlantik Utara atau Pasifik Utara yang paling sering memakai pelayaran gabungan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup pembatasan kedalaman laut atau arus samudra.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi cek awal sebelum menyusun tabel rute di Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan pelayaran gabungan padahal |φ_v| masih di bawah batas lintang aman φ_max.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Gabungan Navigasi dan Geometri Sferis</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengintegrasikan rumus navigasi praktis dengan teorema inti geometri sferis Buku 20 seperti luas segitiga bola, sudut sferis, dan aturan Napier.</p>
+<summary><h2>Bab 8: Loxodrom (Rhumb Line) dan Perbandingannya dengan Ortodrom</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkontraskan lintasan haluan tetap (loxodrom) yang tampak lurus di peta Mercator dengan lintasan terpendek (ortodrom).</p>
   <details>
-  <summary><h3>A. Menentukan titik potong dua lintasan lingkaran besar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menentukan titik potong dua lintasan lingkaran besar&rdquo; dalam rangkaian Gabungan Navigasi dan Geometri Sferis.</p>
+  <summary><h3>A. Pengertian loxodrom dan sifat sudut tetap</h3></summary>
+  <p><strong>Catatan:</strong> Memahami kurva spiral yang memotong setiap meridian pada sudut haluan konstan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menemukan koordinat pertemuan dua rute kapal/pesawat menggunakan produk silang vektor normal kedua bidang lingkaran besar.</p>
-  <h4>Poin bahasan</h4><p>Setiap lingkaran besar didefinisikan oleh normal $\vec{n}_i = \hat{r}_{i1}\times\hat{r}_{i2}$; perpotongan berada di $\pm(\vec{n}_1\times\vec{n}_2)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\vec{p} = \frac{\vec{n}_1\times\vec{n}_2}{\|\vec{n}_1\times\vec{n}_2\|}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kedua titik antipodal $\pm\vec{p}$ dan pilih yang jatuh di antara rentang rute kedua kapal [S5].</p>
-  <h4>Contoh &amp; latihan</h4><p>Persimpangan antara ekuator ($\vec{n}_1=(0,0,1)$) dan meridian Greenwich ($\vec{n}_2=(0,1,0)$) menghasilkan $\pm(1,0,0)$ yaitu ($0^\circ, 0^\circ$) dan ($0^\circ, 180^\circ$). Latihan: jelaskan langkah memilih satu titik yang relevan bagi rute Atlantik.</p>
-  <h4>Batas Cakupan</h4><p>Hanya geometri bola tanpa penjadwalan waktu temu (timing).</p>
-  <h4>Keterkaitan</h4><p>Memperluas penggunaan vektor 3D Bab 2/E dan 10/A.</p>
-  <h4>Kesalahan umum</h4><p>Lupa memeriksa kedua tanda $\pm$ sehingga memilih titik antipoda di sisi lain bumi.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan perbedaan geometris dan operasional antara loxodrom dan ortodrom.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Loxodrom memotong semua meridian pada sudut haluan C yang sama.</li>
+    <li>Tampak sebagai garis lurus pada proyeksi peta Mercator.</li>
+    <li>Selain khatulistiwa dan meridian, loxodrom selalu lebih panjang daripada ortodrom.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Loxodrom (rhumb line) adalah kurva pada permukaan bola yang menjaga azimut sejati konstan. Di lintang tinggi, kurva ini membentuk spiral menuju kutub (loxodromic spiral). Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan lintasan pada globe: ortodrom melengkung ke kutub, loxodrom melengkung ke arah khatulistiwa relatif terhadap ortodrom. 2. Tentukan apakah kesederhanaan kemudi lebih penting daripada penghematan jarak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rute Tokyo–San Francisco via loxodrom menempuh haluan tetap 88,5° sepanjang 4.708,1 nm, lebih panjang 244,9 nm dibandingkan ortodrom (4.463,2 nm). Latihan: Sebutkan dua jenis garis di bumi yang sekaligus merupakan ortodrom dan loxodrom.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada loxodrom di model bola; mengabaikan koreksi meridional parts elipsoid.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pemahaman mengapa navigator memakai Mercator untuk segmen pendek namun ortodrom untuk lintas samudra.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira garis lurus yang ditarik dengan penggaris di peta Mercator selalu merupakan jarak terpendek di bumi.</p>
   </details>
   <details>
-  <summary><h3>B. Jarak tegak lurus terpendek dari titik ke rute (cross-track)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Jarak tegak lurus terpendek dari titik ke rute (cross-track)&rdquo; dalam rangkaian Gabungan Navigasi dan Geometri Sferis.</p>
+  <summary><h3>B. Menghitung selisih lintang isometrik dan haluan loxodrom</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan rumus bagian meridian (meridional parts) bola untuk menghitung haluan tetap.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung seberapa jauh penyimpangan kapal $C$ keluar dari jalur ortodrom resmi $AB$ (cross-track distance).</p>
-  <h4>Poin bahasan</h4><p>Rumus sferis: $d_{xt} = R\arcsin(\sin\delta_{AC}\sin(\theta_{AC}-\theta_{AB}))$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tanda $+$ berarti menyimpang ke kanan jalur, tanda $-$ ke kiri jalur.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung jarak dan haluan awal $A\to C$ serta haluan awal $A\to B$, lalu evaluasi $d_{xt}$ [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika kapal menempuh $200\text{ km}$ dari $A$ pada arah yang melenceng $5^\circ$ ke kanan jalur resmi, cross-track distance kira-kira $200\sin 5^\circ\approx 17{,}4\text{ km}$. Latihan: hitung $d_{xt}$ eksak untuk deviasi $10^\circ$ sejauh $1.000\text{ km}$.</p>
-  <h4>Batas Cakupan</h4><p>Pendekatan bola sempurna $R=6.371\text{ km}$.</p>
-  <h4>Keterkaitan</h4><p>Digunakan bersama along-track distance pada kendali autopilot.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan tanda selisih sudut sehingga tidak tahu apakah penyimpangan ke kiri atau ke kanan.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung azimut tetap loxodrom antara dua koordinat geografis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Selisih lintang terproyeksi Δψ = ln[tan(π/4 + φ₂/2) / tan(π/4 + φ₁/2)].</li>
+    <li>Haluan loxodrom C = atan2(Δλ, Δψ) dengan Δλ dan Δψ dalam radian.</li>
+    <li>Di khatulistiwa, Δψ = 0 sehingga C = 090° atau 270°.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada proyeksi Mercator bola, koordinat vertikal isometrik ψ = ln tan(π/4 + φ/2) meregangkan skala lintang sebesar sec φ agar sudut lokal terjaga (konformal). Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah φ₁, φ₂, dan Δλ terpendek ke radian. 2. Hitung Δψ = ln[tan(π/4 + φ₂/2) / tan(π/4 + φ₁/2)]. 3. Evaluasi C = (deg(atan2(Δλ, Δψ)) + 360°) mod 360°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute London (51,51°, −0,13°) ke New York (40,71°, −74,01°), Δψ = −0,2757 rad dan Δλ = −1,2895 rad, menghasilkan haluan tetap loxodrom C = 258,0°. Latihan: Hitung haluan loxodrom dari Cape Town (−33,92°, 18,42°) ke Perth (−31,95°, 115,86°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup tabel meridional parts WGS 84 yang mengandung suku eksentrisitas e.</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan untuk menghitung setiap kaki (leg) loxodrom pendek pada tabel rute di Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai Δφ biasa menggantikan Δψ pada pembagi atan2 sehingga sudut haluan meleset di lintang tinggi.</p>
   </details>
   <details>
-  <summary><h3>C. Menghitung luas wilayah pencarian laut berbentuk segitiga bola</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung luas wilayah pencarian laut berbentuk segitiga bola&rdquo; dalam rangkaian Gabungan Navigasi dan Geometri Sferis.</p>
+  <summary><h3>C. Menghitung jarak loxodrom (Mercator sailing)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung panjang kurva haluan tetap menggunakan faktor skala lintang q = Δφ / Δψ.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan rumus ekses sferis Girard ($L=R^2 E$) untuk menghitung luas zona SAR dari tiga titik koordinat kapal/pesawat.</p>
-  <h4>Poin bahasan</h4><p>Hitung ketiga sudut interior segitiga bola dari selisih bantalan awal tiap sisi; ekses $E = (A+B+C-180^\circ)_{\text{rad}}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$L_{\text{SAR}} = R^2 (A+B+C-\pi)$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pastikan sudut $A,B,C$ berada di dalam segitiga sferis dan ekses $E \gt 0$ sebelum mengalikan $R^2$ [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah segitiga besar dengan sudut $90^\circ, 90^\circ, 90^\circ$ (seperdelapan permukaan bola) memiliki $E=\pi/2$, sehingga luasnya $\frac{\pi}{2}(6371)^2\approx 63{,}75\times 10^6\text{ km}^2$. Latihan: hitung luas segitiga sferis dengan jumlah sudut $182^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Menghubungkan secara ringan ke teorema luas Buku 20.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan aplikasi nyata dari kelebihan sudut $180^\circ$ pada permukaan bola.</p>
-  <h4>Kesalahan umum</h4><p>Memakai rumus luas segitiga datar $\frac{1}{2}ab\sin C$ pada segitiga laut bersisi ribuan kilometer.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung jarak loxodrom bola secara akurat termasuk kasus lintang sama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Umumnya q = Δφ / Δψ; bila φ₁ = φ₂ (Δψ = 0), gunakan limit q = cos φ₁.</li>
+    <li>Jarak sudut loxodrom σ_lox = √(Δφ² + (q·Δλ)²).</li>
+    <li>Jarak fisik s_lox = R · σ_lox.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode pelayaran Mercator menentukan jarak loxodrom s_lox = R·√(Δφ² + (q·Δλ)²), dengan q sebagai faktor kosinus lintang efektif rata-rata. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung Δφ, Δλ (radian), dan Δψ. 2. Tentukan q = Δφ/Δψ (atau cos φ₁ bila |Δψ| mendekati nol). 3. Hitung s_lox = R·√(Δφ² + (q·Δλ)²).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute Amsterdam–Tokyo, s_lox = 10.833,1 km (5.849,4 nm) berbanding ortodrom 9.292,3 km (5.017,4 nm). Latihan: Hitung jarak loxodrom dan ortodrom sepanjang paralel 60° LU dari bujur 0° ke bujur 60° BT.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kasus garis lurus paralel (φ₁ = φ₂) adalah batas matematis di mana q = cos φ₁.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan tolok ukur efisiensi rute di Bab 14 dan Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi Δφ dengan Δψ saat kedua kota memiliki lintang sama persis (pembagian nol).</p>
   </details>
   <details>
-  <summary><h3>D. Menghitung keliling lingkaran jangkauan (range ring)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung keliling lingkaran jangkauan (range ring)&rdquo; dalam rangkaian Gabungan Navigasi dan Geometri Sferis.</p>
+  <summary><h3>D. Kapan selisih ortodrom-loxodrom dapat diabaikan</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun kriteria keputusan praktis berdasarkan jarak tempuh dan lintang rata-rata.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan keliling sebenarnya lingkaran berjari-jari sudut $\delta$ di atas bumi (contoh jangkauan pesawat $5.000\text{ km}$).</p>
-  <h4>Poin bahasan</h4><p>Karena melengkung di atas bola, kelilingnya lebih kecil daripada $2\pi d$ datar yaitu $2\pi R\sin\delta$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$K(\delta) = 2\pi R\sin(d/R) \lt 2\pi d$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung sudut jangkauan $\delta=d/R$ lalu kalikan $2\pi R\sin\delta$ [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk jangkauan sejauh seperempat keliling bumi ($d=10.007\text{ km}$, $\delta=90^\circ$), keliling lingkaran jangkauan adalah tepat satu keliling ekuator $40.030\text{ km}$ (jauh lebih kecil daripada $2\pi(10007)=62.876\text{ km}$!). Latihan: hitung keliling jangkauan untuk $d=2.000\text{ km}$.</p>
-  <h4>Batas Cakupan</h4><p>Hanya geometri jangkauan bola murni.</p>
-  <h4>Keterkaitan</h4><p>Menegaskan perbedaan geometri bola vs bidang datar.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung keliling jangkauan radar global dengan rumus datar $2\pi d$.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memutuskan kapan cukup memakai loxodrom tanpa merugikan bahan bakar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Di lintang rendah (|φ| kurang dari 15°) atau jarak kurang dari 500 nm, selisihnya sangat tipis.</li>
+    <li>Pada rute utara-selatan murni, selisihnya tepat nol.</li>
+    <li>Pada lintang menengah-tinggi dengan Δλ besar, ortodrom unggul mutlak.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selisih jarak ortodrom terhadap loxodrom kira-kira proporsional terhadap kuadrat Δλ dan kuadrat sin φ, sehingga melonjak drastis di lintang di atas 35° untuk rute timur-barat. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa jarak kasar s dan lintang tengah φ_m. 2. Hitung selisih s_lox − s_ort. 3. Jika penghematan kurang dari 1–5 nm, loxodrom praktis sudah memadai.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute Jakarta–Singapura (487,2 nm), s_lox dan s_ort identik sampai satu desimal km (902,4 km). Namun pada Amsterdam–Tokyo, selisihnya melonjak menjadi 831,9 nm (1.540,8 km)! Latihan: Jelaskan mengapa kapal pesisir pendek di Indonesia hampir selalu memakai haluan tetap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ambang ekonomis bahan bakar bergantung pada jenis kapal atau pesawat dan kondisi arus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyelesaikan pertimbangan efisiensi pada soal perencanaan pelayaran di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung tabel ortodrom rumit untuk pelayaran antarpulau sejauh 40 nm.</p>
   </details>
   <details>
-  <summary><h3>E. Hubungan sudut pertemuan dua meridian dengan selisih bujur</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Hubungan sudut pertemuan dua meridian dengan selisih bujur&rdquo; dalam rangkaian Gabungan Navigasi dan Geometri Sferis.</p>
+  <summary><h3>E. Ringkasan perbandingan sifat kedua lintasan</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum beda jarak, haluan, tampilan di peta Mercator, dan penggunaan praktis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan bahwa sudut antara dua lintasan meridian di kutub tepat sama dengan selisih bujur $\Delta\lambda$, dan tegak lurus di ekuator.</p>
-  <h4>Poin bahasan</h4><p>Sifat ortogonal jaringan koordinat lintang–bujur di seluruh bumi non-kutub.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut di Kutub Utara $= |\Delta\lambda|$; sudut potong paralel–meridian $= 90^\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan sifat ini sebagai uji logika geometri dasar ketika menyusun sketsa segitiga kutub [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dua pesawat yang terbang lurus ke Utara dari ($0^\circ, 10^\circ\text{ T}$) dan ($0^\circ, 40^\circ\text{ T}$) bertemu di Kutub Utara dengan sudut $30^\circ$. Latihan: jelaskan mengapa segitiga ini memiliki jumlah sudut $90^\circ+90^\circ+30^\circ=210^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Konsep fundamental bola bumi.</p>
-  <h4>Keterkaitan</h4><p>Jembatan transisi menuju bola langit pada Buku 24.</p>
-  <h4>Kesalahan umum</h4><p>Mengira sudut pertemuan dua meridian di kutub selalu bernilai nol.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 17: Protokol Pemeriksaan Rencana Lintasan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini merumuskan 5 gerbang verifikasi independen guna menjamin setiap perhitungan jarak, haluan, waypoint, dan ETA bebas kesalahan tanda, satuan, maupun logika.</p>
-  <details>
-  <summary><h3>A. Uji batas jarak $0 \le d \le \pi R$ dan simetri</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Uji batas jarak $0 \le d \le \pi R$ dan simetri&rdquo; dalam rangkaian Protokol Pemeriksaan Rencana Lintasan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan jarak tidak bernilai negatif, tidak melebihi $20.015\text{ km}$ ($10.800\text{ NM}$), dan sama saat titik dibalik.</p>
-  <h4>Poin bahasan</h4><p>Cek $d(A,B) = d(B,A)$; cek $d(A,A)=0$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Batas atas bumi: $\pi R \approx 20.015{,}09\text{ km}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tolak langsung setiap angka jarak yang melampaui setengah keliling bumi [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika jarak antara dua kota keluar $24.500\text{ km}$, pasti ada kesalahan satuan radian atau normalisasi $\Delta\lambda$. Latihan: identifikasi penyebab tiga hasil jarak mustahil.</p>
-  <h4>Batas Cakupan</h4><p>Hanya uji batas awal.</p>
-  <h4>Keterkaitan</h4><p>Gerbang pertama protokol audit rencana rute.</p>
-  <h4>Kesalahan umum</h4><p>Mengira jarak maksimum antar dua tempat di bumi adalah keliling penuh $40.030\text{ km}$.</p>
-  </details>
-  <details>
-  <summary><h3>B. Verifikasi silang jarak antara haversine dan vektor 3D</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Verifikasi silang jarak antara haversine dan vektor 3D&rdquo; dalam rangkaian Protokol Pemeriksaan Rencana Lintasan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan hasil jarak haversine terhadap metode produk titik $\arccos(\hat{r}_1\cdot\hat{r}_2)$ dalam toleransi $0{,}1\%$.</p>
-  <h4>Poin bahasan</h4><p>Dua formulasi berbeda menangkap galat ketik pada salah satu rumus.</p>
-  <h4>Definisi &amp; notasi</h4><p>$|d_{\text{hav}} - d_{\text{dot}}| \le 0{,}5\text{ km}$ untuk rute antarbenua.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan haversine sebagai metode utama dan produk titik sebagai pemeriksa akhir [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada rute Jakarta–Tokyo: keduanya menghasilkan $\approx 5.784\text{ km}$ dengan selisih kurang dari $0{,}1\text{ km}$. Latihan: jalankan uji silang untuk rute London–New York.</p>
-  <h4>Batas Cakupan</h4><p>Menggunakan jari-jari bola yang identik ($R=6.371\text{ km}$).</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan metode Bab 4/B dan 4/D.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan $R=6.371$ pada satu rumus dan $R=6.378$ pada rumus lain lalu panik melihat selisih.</p>
-  </details>
-  <details>
-  <summary><h3>C. Uji invarian Clairaut pada pasangan haluan awal–akhir</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Uji invarian Clairaut pada pasangan haluan awal–akhir&rdquo; dalam rangkaian Protokol Pemeriksaan Rencana Lintasan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memverifikasi keakuratan kedua haluan sekaligus memakai persamaan $\cos\phi_1\sin\theta_i = \cos\phi_2\sin\theta_f$.</p>
-  <h4>Poin bahasan</h4><p>Sensitif terhadap kesalahan tanda $\Delta\lambda$, salah urutan argumen `atan2`, dan salah konversi derajat/radian.</p>
-  <h4>Definisi &amp; notasi</h4><p>Residu $|\cos\phi_1\sin\theta_i - \cos\phi_2\sin\theta_f| \lt 0{,}001$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selalu cantumkan baris 'Cek Clairaut:' di bawah setiap pasangan haluan awal dan akhir [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada London–New York ($\phi_1=51{,}51^\circ, \theta_i=288{,}3^\circ, \phi_2=40{,}71^\circ, \theta_f=231{,}2^\circ$): $K_1\approx -0{,}5909$ dan $K_2\approx -0{,}6029$ (selisih karena pembulatan $0{,}1^\circ$ sudut — cek ulang presisi penuh memberi $-0{,}5914$ vs $-0{,}5914$!). Latihan: audit dua pasangan haluan Bab 13.</p>
-  <h4>Batas Cakupan</h4><p>Uji ini tidak membedakan arah utara vs selatan pada $\cos\theta$; tetap periksa kuadran secara visual.</p>
-  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 6/D.</p>
-  <h4>Kesalahan umum</h4><p>Meloloskan residu besar $0{,}05$ tanpa mengecek ulang ketepatan sudut.</p>
-  </details>
-  <details>
-  <summary><h3>D. Uji penjumlahan jarak waypoint dan batas loxodrom</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Uji penjumlahan jarak waypoint dan batas loxodrom&rdquo; dalam rangkaian Protokol Pemeriksaan Rencana Lintasan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan jumlah panjang seluruh segmen waypoint selalu sedikit di atas $d_O$ dan di bawah $d_L$.</p>
-  <h4>Poin bahasan</h4><p>Ketaksamaan wajib: $d_O \le \sum d_{\text{segmen}} \le d_L$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Selisih ideal untuk 6–10 waypoint hanya sekitar $0{,}05\%\text{–}0{,}3\%$ di atas $d_O$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika jumlah jarak segmen lebih kecil daripada $d_O$, pasti terdapat kesalahan koordinat waypoint [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada rute $5.570\text{ km}$ yang dibagi 6 segmen, total jarak segmen harus berada di kisaran $5.571\text{–}5.580\text{ km}$. Latihan: periksa tabel waypoint yang memberikan jumlah lebih kecil daripada ortodrom.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku pada bola sempurna.</p>
-  <h4>Keterkaitan</h4><p>Pengaman kualitas tabel rute Bab 10/E.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung panjang segmen memakai interpolasi linear alih-alih busur bola.</p>
-  </details>
-  <details>
-  <summary><h3>E. Daftar periksa akhir keselamatan dan akurasi navigasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Daftar periksa akhir keselamatan dan akurasi navigasi&rdquo; dalam rangkaian Protokol Pemeriksaan Rencana Lintasan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyatukan seluruh verifikasi menjadi 5 centang wajib sebelum menyerahkan rencana rute.</p>
-  <h4>Poin bahasan</h4><p>5 centang: (1) Tanda U/S/T/B & $\Delta\lambda$, (2) Batas jarak, (3) Uji silang haversine/vektor, (4) Cek Clairaut, (5) Cek UTC/zona waktu & batas es.</p>
-  <h4>Definisi &amp; notasi</h4><p>Semua 5 centang wajib Lulus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tampilkan tabel audit 5 baris di akhir dokumen rencana pelayaran/penerbangan [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebelum digunakan pada kajian kasus Bab 18, setiap rute wajib lulus seluruh 5 gerbang ini dengan catatan toleransi model bola ($0{,}5\%$). Latihan: jalankan daftar periksa 5 baris pada satu rute domestik.</p>
-  <h4>Batas Cakupan</h4><p>Catatan: rencana riil wajib menggunakan perangkat navigasi bersertifikat & data cuaca resmi.</p>
-  <h4>Keterkaitan</h4><p>Pintu mutu akhir sebelum kajian kasus Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Mengandalkan satu rumus saja tanpa uji silang saat merencanakan rute antarbenua.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan kedua jalur secara sistematis tanpa tertukar rumus.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jarak: ortodrom paling pendek; loxodrom selalu sama atau lebih panjang.</li>
+    <li>Haluan: ortodrom terus berubah; loxodrom konstan.</li>
+    <li>Peta Mercator: ortodrom melengkung ke kutub; loxodrom garis lurus.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Strategi navigasi modern memadukan keduanya: menentukan rute makro sebagai busur ortodrom lalu menjalankannya sebagai rangkaian kaki loxodrom pendek antar-waypoint. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan koordinat waypoint di atas ortodrom. 2. Hubungkan pasangan waypoint berurutan dengan loxodrom. 3. Bandingkan total kaki loxodrom terhadap ortodrom eksak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Memecah rute London–New York menjadi 6 kaki loxodrom sepanjang 500 nm menghasilkan total jarak hanya berselisih kurang dari 2 nm dari ortodrom murni. Latihan: Sebutkan 3 perbedaan utama ortodrom dan loxodrom dalam satu ringkasan poin.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas navigasi parabola atau lintasan minimum waktu dalam arus kuat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi konsep penghubung menuju peta proyeksi (Bab 9) dan tabel rute (Bab 10).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap segmen penghubung dua waypoint ortodrom harus selalu mengikuti rumus ortodrom ulang meskipun jaraknya sangat pendek.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian Kasus Penerbangan Antarbenua</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup mengintegrasikan seluruh keterampilan navigasi lingkaran besar—koordinat, jarak haversine, bantalan awal/akhir, titik puncak, waypoint slerp, waktu tiba UTC, dan audit 5 gerbang—pada satu rute nyata.</p>
+<summary><h2>Bab 9: Peta, Proyeksi, dan Representasi Lintasan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan mengapa bentuk jalur ortodrom berubah drastis pada proyeksi Mercator, Gnomonik, dan Polar Stereografik.</p>
   <details>
-  <summary><h3>A. Penetapan rute dan koordinat bandara utama</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Penetapan rute dan koordinat bandara utama&rdquo; dalam rangkaian Kajian Kasus Penerbangan Antarbenua.</p>
+  <summary><h3>A. Distorsi peta Mercator dan tampilan ortodrom</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan sifat konformal Mercator dan pelebaran skala lintang sebesar sec φ.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menetapkan parameter awal penerbangan langsung lintas lintang menengah dari Jakarta (CGK) menuju Tokyo (HND).</p>
-  <h4>Poin bahasan</h4><p>Koordinat bertanda: CGK ($-6{,}1256^\circ, +106{,}6558^\circ$), HND ($+35{,}5494^\circ, +139{,}7798^\circ$); offset UTC+7 dan UTC+9.</p>
-  <h4>Definisi &amp; notasi</h4><p>Selisih lintang $\Delta\phi=+41{,}6750^\circ$, selisih bujur $\Delta\lambda=+33{,}1240^\circ$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ubah seluruh koordinat ke radian presisi tinggi sebelum memulai perhitungan jarak dan haluan [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Kedua titik berada di belahan bujur Timur sehingga tidak melewati garis tanggal $\pm 180^\circ$, tetapi melintasi garis khatulistiwa dari selatan ke utara. Latihan: siapkan data serupa untuk rute Jakarta–London.</p>
-  <h4>Batas Cakupan</h4><p>Memakai koordinat referensi pusat bandara untuk pemodelan makro bola.</p>
-  <h4>Keterkaitan</h4><p>Membuka proyek puncak Buku 23.</p>
-  <h4>Kesalahan umum</h4><p>Memakai koordinat Jakarta Selatan sebagai positif $+6{,}13^\circ$ alih-alih negatif $-6{,}13^\circ$.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca mengapa rute Greenland tampak memutar di peta dinding kelas padahal terpendek.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mercator menjaga sudut lokal (konformal) tetapi mendistorsi luas di lintang tinggi.</li>
+    <li>Garis lurus di Mercator adalah loxodrom, bukan ortodrom.</li>
+    <li>Ortodrom selalu tampak melengkung menjauhi khatulistiwa.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada peta Mercator, faktor skala lokal membesar sebanding dengan sec φ = 1/cos φ, sehingga Greenland tampak hampir seukuran Afrika. Konsekuensinya, garis lurus visual di peta bukan jarak terpendek di bola. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan jarak visual di peta terhadap jarak hitung sferis. 2. Periksa lintang tempat kedua kota berada. 3. Ingat bahwa busur yang tampak lebih panjang di lintang tinggi bisa jauh lebih pendek secara fisik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada lintang 60°, faktor skala Mercator adalah sec(60°) = 2,00 (panjang membengkak 2 kali lipat, luas membengkak 4 kali lipat). Latihan: Hitung faktor pembesaran skala Mercator linear dan luas pada lintang 45° LU dan 70° LU.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan persamaan integral transformasi konformal Mercator dengan kalkulus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Meluruskan salah paham visual sebelum siswa membuat sketsa proyeksi Gnomonik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan penggaris di peta Mercator untuk mengukur jarak lintas samudra dengan satu skala khatulistiwa.</p>
   </details>
   <details>
-  <summary><h3>B. Menghitung jarak ortodrom vs loxodrom CGK–HND</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung jarak ortodrom vs loxodrom CGK–HND&rdquo; dalam rangkaian Kajian Kasus Penerbangan Antarbenua.</p>
+  <summary><h3>B. Proyeksi Gnomonik untuk perencanaan ortodrom</h3></summary>
+  <p><strong>Catatan:</strong> Memahami proyeksi sentral dari pusat bumi yang memetakan setiap lingkaran besar menjadi garis lurus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan jarak lingkaran besar ($d_O$) memakai haversine, memverifikasi dengan vektor 3D, serta membandingkannya terhadap loxodrom ($d_L$).</p>
-  <h4>Poin bahasan</h4><p>Evaluasi $a, \Delta\sigma, d_O$ dalam km dan NM; evaluasi meridional parts $\Delta\psi$ untuk $d_L$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Model bumi bulat rata-rata $R=6.371\text{ km}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Laporkan kedua jarak, selisih km, dan persentase penghematan ortodrom [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Hasil presisi penuh: $d_O\approx 5.784\text{ km}$ ($3.123\text{ NM}$); jarak loxodrom $d_L\approx 5.790\text{ km}$ ($3.126\text{ NM}$); ortodrom menghemat $\approx 6{,}5\text{ km}$ ($0{,}11\%$). Latihan: uji ulang nilai $d_O$ dengan produk titik vektor 3D.</p>
-  <h4>Batas Cakupan</h4><p>Belum memperhitungkan rute udara resmi (airways) atau deviasi cuaca.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 4 dan Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Melaporkan penghematan jarak terlalu besar akibat mencampurkan satuan km dan NM.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memanfaatkan peta Gnomonik untuk memetakan jalur ortodrom lalu memindahkannya ke peta Mercator.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik pandang proyeksi berada tepat di pusat bola bumi.</li>
+    <li>Semua lingkaran besar (termasuk ortodrom) tergambar sebagai garis lurus.</li>
+    <li>Tidak mampu memetakan seluruh belahan bumi dalam satu lembar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Proyeksi Gnomonik memproyeksikan titik permukaan bola dari pusat O ke bidang singgung. Karena bidang yang melalui O selalu memotong bidang singgung pada satu garis lurus, setiap ortodrom menjadi garis lurus di peta Gnomonik. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Plot titik awal A dan tujuan B pada peta Gnomonik. 2. Tarik satu garis lurus dari A ke B. 3. Baca koordinat titik-titik potong meridian setiap 5° atau 10° bujur. 4. Pindahkan koordinat tersebut ke peta Mercator untuk eksekusi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada peta Gnomonik Atlantik Utara, garis lurus London–New York terlihat memotong dekat pantai selatan Irlandia, melintasi selatan Greenland/Islandia menuju Newfoundland. Latihan: Jelaskan mengapa peta Gnomonik jarang dipakai sebagai peta kemudi langsung di anjungan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Distorsi sudut dan jarak sangat ekstrem di tepi peta sehingga tidak konformal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan cara grafis klasik bagi tabel waypoint numerik yang akan dibangun di Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca sudut haluan langsung dari peta Gnomonik menggunakan busur derajat biasa.</p>
   </details>
   <details>
-  <summary><h3>C. Menentukan haluan awal, haluan akhir, dan vertex</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menentukan haluan awal, haluan akhir, dan vertex&rdquo; dalam rangkaian Kajian Kasus Penerbangan Antarbenua.</p>
+  <summary><h3>C. Proyeksi Polar dan rute lintang tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali kemudahan pemetaan rute lintas Kutub Utara atau Selatan pada proyeksi azimuthal polar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung $\theta_i$, $\theta_f$, perubahan arah total, serta koordinat titik puncak (vertex) busur CGK–HND.</p>
-  <h4>Poin bahasan</h4><p>Evaluasi $\operatorname{atan2}$ untuk kedua arah, uji invarian Clairaut, dan cek apakah vertex berada di dalam segmen rute.</p>
-  <h4>Definisi &amp; notasi</h4><p>Target: $\theta_i, \theta_f, \Delta\theta, \phi_v$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Konfirmasi $\cos\phi_1\sin\theta_i = \cos\phi_2\sin\theta_f$ sebelum melanjutkan ke pembuatan waypoint [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Haluan awal dari CGK ke HND $\approx 034{,}3^\circ$ (Timur Laut); haluan tiba di HND $\approx 043{,}6^\circ$ (berbelok kanan $+9{,}3^\circ$). Karena kedua $\cos\theta \gt 0$, vertex utara ($\phi_v\approx 55{,}9^\circ\text{ U}$) berada di LUAR segmen rute (di utara Jepang). Latihan: hitung haluan awal rute pulang HND–CGK.</p>
-  <h4>Batas Cakupan</h4><p>Arah sejati (true heading), bukan track dengan koreksi angin silang.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 5, 6, dan 7.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan pesawat terbang melewati lintang $55{,}9^\circ\text{ U}$ tanpa mengecek tanda $\cos\theta_f$.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memvisualisasikan alasan penerbangan Eurasia–Amerika Utara melintasi wilayah Arktik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Meridian tergambar sebagai jari-jari lurus memancar dari kutub.</li>
+    <li>Paralel tergambar sebagai lingkaran konsentris.</li>
+    <li>Rute lintas kutub terlihat hampir lurus dan pendek.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada proyeksi azimuthal polar yang berpusat di Kutub Utara, simetri radial menghilangkan ilusi jarak panjang antar-meridian di lintang tinggi. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Letakkan kedua kota pada koordinat polar (r = fungsi kolintang, sudut = bujur). 2. Hubungkan secara dekat melintasi pusat kutub bila |Δλ| mendekati 180°. 3. Verifikasi jarak dengan rumus haversine.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rute Amsterdam (52,37° LU, 4,90° BT) ke Tokyo (35,68° LU, 139,77° BT) hanya berbeda bujur 134,87° sehingga sangat efisien memotong belahan Arktik sepanjang 9.292,3 km. Latihan: Gambarkan secara sketsa posisi London (0°), New York (74° BB), dan Tokyo (140° BT) di lingkaran kutub.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas batas politis jalur penerbangan kutub.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung pemahaman kajian kasus penerbangan antarbenua di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur bujur secara searah jarum jam tanpa memeriksa aturan pandangan dari atas Kutub Utara.</p>
   </details>
   <details>
-  <summary><h3>D. Menyusun tabel 5 waypoint sepanjang busur CGK–HND</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menyusun tabel 5 waypoint sepanjang busur CGK–HND&rdquo; dalam rangkaian Kajian Kasus Penerbangan Antarbenua.</p>
+  <summary><h3>D. Skala lokal dan distorsi jarak di peta</h3></summary>
+  <p><strong>Catatan:</strong> Memahami perbedaan skala utama (nominal) dan faktor skala lokal di luar titik/garis singgung peta.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membagi penerbangan menjadi 4 segmen seragam ($f=0; 0{,}25; 0{,}50; 0{,}75; 1{,}00$) memakai interpolasi slerp.</p>
-  <h4>Poin bahasan</h4><p>Menghitung koordinat 3 titik antara di atas Laut China Selatan dan Laut Filipina beserta jarak tiap segmen.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak per segmen $\approx 1.446\text{ km}$ ($781\text{ NM}$).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun tabel 5 baris lengkap dengan lintang, bujur, jarak kumulatif, dan haluan awal segmen [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Titik tengah ($f=0{,}50$) jatuh di sekitar ($15{,}3^\circ\text{ U}, 121{,}5^\circ\text{ T}$) — dekat Manila, Filipina! Bandingkan dengan titik tengah rata-rata aritmetika ($14{,}7^\circ\text{ U}, 123{,}2^\circ\text{ T}$) yang meleset lebih dari $160\text{ km}$. Latihan: tambah dua waypoint antara lagi pada $f=0{,}125$ dan $0{,}875$.</p>
-  <h4>Batas Cakupan</h4><p>Ilustrasi geometris tanpa batas FIR (Flight Information Region).</p>
-  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 10/B dan 10/E.</p>
-  <h4>Kesalahan umum</h4><p>Memakai rata-rata aritmetika lintang–bujur untuk membuat jadwal pelaporan posisi.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai skala lintang setempat di tepi peta Mercator secara benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Skala tepi peta Mercator berubah seiring naiknya lintang.</li>
+    <li>Ukur jarak pendek selalu menggunakan skala lintang tepat di samping jalur kapal.</li>
+    <li>1 menit lintang setempat ≈ 1 mil laut.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena jarak antar-paralel meregang seiring sec φ, navigator hanya boleh mengambil ukuran jangka dari garis lintang yang berhadapan langsung dengan segmen pelayaran. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan lintang rata-rata segmen pendek di peta. 2. Pindahkan bukaan jangka ke skala tepi kiri/kanan pada lintang tersebut. 3. Baca panjang dalam menit busur (mil laut).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bukaan jangka selebar 1 cm di dekat khatulistiwa dapat mewakili 60 nm, sedangkan bukaan 1 cm yang sama pada lintang 60° LU hanya mewakili sekitar 30 nm. Latihan: Jelaskan galat yang terjadi bila seorang navigator mengukur rute di dekat Islandia memakai skala khatulistiwa.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya akurat untuk pembacaan jarak grafis pada peta kertas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi praktik keselamatan penting saat melakukan pemeriksaan visual rute di Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur jarak pada peta Mercator menggunakan garis bujur bawah peta alih-alih garis lintang samping.</p>
   </details>
   <details>
-  <summary><h3>E. Estimasi waktu tempuh dan jadwal tiba UTC/lokal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Estimasi waktu tempuh dan jadwal tiba UTC/lokal&rdquo; dalam rangkaian Kajian Kasus Penerbangan Antarbenua.</p>
+  <summary><h3>E. Transfer waypoint dari peta Gnomonik ke Mercator</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum alur kolaboratif antara kedua jenis peta klasik untuk keselamatan navigasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung jadwal penerbangan pulang-pergi dengan laju jelajah $480\text{ knot}$ serta asumsi angin musiman $40\text{ knot}$ dari Barat.</p>
-  <h4>Poin bahasan</h4><p>Pemisahan perhitungan durasi terbang, konversi UTC, dan tampilan jam lokal Jakarta vs Tokyo.</p>
-  <h4>Definisi &amp; notasi</h4><p>Ground speed CGK–HND (angin ekor komponen) vs HND–CGK (angin sakal).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tampilkan waktu berangkat lokal, UTC, durasi terbang, UTC tiba, dan waktu tiba lokal secara berdampingan [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Tanpa angin, durasi dasar $3.123/480\approx 6{,}51\text{ jam}$ ($6\text{ jam } 30\text{ menit}$). Tambahan $30\text{ menit}$ untuk naik/turun memberi blok waktu $\approx 7\text{ jam}$. Berangkat 23.00 WIB (16.00 UTC) $\to$ tiba 23.00 UTC = 08.00 JST keesokan harinya. Latihan: hitung jam tiba bila ada angin sakal $40\text{ knot}$ pada penerbangan pulang.</p>
-  <h4>Batas Cakupan</h4><p>Estimasi skenario pendidikan, bukan jadwal resmi maskapai.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan penuh Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Salah mengurangkan selisih zona waktu sehingga mengira pesawat tiba lebih awal daripada waktu berangkat.</p>
-  </details>
-  <details>
-  <summary><h3>F. Audit akhir 5 gerbang dan transisi ke Buku 24</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Audit akhir 5 gerbang dan transisi ke Buku 24&rdquo; dalam rangkaian Kajian Kasus Penerbangan Antarbenua.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjalankan daftar periksa Bab 17 pada seluruh hasil CGK–HND serta mengarahkan transisi estafet menuju Astronomi Sferis (Buku 24).</p>
-  <h4>Poin bahasan</h4><p>Rekapitulasi akhir: domain tanda benar, $d_O=5.784\text{ km} \lt d_L=5.790\text{ km}$, residu Clairaut nol, vertex teridentifikasi di luar rute, UTC akurat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Seluruh 5 gerbang Bab 17 berstatus Lulus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tutup laporan kasus dengan catatan batas model bola ($\pm 0{,}3\%$–$0{,}5\%$) dan peta jembatan menuju koordinat langit Buku 24 [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Seluruh perhitungan utama CGK–HND lulus 5 gerbang verifikasi. Estafet berikutnya beralih dari permukaan bumi (lintang–bujur geografis) ke bola langit (horizon–ekuator, sudut waktu, dan penentuan arah kiblat dengan matahari) pada Buku 24. Latihan akhir: ulangi seluruh alur Bab 18 untuk rute antarbenua pilihan sendiri.</p>
-  <h4>Batas Cakupan</h4><p>Menutup tuntas ruang lingkup Buku 23 (Navigasi Lingkaran Besar).</p>
-  <h4>Keterkaitan</h4><p>Jembatan akhir menuju penutup cabang Trigonometri (Buku 24).</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan koordinat geografis bumi dan sudut waktu matahari secara campur aduk tanpa mengubah kerangka acuan.</p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menata urutan pemeriksaan saat memindahkan koordinat dari peta perencanaan ke peta kerja.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tentukan batas es atau gosong karang di peta Mercator.</li>
+    <li>Tandai garis lurus di peta Gnomonik dan cek apakah menabrak bahaya.</li>
+    <li>Salin titik koordinat per 5° bujur ke peta Mercator dan hubungkan dengan garis lurus loxodrom.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teknik gabungan Gnomonik-Mercator mengubah masalah kurva lengkung di bola menjadi serangkaian garis lurus mudah diikuti di anjungan kapal. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Plot A dan B di Gnomonik. 2. Ambil minimal 5–8 titik koordinat perantara. 3. Plot titik tersebut di Mercator. 4. Hitung ulang jarak & haluan tiap kaki secara numerik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute Tokyo–San Francisco (Δλ = 97,81°), memilih waypoint setiap 10° bujur menghasilkan 9 hingga 10 titik antara yang menjaga penyimpangan terhadap ortodrom eksak sangat kecil. Latihan: Urutkan empat langkah memindahkan rute kapal dari peta Gnomonik ke peta kerja Mercator.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Saat ini banyak diotomatisasi oleh ECDIS, namun prinsip kerjanya wajib dipahami untuk cadangan darurat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan pembangunan tabel rute numerik penuh pada Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin koordinat dengan tertukar bujur timur dan barat ketika melintasi meridian tanggal 180°.</p>
   </details>
 </details>
 
-<h2>Daftar Pustaka</h2>
-<ol>
-<li><strong>[S1]</strong> Van Brummelen, G. (2013). <em>Heavenly Mathematics: The Forgotten Art of Spherical Trigonometry</em>. Princeton University Press. ISBN 978-0-691-14892-2.</li>
-<li><strong>[S2]</strong> Smart, W. M., &amp; Green, R. M. (1977). <em>Textbook on Spherical Astronomy</em> (ed. 6). Cambridge University Press. ISBN 978-0-521-29180-4.</li>
-<li><strong>[S3]</strong> Bowditch, N. (2019). <em>The American Practical Navigator</em> (Pub. No. 9, ed. 2019). National Geospatial-Intelligence Agency (NGA).</li>
-<li><strong>[S4]</strong> Sinnott, R. W. (1984). Virtues of the Haversine. <em>Sky and Telescope</em>, 68(2), 159.</li>
-<li><strong>[S5]</strong> Todhunter, I. (1886). <em>Spherical Trigonometry for the Use of Colleges and Schools</em> (ed. 5). Macmillan and Co.</li>
-<li><strong>[S6]</strong> Snyder, J. P. (1987). <em>Map Projections&mdash;A Working Manual</em> (USGS Professional Paper 1395). U.S. Government Printing Office.</li>
-</ol>
+<details>
+<summary><h2>Bab 10: Menyusun Tabel Rute dan Titik Antara (Waypoints)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan prosedur sistematis untuk membagi satu ortodrom panjang menjadi daftar titik koordinat (waypoints), jarak tiap segmen, haluan, dan estimasi akumulasi jarak.</p>
+  <details>
+  <summary><h3>A. Interpolasi titik antara menurut pecahan jarak</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan rumus interpolasi bola (slerp) untuk menentukan posisi tepat pada fraksi f ∈ [0, 1].</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung koordinat titik antara pada sembarang persentase jarak tempuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Variabel fraksi f dari 0 (asal A) hingga 1 (tujuan B).</li>
+    <li>a = sin((1 − f)σ) / sin σ dan b = sin(fσ) / sin σ.</li>
+    <li>Ubah kembali vektor kartesian (x, y, z) ke (φ, λ).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Interpolasi sferis linear (slerp) menjamin setiap titik antara berada tepat di atas busur lingkaran besar AB dengan jarak tepat f·σ dari A. Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung jarak sudut σ. 2. Evaluasi bobot a dan b. 3. Hitung x = a cos φ₁ cos λ₁ + b cos φ₂ cos λ₂; y = a cos φ₁ sin λ₁ + b cos φ₂ sin λ₂; z = a sin φ₁ + b sin φ₂. 4. Kembalikan φ = atan2(z, √(x²+y²)) dan λ = atan2(y, x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Titik tengah (f = 0,5) pada rute London–New York menghasilkan koordinat sekitar (51,7° LU, 39,9° BB), jauh di utara garis lintang rata-rata (46,1° LU). Latihan: Jelaskan mengapa rata-rata linier ((φ₁+φ₂)/2, (λ₁+λ₂)/2) meleset jauh dari jalur ortodrom.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak terdefinisi jika σ = 0° atau tepat 180° (sin σ = 0).</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan metode paling seragam untuk membagi rute ke dalam segmen sama panjang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan interpolasi linear langsung pada lintang dan bujur sehingga jalur keluar jauh dari lingkaran besar.</p>
+  </details>
+  <details>
+  <summary><h3>B. Interpolasi waypoint per interval bujur tetap</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan lintang ortodrom φ pada bujur λ yang dipilih menggunakan titik puncak (vertex).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengisi tabel titik potong tiap 5° atau 10° bujur dengan satu rumus pendek.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gunakan koordinat vertex (φ_v, λ_v) dari Bab 7.</li>
+    <li>Rumus: tan φ = tan φ_v · cos(λ − λ_v).</li>
+    <li>Sangat populer dalam buku navigasi laut tradisional Bowditch.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada setiap meridian bujur λ, lintang titik di atas ortodrom memenuhi persamaan tangen tan φ = tan φ_v · cos(λ − λ_v). Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan φ_v dan λ_v telah diketahui akurat. 2. Pilih deret bujur λ tiap kelipatan 5° atau 10°. 3. Evaluasi φ = arctan(tan φ_v · cos(λ − λ_v)).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk rute London–New York dengan vertex (53,78° LU, 23,00° BB), tepat di bujur λ = 50° BB diperoleh tan φ = tan(53,78°) × cos(−27°) = 1,2166, sehingga φ = 50,58° LU. Latihan: Hitung lintang titik rute London–New York pada bujur 40° BB dan 60° BB.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kurang ideal untuk rute yang berjalan hampir utara-selatan karena jarak antar-waypoint menjadi terlalu renggang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan hasil Bab 7 langsung ke penyusunan tabel navigasi siap pakai.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memakai tanda negatif pada lintang belahan selatan saat mengonversi tan φ.</p>
+  </details>
+  <details>
+  <summary><h3>C. Memilih spasi segmen waypoint yang optimal</h3></summary>
+  <p><strong>Catatan:</strong> Menyeimbangkan beban kerja perubahan haluan terhadap ketepatan mendekati jarak minimum.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih jumlah segmen ideal agar selisih loxodrom bertingkat mendekati nol.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rute pendek (kurang dari 1.000 nm): 2–3 segmen sudah memadai.</li>
+    <li>Rute samudra (3.000–5.000 nm): segmen sekitar 300–500 nm atau tiap 5°–10° bujur.</li>
+    <li>Di sekitar vertex, perapat interval karena perubahan haluan paling cepat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemotongan busur ortodrom menjadi segmen loxodrom pendek sebesar 300–500 nm menjaga kehilangan efisiensi jarak di bawah 0,1%. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung total jarak s dan perubahan arah |ΔB|. 2. Pilih spasi sehingga perubahan haluan antar-kaki paling banyak 5°–8°. 3. Buat baris titik awal, waypoint, hingga tujuan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rute Tokyo–San Francisco (4.463,2 nm, |ΔB| = 68,9°) membutuhkan sekitar 9–10 waypoint dengan spasi ±450 nm sehingga setiap belokan haluan rata-rata hanya 6°–7°. Latihan: Usulkan jumlah segmen yang masuk akal untuk rute Sydney–Los Angeles (6.519,3 nm).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Keputusan operasional nyata tetap menyesuaikan titik laporan ATC atau posisi suar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah tabel rute yang terlalu padat maupun terlalu kasar pada Bab 14 dan Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi rute 5.000 nm hanya menjadi 2 kaki loxodrom sehingga efisiensi jalur terpendek hilang.</p>
+  </details>
+  <details>
+  <summary><h3>D. Struktur kolom tabel rencana pelayaran standar</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan kolom wajib: Nomor, Koordinat Waypoint, Jarak Segmen, Jarak Kumulatif, Sisa Jarak, dan Haluan Kaki.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun satu tabel navigasi lengkap yang siap dibaca di anjungan atau kokpit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sertakan lintang/bujur dalam format desimal maupun DM.</li>
+    <li>Kolom jarak segmen dan kumulatif memastikan jumlah akhir sama dengan total rute.</li>
+    <li>Kolom haluan kaki mencatat azimut loxodrom antar-waypoint berurutan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel rencana pelayaran baku memuat identitas titik, koordinat terverifikasi, jarak tiap kaki (leg), jarak kumulatif, sisa jarak (DTG), dan haluan loxodrom sejati antar-titik. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Masukkan koordinat seluruh waypoint terurut dari asal ke tujuan. 2. Hitung jarak dan haluan tiap pasangan berurutan (i ke i+1). 3. Jumlahkan jarak kumulatif dan pastikan cocok dengan jarak ortodrom.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute 3.008 nm yang terbagi atas 6 kaki sekitar 501 nm, pada titik ke-3 jarak kumulatif mencapai ~1.504 nm dan sisa jarak (DTG) tepat ~1.504 nm. Latihan: Sebutkan 5 kolom informasi minimum yang harus ada di tabel pelayaran.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum mencakup kolom ETA (Estimated Time of Arrival) yang dibahas di Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi format luaran standar untuk seluruh proyek studi kasus Bab 14 dan Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak mencantumkan jumlah total jarak kumulatif untuk uji konsistensi terhadap jarak langsung.</p>
+  </details>
+  <details>
+  <summary><h3>E. Memeriksa kesesuaian jumlah kaki loxodrom vs ortodrom</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan ketidaksamaan segitiga bola sebagai penguji integritas tabel waypoint.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi bahwa tidak ada waypoint yang melenceng jauh keluar jalur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Total panjang kaki loxodrom harus sedikit lebih besar daripada ortodrom murni.</li>
+    <li>Selisih wajar untuk spasi 500 nm biasanya kurang dari 0,1% hingga 0,2%.</li>
+    <li>Jika total jauh lebih besar (misal +5%), pasti ada salah ketik koordinat satu waypoint.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menurut sifat geodesik bola, jumlah panjang rangkaian garis hubung antar-waypoint pada ortodrom harus memenuhi s_ort ≤ Σ s_kaki dengan selisih mendekati nol bila partisi diperhalus. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan Σ s_kaki dengan s_ort. 2. Jika Σ s_kaki kurang dari s_ort, periksa galat pembulatan atau rumus jarak. 3. Jika kelebihan lebih dari 1%, periksa ulang koordinat tiap waypoint.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Apabila ortodrom London–New York adalah 3.007,8 nm dan hasil jumlah 6 kaki loxodrom adalah 3.009,1 nm (selisih +0,04%), tabel dinyatakan konsisten dan efisien. Latihan: Jika tabel rute menghasilkan total 2.980 nm padahal ortodrom eksaknya 3.008 nm, apa diagnosis kesalahan yang paling mungkin?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menguji apakah waypoint berada di daratan atau perairan dangkal (perlu overlay peta).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi prosedur audit utama pada Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil total kaki loxodrom yang lebih pendek daripada jarak ortodrom eksak akibat salah rumus.</p>
+  </details>
+  <details>
+  <summary><h3>F. Contoh tabel waypoint lengkap: London ke New York</h3></summary>
+  <p><strong>Catatan:</strong> Menampilkan satu contoh numerik utuh hasil interpolasi bujur dari Bab 10.B.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mereplikasi setiap baris tabel waypoint lintas samudra secara mandiri.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menggunakan vertex (53,78° LU, 23,00° BB).</li>
+    <li>Daftar titik antara setiap kelipatan 15° bujur dari −0,13° hingga −74,01°.</li>
+    <li>Mencatat haluan kaki yang bergeser halus dari barat-barat laut ke barat daya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penerapan lengkap rumus tan φ = tan φ_v cos(λ − λ_v) menghasilkan koridor jalur terpendek melewati selatan Islandia menuju pesisir timur Kanada dan New York. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi φ untuk λ = −15°, −30°, −45°, −60°. 2. Hitung jarak haversine dan haluan loxodrom untuk 5 segmen. 3. Verifikasi total jarak dan perubahan haluan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Titik perantara utama meliputi (−15°: 53,2° LU), (−30°: 53,6° LU), (−45°: 52,0° LU), dan (−60°: 47,4° LU), memperlihatkan jelas puncak busur terjadi di antara bujur 15° BB dan 30° BB sebelum turun menuju New York (40,7° LU). Latihan: Tambahkan satu waypoint tambahan pada bujur 23° BB (vertex) dan hitung jaraknya dari titik −15°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jalur udara nyata dapat bergeser sedikit mengikuti Organized Track System (NAT-OTS) Atlantik Utara.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi prototipe langsung bagi kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan titik puncak di dalam daftar waypoint saat melewati wilayah lintang tertinggi.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 11: Kesalahan Umum dan Diagnosis Galat Navigasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah lima sumber galat paling sering muncul dalam perhitungan jarak serta haluan lingkaran besar agar pembaca mampu mendeteksinya secara dini.</p>
+  <details>
+  <summary><h3>A. Salah satuan derajat dan radian pada kalkulator</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis dampak memasukkan nilai derajat langsung ke mode radian dan sebaliknya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali dan memperbaiki keluaran jarak atau haluan yang tidak masuk akal akibat salah mode sudut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala khas: nilai jarak negatif, di luar [0, 20.015] km, atau nol semu.</li>
+    <li>Pencegahan: selalu tulis label satuan (° atau rad) pada setiap baris langkah kerja.</li>
+    <li>Uji cepat: bandingkan dengan aturan 60 nm/derajat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Galat mode sudut adalah penyebab kegagalan komputasi paling umum. Setiap fungsi trigonometri standar pada perangkat lunak membutuhkan masukan radian (rad = deg × π/180). Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa mode DEG/RAD sebelum evaluasi pertama. 2. Lakukan uji sanity sin(30°) = 0,5000. 3. Pastikan sudut pusat σ berada di antara 0 dan π radian.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk Jakarta–Singapura dengan Δφ = 7,55°, bila dimasukkan langsung sebagai 7,55 rad (≈ 432,6°) ke rumus haversine, hasil jarak meleset menjadi ribuan kilometer yang sama sekali tidak wajar. Latihan: Sebutkan satu uji cepat untuk memastikan kalkulator atau lembar kerja sedang berada dalam mode derajat atau radian.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas galat satuan sudut; tidak membahas bug tipe data floating-point bahasa pemrograman tertentu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat disiplin verifikasi yang dimulai di Bab 1.F.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap fungsi SIN/COS pada spreadsheet otomatis menerima nilai derajat.</p>
+  </details>
+  <details>
+  <summary><h3>B. Kesalahan tanda belahan bumi (LS dan BB)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan dampak melupakan tanda negatif pada lintang selatan atau bujur barat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi tertukarnya tanda lintang/bujur dengan memetakan rute kasar di kepala.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menukar −6,2° menjadi +6,2° memindahkan Jakarta ke utara khatulistiwa.</li>
+    <li>Menukar −74,0° menjadi +74,0° memindahkan New York ke Samudra Hindia.</li>
+    <li>Uji selisih lintang kasar mencegah galat belahan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konvensi tanda baku (+LU/−LS dan +BT/−BB) wajib diterapkan seragam di seluruh variabel sebelum evaluasi trigonometri. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis tabel koordinat bertanda lengkap di baris pertama. 2. Cek kuadran geografis masing-masing kota (NW, NE, SW, SE). 3. Uji apakah selisih lintang sesuai jarak selatan-utara sebenarnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika Sydney (−33,87°) keliru ditulis +33,87° untuk rute ke Los Angeles (+34,05°), jarak turun drastis dari 12.073,7 km menjadi hanya ~8.260 km (hampir sama dengan Tokyo–San Francisco!). Latihan: Jelaskan bagaimana perubahan tanda bujur dari −0,13° menjadi +0,13° memengaruhi jarak London–New York.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup koreksi kesalahan penulisan basis koordinat (datum shift).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah kekeliruan input dari Bab 2 sebelum masuk ke rumus Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin huruf 'S' atau 'W' tetapi membuang tanda negatif ketika mengetik angka ke kalkulator.</p>
+  </details>
+  <details>
+  <summary><h3>C. Melupakan penyesuaian meridian tanggal 180°</h3></summary>
+  <p><strong>Catatan:</strong> Membedah kesalahan rute memutar bumi akibat tidak menormalisasi Δλ ke rentang [−180°, +180°].</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu langsung menangkap kasus |Δλ| lebih dari 180° dan mengoreksinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rute lintas Samudra Pasifik hampir selalu melintasi meridian 180°.</li>
+    <li>Normalisasi Δλ: tambah atau kurang 360° hingga masuk rentang [−180°, +180°].</li>
+    <li>Periksa apakah arah awal mengarah ke Pasifik (bukan memutar lewat Eurasia).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan penyeberangan antimeridian tidak selalu merusak hasil jarak (karena cos Δλ simetris), namun membalikkan tanda haluan awal sehingga pesawat atau kapal berangkat ke arah sebaliknya! Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung Δλ = λ₂ − λ₁. 2. Uji kondisi |Δλ| ≤ 180°. 3. Jika gagal, geser ±360° hingga terpenuhi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute Tokyo (+139,77°) ke San Francisco (−122,42°), tanpa koreksi Δλ = −262,19°, sehingga sin(Δλ) bertanda positif dan fungsi haluan dapat mengarah terbalik atau memberi urutan waypoint melewati Eropa. Dengan koreksi, Δλ = +97,81° ke timur. Latihan: Koreksi selisih bujur mentah +250,5° dan −215,0° agar berada pada rentang terpendek.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada rumus haluan dan interpolasi waypoint; jarak haversine tetap tahan terhadap pergeseran 360°.</p>
+  <h4>Keterkaitan</h4>
+  <p>Langsung terkait dengan Bab 2.C dan Bab 5.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap hasil jarak benar otomatis menjamin arah awal juga benar tanpa menguji Δλ.</p>
+  </details>
+  <details>
+  <summary><h3>D. Kekeliruan membaca haluan kuadran dan atan2</h3></summary>
+  <p><strong>Catatan:</strong> Menangani kesalahan penempatan kuadran II/III/IV saat mengonversi sudut lancip ke format tiga angka.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendiagnosis dan memperbaiki kesalahan 180° atau pencerminan terhadap sumbu Utara-Selatan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi arctan biasa tidak pernah membedakan kuadran I dari III maupun II dari IV.</li>
+    <li>Kesalahan menukar argumen atan2(x, y) menghasilkan cerminan terhadap garis 045°.</li>
+    <li>Lupa menambahkan 360° pada keluaran negatif menimbulkan haluan −71° yang tidak baku.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap azimut sejati wajib berada dalam rentang [000°, 360°). Pengujian tanda komponen timur (y) dan utara (x) adalah kunci verifikasi kuadran. Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa tanda x (utara + / selatan −) dan y (timur + / barat −). 2. Cocokkan kuadran fisik dengan arah mata angin. 3. Pastikan hasil akhir dalam [000°, 360°).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari London ke New York, x bernilai positif (lintasan melengkung sedikit ke utara!) dan y bernilai negatif (bergerak ke barat), sehingga arah wajib di kuadran IV (270°–360°, eksak 288,3°). Jika hasil tertulis 108,3°, pasti tanda x dan y terbalik! Latihan: Tentukan kuadran arah yang benar apabila x negatif dan y positif.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup konversi haluan sejati ke magnetik (lihat Bab 3.A).</p>
+  <h4>Keterkaitan</h4>
+  <p>Melindungi akurasi latihan haluan Bab 5, Bab 6, dan Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil sudut 108° saat kapal seharusnya berlayar ke arah barat.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pembulatan dini pada langkah antara</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana membulatkan sin/cos terlalu awal mengacaukan jarak hingga puluhan kilometer.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan aturan presisi minimum 6 angka di belakang koma untuk langkah antara.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Di dekat puncak gelombang cos σ ≈ 1, selisih 0,001 mengubah jarak hingga 280 km!</li>
+    <li>Pertahankan minimal 6–8 desimal pada seluruh nilai trigonometri antara.</li>
+    <li>Bulatkan hasil akhir saja sesuai keperluan operasional (misal 0,1 nm atau 0,1°).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sensitivitas turunan fungsi invers arccos(u) membesar tak terbatas saat |u| mendekati 1 (du = −sin σ dσ), sehingga pembulatan kecil di langkah antara berakibat fatal pada jarak pendek. Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Simpan semua variabel antara di memori kalkulator atau sel spreadsheet penuh. 2. Gunakan haversine agar tidak peka terhadap pembulatan kecil. 3. Bulatkan hanya pada baris laporan akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika cos σ sebenarnya 0,9995 (σ ≈ 1,81° ≈ 201 km) dibulatkan menjadi 1,000, maka hasil jarak runtuh menjadi 0 km (galat 100%!). Latihan: Hitung selisih jarak sudut akibat mengubah cos σ dari 0,990 ke 0,995.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas analisis galat floating-point IEEE 754 secara formal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi aturan teknis wajib bagi seluruh latihan hitung manual di Bab 12–14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan nilai antara sin φ dan cos Δλ menjadi hanya dua angka desimal.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 12: Latihan Terstruktur: Perhitungan Jarak Lingkaran Besar</h2></summary>
+<p><strong>Catatan:</strong> Bab latihan ini menyajikan lima set perhitungan jarak berjenjang dari rute regional pendek hingga lintas samudra beserta kunci jawaban terverifikasi.</p>
+  <details>
+  <summary><h3>A. Latihan rute domestik dan regional Asia Tenggara</h3></summary>
+  <p><strong>Catatan:</strong> Melatih haversine pada jarak pendek di sekitar khatulistiwa dengan konversi kilometer dan mil laut.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung jarak pendek lintas laut dengan presisi hingga 0,1 nm.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rute 1: Jakarta (−6,20°, 106,80°) ke Singapura (1,35°, 103,82°).</li>
+    <li>Rute 2: Singapura (1,35°, 103,82°) ke Hong Kong (22,32°, 114,17°).</li>
+    <li>Bandingkan hasil eksak terhadap estimasi cepat 60 nm/derajat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada lintang rendah sekitar khatulistiwa, faktor cos φ mendekati 1 sehingga perhitungan estimasi cepat bekerja sangat akurat. Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung Δφ dan Δλ dalam radian. 2. Evaluasi nilai a dan σ via haversine. 3. Konversi ke nm dan km. 4. Bandingkan dengan kunci.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rute Singapura ke Hong Kong menghasilkan σ = 23,26°, jarak 2.586,4 km (1.396,6 nm). Latihan: Verifikasi jarak Jakarta–Singapura (902,4 km / 487,2 nm) dan hitung selisihnya terhadap estimasi Pythagoras datar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Koordinat berupa titik referensi pusat kota, bukan koordinat ambang landasan atau pelabuhan spesifik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memantapkan penguasaan rumus Bab 4 sebelum berpindah ke rute lintas samudra.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan faktor 1,609 km untuk mengonversi mil laut ke kilometer.</p>
+  </details>
+  <details>
+  <summary><h3>B. Latihan rute lintas Atlantik Utara</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung jarak lintas samudra dengan beda lintang dan bujur besar pada lintang menengah-tinggi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji konsistensi hukum kosinus terhadap haversine pada rute antarbenua.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rute utama: London (51,51° LU, 0,13° BB) ke New York (40,71° LU, 74,01° BB).</li>
+    <li>Uji balik dari New York ke London untuk memverifikasi simetri.</li>
+    <li>Bandingkan dengan jarak loxodrom.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rute Atlantik Utara merupakan contoh klasik efisiensi ortodrom karena berada di lintang 40°–54° LU dengan bentang bujur lebih dari 70°. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah koordinat menjadi bertanda. 2. Hitung Δλ = −73,88°. 3. Evaluasi jarak haversine dan hukum kosinus. 4. Catat selisihnya terhadap loxodrom.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jarak ortodrom London–New York adalah 5.570,5 km (3.007,8 nm, σ = 50,10°), selisih kurang dari 0,01 km antara metode kosinus dan haversine. Latihan: Hitung estimasi penghematan jarak absolut jika dibandingkan loxodrom sepanjang 5.794,4 km (3.128,7 nm).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memperhitungkan rute udara terjadwal harian (North Atlantic Tracks).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan numerik bagi kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan bujur New York sebagai positif sehingga jarak melesat ke atas 11.000 km.</p>
+  </details>
+  <details>
+  <summary><h3>C. Latihan rute lintas Pasifik dan antimeridian 180°</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung jarak dua rute panjang yang memotong garis penanggalan internasional.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menormalisasi Δλ lintas 180° tanpa galat tanda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rute 1: Tokyo (35,68° LU, 139,77° BT) ke San Francisco (37,77° LU, 122,42° BB).</li>
+    <li>Rute 2: Sydney (33,87° LS, 151,21° BT) ke Los Angeles (34,05° LU, 118,24° BB).</li>
+    <li>Periksa apakah rute kedua melintasi khatulistiwa.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyeberangan meridian 180° mengharuskan konversi Δλ ke busur minor ≤ 180° sebelum mencari haluan dan waypoint. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung Δλ mentah lalu sesuaikan ±360°. 2. Hitung jarak sudut σ dan s. 3. Bandingkan dengan separuh keliling bumi (20.015 km).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jarak Sydney–Los Angeles mencapai σ = 108,58°, s = 12.073,7 km (6.519,3 nm). Latihan: Verifikasi jarak Tokyo–San Francisco sebesar 8.265,8 km (4.463,2 nm) menggunakan kedua rumus Bab 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Model bola mengabaikan selisih elipsoid sekitar ±35–50 km pada rute di atas 10.000 km.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji ketangguhan konvensi tanda dari Bab 2.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur jarak lintas barat dan lintas timur saat menyusun estimasi bahan bakar.</p>
+  </details>
+  <details>
+  <summary><h3>D. Latihan rute belahan bumi selatan (Samudra Hindia)</h3></summary>
+  <p><strong>Catatan:</strong> Menguji kelancaran komputasi ketika kedua lintang bernilai negatif (LS).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung jarak antarbenua di belahan selatan tanpa terganggu tanda negatif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rute utama: Cape Town (33,92° LS, 18,42° BT) ke Perth (31,95° LS, 115,86° BT).</li>
+    <li>Perhatikan bahwa kedua suku sin φ₁ dan sin φ₂ negatif sehingga hasil kalinya positif.</li>
+    <li>Bandingkan efisiensi ortodrom terhadap loxodrom.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rute Cape Town–Perth pada lintang 32°–34° LS sangat menggambarkan manfaat ortodrom di Samudra Hindia Selatan yang sering dibatasi lintang es. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Masukkan φ₁ = −33,92° dan φ₂ = −31,95°. 2. Hitung jarak haversine. 3. Hitung penghematan jarak terhadap loxodrom.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jarak ortodrom Cape Town–Perth adalah 8.697,9 km (4.696,5 nm), sedangkan loxodromnya 9.095,4 km (4.911,1 nm), memberi penghematan 397,5 km (214,6 nm). Latihan: Hitung persentase penghematan jarak pada rute tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jalur pelayaran selatan nyata perlu menghindari zona es musim dingin di bawah 45° LS.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan analisis rute gabungan (composite sailing) pada Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus tanda negatif pada kedua lintang lalu mengira jaraknya berbeda (sebenarnya sama, namun arah haluan terbalik!).</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan deteksi jarak ekstrem dan uji antipodal</h3></summary>
+  <p><strong>Catatan:</strong> Menguji rumus pada pasangan titik sangat dekat maupun hampir berseberangan bumi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih varian haversine/atan2 yang tepat untuk ekstrem jarak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kasus dekat: dua pelampung berjarak kurang dari 2 km.</li>
+    <li>Kasus hampir antipodal: selisih lintang dan bujur hampir (0°, 180°).</li>
+    <li>Verifikasi kestabilan angka pada keduanya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengujian di kedua titik ekstrem memastikan metode komputasi tidak mengalami division by zero maupun domain error arccos. Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jalankan rumus pada pasangan titik selisih 0,01°. 2. Jalankan pada pasangan berjarak hampir 180°. 3. Bandingkan keluaran haversine vs Vincenty sferis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Antara (0,00°, 100,00°) dan (0,01°, 100,01°), haversine memberi σ = 0,01414° atau jarak 1,57 km tanpa kehilangan presisi. Latihan: Tentukan jarak antara (6,20° LS, 106,80° BT) dan antipoda dekatnya (6,15° LU, 73,25° BB).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kalkulus galat floating-point tingkat lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup paket latihan jarak sebelum beralih ke paket latihan arah di Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan hukum kosinus sederhana pada dua titik yang berjarak hanya beberapa ratus meter.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 13: Latihan Terstruktur: Haluan Awal, Haluan Akhir, dan Vertex</h2></summary>
+<p><strong>Catatan:</strong> Bab latihan ini memfokuskan keterampilan menghitung azimut keberangkatan, kedatangan, perubahan total arah, serta koordinat titik puncak.</p>
+  <details>
+  <summary><h3>A. Latihan haluan awal lintas kuadran</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung arah berangkat menggunakan atan2 pada keempat kuadran geografis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan haluan awal tiga angka dengan akurasi ±0,1°.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kuadran I: Singapura ke Hong Kong.</li>
+    <li>Kuadran II: Cape Town ke Perth.</li>
+    <li>Kuadran IV: London ke New York dan Jakarta ke Singapura.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penggunaan atan2(y, x) dengan normalisasi modulo 360° memastikan seluruh kuadran ditangani tanpa aturan percabangan manual. Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung Δλ terpendek bertanda. 2. Evaluasi y dan x dalam radian. 3. Hitung deg(atan2(y, x)) dan normalisasi ke [0°, 360°).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari Singapura (1,35°, 103,82°) ke Hong Kong (22,32°, 114,17°), diperoleh haluan awal 24,9° (kuadran I). Latihan: Verifikasi haluan awal London–New York (288,3°) dan Cape Town–Perth (120,7°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan haluan sejati; belum dikoreksi variasi magnetik kompas lokal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi kemampuan jarak Bab 12 untuk merencanakan arah keberangkatan nyata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengembalikan hasil −71,7° alih-alih 288,3°.</p>
+  </details>
+  <details>
+  <summary><h3>B. Latihan haluan akhir dan total perputaran</h3></summary>
+  <p><strong>Catatan:</strong> Mempraktikkan metode balik (resiprokal θ_BA) dan menghitung total perubahan haluan ΔB.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan arah kedatangan dan seberapa besar kapal harus membelok sepanjang rute.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gunakan rute Amsterdam–Tokyo, Tokyo–San Francisco, dan Cape Town–Perth.</li>
+    <li>Tentukan tanda belok (kanan + atau kiri −).</li>
+    <li>Bandingkan |ΔB| terhadap panjang rute.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Haluan akhir θ_akhir = (θ_BA + 180°) mod 360° memberi sudut tepat saat tiba di tujuan. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung θ_awal dari A ke B. 2. Hitung θ_BA dari B ke A. 3. Putar 180° menjadi θ_akhir. 4. Hitung selisih ΔB dalam [−180°, +180°].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rute Amsterdam–Tokyo memiliki θ_awal = 35,4° dan θ_akhir = 154,2° sehingga total belokan ke kanan mencapai +118,8°! Latihan: Hitung θ_akhir dan ΔB untuk rute Cape Town–Perth.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum memasukkan koreksi angin samping (drift angle) bagi pesawat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi input utama penentuan jumlah waypoint pada Bab 10.C dan Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap belokan sebesar 118,8° pada rute Amsterdam–Tokyo sebagai kesalahan hitung karena terlalu besar.</p>
+  </details>
+  <details>
+  <summary><h3>C. Latihan verifikasi dengan invariansi Clairaut</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan relasi cos φ₁ sin θ_awal = cos φ₂ sin θ_akhir untuk mengaudit jawaban sendiri.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa keabsahan pasangan haluan awal dan akhir dalam hitungan detik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hitung K₁ = cos φ₁ sin θ_awal.</li>
+    <li>Hitung K₂ = cos φ₂ sin θ_akhir.</li>
+    <li>Pastikan |K₁ − K₂| kurang dari 0,002.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena setiap lingkaran besar memiliki nilai Clairaut konstan sepanjang lintasan, setiap kesalahan hitung sudut dapat segera terungkap. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ambil θ_awal dan θ_akhir hasil Bab 13.A–B. 2. Hitung K₁ dan K₂. 3. Jika berbeda, telusuri kembali Δλ atau tanda lintang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute Amsterdam–Tokyo, cos(52,37°) sin(35,4°) = 0,3536 dan cos(35,68°) sin(154,2°) = 0,3536 (cocok penuh!). Latihan: Audit kebenaran haluan rute Sydney–Los Angeles (θ_awal = 60,9°, θ_akhir = 61,2°) menggunakan invariansi Clairaut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Invariansi ini hanya menguji besaran sinus, bukan membedakan arah utara-selatan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alat verifikasi cepat dalam ujian maupun pemeriksaan Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan cosinus haluan alih-alih sinus haluan dalam rumus Clairaut.</p>
+  </details>
+  <details>
+  <summary><h3>D. Latihan menentukan koordinat vertex</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung (φ_v, λ_v) dari beberapa rute lintang menengah dan memastikan apakah vertex internal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan lintang paling ekstrem sebuah rute antarbenua.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hitung cos φ_v = |cos φ₁ sin θ_awal|.</li>
+    <li>Hitung Δλ_v = arccos(tan φ₁ / tan φ_v).</li>
+    <li>Tentukan posisi vertex terhadap rentang bujur asal dan tujuan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik puncak (vertex) merupakan batas tertinggi lengkungan ortodrom yang wajib diperiksa terhadap jalur es atau larangan terbang kutub. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan apakah vertex internal (tanda cos θ_awal berlawanan dengan cos θ_akhir). 2. Evaluasi φ_v dan λ_v. 3. Verifikasi bujur berada di antara λ₁ dan λ₂.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk rute Amsterdam–Tokyo (φ₁ = 52,37°, θ_awal = 35,4°), cos φ_v = 0,3536 sehingga φ_v = 69,3° LU (di atas Lingkaran Arktik!). Latihan: Tentukan apakah vertex rute Jakarta–Singapura terletak di dalam atau di luar segmen perjalanan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pada rute di dekat khatulistiwa, vertex berada di luar segmen dengan inklinasi kecil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Langsung menentukan apakah pelayaran gabungan diperlukan pada soal cerita Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak memeriksa arah timur/barat ketika menjumlahkan Δλ_v ke λ₁.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan menaksir arah dari konvergensi meridian</h3></summary>
+  <p><strong>Catatan:</strong> Melatih kemampuan memperkirakan perubahan haluan cepat tanpa kalkulator penuh.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menebak besar ΔB secara kasar untuk menguji hasil presisi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gunakan rumus pendekatan ΔB ≈ Δλ·sin(φ_m).</li>
+    <li>Bandingkan estimasi terhadap nilai eksak Bab 13.B.</li>
+    <li>Identifikasi kasus di mana aproksimasi kurang akurat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Estimasi konvergensi meridian memberi pengecekan intuitif terhadap efek lengkungan bumi pada setiap rute timur-barat. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung lintang tengah φ_m = (φ₁ + φ₂)/2. 2. Kalikan |Δλ| dengan |sin φ_m|. 3. Bandingkan dengan |ΔB| eksak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute Tokyo–San Francisco (φ_m ≈ 36,7°, Δλ = 97,8°), taksiran ΔB ≈ 97,8° × 0,598 ≈ 58,5° (hasil eksak 68,9°, cukup dekat untuk uji kewajaran!). Latihan: Taksir konvergensi rute Surabaya–Makassar (Δλ = 6,68°, φ_m ≈ −6,2°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aproksimasi menjadi makin kasar untuk Δλ sangat besar (di atas 90°).</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi intuisi navigasi praktis sebelum masuk ke soal cerita utuh Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan bahwa di belahan selatan arah belokan berlawanan dengan belahan utara.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Soal Cerita Rencana Pelayaran Terpadu</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan lima skenario pelayaran samudra yang menggabungkan jarak, haluan, titik puncak, pelayaran gabungan, dan efisiensi terhadap loxodrom.</p>
+  <details>
+  <summary><h3>A. Skenario kapal kargo lintas Atlantik Utara</h3></summary>
+  <p><strong>Catatan:</strong> Merencanakan rute dari pelabuhan Eropa Barat ke Amerika Utara dengan pertimbangan jarak vs cuaca.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengevaluasi penghematan jarak dan menentukan titik antara penting.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Asal London/Southampton sekitar (51,51°, −0,13°) ke New York (40,71°, −74,01°).</li>
+    <li>Hitung jarak ortodrom vs loxodrom dan selisih jam pada laju 18 knot.</li>
+    <li>Identifikasi perlunya pengawasan es di selatan Greenland.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam pelayaran dagang, penghematan jarak 120 nm pada kecepatan 18 knot memangkas waktu layar hampir 7 jam beserta konsumsi bahan bakar harian yang signifikan. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung s_ort dan s_lox. 2. Hitung penghematan waktu Δt = Δs / V. 3. Periksa lintang tertinggi (vertex).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rute London–New York menghemat 3.128,7 − 3.007,8 = 120,9 nm; pada kecepatan 18 knot menghemat 6,7 jam pelayaran. Latihan: Jika konsumsi bahan bakar kapal 40 ton/hari, taksir berapa ton bahan bakar yang dihemat per pelayaran.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan kecepatan konstan tanpa pengaruh angin dan arus Gulf Stream.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan hasil Bab 8, Bab 10, dan Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan efek arus laut berlawanan yang terkadang membuat jalur sedikit lebih panjang lebih cepat ditempuh.</p>
+  </details>
+  <details>
+  <summary><h3>B. Skenario kapal laut dibatasi batas es lintang selatan</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan pelayaran gabungan (composite sailing) pada rute Cape Town ke Perth.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan jarak ortodrom murni, gabungan, dan loxodrom.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rute Cape Town (−33,92°, 18,42°) ke Perth (−31,95°, 115,86°).</li>
+    <li>Batas lintang es aman misalnya φ_max = −40° LS.</li>
+    <li>Hitung perbandingan ketiga opsi lintasan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pelayaran gabungan di Samudra Hindia Selatan adalah contoh klasik buku ajar Bowditch untuk menghindari badai Roaring Forties dan gunung es. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa vertex ortodrom murni (apakah melebihi −40° LS). 2. Hitung dua kaki ortodrom menuju/dari paralel −40° LS. 3. Hitung panjang segmen paralel di −40° LS dan jumlahkan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Vertex ortodrom murni Cape Town–Perth mencapai sekitar 44,5° LS; bila dibatasi pada 40° LS, kapal terhindar dari zona berisiko tinggi sembari tetap lebih singkat dibandingkan loxodrom penuh (4.911,1 nm). Latihan: Sebutkan dua alasan keselamatan mengapa nakhoda memilih pelayaran gabungan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Batas es musiman berubah setiap bulan dan perlu peta cuaca terkini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan rumus Bab 7.D secara langsung pada skenario dunia nyata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tetap memakai ortodrom murni ketika lintang puncak berada jauh di dalam zona peringatan es.</p>
+  </details>
+  <details>
+  <summary><h3>C. Skenario pelayaran antarpulau Nusantara</h3></summary>
+  <p><strong>Catatan:</strong> Memutuskan secara rasional kapan memakai loxodrom saja pada rute jarak pendek-menengah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan secara numerik bahwa haluan tetap sudah optimal di dekat khatulistiwa.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rute Surabaya–Makassar (418,3 nm) dan Jakarta–Singapura (487,2 nm).</li>
+    <li>Bandingkan selisih jarak terhadap kesalahan kemudi dan arus lokal.</li>
+    <li>Buat rekomendasi rute praktis.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Di kepulauan khatulistiwa seperti Indonesia, selisih ortodrom terhadap loxodrom lebih kecil daripada lebar koridor alur laut kepulauan (ALKI). Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung jarak ortodrom dan loxodrom. 2. Bandingkan Δs terhadap toleransi navigasi harian (±1–2 nm). 3. Rekomendasikan haluan tetap sederhana.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute Jakarta–Singapura, jarak ortodrom dan loxodrom sama-sama 487,2 nm (selisih kurang dari 0,05 nm), sehingga pelayaran memakai segmen loxodrom pendek menghindari pulau-pulau Selat Bangka dan Karimata. Latihan: Jelaskan mengapa penentuan jarak di Selat Malaka lebih didominasi peta batimetri daripada rumus ortodrom.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada pemilihan metode matematis, bukan aturan lalu lintas laut (TSS).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempertegas kriteria praktis Bab 8.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan perhitungan vertex untuk pelayaran antarpulau jarak 400 nm di lintang rendah.</p>
+  </details>
+  <details>
+  <summary><h3>D. Skenario rute penyeberangan Samudra Pasifik</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan pelintasan antimeridian 180°, pergantian tanggal, dan rencana waypoint.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun urutan bujur yang kontinu saat melewati 180° BT/BB.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rute Tokyo (139,77° BT) menuju San Francisco (122,42° BB).</li>
+    <li>Catat urutan bujur: 140° BT → 160° BT → 180° → 160° BB → 140° BB → 122,4° BB.</li>
+    <li>Pastikan tidak ada loncatan indeks waktu atau tanggal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat melintasi meridian 180° dari barat ke timur, tanggal kalender lokal umumnya mundur satu hari menurut batas Garis Tanggal Internasional. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung Δλ = +97,81°. 2. Tentukan jarak total dan waktu tempuh. 3. Susun daftar bujur waypoint terurut melintasi 180°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kapal kontainer 20 knot menempuh rute Tokyo–San Francisco (4.463,2 nm) dalam 223,2 jam (9 hari 7 jam) dengan melintasi bujur 180° sekitar pertengahan pelayaran. Latihan: Hitung estimasi waktu tempuh dalam hari dan jam jika kapal berlayar dengan kecepatan rata-rata 15 knot.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum memasukkan zona waktu pelabuhan tujuan secara spesifik (dibahas pada Bab 15).</p>
+  <h4>Keterkaitan</h4>
+  <p>Memadukan konsep Bab 2.C, Bab 10, dan Bab 15 dalam satu studi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompat dari 170° BT ke 170° BB dengan menganggap selisih bujurnya 340° alih-alih 20°.</p>
+  </details>
+  <details>
+  <summary><h3>E. Skenario audit bahan bakar rute alternatif</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan dua rencana pelayaran dari sisi jarak, waktu, dan estimasi konsumsi bahan bakar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun argumen kuantitatif pemilihan rute terbaik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Opsi A: ortodrom murni.</li>
+    <li>Opsi B: loxodrom garis lurus Mercator.</li>
+    <li>Opsi C: pelayaran gabungan dengan pembatasan lintang.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Analisis biaya-jarak menggunakan konsumsi spesifik bahan bakar (ton/nm atau kg/km) untuk menilai nilai ekonomi dari setiap penghematan sudut ortodrom. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung jarak ketiga opsi dalam nm. 2. Kalikan jarak dengan konsumsi bahan bakar per nm. 3. Bandingkan penghematan biaya terhadap faktor keselamatan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute Amsterdam–Tokyo, ortodrom (5.017,4 nm) menghemat 831,9 nm dibandingkan loxodrom (5.849,4 nm); jika konsumsi bahan bakar 50 kg/nm, penghematannya mencapai 41,6 ton! Latihan: Hitung penghematan bahan bakar dalam ton untuk rute London–New York (selisih 120,9 nm) dengan konsumsi 0,12 ton/nm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memasukkan biaya tarif izin terbang (overflight fees) atau asuransi perang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi persiapan akhir sebelum kalkulasi waktu tempuh dan ETA pada Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan efisiensi dua rute dengan satuan berbeda (satu dalam km, satu lagi dalam mil laut).</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Menaksir Waktu Tempuh, Kecepatan, dan Zona Waktu (ETA)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan jarak lingkaran besar menjadi jadwal perjalanan nyata, termasuk perhitungan knot, Mach, dan perbedaan zona waktu UTC.</p>
+  <details>
+  <summary><h3>A. Hubungan jarak mil laut, knot, dan waktu tempuh</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan keselarasan satuan dasar navigasi laut dan udara: 1 knot = 1 mil laut/jam.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung waktu tempuh (t = s/V) dan kecepatan rata-rata tanpa konversi rumit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>1 knot (kn) = 1 nm/jam = 1,852 km/jam.</li>
+    <li>Waktu tempuh dalam jam: t = s_nm / V_kn.</li>
+    <li>Konversi desimal jam ke jam-menit: menit = (t − floor(t)) × 60.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Definisi knot dirancang selaras dengan mil laut sehingga pembagian jarak (nm) oleh kecepatan (knot) langsung menghasilkan waktu tempuh dalam jam. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan jarak dalam satuan mil laut (nm). 2. Bagi dengan kecepatan rata-rata dalam knot. 3. Ubah sisa desimal jam menjadi menit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kapal berkecepatan 16 knot menempuh jarak Surabaya–Makassar (418,3 nm) dalam t = 26,15 jam = 26 jam 9 menit. Latihan: Hitung waktu tempuh sebuah kapal 22 knot untuk rute Jakarta–Singapura (487,2 nm).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menganggap kecepatan terhadap dasar bumi (SOG) konstan tanpa arus/angin.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi tabel rencana pelayaran Bab 10.D dengan kolom durasi tiap kaki.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi jarak dalam kilometer langsung dengan kecepatan dalam satuan knot.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menghitung ETA dan konversi zona waktu UTC</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan waktu universal terkoordinasi (UTC) sebagai acuan bebas bingung lintas benua.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung jam tiba lokal (LT) dari waktu berangkat lokal dan durasi terbang/layar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ubah jam berangkat lokal ke UTC: UTC = LT − offset zona waktu asal.</li>
+    <li>Tambahkan durasi perjalanan t dalam UTC.</li>
+    <li>Ubah kembali ke waktu lokal tujuan: LT_tiba = UTC_tiba + offset zona waktu tujuan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sistem UTC meniadakan ambiguitas perbedaan zona waktu serta pergeseran tanggal ketika melintasi batas belahan timur-barat. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Konversi ETD lokal ke UTC. 2. Jumlahkan dengan ETE (durasi). 3. Konversi hasil ke zona waktu tujuan (contoh WIB = UTC+7, JST = UTC+9).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pesawat berangkat dari Singapura (UTC+8) pukul 10:00 waktu lokal menuju Hong Kong (UTC+8) dengan durasi 3 jam 20 menit. Maka ETA adalah 13:20 waktu lokal. Bila berangkat dari London (UTC+0) pukul 09:00 menuju New York (UTC−5) selama 7 jam 15 menit, maka UTC tiba = 16:15, dan LT New York = 11:15. Latihan: Hitung ETA lokal di Tokyo (UTC+9) jika penerbangan dari Amsterdam (UTC+1) berangkat 14:00 LT dengan durasi 11 jam 30 menit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum mempertimbangkan perubahan Daylight Saving Time (DST) musiman.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bagian wajib kajian kasus penerbangan antarbenua pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan durasi langsung pada jam lokal tanpa mengonversi selisih zona waktu asal dan tujuan.</p>
+  </details>
+  <details>
+  <summary><h3>C. Pengaruh kecepatan terhadap dasar (SOG) dan angin/arus</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan kecepatan terhadap air/udara (STW/TAS) dari kecepatan nyata terhadap permukaan bumi (SOG/GS).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung perubahan durasi perjalanan akibat angin depan atau angin belakang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Headwind/arus lawan mengurangi kecepatan nyata (GS = TAS − komponen lawan).</li>
+    <li>Tailwind/arus dukung menambah kecepatan nyata (GS = TAS + komponen dukung).</li>
+    <li>Durasi tidak berubah linear melainkan berbanding terbalik dengan GS.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk lintasan sepanjang s tanpa komponen angin silang, waktu tempuh terkoreksi adalah t = s / (TAS ± v_angin). Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan kecepatan udara sejati (TAS) dan komponen angin sejajar jalur. 2. Hitung GS = TAS + komponen ekor (atau − komponen lawan). 3. Evaluasi t = s / GS.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute London–New York (3.007,8 nm) dengan TAS 480 knot, angin lawan (headwind) 60 knot menurunkan GS menjadi 420 knot sehingga waktu tempuh naik dari 6,27 jam menjadi 7,16 jam (+54 menit!). Latihan: Hitung waktu tempuh pulang New York–London bila angin yang sama menjadi angin belakang (tailwind) 60 knot.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menyederhanakan vektor segitiga angin penuh menjadi komponen satu dimensi sejajar jalur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan selisih waktu terbang pergi vs pulang pada rute Atlantik dan Pasifik di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap angin lawan 50 knot diikuti angin belakang 50 knot saling meniadakan pada rata-rata waktu pulang-pergi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menaksir titik kritis (ETP) dan jarak aman bahan bakar</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan titik di jalur ortodrom di mana waktu tempuh kembali ke asal sama dengan lanjut ke tujuan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung posisi Equal Time Point (ETP) secara cepat untuk kondisi tanpa angin maupun berangin.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tanpa angin: ETP berada tepat di tengah jarak (s/2).</li>
+    <li>Dengan angin: d_ETP = s · GS_pulang / (GS_lanjut + GS_pulang).</li>
+    <li>Sangat penting bagi keselamatan operasi lintas samudra (ETOPS).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Equal Time Point (ETP) adalah lokasi pada jalur lintasan di mana durasi penerbangan kembali ke bandara asal sama dengan durasi melanjutkan ke bandara tujuan. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan jarak total s, kecepatan lanjut (GS_out), dan kecepatan kembali (GS_home). 2. Evaluasi d_ETP = s × GS_home / (GS_out + GS_home). 3. Cari koordinat titik tersebut dengan interpolasi slerp (Bab 10.A).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute London–New York (3.007,8 nm) dengan GS_out = 420 knot dan GS_home = 540 knot, d_ETP = 3.007,8 × 540 / (420 + 540) = 1.691,9 nm dari London (lebih dekat ke New York karena kembali melawan angin lebih lambat? Tidak: kembali mendapat angin belakang lebih cepat sehingga titik setimbang bergeser maju!). Latihan: Hitung d_ETP apabila GS_out = 500 knot dan GS_home = 400 knot pada rute 4.500 nm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Model dua kecepatan tetap; operasi nyata memakai profil angin per segmen ketinggian.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan interpolasi titik antara Bab 10.A dengan manajemen risiko penerbangan Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap ETP selalu berada tepat di setengah jarak (s/2) meskipun angin bertiup kencang searah jalur.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan jadwal kumulatif dan waktu jaga</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan seluruh estimasi durasi tiap segmen waypoint menjadi tabel jadwal kumulatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menambahkan kolom ETE dan ETA per waypoint pada tabel rencana pelayaran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Setiap kaki memiliki jarak s_i dan kecepatan rencana V_i.</li>
+    <li>Waktu segmen t_i = s_i / V_i.</li>
+    <li>Jumlah seluruh t_i harus sama dengan total durasi rute.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penjadwalan berbasis waypoint memudahkan kru memantau ketepatan waktu (on-schedule check) pada setiap titik laporan perjalanan. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Mulai dari waktu berangkat t₀ = 0. 2. Tambahkan t_i secara kumulatif untuk setiap baris tabel. 3. Cocokkan total akhir terhadap total waktu langsung.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute 3.008 nm yang dibagi 6 kaki masing-masing ~501 nm dengan laju 20 knot, setiap titik laporan tercapai tiap ±25 jam 3 menit dengan total 150 jam 23 menit. Latihan: Susun estimasi waktu tiba kumulatif untuk 3 kaki berjarak 400 nm, 500 nm, dan 600 nm pada kecepatan kapal 15 knot.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum mencakup waktu perlambatan masuk alur pelabuhan atau penundaan cuaca.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi tabel rencana rute dari Bab 10.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan estimasi waktu tiap segmen dengan mengabaikan perubahan kecepatan rencana di tiap zona perairan.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Integrasi Navigasi dan Geometri Sferis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menghubungkan masalah navigasi praktis dengan konsep lanjutan geometri bola seperti jarak titik ke lintasan dan perpotongan dua lingkaran besar.</p>
+  <details>
+  <summary><h3>A. Jarak menyamping dari jalur (cross-track distance)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung seberapa jauh posisi kapal aktual C menyimpang tegak lurus dari rencana ortodrom AB.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengukur deviasi jalur ke kiri atau kanan rencana ortodrom dalam mil laut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hitung jarak sudut δ_AC dan selisih haluan (θ_AC − θ_AB).</li>
+    <li>Rumus: δ_xt = arcsin(sin δ_AC · sin(θ_AC − θ_AB)).</li>
+    <li>Tanda positif berarti di kanan jalur, negatif di kiri jalur.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cross-track distance (XTD) adalah jarak busur terpendek (tegak lurus) dari suatu posisi aktual C menuju lingkaran besar AB. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung jarak sudut δ_AC dan haluan awal θ_AC. 2. Hitung θ_AB. 3. Evaluasi δ_xt = arcsin(sin δ_AC · sin(θ_AC − θ_AB)). 4. Kalikan dengan R.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika kapal berada δ_AC = 1,0° (60 nm) dari titik awal A dan melenceng 10° ke kanan dari rencana jalur AB, maka simpangan tegak lurusnya adalah R·arcsin(sin 1° · sin 10°) ≈ 10,4 nm di sebelah kanan jalur. Latihan: Jelaskan arti tanda negatif pada hasil cross-track distance.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rumus mengasumsikan bola sempurna; akurat untuk deviasi kecil hingga sedang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan jembatan langsung antara aturan sinus sferis Buku 20 dan koreksi haluan nyata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur deviasi jalur dengan mengurangi jarak AC dan AB alih-alih menggunakan sinus sudut simpangan.</p>
+  </details>
+  <details>
+  <summary><h3>B. Jarak sepanjang jalur (along-track distance)</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan proyeksi posisi kapal saat ini pada rencana ortodrom untuk menghitung kemajuan rute.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan sudah berapa mil laut kapal melaju di sepanjang koridor AB.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus: δ_at = arccos(cos δ_AC / cos δ_xt).</li>
+    <li>Proyeksi titik jatuh tepat pada sudut siku-siku terhadap ortodrom.</li>
+    <li>Dapat dipakai memantau sisa jarak (DTG) secara akurat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Along-track distance (ATD) adalah jarak sepanjang busur ortodrom dari titik awal A ke proyeksi tegak lurus titik aktual C pada jalur AB. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung δ_AC dan δ_xt terlebih dahulu. 2. Evaluasi δ_at = arccos(cos δ_AC / cos δ_xt). 3. Kalikan dengan R.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada kasus δ_AC = 1,0° dan δ_xt ≈ 0,174° (10,4 nm), diperoleh cos δ_at = cos(1°)/cos(0,174°) = 0,999852, memberi δ_at ≈ 0,985° (59,1 nm di sepanjang jalur!). Latihan: Jelaskan mengapa dalam segitiga siku-siku kecil ini δ_at sedikit lebih pendek daripada δ_AC.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bila sudut simpangan melebihi 90°, posisi kapal berada di belakang titik keberangkatan A.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berpasangan erat dengan cross-track distance (Bab 16.A).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa pembagian cos δ_AC / cos δ_xt dapat melewati 1 bila pembulatan terlalu dini.</p>
+  </details>
+  <details>
+  <summary><h3>C. Titik tengah akurat pada lingkaran besar</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan titik tepat setengah perjalanan tanpa bias lintang peta datar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung koordinat titik tengah dua kota menggunakan vektor satuan 3D.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ubah A dan B ke vektor kartesian satuan di bola.</li>
+    <li>Jumlahkan kedua vektor dan normalisasi ulang.</li>
+    <li>Ubah kembali menjadi (φ_mid, λ_mid).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik tengah geometris dua titik tidak antipodal di permukaan bola diperoleh dari rata-rata arah vektor posisi 3D yang dinormalisasi ulang ke jari-jari R = 1. Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung v₁ dan v₂ dalam (x, y, z). 2. Jumlahkan v_m = v₁ + v₂. 3. Kembalikan φ_m = atan2(z_m, √(x_m²+y_m²)) dan λ_m = atan2(y_m, x_m).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Titik tengah rute London–New York berada di sekitar 51,7° LU, 39,9° BB (lebih utara daripada lintang London sendiri!), jauh berbeda dari rata-rata aritmetika lintang (46,1° LU). Latihan: Sebutkan kondisi khusus ketika metode vektor v₁ + v₂ gagal (menghasilkan vektor nol).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berlaku bagi sepasang titik antipodal tepat karena v₁ + v₂ = (0, 0, 0).</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan kasus khusus f = 0,5 dari interpolasi slerp Bab 10.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan rata-rata aritmetika lintang dan bujur sebagai titik tengah rute lintas samudra.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menghitung titik tujuan dari titik awal, haluan, dan jarak</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan masalah navigasi maju (direct geodesic problem) untuk menghitung koordinat posisi baru.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencari posisi kapal setelah berlayar sejauh s pada haluan awal θ₁.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>φ₂ = arcsin(sin φ₁ cos σ + cos φ₁ sin σ cos θ₁).</li>
+    <li>λ₂ = λ₁ + atan2(sin θ₁ sin σ cos φ₁, cos σ − sin φ₁ sin φ₂).</li>
+    <li>Normalisasi λ₂ ke [−180°, +180°].</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Masalah navigasi maju (direct problem) mencari titik ujung B jika posisi awal A, sudut pusat σ = s/R, dan haluan awal θ₁ diketahui. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung σ = s / R (radian). 2. Evaluasi φ₂. 3. Evaluasi Δλ dengan atan2. 4. Hitung λ₂ = λ₁ + Δλ lalu normalisasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Berangkat dari titik (0°, 0°) tepat ke utara (θ₁ = 0°) sejauh 600 nm (σ = 10°), diperoleh φ₂ = 10° LU dan λ₂ = 0°. Latihan: Jelaskan kegunaan masalah maju ini untuk memprediksi posisi kapal 6 jam mendatang (dead reckoning).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memperhitungkan arus dan angin (hanya jalur geometris bola).</p>
+  <h4>Keterkaitan</h4>
+  <p>Kebalikan langsung dari masalah jarak dan haluan (inverse problem) di Bab 4–5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menormalisasi λ₂ ketika perjalanan melewati meridian 180°.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan alat bantu geometri sferis lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Menutup integrasi teori-praktik dengan memetakan batas materi menuju astronomi sferis (Buku 24).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghubungkan segitiga navigasi kutub P-A-B dengan segitiga paralaktik astronomi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kutub bumi ↔ Kutub langit.</li>
+    <li>Posisi tujuan ↔ Posisi benda langit (deklinasi & sudut waktu).</li>
+    <li>Haluan awal ↔ Azimut benda langit.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Segitiga navigasi P-A-B secara matematis identik strukturnya dengan segitiga paralaktik Z-P-X pada bola langit di astronomi sferis. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Petakan lintang geografis φ ke lintang pengamat. 2. Petakan lintang tujuan φ₂ ke deklinasi δ. 3. Petakan selisih bujur Δλ ke sudut waktu lokal H.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rumus jarak sudut cos σ = sin φ₁ sin φ₂ + cos φ₁ cos φ₂ cos Δλ berubah bentuk persis menjadi rumus ketinggian bintang sin h = sin φ sin δ + cos φ cos δ cos H di Buku 24. Latihan: Sebutkan dua perbedaan tujuan pemakaian segitiga sferis di Buku 23 dan Buku 24.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penjelasan lengkap koordinat langit dan segitiga paralaktik menjadi milik penuh Buku 24.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan kurikuler resmi menuju buku penutup rumpun Trigonometri Sferis (Buku 24).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap navigasi laut dan astronomi sferis menggunakan hukum trigonometri bola yang berbeda.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Pemeriksaan dan Audit Rencana Lintasan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyusun daftar periksa verifikasi independen untuk mengaudit setiap rencana rute sebelum dieksekusi atau diserahkan sebagai laporan.</p>
+  <details>
+  <summary><h3>A. Daftar periksa validasi koordinat dan satuan</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa kelengkapan input sebelum mengevaluasi satu pun rumus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memvalidasi seluruh koordinat masukan tanpa meninggalkan celah galat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pastikan −90° ≤ φ ≤ +90° dan −180° ≤ λ ≤ +180°.</li>
+    <li>Verifikasi tanda belahan (+LU/−LS, +BT/−BB).</li>
+    <li>Verifikasi konversi DMS/DM ke derajat desimal serta satuan jarak (nm atau km).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan input merupakan lini pertahanan pertama terhadap kesalahan klasik garbage-in, garbage-out pada perhitungan navigasi. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek rentang numerik tiap koordinat. 2. Pastikan konsistensi tanda terhadap peta dunia. 3. Catat mode sudut kalkulator (DEG/RAD).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebelum menghitung rute Australia–AS, pastikan lintang Sydney negatif (−33,87°) dan bujur Los Angeles negatif (−118,24°). Latihan: Identifikasi tiga potensi galat pada masukan posisi "35,68° LU, 192,4° BT".</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memvalidasi konsistensi matematis koordinat, bukan kebenaran lokasi dermaga fisik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan aturan Bab 2 dan Bab 11.A–B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menjalankan rumus haversine dari koordinat hasil salin-tempel tanpa mengecek belahan bumi.</p>
+  </details>
+  <details>
+  <summary><h3>B. Uji silang jarak dua metode independen</h3></summary>
+  <p><strong>Catatan:</strong> Mewajibkan perhitungan ulang jarak memakai rumus kedua (kosinus atau Vincenty sferis).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memastikan bebas dari salah ketik rumus melalui perbandingan dua metode.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bandingkan hasil haversine dengan hukum kosinus sferis.</li>
+    <li>Pada jarak pendek-jauh normal, selisihnya wajib di bawah 0,05 km.</li>
+    <li>Lakukan uji balik d(A, B) = d(B, A).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengecekan dua algoritma independen secara tajam menurunkan peluang lolosnya galat aljabar maupun salah tanda. Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung s₁ via haversine. 2. Hitung s₂ via hukum kosinus (atau atan2 Vincenty sferis). 3. Verifikasi |s₁ − s₂| ≈ 0 dan d(A, B) = d(B, A).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rute Tokyo–San Francisco menghasilkan 8.265,8 km pada haversine dan 8.265,8 km pada hukum kosinus (selisih 0,00 km). Latihan: Sebutkan mengapa uji d(A, B) = d(B, A) belum cukup untuk menangkap salah tanda lintang pada kedua kota sekaligus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mendeteksi kesalahan input apabila kedua rumus memakai input koordinat yang sama-sama salah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi standar audit numerik yang wajib diterapkan di kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan hasil benar hanya karena angka keluar tanpa pembanding independen.</p>
+  </details>
+  <details>
+  <summary><h3>C. Uji silang arah menggunakan Clairaut dan loxodrom</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa kelayakan haluan awal dan akhir menggunakan invariansi Clairaut serta perbandingan terhadap arah loxodrom.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengidentifikasi lonjakan arah aneh pada hasil haluan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Periksa |cos φ₁ sin θ_awal − cos φ₂ sin θ_akhir| ≈ 0.</li>
+    <li>Pastikan haluan awal ortodrom melengkung ke arah kutub dibanding haluan tetap loxodrom.</li>
+    <li>Uji haluan balik θ_BA terhadap resiprokal θ_akhir.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Invariansi Clairaut bersama prediksi kualitatif arah kutub memastikan kebenaran sudut maupun kuadran haluan. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung loxodrom C sebagai patokan kasar. 2. Uji apakah θ_awal lebih dekat ke arah kutub daripada C. 3. Hitung nilai Clairaut K₁ dan K₂.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rute London–New York, C = 258,0°, sedangkan θ_awal = 288,3° (lebih condong ke utara/kutub), dan K₁ = K₂ = −0,591. Latihan: Jika untuk rute di belahan utara Anda memperoleh θ_awal lebih selatan dari haluan loxodrom C, apa yang harus diperiksa?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tetap memerlukan konversi ke haluan magnetik/pedoman bila dipakai langsung di atas kompas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup rangkaian verifikasi Bab 5, Bab 6, dan Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan uji kuadran dan hanya memeriksa kesamaan besar nilai mutlak sudut.</p>
+  </details>
+  <details>
+  <summary><h3>D. Verifikasi tabel waypoint dan ketidaksamaan jarak</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan urutan waypoint bebas loncatan, haluan kaki berubah halus, dan Σ s_kaki ≈ s_ort.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu meloloskan atau menolak satu lembar tabel rute hanya dalam satu menit audit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jumlah jarak kaki loxodrom harus sedikit lebih besar daripada s_ort.</li>
+    <li>Bujur waypoint harus bergerak monoton (kecuali melewati meridian 180° dengan mulus).</li>
+    <li>Lintang tertinggi pada tabel tidak boleh melebihi |φ_v|.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prinsip ketidaksamaan segitiga bola membatasi penyimpangan jarak dan mendeteksi secara instan adanya salah ketik satu titik antara. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jumlahkan kolom jarak segmen. 2. Bandingkan dengan s_ort. 3. Periksa tren perubahan lintang dan bujur serta perubahan haluan tiap kaki.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada tabel London–New York 6 kaki, selisih Σ s_kaki − s_ort hanya sekitar +0,04% hingga +0,1%, menandakan tidak ada titik yang keluar jalur. Latihan: Diagnosa kesalahan bila pada salah satu baris bujur tiba-tiba melompat dari 45° BB ke 45° BT.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan pemeriksaan visual terhadap garis pantai, gosong karang, atau ruang udara terlarang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjamin kualitas tabel hasil Bab 10 sebelum digunakan di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan jarak kumulatif tanpa memeriksa selisih tiap segmen terhadap jarak langsung.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan batas asumsi model dan laporan audit</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum seluruh catatan asumsi (bola rata-rata, tanpa arus/angin, tanpa larangan wilayah) dalam satu blok dokumentasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyajikan rencana rute lengkap beserta batas berlakunya secara transparan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Nyatakan jari-jari bola yang dipakai (R = 6.371,01 km / 3.440,07 nm).</li>
+    <li>Catat estimasi galat pendekatan bola ±0,3%–0,5% terhadap elipsoid WGS 84.</li>
+    <li>Tegaskan kebutuhan pengecekan cuaca dan peta terbaru sebelum berangkat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dokumentasi asumsi yang jujur merupakan bagian tak terpisahkan dari keselamatan pelayaran dan profesionalisme teknis. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis spesifikasi model. 2. Cantumkan batas galat elipsoid. 3. Tambahkan catatan koreksi operasional yang belum dimodelkan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk rute 5.017 nm (Amsterdam–Tokyo), catat ketidakpastian bola ±25 nm serta perlunya koordinasi jalur kutub dan cuaca musiman. Latihan: Buatlah satu paragraf pendek berisi daftar asumsi wajib bagi sebuah laporan rute laut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan publikasi resmi Notice to Mariners atau aeronautical charts.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan penulisan laporan kajian kasus terpadu di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyajikan hasil perhitungan bola seolah-olah bebas dari koreksi elipsoid dan kondisi operasional nyata.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Kajian Kasus Terpadu: Penerbangan Antarbenua</h2></summary>
+<p><strong>Catatan:</strong> Bab puncak ini mendemonstrasikan seluruh alur navigasi lingkaran besar pada dua rute ikonik antarbenua dari input koordinat hingga jadwal UTC dan audit akhir.</p>
+  <details>
+  <summary><h3>A. Profil kasus: Amsterdam ke Tokyo lintas Arktik</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan data awal rute Eropa–Asia Timur yang melintasi lintang tinggi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyiapkan seluruh parameter input bersih untuk rute lintas benua.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keberangkatan: Amsterdam (52,37° LU, 4,90° BT).</li>
+    <li>Tujuan: Tokyo (35,68° LU, 139,77° BT).</li>
+    <li>Asumsi kecepatan jelajah rata-rata 480 knot (889 km/jam).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rute Eropa Utara ke Jepang menunjukkan penghematan ekstrem jalur ortodrom karena bentang bujur besar di lintang menengah-tinggi. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Validasi koordinat kedua bandara. 2. Hitung Δλ = +134,87°. 3. Cek bahwa rute tidak melintasi meridian 180°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Selisih bujur Δλ = 139,77° − 4,90° = +134,87° (sudah dalam [−180°, +180°]). Latihan: Hitung estimasi waktu tempuh tanpa angin jika jaraknya sekitar 5.017 nm pada kecepatan 480 knot.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memodelkan penutupan wilayah udara geopolitik tertentu yang dapat memaksa pengalihan rute selatan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan disiplin validasi Bab 2 dan Bab 17.A pada studi kasus utuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka jalur Amsterdam–Tokyo terpendek melewati India dan Asia Tenggara seperti tampilan garis datar di peta dinding.</p>
+  </details>
+  <details>
+  <summary><h3>B. Perhitungan jarak, efisiensi, dan perbandingan loxodrom</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung jarak ortodrom, loxodrom, dan besar penghematan jarak serta waktu terbang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengkuantifikasi keunggulan ortodrom pada rute Amsterdam–Tokyo.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi jarak haversine dan hukum kosinus.</li>
+    <li>Evaluasi jarak loxodrom (Mercator sailing).</li>
+    <li>Konversikan penghematan jarak ke jam terbang dan bahan bakar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbandingan kuantitatif ortodrom terhadap loxodrom menegaskan alasan teknis penerbangan jarak jauh memilih rute lintang tinggi. Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung s_ort via haversine. 2. Hitung s_lox via Mercator sailing. 3. Hitung Δs = s_lox − s_ort dan persentase penghematannya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ortodrom Amsterdam–Tokyo adalah 9.292,3 km (5.017,4 nm), sedangkan loxodromnya mencapai 10.833,1 km (5.849,4 nm). Penghematannya 1.540,8 km (831,9 nm, atau 14,2%), menghemat 1,73 jam terbang pada 480 knot! Latihan: Jika konsumsi bahan bakar pesawat 7 ton/jam, taksir berapa ton bahan bakar yang dihemat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum mencakup penyesuaian jalur terhadap jet stream barat-ke-timur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan metode Bab 4 dan Bab 8 dalam satu kasus utuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai loxodrom sebagai referensi dasar waktu tempuh tanpa menjelaskan besarnya inefisiensi.</p>
+  </details>
+  <details>
+  <summary><h3>C. Haluan awal, haluan akhir, dan koordinat vertex</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung seluruh sudut arah dan menentukan lintang puncak lintasan Arktik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi mengapa pesawat berangkat hampir ke utara-timur laut dari Amsterdam.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Haluan awal θ_awal dari Amsterdam.</li>
+    <li>Haluan akhir θ_akhir saat tiba di Tokyo.</li>
+    <li>Koordinat vertex (φ_v, λ_v) dan uji invariansi Clairaut.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tingginya lintang vertex membuktikan mengapa penerbangan ini secara geometris mendekati Lingkaran Arktik sebelum turun kembali menuju Jepang. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung θ_awal dan θ_akhir via atan2. 2. Periksa invariansi Clairaut. 3. Evaluasi φ_v dan λ_v.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Diperoleh θ_awal = 35,4° (timur laut utara), θ_akhir = 154,2° (tenggara selatan), dengan total perubahan haluan +118,8° dan vertex mencapai sekitar 69,3° LU! Latihan: Jelaskan mengapa cos θ_awal positif sementara cos θ_akhir negatif menunjukkan vertex berada di antara Amsterdam dan Tokyo.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum memperhitungkan gangguan navigasi kompas magnetik di dekat kutub (perlu kompas giro/INS).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan penuh materi Bab 5, Bab 6, dan Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan besarnya perubahan arah hampir 119° sepanjang satu penerbangan.</p>
+  </details>
+  <details>
+  <summary><h3>D. Penyusunan tabel waypoint dan profil jalur</h3></summary>
+  <p><strong>Catatan:</strong> Membagi rute sepanjang 5.017 nm menjadi segmen-segmen waypoint praktis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun daftar titik antara yang dapat diikuti oleh sistem manajemen penerbangan (FMS).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gunakan interpolasi bola (slerp) pada fraksi f = 0,2; 0,4; 0,6; 0,8.</li>
+    <li>Catat koordinat, jarak kaki, jarak kumulatif, dan sisa jarak.</li>
+    <li>Periksa kesesuaian jumlah kaki terhadap ortodrom eksak.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembagian rute menjadi 5 segmen sekitar 1.000 nm (atau 10 segmen @500 nm untuk FMS nyata) menjaga jalannya pesawat selalu dekat dengan lingkaran besar. Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi titik pada fraksi f = 0,2; 0,4; 0,6; 0,8. 2. Hitung jarak haversine tiap pasangan titik. 3. Pastikan total jarak = 5.017 nm.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada laju jelajah 480 knot, tiap segmen 20% (1.003,5 nm) ditempuh dalam ~2,09 jam, dengan total durasi tanpa angin 10,45 jam (10 jam 27 menit). Latihan: Sebutkan berapa jumlah segmen yang disarankan jika batas perubahan haluan maksimum antar-waypoint adalah 10°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Titik laporan nyata mengikuti struktur jaringan rute ATS dan FIR.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan seluruh langkah Bab 10 ke dalam studi kasus akhir.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih interval bujur terlalu lebar sehingga pesawat memotong jalur jauh di selatan lintang optimal.</p>
+  </details>
+  <details>
+  <summary><h3>E. Jadwal perjalanan UTC dan perbandingan pergi-pulang</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung ETA lokal serta membandingkan pengaruh angin barat-timur (jet stream).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun jadwal pergi-pulang antarbenua beserta koreksi zona waktu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Amsterdam (UTC+1 saat musim dingin) dan Tokyo (UTC+9).</li>
+    <li>Beda zona waktu 8 jam.</li>
+    <li>Pengaruh angin belakang vs angin lawan 40 knot.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada lintang menengah belahan utara, angin jet stream umumnya bertiup dari barat ke timur sehingga mempercepat rute Amsterdam–Tokyo dan memperlambat rute sebaliknya. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung durasi pergi (GS = 520 kn) dan pulang (GS = 440 kn). 2. Konversi jam berangkat ke UTC. 3. Tambahkan durasi dan ubah ke zona waktu tujuan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tanpa angin, durasi 10,45 jam; dengan angin ekor +40 kn (GS = 520 kn), durasi turun ke 9 jam 39 menit. Sebaliknya saat pulang melawan 40 kn (GS = 440 kn), durasi naik menjadi 11 jam 24 menit (beda 1 jam 45 menit!). Latihan: Bila pesawat berangkat dari Amsterdam pukul 15:00 CET (UTC+1) dengan durasi 9 jam 39 menit, jam berapakah tiba di Tokyo (JST, UTC+9)?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memperhitungkan Daylight Saving Time musim panas (CEST = UTC+2).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Bab 15 dengan hasil perhitungan jarak Bab 18.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menambahkan 8 jam perbedaan zona waktu sehingga jadwal kedatangan terlihat terlalu dini.</p>
+  </details>
+  <details>
+  <summary><h3>F. Ringkasan audit akhir dan batas operasional</h3></summary>
+  <p><strong>Catatan:</strong> Menutup studi kasus dengan laporan pemeriksaan silang menyeluruh sesuai Bab 17.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memproduksi satu lembar verifikasi akhir yang kredibel dan transparan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konfirmasi hasil haversine cocok dengan hukum kosinus.</li>
+    <li>Konfirmasi invariansi Clairaut lulus pada haluan awal dan akhir.</li>
+    <li>Catat batas galat bola (±25–45 km) dan faktor wilayah udara nyata.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Audit penutup memastikan tidak ada galat satuan, tanda belahan, kuadran, maupun klaim akurasi berlebihan di atas kemampuan model bola. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lakukan uji silang dua rumus jarak. 2. Lakukan uji Clairaut. 3. Cantumkan pernyataan batas model bola dan operasional.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jarak Amsterdam–Tokyo 9.292,3 km (±0,5% = ±46 km model bola vs elipsoid WGS 84); haluan awal 35,4° dan akhir 154,2° lolos uji Clairaut (K ≈ 0,354). Latihan: Sebutkan satu faktor dunia nyata yang dapat menambah jarak terbang aktual di atas angka 9.292,3 km.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada verifikasi matematis model bola sebagai dasar perencanaan penerbangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penutup komprehensif kajian kasus sebelum sintesis akhir di Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan jarak dalam satuan meter presisi tunggal padahal model yang digunakan masih bola rata-rata.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 19: Ringkasan Terpadu dan Transisi ke Astronomi Sferis</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup merangkum seluruh peta rumus navigasi lingkaran besar, membandingkan batas disiplin antar-buku, dan mengarahkan pembaca menuju Buku 24.</p>
+  <details>
+  <summary><h3>A. Peta rumus inti navigasi lingkaran besar</h3></summary>
+  <p><strong>Catatan:</strong> Menghimpun persamaan jarak, haluan, vertex, loxodrom, dan interpolasi dalam satu lembar acuan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih rumus tepat seketika saat menghadapi soal navigasi baru.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jarak: haversine (utama) dan hukum kosinus (pembanding).</li>
+    <li>Arah: atan2 untuk initial bearing dan metode resiprokal untuk final bearing.</li>
+    <li>Vertex & gabungan: aturan Napier; perbandingan rute: Mercator sailing.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemetaan terpusat mencegah pembaca menghafal rumus terpisah-pisah tanpa memahami hubungan geometris satu segitiga navigasi P-A-B. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi masalah (jarak, arah, vertex, waypoint, atau waktu). 2. Pilih rumus dari kelompok yang tepat. 3. Pasangkan dengan uji verifikasi pasangannya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Masalah jarak selalu memakai haversine lalu diverifikasi hukum kosinus; masalah arah memakai atan2 lalu diverifikasi invariansi Clairaut. Latihan: Kelompokkan lima rumus utama buku ini ke dalam dua kategori: 'menghitung jarak' dan 'menghitung arah'.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memuat rumus pada model bola; rumus elipsoid berada di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi referensi ringkas saat pembaca beralih ke proyek praktis atau ujian akhir.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih hukum kosinus sederhana untuk jarak beberapa kilometer tanpa menyiapkan haversine.</p>
+  </details>
+  <details>
+  <summary><h3>B. Prosedur standar pemecahan masalah navigasi</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun alur kerja 6 langkah dari pembacaan soal cerita hingga pelaporan audit akhir.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengeksekusi setiap proyek pelayaran baru secara konsisten dan rapi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah 1–2: Validasi koordinat bertanda & Δλ terpendek.</li>
+    <li>Langkah 3–4: Hitung jarak (haversine) dan haluan (atan2).</li>
+    <li>Langkah 5–6: Susun waypoint/ETA dan lakukan uji silang.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Alur kerja terstandar secara drastis menurunkan risiko kesalahan ceroboh seperti tertukarnya tanda belahan atau mode derajat-radian. Sumber: (Sinnott, 1984), "Virtues of the Haversine" (Sky & Telescope, 68(2), hlm. 159).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis data input bertanda. 2. Hitung Δλ. 3. Hitung σ dan jarak. 4. Hitung haluan awal/akhir. 5. Susun tabel waypoint/waktu. 6. Audit silang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menerapkan 6 langkah ini pada rute Surabaya–Makassar atau Tokyo–San Francisco menghasilkan laporan konsisten yang dapat diaudit ulang oleh pihak ketiga. Latihan: Sebutkan langkah mana yang paling sering dilupakan dalam perhitungan lintas Pasifik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada perencanaan jalur deterministik tanpa pengaruh dinamika badai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi panduan belajar akhir bagi seluruh isi Buku 23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung melompat ke langkah kalkulasi tanpa memeriksa rentang Δλ terlebih dahulu.</p>
+  </details>
+  <details>
+  <summary><h3>C. Batas cakupan menuju geodesi dan elipsoid modern</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kapan pembaca perlu naik tingkat dari model bola ke geodesi elipsoid (WGS 84).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai apakah akurasi ±0,3%–0,5% bola sudah cukup bagi pekerjaannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model bola memadai untuk edukasi, estimasi awal, dan perencanaan rute makro.</li>
+    <li>Survei hidrografi, pemetaan batas laut, dan sistem GNSS memerlukan elipsoid WGS 84.</li>
+    <li>Metode modern meliputi algoritma Vincenty elipsoid atau Karney.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengenalan batas model menjaga kejujuran ilmiah bahwa bumi sesungguhnya sedikit pipih di kutub dengan kegepengan f ≈ 1/298,257223563. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi kebutuhan toleransi galat proyek. 2. Jika toleransi kurang dari 0,5% jarak, wajib beralih ke pustaka geodesik elipsoid. 3. Gunakan model bola sebagai uji kewajaran hasil elipsoid.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk rute jarak jauh 10.000 km, perbedaan bola terhadap elipsoid dapat mencapai 30–50 km sehingga sistem FMS pesawat dan ECDIS kapal selalu mengoreksinya ke datum WGS 84. Latihan: Berikan satu contoh aplikasi yang cukup memakai model bola dan satu contoh yang wajib memakai elipsoid.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan rumus geodesik elipsoid secara aljabar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga batas tegas antara Buku 23 (geometri bola terapan) dan buku geodesi lanjutan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap perbedaan 0,3% tidak penting dalam penetapan batas zona ekonomi eksklusif (ZEE) negara.</p>
+  </details>
+  <details>
+  <summary><h3>D. Batas cakupan dengan Buku 20–22 dan Buku 24</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan posisi unik Buku 23 di dalam rumpun 05. Trigonometri Sferis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memahami apa yang dipelajari pada buku tetangga tanpa tumpang tindih materi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Buku 20–22 membahas teori dasar bola, hukum kosinus/sinus sferis, dan aturan Napier.</li>
+    <li>Buku 23 fokus pada navigasi permukaan bumi (jarak, haluan, waypoint, loxodrom).</li>
+    <li>Buku 24 memindahkan segitiga yang sama ke bola langit untuk astronomi sferis.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Struktur berjenjang dalam rumpun Trigonometri Sferis memungkinkan pembaca membangun pemahaman dari aksioma bola hingga navigasi bumi dan langit secara utuh. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Hukum Kosinus & Aturan Napier).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Review rumus dasar dari Buku 20 bila lupa penurunan kosinus sferis. 2. Gunakan keterampilan numerik Buku 23. 3. Siapkan konversi lintang/bujur menuju koordinat langit di Buku 24.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Setelah terampil menghitung jarak dan azimut antar-kota di Buku 23, pembaca hanya perlu mengganti tujuan B menjadi bintang X untuk menghitung ketinggian dan azimut benda langit di Buku 24. Latihan: Sebutkan dua perbedaan istilah utama antara segitiga navigasi bumi dan segitiga paralaktik langit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Koordinat ekuator, sudut waktu, dan penentuan lintang dari bintang dibahas penuh di Buku 24.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup secara rapi peran Buku 23 dalam rangkaian kurikulum Matematika Stepping-Stone.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencari penurunan lengkap astronomi posisi matahari di dalam buku navigasi pelayaran ini.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan refleksi akhir dan kesiapan menuju Buku 24</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan satu latihan evaluasi konseptual penutup sebelum melangkah ke astronomi sferis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memastikan kesiapan konseptual dan komputasionalnya di akhir Buku 23.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji mandiri: hitung satu rute bebas antar dua kota di belahan bumi berbeda.</li>
+    <li>Lengkapi jarak, haluan awal/akhir, uji Clairaut, dan perbandingan loxodrom.</li>
+    <li>Tulis catatan batas model dan estimasi durasi perjalanan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Evaluasi proyek mini mandiri adalah ukuran terbaik penguasaan navigasi lingkaran besar secara menyeluruh. Sumber: (Bowditch, 2019), The American Practical Navigator (Pub. No. 9, NGA, Bab The Sailings).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pilih dua kota berjarak lebih dari 3.000 km. 2. Jalankan alur 6 langkah Bab 19.B. 3. Bandingkan hasil terhadap kalkulator geodesik daring sebagai verifikasi akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menggabungkan kota pilihan di Indonesia (misal Makassar, −5,14°, 119,43°) dengan kota di luar negeri (misal Tokyo, 35,68°, 139,77°) melatih seluruh keterampilan lintang lintas khatulistiwa sekaligus. Latihan: Selesaikan seluruh 6 langkah audit untuk pasangan kota Makassar–Tokyo tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Proyek mini mandiri dirancang sebagai penilaian formatif pribadi pembaca.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Buku 23 sekaligus membuka langkah pertama menuju Buku 24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan tahap uji silang ketika mengerjakan latihan proyek mandiri.</p>
+  </details>
+</details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li>Bowditch, N. (2019). <em>The American Practical Navigator: An Epitome of Navigation</em> (Pub. No. 9, ed. National Geospatial-Intelligence Agency, Volume I, Bab The Sailings: Great Circle, Composite, &amp; Rhumb Line Sailing).</li>
+  <li>Sinnott, R. W. (1984). "Virtues of the Haversine." <em>Sky and Telescope</em>, 68(2), hlm. 159.</li>
+  <li>Todhunter, I. (1886). <em>Spherical Trigonometry: For the Use of Colleges and Schools</em>. London: Macmillan and Co.</li>
+</ul>
