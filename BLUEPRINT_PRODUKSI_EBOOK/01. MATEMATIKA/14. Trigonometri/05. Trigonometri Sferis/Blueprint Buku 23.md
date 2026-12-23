@@ -1,4437 +1,1309 @@
 <h1>Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran</h1>
 
+<p><strong>Identitas Buku:</strong> Bidang 01 (Matematika) | Cabang: 14. Trigonometri | Rumpun: 05. Trigonometri Sferis | Nomor: Buku 23 | Level: Menengah–Lanjut (SMA Akhir / Tahun Pertama Universitas / Praktisi Navigasi Dasar) | Bahasa: Indonesia baku.</p>
+<p><strong>Batas Cakupan Buku:</strong> Mencakup penerapan jarak dan jalur lingkaran besar (ortodrom) untuk navigasi geografis bumi: konversi koordinat lintang–bujur, bantalan sejati, hukum kosinus sferis dan rumus haversine, haluan awal–akhir, invarian Clairaut, titik puncak (vertex) dan rute komposit, perbandingan loxodrom vs ortodrom, proyeksi peta, interpolasi waypoint slerp, estimasi waktu tempuh/UTC, serta kajian kasus penerbangan antarbenua. Definisi dan pembuktian dasar segitiga bola dibahas di Buku 20; vektor bidang di Buku 18; koordinat langit dan posisi benda langit di Buku 24.</p>
+
 <h2>Daftar Bab Buku 23</h2>
-
-<p><strong>Batas Cakupan:</strong> penerapan jarak dan jalur lingkaran besar untuk pelayaran — rumus haversine serta perhitungan di atas koordinat geografis; definisi dan rumus dasar jarak sferis menjadi milik Buku 20, sistem koordinat polar bidang menjadi milik Geometri Buku 12, vektor bidang menjadi milik Buku 18, koordinat langit menjadi milik Buku 24.</p>
+<ol>
+<li>Bab 1: Gagasan Navigasi Lingkaran Besar</li>
+<li>Bab 2: Sistem Koordinat Bumi (Lintang dan Bujur)</li>
+<li>Bab 3: Arah Mata Angin, Azimuth, dan Bantalan</li>
+<li>Bab 4: Menghitung Jarak Lingkaran Besar</li>
+<li>Bab 5: Menentukan Arah Awal Lintasan (Initial Bearing)</li>
+<li>Bab 6: Menentukan Arah Akhir Lintasan (Final Bearing)</li>
+<li>Bab 7: Titik Puncak Lintasan (Vertex) dan Batas Lintang</li>
+<li>Bab 8: Loxodrom (Rhumb Line) vs Ortodrom</li>
+<li>Bab 9: Peta, Proyeksi, dan Bentuk Jalur Pelayaran</li>
+<li>Bab 10: Tabel Rute dan Titik Antara (Waypoint)</li>
+<li>Bab 11: Kesalahan Umum dalam Navigasi Lingkaran Besar</li>
+<li>Bab 12: Latihan Terstruktur Perhitungan Jarak Lingkaran Besar</li>
+<li>Bab 13: Latihan Terstruktur Penentuan Arah dan Bantalan</li>
+<li>Bab 14: Soal Cerita Rencana Pelayaran Kapal</li>
+<li>Bab 15: Menaksir Waktu Tempuh dan Efek Zona Waktu</li>
+<li>Bab 16: Gabungan Navigasi dan Geometri Sferis</li>
+<li>Bab 17: Protokol Pemeriksaan Rencana Lintasan</li>
+<li>Bab 18: Kajian Kasus Penerbangan Antarbenua</li>
+</ol>
 
 <details>
-<summary><h2>Bab 1: Gagasan navigasi lingkaran besar</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui lintasan terpendek di bola; Contoh dua kota; Memeriksa jarak; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan navigasi lingkaran besar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Gagasan Navigasi Lingkaran Besar</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka membangun intuisi mengapa rute terpendek di permukaan bumi berbentuk busur lingkaran besar (ortodrom), bukan garis lurus pada peta datar.</p>
   <details>
-  <summary><h3>A. Lintasan terpendek di bola</h3></summary>
-
+  <summary><h3>A. Pengertian lingkaran besar dan lingkaran kecil</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Pengertian lingkaran besar dan lingkaran kecil&rdquo; dalam rangkaian Gagasan Navigasi Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lintasan terpendek di bola secara tepat dalam rangkaian gagasan navigasi lingkaran besar. Pada akhir subbab, pembaca sanggup membedakan lintasan terpendek di bola dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan navigasi lingkaran besar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lintasan terpendek di bola dalam gagasan navigasi lingkaran besar</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lintasan terpendek di bola, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (lintasan terpendek di bola) diurai lebih dulu, sebab kekeliruan pada gagasan navigasi lingkaran besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lintasan terpendek di bola.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lintasan terpendek di bola, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan navigasi lingkaran besar yang memuat lintasan terpendek di bola: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada lintasan terpendek di bola baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lintasan terpendek di bola diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lintasan terpendek di bola, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan navigasi lingkaran besar. Ruang subbab berikutnya ("Contoh dua kota") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lintasan terpendek di bola meletakkan bekal bagi seluruh rangkaian gagasan navigasi lingkaran besar. Ke depan, hasilnya diteruskan ke "Contoh dua kota", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lintasan terpendek di bola ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membedakan irisan bidang melalui pusat bumi dari irisan bidang tidak melalui pusat bumi pada model bola.</p>
+  <h4>Poin bahasan</h4><p>Definisi bola $R=6.371\text{ km}$; ekuator dan seluruh meridian sebagai lingkaran besar; garis lintang selain $0^\circ$ sebagai lingkaran kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lingkaran besar: jari-jari sama dengan jari-jari bumi $R$. Lingkaran kecil lintang $\phi$: jari-jari $r = R\cos\phi$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji apakah bidang irisan memuat titik pusat $(0,0,0)$; jika ya maka termasuk lingkaran besar (ortodrom) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lintang $60^\circ\text{ U}$, keliling lingkaran paralel hanya $2\pi(6371)\cos 60^\circ\approx 20.015\text{ km}$ (separuh ekuator $40.030\text{ km}$). Latihan: hitung jari-jari paralel pada lintang $45^\circ\text{ S}$.</p>
+  <h4>Batas Cakupan</h4><p>Memakai model bumi bulat rata-rata ($R=6.371\text{ km}$); elipsoid WGS84 hanya disinggung sebagai catatan presisi tinggi.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: dasar segitiga sferis (Buku 20); menopang perhitungan jarak Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap garis sejajar lintang $40^\circ\text{ U}$ adalah jalur terpendek antara dua kota berlintang sama.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh dua kota</h3></summary>
-
+  <summary><h3>B. Paradoks garis lurus peta datar vs busur bola</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Paradoks garis lurus peta datar vs busur bola&rdquo; dalam rangkaian Gagasan Navigasi Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua kota secara tepat dalam rangkaian gagasan navigasi lingkaran besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh dua kota — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua kota dalam gagasan navigasi lingkaran besar</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua kota dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — contoh dua kota — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan navigasi lingkaran besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua kota bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dua kota dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan navigasi lingkaran besar diambil kasus yang memuat contoh dua kota, lalu contoh dua kota dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua kota dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua kota harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan navigasi lingkaran besar. Ruang subbab sebelumnya ("Lintasan terpendek di bola") dan subbab berikutnya ("Memeriksa jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lintasan terpendek di bola" sebagai bekal masuk; tanpa bekal itu, contoh dua kota kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan navigasi lingkaran besar dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh dua kota, kekeliruan khas pembaca adalah tertukar antara contoh dua kota dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa penerbangan Jakarta–Tokyo atau London–New York melengkung ke arah kutub pada proyeksi Mercator.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan panjang busur lintang tetap vs busur lingkaran besar pada belahan bumi utara; pembesaran skala kutub pada peta silinder.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selisih jarak $\Delta d = d_{\text{paralel}} - d_{\text{ortodrom}} \ge 0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jarak sepanjang paralel $\Delta\lambda\cdot R\cos\phi$ terhadap jarak sudut pusat lingkaran besar $R\Delta\sigma$ [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua titik di lintang $60^\circ\text{ U}$ berselisih bujur $60^\circ$: paralel memberi $60^\circ\cdot\frac{\pi}{180}\cdot 6371\cdot 0{,}5\approx 3.336\text{ km}$, sedangkan ortodrom hanya $\approx 3.220\text{ km}$ (hemat $116\text{ km}$). Latihan: uji penghematan serupa pada lintang $50^\circ\text{ U}$ dengan $\Delta\lambda=90^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan rinci loxodrom vs ortodrom diperdalam di Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Memotivasi seluruh metode rumus jarak dan bantalan di Bab 4–7.</p>
+  <h4>Kesalahan umum</h4><p>Menarik penggaris di atas peta Mercator lalu mengklaim panjang garis tersebut adalah jarak terpendek.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa jarak</h3></summary>
-
+  <summary><h3>C. Konsep sudut pusat dan jarak dalam mil laut</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Konsep sudut pusat dan jarak dalam mil laut&rdquo; dalam rangkaian Gagasan Navigasi Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak secara tepat dalam rangkaian gagasan navigasi lingkaran besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa jarak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam gagasan navigasi lingkaran besar</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jarak dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (memeriksa jarak) diurai lebih dulu, sebab kekeliruan pada gagasan navigasi lingkaran besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jarak bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jarak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan navigasi lingkaran besar diambil kasus yang memuat memeriksa jarak, lalu memeriksa jarak dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jarak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jarak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan navigasi lingkaran besar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh dua kota") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua kota" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan navigasi lingkaran besar dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa jarak, kekeliruan khas pembaca adalah tertukar antara memeriksa jarak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengonversi sudut busur lingkaran besar langsung ke satuan mil laut (NM) dan kilometer.</p>
+  <h4>Poin bahasan</h4><p>Hubungan historis $1'$ (satu menit busur lingkaran besar) $= 1\text{ NM} = 1{,}852\text{ km}$; konversi derajat ke NM.</p>
+  <h4>Definisi &amp; notasi</h4><p>$1^\circ = 60\text{ NM} = 111{,}12\text{ km}$ (berdasar $1\text{ NM}=1{,}852\text{ km}$ internasional).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah sudut pusat $\Delta\sigma$ (derajat) menjadi mil laut via $60\,\Delta\sigma$, atau kilometer via $R\,\Delta\sigma_{\text{rad}}$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Busur lingkaran besar sebesar $12{,}5^\circ$ setara dengan $12{,}5\times 60 = 750\text{ NM} = 1.389\text{ km}$ (bila memakai $R=6.371\text{ km}$ didapat $1.389{,}9\text{ km}$). Latihan: konversikan jarak $2.450\text{ NM}$ menjadi sudut pusat derajat dan kilometer.</p>
+  <h4>Batas Cakupan</h4><p>Perbedaan kecil ($0{,}07\%$) antara $R=6.371\text{ km}$ dan definisi $1\text{ NM}=1{,}852\text{ km}$ dicatat konsisten.</p>
+  <h4>Keterkaitan</h4><p>Menjadi satuan kerja standar di Bab 4, 10, 12, dan 15.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan $1\text{ mil laut}$ ($1{,}852\text{ km}$) dengan $1\text{ mil darat}$ ($1{,}609\text{ km}$).</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Keunikan lingkaran besar dan kasus titik antipoda</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Keunikan lingkaran besar dan kasus titik antipoda&rdquo; dalam rangkaian Gagasan Navigasi Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan navigasi lingkaran besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan navigasi lingkaran besar</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan navigasi lingkaran besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan navigasi lingkaran besar diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan navigasi lingkaran besar. Ruang subbab sebelumnya ("Memeriksa jarak") dan subbab berikutnya ("Menyusun koordinat lintang bujur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jarak" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun koordinat lintang bujur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan navigasi lingkaran besar dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa dua titik non-antipoda menentukan tepat satu lingkaran besar, sedangkan dua titik antipoda memiliki tak hingga jalur.</p>
+  <h4>Poin bahasan</h4><p>Syarat kolinearitas dengan pusat bumi; contoh pasangan antipoda (kutub utara–selatan; $(\phi,\lambda)$ dan $(-\phi,\lambda\pm 180^\circ)$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik antipoda dari $(\phi,\lambda)$ adalah $(-\phi, \lambda-180^\circ)$ (untuk $\lambda \gt 0^\circ$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah $\Delta\sigma = 180^\circ$; jika ya, arah awal tidak unik dan semua jarak bernilai $\pi R\approx 20.015\text{ km}$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Titik antipoda Jakarta ($6{,}2^\circ\text{ S}, 106{,}8^\circ\text{ T}$) adalah ($6{,}2^\circ\text{ U}, 73{,}2^\circ\text{ B}$). Latihan: tentukan koordinat antipoda Banda Aceh ($5{,}55^\circ\text{ U}, 95{,}32^\circ\text{ T}$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya analisis topologis bola ideal.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kesalahan pembagian oleh nol saat mencari bantalan Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung bantalan awal antara dua titik antipoda memakai rumus $\operatorname{atan2}$ tanpa mengecek $\Delta\sigma=180^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusun koordinat lintang bujur</h3></summary>
-
+  <summary><h3>E. Batas cakupan Buku 23 terhadap Buku 20 dan 24</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Batas cakupan Buku 23 terhadap Buku 20 dan 24&rdquo; dalam rangkaian Gagasan Navigasi Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun koordinat lintang bujur secara tepat dalam rangkaian gagasan navigasi lingkaran besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun koordinat lintang bujur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun koordinat lintang bujur dalam gagasan navigasi lingkaran besar</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun koordinat lintang bujur sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — menyusun koordinat lintang bujur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan navigasi lingkaran besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun koordinat lintang bujur diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun koordinat lintang bujur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun koordinat lintang bujur dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada menyusun koordinat lintang bujur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun koordinat lintang bujur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun koordinat lintang bujur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan navigasi lingkaran besar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa arah lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun koordinat lintang bujur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun koordinat lintang bujur sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun koordinat lintang bujur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan navigasi lingkaran besar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menegaskan fokus buku pada navigasi geografis bumi (jarak, bantalan, titik puncak, rute pelayaran/penerbangan).</p>
+  <h4>Poin bahasan</h4><p>Peta pembagian rumpun 05: Buku 20 (dasar trigonometri bola), Buku 23 (navigasi lingkaran besar), Buku 24 (astronomi sferis).</p>
+  <h4>Definisi &amp; notasi</h4><p>Koordinat utama Buku 23: lintang $\phi$, bujur $\lambda$, jarak $d$, haluan awal $\theta_i$, haluan akhir $\theta_f$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan setiap studi kasus memakai pasangan koordinat bumi $(\phi,\lambda)$ dan tujuan perutean [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Menghitung jarak dan haluan kapal Surabaya–Makassar termasuk Buku 23; menentukan tinggi bintang Polaris termasuk Buku 24. Latihan: klasifikasikan 4 masalah bola ke Buku 20, 23, atau 24.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang pembuktian aksiomatik segitiga bola (Buku 20) atau koordinat langit ekuatorial (Buku 24).</p>
+  <h4>Keterkaitan</h4><p>Menjaga disiplin non-overlap di seluruh rumpun 05.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan sudut waktu (hour angle) dan deklinasi benda langit ke dalam rencana rute kapal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa arah lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah lintasan secara tepat dalam rangkaian gagasan navigasi lingkaran besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa arah lintasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah lintasan dalam gagasan navigasi lingkaran besar</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa arah lintasan, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (memeriksa arah lintasan) diurai lebih dulu, sebab kekeliruan pada gagasan navigasi lingkaran besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa arah lintasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa arah lintasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan navigasi lingkaran besar yang memuat memeriksa arah lintasan: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada memeriksa arah lintasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa arah lintasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa arah lintasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan navigasi lingkaran besar. Ruang subbab sebelumnya ("Menyusun koordinat lintang bujur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun koordinat lintang bujur" sebagai bekal masuk; tanpa bekal itu, memeriksa arah lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan navigasi lingkaran besar untuk dipakai pada bab berikutnya, "Sistem koordinat bumi". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa arah lintasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Sistem koordinat bumi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui lintang dan bujur; Contoh titik 3 lintang utara; Memeriksa tanda; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sistem koordinat bumi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Sistem Koordinat Bumi (Lintang dan Bujur)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menstandarkan konvensi tanda lintang–bujur, konversi derajat–menit–detik (DMS), selisih bujur terpendek, dan transformasi ke koordinat Kartesius 3D.</p>
   <details>
-  <summary><h3>A. Lintang dan bujur</h3></summary>
-
+  <summary><h3>A. Konvensi tanda lintang Utara/Selatan dan bujur Timur/Barat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Konvensi tanda lintang Utara/Selatan dan bujur Timur/Barat&rdquo; dalam rangkaian Sistem Koordinat Bumi (Lintang dan Bujur).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lintang dan bujur secara tepat dalam rangkaian sistem koordinat bumi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lintang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lintang dalam sistem koordinat bumi</li>
-    <li>Pokok bujur pada subbab ini</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lintang dan bujur dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — lintang; bujur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sistem koordinat bumi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lintang dan bujur bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lintang dan bujur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sistem koordinat bumi diambil kasus yang memuat lintang, lalu lintang dan bujur dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lintang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lintang dan bujur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sistem koordinat bumi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh titik 3 lintang utara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lintang dan bujur meletakkan bekal bagi seluruh rangkaian sistem koordinat bumi. Ke depan, hasilnya diteruskan ke "Contoh titik 3 lintang utara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sistem koordinat bumi dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada lintang dan bujur, kekeliruan khas pembaca adalah tertukar antara lintang dan bujur, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan aturan tanda baku agar seluruh rumus trigonometri berjalan tanpa kesalahan kuadran.</p>
+  <h4>Poin bahasan</h4><p>Lintang $\phi \in [-90^\circ, +90^\circ]$ (U positif, S negatif); bujur $\lambda \in (-180^\circ, +180^\circ]$ (T positif, B negatif).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pasangan terurut $(\phi, \lambda)$ dengan Utara/Timur bertanda $+$, Selatan/Barat bertanda $-$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah seluruh label U/S/T/B ke angka bertanda sebelum masuk ke rumus kosinus atau haversine [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Koordinat Banda Aceh ($5{,}55^\circ\text{ U}, 95{,}32^\circ\text{ T}$) ditulis $(+5{,}55^\circ, +95{,}32^\circ)$; Sydney ($33{,}87^\circ\text{ S}, 151{,}21^\circ\text{ T}$) ditulis $(-33{,}87^\circ, +151{,}21^\circ)$. Latihan: ubah koordinat New York ($40{,}71^\circ\text{ U}, 74{,}01^\circ\text{ B}$) dan Rio de Janeiro ($22{,}91^\circ\text{ S}, 43{,}17^\circ\text{ B}$) ke notasi bertanda.</p>
+  <h4>Batas Cakupan</h4><p>Standar navigasi modern; tidak membahas datum geodetik historis lokal.</p>
+  <h4>Keterkaitan</h4><p>Menjadi fondasi input seluruh rumus Bab 4–7 dan 12–18.</p>
+  <h4>Kesalahan umum</h4><p>Menulis bujur Barat (B) sebagai positif sehingga jarak melintasi meridian Greenwich menjadi salah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh titik 3 lintang utara</h3></summary>
-
+  <summary><h3>B. Konversi format DMS ke derajat desimal dan radian</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Konversi format DMS ke derajat desimal dan radian&rdquo; dalam rangkaian Sistem Koordinat Bumi (Lintang dan Bujur).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh titik 3 lintang utara secara tepat dalam rangkaian sistem koordinat bumi. Pada akhir subbab, pembaca sanggup membedakan contoh titik 3 lintang utara dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sistem koordinat bumi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh titik 3 lintang utara dalam sistem koordinat bumi</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh titik 3 lintang utara sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (contoh titik 3 lintang utara) diurai lebih dulu, sebab kekeliruan pada sistem koordinat bumi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh titik 3 lintang utara diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh titik 3 lintang utara pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh titik 3 lintang utara dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada contoh titik 3 lintang utara, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh titik 3 lintang utara yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh titik 3 lintang utara dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sistem koordinat bumi. Ruang subbab sebelumnya ("Lintang dan bujur") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lintang dan bujur" sebagai bekal masuk; tanpa bekal itu, contoh titik 3 lintang utara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh titik 3 lintang utara sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh titik 3 lintang utara rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sistem koordinat bumi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjalankan konversi presisi antara derajat–menit–detik, derajat desimal, dan radian untuk komputasi.</p>
+  <h4>Poin bahasan</h4><p>Rumus $\text{DD} = d + m/60 + s/3600$ (mempertahankan tanda); konversi $\text{rad} = \text{DD}\cdot\pi/180$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$1^\circ = 60' = 3.600''$; $\pi\text{ rad} = 180^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung nilai magnitudo $|d|+|m|/60+|s|/3600$ dulu, baru tempelkan tanda negatif untuk lintang Selatan atau bujur Barat [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Koordinat $6^\circ 12' 36''\text{ S}$ dikonversi menjadi $-(6 + 12/60 + 36/3600) = -6{,}2100^\circ \approx -0{,}10838\text{ rad}$. Latihan: ubah $106^\circ 50' 42''\text{ T}$ ke derajat desimal dan radian (4–5 angka penting).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengkaji format UTM atau MGRS.</p>
+  <h4>Keterkaitan</h4><p>Mencegah galat pembulatan kecil yang berujung puluhan kilometer di bumi.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung $-6 + 12/60 + 36/3600 = -5{,}79^\circ$ akibat salah menempatkan tanda minus.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa tanda</h3></summary>
-
+  <summary><h3>C. Menghitung selisih bujur terpendek melintasi garis tanggal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung selisih bujur terpendek melintasi garis tanggal&rdquo; dalam rangkaian Sistem Koordinat Bumi (Lintang dan Bujur).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian sistem koordinat bumi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tanda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam sistem koordinat bumi</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (memeriksa tanda) diurai lebih dulu, sebab kekeliruan pada sistem koordinat bumi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda diringkas oleh pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada memeriksa tanda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sistem koordinat bumi. Ruang subbab sebelumnya ("Contoh titik 3 lintang utara") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh titik 3 lintang utara" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa tanda rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sistem koordinat bumi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memastikan $\Delta\lambda = \lambda_2 - \lambda_1$ selalu dinormalisasi ke interval $[-180^\circ, +180^\circ]$ ketika rute menyeberangi meridian $180^\circ$.</p>
+  <h4>Poin bahasan</h4><p>Normalisasi $\Delta\lambda$: bila $\Delta\lambda \gt 180^\circ$ kurangi $360^\circ$; bila $\Delta\lambda \lt -180^\circ$ tambah $360^\circ$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta\lambda \in [-180^\circ, +180^\circ]$ menyatakan arah Timur ($+$) atau Barat ($-$) terpendek.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji nilai mutlak selisih bujur sebelum dimasukkan ke rumus bantalan maupun titik puncak [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari Tokyo ($+139{,}7^\circ$) ke San Francisco ($-122{,}4^\circ$): selisih mentah $-262{,}1^\circ$, dinormalisasi $+360^\circ$ menjadi $+97{,}9^\circ$ (ke arah Timur melintasi Pasifik!). Latihan: normalisasi $\Delta\lambda$ dari Honolulu ($-157{,}9^\circ$) ke Manila ($+121{,}0^\circ$).</p>
+  <h4>Batas Cakupan</h4><p>Hanya selisih bujur pada bola standar.</p>
+  <h4>Keterkaitan</h4><p>Krusial untuk penerbangan lintas Pasifik Bab 14 dan 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengira rute Tokyo–San Francisco harus terbang ke arah Barat melewati Eropa ($262{,}1^\circ$).</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Kolintang (co-latitude) dan segitiga kutub navigasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Kolintang (co-latitude) dan segitiga kutub navigasi&rdquo; dalam rangkaian Sistem Koordinat Bumi (Lintang dan Bujur).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian sistem koordinat bumi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam sistem koordinat bumi</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sistem koordinat bumi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sistem koordinat bumi. Ruang subbab sebelumnya ("Memeriksa tanda") dan subbab berikutnya ("Memeriksa arah lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan lintang $\phi$ dengan jarak sudut ke Kutub Utara $p = 90^\circ - \phi$ yang menjadi sisi segitiga sferis.</p>
+  <h4>Poin bahasan</h4><p>Pembentukan segitiga navigasi $PAB$ dengan kutub utara $P$ dan dua titik bumi $A, B$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sisi kutub: $b = 90^\circ - \phi_A$, $a = 90^\circ - \phi_B$, sudut puncak di $P$ adalah $\Delta\lambda$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan kolintang untuk menerjemahkan langsung hukum kosinus sferis Buku 20 ke koordinat bumi [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Titik $A$ pada $30^\circ\text{ U}$ memiliki kolintang $60^\circ$; titik $B$ pada $15^\circ\text{ S}$ ($-15^\circ$) memiliki kolintang $90^\circ - (-15^\circ) = 105^\circ$. Latihan: tentukan ketiga elemen awal segitiga kutub $PAB$ untuk Jakarta–Singapura.</p>
+  <h4>Batas Cakupan</h4><p>Memakai Kutub Utara sebagai acuan standar; penggunaan Kutub Selatan analog dengan tanda berlawanan.</p>
+  <h4>Keterkaitan</h4><p>Jembatan deduktif langsung dari Bab 2 ke penurunan rumus jarak Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung kolintang lintang selatan $15^\circ\text{ S}$ sebagai $75^\circ$ alih-alih $105^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa arah lintasan</h3></summary>
-
+  <summary><h3>E. Transformasi koordinat geografis ke vektor Kartesius 3D</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Transformasi koordinat geografis ke vektor Kartesius 3D&rdquo; dalam rangkaian Sistem Koordinat Bumi (Lintang dan Bujur).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah lintasan secara tepat dalam rangkaian sistem koordinat bumi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa arah lintasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah lintasan dalam sistem koordinat bumi</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa arah lintasan, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — memeriksa arah lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sistem koordinat bumi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa arah lintasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa arah lintasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sistem koordinat bumi yang memuat memeriksa arah lintasan: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada memeriksa arah lintasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa arah lintasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa arah lintasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sistem koordinat bumi. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa arah lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sistem koordinat bumi untuk dipakai pada bab berikutnya, "Arah mata angin dan bantalan". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa arah lintasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengubah $(\phi,\lambda)$ menjadi vektor satuan $\hat{r}=(x,y,z)$ untuk verifikasi produk titik dan titik tengah busur.</p>
+  <h4>Poin bahasan</h4><p>Rumus $x=\cos\phi\cos\lambda$, $y=\cos\phi\sin\lambda$, $z=\sin\phi$; uji normalitas $x^2+y^2+z^2=1$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sumbu-$x$ menuju $(0^\circ, 0^\circ)$, sumbu-$y$ menuju $(0^\circ, 90^\circ\text{ T})$, sumbu-$z$ menuju Kutub Utara.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversi $(\phi,\lambda)$ ke radian, hitung $(x,y,z)$, lalu cek norm vektor sama dengan $1{,}0000$ [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk Singapura ($1{,}35^\circ\text{ U}, 103{,}82^\circ\text{ T}$): $x\approx -0{,}2388, y\approx +0{,}9708, z\approx +0{,}0236$ ($x^2+y^2+z^2\approx 1{,}0000$). Latihan: hitung vektor satuan London ($51{,}51^\circ\text{ U}, 0{,}13^\circ\text{ B}$).</p>
+  <h4>Batas Cakupan</h4><p>Pratinjau vektor 3D terbatas untuk verifikasi jarak dan interpolasi rute.</p>
+  <h4>Keterkaitan</h4><p>Berguna untuk memeriksa ulang hasil Bab 4 dan interpolasi titik rute Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menukar posisi fungsi $\cos\phi$ dan $\sin\phi$ sehingga z bernilai $\cos\phi$.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Arah mata angin dan bantalan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui bantalan dari utara; Contoh bantalan 45 derajat; Memeriksa arah; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arah mata angin dan bantalan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Arah Mata Angin, Azimuth, dan Bantalan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan sistem bantalan sejati (true bearing), konversi arah kuadran ke $000^\circ$–$360^\circ$, serta perbedaan sudut haluan terhadap arah utara sejati.</p>
   <details>
-  <summary><h3>A. Bantalan dari utara</h3></summary>
-
+  <summary><h3>A. Sistem bantalan tiga digit searah jarum jam</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Sistem bantalan tiga digit searah jarum jam&rdquo; dalam rangkaian Arah Mata Angin, Azimuth, dan Bantalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan dari utara secara tepat dalam rangkaian arah mata angin dan bantalan. Pada akhir subbab, pembaca sanggup membedakan bantalan dari utara dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arah mata angin dan bantalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bantalan dari utara dalam arah mata angin dan bantalan</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bantalan dari utara dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — bantalan dari utara — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arah mata angin dan bantalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bantalan dari utara bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bantalan dari utara dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arah mata angin dan bantalan diambil kasus yang memuat bantalan dari utara, lalu bantalan dari utara dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bantalan dari utara dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bantalan dari utara harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arah mata angin dan bantalan. Ruang subbab berikutnya ("Contoh bantalan 45 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bantalan dari utara meletakkan bekal bagi seluruh rangkaian arah mata angin dan bantalan. Ke depan, hasilnya diteruskan ke "Contoh bantalan 45 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan arah mata angin dan bantalan dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bantalan dari utara, kekeliruan khas pembaca adalah tertukar antara bantalan dari utara dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyatakan setiap arah navigasi dalam rentang $[000^\circ, 360^\circ)$ relatif terhadap meridian Utara sejati.</p>
+  <h4>Poin bahasan</h4><p>Utara $000^\circ$, Timur $090^\circ$, Selatan $180^\circ$, Barat $270^\circ$; penulisan baku tiga digit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bantalan $\theta \in [000^\circ, 360^\circ)$; sudut balik loxodrom adalah $(\theta + 180^\circ) \bmod 360^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu tambahkan nol di depan untuk arah di bawah $100^\circ$ (contoh $045^\circ$, bukan $45^\circ$) [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Arah Timur Laut tepat bernilai $045^\circ$; arah Barat Daya $225^\circ$; arah Barat Laut $315^\circ$. Latihan: tuliskan dalam notasi 3 digit arah TTG (Timur Tenggara) dan BBD (Barat Barat Daya).</p>
+  <h4>Batas Cakupan</h4><p>Mengacu pada Utara sejati (true north), bukan Utara magnetik.</p>
+  <h4>Keterkaitan</h4><p>Menjadi standar penulisan arah pada Bab 5, 6, 13, dan 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengukur sudut berlawanan arah jarum jam dari sumbu Timur seperti sistem koordinat Kartesius.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh bantalan 45 derajat</h3></summary>
-
+  <summary><h3>B. Konversi arah kuadran (N/S–E/W) ke azimuth</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Konversi arah kuadran (N/S–E/W) ke azimuth&rdquo; dalam rangkaian Arah Mata Angin, Azimuth, dan Bantalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bantalan 45 derajat secara tepat dalam rangkaian arah mata angin dan bantalan. Pada akhir subbab, pembaca sanggup membedakan contoh bantalan 45 derajat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arah mata angin dan bantalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh bantalan 45 derajat dalam arah mata angin dan bantalan</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh bantalan 45 derajat sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — contoh bantalan 45 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arah mata angin dan bantalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh bantalan 45 derajat diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh bantalan 45 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh bantalan 45 derajat dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada contoh bantalan 45 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh bantalan 45 derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh bantalan 45 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini arah mata angin dan bantalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bantalan dari utara") dan subbab berikutnya ("Memeriksa arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bantalan dari utara" sebagai bekal masuk; tanpa bekal itu, contoh bantalan 45 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh bantalan 45 derajat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh bantalan 45 derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arah mata angin dan bantalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengubah format arah kuadran tradisional (misalnya $\text{U }32^\circ\text{ T}$ atau $\text{S }48^\circ\text{ B}$) menjadi azimuth tiga digit dan sebaliknya.</p>
+  <h4>Poin bahasan</h4><p>Aturan empat kuadran: UT ($\alpha$), ST ($180^\circ-\alpha$), SB ($180^\circ+\alpha$), UB ($360^\circ-\alpha$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sudut lancip kuadran $\alpha \in [0^\circ, 90^\circ]$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi huruf awalan (U/S) dan akhiran (T/B) sebelum menjalankan penjumlahan/pengurangan terhadap $180^\circ$ atau $360^\circ$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>$\text{U }32^\circ\text{ T} = 032^\circ$; $\text{S }48^\circ\text{ B} = 180^\circ+48^\circ = 228^\circ$; $\text{U }25^\circ\text{ B} = 360^\circ-25^\circ = 335^\circ$. Latihan: konversi $142^\circ$, $215^\circ$, dan $308^\circ$ kembali ke bentuk kuadran.</p>
+  <h4>Batas Cakupan</h4><p>Khusus konversi sudut datar lokal.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani literatur navigasi klasik [S5] dengan perangkat lunak modern.</p>
+  <h4>Kesalahan umum</h4><p>Menukar aturan kuadran ST ($180^\circ-\alpha$) menjadi $90^\circ+\alpha$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa arah</h3></summary>
-
+  <summary><h3>C. Mengapa arah balik ortodrom tidak selalu $\theta+180^\circ$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Mengapa arah balik ortodrom tidak selalu $\theta+180^\circ$&rdquo; dalam rangkaian Arah Mata Angin, Azimuth, dan Bantalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah secara tepat dalam rangkaian arah mata angin dan bantalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa arah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah dalam arah mata angin dan bantalan</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa arah sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (memeriksa arah) diurai lebih dulu, sebab kekeliruan pada arah mata angin dan bantalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa arah diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa arah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa arah dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada memeriksa arah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa arah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa arah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini arah mata angin dan bantalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh bantalan 45 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh bantalan 45 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa arah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa arah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arah mata angin dan bantalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memahami efek konvergensi meridian yang membuat bantalan awal $A\to B$ berbeda dari bantalan balik $B\to A \pm 180^\circ$.</p>
+  <h4>Poin bahasan</h4><p>Pada peta datar dua garis meridian digambar sejajar, padahal di bola semua meridian bertemu di kutub.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kovergensi meridian kira-kira $\Delta\lambda\sin\bar{\phi}$ untuk jarak pendek.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila melintasi bujur cukup jauh di luar ekuator, hitung ulang bantalan akhir secara eksplisit di Bab 6 [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rute ekuator ke Timur ($090^\circ$), arah balik tepat $270^\circ$; tetapi pada lintang $50^\circ\text{ U}$ rute melengkung sehingga haluan berubah terus menerus sepanjang lintasan. Latihan: jelaskan secara kualitatif mengapa haluan berubah menuju Selatan setelah melewati titik puncak utara.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan eksak bantalan akhir dilakukan di Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kesalahan besar saat merencanakan penerbangan pulang pergi.</p>
+  <h4>Kesalahan umum</h4><p>Mengira jika pesawat terbang ke arah $065^\circ$, ia cukup berputar balik ke $245^\circ$ di sepanjang lintasan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Penggunaan fungsi $\operatorname{atan2}(y, x)$ untuk kuadran tepat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Penggunaan fungsi $\operatorname{atan2}(y, x)$ untuk kuadran tepat&rdquo; dalam rangkaian Arah Mata Angin, Azimuth, dan Bantalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian arah mata angin dan bantalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam arah mata angin dan bantalan</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arah mata angin dan bantalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arah mata angin dan bantalan diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam arah mata angin dan bantalan. Ruang subbab sebelumnya ("Memeriksa arah") dan subbab berikutnya ("Mencatat jarak tempuh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arah" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat jarak tempuh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan arah mata angin dan bantalan dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghilangkan keambiguan kuadran fungsi $\arctan$ biasa dengan memanfaatkan tanda pembilang dan penyebut sekaligus.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan $\arctan(y/x)$ (rentang $(-90^\circ, 90^\circ)$) vs $\operatorname{atan2}(y, x)$ (rentang $(-180^\circ, +180^\circ]$).</p>
+  <h4>Definisi &amp; notasi</h4><p>$\theta = (\operatorname{atan2}(y, x) + 360^\circ) \bmod 360^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Masukkan komponen Timur ($y$) dan komponen Utara ($x$) terpisah ke $\operatorname{atan2}(y, x)$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $y=-1, x=-1$ (arah Barat Daya): $\arctan((-1)/(-1)) = +45^\circ$ (SALAH, arah Timur Laut!), sedangkan $\operatorname{atan2}(-1,-1) = -135^\circ \to 225^\circ$ (BENAR!). Latihan: evaluasi kuadran yang benar untuk $(y=1, x=-\sqrt{3})$.</p>
+  <h4>Batas Cakupan</h4><p>Konvensi argumen $\operatorname{atan2}(\text{timur}, \text{utara})$ khusus untuk azimuth navigasi.</p>
+  <h4>Keterkaitan</h4><p>Kunci keakuratan perhitungan arah pada Bab 5, 6, dan 13.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan argumen $(x,y)$ terbalik ke dalam $\operatorname{atan2}$ sehingga arah terputar $90^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat jarak tempuh</h3></summary>
-
+  <summary><h3>E. Ringkasan Utara sejati, magnetik, dan deklinasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Ringkasan Utara sejati, magnetik, dan deklinasi&rdquo; dalam rangkaian Arah Mata Angin, Azimuth, dan Bantalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat jarak tempuh secara tepat dalam rangkaian arah mata angin dan bantalan. Pada akhir subbab, pembaca sanggup membedakan mencatat jarak tempuh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arah mata angin dan bantalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat jarak tempuh dalam arah mata angin dan bantalan</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat jarak tempuh, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — mencatat jarak tempuh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arah mata angin dan bantalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat jarak tempuh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat jarak tempuh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arah mata angin dan bantalan yang memuat mencatat jarak tempuh: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada mencatat jarak tempuh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat jarak tempuh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat jarak tempuh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam arah mata angin dan bantalan. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat jarak tempuh kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal arah mata angin dan bantalan untuk dipakai pada bab berikutnya, "Menghitung jarak lingkaran besar". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyadari perbedaan antara arah matematis peta (Utara sejati) dan jarum kompas (Utara magnetik) secara konseptual.</p>
+  <h4>Poin bahasan</h4><p>Hubungan $M = T - D$ (dengan deklinasi Timur bertanda positif); catatan bahwa seluruh perhitungan buku memakai Utara sejati.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bantalan sejati ($T$), bantalan magnetik ($M$), deklinasi ($D$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan atau kurangkan koreksi deklinasi setempat hanya pada tahap akhir ketika mentransfer ke kemudi kompas [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika haluan sejati $082^\circ$ dan deklinasi lokal $2^\circ\text{ T}$ ($+2^\circ$), maka haluan magnetik adalah $080^\circ$. Latihan: hitung haluan magnetik jika $T=215^\circ$ dan deklinasi $4^\circ\text{ B}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengkaji model medan magnet bumi IGRF secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori Buku 23 dengan praktik kompas lapangan.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan deklinasi Timur ke haluan sejati alih-alih mengurangkannya.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Menghitung jarak lingkaran besar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui memakai hukum kosinus sisi; Contoh dua pelabuhan; Memeriksa jarak; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung jarak lingkaran besar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Menghitung Jarak Lingkaran Besar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menurunkan dan menerapkan dua rumus utama jarak lingkaran besar: hukum kosinus sferis dan rumus haversine yang stabil untuk jarak dekat.</p>
   <details>
-  <summary><h3>A. Memakai hukum kosinus sisi</h3></summary>
-
+  <summary><h3>A. Hukum kosinus sferis dalam koordinat lintang–bujur</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Hukum kosinus sferis dalam koordinat lintang–bujur&rdquo; dalam rangkaian Menghitung Jarak Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai hukum kosinus sisi secara tepat dalam rangkaian menghitung jarak lingkaran besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memakai hukum kosinus sisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memakai hukum kosinus sisi dalam menghitung jarak lingkaran besar</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memakai hukum kosinus sisi dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — memakai hukum kosinus sisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung jarak lingkaran besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memakai hukum kosinus sisi bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memakai hukum kosinus sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung jarak lingkaran besar diambil kasus yang memuat memakai hukum kosinus sisi, lalu memakai hukum kosinus sisi dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memakai hukum kosinus sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memakai hukum kosinus sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung jarak lingkaran besar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh dua pelabuhan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memakai hukum kosinus sisi meletakkan bekal bagi seluruh rangkaian menghitung jarak lingkaran besar. Ke depan, hasilnya diteruskan ke "Contoh dua pelabuhan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menghitung jarak lingkaran besar dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan rumus $\cos\Delta\sigma = \sin\phi_1\sin\phi_2 + \cos\phi_1\cos\phi_2\cos\Delta\lambda$ dari segitiga kutub.</p>
+  <h4>Poin bahasan</h4><p>Substitusi kolintang $b=90^\circ-\phi_1$, $a=90^\circ-\phi_2$ ke dalam hukum kosinus sisi Buku 20.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sudut pusat $\Delta\sigma \in [0, \pi]$; jarak $d = R\,\Delta\sigma_{\text{rad}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung produk sinus lintang ditambah produk kosinus lintang dan $\cos\Delta\lambda$, lalu panggil $\arccos$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari Jakarta ($-6{,}20^\circ, 106{,}85^\circ$) ke Singapura ($+1{,}35^\circ, 103{,}82^\circ$): $\Delta\lambda=-3{,}03^\circ$, $\cos\Delta\sigma\approx 0{,}98996 \to \Delta\sigma\approx 8{,}13^\circ \to d\approx 904\text{ km}$. Latihan: hitung jarak Jakarta–Medan ($3{,}59^\circ\text{ U}, 98{,}67^\circ\text{ T}$) memakai rumus ini.</p>
+  <h4>Batas Cakupan</h4><p>Model bola sempurna $R=6.371\text{ km}$.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung konsep kolintang Bab 2/D.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengubah hasil $\arccos$ ke radian sebelum mengalikannya dengan $R=6.371\text{ km}$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh dua pelabuhan</h3></summary>
-
+  <summary><h3>B. Penurunan dan keunggulan numerik rumus haversine</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Penurunan dan keunggulan numerik rumus haversine&rdquo; dalam rangkaian Menghitung Jarak Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua pelabuhan secara tepat dalam rangkaian menghitung jarak lingkaran besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh dua pelabuhan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua pelabuhan dalam menghitung jarak lingkaran besar</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua pelabuhan, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (contoh dua pelabuhan) diurai lebih dulu, sebab kekeliruan pada menghitung jarak lingkaran besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua pelabuhan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua pelabuhan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung jarak lingkaran besar yang memuat contoh dua pelabuhan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada contoh dua pelabuhan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua pelabuhan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua pelabuhan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung jarak lingkaran besar. Ruang subbab sebelumnya ("Memakai hukum kosinus sisi") dan subbab berikutnya ("Memeriksa jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai hukum kosinus sisi" sebagai bekal masuk; tanpa bekal itu, contoh dua pelabuhan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh dua pelabuhan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa rumus haversine menghindari pembatalan angka penting (catastrophic cancellation) pada jarak pendek.</p>
+  <h4>Poin bahasan</h4><p>Identitas $\operatorname{hav}(\theta)=\sin^2(\theta/2)=(1-\cos\theta)/2$; tidak memakai $\arccos$ di dekat $1$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$a = \sin^2\!\left(\frac{\Delta\phi}{2}\right) + \cos\phi_1\cos\phi_2\sin^2\!\left(\frac{\Delta\lambda}{2}\right)$, $\Delta\sigma = 2\arcsin(\min(1,\sqrt{a}))$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus haversine sebagai metode utama untuk seluruh jarak pendek maupun jauh pada kalkulator maupun kode [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk jarak sangat dekat ($\Delta\phi=0{,}01^\circ, \Delta\lambda=0$): $\sin^2(0{,}005^\circ)\approx 7{,}62\times 10^{-9}$ tetap akurat, memberi $d\approx 1{,}112\text{ km}$, tanpa terpotong seperti $\cos\Delta\sigma\approx 0{,}99999998$. Latihan: buktikan kesetaraan aljabar haversine dengan hukum kosinus sferis.</p>
+  <h4>Batas Cakupan</h4><p>Catatan: tetap memiliki sedikit kerawanan saat $\Delta\sigma \approx 180^\circ$ (antipoda), ditangani lewat $\operatorname{atan2}(\sqrt{a},\sqrt{1-a})$.</p>
+  <h4>Keterkaitan</h4><p>Standar industri utama di seluruh Bab 12, 14, dan 18.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengalikan hasil $\arcsin(\sqrt{a})$ dengan faktor $2$ sehingga jarak tepat separuh nilai benar.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa jarak</h3></summary>
-
+  <summary><h3>C. Bentuk aman antipoda memakai $2\operatorname{atan2}(\sqrt{a},\sqrt{1-a})$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Bentuk aman antipoda memakai $2\operatorname{atan2}(\sqrt{a},\sqrt{1-a})$&rdquo; dalam rangkaian Menghitung Jarak Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak secara tepat dalam rangkaian menghitung jarak lingkaran besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa jarak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam menghitung jarak lingkaran besar</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jarak, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jarak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung jarak lingkaran besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jarak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jarak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung jarak lingkaran besar yang memuat memeriksa jarak: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada memeriksa jarak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jarak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jarak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung jarak lingkaran besar. Ruang subbab sebelumnya ("Contoh dua pelabuhan") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua pelabuhan" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa jarak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyempurnakan rumus haversine agar tetap stabil dan bebas galat domain bahkan untuk titik hampir antipoda.</p>
+  <h4>Poin bahasan</h4><p>Penggantian $\arcsin(\sqrt{a})$ oleh $\operatorname{atan2}(\sqrt{a}, \sqrt{\max(0, 1-a)})$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta\sigma = 2\operatorname{atan2}(\sqrt{a}, \sqrt{1-a})$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan nilai $1-a$ dijepit $\ge 0$ akibat pembulatan desimal saat $a \approx 1{,}00000001$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji pada pasangan hampir antipoda ($0^\circ, 0^\circ$) dan ($0^\circ, 179{,}99^\circ$): $a\approx 0{,}999999992$, $\sqrt{1-a}\approx 8{,}7\times 10^{-5}$, memberi $d\approx 20.014{,}0\text{ km}$. Latihan: bandingkan hasil terhadap rumus kosinus pada pasangan tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tetap berada di model bola $R=6.371\text{ km}$.</p>
+  <h4>Keterkaitan</h4><p>Menutup celah numerik kedua ujung interval $[0, \pi]$.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan `sqrt(1 - a)` gagal dengan error domain saat `a = 1.0000000000000002`.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Menghitung jarak memakai produk titik vektor 3D</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung jarak memakai produk titik vektor 3D&rdquo; dalam rangkaian Menghitung Jarak Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menghitung jarak lingkaran besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menghitung jarak lingkaran besar</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung jarak lingkaran besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung jarak lingkaran besar diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung jarak lingkaran besar. Ruang subbab sebelumnya ("Memeriksa jarak") dan subbab berikutnya ("Menyusun koordinat lintang bujur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jarak" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun koordinat lintang bujur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menghitung jarak lingkaran besar dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat, kekeliruan khas pembaca adalah tertukar antara mencatat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi hasil haversine dengan metode independen $\Delta\sigma = \arccos(\hat{r}_1 \cdot \hat{r}_2)$.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan vektor satuan $(x,y,z)$ Bab 2/E; perbandingan lintas metode.</p>
+  <h4>Definisi &amp; notasi</h4><p>$d = R\arccos(x_1 x_2 + y_1 y_2 + z_1 z_2)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung kedua vektor satuan lalu ambil produk titiknya sebagai uji silang cepat [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji jarak Jakarta–Singapura dari Subbab A menghasilkan $d\approx 904\text{ km}$ yang identik dengan hukum kosinus dan haversine. Latihan: verifikasi jarak Tokyo–Honolulu memakai ketiga rumus.</p>
+  <h4>Batas Cakupan</h4><p>Hanya dipakai sebagai pemeriksa independen.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan protokol verifikasi Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan koordinat derajat tanpa mengubahnya ke vektor satuan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusun koordinat lintang bujur</h3></summary>
-
+  <summary><h3>E. Catatan ketelitian bola vs elipsoid WGS84</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Catatan ketelitian bola vs elipsoid WGS84&rdquo; dalam rangkaian Menghitung Jarak Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun koordinat lintang bujur secara tepat dalam rangkaian menghitung jarak lingkaran besar. Pada akhir subbab, pembaca sanggup membedakan menyusun koordinat lintang bujur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menghitung jarak lingkaran besar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun koordinat lintang bujur dalam menghitung jarak lingkaran besar</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun koordinat lintang bujur dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — menyusun koordinat lintang bujur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung jarak lingkaran besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun koordinat lintang bujur bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun koordinat lintang bujur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung jarak lingkaran besar diambil kasus yang memuat menyusun koordinat lintang bujur, lalu menyusun koordinat lintang bujur dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun koordinat lintang bujur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun koordinat lintang bujur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung jarak lingkaran besar. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa arah lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menyusun koordinat lintang bujur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menghitung jarak lingkaran besar dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun koordinat lintang bujur, kekeliruan khas pembaca adalah tertukar antara menyusun koordinat lintang bujur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengetahui kapan pendekatan bola $R=6.371\text{ km}$ memadai dan seberapa besar selisihnya terhadap elipsoid bumi nyata.</p>
+  <h4>Poin bahasan</h4><p>Jari-jari ekuator $6.378{,}1\text{ km}$ vs kutub $6.356{,}8\text{ km}$ (kepepatan $\approx 1/298{,}257$); galat maksimum bola $\approx 0{,}5\%$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selisih tipikal $|d_{\text{bola}}-d_{\text{WGS84}}| / d \le 0{,}3\%$ hingga $0{,}5\%$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan model bola untuk perencanaan rute makro; rujuk metode Vincenty/geodesik bila memerlukan presisi sub-meter [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada jarak $10.000\text{ km}$, selisih model bola vs WGS84 berkisar $20\text{–}30\text{ km}$ (cukup kecil untuk estimasi awal penerbangan namun tidak untuk batas wilayah negara). Latihan: hitung selisih keliling ekuator vs meridian bumi menggunakan kedua jari-jari tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan iterasi Vincenty atau Karney.</p>
+  <h4>Keterkaitan</h4><p>Memberikan kejujuran ilmiah atas batas asumsi model bola.</p>
+  <h4>Kesalahan umum</h4><p>Mengklaim perhitungan haversine akurat hingga hitungan sentimeter pada jarak ribuan kilometer.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa arah lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah lintasan secara tepat dalam rangkaian menghitung jarak lingkaran besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa arah lintasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah lintasan dalam menghitung jarak lingkaran besar</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa arah lintasan sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — memeriksa arah lintasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung jarak lingkaran besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa arah lintasan diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa arah lintasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa arah lintasan dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada memeriksa arah lintasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa arah lintasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa arah lintasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung jarak lingkaran besar. Ruang subbab sebelumnya ("Menyusun koordinat lintang bujur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun koordinat lintang bujur" sebagai bekal masuk; tanpa bekal itu, memeriksa arah lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menghitung jarak lingkaran besar untuk dipakai pada bab berikutnya, "Menentukan arah awal lintasan". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa arah lintasan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa arah lintasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menghitung jarak lingkaran besar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Menentukan arah awal lintasan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui sudut bantalan awal; Contoh lintasan melintasi khatulistiwa; Memeriksa arah; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menentukan arah awal lintasan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Menentukan Arah Awal Lintasan (Initial Bearing)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan penurunan dan penggunaan rumus haluan awal (initial bearing) agar kapal atau pesawat mengarah tepat sepanjang busur lingkaran besar dari titik berangkat.</p>
   <details>
-  <summary><h3>A. Sudut bantalan awal</h3></summary>
-
+  <summary><h3>A. Penurunan rumus haluan awal dari hukum sinus dan kotangen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Penurunan rumus haluan awal dari hukum sinus dan kotangen&rdquo; dalam rangkaian Menentukan Arah Awal Lintasan (Initial Bearing).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut bantalan awal secara tepat dalam rangkaian menentukan arah awal lintasan. Pada akhir subbab, pembaca sanggup membedakan sudut bantalan awal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menentukan arah awal lintasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut bantalan awal dalam menentukan arah awal lintasan</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sudut bantalan awal sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — sudut bantalan awal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan arah awal lintasan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sudut bantalan awal diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sudut bantalan awal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut bantalan awal dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada sudut bantalan awal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sudut bantalan awal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sudut bantalan awal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan arah awal lintasan. Ruang subbab berikutnya ("Contoh lintasan melintasi khatulistiwa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sudut bantalan awal meletakkan bekal bagi seluruh rangkaian menentukan arah awal lintasan. Ke depan, hasilnya diteruskan ke "Contoh lintasan melintasi khatulistiwa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut bantalan awal sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan $\theta_i = \operatorname{atan2}(\sin\Delta\lambda\cos\phi_2, \cos\phi_1\sin\phi_2 - \sin\phi_1\cos\phi_2\cos\Delta\lambda)$ dari segitiga kutub.</p>
+  <h4>Poin bahasan</h4><p>Komponen Timur $y=\sin\Delta\lambda\cos\phi_2$ dan komponen Utara $x=\cos\phi_1\sin\phi_2 - \sin\phi_1\cos\phi_2\cos\Delta\lambda$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\theta_i = (\operatorname{atan2}(y, x)_{\text{deg}} + 360^\circ) \bmod 360^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $y$ dan $x$ secara terpisah dalam radian, masukkan ke $\operatorname{atan2}(y,x)$, konversi ke derajat lalu normalisasi $[0^\circ, 360^\circ)$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk rute Jakarta ($-6{,}20^\circ, 106{,}85^\circ$) ke Singapura ($+1{,}35^\circ, 103{,}82^\circ$): $\Delta\lambda=-3{,}03^\circ$, memberi $y\approx -0{,}05285, x\approx +0{,}13021 \to \theta_i\approx 338{,}1^\circ$ (Utara-Barat Laut). Latihan: hitung haluan awal dari Singapura kembali ke Jakarta.</p>
+  <h4>Batas Cakupan</h4><p>Menghasilkan haluan sejati (true bearing) saat berangkat di titik $A$.</p>
+  <h4>Keterkaitan</h4><p>Memakai langsung konvensi $\operatorname{atan2}$ dari Bab 3/D.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan $\Delta\lambda = \lambda_1 - \lambda_2$ terbalik sehingga arah timur dan barat tertukar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh lintasan melintasi khatulistiwa</h3></summary>
-
+  <summary><h3>B. Menghitung arah awal untuk rute sepanjang meridian</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung arah awal untuk rute sepanjang meridian&rdquo; dalam rangkaian Menentukan Arah Awal Lintasan (Initial Bearing).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh lintasan melintasi khatulistiwa secara tepat dalam rangkaian menentukan arah awal lintasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh lintasan melintasi khatulistiwa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh lintasan melintasi khatulistiwa dalam menentukan arah awal lintasan</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh lintasan melintasi khatulistiwa dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Pembaca dikenalkan pada kosakata pokoknya — contoh lintasan melintasi khatulistiwa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menentukan arah awal lintasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh lintasan melintasi khatulistiwa bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh lintasan melintasi khatulistiwa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menentukan arah awal lintasan diambil kasus yang memuat contoh lintasan melintasi khatulistiwa, lalu contoh lintasan melintasi khatulistiwa dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh lintasan melintasi khatulistiwa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh lintasan melintasi khatulistiwa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan arah awal lintasan. Ruang subbab sebelumnya ("Sudut bantalan awal") dan subbab berikutnya ("Memeriksa arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut bantalan awal" sebagai bekal masuk; tanpa bekal itu, contoh lintasan melintasi khatulistiwa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menentukan arah awal lintasan dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi hasil rumus terhadap kasus sederhana $\Delta\lambda=0^\circ$ (murni Utara $000^\circ$ atau Selatan $180^\circ$).</p>
+  <h4>Poin bahasan</h4><p>Saat $\Delta\lambda=0^\circ$: $y=0$, dan tanda $x=\sin(\phi_2-\phi_1)$ langsung menentukan Utara vs Selatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\phi_2 \gt \phi_1 \implies 000^\circ$; $\phi_2 \lt \phi_1 \implies 180^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan uji kasus meridian ini setiap kali mengimplementasikan rumus bantalan di kalkulator/skrip [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari Banda Aceh ($5{,}55^\circ\text{ U}, 95{,}32^\circ\text{ T}$) lurus ke Utara ($15{,}55^\circ\text{ U}, 95{,}32^\circ\text{ T}$): $y=0, x\gt 0 \to \theta_i=000^\circ$. Latihan: uji kasus $\Delta\lambda=180^\circ$ melewati Kutub Utara.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kasus titik berangkat tepat di Kutub Utara/Selatan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kasus uji unit sederhana pada Bab 13 dan 17.</p>
+  <h4>Kesalahan umum</h4><p>Membagi oleh $\sin\Delta\lambda = 0$ pada rumus hukum sinus sferis mentah.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa arah</h3></summary>
-
+  <summary><h3>C. Uji kasus khusus sepanjang ekuator ($\phi_1=\phi_2=0^\circ$)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Uji kasus khusus sepanjang ekuator ($\phi_1=\phi_2=0^\circ$)&rdquo; dalam rangkaian Menentukan Arah Awal Lintasan (Initial Bearing).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah secara tepat dalam rangkaian menentukan arah awal lintasan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa arah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah dalam menentukan arah awal lintasan</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa arah, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — memeriksa arah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan arah awal lintasan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa arah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa arah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menentukan arah awal lintasan yang memuat memeriksa arah: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada memeriksa arah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa arah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa arah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan arah awal lintasan. Ruang subbab sebelumnya ("Contoh lintasan melintasi khatulistiwa") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh lintasan melintasi khatulistiwa" sebagai bekal masuk; tanpa bekal itu, memeriksa arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa arah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memastikan arah awal rute di ekuator selalu murni $090^\circ$ (Timur) atau $270^\circ$ (Barat).</p>
+  <h4>Poin bahasan</h4><p>Substitusi $\phi_1=\phi_2=0^\circ$ memberi $x=0$ dan $y=\sin\Delta\lambda$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta\lambda \in (0^\circ,180^\circ) \implies 090^\circ$; $\Delta\lambda \in (-180^\circ,0^\circ) \implies 270^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan normalisasi $\Delta\lambda$ Bab 2/C agar arah terpendek selalu terpilih [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari $(0^\circ, 10^\circ\text{ T})$ ke $(0^\circ, 100^\circ\text{ T})$: $x=0, y\gt 0 \to 090^\circ$. Latihan: uji dari $(0^\circ, 170^\circ\text{ T})$ ke $(0^\circ, 170^\circ\text{ B})$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya di lintang $0^\circ$.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan mengapa ekuator satu-satunya paralel yang sekaligus ortodrom.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan normalisasi $\Delta\lambda$ sehingga arah terpilih memutar jauh ke belakang.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Perilaku haluan awal di dekat lintang tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Perilaku haluan awal di dekat lintang tinggi&rdquo; dalam rangkaian Menentukan Arah Awal Lintasan (Initial Bearing).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menentukan arah awal lintasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menentukan arah awal lintasan</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan arah awal lintasan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menentukan arah awal lintasan diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan arah awal lintasan. Ruang subbab sebelumnya ("Memeriksa arah") dan subbab berikutnya ("Memeriksa arah lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arah" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menentukan arah awal lintasan dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat, kekeliruan khas pembaca adalah tertukar antara mencatat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa rute timur–barat di lintang $55^\circ\text{ U}$ selalu dimulai agak menghadap ke arah Utara (kutub).</p>
+  <h4>Poin bahasan</h4><p>Evaluasi $x = \cos\phi\sin\phi(1-\cos\Delta\lambda) \gt 0$ ketika $\phi_1=\phi_2=\phi \gt 0^\circ$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tanda $x$ selalu positif di belahan utara (tarikan kutub utara) dan negatif di belahan selatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa tanda $x$: di belahan utara, haluan ke timur harus $< 090^\circ$ dan ke barat harus $> 270^\circ$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari ($50^\circ\text{ U}, 0^\circ$) ke ($50^\circ\text{ U}, 60^\circ\text{ T}$): $x\gt 0$ sehingga haluan awal bernilai $\approx 066{,}1^\circ$ (bukan $090^\circ$!). Latihan: buktikan bahwa pada lintang $50^\circ\text{ S}$ haluan awal ke Timur bernilai $\approx 113{,}9^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya interpretasi tanda tanpa menurunkan titik puncak (Bab 7).</p>
+  <h4>Keterkaitan</h4><p>Persiapan langsung menuju konsep titik puncak (vertex) pada Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap dua kota berlintang sama selalu mempunyai haluan awal $090^\circ$ atau $270^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa arah lintasan</h3></summary>
-
+  <summary><h3>E. Singularitas di titik kutub dan jarak nol</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Singularitas di titik kutub dan jarak nol&rdquo; dalam rangkaian Menentukan Arah Awal Lintasan (Initial Bearing).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah lintasan secara tepat dalam rangkaian menentukan arah awal lintasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa arah lintasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah lintasan dalam menentukan arah awal lintasan</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa arah lintasan dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Unsur istilah yang menyusunnya (memeriksa arah lintasan) diurai lebih dulu, sebab kekeliruan pada menentukan arah awal lintasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa arah lintasan bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa arah lintasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menentukan arah awal lintasan diambil kasus yang memuat memeriksa arah lintasan, lalu memeriksa arah lintasan dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa arah lintasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa arah lintasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menentukan arah awal lintasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa arah lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menentukan arah awal lintasan untuk dipakai pada bab berikutnya, "Menentukan arah akhir lintasan". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menentukan arah awal lintasan dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menangani kasus batas ketika titik berangkat tepat berada di Kutub Utara ($+90^\circ$), Kutub Selatan ($-90^\circ$), atau $A=B$.</p>
+  <h4>Poin bahasan</h4><p>Dari Kutub Utara semua arah mengarah ke $180^\circ$ (Selatan); dari Kutub Selatan semua arah $000^\circ$ (Utara).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $d=0$ maka haluan tak terdefinisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan cabang pemeriksaan awal `if abs(lat1) == 90` sebelum menjalankan rumus $\operatorname{atan2}$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari Kutub Utara ke lokasi mana pun di bumi selatan, haluan awal selalu $180^\circ$ karena seluruh meridian memancar ke selatan. Latihan: tuliskan logika cek batas lengkap untuk fungsi `initial_bearing(A, B)`.</p>
+  <h4>Batas Cakupan</h4><p>Hanya penanganan kasus batas analitik.</p>
+  <h4>Keterkaitan</h4><p>Menjamin algoritma navigasi bebas error pembagian nol.</p>
+  <h4>Kesalahan umum</h4><p>Tetap melaporkan haluan $000^\circ$ ketika titik awal dan titik tujuan identik ($d=0$).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Menentukan arah akhir lintasan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui bantalan berubah sepanjang jalan; Contoh lintasan utara selatan; Memeriksa selisih; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menentukan arah akhir lintasan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Menentukan Arah Akhir Lintasan (Final Bearing)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengajarkan cara menghitung haluan saat tiba di tujuan ($\theta_f$) serta menjelaskan besarnya perubahan sudut haluan total sepanjang perjalanan.</p>
   <details>
-  <summary><h3>A. Bantalan berubah sepanjang jalan</h3></summary>
-
+  <summary><h3>A. Metode pembalikan haluan awal dari $B$ ke $A$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Metode pembalikan haluan awal dari $B$ ke $A$&rdquo; dalam rangkaian Menentukan Arah Akhir Lintasan (Final Bearing).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bantalan berubah sepanjang jalan secara tepat dalam rangkaian menentukan arah akhir lintasan. Pada akhir subbab, pembaca sanggup membedakan bantalan berubah sepanjang jalan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menentukan arah akhir lintasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bantalan berubah sepanjang jalan dalam menentukan arah akhir lintasan</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bantalan berubah sepanjang jalan, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — bantalan berubah sepanjang jalan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan arah akhir lintasan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bantalan berubah sepanjang jalan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bantalan berubah sepanjang jalan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menentukan arah akhir lintasan yang memuat bantalan berubah sepanjang jalan: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada bantalan berubah sepanjang jalan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bantalan berubah sepanjang jalan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bantalan berubah sepanjang jalan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan arah akhir lintasan. Ruang subbab berikutnya ("Contoh lintasan utara selatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bantalan berubah sepanjang jalan meletakkan bekal bagi seluruh rangkaian menentukan arah akhir lintasan. Ke depan, hasilnya diteruskan ke "Contoh lintasan utara selatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung haluan akhir $\theta_f$ secara sederhana dengan membalik haluan awal rute terbalik $B\to A$ sebesar $180^\circ$.</p>
+  <h4>Poin bahasan</h4><p>Geometri busur lingkaran besar yang sama: arah tiba di $B$ tepat berlawanan dengan arah berangkat dari $B$ menuju $A$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\theta_f(A\to B) = (\theta_i(B\to A) + 180^\circ) \bmod 360^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan fungsi haluan awal Bab 5 dengan menukar titik $(A, B) \to (B, A)$, lalu tambah $180^\circ$ modulo $360^\circ$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rute Jakarta ke Singapura: $\theta_i(B\to A)\approx 158{,}2^\circ$, sehingga haluan tiba $\theta_f=(158{,}2^\circ+180^\circ)\bmod 360^\circ = 338{,}2^\circ$. Latihan: hitung haluan akhir rute dari Tokyo ke San Francisco.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup perubahan arah akibat angin samping atau arus laut.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pasangan dua besaran arah pada Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan $\theta_i(A\to B) + 180^\circ$ sebagai haluan akhir alih-alih menukar titik $A$ dan $B$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh lintasan utara selatan</h3></summary>
-
+  <summary><h3>B. Menghitung selisih belok haluan total sepanjang rute</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung selisih belok haluan total sepanjang rute&rdquo; dalam rangkaian Menentukan Arah Akhir Lintasan (Final Bearing).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh lintasan utara selatan secara tepat dalam rangkaian menentukan arah akhir lintasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh lintasan utara selatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh lintasan utara selatan dalam menentukan arah akhir lintasan</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh lintasan utara selatan, dibaca persis dalam pakem cabang Trigonometri: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Istilah penyusunnya — contoh lintasan utara selatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan arah akhir lintasan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh lintasan utara selatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh lintasan utara selatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menentukan arah akhir lintasan yang memuat contoh lintasan utara selatan: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada contoh lintasan utara selatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh lintasan utara selatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh lintasan utara selatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan arah akhir lintasan. Ruang subbab sebelumnya ("Bantalan berubah sepanjang jalan") dan subbab berikutnya ("Memeriksa selisih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bantalan berubah sepanjang jalan" sebagai bekal masuk; tanpa bekal itu, contoh lintasan utara selatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh lintasan utara selatan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengukur besarnya perubahan arah $\Delta\theta = \theta_f - \theta_i$ (dinormalisasi ke $[-180^\circ, +180^\circ]$) akibat konvergensi meridian.</p>
+  <h4>Poin bahasan</h4><p>Haluan terus berbelok ke kanan (searah jarum jam) saat terbang ke Timur di belahan utara.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta\theta = \theta_f - \theta_i$ dinormalisasi ke $(-180^\circ, +180^\circ]$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan $\theta_f$ dan $\theta_i$; semakin dekat lintasan ke kutub, semakin besar $|\Delta\theta|$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk rute lintang $50^\circ\text{ U}$ sepanjang $\Delta\lambda=60^\circ$ ke Timur: $\theta_i\approx 066{,}1^\circ$, $\theta_f\approx 113{,}9^\circ$, sehingga total perubahan haluan sebesar $+47{,}8^\circ$ ke kanan. Latihan: hitung $\Delta\theta$ untuk rute sebaliknya (ke Barat).</p>
+  <h4>Batas Cakupan</h4><p>Perubahan kontinu sepanjang ortodrom; pemecahan menjadi segmen pendek dibahas di Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan alasan praktis perlunya waypoint berkala di laut/udara.</p>
+  <h4>Kesalahan umum</h4><p>Mengurangkan $350^\circ$ dan $010^\circ$ menjadi $-340^\circ$ alih-alih $+20^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa selisih</h3></summary>
-
+  <summary><h3>C. Uji simetri untuk rute dua kota berlintang sama</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Uji simetri untuk rute dua kota berlintang sama&rdquo; dalam rangkaian Menentukan Arah Akhir Lintasan (Final Bearing).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih secara tepat dalam rangkaian menentukan arah akhir lintasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa selisih — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih dalam menentukan arah akhir lintasan</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa selisih sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — memeriksa selisih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menentukan arah akhir lintasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa selisih diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa selisih pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa selisih dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada memeriksa selisih, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa selisih yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa selisih dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan arah akhir lintasan. Ruang subbab sebelumnya ("Contoh lintasan utara selatan") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh lintasan utara selatan" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa selisih sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa selisih rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menentukan arah akhir lintasan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa jika $\phi_1=\phi_2$, maka $\theta_i + \theta_f = 180^\circ$ (arah Timur) atau $540^\circ$ (arah Barat).</p>
+  <h4>Poin bahasan</h4><p>Simetri cermin terhadap meridian tengah $(\lambda_1+\lambda_2)/2$ yang sekaligus menjadi lokasi titik puncak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $\phi_1=\phi_2$ ke Timur: $\sin\theta_f = \sin\theta_i$ dan $\cos\theta_f = -\cos\theta_i$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan sifat simetri ini sebagai verifikasi instan untuk semua latihan berlintang kembar [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $\theta_i = 066{,}1^\circ$ ke Timur, simetri langsung memprediksi $\theta_f = 180^\circ - 67{,}5^\circ = 113{,}9^\circ$ tanpa menghitung ulang $\operatorname{atan2}$. Latihan: buktikan aturan $\theta_i + \theta_f = 540^\circ$ untuk rute ke Barat.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku bila kedua titik sama lintangnya.</p>
+  <h4>Keterkaitan</h4><p>Pengantar langsung menuju pencarian bujur titik puncak Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan $\theta_i + \theta_f = 180^\circ$ untuk dua titik yang berbeda lintang.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Hubungan haluan dengan aturan Clairaut</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Hubungan haluan dengan aturan Clairaut&rdquo; dalam rangkaian Menentukan Arah Akhir Lintasan (Final Bearing).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menentukan arah akhir lintasan. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menentukan arah akhir lintasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menentukan arah akhir lintasan</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan arah akhir lintasan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menentukan arah akhir lintasan diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan arah akhir lintasan. Ruang subbab sebelumnya ("Memeriksa selisih") dan subbab berikutnya ("Mencatat jarak tempuh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa selisih" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat jarak tempuh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menentukan arah akhir lintasan dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memperkenalkan invarian Clairaut $\cos\phi\sin\theta = \text{konstan}$ di sepanjang seluruh busur lingkaran besar.</p>
+  <h4>Poin bahasan</h4><p>Konstanta $K = \cos\phi_1\sin\theta_i = \cos\phi_2\sin\theta_f$ bernilai sama di setiap titik ortodrom.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\cos\phi\sin\theta = \cos\phi_v$ (dengan $\phi_v$ lintang titik puncak di mana $\sin\theta=\pm 1$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan hukum Clairaut untuk mengecek konsistensi pasangan $(\phi_1,\theta_i)$ dan $(\phi_2,\theta_f)$ secara instan [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada contoh Subbab A (Jakarta–Singapura): $K_1=\cos(-6{,}20^\circ)\sin 338{,}1^\circ\approx -0{,}3740$ dan $K_2=\cos(1{,}35^\circ)\sin 338{,}0^\circ\approx -0{,}3745$ (cocok!). Latihan: verifikasi invarian Clairaut pada rute Jakarta–Tokyo.</p>
+  <h4>Batas Cakupan</h4><p>Invarian bola murni; tidak mencakup bentuk elipsoid Clairaut.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar rumus paling elegan untuk Bab 7 (titik puncak).</p>
+  <h4>Kesalahan umum</h4><p>Memakai $\sin\phi\cos\theta$ alih-alih $\cos\phi\sin\theta$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat jarak tempuh</h3></summary>
-
+  <summary><h3>E. Latihan singkat membedakan haluan awal, akhir, dan tengah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan singkat membedakan haluan awal, akhir, dan tengah&rdquo; dalam rangkaian Menentukan Arah Akhir Lintasan (Final Bearing).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat jarak tempuh secara tepat dalam rangkaian menentukan arah akhir lintasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat jarak tempuh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat jarak tempuh dalam menentukan arah akhir lintasan</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat jarak tempuh, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — mencatat jarak tempuh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan arah akhir lintasan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat jarak tempuh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat jarak tempuh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menentukan arah akhir lintasan yang memuat mencatat jarak tempuh: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada mencatat jarak tempuh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat jarak tempuh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat jarak tempuh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menentukan arah akhir lintasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat jarak tempuh kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menentukan arah akhir lintasan untuk dipakai pada bab berikutnya, "Titik puncak lintasan". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat jarak tempuh ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memastikan pembaca mampu menafsirkan ketiga nilai arah pada satu tabel rencana pelayaran.</p>
+  <h4>Poin bahasan</h4><p>Pola perubahan monoton haluan saat melintasi lintang tinggi tanpa melewati ekuator.</p>
+  <h4>Definisi &amp; notasi</h4><p>Urutan sepanjang lintasan: $\theta_i \to \theta_{\text{tengah}} \to \theta_f$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tiga baris ringkas lengkap dengan arah kompas kuadran dan cek invarian Clairaut [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rute ($50^\circ\text{ U}, 0^\circ$) ke ($50^\circ\text{ U}, 60^\circ\text{ T}$), haluan berawal $066{,}1^\circ$, mendatar tepat $090{,}0^\circ$ di tengah ($30^\circ\text{ T}$), dan tiba di $113{,}9^\circ$. Latihan: jelaskan nilai haluan di tengah untuk rute ke arah Barat.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan koordinat titik antara penuh dijelaskan pada Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan latihan terpadu Bab 13 dan 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengira haluan tepat di titik tengah bujur selalu rata-rata $\frac{\theta_i+\theta_f}{2}$ saat kedua lintang berbeda.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Titik puncak lintasan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui lintang tertinggi yang dilalui; Contoh lintasan miring; Memeriksa puncak; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan titik puncak lintasan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Titik Puncak Lintasan (Vertex) dan Batas Lintang</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mempelajari cara menghitung lintang paling tinggi ($\phi_v$) dan bujur ($\lambda_v$) yang dicapai sebuah ortodrom—sangat penting bagi keselamatan pelayaran dari zona es.</p>
   <details>
-  <summary><h3>A. Lintang tertinggi yang dilalui</h3></summary>
-
+  <summary><h3>A. Pengertian vertex dan hubungannya dengan Clairaut</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Pengertian vertex dan hubungannya dengan Clairaut&rdquo; dalam rangkaian Titik Puncak Lintasan (Vertex) dan Batas Lintang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lintang tertinggi yang dilalui secara tepat dalam rangkaian titik puncak lintasan. Pada akhir subbab, pembaca sanggup membedakan lintang tertinggi yang dilalui dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titik puncak lintasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lintang tertinggi yang dilalui dalam titik puncak lintasan</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lintang tertinggi yang dilalui dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (lintang tertinggi yang dilalui) diurai lebih dulu, sebab kekeliruan pada titik puncak lintasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lintang tertinggi yang dilalui bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lintang tertinggi yang dilalui dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titik puncak lintasan diambil kasus yang memuat lintang tertinggi yang dilalui, lalu lintang tertinggi yang dilalui dikerjakan mengikuti pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lintang tertinggi yang dilalui dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lintang tertinggi yang dilalui harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini titik puncak lintasan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh lintasan miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lintang tertinggi yang dilalui meletakkan bekal bagi seluruh rangkaian titik puncak lintasan. Ke depan, hasilnya diteruskan ke "Contoh lintasan miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan titik puncak lintasan dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mendefinisikan titik puncak (vertex) sebagai titik lintang maksimum tempat busur lingkaran besar sejajar sementara dengan garis lintang ($\theta=090^\circ/270^\circ$).</p>
+  <h4>Poin bahasan</h4><p>Substitusi $\sin\theta=\pm 1$ pada invarian Clairaut $\cos\phi\sin\theta = \cos\phi_v$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\cos\phi_v = |\cos\phi_1\sin\theta_i|$, dengan $\phi_v \in [0^\circ, 90^\circ]$ (dua vertex antipodal: utara dan selatan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $|\cos\phi_1\sin\theta_i|$ lalu ambil $\arccos$ untuk memperoleh lintang puncak maksimum [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Rute dari ($40^\circ\text{ U}, 0^\circ$) dengan haluan awal $045^\circ$: $\cos\phi_v = \cos 40^\circ\sin 45^\circ\approx 0{,}5417$, maka $\phi_v\approx 57{,}20^\circ\text{ U}$ (dan antipoda selatan $57{,}20^\circ\text{ S}$). Latihan: hitung $\phi_v$ jika haluan awal $060^\circ$ dari lintang $50^\circ\text{ U}$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya lingkaran besar geometri ideal; batas laut es dibahas sebagai kendala di Subbab E.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung invarian Clairaut Bab 6/D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira vertex pasti selalu berada di dalam segmen rute antara $A$ dan $B$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh lintasan miring</h3></summary>
-
+  <summary><h3>B. Menentukan selisih bujur menuju vertex ($\Delta\lambda_v$)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menentukan selisih bujur menuju vertex ($\Delta\lambda_v$)&rdquo; dalam rangkaian Titik Puncak Lintasan (Vertex) dan Batas Lintang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh lintasan miring secara tepat dalam rangkaian titik puncak lintasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh lintasan miring tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh lintasan miring dalam titik puncak lintasan</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh lintasan miring sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (contoh lintasan miring) diurai lebih dulu, sebab kekeliruan pada titik puncak lintasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh lintasan miring diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh lintasan miring pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh lintasan miring dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada contoh lintasan miring, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh lintasan miring yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh lintasan miring dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini titik puncak lintasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lintang tertinggi yang dilalui") dan subbab berikutnya ("Memeriksa puncak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lintang tertinggi yang dilalui" sebagai bekal masuk; tanpa bekal itu, contoh lintasan miring kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa puncak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh lintasan miring sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh lintasan miring rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam titik puncak lintasan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung posisi bujur titik puncak memakai aturan Napier pada segitiga kutub siku-siku $PV A$.</p>
+  <h4>Poin bahasan</h4><p>Karena sudut di vertex $V$ tepat $90^\circ$, berlaku $\cos(\Delta\lambda_v) = \tan\phi_1\cot\phi_v$ atau $\tan(\Delta\lambda_v) = \frac{1}{\sin\phi_1\tan\theta_i}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\lambda_v = \lambda_1 + \Delta\lambda_v$ (normalisasi ke $(-180^\circ, +180^\circ]$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pakai $\sin\phi_1$ dan tanda $\cos\theta_i$ untuk mengetahui apakah puncak berada di depan titik berangkat atau di belakang [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada contoh Subbab A ($40^\circ\text{ U}, 0^\circ, \theta_i=045^\circ, \phi_v=57{,}20^\circ$): $\cos(\Delta\lambda_v)=\tan 40^\circ\cot 57{,}20^\circ\approx 0{,}5408 \to \Delta\lambda_v\approx 57{,}26^\circ\text{ T}$. Latihan: periksa apakah rute sepanjang $40^\circ$ ke Timur melewati vertex tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Khusus vertex di belahan bumi yang sama dengan titik awal.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi koordinat $(\phi_v, \lambda_v)$.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memeriksa apakah titik berangkat sedang menuju ke kutub ($\cos\theta_i \gt 0$ di utara) atau menjauhi kutub.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa puncak</h3></summary>
-
+  <summary><h3>C. Uji apakah vertex terletak di dalam atau di luar rute $AB$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Uji apakah vertex terletak di dalam atau di luar rute $AB$&rdquo; dalam rangkaian Titik Puncak Lintasan (Vertex) dan Batas Lintang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa puncak secara tepat dalam rangkaian titik puncak lintasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa puncak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa puncak dalam titik puncak lintasan</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa puncak sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (memeriksa puncak) diurai lebih dulu, sebab kekeliruan pada titik puncak lintasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa puncak diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa puncak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa puncak dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada memeriksa puncak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa puncak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa puncak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini titik puncak lintasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh lintasan miring") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh lintasan miring" sebagai bekal masuk; tanpa bekal itu, memeriksa puncak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa puncak sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan apakah lintang ekstrem sebenarnya dilalui kapal atau hanya jatuh pada perpanjangan busur lingkaran besar.</p>
+  <h4>Poin bahasan</h4><p>Bandingkan tanda komponen Utara haluan awal ($\cos\theta_i$) dan haluan akhir ($\cos\theta_f$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk belahan utara: vertex di dalam rute $\iff$ berangkat ke arah Utara ($\cos\theta_i \gt 0$) dan tiba ke arah Selatan ($\cos\theta_f \lt 0$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek perubahan tanda $x=\cos\theta$ di $A$ dan $B$ sebelum melaporkan lintang maksimum yang benar-benar ditempuh [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rute ($50^\circ\text{ U}, 0^\circ$) ke ($50^\circ\text{ U}, 60^\circ\text{ T}$), $\theta_i=066{,}1^\circ$ ($\cos\gt 0$) dan $\theta_f=113{,}9^\circ$ ($\cos\lt 0$), sehingga vertex dilewati tepat di bujur $30^\circ\text{ T}$. Latihan: uji kondisi untuk rute yang melewati ekuator.</p>
+  <h4>Batas Cakupan</h4><p>Tidak berlaku jika titik berangkat/tiba tepat berada di vertex.</p>
+  <h4>Keterkaitan</h4><p>Mencegah salah lapor bahaya es saat vertex berada di luar jalur perjalanan.</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan lintang puncak $\phi_v=78^\circ\text{ U}$ untuk pelayaran pendek tropis yang hanya berhenti di $15^\circ\text{ U}$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Menghitung titik potong ekuator oleh lingkaran besar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung titik potong ekuator oleh lingkaran besar&rdquo; dalam rangkaian Titik Puncak Lintasan (Vertex) dan Batas Lintang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian titik puncak lintasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam titik puncak lintasan</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di titik puncak lintasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini titik puncak lintasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa puncak") dan subbab berikutnya ("Menyusun koordinat lintang bujur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa puncak" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun koordinat lintang bujur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menemukan bujur $\lambda_0$ di mana busur ortodrom menyeberangi garis khatulistiwa ($\phi=0^\circ$).</p>
+  <h4>Poin bahasan</h4><p>Hubungan geometri: titik potong ekuator selalu berjarak tepat $90^\circ$ bujur dari titik puncak (vertex).</p>
+  <h4>Definisi &amp; notasi</h4><p>$\lambda_0 = (\lambda_v \pm 90^\circ)$ (dinormalisasi ke $(-180^\circ, +180^\circ]$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan bujur vertex dulu lalu geser $\pm 90^\circ$ bujur; periksa haluan saat memotong ekuator bernilai $\arcsin(\pm\cos\phi_v)$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada contoh Subbab A–B ($\lambda_v = 57{,}26^\circ\text{ T}$), kedua titik potong ekuator berada di bujur $57{,}26^\circ - 90^\circ = 32{,}74^\circ\text{ B}$ dan $147{,}26^\circ\text{ T}$. Latihan: hitung lintasan sudut potong ekuator dari $\phi_v=57{,}20^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk lingkaran besar non-ekuator.</p>
+  <h4>Keterkaitan</h4><p>Membantu pemetaan global dan transisi ke astronomi bola (Buku 24).</p>
+  <h4>Kesalahan umum</h4><p>Menggeser $90^\circ$ pada nilai lintang alih-alih nilai bujur.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusun koordinat lintang bujur</h3></summary>
-
+  <summary><h3>E. Rute komposit ketika lintang puncak melebihi batas es</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Rute komposit ketika lintang puncak melebihi batas es&rdquo; dalam rangkaian Titik Puncak Lintasan (Vertex) dan Batas Lintang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun koordinat lintang bujur secara tepat dalam rangkaian titik puncak lintasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun koordinat lintang bujur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun koordinat lintang bujur dalam titik puncak lintasan</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun koordinat lintang bujur dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — menyusun koordinat lintang bujur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di titik puncak lintasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun koordinat lintang bujur bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun koordinat lintang bujur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titik puncak lintasan diambil kasus yang memuat menyusun koordinat lintang bujur, lalu menyusun koordinat lintang bujur dikerjakan mengikuti pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun koordinat lintang bujur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun koordinat lintang bujur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini titik puncak lintasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa arah lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menyusun koordinat lintang bujur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan titik puncak lintasan dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun koordinat lintang bujur, kekeliruan khas pembaca adalah tertukar antara menyusun koordinat lintang bujur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Merancang rute gabungan (ortodrom $\to$ paralel batas $\to$ ortodrom) jika vertex memotong lintang terlarang seperti $60^\circ\text{ U}$.</p>
+  <h4>Poin bahasan</h4><p>Prinsip rute komposit: berangkat menyinggung lintang batas $\phi_{\text{lim}}$ pada haluan $090^\circ/270^\circ$, melayar paralel, lalu turun menyinggung tujuan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bujur singgung $\Delta\lambda_1$ dihitung dengan $\cos\Delta\lambda_1 = \tan\phi_1\cot\phi_{\text{lim}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan rute komposit apabila $\phi_v \gt \phi_{\text{lim}}$ dan vertex berada di dalam segmen rute [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika batas aman es adalah $55^\circ\text{ U}$ namun ortodrom mencapai $62^\circ\text{ U}$, kapal menyinggung $55^\circ\text{ U}$ lalu menyusuri paralel $55^\circ\text{ U}$ hingga titik turun. Latihan: uraikan tiga segmen jarak total rute komposit secara simbolik.</p>
+  <h4>Batas Cakupan</h4><p>Hanya konsep perutean standar tanpa prakiraan cuaca real-time.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi maritim klasik terpenting dari teori vertex.</p>
+  <h4>Kesalahan umum</h4><p>Menarik garis lurus memotong zona bahaya es hanya untuk menghemat beberapa puluh mil laut.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa arah lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah lintasan secara tepat dalam rangkaian titik puncak lintasan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa arah lintasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah lintasan dalam titik puncak lintasan</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa arah lintasan sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — memeriksa arah lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam titik puncak lintasan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa arah lintasan diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa arah lintasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa arah lintasan dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada memeriksa arah lintasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa arah lintasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa arah lintasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini titik puncak lintasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun koordinat lintang bujur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun koordinat lintang bujur" sebagai bekal masuk; tanpa bekal itu, memeriksa arah lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal titik puncak lintasan untuk dipakai pada bab berikutnya, "Loxodrom dan ortodrom". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa arah lintasan sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Loxodrom dan ortodrom</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui lintasan sudut tetap dan terpendek; Contoh perbandingan dua rute; Memeriksa selisih jarak; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan loxodrom dan ortodrom sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Loxodrom (Rhumb Line) vs Ortodrom</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan lintasan berhaluan tetap (loxodrom/rhumb line) terhadap lintasan terpendek (ortodrom) dalam hal jarak, kemudahan kemudi, dan tampilan pada peta.</p>
   <details>
-  <summary><h3>A. Lintasan sudut tetap dan terpendek</h3></summary>
-
+  <summary><h3>A. Definisi loxodrom dan sifat spiral menuju kutub</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Definisi loxodrom dan sifat spiral menuju kutub&rdquo; dalam rangkaian Loxodrom (Rhumb Line) vs Ortodrom.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lintasan sudut tetap dan terpendek secara tepat dalam rangkaian loxodrom dan ortodrom. Pada akhir subbab, pembaca sanggup membedakan lintasan sudut tetap dari terpendek dan memilih pendekatan yang tepat untuk masing-masing di dalam loxodrom dan ortodrom.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lintasan sudut tetap dalam loxodrom dan ortodrom</li>
-    <li>Pokok terpendek pada subbab ini</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lintasan sudut tetap dan terpendek dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — lintasan sudut tetap; terpendek — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di loxodrom dan ortodrom, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lintasan sudut tetap dan terpendek bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lintasan sudut tetap dan terpendek dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi loxodrom dan ortodrom diambil kasus yang memuat lintasan sudut tetap, lalu lintasan sudut tetap dan terpendek dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lintasan sudut tetap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lintasan sudut tetap dan terpendek harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini loxodrom dan ortodrom dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh perbandingan dua rute") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lintasan sudut tetap dan terpendek meletakkan bekal bagi seluruh rangkaian loxodrom dan ortodrom. Ke depan, hasilnya diteruskan ke "Contoh perbandingan dua rute", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan loxodrom dan ortodrom dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa garis berhaluan tetap memotong seluruh meridian pada sudut yang sama namun membentuk spiral logaritmik ke arah kutub.</p>
+  <h4>Poin bahasan</h4><p>Mengapa loxodrom tampak lurus di peta Mercator tetapi lebih panjang daripada ortodrom di atas permukaan bola.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bantalan loxodrom $\theta_L$ konstan di seluruh titik perjalanan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bedakan tujuan: pilih loxodrom untuk kemudahan kemudi jarak pendek, pilih ortodrom untuk efisiensi jarak jauh [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Kapal yang terus berlayar pada haluan tetap $045^\circ$ dari ekuator akan berputar mengitari Kutub Utara tanpa pernah berhenti namun dengan panjang lintasan berhingga ($\pi R / (2\cos 45^\circ)$). Latihan: hitung panjang spiral total untuk haluan $060^\circ$ dari ekuator ke kutub.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada sifat bola sempurna.</p>
+  <h4>Keterkaitan</h4><p>Menjadi tandingan utama bagi ortodrom Bab 1–7.</p>
+  <h4>Kesalahan umum</h4><p>Mengira garis lurus di peta Mercator adalah lintasan terpendek antara dua benua.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh perbandingan dua rute</h3></summary>
-
+  <summary><h3>B. Menghitung bagian lintang (meridional parts) pada bola</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung bagian lintang (meridional parts) pada bola&rdquo; dalam rangkaian Loxodrom (Rhumb Line) vs Ortodrom.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh perbandingan dua rute secara tepat dalam rangkaian loxodrom dan ortodrom. Pada akhir subbab, pembaca sanggup membedakan contoh perbandingan dua rute dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam loxodrom dan ortodrom.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh perbandingan dua rute dalam loxodrom dan ortodrom</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh perbandingan dua rute dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — contoh perbandingan dua rute — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam loxodrom dan ortodrom. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh perbandingan dua rute bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh perbandingan dua rute dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi loxodrom dan ortodrom diambil kasus yang memuat contoh perbandingan dua rute, lalu contoh perbandingan dua rute dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh perbandingan dua rute dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh perbandingan dua rute harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam loxodrom dan ortodrom. Ruang subbab sebelumnya ("Lintasan sudut tetap dan terpendek") dan subbab berikutnya ("Memeriksa selisih jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lintasan sudut tetap dan terpendek" sebagai bekal masuk; tanpa bekal itu, contoh perbandingan dua rute kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan loxodrom dan ortodrom dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memperkenalkan proyeksi lintang teregang $\psi = \ln\tan\left(\frac{\pi}{4}+\frac{\phi}{2}\right)$ untuk rumus loxodrom eksak.</p>
+  <h4>Poin bahasan</h4><p>Perhitungan $\Delta\psi = \psi_2 - \psi_1$; haluan loxodrom $\theta_L = \operatorname{atan2}(\Delta\lambda_{\text{rad}}, \Delta\psi)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\psi(\phi) = \ln\!\left(\tan\left(\frac{\pi}{4} + \frac{\phi_{\text{rad}}}{2}\right)\right)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $\Delta\psi$ dalam satuan radian menggunakan logaritma natural sebelum memanggil $\operatorname{atan2}$ [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $\phi=0^\circ$, $\psi=0$; pada $\phi=45^\circ$, $\psi=\ln\tan(67{,}5^\circ)\approx 0{,}8814$; pada $\phi=60^\circ$, $\psi\approx 1{,}3170$. Latihan: hitung $\Delta\psi$ antara lintang $30^\circ\text{ U}$ dan $50^\circ\text{ U}$.</p>
+  <h4>Batas Cakupan</h4><p>Rumus meridional parts bola (bukan seri eksentrisitas elipsoid).</p>
+  <h4>Keterkaitan</h4><p>Diperlukan untuk Subbab C dan perbandingan numerik Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Memakai $\log_{10}$ alih-alih $\ln$ sehingga sudut haluan loxodrom meleset jauh.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa selisih jarak</h3></summary>
-
+  <summary><h3>C. Rumus jarak loxodrom dan kasus sejajar lintang</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Rumus jarak loxodrom dan kasus sejajar lintang&rdquo; dalam rangkaian Loxodrom (Rhumb Line) vs Ortodrom.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih jarak secara tepat dalam rangkaian loxodrom dan ortodrom. Pada akhir subbab, pembaca sanggup membedakan memeriksa selisih jarak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam loxodrom dan ortodrom.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih jarak dalam loxodrom dan ortodrom</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa selisih jarak sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa selisih jarak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di loxodrom dan ortodrom, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa selisih jarak diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa selisih jarak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa selisih jarak dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada memeriksa selisih jarak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa selisih jarak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa selisih jarak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini loxodrom dan ortodrom dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh perbandingan dua rute") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh perbandingan dua rute" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa selisih jarak sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa selisih jarak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam loxodrom dan ortodrom. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung panjang busur loxodrom eksak melalui $d_L = R\,\frac{|\Delta\phi_{\text{rad}}|}{\cos\theta_L}$ (atau $R|\Delta\lambda_{\text{rad}}|\cos\phi$ bila $\Delta\phi=0$).</p>
+  <h4>Poin bahasan</h4><p>Penggunaan faktor skala $q = \Delta\phi / \Delta\psi$ untuk menghindari pembagian oleh $\cos 90^\circ=0$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$d_L = R\sqrt{\Delta\phi_{\text{rad}}^2 + (q\,\Delta\lambda_{\text{rad}})^2}$ dengan $q=\cos\phi$ saat $\Delta\phi=0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu tangani kasus $\Delta\phi=0$ (barat-timur murni) secara terpisah dengan $q=\cos\phi$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua titik di lintang $60^\circ\text{ U}$ dengan $\Delta\lambda=60^\circ$ memiliki jarak loxodrom $6371(\pi/3)(0{,}5)\approx 3.335{,}8\text{ km}$, dibanding jarak ortodrom $3.219{,}7\text{ km}$. Latihan: hitung jarak dan haluan loxodrom London–New York.</p>
+  <h4>Batas Cakupan</h4><p>Model bola $R=6.371\text{ km}$.</p>
+  <h4>Keterkaitan</h4><p>Menghasilkan angka pembanding eksak terhadap ortodrom Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Memakai $d_L = R\Delta\phi / \cos\theta_L$ pada rute timur-barat murni lalu gagal pembagian nol.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Menentukan ambang jarak kapan ortodrom menghemat signifikan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menentukan ambang jarak kapan ortodrom menghemat signifikan&rdquo; dalam rangkaian Loxodrom (Rhumb Line) vs Ortodrom.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian loxodrom dan ortodrom. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam loxodrom dan ortodrom</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam loxodrom dan ortodrom. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam loxodrom dan ortodrom. Ruang subbab sebelumnya ("Memeriksa selisih jarak") dan subbab berikutnya ("Memeriksa arah lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa selisih jarak" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam loxodrom dan ortodrom. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi persentase penghematan $(d_L - d_O)/d_L$ untuk rute pendek tropis vs rute panjang lintang tinggi.</p>
+  <h4>Poin bahasan</h4><p>Pada jarak $\lt 500\text{ NM}$ di lintang rendah, selisih kedua rute biasanya $\lt 1\text{ NM}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hemat (%) $= \frac{d_L - d_O}{d_L}\times 100\%$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung kedua jarak $d_O$ dan $d_L$ untuk membenarkan secara kuantitatif pilihan rute [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Rute Jakarta–Singapura ($\approx 904\text{ km}$) di sekitar ekuator memiliki selisih ortodrom vs loxodrom kurang dari $0{,}2\text{ km}$, sehingga loxodrom jauh lebih praktis! Latihan: bandingkan selisih untuk rute Sydney–Los Angeles.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi tanpa memperhitungkan angin jetstream.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pedoman praktis pada Bab 14 dan 18.</p>
+  <h4>Kesalahan umum</h4><p>Memaksakan perubahan haluan tiap derajat pada penyeberangan selat pendek.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa arah lintasan</h3></summary>
-
+  <summary><h3>E. Aproksimasi ortodrom lewat rangkaian segmen loxodrom</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Aproksimasi ortodrom lewat rangkaian segmen loxodrom&rdquo; dalam rangkaian Loxodrom (Rhumb Line) vs Ortodrom.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah lintasan secara tepat dalam rangkaian loxodrom dan ortodrom. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa arah lintasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah lintasan dalam loxodrom dan ortodrom</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa arah lintasan, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Istilah penyusunnya — memeriksa arah lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam loxodrom dan ortodrom. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa arah lintasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa arah lintasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang loxodrom dan ortodrom yang memuat memeriksa arah lintasan: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada memeriksa arah lintasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa arah lintasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa arah lintasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini loxodrom dan ortodrom dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa arah lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal loxodrom dan ortodrom untuk dipakai pada bab berikutnya, "Peta dan proyeksi". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa arah lintasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bagaimana navigator membagi satu lintasan lingkaran besar menjadi 5–10 segmen pendek berhaluan tetap (waypoint).</p>
+  <h4>Poin bahasan</h4><p>Setiap segmen pendek antara waypoint dihitung sebagai loxodrom sehingga juru mudi cukup menjaga haluan konstan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Total jarak segmen: $d_O \le \sum d_{L,k} \le d_L$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan titik waypoint tiap selang $\Delta\lambda=5^\circ$ atau $10^\circ$ menggunakan Bab 10, lalu hubungkan dengan loxodrom [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Membagi rute London–New York ($\Delta\lambda\approx 74^\circ$) menjadi 7 segmen loxodrom memangkas kelebihan jarak dari ratusan kilometer menjadi kurang dari $3\text{ km}$. Latihan: jelaskan trade-off jumlah waypoint terhadap beban kerja navigasi.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan koordinat waypoint terinci dibahas di Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori murni dengan praktik kokpit dan anjungan kapal.</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan waypoint dengan interval terlalu lebar di dekat lintang tinggi.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Peta dan proyeksi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui penyimpangan pada peta datar; Contoh garis lurus di peta; Memeriksa jarak sebenarnya; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan proyeksi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Peta, Proyeksi, dan Bentuk Jalur Pelayaran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menganalisis bagaimana berbagai proyeksi peta—Mercator, Gnomonik, Azimuthal Equidistant, dan Silinder—menggambarkan busur lingkaran besar.</p>
   <details>
-  <summary><h3>A. Penyimpangan pada peta datar</h3></summary>
-
+  <summary><h3>A. Sifat peta Mercator dan distorsi kutub</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Sifat peta Mercator dan distorsi kutub&rdquo; dalam rangkaian Peta, Proyeksi, dan Bentuk Jalur Pelayaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyimpangan pada peta datar secara tepat dalam rangkaian peta dan proyeksi. Pada akhir subbab, pembaca sanggup membedakan penyimpangan pada peta datar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan proyeksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penyimpangan pada peta datar dalam peta dan proyeksi</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyimpangan pada peta datar sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — penyimpangan pada peta datar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan proyeksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyimpangan pada peta datar diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyimpangan pada peta datar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyimpangan pada peta datar dari awal sampai akhir: rumusan soal, penerapan pakem radian = busur/jari-jari dan 360 derajat = 2 pi pada penyimpangan pada peta datar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyimpangan pada peta datar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyimpangan pada peta datar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan proyeksi. Ruang subbab berikutnya ("Contoh garis lurus di peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penyimpangan pada peta datar meletakkan bekal bagi seluruh rangkaian peta dan proyeksi. Ke depan, hasilnya diteruskan ke "Contoh garis lurus di peta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyimpangan pada peta datar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penyimpangan pada peta datar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan proyeksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa proyeksi Mercator bersifat konformal (sudut benar) sehingga loxodrom lurus, tetapi membesarkan area lintang tinggi sebesar $\sec^2\phi$.</p>
+  <h4>Poin bahasan</h4><p>Faktor pembesaran skala linier $\sec\phi$; ketidakmungkinan menampilkan Kutub Utara/Selatan ($\sec 90^\circ=\infty$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala lokal Mercator $s(\phi) = s_0\sec\phi$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan peta Mercator untuk membaca arah kompas lokal, tetapi jangan pernah mengukur jarak antar lintang jauh dengan satu skala tunggal [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lintang $60^\circ$, faktor skala linier adalah $2\times$ dan distorsi luas $4\times$ lipat dibandingkan ekuator. Latihan: hitung faktor pembesaran panjang dan luas pada lintang $75^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya analisis proyeksi matematis dasar tanpa rumus kartografi elipsoid.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan secara visual fenomena Bab 1/B dan Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengukur jarak lintang $60^\circ$ memakai batang skala yang terletak di garis ekuator.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh garis lurus di peta</h3></summary>
-
+  <summary><h3>B. Proyeksi Gnomonik tempat ortodrom tampak lurus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Proyeksi Gnomonik tempat ortodrom tampak lurus&rdquo; dalam rangkaian Peta, Proyeksi, dan Bentuk Jalur Pelayaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh garis lurus di peta secara tepat dalam rangkaian peta dan proyeksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh garis lurus di peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh garis lurus di peta dalam peta dan proyeksi</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh garis lurus di peta sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — contoh garis lurus di peta — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan proyeksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh garis lurus di peta diringkas oleh pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh garis lurus di peta pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh garis lurus di peta dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada contoh garis lurus di peta, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh garis lurus di peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh garis lurus di peta dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan proyeksi. Ruang subbab sebelumnya ("Penyimpangan pada peta datar") dan subbab berikutnya ("Memeriksa jarak sebenarnya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyimpangan pada peta datar" sebagai bekal masuk; tanpa bekal itu, contoh garis lurus di peta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak sebenarnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh garis lurus di peta sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh garis lurus di peta rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan proyeksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengenal proyeksi gnomonik (pusat proyeksi di inti bumi) sebagai satu-satunya proyeksi di mana seluruh lingkaran besar tergambar sebagai garis lurus.</p>
+  <h4>Poin bahasan</h4><p>Pemindahan titik potong lintang–bujur dari peta gnomonik ke peta Mercator untuk memperoleh waypoint pelayaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Seluruh busur lingkaran besar $\to$ ruas garis lurus di peta gnomonik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tarik garis lurus dari $A$ ke $B$ pada peta gnomonik, catat koordinat tiap perpotongan meridian, lalu plot ke peta Mercator [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Langkah klasik navigasi: pada peta gnomonik Atlantik Utara, garis lurus New York–London memotong meridian $50^\circ\text{ B}, 40^\circ\text{ B}, 30^\circ\text{ B}$ dan langsung menghasilkan waypoint rute. Latihan: jelaskan mengapa peta gnomonik tidak dapat menampilkan seluruh belahan bumi sekaligus.</p>
+  <h4>Batas Cakupan</h4><p>Proyeksi gnomonik sangat mendistorsi sudut dan luas di tepi peta.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani metode grafis klasik dan komputasi digital Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Membaca sudut bantalan langsung dari peta gnomonik menggunakan busur derajat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa jarak sebenarnya</h3></summary>
-
+  <summary><h3>C. Proyeksi Azimuthal Equidistant (pusat jarak sejati)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Proyeksi Azimuthal Equidistant (pusat jarak sejati)&rdquo; dalam rangkaian Peta, Proyeksi, dan Bentuk Jalur Pelayaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak sebenarnya secara tepat dalam rangkaian peta dan proyeksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jarak sebenarnya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak sebenarnya dalam peta dan proyeksi</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jarak sebenarnya sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — memeriksa jarak sebenarnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan proyeksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jarak sebenarnya diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jarak sebenarnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jarak sebenarnya dari awal sampai akhir: rumusan soal, penerapan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga pada memeriksa jarak sebenarnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jarak sebenarnya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jarak sebenarnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan proyeksi. Ruang subbab sebelumnya ("Contoh garis lurus di peta") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh garis lurus di peta" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak sebenarnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jarak sebenarnya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa jarak sebenarnya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan proyeksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan peta berpusat di titik pengamat $A$ di mana jarak dan arah awal ke setiap kota lain terbaca akurat secara radial.</p>
+  <h4>Poin bahasan</h4><p>Kegunaan peta ini bagi navigasi udara, antena radio, dan pemetaan arah kiblat global.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak dari pusat peta ke titik mana pun sebanding langsung dengan $d_O$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pakai proyeksi ini bila seluruh analisis berpusat pada satu titik asal tetap [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada peta Azimuthal Equidistant berpusat di Jakarta, lingkaran-lingkaran konsentris tiap $2.000\text{ km}$ langsung menunjukkan kota dalam jangkauan pesawat. Latihan: sebutkan dua kelemahan peta ini untuk rute antar dua titik yang sama-sama jauh dari pusat.</p>
+  <h4>Batas Cakupan</h4><p>Hanya pengenalan sifat geometris utama.</p>
+  <h4>Keterkaitan</h4><p>Berguna untuk memvisualisasikan jangkauan Bab 15 dan 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengira jarak antara dua kota tepi peta tetap akurat diukur dengan penggaris lurus.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Perbandingan konformal, ekuidistan, dan ekuivalen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Perbandingan konformal, ekuidistan, dan ekuivalen&rdquo; dalam rangkaian Peta, Proyeksi, dan Bentuk Jalur Pelayaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian peta dan proyeksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam peta dan proyeksi</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan proyeksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan proyeksi diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan proyeksi. Ruang subbab sebelumnya ("Memeriksa jarak sebenarnya") dan subbab berikutnya ("Mencatat jarak tempuh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jarak sebenarnya" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat jarak tempuh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan peta dan proyeksi dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat, kekeliruan khas pembaca adalah tertukar antara mencatat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun tabel ringkas sifat terjaga dan sifat terdistorsi pada tiga proyeksi utama navigasi.</p>
+  <h4>Poin bahasan</h4><p>Tidak ada satu peta datar yang sekaligus menjaga sudut, jarak, luas, dan kelurusan ortodrom (Teorema Egregium Gauss secara intuitif).</p>
+  <h4>Definisi &amp; notasi</h4><p>Mercator (sudut/loxodrom), Gnomonik (ortodrom lurus), Azimuthal Equidistant (jarak dari pusat).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih peta sesuai pertanyaan navigasi: jarak, haluan, atau visualisasi rute [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk menghitung jarak dan arah secara presisi tanpa distorsi peta sama sekali, gunakan rumus trigonometri sferis Bab 4–6. Latihan: pilihkan proyeksi paling cocok untuk 3 kebutuhan operasional penerbangan.</p>
+  <h4>Batas Cakupan</h4><p>Teorema Egregium disebut hanya secara konseptual tanpa pembuktian geometri diferensial.</p>
+  <h4>Keterkaitan</h4><p>Menutup blok teori peta sebelum tabel rute komputasional Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Berusaha mencari satu proyeksi peta datar bebas seluruh distorsi untuk seluruh permukaan bumi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat jarak tempuh</h3></summary>
-
+  <summary><h3>E. Latihan membaca skala lintang vs bujur pada peta</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan membaca skala lintang vs bujur pada peta&rdquo; dalam rangkaian Peta, Proyeksi, dan Bentuk Jalur Pelayaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat jarak tempuh secara tepat dalam rangkaian peta dan proyeksi. Pada akhir subbab, pembaca sanggup membedakan mencatat jarak tempuh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan proyeksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat jarak tempuh dalam peta dan proyeksi</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat jarak tempuh dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — mencatat jarak tempuh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan proyeksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat jarak tempuh bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat jarak tempuh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan proyeksi diambil kasus yang memuat mencatat jarak tempuh, lalu mencatat jarak tempuh dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat jarak tempuh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat jarak tempuh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan proyeksi. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat jarak tempuh kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan proyeksi untuk dipakai pada bab berikutnya, "Tabel rute". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan peta dan proyeksi dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melatih pengecekan cepat rasio panjang $1^\circ$ bujur terhadap $1^\circ$ lintang di berbagai wilayah dunia.</p>
+  <h4>Poin bahasan</h4><p>Pada bola bumi, $1^\circ$ lintang selalu $\approx 60\text{ NM}$, sedangkan $1^\circ$ bujur bernilai $60\cos\phi\text{ NM}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$d_{\text{1 derajat bujur}} = 60\cos\phi\text{ NM}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Di peta Mercator, selalu gunakan skala lintang di sisi kanan/kiri sejajar posisi kapal saat mengukur jarak pendek [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lintang $60^\circ$, panjang $1^\circ$ bujur tepat setengah panjang $1^\circ$ lintang ($30\text{ NM}$). Latihan: hitung panjang $1^\circ$ bujur dalam km pada lintang Jakarta ($6{,}2^\circ\text{ S}$) dan London ($51{,}5^\circ\text{ U}$).</p>
+  <h4>Batas Cakupan</h4><p>Skala pendek lokal saja.</p>
+  <h4>Keterkaitan</h4><p>Membantu pengecekan kewajaran angka pada Bab 12 dan 14.</p>
+  <h4>Kesalahan umum</h4><p>Memakai nilai $111\text{ km}$ per derajat bujur pada lintang $50^\circ$.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Tabel rute</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui kolom titik awal; Kolom titik akhir; Kolom jarak dan arah; Contoh pengisian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel rute sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Tabel Rute dan Titik Antara (Waypoint)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengajarkan algoritma penyusunan waypoint sepanjang busur lingkaran besar menggunakan interpolasi bola (slerp) dan koordinat titik tengah.</p>
   <details>
-  <summary><h3>A. Kolom titik awal</h3></summary>
-
+  <summary><h3>A. Menentukan titik tengah tepat antara dua lokasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menentukan titik tengah tepat antara dua lokasi&rdquo; dalam rangkaian Tabel Rute dan Titik Antara (Waypoint).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom titik awal secara tepat dalam rangkaian tabel rute. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom titik awal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom titik awal dalam tabel rute</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom titik awal dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (kolom titik awal) diurai lebih dulu, sebab kekeliruan pada tabel rute umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom titik awal bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom titik awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel rute diambil kasus yang memuat kolom titik awal, lalu kolom titik awal dikerjakan mengikuti pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom titik awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom titik awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel rute. Ruang subbab berikutnya ("Kolom titik akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom titik awal meletakkan bekal bagi seluruh rangkaian tabel rute. Ke depan, hasilnya diteruskan ke "Kolom titik akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel rute dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung koordinat titik tengah busur lingkaran besar menggunakan penjumlahan vektor satuan 3D.</p>
+  <h4>Poin bahasan</h4><p>Rata-rata vektor $\vec{m} = \hat{r}_1 + \hat{r}_2$ lalu normalisasi kembali ke lintang–bujur.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\phi_m = \operatorname{atan2}(z_1+z_2, \sqrt{(x_1+x_2)^2+(y_1+y_2)^2})$, $\lambda_m = \operatorname{atan2}(y_1+y_2, x_1+x_2)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus ini alih-alih rata-rata aritmetika $(\phi_1+\phi_2)/2$ yang melenceng ke arah ekuator [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ($50^\circ\text{ U}, 0^\circ$) dan ($50^\circ\text{ U}, 60^\circ\text{ T}$), titik tengah aritmetika tetap $50^\circ\text{ U}$, sedangkan titik tengah ortodrom sesungguhnya naik ke $\phi_m\approx 54{,}0^\circ\text{ U}$! Latihan: hitung titik tengah rute Jakarta–Tokyo.</p>
+  <h4>Batas Cakupan</h4><p>Gagal hanya untuk titik tepat antipoda di mana $\hat{r}_1+\hat{r}_2=\vec{0}$.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pembagian rute berulang (rekursif).</p>
+  <h4>Kesalahan umum</h4><p>Merata-ratakan bujur $170^\circ\text{ T}$ dan $-170^\circ\text{ B}$ menjadi $0^\circ$ di Greenwich alih-alih $180^\circ$ di Pasifik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kolom titik akhir</h3></summary>
-
+  <summary><h3>B. Interpolasi titik pada fraksi jarak $f \in [0, 1]$ (slerp)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Interpolasi titik pada fraksi jarak $f \in [0, 1]$ (slerp)&rdquo; dalam rangkaian Tabel Rute dan Titik Antara (Waypoint).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom titik akhir secara tepat dalam rangkaian tabel rute. Pada akhir subbab, pembaca sanggup membedakan kolom titik akhir dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel rute.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom titik akhir dalam tabel rute</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom titik akhir sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (kolom titik akhir) diurai lebih dulu, sebab kekeliruan pada tabel rute umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom titik akhir diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom titik akhir pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom titik akhir dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada kolom titik akhir, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom titik akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom titik akhir dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel rute. Ruang subbab sebelumnya ("Kolom titik awal") dan subbab berikutnya ("Kolom jarak dan arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom titik awal" sebagai bekal masuk; tanpa bekal itu, kolom titik akhir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom jarak dan arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom titik akhir sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menemukan koordinat pesawat atau kapal setelah menempuh fraksi $f$ dari total jarak sudut $\Delta\sigma$.</p>
+  <h4>Poin bahasan</h4><p>Bobot bola $a=\frac{\sin((1-f)\Delta\sigma)}{\sin\Delta\sigma}$ dan $b=\frac{\sin(f\Delta\sigma)}{\sin\Delta\sigma}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\vec{p}(f) = a\,\hat{r}_1 + b\,\hat{r}_2$, lalu konversi kembali ke $(\phi, \lambda)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $\Delta\sigma$ dari haversine, evaluasi $a,b$ untuk $f=0{,}2; 0{,}4; 0{,}6; 0{,}8$, lalu susun tabel waypoint [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rute berjarak sudut $60^\circ$, fraksi $f=0{,}5$ memberi bobot $a=b=\sin 30^\circ/\sin 60^\circ\approx 0{,}5774$ sehingga vektor hasil tepat berpanjang $1$. Latihan: hitung bobot $(a,b)$ untuk $f=0{,}25$ pada $\Delta\sigma=80^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Mensyaratkan $\Delta\sigma \in (0, \pi)$ agar $\sin\Delta\sigma \gt 0$.</p>
+  <h4>Keterkaitan</h4><p>Algoritma standar di balik peta pelacakan penerbangan modern.</p>
+  <h4>Kesalahan umum</h4><p>Memakai interpolasi linear $(1-f)\hat{r}_1 + f\hat{r}_2$ tanpa bobot sinus sehingga laju sudut tidak seragam.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kolom jarak dan arah</h3></summary>
-
+  <summary><h3>C. Menghitung titik tujuan dari titik awal, haluan, dan jarak</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung titik tujuan dari titik awal, haluan, dan jarak&rdquo; dalam rangkaian Tabel Rute dan Titik Antara (Waypoint).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom jarak dan arah secara tepat dalam rangkaian tabel rute. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom jarak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom jarak dalam tabel rute</li>
-    <li>Pokok arah pada subbab ini</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom jarak dan arah, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — kolom jarak; arah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel rute. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom jarak dan arah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom jarak dan arah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel rute yang memuat kolom jarak: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada kolom jarak dan arah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom jarak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom jarak dan arah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel rute dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom titik akhir") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom titik akhir" sebagai bekal masuk; tanpa bekal itu, kolom jarak dan arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyelesaikan masalah navigasi maju (forward/direct problem): diketahui $(\phi_1,\lambda_1)$, $\theta_i$, dan jarak $d$.</p>
+  <h4>Poin bahasan</h4><p>Rumus $\phi_2 = \arcsin(\sin\phi_1\cos\delta + \cos\phi_1\sin\delta\cos\theta_i)$ dengan $\delta = d/R$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\lambda_2 = \lambda_1 + \operatorname{atan2}(\sin\theta_i\sin\delta\cos\phi_1, \cos\delta - \sin\phi_1\sin\phi_2)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah $d$ ke sudut radian $\delta=d/R$, hitung $\phi_2$ lebih dulu, baru hitung $\lambda_2$ dan normalisasi $(-180^\circ, 180^\circ]$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Berangkat dari ($0^\circ, 0^\circ$) pada haluan $090^\circ$ sejauh $1.112\text{ km}$ ($\delta\approx 10^\circ$): $\phi_2=0^\circ, \lambda_2\approx 10{,}0^\circ\text{ T}$. Latihan: hitung posisi akhir jika berangkat dari Jakarta pada haluan $045^\circ$ sejauh $1.000\text{ km}$.</p>
+  <h4>Batas Cakupan</h4><p>Model bola sempurna $R=6.371\text{ km}$.</p>
+  <h4>Keterkaitan</h4><p>Berguna pada pelacakan dead reckoning dan penentuan jangkauan radar.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengubah jarak kilometer menjadi sudut radian $\delta=d/R$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Contoh pengisian</h3></summary>
-
+  <summary><h3>D. Menyusun tabel waypoint per interval bujur tetap</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menyusun tabel waypoint per interval bujur tetap&rdquo; dalam rangkaian Tabel Rute dan Titik Antara (Waypoint).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel rute. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pengisian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel rute</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel rute, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel rute. Ruang subbab sebelumnya ("Kolom jarak dan arah") dan subbab berikutnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom jarak dan arah" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ketelitian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pengisian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel rute. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung lintang $\phi$ tempat ortodrom memotong garis meridian $\lambda$ yang dipilih (misalnya tiap $10^\circ$).</p>
+  <h4>Poin bahasan</h4><p>Dari dua titik $(A, B)$ dan titik puncak $(\phi_v, \lambda_v)$, berlaku $\tan\phi = \tan\phi_v\cos(\lambda - \lambda_v)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\phi(\lambda) = \arctan(\tan\phi_v\cos(\lambda - \lambda_v))$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung vertex sekali saja, lalu evaluasi $\phi(\lambda)$ secara cepat untuk setiap meridian bulat sepanjang rute [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $\phi_v=57{,}20^\circ\text{ U}$ dan $\lambda_v=57{,}26^\circ\text{ T}$: di meridian $\lambda=30^\circ\text{ T}$, $\tan\phi = \tan 57{,}20^\circ\cos(-27{,}26^\circ)\approx 1{,}379 \to \phi\approx 54{,}05^\circ\text{ U}$. Latihan: isi 4 titik meridian antara $10^\circ\text{ T}$ dan $40^\circ\text{ T}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak berlaku bila rute tepat sepanjang meridian.</p>
+  <h4>Keterkaitan</h4><p>Standar klasik tabel rencana pelayaran kapal samudra [S3].</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan $\sin(\lambda-\lambda_v)$ alih-alih $\cos(\lambda-\lambda_v)$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa ketelitian</h3></summary>
-
+  <summary><h3>E. Format baku tabel rencana lintasan navigasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Format baku tabel rencana lintasan navigasi&rdquo; dalam rangkaian Tabel Rute dan Titik Antara (Waypoint).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ketelitian secara tepat dalam rangkaian tabel rute. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa ketelitian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa ketelitian dalam tabel rute</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa ketelitian sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — memeriksa ketelitian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel rute. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa ketelitian diringkas oleh pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa ketelitian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa ketelitian dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada memeriksa ketelitian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa ketelitian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa ketelitian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel rute dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa arah lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa ketelitian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa ketelitian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa ketelitian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel rute. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengintegrasikan waypoint, jarak antar-segmen, jarak kumulatif, dan haluan awal tiap segmen dalam satu tabel siap pakai.</p>
+  <h4>Poin bahasan</h4><p>Kolom wajib: No. Waypoint | Lintang | Bujur | Jarak Segmen (NM/km) | Jarak Sisa | Haluan Loxodrom.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penjumlahan cek: $\sum d_{\text{segmen}} = d_{\text{total}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel terurut dari titik berangkat hingga tiba, lengkap dengan verifikasi jumlah jarak kumulatif [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Tabel 5 titik dari Jakarta ke Tokyo memuat 4 segmen jarak dan perubahan haluan bertahap ke Timur Laut. Latihan: rancang template kolom tabel serupa untuk pelayaran 1.500 NM.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memuat kolom perkiraan konsumsi bahan bakar aktual maskapai.</p>
+  <h4>Keterkaitan</h4><p>Dipakai penuh pada kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mencantumkan haluan ortodrom tanpa menandai apakah kemudi memakai segmen loxodrom.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa arah lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah lintasan secara tepat dalam rangkaian tabel rute. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa arah lintasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah lintasan dalam tabel rute</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa arah lintasan, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — memeriksa arah lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel rute. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa arah lintasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa arah lintasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel rute yang memuat memeriksa arah lintasan: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada memeriksa arah lintasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa arah lintasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa arah lintasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel rute. Ruang subbab sebelumnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ketelitian" sebagai bekal masuk; tanpa bekal itu, memeriksa arah lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel rute untuk dipakai pada bab berikutnya, "Kesalahan umum navigasi". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa arah lintasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan umum navigasi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui mencampur lintang dan bujur; Mengabaikan arah timur barat; Memakai jarak datar untuk laut; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum navigasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Kesalahan Umum dalam Navigasi Lingkaran Besar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengaudit kekeliruan paling sering muncul dalam pemodelan koordinat bumi, pemilihan rumus jarak, dan pembacaan bantalan.</p>
   <details>
-  <summary><h3>A. Mencampur lintang dan bujur</h3></summary>
-
+  <summary><h3>A. Salah tanda lintang Selatan dan bujur Barat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Salah tanda lintang Selatan dan bujur Barat&rdquo; dalam rangkaian Kesalahan Umum dalam Navigasi Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencampur lintang dan bujur secara tepat dalam rangkaian kesalahan umum navigasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencampur lintang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencampur lintang dalam kesalahan umum navigasi</li>
-    <li>Pokok bujur pada subbab ini</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencampur lintang dan bujur dipahami mengikuti pakem cabang Trigonometri — sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (mencampur lintang; bujur) diurai lebih dulu, sebab kekeliruan pada kesalahan umum navigasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencampur lintang dan bujur bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencampur lintang dan bujur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum navigasi diambil kasus yang memuat mencampur lintang, lalu mencampur lintang dan bujur dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencampur lintang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencampur lintang dan bujur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum navigasi. Ruang subbab berikutnya ("Mengabaikan arah timur barat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencampur lintang dan bujur meletakkan bekal bagi seluruh rangkaian kesalahan umum navigasi. Ke depan, hasilnya diteruskan ke "Mengabaikan arah timur barat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum navigasi dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencampur lintang dan bujur, kekeliruan khas pembaca adalah tertukar antara mencampur lintang dan bujur, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memperlihatkan lonjakan kesalahan ribuan kilometer akibat lupa memberi tanda negatif pada koordinat S atau B.</p>
+  <h4>Poin bahasan</h4><p>Contoh tandingan menghitung jarak Jakarta–Sydney jika Jakarta ditulis $+6{,}2^\circ$ alih-alih $-6{,}2^\circ$.</p>
+  <h4>Definisi &amp; notasi</h4><p>U ($+$), S ($-$); T ($+$), B ($-$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis ulang koordinat soal dalam format numerik bertanda sebelum mulai menekan kalkulator [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Menukar Jakarta $-6{,}2^\circ$ menjadi $+6{,}2^\circ$ saat mengukur ke Singapura ($+1{,}35^\circ$) menggeser jarak dari $\approx 904\text{ km}$ menjadi $\approx 636\text{ km}$ (meleset $267\text{ km}$!). Latihan: deteksi salah tanda pada dua tabel perhitungan rute.</p>
+  <h4>Batas Cakupan</h4><p>Hanya audit input koordinat.</p>
+  <h4>Keterkaitan</h4><p>Menegakkan kembali aturan Bab 2/A.</p>
+  <h4>Kesalahan umum</h4><p>Menyalin nilai bujur Barat sebagai positif ketika menyalin dari tabel kota dunia.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mengabaikan arah timur barat</h3></summary>
-
+  <summary><h3>B. Lupa mengonversi derajat ke radian pada fungsi trigonometri</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Lupa mengonversi derajat ke radian pada fungsi trigonometri&rdquo; dalam rangkaian Kesalahan Umum dalam Navigasi Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengabaikan arah timur barat secara tepat dalam rangkaian kesalahan umum navigasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengabaikan arah timur barat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengabaikan arah timur barat dalam kesalahan umum navigasi</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengabaikan arah timur barat dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — mengabaikan arah timur barat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum navigasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengabaikan arah timur barat bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengabaikan arah timur barat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum navigasi diambil kasus yang memuat mengabaikan arah timur barat, lalu mengabaikan arah timur barat dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengabaikan arah timur barat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengabaikan arah timur barat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum navigasi. Ruang subbab sebelumnya ("Mencampur lintang dan bujur") dan subbab berikutnya ("Memakai jarak datar untuk laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencampur lintang dan bujur" sebagai bekal masuk; tanpa bekal itu, mengabaikan arah timur barat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memakai jarak datar untuk laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum navigasi dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mendeteksi kesalahan satuan sudut saat menggunakan rumus haversine atau hukum kosinus di spreadsheet/skrip.</p>
+  <h4>Poin bahasan</h4><p>Hampir seluruh bahasa pemrograman dan Excel memakai radian untuk `SIN`, `COS`, dan `ATAN2`.</p>
+  <h4>Definisi &amp; notasi</h4><p>$d = R \cdot \text{sudut dalam radian}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan uji satuan baku (`Jakarta–Singapura ≈ 903 km`) tiap kali membuat skrip atau lembar hitung baru [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Kesalahan lupa mengalikan $\Delta\sigma=8{,}12^\circ$ dengan $\pi/180$ menghasilkan jarak $6371 \times 8{,}12 = 51.732\text{ km}$ (melebihi keliling bumi!). Latihan: periksa apakah rumus spreadsheet Anda memakai `RADIANS()`.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pencegahan galat satuan perangkat lunak/kalkulator.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kesalahan magnitudo di Bab 12–18.</p>
+  <h4>Kesalahan umum</h4><p>Melihat angka jarak melebihi $20.015\text{ km}$ namun tidak segera curiga.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memakai jarak datar untuk laut</h3></summary>
-
+  <summary><h3>C. Menggunakan jarak garis lurus peta datar (Pythagoras)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menggunakan jarak garis lurus peta datar (Pythagoras)&rdquo; dalam rangkaian Kesalahan Umum dalam Navigasi Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai jarak datar untuk laut secara tepat dalam rangkaian kesalahan umum navigasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memakai jarak datar untuk laut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memakai jarak datar untuk laut dalam kesalahan umum navigasi</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memakai jarak datar untuk laut, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (memakai jarak datar untuk laut) diurai lebih dulu, sebab kekeliruan pada kesalahan umum navigasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memakai jarak datar untuk laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memakai jarak datar untuk laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum navigasi yang memuat memakai jarak datar untuk laut: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada memakai jarak datar untuk laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memakai jarak datar untuk laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memakai jarak datar untuk laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum navigasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengabaikan arah timur barat") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengabaikan arah timur barat" sebagai bekal masuk; tanpa bekal itu, memakai jarak datar untuk laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan seberapa besar galat rumus $\sqrt{\Delta\phi^2+\Delta\lambda^2}\cdot 111$ pada lintang menengah dan tinggi.</p>
+  <h4>Poin bahasan</h4><p>Pada lintang $60^\circ$, panjang $1^\circ$ bujur hanya separuh $1^\circ$ lintang sehingga Pythagoras melebih-lebihkan jarak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Galat membesar seiring $\cos\phi$ mengecil dan saat melintasi bujur jauh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hentikan pemakaian Pythagoras koordinat mentah kecuali jarak sangat pendek ($\lt 10\text{ km}$) dengan koreksi $\cos\bar{\phi}$ [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk ($60^\circ\text{ U}, 0^\circ$) ke ($60^\circ\text{ U}, 30^\circ\text{ T}$): Pythagoras mentah memberi $30\times 111{,}2 = 3.336\text{ km}$, padahal jarak ortodrom sebenarnya hanya $\approx 1.654\text{ km}$ (meleset lebih dari $100\%$!). Latihan: hitung persen galat untuk lintang $45^\circ$ dengan $\Delta\lambda=20^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup rumus proyeksi bidang lokal UTM.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan alasan memakai Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap bumi datar berlaku cukup akurat pada skala antarprovinsi atau antarnegara.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Salah menangani arah balik dan lompatan meridian $180^\circ$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Salah menangani arah balik dan lompatan meridian $180^\circ$&rdquo; dalam rangkaian Kesalahan Umum dalam Navigasi Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum navigasi. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum navigasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum navigasi</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum navigasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum navigasi. Ruang subbab sebelumnya ("Memakai jarak datar untuk laut") dan subbab berikutnya ("Memeriksa arah lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai jarak datar untuk laut" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada cara memperbaiki rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum navigasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengoreksi kekeliruan saat menghitung selisih bujur rute Pasifik tanpa normalisasi ke $[-180^\circ, 180^\circ]$.</p>
+  <h4>Poin bahasan</h4><p>Efek lompatan dari $+179^\circ$ ke $-179^\circ$: jarak nyata $2^\circ$, bukan $358^\circ$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Normalisasi wajib: $\Delta\lambda = ((\lambda_2 - \lambda_1 + 540^\circ) \bmod 360^\circ) - 180^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan satu formula modulo universal tersebut dalam setiap perhitungan otomatis [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Antara ($0^\circ, 179^\circ\text{ T}$) dan ($0^\circ, 179^\circ\text{ B}$), selisih mentah $-358^\circ$ harus diubah menjadi $+2^\circ$ ($\approx 222\text{ km}$ ke Timur). Latihan: uji formula modulo pada tiga pasang titik Pasifik.</p>
+  <h4>Batas Cakupan</h4><p>Khusus garis batas tanggal bujur $\pm 180^\circ$.</p>
+  <h4>Keterkaitan</h4><p>Mencegah bug rute panjang pada Bab 14 dan 18.</p>
+  <h4>Kesalahan umum</h4><p>Memakai fungsi absolut `abs(lon2 - lon1)` yang tetap menghasilkan $358^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa arah lintasan</h3></summary>
-
+  <summary><h3>E. Menukar argumen `(y, x)` pada fungsi `atan2`</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menukar argumen `(y, x)` pada fungsi `atan2`&rdquo; dalam rangkaian Kesalahan Umum dalam Navigasi Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah lintasan secara tepat dalam rangkaian kesalahan umum navigasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa arah lintasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah lintasan dalam kesalahan umum navigasi</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa arah lintasan dipahami mengikuti pakem cabang Trigonometri — nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Pembaca dikenalkan pada kosakata pokoknya — memeriksa arah lintasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum navigasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa arah lintasan bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa arah lintasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum navigasi diambil kasus yang memuat memeriksa arah lintasan, lalu memeriksa arah lintasan dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa arah lintasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa arah lintasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum navigasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa arah lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum navigasi untuk dipakai pada bab berikutnya, "Latihan jarak". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum navigasi dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan gejala terputarnya arah haluan sebesar $90^\circ$ atau pencerminan Timur–Utara akibat salah urutan argumen.</p>
+  <h4>Poin bahasan</h4><p>Standar matematika `atan2(y, x)` diukur dari sumbu-$x$, sedangkan navigasi diukur searah jarum jam dari Utara.</p>
+  <h4>Definisi &amp; notasi</h4><p>Navigasi: `atan2(sin(dlon)*cos(lat2), cos(lat1)*sin(lat2)-sin(lat1)*cos(lat2)*cos(dlon))`.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji cepat dengan titik tepat di sebelah Timur ($\phi_1=\phi_2=0, \Delta\lambda=+10^\circ$): wajib keluar $090^\circ$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika argumen tertukar, perjalanan ke Timur justru mengeluarkan $000^\circ$ (Utara!). Latihan: buat 4 kasus uji arah mata angin utama ($000^\circ, 090^\circ, 180^\circ, 270^\circ$).</p>
+  <h4>Batas Cakupan</h4><p>Konvensi kode bervariasi antar bahasa (Excel `ATAN2(x, y)` kebalikan dari Python `math.atan2(y, x)`!).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan ketelitian penuh memasuki Bab 12–13.</p>
+  <h4>Kesalahan umum</h4><p>Menyalin urutan argumen Python langsung ke Excel tanpa menukar posisi kedua argumennya.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Latihan jarak</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui soal dua titik; Soal lintas khatulistiwa; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan jarak sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Latihan Terstruktur Perhitungan Jarak Lingkaran Besar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyediakan latihan berjenjang menghitung jarak dalam km dan NM melintasi rute domestik, regional, lintang tinggi, hingga lintas ekuator.</p>
   <details>
-  <summary><h3>A. Soal dua titik</h3></summary>
-
+  <summary><h3>A. Latihan jarak regional pendek dan menengah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan jarak regional pendek dan menengah&rdquo; dalam rangkaian Latihan Terstruktur Perhitungan Jarak Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua titik secara tepat dalam rangkaian latihan jarak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal dua titik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal dua titik dalam latihan jarak</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal dua titik, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (soal dua titik) diurai lebih dulu, sebab kekeliruan pada latihan jarak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal dua titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal dua titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan jarak yang memuat soal dua titik: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada soal dua titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal dua titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal dua titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan jarak. Ruang subbab berikutnya ("Soal lintas khatulistiwa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal dua titik meletakkan bekal bagi seluruh rangkaian latihan jarak. Ke depan, hasilnya diteruskan ke "Soal lintas khatulistiwa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melatih konsistensi konversi tanda, radian, dan hasil km/NM pada rute Asia Tenggara.</p>
+  <h4>Poin bahasan</h4><p>Perhitungan memakai rumus haversine dan perbandingan terhadap hukum kosinus sferis.</p>
+  <h4>Definisi &amp; notasi</h4><p>$R=6.371\text{ km}$, $1\text{ NM}=1{,}852\text{ km}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selesaikan tiap pasang kota dalam km dan mil laut, lalu bandingkan dengan peta atlas [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Rute Jakarta ($-6{,}20^\circ, 106{,}85^\circ$) ke Denpasar ($-8{,}65^\circ, 115{,}22^\circ$) berjarak $\approx 962\text{ km}$ ($520\text{ NM}$). Latihan mandiri: hitung jarak Surabaya ($-7{,}25^\circ, 112{,}75^\circ$) ke Makassar ($-5{,}14^\circ, 119{,}42^\circ$) dan Medan ke Singapura.</p>
+  <h4>Batas Cakupan</h4><p>Model bola $R=6.371\text{ km}$; bukan jarak jalan darat.</p>
+  <h4>Keterkaitan</h4><p>Latihan operasional Bab 4/A–B.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan koordinat kota menjadi bilangan bulat sehingga jarak meleset puluhan kilometer.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal lintas khatulistiwa</h3></summary>
-
+  <summary><h3>B. Latihan jarak antarbenua melintasi belahan bumi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan jarak antarbenua melintasi belahan bumi&rdquo; dalam rangkaian Latihan Terstruktur Perhitungan Jarak Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal lintas khatulistiwa secara tepat dalam rangkaian latihan jarak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal lintas khatulistiwa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal lintas khatulistiwa dalam latihan jarak</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal lintas khatulistiwa dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Istilah penyusunnya — soal lintas khatulistiwa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan jarak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal lintas khatulistiwa bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal lintas khatulistiwa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan jarak diambil kasus yang memuat soal lintas khatulistiwa, lalu soal lintas khatulistiwa dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal lintas khatulistiwa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal lintas khatulistiwa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan jarak. Ruang subbab sebelumnya ("Soal dua titik") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua titik" sebagai bekal masuk; tanpa bekal itu, soal lintas khatulistiwa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan jarak dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal lintas khatulistiwa, kekeliruan khas pembaca adalah tertukar antara soal lintas khatulistiwa dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menguatkan ketelitian tanda lintang berlawanan (U vs S) dan bujur berlawanan (T vs B).</p>
+  <h4>Poin bahasan</h4><p>Rute lintas ekuator dan melintasi meridian Greenwich ($0^\circ$).</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta\lambda$ dihitung hati-hati di sekitar $0^\circ$ dan $\pm 180^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang jarak memakai vektor satuan 3D (Bab 4/D) agar salah tanda segera terlihat [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Rute London ($51{,}51^\circ\text{ U}, 0{,}13^\circ\text{ B}$) ke New York ($40{,}71^\circ\text{ U}, 74{,}01^\circ\text{ B}$) berjarak $\approx 5.570\text{ km}$ ($3.008\text{ NM}$). Latihan: hitung jarak Jakarta ke London dan Sydney ke Cape Town.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi bumi bulat ideal.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan perhitungan penerbangan antarbenua Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengurangkan $74{,}01^\circ$ dengan $-0{,}13^\circ$ secara keliru sehingga menganggap keduanya satu tanda.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan rute melintasi garis tanggal internasional ($180^\circ$)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan rute melintasi garis tanggal internasional ($180^\circ$)&rdquo; dalam rangkaian Latihan Terstruktur Perhitungan Jarak Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan jarak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan jarak</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan jarak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan jarak diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan jarak. Ruang subbab sebelumnya ("Soal lintas khatulistiwa") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal lintas khatulistiwa" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan jarak dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal campuran, kekeliruan khas pembaca adalah tertukar antara soal campuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan normalisasi $\Delta\lambda$ berjalan benar untuk seluruh rute lintas Samudra Pasifik.</p>
+  <h4>Poin bahasan</h4><p>Penerapan formula modulo $\Delta\lambda$ sebelum memasukkan ke rumus haversine.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta\lambda \in [-180^\circ, +180^\circ]$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek apakah jarak hasil kurang dari setengah keliling bumi ($20.015\text{ km}$) [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Rute Tokyo ($35{,}68^\circ\text{ U}, 139{,}77^\circ\text{ T}$) ke Honolulu ($21{,}31^\circ\text{ U}, 157{,}86^\circ\text{ B}$): $\Delta\lambda=+62{,}37^\circ$ (bukan $-297{,}63^\circ$), jarak $\approx 6.198\text{ km}$ ($3.347\text{ NM}$). Latihan: hitung jarak Auckland ke Los Angeles.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perubahan hari/tanggal waktu lokal.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 2/C dan 11/D.</p>
+  <h4>Kesalahan umum</h4><p>Memilih busur panjang Pasifik tanpa normalisasi sudut.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan jarak sangat pendek dan kestabilan haversine</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan jarak sangat pendek dan kestabilan haversine&rdquo; dalam rangkaian Latihan Terstruktur Perhitungan Jarak Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan jarak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan jarak</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan jarak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan jarak. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat jarak tempuh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat jarak tempuh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengamati presisi sub-meter rumus haversine pada dua titik berjarak ratusan meter hingga beberapa kilometer.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan kestabilan desimal antara haversine vs hukum kosinus pada sudut sangat kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta\sigma \ll 1\text{ rad}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan kalkulator/skrip presisi ganda dan laporkan hingga 1 desimal meter [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua pelampung berjarak $\Delta\phi=0{,}002^\circ, \Delta\lambda=0{,}002^\circ$ di ekuator memiliki jarak $\approx 314{,}5\text{ m}$. Latihan: bandingkan hasil pada lintang $60^\circ\text{ U}$ (diharapkan lebih pendek karena penyempitan bujur).</p>
+  <h4>Batas Cakupan</h4><p>Diabaikannya koreksi elipsoid untuk jarak lokal sub-kilometer.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan keunggulan praktis Bab 4/B.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan nilai $\cos\Delta\sigma$ di kalkulator hingga lima angka sehingga jarak menjadi nol.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat jarak tempuh</h3></summary>
-
+  <summary><h3>E. Latihan membandingkan jarak ortodrom vs loxodrom</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan membandingkan jarak ortodrom vs loxodrom&rdquo; dalam rangkaian Latihan Terstruktur Perhitungan Jarak Lingkaran Besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat jarak tempuh secara tepat dalam rangkaian latihan jarak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat jarak tempuh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat jarak tempuh dalam latihan jarak</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat jarak tempuh dipahami mengikuti pakem cabang Trigonometri — sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — mencatat jarak tempuh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan jarak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat jarak tempuh bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat jarak tempuh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan jarak diambil kasus yang memuat mencatat jarak tempuh, lalu mencatat jarak tempuh dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat jarak tempuh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat jarak tempuh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan jarak. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat jarak tempuh kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan jarak untuk dipakai pada bab berikutnya, "Latihan arah". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan jarak dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung persentase penghematan jarak lingkaran besar pada tiga lintang berbeda ($0^\circ, 30^\circ, 60^\circ$).</p>
+  <h4>Poin bahasan</h4><p>Peningkatan penghematan seiring bertambahnya lintang dan selisih bujur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hemat $= d_L - d_O$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel tiga baris yang membandingkan $d_O$, $d_L$, selisih (km), dan persen penghematan [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $\Delta\lambda=60^\circ$: di ekuator hemat $0\text{ km}$; di lintang $30^\circ$ hemat $\approx 93\text{ km}$; di lintang $60^\circ$ hemat $\approx 116\text{ km}$. Latihan: hitung penghematan untuk $\Delta\lambda=90^\circ$ pada ketiga lintang tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan murni geometris tanpa pengaruh angin.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan pemahaman Bab 8/C–D.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan penghematan jarak selalu terbesar di garis ekuator.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan arah</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui soal bantalan awal; Soal arah akhir; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan arah sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Latihan Terstruktur Penentuan Arah dan Bantalan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih perhitungan haluan awal, haluan akhir, perubahan belok total, dan titik puncak (vertex) pada beragam orientasi geografis.</p>
   <details>
-  <summary><h3>A. Soal bantalan awal</h3></summary>
-
+  <summary><h3>A. Latihan haluan awal di keempat kuadran</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan haluan awal di keempat kuadran&rdquo; dalam rangkaian Latihan Terstruktur Penentuan Arah dan Bantalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal bantalan awal secara tepat dalam rangkaian latihan arah. Pada akhir subbab, pembaca sanggup membedakan soal bantalan awal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan arah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal bantalan awal dalam latihan arah</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal bantalan awal, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — soal bantalan awal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan arah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal bantalan awal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal bantalan awal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan arah yang memuat soal bantalan awal: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada soal bantalan awal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal bantalan awal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal bantalan awal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan arah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal arah akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal bantalan awal meletakkan bekal bagi seluruh rangkaian latihan arah. Ke depan, hasilnya diteruskan ke "Soal arah akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melatih akurasi fungsi $\operatorname{atan2}(y, x)$ untuk rute ke arah Timur Laut, Tenggara, Barat Daya, dan Barat Laut.</p>
+  <h4>Poin bahasan</h4><p>Empat rute uji dari satu titik asal menuju empat penjuru kuadran berbeda.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\theta_i \in [000^\circ, 360^\circ)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa tanda $y$ (Timur $+$, Barat $-$) dan $x$ (Utara $+$, Selatan $-$) sebelum membaca hasil sudut [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari Jakarta ($-6{,}20^\circ, 106{,}85^\circ$) ke Tokyo ($35{,}68^\circ, 139{,}77^\circ$): $y\gt 0, x\gt 0$, haluan awal $\approx 034{,}0^\circ$ (Timur Laut). Latihan: hitung haluan awal dari Jakarta ke Sydney, Cape Town, dan Banda Aceh.</p>
+  <h4>Batas Cakupan</h4><p>Hanya Utara sejati (true bearing).</p>
+  <h4>Keterkaitan</h4><p>Latihan langsung Bab 5/A.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan penambahan $360^\circ$ ketika keluaran $\operatorname{atan2}$ bernilai negatif.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal arah akhir</h3></summary>
-
+  <summary><h3>B. Latihan haluan akhir dan total perubahan arah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan haluan akhir dan total perubahan arah&rdquo; dalam rangkaian Latihan Terstruktur Penentuan Arah dan Bantalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal arah akhir secara tepat dalam rangkaian latihan arah. Pada akhir subbab, pembaca sanggup membedakan soal arah akhir dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan arah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal arah akhir dalam latihan arah</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal arah akhir, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (soal arah akhir) diurai lebih dulu, sebab kekeliruan pada latihan arah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal arah akhir.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal arah akhir, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan arah yang memuat soal arah akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada soal arah akhir baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal arah akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal arah akhir, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan arah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal bantalan awal") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal bantalan awal" sebagai bekal masuk; tanpa bekal itu, soal arah akhir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal arah akhir ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung $\theta_f$ lewat pembalikan haluan $B\to A$ lalu menentukan besar dan arah belok total $\Delta\theta$.</p>
+  <h4>Poin bahasan</h4><p>Konvensi tanda: belok kanan (searah jarum jam) positif, belok kiri negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\theta_f = (\theta_i(B\to A) + 180^\circ) \bmod 360^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu konfirmasi hasil memakai invarian Clairaut $\cos\phi_1\sin\theta_i = \cos\phi_2\sin\theta_f$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rute London ke New York: haluan awal $\approx 288{,}3^\circ$ (Barat-Barat Laut), haluan tiba $\approx 231{,}2^\circ$ (Barat Daya), belok kiri $\approx 57{,}1^\circ$ sepanjang penerbangan! Latihan: hitung $\theta_i, \theta_f, \Delta\theta$ untuk rute New York ke London.</p>
+  <h4>Batas Cakupan</h4><p>Arah matematis murni di atas bola.</p>
+  <h4>Keterkaitan</h4><p>Mempraktikkan langsung Bab 6/A–D.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap haluan akhir sama dengan haluan awal ditambah $180^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan menentukan koordinat vertex (titik puncak)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan menentukan koordinat vertex (titik puncak)&rdquo; dalam rangkaian Latihan Terstruktur Penentuan Arah dan Bantalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan arah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan arah</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Trigonometri: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan arah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan arah. Ruang subbab sebelumnya ("Soal arah akhir") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal arah akhir" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menemukan lintang maksimum $\phi_v$, bujur $\lambda_v$, dan menguji apakah vertex benar dilalui di dalam segmen rute.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan $\cos\phi_v = |\cos\phi_1\sin\theta_i|$ dan uji tanda $\cos\theta_i$ vs $\cos\theta_f$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\phi_v \in [0^\circ, 90^\circ]$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Nyatakan secara tegas apakah vertex berstatus 'DI DALAM RUTE' atau 'DI LUAR RUTE' [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rute London–New York ($\theta_i\approx 288{,}3^\circ, \theta_f\approx 231{,}2^\circ$): $\cos\phi_v = \cos 51{,}51^\circ\sin 288{,}3^\circ$ memberi $\phi_v\approx 53{,}79^\circ\text{ U}$ (DI DALAM RUTE, sebab $\cos\theta_i \gt 0$ dan $\cos\theta_f \lt 0$). Latihan: hitung vertex rute Tokyo–San Francisco.</p>
+  <h4>Batas Cakupan</h4><p>Khusus vertex belahan bumi utara/selatan yang dilalui rute.</p>
+  <h4>Keterkaitan</h4><p>Latihan langsung Bab 7/A–C.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengambil nilai mutlak saat menghitung $\cos\phi_v$ pada haluan arah Barat ($\sin\theta_i \lt 0$).</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan masalah navigasi maju (dead reckoning)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan masalah navigasi maju (dead reckoning)&rdquo; dalam rangkaian Latihan Terstruktur Penentuan Arah dan Bantalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan arah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan arah</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan arah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan arah diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan arah. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Menyusun koordinat lintang bujur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun koordinat lintang bujur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan arah dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pembahasan, kekeliruan khas pembaca adalah tertukar antara pembahasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memprediksi posisi baru $(\phi_2,\lambda_2)$ setelah menempuh jarak $d$ pada haluan awal tertentu.</p>
+  <h4>Poin bahasan</h4><p>Aplikasi rumus forward problem Bab 10/C untuk pelacakan kapal/pesawat tiap jam.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\delta = d/R$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi jawaban dengan menghitung kembali jarak haversine antara titik awal dan titik prediksi (wajib sama dengan $d$) [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Kapal meninggalkan ($10^\circ\text{ U}, 110^\circ\text{ T}$) pada haluan $060^\circ$ sejauh $556\text{ km}$ ($\delta\approx 5{,}0^\circ$): posisi prediksi sekitar ($12{,}46^\circ\text{ U}, 114{,}43^\circ\text{ T}$). Latihan: lakukan verifikasi jarak balik haversine dan uji satu langkah lagi sejauh $500\text{ km}$.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa koreksi arus laut atau angin.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 10/C dengan verifikasi Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah lintang dengan $d\cos\theta/111$ lalu lupa membagi pergeseran bujur oleh $\cos\phi$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusun koordinat lintang bujur</h3></summary>
-
+  <summary><h3>E. Latihan konversi arah sejati, magnetik, dan kuadran</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Latihan konversi arah sejati, magnetik, dan kuadran&rdquo; dalam rangkaian Latihan Terstruktur Penentuan Arah dan Bantalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun koordinat lintang bujur secara tepat dalam rangkaian latihan arah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun koordinat lintang bujur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun koordinat lintang bujur dalam latihan arah</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun koordinat lintang bujur sebagaimana dirumuskan pakem cabang Trigonometri: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Unsur istilah yang menyusunnya (menyusun koordinat lintang bujur) diurai lebih dulu, sebab kekeliruan pada latihan arah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun koordinat lintang bujur diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun koordinat lintang bujur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun koordinat lintang bujur dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada menyusun koordinat lintang bujur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun koordinat lintang bujur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun koordinat lintang bujur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan arah. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa arah lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, menyusun koordinat lintang bujur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun koordinat lintang bujur sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun koordinat lintang bujur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan arah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengubah keluaran haluan sejati rumus menjadi instruksi kemudi kompas kuadran dengan memperhitungkan deklinasi.</p>
+  <h4>Poin bahasan</h4><p>Alur: azimuth sejati $\to$ koreksi deklinasi $\to$ haluan magnetik $\to$ format kuadran.</p>
+  <h4>Definisi &amp; notasi</h4><p>$M = T - D$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tuliskan tanda deklinasi Timur ($+$) atau Barat ($-$) secara eksplisit pada setiap langkah [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Haluan sejati $338{,}1^\circ$ dengan deklinasi lokal $1^\circ\text{ T}$ menghasilkan haluan magnetik $337{,}1^\circ$ (atau $\text{U }22{,}9^\circ\text{ B}$). Latihan: konversi tiga haluan hasil Subbab A dengan deklinasi $3{,}5^\circ\text{ B}$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya konversi sudut dasar.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi kesiapan operasional Bab 3/E.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan deklinasi Barat dengan tanda yang salah sehingga kemudi menjauh dari tujuan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa arah lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah lintasan secara tepat dalam rangkaian latihan arah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa arah lintasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah lintasan dalam latihan arah</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa arah lintasan, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — memeriksa arah lintasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan arah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa arah lintasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa arah lintasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan arah yang memuat memeriksa arah lintasan: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada memeriksa arah lintasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa arah lintasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa arah lintasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan arah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun koordinat lintang bujur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun koordinat lintang bujur" sebagai bekal masuk; tanpa bekal itu, memeriksa arah lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan arah untuk dipakai pada bab berikutnya, "Soal cerita rencana pelayaran". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa arah lintasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Soal cerita rencana pelayaran</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui membaca dua pelabuhan; Menghitung jarak dan arah; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita rencana pelayaran sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Soal Cerita Rencana Pelayaran Kapal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memadukan seluruh konsep jarak, haluan, waypoint, loxodrom, dan kendala batas es ke dalam skenario pelayaran samudra realistis.</p>
   <details>
-  <summary><h3>A. Membaca dua pelabuhan</h3></summary>
-
+  <summary><h3>A. Merencanakan penyeberangan laut lepas dengan waypoint</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Merencanakan penyeberangan laut lepas dengan waypoint&rdquo; dalam rangkaian Soal Cerita Rencana Pelayaran Kapal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca dua pelabuhan secara tepat dalam rangkaian soal cerita rencana pelayaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca dua pelabuhan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca dua pelabuhan dalam soal cerita rencana pelayaran</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca dua pelabuhan sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — membaca dua pelabuhan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita rencana pelayaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca dua pelabuhan diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca dua pelabuhan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca dua pelabuhan dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada membaca dua pelabuhan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca dua pelabuhan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca dua pelabuhan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita rencana pelayaran. Ruang subbab berikutnya ("Menghitung jarak dan arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca dua pelabuhan meletakkan bekal bagi seluruh rangkaian soal cerita rencana pelayaran. Ke depan, hasilnya diteruskan ke "Menghitung jarak dan arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca dua pelabuhan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca dua pelabuhan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita rencana pelayaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membagi rute panjang kapal kargo menjadi rangkaian segmen loxodrom berhaluan tetap.</p>
+  <h4>Poin bahasan</h4><p>Pemilihan jumlah waypoint optimal (misal tiap $12\text{–}24\text{ jam}$ pelayaran); pengecekan jarak total segmen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak per segmen $\approx 250\text{–}400\text{ NM}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung waypoint dengan interpolasi slerp (Bab 10/B), lalu hitung haluan dan jarak tiap segmen [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pelayaran $2.400\text{ NM}$ pada laju $15\text{ knot}$ ($160\text{ jam}$) dibagi menjadi 6 waypoint berjarak $\approx 400\text{ NM}$ tiap $\approx 27\text{ jam}$ agar mualim cukup mengubah haluan sekali sehari. Latihan: tentukan interval fraksi $f$ untuk 8 segmen seragam.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada geometri rute tanpa prakiraan gelombang tinggi.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan Bab 8/E dan Bab 10/B.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah haluan secara kontinu pada peta kertas setiap 5 menit saat jarak masih ribuan mil laut.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menghitung jarak dan arah</h3></summary>
-
+  <summary><h3>B. Menghindari zona es dengan rute komposit</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghindari zona es dengan rute komposit&rdquo; dalam rangkaian Soal Cerita Rencana Pelayaran Kapal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung jarak dan arah secara tepat dalam rangkaian soal cerita rencana pelayaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung jarak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung jarak dalam soal cerita rencana pelayaran</li>
-    <li>Pokok arah pada subbab ini</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung jarak dan arah, dibaca persis dalam pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Istilah penyusunnya — menghitung jarak; arah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita rencana pelayaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung jarak dan arah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung jarak dan arah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita rencana pelayaran yang memuat menghitung jarak: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada menghitung jarak dan arah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung jarak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung jarak dan arah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita rencana pelayaran. Ruang subbab sebelumnya ("Membaca dua pelabuhan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca dua pelabuhan" sebagai bekal masuk; tanpa bekal itu, menghitung jarak dan arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung jarak dan arah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung ulang jalur kapal di Atlantik Utara atau Pasifik Utara apabila titik puncak ortodrom memasuki zona batas es.</p>
+  <h4>Poin bahasan</h4><p>Tiga tahap rute komposit: busur naik ke paralel batas $\to$ pelayaran paralel $\to$ busur turun ke tujuan.</p>
+  <h4>Definisi &amp; notasi</h4><p>$d_{\text{komposit}} = d_1 + d_{\text{paralel}} + d_2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jarak total rute komposit terhadap ortodrom bebas dan loxodrom langsung [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila rute ortodrom mencapai $58^\circ\text{ U}$ sementara batas es $52^\circ\text{ U}$, kapal menyinggung paralel $52^\circ\text{ U}$, menyusurinya ke Timur, lalu turun menuju pelabuhan tujuan. Latihan: jelaskan mengapa rute komposit selalu berada di antara $d_O$ dan $d_L$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya geometri bola tanpa data satelit es harian.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi nyata langsung dari Bab 7/E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pelayaran paralel di batas es lebih jauh daripada loxodrom penuh.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Mengatur rute menghindari gugusan pulau atau rintangan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Mengatur rute menghindari gugusan pulau atau rintangan&rdquo; dalam rangkaian Soal Cerita Rencana Pelayaran Kapal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian soal cerita rencana pelayaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam soal cerita rencana pelayaran</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada soal cerita rencana pelayaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita rencana pelayaran yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita rencana pelayaran. Ruang subbab sebelumnya ("Menghitung jarak dan arah") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung jarak dan arah" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memecah pelayaran menjadi dua busur lingkaran besar yang bertemu di satu titik belok (waypoint paksa) di luar zona dangkal.</p>
+  <h4>Poin bahasan</h4><p>Jalur $A\to W\to B$ selalu lebih panjang daripada $A\to B$ akibat ketaksamaan segitiga sferis.</p>
+  <h4>Definisi &amp; notasi</h4><p>$d(A,W) + d(W,B) \ge d(A,B)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji tambahan jarak penalti $(d_{AW}+d_{WB}-d_{AB})$ untuk memilih titik belok paling hemat [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila sebuah kapal harus memutar melalui selat di titik $W$ sehingga jarak bertambah $180\text{ NM}$ pada laju $15\text{ knot}$, tambahan waktu tempuh adalah $12\text{ jam}$. Latihan: bandingkan dua alternatif titik belok $W_1$ dan $W_2$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya perbandingan jarak geometris.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan ketaksamaan segitiga sferis Buku 20 dengan perutean laut.</p>
+  <h4>Kesalahan umum</h4><p>Mengira titik belok yang tampak lurus di peta Mercator tidak memberi penalti jarak.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Menentukan jarak dari kapal ke pelabuhan darurat terdekat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menentukan jarak dari kapal ke pelabuhan darurat terdekat&rdquo; dalam rangkaian Soal Cerita Rencana Pelayaran Kapal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita rencana pelayaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita rencana pelayaran</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita rencana pelayaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita rencana pelayaran. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa arah lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita rencana pelayaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memakai jarak haversine untuk memilih pelabuhan evakuasi terdekat saat terjadi gangguan cuaca di tengah laut.</p>
+  <h4>Poin bahasan</h4><p>Perhitungan jarak serentak dari posisi saat ini ke 3 kandidat pelabuhan beserta haluan awalnya.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\arg\min_{k} d(P_{\text{kapal}}, P_k)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung haversine ke seluruh kandidat, urutkan dari terdekat, dan cantumkan waktu tiba darurat pada laju aman [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari posisi kapal di ($5{,}0^\circ\text{ S}, 115{,}0^\circ\text{ T}$), jarak ke Denpasar ($\approx 406\text{ km}$), Surabaya ($\approx 353\text{ km}$), dan Makassar ($\approx 490\text{ km}$) menunjukkan Surabaya sebagai opsi terdekat secara geometris. Latihan: tentukan haluan awal ke pelabuhan terdekat tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memperhitungkan kedalaman alur atau kesiapan dermaga.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan nilai kecepatan komputasi haversine dalam situasi darurat.</p>
+  <h4>Kesalahan umum</h4><p>Memilih pelabuhan terdekat hanya dari selisih bujur terkecil di peta.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa arah lintasan</h3></summary>
-
+  <summary><h3>E. Evaluasi penghematan bahan bakar dari jalur terpendek</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Evaluasi penghematan bahan bakar dari jalur terpendek&rdquo; dalam rangkaian Soal Cerita Rencana Pelayaran Kapal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah lintasan secara tepat dalam rangkaian soal cerita rencana pelayaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa arah lintasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah lintasan dalam soal cerita rencana pelayaran</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa arah lintasan dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — memeriksa arah lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita rencana pelayaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa arah lintasan bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa arah lintasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita rencana pelayaran diambil kasus yang memuat memeriksa arah lintasan, lalu memeriksa arah lintasan dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa arah lintasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa arah lintasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita rencana pelayaran. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa arah lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita rencana pelayaran untuk dipakai pada bab berikutnya, "Menaksir waktu tempuh". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan soal cerita rencana pelayaran dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung dampak selisih jarak ortodrom vs loxodrom dalam jam layar dan ton bahan bakar.</p>
+  <h4>Poin bahasan</h4><p>Proporsionalitas sederhana konsumsi bahan bakar harian terhadap waktu tempuh di laju jelajah konstan.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta \text{BBM} = \frac{d_L - d_O}{v} \cdot c_{\text{jam}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung selisih jarak dalam NM, bagi kecepatan dalam knot untuk memperoleh jam hemat, lalu kalikan laju konsumsi [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pelayaran Pasifik di mana ortodrom menghemat $240\text{ NM}$ pada laju $20\text{ knot}$ ($12\text{ jam}$ lebih cepat) dan konsumsi $2{,}5\text{ ton/jam}$, kapal menghemat $30\text{ ton}$ bahan bakar per pelayaran. Latihan: hitung penghematan untuk 12 pelayaran pulang-pergi dalam setahun.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi tanpa efek arus laut/angin sakal.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan geometri bola dengan efisiensi ekonomi transportasi.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan kecepatan dalam km/jam saat membagi jarak dalam mil laut (NM).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Menaksir waktu tempuh</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui jarak dan kecepatan kapal; Contoh jarak 900 mil laut; Memeriksa jam; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir waktu tempuh sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Menaksir Waktu Tempuh dan Efek Zona Waktu</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan perhitungan jarak bola dengan kecepatan jelajah (knot/km per jam), angin/arus sederhana, dan perubahan zona waktu UTC.</p>
   <details>
-  <summary><h3>A. Jarak dan kecepatan kapal</h3></summary>
-
+  <summary><h3>A. Menghitung waktu tempuh dasar dari jarak dan kecepatan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung waktu tempuh dasar dari jarak dan kecepatan&rdquo; dalam rangkaian Menaksir Waktu Tempuh dan Efek Zona Waktu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak dan kecepatan kapal secara tepat dalam rangkaian menaksir waktu tempuh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jarak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jarak dalam menaksir waktu tempuh</li>
-    <li>Pokok kecepatan kapal pada subbab ini</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jarak dan kecepatan kapal dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Unsur istilah yang menyusunnya (jarak; kecepatan kapal) diurai lebih dulu, sebab kekeliruan pada menaksir waktu tempuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jarak dan kecepatan kapal bertumpu pada pakem cabang ini: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jarak dan kecepatan kapal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir waktu tempuh diambil kasus yang memuat jarak, lalu jarak dan kecepatan kapal dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jarak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jarak dan kecepatan kapal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir waktu tempuh. Ruang subbab berikutnya ("Contoh jarak 900 mil laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jarak dan kecepatan kapal meletakkan bekal bagi seluruh rangkaian menaksir waktu tempuh. Ke depan, hasilnya diteruskan ke "Contoh jarak 900 mil laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menaksir waktu tempuh dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada jarak dan kecepatan kapal, kekeliruan khas pembaca adalah tertukar antara jarak dan kecepatan kapal, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengonversi jarak lingkaran besar (NM atau km) menjadi estimasi durasi perjalanan (ETA) dalam jam dan menit.</p>
+  <h4>Poin bahasan</h4><p>Rumus $t = d/v$ dengan keseragaman satuan NM–knot atau km–km/jam; konversi desimal jam ke jam:menit.</p>
+  <h4>Definisi &amp; notasi</h4><p>$1\text{ knot} = 1\text{ NM/jam} = 1{,}852\text{ km/jam}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bulatkan durasi akhir ke menit terdekat; simpan desimal penuh di langkah antara [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jarak London–New York $3.008\text{ NM}$ pada laju jelajah $480\text{ knot}$ memberi waktu terbang dasar $6{,}267\text{ jam} = 6\text{ jam } 16\text{ menit}$. Latihan: hitung waktu tempuh kapal $16\text{ knot}$ untuk jarak Jakarta–Denpasar ($520\text{ NM}$).</p>
+  <h4>Batas Cakupan</h4><p>Belum memperhitungkan waktu lepas landas/pendaratan atau angin.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan perhitungan jadwal pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengonversi $6{,}27\text{ jam}$ menjadi $6\text{ jam } 27\text{ menit}$ alih-alih $6\text{ jam } 16\text{ menit}$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh jarak 900 mil laut</h3></summary>
-
+  <summary><h3>B. Koreksi waktu tempuh akibat angin belakang atau angin sakal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Koreksi waktu tempuh akibat angin belakang atau angin sakal&rdquo; dalam rangkaian Menaksir Waktu Tempuh dan Efek Zona Waktu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh jarak 900 mil laut secara tepat dalam rangkaian menaksir waktu tempuh. Pada akhir subbab, pembaca sanggup membedakan contoh jarak 900 mil laut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir waktu tempuh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh jarak 900 mil laut dalam menaksir waktu tempuh</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh jarak 900 mil laut, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (contoh jarak 900 mil laut) diurai lebih dulu, sebab kekeliruan pada menaksir waktu tempuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh jarak 900 mil laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh jarak 900 mil laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir waktu tempuh yang memuat contoh jarak 900 mil laut: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada contoh jarak 900 mil laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh jarak 900 mil laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh jarak 900 mil laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir waktu tempuh. Ruang subbab sebelumnya ("Jarak dan kecepatan kapal") dan subbab berikutnya ("Memeriksa jam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak dan kecepatan kapal" sebagai bekal masuk; tanpa bekal itu, contoh jarak 900 mil laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh jarak 900 mil laut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung kecepatan gerak terhadap tanah (ground speed) saat ada komponen angin searah atau berlawanan lintasan.</p>
+  <h4>Poin bahasan</h4><p>Model 1D: $v_g = v_a + v_w$ (ekor/tailwind) atau $v_g = v_a - v_w$ (sakal/headwind).</p>
+  <h4>Definisi &amp; notasi</h4><p>$t_{\text{aktual}} = \frac{d}{v_a + v_{w,\parallel}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhatikan efek asimetri: waktu yang hilang akibat angin sakal selalu lebih besar daripada waktu yang dihemat angin ekor yang sama [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jarak $3.000\text{ NM}$ pada laju udara $500\text{ knot}$: tanpa angin $6{,}00\text{ jam}$; dengan angin ekor $+50\text{ knot}$ menjadi $5{,}45\text{ jam}$ ($-33\text{ mnt}$); dengan angin sakal $-50\text{ knot}$ menjadi $6{,}67\text{ jam}$ ($+40\text{ mnt}$). Latihan: hitung waktu total pulang-pergi saat ada angin tetap $50\text{ knot}$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya komponen angin sejajar lintasan; angin silang (crosswind) memerlukan vektor segitiga angin.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan selisih durasi penerbangan Barat ke Timur vs Timur ke Barat.</p>
+  <h4>Kesalahan umum</h4><p>Mengira angin $+50\text{ knot}$ dan $-50\text{ knot}$ saling meniadakan waktu tempuh pulang-pergi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa jam</h3></summary>
-
+  <summary><h3>C. Menghitung waktu tiba lokal memakai UTC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung waktu tiba lokal memakai UTC&rdquo; dalam rangkaian Menaksir Waktu Tempuh dan Efek Zona Waktu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jam secara tepat dalam rangkaian menaksir waktu tempuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa jam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jam dalam menaksir waktu tempuh</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jam sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — memeriksa jam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir waktu tempuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jam diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jam dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada memeriksa jam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir waktu tempuh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh jarak 900 mil laut") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh jarak 900 mil laut" sebagai bekal masuk; tanpa bekal itu, memeriksa jam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jam sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memisahkan durasi terbang fisik dari loncatan zona waktu lokal dan penyeberangan garis tanggal.</p>
+  <h4>Poin bahasan</h4><p>Ubah waktu berangkat lokal ke UTC, tambahkan durasi terbang $t$, lalu konversi UTC tiba ke zona waktu tujuan.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\text{UTC} = \text{Lokal} - \text{Offset}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan UTC sebagai patokan tunggal agar tidak bingung dengan tanda plus/minus saat menyeberangi garis tanggal [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Terbang dari Jakarta (UTC+7) pukul 23.00 menuju Tokyo (UTC+9) berdurasi $7\text{ jam } 15\text{ menit}$: berangkat 16.00 UTC, tiba 23.15 UTC, setara pukul 08.15 waktu Tokyo keesokan harinya. Latihan: hitung waktu tiba lokal penerbangan Tokyo–San Francisco (UTC-8) selama $9\text{ jam } 30\text{ menit}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memasukkan perubahan musiman Daylight Saving Time (DST) kecuali disebutkan.</p>
+  <h4>Keterkaitan</h4><p>Sangat berguna pada studi kasus penerbangan antarbenua Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan selisih zona waktu langsung tanpa membedakan arah Timur vs Barat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Waktu matahari lokal dari selisih bujur</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Waktu matahari lokal dari selisih bujur&rdquo; dalam rangkaian Menaksir Waktu Tempuh dan Efek Zona Waktu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir waktu tempuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir waktu tempuh</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir waktu tempuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir waktu tempuh yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir waktu tempuh. Ruang subbab sebelumnya ("Memeriksa jam") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jam" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami hubungan historis bahwa setiap $15^\circ$ bujur setara dengan $1\text{ jam}$ ($4\text{ menit per derajat}$).</p>
+  <h4>Poin bahasan</h4><p>Pergeseran jam matahari murni $\Delta t_{\text{bujur}} = \Delta\lambda / 15^\circ$ jam.</p>
+  <h4>Definisi &amp; notasi</h4><p>$15^\circ = 1\text{ jam}$; $1^\circ = 4\text{ menit}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan selisih bujur dengan zona waktu resmi untuk memahami mengapa waktu lokal kadang mendahului/tertinggal dari matahari [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Beda bujur Banda Aceh ($95{,}32^\circ\text{ T}$) dan Jayapura ($140{,}72^\circ\text{ T}$) adalah $45{,}40^\circ$, setara $3\text{ jam } 2\text{ menit}$ waktu matahari (resmi WIB vs WIT = $2\text{ jam}$). Latihan: hitung selisih waktu matahari antara London dan New York.</p>
+  <h4>Batas Cakupan</h4><p>Jembatan konseptual menuju sudut waktu matahari (Buku 24).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan akhir Bab 15 dengan tema astronomi Buku 24.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan $15^\circ$ bujur pada lintang tinggi sebagai batas zona jarak tempuh tetap.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat</h3></summary>
-
+  <summary><h3>E. Cadangan bahan bakar dan penentuan titik kembali aman</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Cadangan bahan bakar dan penentuan titik kembali aman&rdquo; dalam rangkaian Menaksir Waktu Tempuh dan Efek Zona Waktu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menaksir waktu tempuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menaksir waktu tempuh</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir waktu tempuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir waktu tempuh diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir waktu tempuh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir waktu tempuh untuk dipakai pada bab berikutnya, "Gabungan navigasi dan geometri sferis". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menaksir waktu tempuh dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung Point of No Return (PNR) yaitu jarak maksimum sepanjang rute agar pesawat masih mampu pulang jika cuaca tujuan tertutup.</p>
+  <h4>Poin bahasan</h4><p>Rumus PNR 1D dengan laju keluar $v_{\text{out}}$ dan pulang $v_{\text{home}}$: $d_{\text{PNR}} = T_{\text{fuel}} \cdot \frac{v_{\text{out}} v_{\text{home}}}{v_{\text{out}} + v_{\text{home}}}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$T_{\text{fuel}}$ adalah durasi bahan bakar aman tanpa cadangan akhir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $v_{\text{out}}$ dan $v_{\text{home}}$ memakai koreksi angin Subbab B sebelum memasukkan ke rumus PNR [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika bahan bakar aman $8\text{ jam}$, laju keluar $450\text{ knot}$ (angin sakal), dan pulang $550\text{ knot}$ (angin ekor): $d_{\text{PNR}} = 8\cdot\frac{450\cdot 550}{1000} = 1.980\text{ NM}$. Latihan: hitung $d_{\text{PNR}}$ saat tidak ada angin.</p>
+  <h4>Batas Cakupan</h4><p>Model perencanaan konseptual, bukan standar regulasi ETOPS penerbangan sipil.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan aplikasi nyata dari kecepatan efektif Subbab B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap PNR selalu berada tepat di setengah jarak total meskipun ada angin kencang.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Gabungan navigasi dan geometri sferis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui memecah lintasan menjadi segitiga; Contoh persinggahan; Memeriksa total jarak; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan navigasi dan geometri sferis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Gabungan Navigasi dan Geometri Sferis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan rumus navigasi praktis dengan teorema inti geometri sferis Buku 20 seperti luas segitiga bola, sudut sferis, dan aturan Napier.</p>
   <details>
-  <summary><h3>A. Memecah lintasan menjadi segitiga</h3></summary>
-
+  <summary><h3>A. Menentukan titik potong dua lintasan lingkaran besar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menentukan titik potong dua lintasan lingkaran besar&rdquo; dalam rangkaian Gabungan Navigasi dan Geometri Sferis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memecah lintasan menjadi segitiga secara tepat dalam rangkaian gabungan navigasi dan geometri sferis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memecah lintasan menjadi segitiga dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memecah lintasan menjadi segitiga dalam gabungan navigasi dan geometri sferis</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memecah lintasan menjadi segitiga, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (memecah lintasan menjadi segitiga) diurai lebih dulu, sebab kekeliruan pada gabungan navigasi dan geometri sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memecah lintasan menjadi segitiga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memecah lintasan menjadi segitiga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan navigasi dan geometri sferis yang memuat memecah lintasan menjadi segitiga: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada memecah lintasan menjadi segitiga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memecah lintasan menjadi segitiga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memecah lintasan menjadi segitiga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan navigasi dan geometri sferis. Ruang subbab berikutnya ("Contoh persinggahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memecah lintasan menjadi segitiga meletakkan bekal bagi seluruh rangkaian gabungan navigasi dan geometri sferis. Ke depan, hasilnya diteruskan ke "Contoh persinggahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memecah lintasan menjadi segitiga ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menemukan koordinat pertemuan dua rute kapal/pesawat menggunakan produk silang vektor normal kedua bidang lingkaran besar.</p>
+  <h4>Poin bahasan</h4><p>Setiap lingkaran besar didefinisikan oleh normal $\vec{n}_i = \hat{r}_{i1}\times\hat{r}_{i2}$; perpotongan berada di $\pm(\vec{n}_1\times\vec{n}_2)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\vec{p} = \frac{\vec{n}_1\times\vec{n}_2}{\|\vec{n}_1\times\vec{n}_2\|}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kedua titik antipodal $\pm\vec{p}$ dan pilih yang jatuh di antara rentang rute kedua kapal [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Persimpangan antara ekuator ($\vec{n}_1=(0,0,1)$) dan meridian Greenwich ($\vec{n}_2=(0,1,0)$) menghasilkan $\pm(1,0,0)$ yaitu ($0^\circ, 0^\circ$) dan ($0^\circ, 180^\circ$). Latihan: jelaskan langkah memilih satu titik yang relevan bagi rute Atlantik.</p>
+  <h4>Batas Cakupan</h4><p>Hanya geometri bola tanpa penjadwalan waktu temu (timing).</p>
+  <h4>Keterkaitan</h4><p>Memperluas penggunaan vektor 3D Bab 2/E dan 10/A.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memeriksa kedua tanda $\pm$ sehingga memilih titik antipoda di sisi lain bumi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh persinggahan</h3></summary>
-
+  <summary><h3>B. Jarak tegak lurus terpendek dari titik ke rute (cross-track)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Jarak tegak lurus terpendek dari titik ke rute (cross-track)&rdquo; dalam rangkaian Gabungan Navigasi dan Geometri Sferis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh persinggahan secara tepat dalam rangkaian gabungan navigasi dan geometri sferis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh persinggahan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh persinggahan dalam gabungan navigasi dan geometri sferis</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh persinggahan dipahami mengikuti pakem cabang Trigonometri — sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — contoh persinggahan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan navigasi dan geometri sferis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh persinggahan bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh persinggahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan navigasi dan geometri sferis diambil kasus yang memuat contoh persinggahan, lalu contoh persinggahan dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh persinggahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh persinggahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan navigasi dan geometri sferis. Ruang subbab sebelumnya ("Memecah lintasan menjadi segitiga") dan subbab berikutnya ("Memeriksa total jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memecah lintasan menjadi segitiga" sebagai bekal masuk; tanpa bekal itu, contoh persinggahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa total jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gabungan navigasi dan geometri sferis dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh persinggahan, kekeliruan khas pembaca adalah tertukar antara contoh persinggahan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung seberapa jauh penyimpangan kapal $C$ keluar dari jalur ortodrom resmi $AB$ (cross-track distance).</p>
+  <h4>Poin bahasan</h4><p>Rumus sferis: $d_{xt} = R\arcsin(\sin\delta_{AC}\sin(\theta_{AC}-\theta_{AB}))$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tanda $+$ berarti menyimpang ke kanan jalur, tanda $-$ ke kiri jalur.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung jarak dan haluan awal $A\to C$ serta haluan awal $A\to B$, lalu evaluasi $d_{xt}$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika kapal menempuh $200\text{ km}$ dari $A$ pada arah yang melenceng $5^\circ$ ke kanan jalur resmi, cross-track distance kira-kira $200\sin 5^\circ\approx 17{,}4\text{ km}$. Latihan: hitung $d_{xt}$ eksak untuk deviasi $10^\circ$ sejauh $1.000\text{ km}$.</p>
+  <h4>Batas Cakupan</h4><p>Pendekatan bola sempurna $R=6.371\text{ km}$.</p>
+  <h4>Keterkaitan</h4><p>Digunakan bersama along-track distance pada kendali autopilot.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan tanda selisih sudut sehingga tidak tahu apakah penyimpangan ke kiri atau ke kanan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa total jarak</h3></summary>
-
+  <summary><h3>C. Menghitung luas wilayah pencarian laut berbentuk segitiga bola</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung luas wilayah pencarian laut berbentuk segitiga bola&rdquo; dalam rangkaian Gabungan Navigasi dan Geometri Sferis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa total jarak secara tepat dalam rangkaian gabungan navigasi dan geometri sferis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa total jarak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa total jarak dalam gabungan navigasi dan geometri sferis</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa total jarak, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (memeriksa total jarak) diurai lebih dulu, sebab kekeliruan pada gabungan navigasi dan geometri sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa total jarak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa total jarak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan navigasi dan geometri sferis yang memuat memeriksa total jarak: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada memeriksa total jarak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa total jarak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa total jarak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan navigasi dan geometri sferis. Ruang subbab sebelumnya ("Contoh persinggahan") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh persinggahan" sebagai bekal masuk; tanpa bekal itu, memeriksa total jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa total jarak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan sin x = a: x = (-1)^k arcsin a + k pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan rumus ekses sferis Girard ($L=R^2 E$) untuk menghitung luas zona SAR dari tiga titik koordinat kapal/pesawat.</p>
+  <h4>Poin bahasan</h4><p>Hitung ketiga sudut interior segitiga bola dari selisih bantalan awal tiap sisi; ekses $E = (A+B+C-180^\circ)_{\text{rad}}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$L_{\text{SAR}} = R^2 (A+B+C-\pi)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan sudut $A,B,C$ berada di dalam segitiga sferis dan ekses $E \gt 0$ sebelum mengalikan $R^2$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah segitiga besar dengan sudut $90^\circ, 90^\circ, 90^\circ$ (seperdelapan permukaan bola) memiliki $E=\pi/2$, sehingga luasnya $\frac{\pi}{2}(6371)^2\approx 63{,}75\times 10^6\text{ km}^2$. Latihan: hitung luas segitiga sferis dengan jumlah sudut $182^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Menghubungkan secara ringan ke teorema luas Buku 20.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan aplikasi nyata dari kelebihan sudut $180^\circ$ pada permukaan bola.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rumus luas segitiga datar $\frac{1}{2}ab\sin C$ pada segitiga laut bersisi ribuan kilometer.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Menghitung keliling lingkaran jangkauan (range ring)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung keliling lingkaran jangkauan (range ring)&rdquo; dalam rangkaian Gabungan Navigasi dan Geometri Sferis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian gabungan navigasi dan geometri sferis. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan navigasi dan geometri sferis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam gabungan navigasi dan geometri sferis</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan navigasi dan geometri sferis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan navigasi dan geometri sferis yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan navigasi dan geometri sferis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa total jarak") dan subbab berikutnya ("Menyusun koordinat lintang bujur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa total jarak" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun koordinat lintang bujur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan keliling sebenarnya lingkaran berjari-jari sudut $\delta$ di atas bumi (contoh jangkauan pesawat $5.000\text{ km}$).</p>
+  <h4>Poin bahasan</h4><p>Karena melengkung di atas bola, kelilingnya lebih kecil daripada $2\pi d$ datar yaitu $2\pi R\sin\delta$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$K(\delta) = 2\pi R\sin(d/R) \lt 2\pi d$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung sudut jangkauan $\delta=d/R$ lalu kalikan $2\pi R\sin\delta$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk jangkauan sejauh seperempat keliling bumi ($d=10.007\text{ km}$, $\delta=90^\circ$), keliling lingkaran jangkauan adalah tepat satu keliling ekuator $40.030\text{ km}$ (jauh lebih kecil daripada $2\pi(10007)=62.876\text{ km}$!). Latihan: hitung keliling jangkauan untuk $d=2.000\text{ km}$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya geometri jangkauan bola murni.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan perbedaan geometri bola vs bidang datar.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung keliling jangkauan radar global dengan rumus datar $2\pi d$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusun koordinat lintang bujur</h3></summary>
-
+  <summary><h3>E. Hubungan sudut pertemuan dua meridian dengan selisih bujur</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Hubungan sudut pertemuan dua meridian dengan selisih bujur&rdquo; dalam rangkaian Gabungan Navigasi dan Geometri Sferis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun koordinat lintang bujur secara tepat dalam rangkaian gabungan navigasi dan geometri sferis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun koordinat lintang bujur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun koordinat lintang bujur dalam gabungan navigasi dan geometri sferis</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun koordinat lintang bujur sebagaimana dirumuskan pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — menyusun koordinat lintang bujur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan navigasi dan geometri sferis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun koordinat lintang bujur diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun koordinat lintang bujur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun koordinat lintang bujur dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada menyusun koordinat lintang bujur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun koordinat lintang bujur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun koordinat lintang bujur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan navigasi dan geometri sferis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa arah lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menyusun koordinat lintang bujur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun koordinat lintang bujur sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun koordinat lintang bujur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan navigasi dan geometri sferis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memastikan bahwa sudut antara dua lintasan meridian di kutub tepat sama dengan selisih bujur $\Delta\lambda$, dan tegak lurus di ekuator.</p>
+  <h4>Poin bahasan</h4><p>Sifat ortogonal jaringan koordinat lintang–bujur di seluruh bumi non-kutub.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sudut di Kutub Utara $= |\Delta\lambda|$; sudut potong paralel–meridian $= 90^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan sifat ini sebagai uji logika geometri dasar ketika menyusun sketsa segitiga kutub [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua pesawat yang terbang lurus ke Utara dari ($0^\circ, 10^\circ\text{ T}$) dan ($0^\circ, 40^\circ\text{ T}$) bertemu di Kutub Utara dengan sudut $30^\circ$. Latihan: jelaskan mengapa segitiga ini memiliki jumlah sudut $90^\circ+90^\circ+30^\circ=210^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Konsep fundamental bola bumi.</p>
+  <h4>Keterkaitan</h4><p>Jembatan transisi menuju bola langit pada Buku 24.</p>
+  <h4>Kesalahan umum</h4><p>Mengira sudut pertemuan dua meridian di kutub selalu bernilai nol.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa arah lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah lintasan secara tepat dalam rangkaian gabungan navigasi dan geometri sferis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa arah lintasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah lintasan dalam gabungan navigasi dan geometri sferis</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa arah lintasan sebagaimana dirumuskan pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (memeriksa arah lintasan) diurai lebih dulu, sebab kekeliruan pada gabungan navigasi dan geometri sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa arah lintasan diringkas oleh pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa arah lintasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa arah lintasan dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada memeriksa arah lintasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa arah lintasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa arah lintasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan navigasi dan geometri sferis. Ruang subbab sebelumnya ("Menyusun koordinat lintang bujur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun koordinat lintang bujur" sebagai bekal masuk; tanpa bekal itu, memeriksa arah lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan navigasi dan geometri sferis untuk dipakai pada bab berikutnya, "Pemeriksaan rencana lintasan". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa arah lintasan sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Pemeriksaan rencana lintasan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui memeriksa jarak dua cara; Contoh hasil jarak; Memeriksa selisih; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pemeriksaan rencana lintasan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Protokol Pemeriksaan Rencana Lintasan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merumuskan 5 gerbang verifikasi independen guna menjamin setiap perhitungan jarak, haluan, waypoint, dan ETA bebas kesalahan tanda, satuan, maupun logika.</p>
   <details>
-  <summary><h3>A. Memeriksa jarak dua cara</h3></summary>
-
+  <summary><h3>A. Uji batas jarak $0 \le d \le \pi R$ dan simetri</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Uji batas jarak $0 \le d \le \pi R$ dan simetri&rdquo; dalam rangkaian Protokol Pemeriksaan Rencana Lintasan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak dua cara secara tepat dalam rangkaian pemeriksaan rencana lintasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jarak dua cara — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dua cara dalam pemeriksaan rencana lintasan</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jarak dua cara sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — memeriksa jarak dua cara — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan rencana lintasan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jarak dua cara diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jarak dua cara pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jarak dua cara dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada memeriksa jarak dua cara, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jarak dua cara yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jarak dua cara dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pemeriksaan rencana lintasan. Ruang subbab berikutnya ("Contoh hasil jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memeriksa jarak dua cara meletakkan bekal bagi seluruh rangkaian pemeriksaan rencana lintasan. Ke depan, hasilnya diteruskan ke "Contoh hasil jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jarak dua cara sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan jarak tidak bernilai negatif, tidak melebihi $20.015\text{ km}$ ($10.800\text{ NM}$), dan sama saat titik dibalik.</p>
+  <h4>Poin bahasan</h4><p>Cek $d(A,B) = d(B,A)$; cek $d(A,A)=0$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas atas bumi: $\pi R \approx 20.015{,}09\text{ km}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tolak langsung setiap angka jarak yang melampaui setengah keliling bumi [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika jarak antara dua kota keluar $24.500\text{ km}$, pasti ada kesalahan satuan radian atau normalisasi $\Delta\lambda$. Latihan: identifikasi penyebab tiga hasil jarak mustahil.</p>
+  <h4>Batas Cakupan</h4><p>Hanya uji batas awal.</p>
+  <h4>Keterkaitan</h4><p>Gerbang pertama protokol audit rencana rute.</p>
+  <h4>Kesalahan umum</h4><p>Mengira jarak maksimum antar dua tempat di bumi adalah keliling penuh $40.030\text{ km}$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh hasil jarak</h3></summary>
-
+  <summary><h3>B. Verifikasi silang jarak antara haversine dan vektor 3D</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Verifikasi silang jarak antara haversine dan vektor 3D&rdquo; dalam rangkaian Protokol Pemeriksaan Rencana Lintasan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh hasil jarak secara tepat dalam rangkaian pemeriksaan rencana lintasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh hasil jarak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh hasil jarak dalam pemeriksaan rencana lintasan</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh hasil jarak, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — contoh hasil jarak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemeriksaan rencana lintasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh hasil jarak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh hasil jarak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan rencana lintasan yang memuat contoh hasil jarak: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada contoh hasil jarak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh hasil jarak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh hasil jarak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemeriksaan rencana lintasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa jarak dua cara") dan subbab berikutnya ("Memeriksa selisih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jarak dua cara" sebagai bekal masuk; tanpa bekal itu, contoh hasil jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan hasil jarak haversine terhadap metode produk titik $\arccos(\hat{r}_1\cdot\hat{r}_2)$ dalam toleransi $0{,}1\%$.</p>
+  <h4>Poin bahasan</h4><p>Dua formulasi berbeda menangkap galat ketik pada salah satu rumus.</p>
+  <h4>Definisi &amp; notasi</h4><p>$|d_{\text{hav}} - d_{\text{dot}}| \le 0{,}5\text{ km}$ untuk rute antarbenua.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan haversine sebagai metode utama dan produk titik sebagai pemeriksa akhir [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rute Jakarta–Tokyo: keduanya menghasilkan $\approx 5.784\text{ km}$ dengan selisih kurang dari $0{,}1\text{ km}$. Latihan: jalankan uji silang untuk rute London–New York.</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan jari-jari bola yang identik ($R=6.371\text{ km}$).</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan metode Bab 4/B dan 4/D.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan $R=6.371$ pada satu rumus dan $R=6.378$ pada rumus lain lalu panik melihat selisih.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa selisih</h3></summary>
-
+  <summary><h3>C. Uji invarian Clairaut pada pasangan haluan awal–akhir</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Uji invarian Clairaut pada pasangan haluan awal–akhir&rdquo; dalam rangkaian Protokol Pemeriksaan Rencana Lintasan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih secara tepat dalam rangkaian pemeriksaan rencana lintasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa selisih tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih dalam pemeriksaan rencana lintasan</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa selisih dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (memeriksa selisih) diurai lebih dulu, sebab kekeliruan pada pemeriksaan rencana lintasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa selisih bertumpu pada pakem cabang ini: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa selisih dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan rencana lintasan diambil kasus yang memuat memeriksa selisih, lalu memeriksa selisih dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa selisih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa selisih harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pemeriksaan rencana lintasan. Ruang subbab sebelumnya ("Contoh hasil jarak") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh hasil jarak" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan pemeriksaan rencana lintasan dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa selisih, kekeliruan khas pembaca adalah tertukar antara memeriksa selisih dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi keakuratan kedua haluan sekaligus memakai persamaan $\cos\phi_1\sin\theta_i = \cos\phi_2\sin\theta_f$.</p>
+  <h4>Poin bahasan</h4><p>Sensitif terhadap kesalahan tanda $\Delta\lambda$, salah urutan argumen `atan2`, dan salah konversi derajat/radian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Residu $|\cos\phi_1\sin\theta_i - \cos\phi_2\sin\theta_f| \lt 0{,}001$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu cantumkan baris 'Cek Clairaut:' di bawah setiap pasangan haluan awal dan akhir [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada London–New York ($\phi_1=51{,}51^\circ, \theta_i=288{,}3^\circ, \phi_2=40{,}71^\circ, \theta_f=231{,}2^\circ$): $K_1\approx -0{,}5909$ dan $K_2\approx -0{,}6029$ (selisih karena pembulatan $0{,}1^\circ$ sudut — cek ulang presisi penuh memberi $-0{,}5914$ vs $-0{,}5914$!). Latihan: audit dua pasangan haluan Bab 13.</p>
+  <h4>Batas Cakupan</h4><p>Uji ini tidak membedakan arah utara vs selatan pada $\cos\theta$; tetap periksa kuadran secara visual.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 6/D.</p>
+  <h4>Kesalahan umum</h4><p>Meloloskan residu besar $0{,}05$ tanpa mengecek ulang ketepatan sudut.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Uji penjumlahan jarak waypoint dan batas loxodrom</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Uji penjumlahan jarak waypoint dan batas loxodrom&rdquo; dalam rangkaian Protokol Pemeriksaan Rencana Lintasan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian pemeriksaan rencana lintasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam pemeriksaan rencana lintasan</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemeriksaan rencana lintasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan rencana lintasan yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pemeriksaan rencana lintasan. Ruang subbab sebelumnya ("Memeriksa selisih") dan subbab berikutnya ("Memeriksa arah lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa selisih" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan jumlah panjang seluruh segmen waypoint selalu sedikit di atas $d_O$ dan di bawah $d_L$.</p>
+  <h4>Poin bahasan</h4><p>Ketaksamaan wajib: $d_O \le \sum d_{\text{segmen}} \le d_L$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selisih ideal untuk 6–10 waypoint hanya sekitar $0{,}05\%\text{–}0{,}3\%$ di atas $d_O$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika jumlah jarak segmen lebih kecil daripada $d_O$, pasti terdapat kesalahan koordinat waypoint [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rute $5.570\text{ km}$ yang dibagi 6 segmen, total jarak segmen harus berada di kisaran $5.571\text{–}5.580\text{ km}$. Latihan: periksa tabel waypoint yang memberikan jumlah lebih kecil daripada ortodrom.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada bola sempurna.</p>
+  <h4>Keterkaitan</h4><p>Pengaman kualitas tabel rute Bab 10/E.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung panjang segmen memakai interpolasi linear alih-alih busur bola.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa arah lintasan</h3></summary>
-
+  <summary><h3>E. Daftar periksa akhir keselamatan dan akurasi navigasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Daftar periksa akhir keselamatan dan akurasi navigasi&rdquo; dalam rangkaian Protokol Pemeriksaan Rencana Lintasan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah lintasan secara tepat dalam rangkaian pemeriksaan rencana lintasan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa arah lintasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah lintasan dalam pemeriksaan rencana lintasan</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa arah lintasan dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — memeriksa arah lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan rencana lintasan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa arah lintasan bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa arah lintasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan rencana lintasan diambil kasus yang memuat memeriksa arah lintasan, lalu memeriksa arah lintasan dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa arah lintasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa arah lintasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pemeriksaan rencana lintasan. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa arah lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemeriksaan rencana lintasan untuk dipakai pada bab berikutnya, "Kajian kasus penerbangan antarbenua". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan pemeriksaan rencana lintasan dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyatukan seluruh verifikasi menjadi 5 centang wajib sebelum menyerahkan rencana rute.</p>
+  <h4>Poin bahasan</h4><p>5 centang: (1) Tanda U/S/T/B & $\Delta\lambda$, (2) Batas jarak, (3) Uji silang haversine/vektor, (4) Cek Clairaut, (5) Cek UTC/zona waktu & batas es.</p>
+  <h4>Definisi &amp; notasi</h4><p>Semua 5 centang wajib Lulus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tampilkan tabel audit 5 baris di akhir dokumen rencana pelayaran/penerbangan [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebelum digunakan pada kajian kasus Bab 18, setiap rute wajib lulus seluruh 5 gerbang ini dengan catatan toleransi model bola ($0{,}5\%$). Latihan: jalankan daftar periksa 5 baris pada satu rute domestik.</p>
+  <h4>Batas Cakupan</h4><p>Catatan: rencana riil wajib menggunakan perangkat navigasi bersertifikat & data cuaca resmi.</p>
+  <h4>Keterkaitan</h4><p>Pintu mutu akhir sebelum kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan satu rumus saja tanpa uji silang saat merencanakan rute antarbenua.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus penerbangan antarbenua</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui membaca dua bandara; Menyusun lintasan lingkaran besar; Memeriksa jarak dan arah; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus penerbangan antarbenua sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Kajian Kasus Penerbangan Antarbenua</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup mengintegrasikan seluruh keterampilan navigasi lingkaran besar—koordinat, jarak haversine, bantalan awal/akhir, titik puncak, waypoint slerp, waktu tiba UTC, dan audit 5 gerbang—pada satu rute nyata.</p>
   <details>
-  <summary><h3>A. Membaca dua bandara</h3></summary>
-
+  <summary><h3>A. Penetapan rute dan koordinat bandara utama</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Penetapan rute dan koordinat bandara utama&rdquo; dalam rangkaian Kajian Kasus Penerbangan Antarbenua.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca dua bandara secara tepat dalam rangkaian kajian kasus penerbangan antarbenua. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca dua bandara dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca dua bandara dalam kajian kasus penerbangan antarbenua</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca dua bandara, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — membaca dua bandara — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus penerbangan antarbenua, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca dua bandara.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca dua bandara, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus penerbangan antarbenua yang memuat membaca dua bandara: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada membaca dua bandara baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca dua bandara diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca dua bandara, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus penerbangan antarbenua. Ruang subbab berikutnya ("Menyusun lintasan lingkaran besar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca dua bandara meletakkan bekal bagi seluruh rangkaian kajian kasus penerbangan antarbenua. Ke depan, hasilnya diteruskan ke "Menyusun lintasan lingkaran besar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca dua bandara ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan parameter awal penerbangan langsung lintas lintang menengah dari Jakarta (CGK) menuju Tokyo (HND).</p>
+  <h4>Poin bahasan</h4><p>Koordinat bertanda: CGK ($-6{,}1256^\circ, +106{,}6558^\circ$), HND ($+35{,}5494^\circ, +139{,}7798^\circ$); offset UTC+7 dan UTC+9.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selisih lintang $\Delta\phi=+41{,}6750^\circ$, selisih bujur $\Delta\lambda=+33{,}1240^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah seluruh koordinat ke radian presisi tinggi sebelum memulai perhitungan jarak dan haluan [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Kedua titik berada di belahan bujur Timur sehingga tidak melewati garis tanggal $\pm 180^\circ$, tetapi melintasi garis khatulistiwa dari selatan ke utara. Latihan: siapkan data serupa untuk rute Jakarta–London.</p>
+  <h4>Batas Cakupan</h4><p>Memakai koordinat referensi pusat bandara untuk pemodelan makro bola.</p>
+  <h4>Keterkaitan</h4><p>Membuka proyek puncak Buku 23.</p>
+  <h4>Kesalahan umum</h4><p>Memakai koordinat Jakarta Selatan sebagai positif $+6{,}13^\circ$ alih-alih negatif $-6{,}13^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyusun lintasan lingkaran besar</h3></summary>
-
+  <summary><h3>B. Menghitung jarak ortodrom vs loxodrom CGK–HND</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menghitung jarak ortodrom vs loxodrom CGK–HND&rdquo; dalam rangkaian Kajian Kasus Penerbangan Antarbenua.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun lintasan lingkaran besar secara tepat dalam rangkaian kajian kasus penerbangan antarbenua. Pada akhir subbab, pembaca sanggup membedakan menyusun lintasan lingkaran besar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus penerbangan antarbenua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun lintasan lingkaran besar dalam kajian kasus penerbangan antarbenua</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun lintasan lingkaran besar, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (menyusun lintasan lingkaran besar) diurai lebih dulu, sebab kekeliruan pada kajian kasus penerbangan antarbenua umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun lintasan lingkaran besar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun lintasan lingkaran besar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus penerbangan antarbenua yang memuat menyusun lintasan lingkaran besar: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada menyusun lintasan lingkaran besar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun lintasan lingkaran besar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun lintasan lingkaran besar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus penerbangan antarbenua. Ruang subbab sebelumnya ("Membaca dua bandara") dan subbab berikutnya ("Memeriksa jarak dan arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca dua bandara" sebagai bekal masuk; tanpa bekal itu, menyusun lintasan lingkaran besar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak dan arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun lintasan lingkaran besar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan jarak lingkaran besar ($d_O$) memakai haversine, memverifikasi dengan vektor 3D, serta membandingkannya terhadap loxodrom ($d_L$).</p>
+  <h4>Poin bahasan</h4><p>Evaluasi $a, \Delta\sigma, d_O$ dalam km dan NM; evaluasi meridional parts $\Delta\psi$ untuk $d_L$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model bumi bulat rata-rata $R=6.371\text{ km}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Laporkan kedua jarak, selisih km, dan persentase penghematan ortodrom [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil presisi penuh: $d_O\approx 5.784\text{ km}$ ($3.123\text{ NM}$); jarak loxodrom $d_L\approx 5.790\text{ km}$ ($3.126\text{ NM}$); ortodrom menghemat $\approx 6{,}5\text{ km}$ ($0{,}11\%$). Latihan: uji ulang nilai $d_O$ dengan produk titik vektor 3D.</p>
+  <h4>Batas Cakupan</h4><p>Belum memperhitungkan rute udara resmi (airways) atau deviasi cuaca.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 4 dan Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan penghematan jarak terlalu besar akibat mencampurkan satuan km dan NM.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa jarak dan arah</h3></summary>
-
+  <summary><h3>C. Menentukan haluan awal, haluan akhir, dan vertex</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menentukan haluan awal, haluan akhir, dan vertex&rdquo; dalam rangkaian Kajian Kasus Penerbangan Antarbenua.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak dan arah secara tepat dalam rangkaian kajian kasus penerbangan antarbenua. Pada akhir subbab, pembaca sanggup membedakan memeriksa jarak dari arah dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus penerbangan antarbenua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam kajian kasus penerbangan antarbenua</li>
-    <li>Pokok arah pada subbab ini</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jarak dan arah sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — memeriksa jarak; arah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus penerbangan antarbenua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jarak dan arah diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jarak dan arah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jarak dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada memeriksa jarak dan arah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jarak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jarak dan arah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus penerbangan antarbenua. Ruang subbab sebelumnya ("Menyusun lintasan lingkaran besar") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun lintasan lingkaran besar" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak dan arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jarak dan arah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa jarak dan arah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus penerbangan antarbenua. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung $\theta_i$, $\theta_f$, perubahan arah total, serta koordinat titik puncak (vertex) busur CGK–HND.</p>
+  <h4>Poin bahasan</h4><p>Evaluasi $\operatorname{atan2}$ untuk kedua arah, uji invarian Clairaut, dan cek apakah vertex berada di dalam segmen rute.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target: $\theta_i, \theta_f, \Delta\theta, \phi_v$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konfirmasi $\cos\phi_1\sin\theta_i = \cos\phi_2\sin\theta_f$ sebelum melanjutkan ke pembuatan waypoint [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Haluan awal dari CGK ke HND $\approx 034{,}3^\circ$ (Timur Laut); haluan tiba di HND $\approx 043{,}6^\circ$ (berbelok kanan $+9{,}3^\circ$). Karena kedua $\cos\theta \gt 0$, vertex utara ($\phi_v\approx 55{,}9^\circ\text{ U}$) berada di LUAR segmen rute (di utara Jepang). Latihan: hitung haluan awal rute pulang HND–CGK.</p>
+  <h4>Batas Cakupan</h4><p>Arah sejati (true heading), bukan track dengan koreksi angin silang.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 5, 6, dan 7.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan pesawat terbang melewati lintang $55{,}9^\circ\text{ U}$ tanpa mengecek tanda $\cos\theta_f$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <summary><h3>D. Menyusun tabel 5 waypoint sepanjang busur CGK–HND</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Menyusun tabel 5 waypoint sepanjang busur CGK–HND&rdquo; dalam rangkaian Kajian Kasus Penerbangan Antarbenua.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus penerbangan antarbenua. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun laporan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus penerbangan antarbenua</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun laporan dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — menyusun laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus penerbangan antarbenua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun laporan bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus penerbangan antarbenua diambil kasus yang memuat menyusun laporan, lalu menyusun laporan dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus penerbangan antarbenua dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa jarak dan arah") dan subbab berikutnya ("Mencatat jarak tempuh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jarak dan arah" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat jarak tempuh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kajian kasus penerbangan antarbenua dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun laporan, kekeliruan khas pembaca adalah tertukar antara menyusun laporan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membagi penerbangan menjadi 4 segmen seragam ($f=0; 0{,}25; 0{,}50; 0{,}75; 1{,}00$) memakai interpolasi slerp.</p>
+  <h4>Poin bahasan</h4><p>Menghitung koordinat 3 titik antara di atas Laut China Selatan dan Laut Filipina beserta jarak tiap segmen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak per segmen $\approx 1.446\text{ km}$ ($781\text{ NM}$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel 5 baris lengkap dengan lintang, bujur, jarak kumulatif, dan haluan awal segmen [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Titik tengah ($f=0{,}50$) jatuh di sekitar ($15{,}3^\circ\text{ U}, 121{,}5^\circ\text{ T}$) — dekat Manila, Filipina! Bandingkan dengan titik tengah rata-rata aritmetika ($14{,}7^\circ\text{ U}, 123{,}2^\circ\text{ T}$) yang meleset lebih dari $160\text{ km}$. Latihan: tambah dua waypoint antara lagi pada $f=0{,}125$ dan $0{,}875$.</p>
+  <h4>Batas Cakupan</h4><p>Ilustrasi geometris tanpa batas FIR (Flight Information Region).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 10/B dan 10/E.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rata-rata aritmetika lintang–bujur untuk membuat jadwal pelaporan posisi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat jarak tempuh</h3></summary>
-
+  <summary><h3>E. Estimasi waktu tempuh dan jadwal tiba UTC/lokal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Estimasi waktu tempuh dan jadwal tiba UTC/lokal&rdquo; dalam rangkaian Kajian Kasus Penerbangan Antarbenua.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat jarak tempuh secara tepat dalam rangkaian kajian kasus penerbangan antarbenua. Pada akhir subbab, pembaca sanggup membedakan mencatat jarak tempuh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus penerbangan antarbenua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat jarak tempuh dalam kajian kasus penerbangan antarbenua</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat jarak tempuh sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — mencatat jarak tempuh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus penerbangan antarbenua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat jarak tempuh diringkas oleh pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat jarak tempuh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat jarak tempuh dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada mencatat jarak tempuh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat jarak tempuh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat jarak tempuh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus penerbangan antarbenua dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat jarak tempuh kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 05. Trigonometri Sferis. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat jarak tempuh sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung jadwal penerbangan pulang-pergi dengan laju jelajah $480\text{ knot}$ serta asumsi angin musiman $40\text{ knot}$ dari Barat.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan perhitungan durasi terbang, konversi UTC, dan tampilan jam lokal Jakarta vs Tokyo.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ground speed CGK–HND (angin ekor komponen) vs HND–CGK (angin sakal).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tampilkan waktu berangkat lokal, UTC, durasi terbang, UTC tiba, dan waktu tiba lokal secara berdampingan [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Tanpa angin, durasi dasar $3.123/480\approx 6{,}51\text{ jam}$ ($6\text{ jam } 30\text{ menit}$). Tambahan $30\text{ menit}$ untuk naik/turun memberi blok waktu $\approx 7\text{ jam}$. Berangkat 23.00 WIB (16.00 UTC) $\to$ tiba 23.00 UTC = 08.00 JST keesokan harinya. Latihan: hitung jam tiba bila ada angin sakal $40\text{ knot}$ pada penerbangan pulang.</p>
+  <h4>Batas Cakupan</h4><p>Estimasi skenario pendidikan, bukan jadwal resmi maskapai.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan penuh Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Salah mengurangkan selisih zona waktu sehingga mengira pesawat tiba lebih awal daripada waktu berangkat.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Audit akhir 5 gerbang dan transisi ke Buku 24</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini membahas &ldquo;Audit akhir 5 gerbang dan transisi ke Buku 24&rdquo; dalam rangkaian Kajian Kasus Penerbangan Antarbenua.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjalankan daftar periksa Bab 17 pada seluruh hasil CGK–HND serta mengarahkan transisi estafet menuju Astronomi Sferis (Buku 24).</p>
+  <h4>Poin bahasan</h4><p>Rekapitulasi akhir: domain tanda benar, $d_O=5.784\text{ km} \lt d_L=5.790\text{ km}$, residu Clairaut nol, vertex teridentifikasi di luar rute, UTC akurat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Seluruh 5 gerbang Bab 17 berstatus Lulus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tutup laporan kasus dengan catatan batas model bola ($\pm 0{,}3\%$–$0{,}5\%$) dan peta jembatan menuju koordinat langit Buku 24 [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Seluruh perhitungan utama CGK–HND lulus 5 gerbang verifikasi. Estafet berikutnya beralih dari permukaan bumi (lintang–bujur geografis) ke bola langit (horizon–ekuator, sudut waktu, dan penentuan arah kiblat dengan matahari) pada Buku 24. Latihan akhir: ulangi seluruh alur Bab 18 untuk rute antarbenua pilihan sendiri.</p>
+  <h4>Batas Cakupan</h4><p>Menutup tuntas ruang lingkup Buku 23 (Navigasi Lingkaran Besar).</p>
+  <h4>Keterkaitan</h4><p>Jembatan akhir menuju penutup cabang Trigonometri (Buku 24).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan koordinat geografis bumi dan sudut waktu matahari secara campur aduk tanpa mengubah kerangka acuan.</p>
+  </details>
 </details>
+
+<h2>Daftar Pustaka</h2>
+<ol>
+<li><strong>[S1]</strong> Van Brummelen, G. (2013). <em>Heavenly Mathematics: The Forgotten Art of Spherical Trigonometry</em>. Princeton University Press. ISBN 978-0-691-14892-2.</li>
+<li><strong>[S2]</strong> Smart, W. M., &amp; Green, R. M. (1977). <em>Textbook on Spherical Astronomy</em> (ed. 6). Cambridge University Press. ISBN 978-0-521-29180-4.</li>
+<li><strong>[S3]</strong> Bowditch, N. (2019). <em>The American Practical Navigator</em> (Pub. No. 9, ed. 2019). National Geospatial-Intelligence Agency (NGA).</li>
+<li><strong>[S4]</strong> Sinnott, R. W. (1984). Virtues of the Haversine. <em>Sky and Telescope</em>, 68(2), 159.</li>
+<li><strong>[S5]</strong> Todhunter, I. (1886). <em>Spherical Trigonometry for the Use of Colleges and Schools</em> (ed. 5). Macmillan and Co.</li>
+<li><strong>[S6]</strong> Snyder, J. P. (1987). <em>Map Projections&mdash;A Working Manual</em> (USGS Professional Paper 1395). U.S. Government Printing Office.</li>
+</ol>
