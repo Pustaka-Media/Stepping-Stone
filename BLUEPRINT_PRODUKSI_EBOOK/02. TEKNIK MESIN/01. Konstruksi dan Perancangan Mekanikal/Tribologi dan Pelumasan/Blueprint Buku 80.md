@@ -2,5789 +2,1288 @@
 
 <h2>Daftar Bab Buku 80</h2>
 
-<p><strong>Batas Cakupan:</strong> Metode uji tribologi: pin-on-disk (ASTM G99), four-ball (ASTM D4172/D5183), uji Timken OK load; uji goresan dan block-on-ring tingkat pengantar; interpretasi hasil uji (wear scar, koefisien gesekan); standar pengujian pelumas; validasi pelumas terhadap aplikasi. TIDAK membahas perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas.</p>
+<p><strong>Bidang:</strong> 02. TEKNIK MESIN | <strong>Cabang:</strong> 01. Konstruksi dan Perancangan Mekanikal | <strong>Rumpun:</strong> Tribologi dan Pelumasan | <strong>Buku:</strong> 80</p>
+
+<p><strong>Batas Cakupan Buku:</strong> Buku ini membahas metode pengujian tribologi laboratorium standar: uji pin-on-disk (ASTM G99), persiapan spesimen dan kekasaran permukaan, interpretasi kurva gesekan dan mekanisme aus, uji four-ball anti-wear (ASTM D4172/D5183), uji four-ball extreme pressure (ASTM D2783/D2596), uji Timken OK load (ASTM D2782), pengantar block-on-ring (ASTM G77), uji goresan (scratch test), dan abrasi pasir (ASTM G65), pembacaan lembar data teknis pelumas (ISO VG, VI, D130, D892), statistik repeatability/reproducibility, desain eksperimen sederhana, kalibrasi serta keselamatan laboratorium, dan validasi pelumas terhadap aplikasi nyata. Buku ini secara tegas <strong>tidak</strong> membahas perancangan mekanis rig uji secara detail, tidak membahas uji komponen skala penuh industri, dan hanya menyinggung standar non-ASTM secara sekilas.</p>
+
+<p><strong>Daftar Rujukan Utama:</strong></p>
+<ul>
+<li>Stachowiak, G. W., &amp; Batchelor, A. W. (2013). <em>Engineering Tribology</em> (ed. ke-4). Butterworth-Heinemann. (Bab 2, 3, 8, &amp; 10-12).</li>
+<li>ASTM G99-17. <em>Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus</em>.</li>
+<li>ASTM D4172-20. <em>Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method)</em>.</li>
+<li>ASTM D2782-19. <em>Standard Test Method for Measurement of Extreme-Pressure Properties of Lubricating Fluids (Timken Method)</em>.</li>
+</ul>
+
 
 <details>
-<summary><h2>Bab 1: Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya; Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya; Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya; Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Dasar Pengujian Tribologi: Pin-on-Disk, Four-Ball, dan Timken</h2></summary>
+<p><strong>Catatan:</strong> Memperkenalkan peran uji laboratorium standar dalam mengukur gesekan, keausan, dan ketahanan tekanan ekstrem pelumas.</p>
   <details>
-  <summary><h3>A. Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Peran Uji Tribologi Laboratorium vs. Uji Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa uji rig standar dipakai untuk menyaring material dan pelumas secara cepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok metode Uji Pin-on-Disk menurut ASTM G99 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk metode Uji Pin-on-Disk menurut ASTM G99</li>
-    <li>Pokok geometri Pasangan Ujinya pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: diameter nominal (mm), modul atau diametral pitch, modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — metode Uji Pin-on-Disk menurut ASTM G99; geometri Pasangan Ujinya: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya diambil kasus yang memuat metode Uji Pin-on-Disk menurut ASTM G99, lalu metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data metode Uji Pin-on-Disk menurut ASTM G99 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Ke depan, hasilnya diteruskan ke "Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membedakan tujuan uji tribotester laboratorium (skala kecil, terkendali) dari validasi mesin lapangan.</p>
+  <h4>Poin bahasan</h4><p>Reproduksibilitas tinggi, biaya rendah, kontrol beban/suhu/kecepatan; keterbatasan replikasi kondisi penuh mesin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji tribologi mengukur dua keluaran inti: koefisien gesekan mu = F_t / F_n dan volume keausan V (mm^3) atau diameter bekas aus WSD (mm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan mekanisme keausan dominan pada aplikasi nyata. Langkah 2: pilih uji standar ASTM yang menyerupai kontak tersebut. Langkah 3: gunakan hasil untuk peringkat kandidat sebelum uji komponen penuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penyaringan 5 formula oli roda gigi memakai four-ball memakan 1 hari, dibanding 6 bulan uji gearbox penuh. Latihan: mengapa hasil uji lab tidak langsung menggantikan uji lapangan (kunci: geometri, suhu transien, dan kontaminasi nyata sulit ditiru penuh).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan mekanik rig uji detail maupun uji skala penuh industri.</p>
+  <h4>Keterkaitan</h4><p>Membuka rangkaian pengujian tribologi Buku 80. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan peringkat hasil uji laboratorium langsung dengan umur pakai komponen lapangan tanpa faktor korelasi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>B. Parameter Masukan Utama: Beban, Kecepatan, Suhu, dan Jarak</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan empat peubah kendali yang menentukan rezim pelumasan saat uji.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil metode Uji Pin-on-Disk menurut ASTM G99 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk metode Uji Pin-on-Disk menurut ASTM G99</li>
-    <li>Pokok geometri Pasangan Ujinya pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: rentang putaran operasi, faktor beban aplikasi, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — metode Uji Pin-on-Disk menurut ASTM G99; geometri Pasangan Ujinya: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya diambil kasus yang memuat metode Uji Pin-on-Disk menurut ASTM G99, lalu metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data metode Uji Pin-on-Disk menurut ASTM G99 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung kecepatan luncur linear v dan jarak tempuh luncur s pada tribotester rotasi.</p>
+  <h4>Poin bahasan</h4><p>Kecepatan putar n (rpm), radius jalur r_t (m), waktu uji t (menit), beban normal F_n (N).</p>
+  <h4>Definisi &amp; notasi</h4><p>v = 2 pi r_t n / 60 (m/s); s = 2 pi r_t n t (m).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: konversi radius jalur ke meter. Langkah 2: hitung kecepatan luncur v. Langkah 3: kalikan dengan durasi detik untuk jarak luncur total s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pin-on-disk pada r_t = 15 mm dan n = 300 rpm memiliki v = 0,471 m/s; selama 30 menit jarak tempuh total adalah 848,2 m. Latihan: hitung s bila r_t = 10 mm, n = 200 rpm, t = 30 menit (kunci: 377,0 m).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada tribotester gerak rotasi kontinu.</p>
+  <h4>Keterkaitan</h4><p>Dasar seluruh perhitungan laju keausan Bab 2-4. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Memakai diameter jalur (2 r_t) sebagai jari-jari sehingga kecepatan dan jarak luncur terhitung dua kali lipat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>C. Koefisien Gesekan (COF) dan Hukum Amontons-Coulomb</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung rasio gaya tangensial terhadap beban normal sepanjang pengujian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai metode Uji Pin-on-Disk menurut ASTM G99 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk metode Uji Pin-on-Disk menurut ASTM G99</li>
-    <li>Pokok geometri Pasangan Ujinya pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: margin terhadap batas izin, pengulangan hitung bila margin tipis, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — metode Uji Pin-on-Disk menurut ASTM G99; geometri Pasangan Ujinya: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya yang memuat metode Uji Pin-on-Disk menurut ASTM G99: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada metode Uji Pin-on-Disk menurut ASTM G99 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva Stribeck memetakan gesekan terhadap eta U per W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membedakan gesekan statik, kinetik awal (running-in), dan kinetik tunak (steady-state).</p>
+  <h4>Poin bahasan</h4><p>Kurva mu terhadap waktu; fase running-in tinggi lalu melandai; stick-slip.</p>
+  <h4>Definisi &amp; notasi</h4><p>mu = F_t / F_n (tanpa dimensi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: rekam gaya gesek tangensial F_t memakai load cell terkalibrasi. Langkah 2: bagi dengan beban normal F_n. Langkah 3: laporkan nilai rata-rata fase tunak beserta simpangan bakunya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: beban normal F_n = 10 N yang menghasilkan gaya gesek tunak F_t = 1,4 N memberi mu = 0,14. Latihan: bila F_n = 25 N dan mu = 0,08, berapa gaya gesek tangensialnya (kunci: 2,0 N).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada kontak geser makroskopis stabil.</p>
+  <h4>Keterkaitan</h4><p>Metrik wajib di setiap laporan uji tribologi. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Mencatat puncak lonjakan awal running-in sebagai nilai koefisien gesekan operasi jangka panjang.</p>
   </details>
-
   <details>
-  <summary><h3>D. Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>D. Laju Keausan Spesifik (k) dan Hukum Archard</h3></summary>
+  <p><strong>Catatan:</strong> Menormalkan volume keausan terhadap beban dan jarak tempuh luncur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Pada akhir subbab, pembaca sanggup membedakan metode Uji Pin-on-Disk menurut ASTM G99 dari geometri Pasangan Ujinya: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk metode Uji Pin-on-Disk menurut ASTM G99</li>
-    <li>Pokok geometri Pasangan Ujinya pada subbab ini</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: daerah larangan ekstrapolasi, satuan kepala kolom, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — metode Uji Pin-on-Disk menurut ASTM G99; geometri Pasangan Ujinya: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya diambil kasus yang memuat metode Uji Pin-on-Disk menurut ASTM G99, lalu metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data metode Uji Pin-on-Disk menurut ASTM G99 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung laju keausan spesifik k (mm^3/(N.m)) dan konstanta keausan tak berdimensi K Archard.</p>
+  <h4>Poin bahasan</h4><p>V = k * F_n * s; hubungan dengan kekerasan material H: K = k * H.</p>
+  <h4>Definisi &amp; notasi</h4><p>k = V / (F_n * s) dalam mm^3/(N.m); K = (V * H) / (F_n * s) tak berdimensi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ukur volume keausan V dalam mm^3. Langkah 2: hitung hasil kali F_n * s (N.m). Langkah 3: bagi V oleh F_n * s untuk memperoleh k.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan K = 1e-4, F_n = 50 N, s = 500 m, dan kekerasan H = 2.000 MPa, volume keausan Archard adalah V = 1,25 mm^3. Latihan: bila V = 0,25 mm^3, F_n = 20 N, s = 500 m, hitung k (kunci: 2,5e-5 mm^3/(N.m)).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada keausan luncur tunak tanpa transisi ke scuffing.</p>
+  <h4>Keterkaitan</h4><p>Metrik pembanding utama antar-material di Bab 2. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur satuan MPa (N/mm^2) dan meter (m) dalam rumus K Archard sehingga meleset faktor 10^6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>E. Tekanan Kontak Hertz Awal pada Kontak Tidak Konformal</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung tekanan maksimum sebelum keausan memperluas bidang kontak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok metode Uji Pin-on-Disk menurut ASTM G99 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk metode Uji Pin-on-Disk menurut ASTM G99</li>
-    <li>Pokok geometri Pasangan Ujinya pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: margin terhadap beban puncak, margin terhadap beban puncak, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — metode Uji Pin-on-Disk menurut ASTM G99; geometri Pasangan Ujinya: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya diambil kasus yang memuat metode Uji Pin-on-Disk menurut ASTM G99, lalu metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data metode Uji Pin-on-Disk menurut ASTM G99 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa bola atau pin bulat pada bidang datar menghasilkan tekanan lokal ratusan hingga ribuan MPa.</p>
+  <h4>Poin bahasan</h4><p>Modulus elastisitas gabungan E*; jari-jari kontak a; tekanan puncak p_0.</p>
+  <h4>Definisi &amp; notasi</h4><p>a = [3 F_n R / (4 E*)]^(1/3); p_0 = 3 F_n / (2 pi a^2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung modulus gabungan E* dari E dan rasio Poisson kedua material. Langkah 2: hitung jari-jari area kontak a. Langkah 3: hitung p_0 awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bola baja R = 3 mm pada pelat baja datar (E* = 115 GPa) dengan beban F_n = 10 N menghasilkan a = 58,1 mikrometer dan p_0 = 1.417 MPa. Latihan: apa yang terjadi pada tekanan rata-rata saat bekas aus melebar (kunci: tekanan turun karena luas kontak membesar).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku pada kondisi elastis awal sebelum plastisitas dan keausan.</p>
+  <h4>Keterkaitan</h4><p>Dasar memahami transisi kontak awal ASTM G99 dan D4172. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Membagi beban F_n dengan luas penampang nominal pin bulat untuk memperkirakan tekanan kontak bola.</p>
   </details>
-
   <details>
-  <summary><h3>F. Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>F. Peta Urutan Belajar dan Batas Cakupan Buku</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan navigasi 18 bab pengujian gesekan dan keausan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai metode Uji Pin-on-Disk menurut ASTM G99 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk metode Uji Pin-on-Disk menurut ASTM G99</li>
-    <li>Pokok geometri Pasangan Ujinya pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: pola kegagalan tipikal, keausan berlebih, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — metode Uji Pin-on-Disk menurut ASTM G99; geometri Pasangan Ujinya: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya yang memuat metode Uji Pin-on-Disk menurut ASTM G99: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada metode Uji Pin-on-Disk menurut ASTM G99 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami urutan dari pin-on-disk, four-ball, Timken, uji pengantar lain, hingga interpretasi data dan validasi.</p>
+  <h4>Poin bahasan</h4><p>Empat blok: pin-on-disk (Bab 1-4), four-ball & Timken (Bab 5-9), uji goresan/block-on-ring & standar pelumas (Bab 10-13), statistik, soal & studi kasus (Bab 14-18).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan utama: ASTM G99, ASTM D4172, ASTM D2782, ASTM D5183, serta Stachowiak & Batchelor (2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: kuasai geometri dan rumus dasar tiap metode. Langkah 2: pahami persiapan spesimen dan kontrol repeatability. Langkah 3: terapkan pada validasi pelumas nyata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk menyeleksi gemuk EP roda gigi, alur buku mengarahkan ke four-ball EP/Timken daripada pin-on-disk kering. Latihan: sebutkan dua topik yang sengaja tidak dibahas di Buku 80 (kunci: perancangan rig uji detail dan uji skala penuh industri).</p>
+  <h4>Batas Cakupan</h4><p>Peta konseptual buku.</p>
+  <h4>Keterkaitan</h4><p>Membuka keseluruhan Buku 80. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan metode pin-on-disk kering untuk menyimpulkan performa aditif tekanan ekstrem (EP) pelumas.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai metode Uji Pin-on-Disk menurut ASTM G99 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk metode Uji Pin-on-Disk menurut ASTM G99</li>
-    <li>Pokok geometri Pasangan Ujinya pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: kelas toleransi komponen, kode seri katalog, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — metode Uji Pin-on-Disk menurut ASTM G99; geometri Pasangan Ujinya: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya diambil kasus yang memuat metode Uji Pin-on-Disk menurut ASTM G99, lalu metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data metode Uji Pin-on-Disk menurut ASTM G99 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya untuk dipakai pada bab berikutnya, "Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan metode Uji Pin-on-Disk menurut ASTM G99 dan Geometri Pasangan Ujinya dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas; Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas; Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas; Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Metode Uji Pin-on-Disk Menurut ASTM G99</h2></summary>
+<p><strong>Catatan:</strong> Membedah prosedur standar, geometri kontak bola-pada-cakram, dan perhitungan volume keausan.</p>
   <details>
-  <summary><h3>A. Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Konfigurasi Geometris dan Syarat Kontak ASTM G99</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan susunan pin bulat atau ujung datar yang menekan cakram berputar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok uji Empat Bola (Four-Ball) menurut ASTM D4172 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk uji Empat Bola (Four-Ball) menurut ASTM D4172</li>
-    <li>Pokok d5183 untuk Minyak Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: baris beban terdekat, skala sumbu grafik, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — uji Empat Bola (Four-Ball) menurut ASTM D4172; d5183 untuk Minyak Pelumas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas yang memuat uji Empat Bola (Four-Ball) menurut ASTM D4172: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada uji Empat Bola (Four-Ball) menurut ASTM D4172 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas. Ke depan, hasilnya diteruskan ke "Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyiapkan spesimen pin dan disk sesuai rentang ukuran lazim ASTM G99.</p>
+  <h4>Poin bahasan</h4><p>Diameter cakram umum 30-100 mm; diameter bola/pin 3-10 mm; jalur gesek konsentris.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pin diam menekan tegak lurus permukaan cakram; gaya gesek diukur oleh lengan tuas berengsel dan load cell.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pastikan kekakuan lengan penahan agar bebas getaran chatter. Langkah 2: atur jarak radial r_t dengan tepat. Langkah 3: verifikasi kesejajaran tegak lurus beban normal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jalur uji berjari-jari 12 mm pada cakram 50 mm memungkinkan 3-4 jalur terpisah pada satu spesimen disk. Latihan: mengapa jarak antar-jalur harus cukup lebar (kunci: menghindari tumpang tindih alur aus dan panas lokal).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup perancangan struktur rangka rig pin-on-disk.</p>
+  <h4>Keterkaitan</h4><p>Standar utama pengujian material padat. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Memakai jalur uji terlalu dekat tepi cakram sehingga panas tidak terdistribusi simetris.</p>
   </details>
-
   <details>
-  <summary><h3>B. Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Menghitung Volume Keausan Pin Bulat (ASTM G99)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah diameter bekas aus melingkar menjadi volume material hilang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas. Pada akhir subbab, pembaca sanggup membedakan uji Empat Bola (Four-Ball) menurut ASTM D4172 dari d5183 untuk Minyak Pelumas: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk uji Empat Bola (Four-Ball) menurut ASTM D4172</li>
-    <li>Pokok d5183 untuk Minyak Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: batas defleksi fungsional, margin terhadap beban puncak, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — uji Empat Bola (Four-Ball) menurut ASTM D4172; d5183 untuk Minyak Pelumas: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas yang memuat uji Empat Bola (Four-Ball) menurut ASTM D4172: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada uji Empat Bola (Four-Ball) menurut ASTM D4172 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung tinggi kubah h dan volume keausan V_pin dari diameter scar d.</p>
+  <h4>Poin bahasan</h4><p>Asumsi cakram jauh lebih keras sehingga keausan terpusat di ujung bola/pin.</p>
+  <h4>Definisi &amp; notasi</h4><p>h = R - sqrt(R^2 - d^2/4); V_pin = (pi h / 6) * (3 d^2/4 + h^2); pendekatan V_pin ~ pi d^4 / (64 R).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ukur diameter scar di dua arah tegak lurus dengan mikroskop optik lalu rata-ratakan. Langkah 2: hitung h. Langkah 3: hitung V_pin dan bandingkan dengan rumus pendekatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bola R = 3,0 mm dengan bekas aus d = 0,60 mm menghasilkan h = 15,0 mikrometer, V_pin eksak = 0,0021 mm^3, dan pendekatan = 0,0021 mm^3. Latihan: berapa k_pin jika F_n = 10 N dan s = 377,0 m (kunci: 5.64e-07 mm^3/(N.m)).</p>
+  <h4>Batas Cakupan</h4><p>Jika cakram ikut aus signifikan, rumus kubah sederhana memerlukan koreksi kelengkungan.</p>
+  <h4>Keterkaitan</h4><p>Rumus inti pelaporan ASTM G99. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Memakai jari-jari scar (d/2) di tempat diameter d pada rumus pendekatan pi d^4 / (64 R).</p>
   </details>
-
   <details>
-  <summary><h3>C. Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Menghitung Volume Keausan Cakram (Disk)</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan material hilang sepanjang alur melingkar cakram.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil uji Empat Bola (Four-Ball) menurut ASTM D4172 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk uji Empat Bola (Four-Ball) menurut ASTM D4172</li>
-    <li>Pokok d5183 untuk Minyak Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: retak permukaan, keausan berlebih, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — uji Empat Bola (Four-Ball) menurut ASTM D4172; d5183 untuk Minyak Pelumas: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas yang memuat uji Empat Bola (Four-Ball) menurut ASTM D4172: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada uji Empat Bola (Four-Ball) menurut ASTM D4172 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung V_disk dari lebar alur d_d dan jari-jari jalur r_d.</p>
+  <h4>Poin bahasan</h4><p>Digunakan saat pin keras menggores cakram lunak (mis. baja vs aluminium).</p>
+  <h4>Definisi &amp; notasi</h4><p>V_disk = pi * r_d * d_d^3 / (6 * R) (untuk profil melintang busur dangkal).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ukur lebar alur di minimal 4 posisi sekeliling lingkaran. Langkah 2: ambil rata-ratanya sebagai d_d. Langkah 3: substitusi ke rumus V_disk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk r_d = 15 mm, R = 3,0 mm, dan lebar alur d_d = 0,80 mm, diperoleh V_disk = 1,340 mm^3. Latihan: bila lebar alur bertambah dua kali lipat, berapa kali lipat volume keausan cakramnya (kunci: 8 kali lipat karena pangkat tiga).</p>
+  <h4>Batas Cakupan</h4><p>Alternatif paling akurat adalah pemindaian profilometer 2D/3D pada 4 kuadran.</p>
+  <h4>Keterkaitan</h4><p>Pelengkap Subbab 2.B. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menyertakan faktor 2 pi r_d sehingga hanya menghitung luas penampang alur, bukan volume total.</p>
   </details>
-
   <details>
-  <summary><h3>D. Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Pengukuran Kehilangan Massa vs. Profilometri</h3></summary>
+  <p><strong>Catatan:</strong> Memilih metode ukur paling teliti untuk keausan sangat kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas. Pada akhir subbab, pembaca sanggup membedakan uji Empat Bola (Four-Ball) menurut ASTM D4172 dari d5183 untuk Minyak Pelumas: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk uji Empat Bola (Four-Ball) menurut ASTM D4172</li>
-    <li>Pokok d5183 untuk Minyak Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: alternatif merek setara, batas putaran katalog, kode seri katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — uji Empat Bola (Four-Ball) menurut ASTM D4172; d5183 untuk Minyak Pelumas: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus uji Empat Bola (Four-Ball) menurut ASTM D4172 dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data uji Empat Bola (Four-Ball) menurut ASTM D4172 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan kelebihan timbangan analitik (0,1 mg) terhadap mikroskop/profilometer.</p>
+  <h4>Poin bahasan</h4><p>Kehilangan volume V = delta_m / rho; pengaruh kerak transfer material (transfer film).</p>
+  <h4>Definisi &amp; notasi</h4><p>delta_m (g) / rho (g/cm^3) = V (cm^3); kalikan 1.000 untuk mm^3.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: bersihkan spesimen secara ultrasonik dalam pelarut sebelum dan sesudah uji. Langkah 2: timbang 3 kali berurutan. Langkah 3: bila delta_m < 0,5 mg, beralih ke metode optik/profilometri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: keausan 0,05 mg pada baja (7,85 g/cm^3) hanya setara 0,0064 mm^3, terlalu kecil bagi timbangan biasa namun jelas terbaca profilometer. Latihan: konversi kehilangan massa 7,85 mg baja ke mm^3 (kunci: 1,0 mm^3).</p>
+  <h4>Batas Cakupan</h4><p>Metode massa gagal jika terjadi oksidasi berat atau penempelan serpihan lawan.</p>
+  <h4>Keterkaitan</h4><p>Kendali akurasi data aus. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Menimbang spesimen sebelum dibersihkan dari debu aus dan sisa minyak sehingga delta_m tampak nol atau negatif.</p>
   </details>
-
   <details>
-  <summary><h3>E. Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Ringkasan Pelaporan Hasil Uji Pin-on-Disk</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun metadata wajib agar uji dapat diulang oleh laboratorium lain.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil uji Empat Bola (Four-Ball) menurut ASTM D4172 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk uji Empat Bola (Four-Ball) menurut ASTM D4172</li>
-    <li>Pokok d5183 untuk Minyak Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: toleransi selisih persen, sumber selisih utama, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — uji Empat Bola (Four-Ball) menurut ASTM D4172; d5183 untuk Minyak Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas yang memuat uji Empat Bola (Four-Ball) menurut ASTM D4172: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada uji Empat Bola (Four-Ball) menurut ASTM D4172 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas untuk dipakai pada bab berikutnya, "Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada uji Empat Bola (Four-Ball) menurut ASTM D4172 dan D5183 untuk Minyak Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teori Reynolds menjelaskan tekanan lapisan tipis pelumas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mencantumkan seluruh parameter lingkungan dan spesimen menurut ASTM G99.</p>
+  <h4>Poin bahasan</h4><p>Suhu, kelembapan relatif (RH), kekasaran awal R_a, kekerasan, beban, kecepatan, jarak, dan jenis pelumas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Format laporan terstruktur: Data Spesimen -> Kondisi Uji -> Hasil COF & k -> Foto Scar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: catat RH dan suhu ruang (karena uap air mengubah oksidasi logam). Langkah 2: lampirkan minimal satu foto mikroskop bekas aus. Langkah 3: sajikan rata-rata dari minimal 3 ulangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tanpa data kelembapan relatif, selisih laju aus baja kering antara RH 20% dan RH 70% bisa mencapai lebih dari 2 kali lipat. Latihan: sebutkan jumlah minimum pengulangan uji yang lazim disyaratkan (kunci: 3 kali ulangan).</p>
+  <h4>Batas Cakupan</h4><p>Penutup inti ASTM G99.</p>
+  <h4>Keterkaitan</h4><p>Standar dokumentasi uji. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan angka laju aus k tanpa mencantumkan pasangan material lawan, suhu, dan kelembapan.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas; Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas; Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas; Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Persiapan Spesimen dan Kontrol Kekasaran Permukaan</h2></summary>
+<p><strong>Catatan:</strong> Memastikan hasil uji tidak terdistorsi oleh cacat awal, residu minyak, atau kekasaran tak seragam.</p>
   <details>
-  <summary><h3>A. Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Pengaruh Kekasaran Permukaan Awal (R_a dan R_q)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana puncak asperitas menentukan durasi running-in.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai uji Timken Beban OK — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk uji Timken Beban OK</li>
-    <li>Pokok beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: batas putaran katalog, kode seri katalog, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — uji Timken Beban OK; beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas diambil kasus yang memuat uji Timken Beban OK, lalu uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji Timken Beban OK dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Ke depan, hasilnya diteruskan ke "Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyiapkan spesimen cakram dalam rentang kekasaran standar ASTM G99 (R_a <= 0,8 mikrometer).</p>
+  <h4>Poin bahasan</h4><p>Pemolesan melingkar vs searah; korelasi R_a terhadap pembentukan lapisan film pelumas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio lambda film: Lambda = h_min / sqrt(R_q1^2 + R_q2^2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: amplas bertahap hingga kekasaran seragam (mis. #400 hingga #1200 atau poles cermin). Langkah 2: ukur R_a di tiga arah radial berbeda. Langkah 3: catat nilai rata-rata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dua permukaan dengan R_q = 0,2 mikrometer masing-masing menghasilkan kekasaran gabungan 0,283 mikrometer; bila h_min = 0,15 mikrometer maka Lambda = 0,53 (rezim batas). Latihan: mengapa disk terlalu kasar memperbesar lonjakan aus awal (kunci: puncak asperitas cepat patah dan membentuk partikel abrasif).</p>
+  <h4>Batas Cakupan</h4><p>Pengukuran kekasaran lanjut tidak dibahas detail.</p>
+  <h4>Keterkaitan</h4><p>Persiapan kritis sebelum uji. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Menguji cakram dengan goresan bubut dalam yang langsung mengubah uji luncur menjadi uji abrasif.</p>
   </details>
-
   <details>
-  <summary><h3>B. Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Prosedur Pembersihan Ultrasonik Bebas Residu</h3></summary>
+  <p><strong>Catatan:</strong> Menghilangkan minyak pelindung tangan, debu poles, dan lemak sisa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai uji Timken Beban OK — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk uji Timken Beban OK</li>
-    <li>Pokok beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: sumber selisih utama, toleransi selisih persen, kondisi batas idealisasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — uji Timken Beban OK; beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas diambil kasus yang memuat uji Timken Beban OK, lalu uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji Timken Beban OK dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara uji Timken Beban OK dan beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan urutan pencucian pelarut yang aman bagi logam maupun polimer.</p>
+  <h4>Poin bahasan</h4><p>Aseton/isopropanol untuk logam; etanol/air sabun lembut untuk polimer agar tidak retak (stress cracking).</p>
+  <h4>Definisi &amp; notasi</h4><p>Minimal 5-10 menit bak ultrasonik diikuti pengeringan udara bersih bebas minyak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cuci awal dari serpihan besar. Langkah 2: rendam di ultrasonik pelarut yang cocok selama 5-10 menit. Langkah 3: keringkan dan pegang hanya memakai sarung tangan nitril atau pinset.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sidik jari tunggal di jalur uji kering dapat menurunkan koefisien gesek awal hingga 40% selama menit pertama. Latihan: mengapa aseton sebaiknya dihindari untuk membersihkan spesimen akrilik atau polikarbonat (kunci: dapat memicu retak dan melarutkan permukaan polimer).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan lembar data keselamatan (SDS) bahan kimia.</p>
+  <h4>Keterkaitan</h4><p>Standar kebersihan lab tribologi. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Menyentuh permukaan jalur uji dengan jari telanjang setelah selesai dibersihkan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Pemasangan Datar dan Kontrol Runout Cakram</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah gaya normal berdenyut akibat cakram miring.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Pada akhir subbab, pembaca sanggup membedakan uji Timken Beban OK dari beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk uji Timken Beban OK</li>
-    <li>Pokok beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: satuan tertukar, diameter dalam dan luar tertukar, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (uji Timken Beban OK; beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas yang memuat uji Timken Beban OK: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada uji Timken Beban OK diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memeriksa kelurusan muka cakram menggunakan dial indicator sebelum uji dimulai.</p>
+  <h4>Poin bahasan</h4><p>Runout aksial (face runout) target < 0,02-0,05 mm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketidakdataran menimbulkan variasi F_n periodik 1x RPM dan suara getaran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: kencangkan cakram merata secara silang. Langkah 2: tempelkan dial indicator di jalur uji, putar manual 360 deg. Langkah 3: bila melebihi batas, bersihkan dudukan dan pasang ulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cakram miring 0,15 mm pada putaran 600 rpm memicu lompatan lengan pin yang merusak sinyal gaya gesek. Latihan: sebutkan alat sederhana untuk mengecek kerataan pasang cakram (kunci: dial indicator).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada prosedur setup harian.</p>
+  <h4>Keterkaitan</h4><p>Mencegah artefak mekanis pada grafik COF. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan uji kecepatan tinggi saat cakram tampak bergelombang tanpa memeriksa runout aksial.</p>
   </details>
-
   <details>
-  <summary><h3>D. Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Pengaruh Pemasangan Pin dan Beban Mati</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan beban normal bekerja murni vertikal tanpa friksi engsel lengan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai uji Timken Beban OK — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk uji Timken Beban OK</li>
-    <li>Pokok beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: kemudahan pasang dan ganti, tanggal serta pemberi persetujuan, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — uji Timken Beban OK; beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas yang memuat uji Timken Beban OK: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada uji Timken Beban OK diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi beban aktual tepat di ujung pin menggunakan timbangan atau load cell.</p>
+  <h4>Poin bahasan</h4><p>Penyeimbangan lengan kosong (counterbalance) sebelum beban uji diletakkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_n,aktual = m_beban * g * (L_beban / L_pin).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: setimbangkan lengan hingga mengambang mendatar tanpa beban. Langkah 2: pasang beban mati yang telah ditimbang. Langkah 3: ukur nol sinyal gaya gesek sebelum motor berputar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lengan dengan rasio tuas 1:1 dan beban mati 1,0 kg menghasilkan F_n = 9,81 N. Latihan: apa akibatnya bila lengan tidak di-nolkan sebelum uji (kunci: berat lengan ikut menambah beban normal sehingga perhitungan mu meleset).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain lengan pembebanan pneumatik.</p>
+  <h4>Keterkaitan</h4><p>Jaminan akurasi beban normal. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Menuliskan nilai beban '10 N' dari perkiraan berat balok baja tanpa menimbang massa aktualnya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Ringkasan Checklist Pra-Uji Pin-on-Disk</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum pemeriksaan akhir sebelum menekan tombol mulai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Pada akhir subbab, pembaca sanggup membedakan uji Timken Beban OK dari beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk uji Timken Beban OK</li>
-    <li>Pokok beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: putaran poros (rpm), torsi terpasang (N·m), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — uji Timken Beban OK; beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas yang memuat uji Timken Beban OK: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada uji Timken Beban OK diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mencegah batalnya data akibat kesalahan setup dasar.</p>
+  <h4>Poin bahasan</h4><p>Cek kebersihan, R_a, runout, kesetimbangan lengan, suhu, dan pencatatan waktu nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daftar periksa biner 6 langkah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: verifikasi permukaan bebas minyak/sidik jari. Langkah 2: cek runout dan beban nol. Langkah 3: mulai perekaman data sebelum cakram berputar untuk menangkap gesekan statik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pemakaian checklist memotong tingkat pengulangan uji gagal hingga lebih dari 70%. Latihan: kapan perekaman data sebaiknya dimulai (kunci: beberapa detik sebelum putaran dimulai untuk memverifikasi baseline nol).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Praktik terbaik laboratorium. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menekan tombol mulai sebelum memastikan nol load cell dan suhu stabil.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil uji Timken Beban OK dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk uji Timken Beban OK</li>
-    <li>Pokok beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: faktor beban aplikasi, distribusi beban tidak merata, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — uji Timken Beban OK; beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas diambil kasus yang memuat uji Timken Beban OK, lalu uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji Timken Beban OK dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas untuk dipakai pada bab berikutnya, "Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan uji Timken Beban OK dan Beban Skor untuk Kemampuan Tekanan Ekstrem Pelumas dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya; Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya; Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya; Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Interpretasi Kurva Gesekan dan Mekanisme Keausan pada Pin-on-Disk</h2></summary>
+<p><strong>Catatan:</strong> Membaca makna fisis di balik perubahan kurva COF dan penampakan mikroskop bekas aus.</p>
   <details>
-  <summary><h3>A. Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Tiga Fase Kurva COF: Running-In, Tunak, dan Kegagalan</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan bentuk grafik gesekan dengan evolusi permukaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok uji Gores (Block-on-Ring) Tingkat Pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk uji Gores (Block-on-Ring) Tingkat Pengantar</li>
-    <li>Pokok jejak Ausnya pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: margin keamanan terpilih, perbandingan antar-kandidat, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — uji Gores (Block-on-Ring) Tingkat Pengantar; jejak Ausnya: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya diambil kasus yang memuat uji Gores (Block-on-Ring) Tingkat Pengantar, lalu uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji Gores (Block-on-Ring) Tingkat Pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Ke depan, hasilnya diteruskan ke "Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi batas awal dan akhir fase tunak saat menghitung nilai mu rata-rata.</p>
+  <h4>Poin bahasan</h4><p>Lonjakan awal akibat puncak asperitas; plateau tunak; kenaikan tajam menandakan habisnya lapisan atau scuffing.</p>
+  <h4>Definisi &amp; notasi</h4><p>mu_tunak dihitung hanya pada rentang waktu yang kemiringannya mendekati nol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tandai akhir lonjakan awal. Langkah 2: periksa apakah ada transisi naik mendadak di akhir uji. Langkah 3: hitung rata-rata dan simpangan baku pada segmen tunak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: selama 100 m pertama mu naik dari 0,12 ke 0,35 (running-in), lalu stabil di 0,28 +/- 0,02 hingga 1.000 m; laporkan mu = 0,28. Latihan: mengapa merata-ratakan seluruh 0-1.000 m kurang tepat (kunci: mencampurkan fase transisi ke dalam gesekan operasi stabil).</p>
+  <h4>Batas Cakupan</h4><p>Analisis visual dan statistik dasar.</p>
+  <h4>Keterkaitan</h4><p>Inti interpretasi sinyal uji. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil rata-rata tunggal dari menit ke-0 hingga akhir tanpa memisahkan fase running-in.</p>
   </details>
-
   <details>
-  <summary><h3>B. Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Mendeteksi Transisi Keausan Ringan ke Berat (Mild-to-Severe)</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali perubahan mendadak warna, suara, dan serpihan aus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai uji Gores (Block-on-Ring) Tingkat Pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk uji Gores (Block-on-Ring) Tingkat Pengantar</li>
-    <li>Pokok jejak Ausnya pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), putaran poros (rpm), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (uji Gores (Block-on-Ring) Tingkat Pengantar; jejak Ausnya: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya diambil kasus yang memuat uji Gores (Block-on-Ring) Tingkat Pengantar, lalu uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji Gores (Block-on-Ring) Tingkat Pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi kapan oksida pelindung gagal dan kontak logam-ke-logam meningkat.</p>
+  <h4>Poin bahasan</h4><p>Serpihan hitam halus (oksida ringan) vs serpihan logam berkilau kasar (berat).</p>
+  <h4>Definisi &amp; notasi</h4><p>Laju aus berat umumnya 10 hingga 100 kali lebih besar daripada keausan ringan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: amati lonjakan tiba-tiba amplitudo getaran atau mu. Langkah 2: periksa warna debu aus yang terkumpul. Langkah 3: hentikan atau catat jarak kritis transisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja karbon berbeban naik sering beralih dari aus oksidatif ringan (k = 10^-6 mm^3/N.m) ke aus adhesif berat (k = 10^-4 mm^3/N.m). Latihan: warna apa yang umumnya menandai aus oksidatif besi ringan (kunci: cokelat gelap atau hitam halus).</p>
+  <h4>Batas Cakupan</h4><p>Identifikasi kualitatif tingkat laboratorium.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan diagnostik penting. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan bahan lebih baik hanya dari satu titik beban tanpa memeriksa apakah sudah melampaui batas transisi berat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Ciri Bekas Aus Abrasif vs. Adhesif di Mikroskop</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan mekanisme dominan dari tekstur permukaan alur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok uji Gores (Block-on-Ring) Tingkat Pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk uji Gores (Block-on-Ring) Tingkat Pengantar</li>
-    <li>Pokok jejak Ausnya pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: asumsi beban statis ekivalen, distribusi beban tidak merata, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — uji Gores (Block-on-Ring) Tingkat Pengantar; jejak Ausnya: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya diambil kasus yang memuat uji Gores (Block-on-Ring) Tingkat Pengantar, lalu uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji Gores (Block-on-Ring) Tingkat Pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali goresan paralel tajam (abrasif) dan robekan/penempelan (adhesif).</p>
+  <h4>Poin bahasan</h4><p>Two-body dan three-body abrasion; galling dan transfer material.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penilaian kualitatif didukung foto mikroskop perbesaran 50x-200x.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa apakah ada alur sejajar lurus memanjang (abrasif). Langkah 2: periksa adanya noda sobekan atau logam menempel (adhesif). Langkah 3: cocokkan dengan bentuk partikel aus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: alur halus teratur searah putar disertai serpihan gulungan kecil menunjukkan mikro-pemotongan abrasif. Latihan: bila ditemukan bercak las kecil dan robekan kasar pada kedua pasangan, mekanisme apa yang dominan (kunci: keausan adhesif / scuffing).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik SEM-EDS lanjut secara rinci.</p>
+  <h4>Keterkaitan</h4><p>Analisis pasca-uji standar. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mencatat diameter scar tanpa mengamati morfologi permukaan untuk mengetahui mekanisme ausnya.</p>
   </details>
-
   <details>
-  <summary><h3>D. Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Efek Kecepatan Tinggi dan Pemanasan Gesek (Flash Temperature)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa menaikkan kecepatan dapat melemahkan pelapis atau melunakkan logam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai uji Gores (Block-on-Ring) Tingkat Pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk uji Gores (Block-on-Ring) Tingkat Pengantar</li>
-    <li>Pokok jejak Ausnya pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: ukuran akhir siap gambar, margin terhadap batas izin, data beban dan putaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — uji Gores (Block-on-Ring) Tingkat Pengantar; jejak Ausnya: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus uji Gores (Block-on-Ring) Tingkat Pengantar dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data uji Gores (Block-on-Ring) Tingkat Pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva Stribeck memetakan gesekan terhadap eta U per W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa daya panas gesek berbanding lurus dengan mu * F_n * v.</p>
+  <h4>Poin bahasan</h4><p>Daya gesek P_f = mu * F_n * v (Watt); kenaikan suhu permukaan lokal.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_f = mu * F_n * v.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung daya panas gesek dalam Watt. Langkah 2: bandingkan dengan kapasitas pembuangan panas spesimen. Langkah 3: waspadai pelunakan termal pada polimer dan pelumas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mu = 0,25, F_n = 20 N, dan v = 2,0 m/s, daya panas terpusat di titik kecil sebesar 10 W. Latihan: bila kecepatan digandakan menjadi 4,0 m/s dengan mu tetap, berapa daya panasnya (kunci: 20 W).</p>
+  <h4>Batas Cakupan</h4><p>Konsep estimasi energi gesek dasar.</p>
+  <h4>Keterkaitan</h4><p>Kaitan penting antara kecepatan uji dan kegagalan termal. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan kecepatan putar hanya demi mempercepat selesainya jarak uji tanpa menyadari lonjakan suhu kontak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Ringkasan Batas Interpretasi Pin-on-Disk</h3></summary>
+  <p><strong>Catatan:</strong> Menutup rangkaian ASTM G99 sebelum beralih ke pelumas cair Four-Ball.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok uji Gores (Block-on-Ring) Tingkat Pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk uji Gores (Block-on-Ring) Tingkat Pengantar</li>
-    <li>Pokok jejak Ausnya pada subbab ini</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kurva faktor koreksi, nomor tabel dan edisi standar, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — uji Gores (Block-on-Ring) Tingkat Pengantar; jejak Ausnya: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus uji Gores (Block-on-Ring) Tingkat Pengantar dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data uji Gores (Block-on-Ring) Tingkat Pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyadari kelebihan dan keterbatasan pin-on-disk untuk evaluasi pelumas.</p>
+  <h4>Poin bahasan</h4><p>Sangat baik untuk pasangan material padat, lapisan tipis, dan oli batas ringan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak memadai untuk uji beban las EP tinggi (gunakan Four-Ball EP).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cocokkan sifat aplikasi (kering/basah/EP) dengan rig uji. Langkah 2: lanjutkan ke Four-Ball bila fokusnya sifat anti-wear dan EP pelumas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lapisan keras TiN pada baja paling lazim diuji di pin-on-disk sebelum digunakan pada pahat potong. Latihan: uji apa yang lebih standar untuk membandingkan paket aditif anti-wear oli hidrolik (kunci: Four-Ball ASTM D4172).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Transisi menuju Bab 5 (Four-Ball). Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Menggeneralisasi hasil pin-on-disk kering untuk memilih oli bertekanan ekstrem.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai uji Gores (Block-on-Ring) Tingkat Pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk uji Gores (Block-on-Ring) Tingkat Pengantar</li>
-    <li>Pokok jejak Ausnya pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: tegangan kerja terbesar, syarat diterima atau ditolak, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — uji Gores (Block-on-Ring) Tingkat Pengantar; jejak Ausnya: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus uji Gores (Block-on-Ring) Tingkat Pengantar dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data uji Gores (Block-on-Ring) Tingkat Pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Pada akhir subbab, pembaca sanggup membedakan uji Gores (Block-on-Ring) Tingkat Pengantar dari jejak Ausnya: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk uji Gores (Block-on-Ring) Tingkat Pengantar</li>
-    <li>Pokok jejak Ausnya pada subbab ini</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: bunyi tidak normal, perubahan warna permukaan, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — uji Gores (Block-on-Ring) Tingkat Pengantar; jejak Ausnya: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus uji Gores (Block-on-Ring) Tingkat Pengantar dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data uji Gores (Block-on-Ring) Tingkat Pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya untuk dipakai pada bab berikutnya, "Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil uji Gores (Block-on-Ring) Tingkat Pengantar dan Jejak Ausnya: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji; Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji; Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji; Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Metode Uji Four-Ball Anti-Wear (ASTM D4172)</h2></summary>
+<p><strong>Catatan:</strong> Mempelajari uji standar industri pelumas menggunakan konfigurasi piramida empat bola baja.</p>
   <details>
-  <summary><h3>A. Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Geometri Piramida Empat Bola dan Kondisi Standar D4172</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan satu bola atas berputar menekan tiga bola bawah diam dalam mangkuk oli.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok interpretasi Bekas Aus (Wear Scar) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk interpretasi Bekas Aus (Wear Scar)</li>
-    <li>Pokok koefisien Gesek pada subbab ini</li>
-    <li>Pokok dan Jejak Skor Uji pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, ukuran akhir siap gambar, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — interpretasi Bekas Aus (Wear Scar); koefisien Gesek; dan Jejak Skor Uji: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus interpretasi Bekas Aus (Wear Scar) dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data interpretasi Bekas Aus (Wear Scar) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji. Ke depan, hasilnya diteruskan ke "Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyebutkan parameter wajib ASTM D4172 (beban, RPM, suhu, durasi).</p>
+  <h4>Poin bahasan</h4><p>Bola baja krom 52100 diameter 12,7 mm (0,5 in); 1.200 rpm; 75 degC; 60 menit; 15 kgf atau 40 kgf (392 N).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiga titik kontak simetris; gaya normal per bola = F_total / (3 cos 35,26 deg) ~ 0,408 F_total.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pasang tiga bola bawah rapat dalam mangkuk oli dan rendam penuh. Langkah 2: atur suhu 75 degC. Langkah 3: tekan bola atas pada 392 N (atau 147 N) selama 60 menit di 1.200 rpm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan beban total 392 N (40 kgf), setiap bola bawah menerima gaya kontak normal sekitar 160 N di titik sentuh kecil. Latihan: berapa durasi standar pengujian ASTM D4172 (kunci: 60 menit).</p>
+  <h4>Batas Cakupan</h4><p>Mengacu pada prosedur anti-wear (AW), bukan weld load EP.</p>
+  <h4>Keterkaitan</h4><p>Standar paling populer industri pelumas cair. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap beban tekan di masing-masing dari tiga bola bawah hanya 1/3 F_total tanpa faktor sudut cos(35,26 deg).</p>
   </details>
-
   <details>
-  <summary><h3>B. Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Menghitung Jarak Tempuh Luncur dan Kecepatan Bola Atas</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan kinematika lingkaran gesek pada bola berdiameter 12,7 mm.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok interpretasi Bekas Aus (Wear Scar) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk interpretasi Bekas Aus (Wear Scar)</li>
-    <li>Pokok koefisien Gesek pada subbab ini</li>
-    <li>Pokok dan Jejak Skor Uji pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kolom putaran atau ukuran, kurva faktor koreksi, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — interpretasi Bekas Aus (Wear Scar); koefisien Gesek; dan Jejak Skor Uji: Pembacaan Tabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus interpretasi Bekas Aus (Wear Scar) dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data interpretasi Bekas Aus (Wear Scar) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung radius kontak, kecepatan linear, dan jarak luncur 60 menit.</p>
+  <h4>Poin bahasan</h4><p>Jari-jari lingkaran kontak r_c = 3,666 mm; n = 1.200 rpm; t = 60 menit.</p>
+  <h4>Definisi &amp; notasi</h4><p>s = 2 pi * r_c * n * t.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: gunakan r_c = 0,003666 m untuk geometri bola 12,7 mm. Langkah 2: kalikan 2 pi * n * t. Langkah 3: hitung kecepatan v = s / 3600.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam 60 menit pada 1.200 rpm, jarak tempuh luncur total tiap titik kontak mencapai 1.658 m (kecepatan linear 0,461 m/s). Latihan: berapa putaran total bola atas selama satu siklus uji D4172 (kunci: 72.000 putaran).</p>
+  <h4>Batas Cakupan</h4><p>Geometri standar bola 12,7 mm.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman kinematika D4172. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Memakai radius bola penuh (6,35 mm) sebagai jari-jari lintasan kontak.</p>
   </details>
-
   <details>
-  <summary><h3>C. Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Pengukuran Diameter Bekas Aus Rata-Rata (WSD)</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan metrik utama performa anti-aus pelumas cair.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil interpretasi Bekas Aus (Wear Scar) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk interpretasi Bekas Aus (Wear Scar)</li>
-    <li>Pokok koefisien Gesek pada subbab ini</li>
-    <li>Pokok dan Jejak Skor Uji pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: pencatatan angka penentu, pencatatan angka penentu, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (interpretasi Bekas Aus (Wear Scar); koefisien Gesek; dan Jejak Skor Uji: Kriteria Batas Aman) diurai lebih dulu, sebab kekeliruan pada interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji diambil kasus yang memuat interpretasi Bekas Aus (Wear Scar), lalu interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data interpretasi Bekas Aus (Wear Scar) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung Wear Scar Diameter (WSD) dari enam pembacaan (dua sumbu per bola).</p>
+  <h4>Poin bahasan</h4><p>Pengukuran sejajar dan tegak lurus arah alur pada masing-masing dari 3 bola bawah.</p>
+  <h4>Definisi &amp; notasi</h4><p>WSD_rata = (d_1x + d_1y + d_2x + d_2y + d_3x + d_3y) / 6.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: keringkan ketiga bola tanpa melepasnya dari penjepit. Langkah 2: ukur panjang dan lebar scar tiap bola. Langkah 3: rata-ratakan keenam nilai ke ketelitian 0,01 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila ketiga bola memiliki rata-rata masing-masing 0,42; 0,44; dan 0,43 mm, maka WSD akhir adalah 0,43 mm. Latihan: oli mana yang lebih baik melindungi keausan: WSD 0,38 mm atau 0,62 mm (kunci: 0,38 mm, lebih kecil).</p>
+  <h4>Batas Cakupan</h4><p>Hanya membandingkan pelumas pada beban dan suhu yang sama.</p>
+  <h4>Keterkaitan</h4><p>Hasil utama ASTM D4172. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Mengukur hanya satu bola bawah lalu melaporkan nilainya tanpa merata-ratakan ketiga bola.</p>
   </details>
-
   <details>
-  <summary><h3>D. Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Menghitung Koefisien Gesekan Four-Ball (ASTM D5183)</h3></summary>
+  <p><strong>Catatan:</strong> Memantau perubahan gesekan saat beban dinaikkan bertahap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil interpretasi Bekas Aus (Wear Scar) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk interpretasi Bekas Aus (Wear Scar)</li>
-    <li>Pokok koefisien Gesek pada subbab ini</li>
-    <li>Pokok dan Jejak Skor Uji pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: retak permukaan, retak permukaan, panas berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — interpretasi Bekas Aus (Wear Scar); koefisien Gesek; dan Jejak Skor Uji: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus interpretasi Bekas Aus (Wear Scar) dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data interpretasi Bekas Aus (Wear Scar) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan hubungan antara torsi gesek lengan dan koefisien gesekan mu.</p>
+  <h4>Poin bahasan</h4><p>Torsi diukur dari lengan penahan mangkuk oli; uji step-load untuk mendeteksi seizure awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>mu = 0,22300 * T(kgf.cm) / F(kgf) (faktor geometri standar empat bola 12,7 mm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: kalibrasi load cell torsi lengan mangkuk. Langkah 2: jalankan tahap beban konstan 10 menit per tingkat. Langkah 3: pantau lonjakan tajam mu sebagai tanda batas lubrikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila pada beban 40 kgf terukur torsi 14,5 kgf.cm, maka mu = 0,22300 * 14,5 / 40 = 0,081. Latihan: apa makna jika mu naik tajam di atas 0,25 selama uji (kunci: film pelumas pecah, terjadi kontak logam parah).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada prinsip pengukuran torsi standar.</p>
+  <h4>Keterkaitan</h4><p>Pelengkap penting ASTM D4172. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan faktor geometri 3 bola saat menghitung mu dari torsi lengan mangkuk.</p>
   </details>
-
   <details>
-  <summary><h3>E. Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Ringkasan Interpretasi Hasil Anti-Wear Four-Ball</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan rentang tipikal WSD untuk oli hidrolik dan roda gigi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok interpretasi Bekas Aus (Wear Scar) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk interpretasi Bekas Aus (Wear Scar)</li>
-    <li>Pokok koefisien Gesek pada subbab ini</li>
-    <li>Pokok dan Jejak Skor Uji pada subbab ini</li>
-    <li>Kegiatan pokok: memastikan ketersediaan suku cadang selama umur mesin</li>
-    <li>Data kunci: batas putaran katalog, kapasitas beban dinamis, perkakas pemasangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — interpretasi Bekas Aus (Wear Scar); koefisien Gesek; dan Jejak Skor Uji: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji yang memuat interpretasi Bekas Aus (Wear Scar): diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada interpretasi Bekas Aus (Wear Scar) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal interpretasi Bekas Aus (Wear Scar), Koefisien Gesek, dan Jejak Skor Uji untuk dipakai pada bab berikutnya, "Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi perbedaan performa oli dasar murni vs oli beraditif ZDDP.</p>
+  <h4>Poin bahasan</h4><p>Oli hidrolik AW baik umumnya WSD ~0,35-0,50 mm pada 40 kgf; oli dasar tanpa aditif > 0,70 mm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus tambahan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: bandingkan WSD sampel terhadap oli acuan (baseline). Langkah 2: periksa apakah ada variasi besar antar ketiga bola.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penambahan paket aditif ZDDP 1% mampu memangkas WSD dari 0,85 mm turun menjadi 0,41 mm. Latihan: apa indikasi jika salah satu bola memiliki scar jauh lebih besar dari dua lainnya (kunci: ketidaksimetrisan beban atau cacat dudukan bola).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke uji Extreme Pressure (Bab 6). Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Menerima hasil WSD tinggi tanpa mengecek keseragaman bekas aus pada ketiga bola bawah.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil; Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil; Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil; Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Metode Uji Four-Ball Extreme Pressure (EP) dan Weld Load</h2></summary>
+<p><strong>Catatan:</strong> Menguji ketahanan pelumas dan gemuk terhadap beban sangat tinggi hingga terjadi pengelasan bola.</p>
   <details>
-  <summary><h3>A. Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Tujuan dan Beda Four-Ball EP (ASTM D2783) vs. Anti-Wear</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan uji keausan ringan berdurasi lama dari uji beban kejut singkat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok standar Pengujian Pelumas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk standar Pengujian Pelumas</li>
-    <li>Pokok pembacaan Syarat Lulus pada Lembar Hasil pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: panas berlebih, umur pakai tersisa, panas berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — standar Pengujian Pelumas; pembacaan Syarat Lulus pada Lembar Hasil: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus standar Pengujian Pelumas dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data standar Pengujian Pelumas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Ke depan, hasilnya diteruskan ke "Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan parameter kecepatan (1.760 rpm), durasi (10 detik), dan suhu awal uji EP.</p>
+  <h4>Poin bahasan</h4><p>Uji singkat 10 detik per beban bertingkat; fokus pada pencegahan macet/las (seizure/welding).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tangga beban standar meningkat eksponensial (mis. 63, 80, 100, 126, 160, 200, 250, 315, 400, 500, 620, 800 kgf).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pasang 4 bola baru di setiap tingkat beban. Langkah 2: jalankan 10 detik di 1.760 rpm. Langkah 3: ukur WSD dan lanjutkan ke tingkat beban berikutnya hingga bola menyatu (weld).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: oli roda gigi hipoid EP umumnya memiliki weld load 315-500 kgf, jauh melampaui oli hidrolik AW (~160-200 kgf). Latihan: mengapa bola wajib diganti baru di setiap langkah beban (kunci: agar riwayat scar sebelumnya tidak mengubah tekanan awal).</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan standar ASTM D2783 / D2596 (gemuk).</p>
+  <h4>Keterkaitan</h4><p>Standar penentuan kapasitas beban ekstrem. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan hasil WSD 60 menit (D4172) dengan weld load 10 detik (D2783).</p>
   </details>
-
   <details>
-  <summary><h3>B. Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Last Non-Seizure Load (LNSL) dan Weld Point</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan dua angka kunci dalam laporan EP pelumas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai standar Pengujian Pelumas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk standar Pengujian Pelumas</li>
-    <li>Pokok pembacaan Syarat Lulus pada Lembar Hasil pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: kode seri katalog, ketersediaan suku cadang, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (standar Pengujian Pelumas; pembacaan Syarat Lulus pada Lembar Hasil: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus standar Pengujian Pelumas dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data standar Pengujian Pelumas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi beban tertinggi sebelum lonjakan aus drastis dan beban saat bola terlas.</p>
+  <h4>Poin bahasan</h4><p>LNSL (batas awal kerusakan film); Weld Point (pengelasan total keempat bola).</p>
+  <h4>Definisi &amp; notasi</h4><p>Beban kritis ditunjukkan langsung dalam kgf atau N.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: bandingkan WSD tiap beban terhadap garis kompensasi Hertz. Langkah 2: tetapkan LNSL tepat sebelum scar melonjak keluar garis. Langkah 3: catat weld point saat suara teriakan logam atau fusi bola terjadi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila WSD melonjak di 100 kgf dan bola terlas di 250 kgf, maka LNSL = 80 kgf dan weld point = 250 kgf. Latihan: apakah pelumas dengan weld point lebih tinggi pasti memiliki WSD lebih kecil di D4172 (kunci: tidak selalu, aditif EP bekerja aktif saat suhu sangat tinggi).</p>
+  <h4>Batas Cakupan</h4><p>Konsep pembacaan data uji EP.</p>
+  <h4>Keterkaitan</h4><p>Kriteria penerimaan gemuk dan oli EP. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengira aditif EP otomatis memberikan keausan paling rendah pada suhu kerja rendah normal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Load-Wear Index (LWI) sebagai Angka Gabungan</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum performa di seluruh rentang sepuluh tahap beban sebelum las.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Pada akhir subbab, pembaca sanggup membedakan standar Pengujian Pelumas dari pembacaan Syarat Lulus pada Lembar Hasil: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk standar Pengujian Pelumas</li>
-    <li>Pokok pembacaan Syarat Lulus pada Lembar Hasil pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: sumber selisih utama, toleransi selisih persen, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — standar Pengujian Pelumas; pembacaan Syarat Lulus pada Lembar Hasil: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus standar Pengujian Pelumas dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data standar Pengujian Pelumas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memahami makna LWI dalam membandingkan dua oli yang memiliki weld load sama.</p>
+  <h4>Poin bahasan</h4><p>Rata-rata beban terkoreksi dari 10 tingkat beban sebelum weld point.</p>
+  <h4>Definisi &amp; notasi</h4><p>LWI = sum(Beban_terkoreksi) / 10.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung beban terkoreksi P_c = P * (D_Hertz / WSD) di tiap tingkat. Langkah 2: jumlahkan 10 tingkat tepat di bawah weld point. Langkah 3: bagi sepuluh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dua oli sama-sama memiliki weld point 250 kgf, namun Oli A memiliki LWI 55 kgf sementara Oli B 41 kgf; Oli A melindungi lebih baik sepanjang rentang beban menengah. Latihan: makin tinggi LWI makin baik atau makin buruk (kunci: makin baik).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan pemeriksaan detail kurva scar.</p>
+  <h4>Keterkaitan</h4><p>Metrik pembanding utama pelumas EP. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Hanya melihat angka weld point tunggal sambil mengabaikan LWI dan LNSL.</p>
   </details>
-
   <details>
-  <summary><h3>D. Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Perbedaan Pengujian Gemuk (ASTM D2596) vs. Oli Cair</h3></summary>
+  <p><strong>Catatan:</strong> Menangani pengisian mangkuk uji untuk pelumas semi-padat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Pada akhir subbab, pembaca sanggup membedakan standar Pengujian Pelumas dari pembacaan Syarat Lulus pada Lembar Hasil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk standar Pengujian Pelumas</li>
-    <li>Pokok pembacaan Syarat Lulus pada Lembar Hasil pada subbab ini</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, jejak kesalahan pada angka lain, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (standar Pengujian Pelumas; pembacaan Syarat Lulus pada Lembar Hasil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil diambil kasus yang memuat standar Pengujian Pelumas, lalu standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data standar Pengujian Pelumas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara standar Pengujian Pelumas dan pembacaan Syarat Lulus pada Lembar Hasil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan tidak ada kantong udara terjebak di sekitar tiga bola bawah saat mengisi gemuk.</p>
+  <h4>Poin bahasan</h4><p>Penekanan gemuk bertahap dengan spatula; pemakaian suhu awal ruang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tangga beban dan durasi 10 detik identik dengan D2783.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: lapisi mangkuk dan bola bawah dengan gemuk secara rapat. Langkah 2: tekan keluar rongga udara. Langkah 3: jalankan pengujian dengan 4 bola baru tiap tingkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gemuk lithium EP2 industri umumnya mensyaratkan weld point >= 250 kgf pada D2596. Latihan: mengapa rongga udara dalam gemuk membuat hasil uji tidak valid (kunci: bola sempat berputar kering sehingga cepat terlas).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada prosedur persiapan.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi pada bantalan beban berat. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengoleskan gemuk hanya sedikit di atas permukaan bola tanpa mengisi penuh sela-sela bawah.</p>
   </details>
-
   <details>
-  <summary><h3>E. Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Ringkasan Evaluasi EP untuk Aplikasi Roda Gigi</h3></summary>
+  <p><strong>Catatan:</strong> Menutup bahasan Four-Ball EP dengan kaitannya ke desain mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai standar Pengujian Pelumas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk standar Pengujian Pelumas</li>
-    <li>Pokok pembacaan Syarat Lulus pada Lembar Hasil pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: penentu akhir suku cadang, syarat pembatal keputusan, biaya dan ketersediaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — standar Pengujian Pelumas; pembacaan Syarat Lulus pada Lembar Hasil: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil diambil kasus yang memuat standar Pengujian Pelumas, lalu standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data standar Pengujian Pelumas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memilih kombinasi aditif AW dan EP sesuai jenis beban aplikasi.</p>
+  <h4>Poin bahasan</h4><p>Beban rendah/kecepatan tinggi -> fokus AW; beban kejut/geser tinggi -> fokus EP.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus baru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa tekanan dan kecepatan luncur di kontak gigi. Langkah 2: cocokkan dengan persyaratan LWI dan weld point OEM.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: roda gigi hipoid otomotif wajib oli GL-5 ber-EP tinggi, sedangkan pompa hidrolik piston cukup AW agar tidak mengorosi komponen tembaga. Latihan: sebutkan satu risiko memakai oli EP berlebih (sulfur aktif) pada bantalan perunggu (kunci: korosi kimiawi pada suhu tinggi).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke uji Timken (Bab 7). Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Memilih aditif EP tertinggi tanpa memeriksa risiko korosi terhadap komponen logam lunak.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok standar Pengujian Pelumas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk standar Pengujian Pelumas</li>
-    <li>Pokok pembacaan Syarat Lulus pada Lembar Hasil pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: putaran poros (rpm), jari-jari fillet (mm), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (standar Pengujian Pelumas; pembacaan Syarat Lulus pada Lembar Hasil: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil yang memuat standar Pengujian Pelumas: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada standar Pengujian Pelumas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal standar Pengujian Pelumas dan Pembacaan Syarat Lulus pada Lembar Hasil untuk dipakai pada bab berikutnya, "Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya; Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya; Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya; Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Metode Uji Timken OK Load (ASTM D2782)</h2></summary>
+<p><strong>Catatan:</strong> Mempelajari pengujian ketahanan film pelumas pada kontak garis antara cincin putar dan blok diam.</p>
   <details>
-  <summary><h3>A. Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Geometri Kontak Garis Timken (Ring-on-Block)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan perbedaan kontak garis Timken dari kontak titik Four-Ball.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: tanda tegangan terbalik, arah beban terbalik, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya. Ke depan, hasilnya diteruskan ke "Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menggambarkan susunan cincin baja uji (cup) yang berputar menekan blok diam.</p>
+  <h4>Poin bahasan</h4><p>Cincin baja berputar 800 rpm; aliran oli kontinu dipanaskan 37,8 degC; durasi 10 menit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Geometri kontak garis sejajar menghasilkan lebar scar persegi panjang (bukan lingkaran).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pasang cincin dan blok uji baru. Langkah 2: atur aliran oli pada suhu 37,8 degC. Langkah 3: terapkan beban lengan tuas selama 10 menit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada beban 45 lbf (~200 N) lengan tuas, gaya kontak sesungguhnya pada blok diperbesar oleh rasio lengan mekanis Timken. Latihan: apa bentuk geometri kontak awal pada alat uji Timken (kunci: kontak garis, bukan titik).</p>
+  <h4>Batas Cakupan</h4><p>Mengacu pada ASTM D2782 (oli) dan D2509 (gemuk).</p>
+  <h4>Keterkaitan</h4><p>Standar penting pelumas roda gigi industri. Sumber: ASTM D2782-19, Standard Test Method for Measurement of Extreme-Pressure Properties of Lubricating Fluids (Timken Method).</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan langsung angka pon Timken OK load dengan angka kgf Four-Ball weld load.</p>
   </details>
-
   <details>
-  <summary><h3>B. Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Definisi Timken OK Load dan Score Load</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan batas beban tertinggi sebelum terjadi goresan berat (scoring).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, penentu akhir suku cadang, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya diambil kasus yang memuat validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Keputusan Desain Akhir, lalu validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membedakan permukaan bekas kontak halus mengilap (OK) dari robekan kasar (score/fail).</p>
+  <h4>Poin bahasan</h4><p>OK load: beban maksimum lulus; Score load: beban minimum gagal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Biasanya diuji dalam kelipatan 5 lbf (atau 2,27 kg) pada rentang beban tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: lakukan uji pada beban perkiraan. Langkah 2: periksa visual bekas blok di bawah kaca pembesar; bila mulus tanpa sobekan = OK. Langkah 3: naikkan beban satu langkah hingga muncul scoring.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: oli roda gigi industri yang gagal di 65 lbf dan mulus di 60 lbf memiliki Timken OK Load = 60 lbf (~27 kg). Latihan: apakah Timken OK Load sama dengan Weld Load Four-Ball (kunci: tidak, Timken berhenti saat mulai scoring sebelum terlas penuh).</p>
+  <h4>Batas Cakupan</h4><p>Kriteria lulus bersifat visual standar.</p>
+  <h4>Keterkaitan</h4><p>Metrik klasik lembar spesifikasi (TDS) pelumas. Sumber: ASTM D2782-19, Standard Test Method for Measurement of Extreme-Pressure Properties of Lubricating Fluids (Timken Method).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap bekas kontak mengilap lebar pada blok sebagai kegagalan scoring.</p>
   </details>
-
   <details>
-  <summary><h3>C. Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Menghitung Tekanan Kontak Rata-Rata pada Blok Timken</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah beban lulus menjadi estimasi tegangan kontak garis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: lebar muka (mm), sudut tekan (derajat), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung tekanan p_avg = F_kontak / (lebar_blok * panjang_scar).</p>
+  <h4>Poin bahasan</h4><p>Luas bekas aus persegi panjang setelah 10 menit uji.</p>
+  <h4>Definisi &amp; notasi</h4><p>p_avg = F_kontak / (w * l_scar).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ukur lebar dan panjang bekas kontak di blok. Langkah 2: kalikan untuk luas area A. Langkah 3: bagi gaya tekan normal aktual dengan A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila gaya normal kontak 1.200 N tersebar pada area 12,7 mm x 2,0 mm (25,4 mm^2), tekanan rata-ratanya 47,2 MPa. Latihan: mengapa tekanan rata-rata turun saat bekas aus melebar (kunci: gaya sama dibagi luas lebih besar).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk evaluasi pasca-uji.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembacaan OK load. Sumber: ASTM D2782-19, Standard Test Method for Measurement of Extreme-Pressure Properties of Lubricating Fluids (Timken Method).</p>
+  <h4>Kesalahan umum</h4><p>Memakai beban luar gantung di ujung tuas langsung tanpa memperhitungkan rasio pengali tuas.</p>
   </details>
-
   <details>
-  <summary><h3>D. Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Keunggulan dan Batas Korelasi Timken terhadap Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Memahami mengapa Timken tidak selalu cocok untuk semua mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya. Pada akhir subbab, pembaca sanggup membedakan validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: sifat material pada suhu kerja, asumsi beban statis ekivalen, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya diambil kasus yang memuat validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Persamaan Kerja, lalu validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menilai kapan angka Timken OK Load relevan sebagai kriteria spesifikasi.</p>
+  <h4>Poin bahasan</h4><p>Kepekaan terhadap laju alir oli dan temperatur; variasi antar-laboratorium yang cukup besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Evaluasi kualitatif dibandingkan Four-Ball EP.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: gunakan Timken untuk menyaring pelumas kontak garis (bantalan rol, roda gigi cacing). Langkah 2: jangan jadikan satu-satunya syarat lulus tanpa uji korosi dan oksidasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: beberapa aditif membentuk lapisan sangat tipis namun tetap berkinerja baik di gearbox nyata meski angka Timken sedang. Latihan: sebutkan satu komponen mesin yang kontaknya paling mirip uji Timken (kunci: bantalan rol tirus atau roda gigi lurus pada fase luncur).</p>
+  <h4>Batas Cakupan</h4><p>Analisis kritis standar industri.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman matang membaca brosur pelumas. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Membeli oli industri semata-mata berdasarkan angka Timken OK Load tertinggi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Ringkasan Perbandingan Pin-on-Disk, Four-Ball, dan Timken</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan ketiga metode utama dalam satu tabel acuan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: data beban dan putaran, pemeriksaan satuan tiap langkah, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya diambil kasus yang memuat validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah, lalu validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memilih metode uji paling tepat dari jenis kontak dan sifat yang diukur.</p>
+  <h4>Poin bahasan</h4><p>Geometri kontak, standar ASTM, keluaran utama, dan aplikasi tipikal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pin-on-disk: material/coating. Four-Ball: AW/EP pelumas. Timken: film kontak garis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan objek uji (material padat vs pelumas cair/gemuk). Langkah 2: tentukan jenis kontak (titik/garis/bidang). Langkah 3: pilih standar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengevaluasi oli kompresor AW paling tepat memakai ASTM D4172, bukan Timken EP. Latihan: metode mana yang paling umum untuk menguji lapisan keramik tipis pada baja (kunci: Pin-on-Disk ASTM G99).</p>
+  <h4>Batas Cakupan</h4><p>Penutup inti tiga metode utama.</p>
+  <h4>Keterkaitan</h4><p>Rangkuman Bab 1 hingga Bab 7. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Memilih rig uji hanya berdasarkan ketersediaan alat tanpa mencocokkan jenis kontaknya.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: kolom putaran atau ukuran, catatan kaki tabel, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: margin terhadap beban puncak, batas suhu operasi, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya untuk dipakai pada bab berikutnya, "Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil validasi Pelumas Laboratorium terhadap Aplikasi Mesin Sebenarnya: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama; Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama; Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama; Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Uji Block-on-Ring dan Uji Goresan (Scratch Test) Tingkat Pengantar</h2></summary>
+<p><strong>Catatan:</strong> Memperluas wawasan ke metode uji kontak garis dan daya rekat lapisan tipis.</p>
   <details>
-  <summary><h3>A. Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Prinsip Uji Block-on-Ring (ASTM G77)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pengujian material padat dan pelumas dalam konfigurasi kontak garis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama. Pada akhir subbab, pembaca sanggup membedakan pengulangan Uji dari sebaran Hasil antar Spesimen yang Sama: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pengulangan Uji</li>
-    <li>Pokok sebaran Hasil antar Spesimen yang Sama pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: faktor beban aplikasi, pengaruh beban kejut, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — pengulangan Uji; sebaran Hasil antar Spesimen yang Sama: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama yang memuat pengulangan Uji: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengulangan Uji diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama. Ke depan, hasilnya diteruskan ke "Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung volume keausan blok dari lebar bekas aus melengkung.</p>
+  <h4>Poin bahasan</h4><p>Mirip Timken namun fokus pada peringkat keausan material pasangan.</p>
+  <h4>Definisi &amp; notasi</h4><p>V_blok = (w * R^2 / 2) * [2 arcsin(b / (2R)) - sin(2 arcsin(b / (2R)))].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ukur lebar scar b pada blok dan jari-jari cincin R. Langkah 2: hitung sudut busur dalam radian. Langkah 3: hitung volume V_blok.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk R = 17,5 mm, lebar blok w = 6,35 mm, dan b = 2,0 mm, volume aus blok sangat kecil (~0,12 mm^3). Latihan: mengapa blok sebaiknya lebih lunak dari cincin pada uji ASTM G77 (kunci: agar keausan terukur akurat pada satu permukaan).</p>
+  <h4>Batas Cakupan</h4><p>Tingkat pengantar; tidak membahas variasi ASTM G137 penuh.</p>
+  <h4>Keterkaitan</h4><p>Pelengkap metode utama Buku 80. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan sudut derajat pada rumus 2 arcsin(b/2R) sehingga hasil volume menjadi negatif atau kacau.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Prinsip Uji Goresan (Scratch Test) untuk Lapisan Tipis</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur daya rekat (adhesion) lapisan keras seperti TiN atau DLC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengulangan Uji tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pengulangan Uji</li>
-    <li>Pokok sebaran Hasil antar Spesimen yang Sama pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, pemilihan ukuran awal dari tabel, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — pengulangan Uji; sebaran Hasil antar Spesimen yang Sama: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama diambil kasus yang memuat pengulangan Uji, lalu pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengulangan Uji dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara pengulangan Uji dan sebaran Hasil antar Spesimen yang Sama: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi beban kritis L_c1 (retak awal) dan L_c2 (pengelupasan).</p>
+  <h4>Poin bahasan</h4><p>Indenter intan Rockwell C berujung 200 mikrometer ditarik dengan beban meningkat linear.</p>
+  <h4>Definisi &amp; notasi</h4><p>Beban kritis L_c dicatat dalam Newton (N) saat retak atau delaminasi terdeteksi akustik/optik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tarik indenter intan dengan beban naik bertahap (progressive load). Langkah 2: pantau sinyal emisi akustik dan gaya gesek. Langkah 3: konfirmasi titik L_c1 dan L_c2 di mikroskop.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lapisan TiN bermutu baik pada baja perkakas umumnya menunjukkan L_c2 di atas 40-60 N. Latihan: apa beda L_c1 dan L_c2 (kunci: L_c1 adalah retak kohesif awal dalam lapisan, L_c2 adalah terlepasnya lapisan dari substrat).</p>
+  <h4>Batas Cakupan</h4><p>Pengantar konsep tanpa membahas analisis tegangan sisa lapisan.</p>
+  <h4>Keterkaitan</h4><p>Pengujian pendukung industri pelapisan. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira beban kritis scratch test sama dengan kekerasan Vickers lapisan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Uji Abrasif Roda Karet dan Pasir Kering (ASTM G65) Ringkas</h3></summary>
+  <p><strong>Catatan:</strong> Pengantar singkat metode uji keausan abrasif tiga benda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengulangan Uji — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengulangan Uji</li>
-    <li>Pokok sebaran Hasil antar Spesimen yang Sama pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: catatan kaki tabel, pembulatan ke arah aman, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — pengulangan Uji; sebaran Hasil antar Spesimen yang Sama: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama diambil kasus yang memuat pengulangan Uji, lalu pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengulangan Uji dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan kapan uji pasir-roda karet lebih relevan daripada pin-on-disk.</p>
+  <h4>Poin bahasan</h4><p>Pasir silika terkontrol mengalir di antara roda karet berputar dan spesimen datar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hasil dilaporkan sebagai kehilangan volume (mm^3) pada prosedur standar A-E.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan tingkat kekerasan aplikasi tambang/pertanian. Langkah 2: alirkan pasir standar pada laju tetap. Langkah 3: timbang dan konversi ke volume hilang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja tahan aus AR400 kehilangan volume jauh lebih sedikit dibanding baja lunak ASTM A36 di ASTM G65. Latihan: mekanisme keausan apa yang ditiru ASTM G65 (kunci: abrasi tiga benda).</p>
+  <h4>Batas Cakupan</h4><p>Tingkat pengantar konseptual.</p>
+  <h4>Keterkaitan</h4><p>Memperluas peta uji keausan. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan pin-on-disk baja-baja untuk memprediksi ketahanan liner corong pasir tambang.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Uji Reciprocating (Bolak-Balik) Ringkas</h3></summary>
+  <p><strong>Catatan:</strong> Meniru gerak cincin torak atau sendi engsel yang berbalik arah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengulangan Uji dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pengulangan Uji</li>
-    <li>Pokok sebaran Hasil antar Spesimen yang Sama pada subbab ini</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: batas defleksi fungsional, margin terhadap beban puncak, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (pengulangan Uji; sebaran Hasil antar Spesimen yang Sama: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengulangan Uji dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengulangan Uji yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan profil kecepatan sinusoidal bolak-balik dari rotasi searah kontinu.</p>
+  <h4>Poin bahasan</h4><p>Frekuensi gerak (Hz), panjang langkah (stroke), titik balik kecepatan nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>s_total = 2 * stroke * frekuensi * waktu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tetapkan panjang langkah dan frekuensi. Langkah 2: hitung jarak tempuh total. Langkah 3: perhatikan aus terdalam di kedua titik balik karena film pelumas tipis saat v = 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: langkah 10 mm pada 5 Hz selama 60 menit menempuh jarak 360 m. Latihan: mengapa keausan terparah sering muncul di ujung langkah gerak bolak-balik (kunci: kecepatan turun ke nol sehingga pelumas hidrodinamik runtuh).</p>
+  <h4>Batas Cakupan</h4><p>Pengantar konseptual.</p>
+  <h4>Keterkaitan</h4><p>Penghubung ke tribologi mesin torak. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan faktor 2 saat menghitung jarak tempuh satu siklus maju-mundur.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Ringkasan Pemilihan Uji Tambahan</h3></summary>
+  <p><strong>Catatan:</strong> Menutup Bab 8 dengan panduan seleksi cepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama. Pada akhir subbab, pembaca sanggup membedakan pengulangan Uji dari sebaran Hasil antar Spesimen yang Sama: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pengulangan Uji</li>
-    <li>Pokok sebaran Hasil antar Spesimen yang Sama pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: bunyi tidak normal, bunyi tidak normal, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — pengulangan Uji; sebaran Hasil antar Spesimen yang Sama: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengulangan Uji dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengulangan Uji yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama untuk dipakai pada bab berikutnya, "Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengulangan Uji dan Sebaran Hasil antar Spesimen yang Sama: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memilih di antara keempat uji pengantar berdasarkan masalah industri.</p>
+  <h4>Poin bahasan</h4><p>G77: kontak garis material. Scratch: adhesion coating. G65: abrasi pasir. Reciprocating: torak/engsel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus baru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cocokkan pola gerak (searah vs bolak-balik). Langkah 2: cek apakah ada partikel abrasif atau lapisan tipis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pengujian ketahanan terkelupas DLC pada tappet mesin memakai scratch test terlebih dulu sebelum uji mesin. Latihan: metode mana yang cocok untuk meniru gerak cincin torak (kunci: reciprocating).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke standar pelumas Bab 9. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan uji abrasif pasir kering untuk mengevaluasi ketahanan rekat lapisan tipis DLC.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda; Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda; Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda; Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Standar Pengujian Pelumas Lainnya dan Lembar Data Teknis (TDS)</h2></summary>
+<p><strong>Catatan:</strong> Membaca spesifikasi pelumas di luar sifat aus dan gesekan.</p>
   <details>
-  <summary><h3>A. Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Viskositas Kinematik dan Indeks Viskositas (VI)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan ukuran kekentalan dengan kemampuan membentuk film pelumas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Membandingkan Hasil Uji dari Beban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kesalahan Membandingkan Hasil Uji dari Beban</li>
-    <li>Pokok kecepatan yang Berbeda pada subbab ini</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: syarat diterima atau ditolak, pencatatan angka penentu, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — kesalahan Membandingkan Hasil Uji dari Beban; kecepatan yang Berbeda: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda yang memuat kesalahan Membandingkan Hasil Uji dari Beban: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Membandingkan Hasil Uji dari Beban diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Ke depan, hasilnya diteruskan ke "Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kriteria Batas Aman dan Faktor Keamanannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rezim batas, campuran, hidrodinamik berurutan pada Stribeck); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membaca kelas ISO VG dan indeks viskositas dari lembar data teknis.</p>
+  <h4>Poin bahasan</h4><p>Viskositas pada 40 degC (ISO VG) dan 100 degC; ketahanan perubahan suhu.</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO VG = nilai tengah viskositas kinematik (mm^2/s atau cSt) pada 40 degC (+/- 10%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: baca viskositas 40 degC dan 100 degC di TDS. Langkah 2: cek nilai VI (oli mineral ~95-105, sintetis > 130). Langkah 3: sesuaikan dengan suhu kerja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: oli ISO VG 68 memiliki rentang viskositas 61,2 hingga 74,8 cSt pada 40 degC. Latihan: oli mana yang lebih stabil kekentalannya saat suhu melonjak: VI 95 atau VI 140 (kunci: VI 140).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pembacaan TDS untuk validasi uji.</p>
+  <h4>Keterkaitan</h4><p>Dasar korelasi sifat fisik pelumas. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan dua pelumas di uji Four-Ball tanpa menyamakan kelas viskositasnya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Uji Korosi Tembaga (ASTM D130) dan Pencegahan Karat</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan aditif EP tidak menyerang logam lunak di mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Pada akhir subbab, pembaca sanggup membedakan kesalahan Membandingkan Hasil Uji dari Beban dari kecepatan yang Berbeda: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kesalahan Membandingkan Hasil Uji dari Beban</li>
-    <li>Pokok kecepatan yang Berbeda pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: panas berlebih, panas berlebih, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — kesalahan Membandingkan Hasil Uji dari Beban; kecepatan yang Berbeda: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda diambil kasus yang memuat kesalahan Membandingkan Hasil Uji dari Beban, lalu kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Membandingkan Hasil Uji dari Beban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Mode Gagal yang Harus Dicegah, kekeliruan khas pembaca adalah tertukar antara kesalahan Membandingkan Hasil Uji dari Beban dan kecepatan yang Berbeda: Mode Gagal yang Harus Dicegah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membaca kode skala 1a hingga 4c pada strip tembaga uji.</p>
+  <h4>Poin bahasan</h4><p>1a/1b: sangat aman. 2a-2e: mulai bereaksi. 3-4: korosif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus; evaluasi warna standar pada 100 degC selama 3 jam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa keberadaan komponen kuningan/perunggu dalam mesin. Langkah 2: pastikan hasil ASTM D130 minimal 1b. Langkah 3: tolak oli bila rating 3 atau 4 untuk sistem hidrolik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: oli roda gigi GL-5 ber-sulfur aktif tinggi kadang berating 2c-3a sehingga tidak aman untuk sinkroniser kuningan. Latihan: kode terbaik pada uji korosi tembaga adalah (kunci: 1a).</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan pengantar standar kimia pelumas.</p>
+  <h4>Keterkaitan</h4><p>Validasi keamanan pelumas. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Memilih oli EP tinggi tanpa memeriksa kecocokannya terhadap bantalan perunggu.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Uji Pembentukan Busa (ASTM D892)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan dampak udara terperangkap pada kekuatan film pelumas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Pada akhir subbab, pembaca sanggup membedakan kesalahan Membandingkan Hasil Uji dari Beban dari kecepatan yang Berbeda: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kesalahan Membandingkan Hasil Uji dari Beban</li>
-    <li>Pokok kecepatan yang Berbeda pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: kapasitas beban dinamis, kapasitas beban dinamis, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (kesalahan Membandingkan Hasil Uji dari Beban; kecepatan yang Berbeda: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Membandingkan Hasil Uji dari Beban dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Membandingkan Hasil Uji dari Beban yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemilihan Komponen dari Katalog Pabrikan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membaca nilai tendensi busa dan stabilitas busa (mL / mL) di TDS.</p>
+  <h4>Poin bahasan</h4><p>Tiga urutan suhu: 24 degC, 93,5 degC, lalu kembali 24 degC.</p>
+  <h4>Definisi &amp; notasi</h4><p>Format laporan: tendensi/stabilitas (mis. 20/0 mL).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cek angka kedua (stabilitas). Langkah 2: angka 0 mL berarti busa langsung pecah dalam 10 menit. Langkah 3: bila tinggi, periksa aditif antifoam atau kontaminasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pembacaan 10/0 mL menunjukkan performa pelepasan busa sangat baik untuk sistem hidrolik bertekanan. Latihan: mengapa busa mempercepat keausan pompa (kunci: menurunkan kekakuan fluida dan memicu kavitasi serta film putus).</p>
+  <h4>Batas Cakupan</h4><p>Penjelasan sifat praktis.</p>
+  <h4>Keterkaitan</h4><p>Penghubung ke diagnosis lapangan Buku 81. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Hanya melihat angka tendensi busa awal sambil mengabaikan stabilitas busa.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Kesesuaian Standar Non-ASTM (DIN, ISO, dan IP) Sekilas</h3></summary>
+  <p><strong>Catatan:</strong> Menyebutkan padanan standar Eropa untuk uji roda gigi dan empat bola.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Membandingkan Hasil Uji dari Beban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kesalahan Membandingkan Hasil Uji dari Beban</li>
-    <li>Pokok kecepatan yang Berbeda pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: kondisi batas idealisasi, catatan pada lembar hitung, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — kesalahan Membandingkan Hasil Uji dari Beban; kecepatan yang Berbeda: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda yang memuat kesalahan Membandingkan Hasil Uji dari Beban: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Membandingkan Hasil Uji dari Beban diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva Stribeck memetakan gesekan terhadap eta U per W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengenali singkatan FZG (DIN 51354 / ISO 14635) dan IP 239 pada TDS internasional.</p>
+  <h4>Poin bahasan</h4><p>FZG load stage (FLS) untuk scuffing roda gigi; IP 239 padanan Inggris four-ball.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbandingan ringkas nama standar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: kenali padanan standar bila membaca brosur pelumas Eropa. Langkah 2: jangan menyamakan langsung skala FLS FZG dengan angka Timken.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: oli roda gigi industri bermutu baik umumnya mencantumkan FZG fail stage >= 12. Latihan: standar apa yang menjadi acuan utama uji scuffing roda gigi Eropa (kunci: FZG / ISO 14635).</p>
+  <h4>Batas Cakupan</h4><p>Ulasan sekilas sesuai batas cakupan buku.</p>
+  <h4>Keterkaitan</h4><p>Wawasan standar internasional. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan hasil dua standar berbeda tanpa memeriksa perbedaan kecepatan dan suhu uji.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Ringkasan Validasi Pelumas Menyeluruh</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun matriks lulus seleksi pelumas dari beberapa uji.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Membandingkan Hasil Uji dari Beban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kesalahan Membandingkan Hasil Uji dari Beban</li>
-    <li>Pokok kecepatan yang Berbeda pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: arah beban terbalik, arah beban terbalik, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Membandingkan Hasil Uji dari Beban; kecepatan yang Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Membandingkan Hasil Uji dari Beban dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Membandingkan Hasil Uji dari Beban yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva Stribeck memetakan gesekan terhadap eta U per W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menggabungkan hasil AW, EP, korosi, dan viskositas sebelum uji mesin nyata.</p>
+  <h4>Poin bahasan</h4><p>Tidak ada satu uji tunggal yang mewakili seluruh kualitas pelumas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Checklist 5 aspek: VG/VI, WSD, Weld/LWI, D130, D892.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: saring berdasarkan kelas viskositas. Langkah 2: periksa batas aus dan EP. Langkah 3: pastikan aman bagi material lunak dan bebas busa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: oli yang unggul di D4172 tetapi gagal di D130 tidak layak dipakai pada gearbox beroda gigi cacing perunggu. Latihan: mengapa validasi multi-parameter wajib dilakukan (kunci: menghindari menyelesaikan satu masalah sambil memicu masalah baru).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke Bab 10 (Statistik & Validasi). Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Memilih pelumas hanya dari satu angka WSD terbaik sambil mengabaikan uji korosi dan busa.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Membandingkan Hasil Uji dari Beban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kesalahan Membandingkan Hasil Uji dari Beban</li>
-    <li>Pokok kecepatan yang Berbeda pada subbab ini</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: biaya dan ketersediaan, angka terpilih untuk gambar kerja, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Membandingkan Hasil Uji dari Beban; kecepatan yang Berbeda: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda diambil kasus yang memuat kesalahan Membandingkan Hasil Uji dari Beban, lalu kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Membandingkan Hasil Uji dari Beban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda untuk dipakai pada bab berikutnya, "Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Membandingkan Hasil Uji dari Beban dan Kecepatan yang Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya, kekeliruan khas pembaca adalah tertukar antara kesalahan Membandingkan Hasil Uji dari Beban dan kecepatan yang Berbeda: Keputusan Desain Akhir, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81; Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81; Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81; Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Statistik Dasar, Repeatability, dan Ketidakpastian Uji</h2></summary>
+<p><strong>Catatan:</strong> Mengolah beberapa ulangan uji agar perbedaan antar-pelumas sah secara statistik.</p>
   <details>
-  <summary><h3>A. Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Rata-Rata, Simpangan Baku, dan Koefisien Variasi (CV)</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur sebaran hasil tiga atau lebih ulangan uji tribologi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, nama pemeriksa dan tanggal, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81 diambil kasus yang memuat hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan, lalu hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81 hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Ke depan, hasilnya diteruskan ke "Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81 dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung mean, s, dan CV% dari data WSD atau koefisien gesekan.</p>
+  <h4>Poin bahasan</h4><p>CV = (s / mean) * 100%; toleransi sebaran uji lab umumnya < 10-15%.</p>
+  <h4>Definisi &amp; notasi</h4><p>s = sqrt(sum(x_i - x_bar)^2 / (n - 1)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: kumpulkan minimal n = 3 ulangan. Langkah 2: hitung rata-rata x_bar dan simpangan baku s. Langkah 3: hitung CV% untuk menilai kestabilan proses.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tiga nilai WSD = [0,40; 0,42; 0,44] mm memberi mean = 0,42 mm, s = 0,02 mm, dan CV = 4,8% (sangat rapi). Latihan: berapa CV% jika hasil [0,40; 0,55; 0,70] mm (kunci: s = 0,15 mm, CV = 27,3%, sebaran terlalu lebar).</p>
+  <h4>Batas Cakupan</h4><p>Statistik deskriptif dasar laboratorium.</p>
+  <h4>Keterkaitan</h4><p>Standar pelaporan ilmiah dan industri. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan Oli A lebih baik dari Oli B hanya dari selisih 0,02 mm pada satu kali uji saja.</p>
   </details>
-
   <details>
-  <summary><h3>B. Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Repeatability (Satu Lab) vs. Reproducibility (Antar-Lab)</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan ketelitian internal dari kesesuaian lintas laboratorium.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: pembacaan alat ukur, arah beban terbalik, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81 diambil kasus yang memuat hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81 dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengetahui batas toleransi r dan R yang tercantum pada standar ASTM.</p>
+  <h4>Poin bahasan</h4><p>Repeatability (r): operator/mesin sama. Reproducibility (R): lab/mesin berbeda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selalu R >= r karena mencakup perbedaan alat, operator, dan batch spesimen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: baca batas r dan R pada dokumen ASTM yang digunakan. Langkah 2: cek apakah selisih dua sampel uji Anda melampaui r. Langkah 3: bila lebih kecil dari r, anggap kedua sampel setara.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila batas repeatability r pada D4172 adalah 0,12 mm, selisih antara 0,42 mm dan 0,45 mm tidak signifikan secara statistik. Latihan: mana yang selalu bernilai lebih besar, r atau R (kunci: R, reproducibility).</p>
+  <h4>Batas Cakupan</h4><p>Fokus interpretasi batas standar ASTM.</p>
+  <h4>Keterkaitan</h4><p>Pencegahan klaim performa berlebihan. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Mengklaim aditif baru unggul hanya karena selisih angka di bawah batas repeatability standar.</p>
   </details>
-
   <details>
-  <summary><h3>C. Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Mengidentifikasi dan Menangani Data Pencilan (Outlier)</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi satu hasil uji yang menyimpang tajam akibat cacat setup.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, tanggal serta pemberi persetujuan, biaya dan ketersediaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan kapan data anomali wajib diinvestigasi ulang, bukan langsung dihapus.</p>
+  <h4>Poin bahasan</h4><p>Pemeriksaan fisik bola/cakram, log suhu, dan serpihan asing.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan praktis: periksa penyebab fisik sebelum memutuskan uji ulang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tandai angka yang menyimpang jauh (> 2s). Langkah 2: cek ulang spesimen dan riwayat suhu. Langkah 3: bila ditemukan cacat mekanis nyata, catat alasan dan lakukan ulangan pengganti.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: satu bola Four-Ball yang tergores sangat dalam ternyata memiliki serat kain terjepit saat pemasangan. Latihan: bolehkah menghapus data tinggi semata-mata agar CV% terlihat kecil (kunci: tidak, harus ada bukti penyebab teknis terdokumentasi).</p>
+  <h4>Batas Cakupan</h4><p>Etika dan kendali mutu data lab.</p>
+  <h4>Keterkaitan</h4><p>Integritas laporan uji. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Menghapus data pencilan secara diam-diam tanpa mencatat alasan teknis.</p>
   </details>
-
   <details>
-  <summary><h3>D. Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Validasi Kalibrasi Sensor Gaya dan Suhu</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin tidak ada pergeseran angka akibat kesalahan instrumen.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: putaran poros (rpm), gaya tangensial (N), sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81 yang memuat hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan jadwal cek beban mati, termokopel, dan takometer sebelum seri uji.</p>
+  <h4>Poin bahasan</h4><p>Kalibrasi silang load cell dengan anak timbangan terukur; cek titik es/air mendidih termokopel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan kalibrasi = kesalahan sistematik yang tidak hilang dengan menambah ulangan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: gantung anak timbangan standar pada load cell gaya gesek. Langkah 2: cek deviasi < 1%. Langkah 3: catat tanggal kalibrasi di lembar uji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika load cell meleset +10% secara sistematik, seluruh nilai mu pada seri uji ikut tinggi 10%. Latihan: apakah menambah pengulangan dari 3 ke 10 kali menghilangkan galat kalibrasi (kunci: tidak).</p>
+  <h4>Batas Cakupan</h4><p>Praktik penjaminan mutu lab.</p>
+  <h4>Keterkaitan</h4><p>Dasar keandalan data. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan kalibrasi pabrik bertahun-tahun lalu tanpa verifikasi rutin.</p>
   </details>
-
   <details>
-  <summary><h3>E. Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Ringkasan Penyusunan Tabel Hasil Validasi</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum standar pelaporan data yang transparan dan dapat diaudit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Pada akhir subbab, pembaca sanggup membedakan hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: distribusi beban tidak merata, sifat material pada suhu kerja, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81 yang memuat hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81 hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menampilkan mean, simpangan baku, jumlah ulangan n, dan kondisi lingkungan.</p>
+  <h4>Poin bahasan</h4><p>Satu tabel lengkap memudahkan keputusan pengadaan pelumas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus baru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: sajikan angka mean +/- s (n = 3). Langkah 2: sertakan referensi standar ASTM. Langkah 3: beri catatan bila ada selisih di bawah r.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menulis 'WSD = 0,42 +/- 0,02 mm (n=3, ASTM D4172)' jauh lebih kuat secara teknis dibanding menulis '0,42 mm'. Latihan: sebutkan satu komponen statistik wajib selain rata-rata (kunci: simpangan baku s atau rentang).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke Bank Soal dan Studi Kasus. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Menghilangkan simpangan baku dan jumlah ulangan sehingga pembaca tidak dapat menilai kualitas data.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pemilihan ukuran awal dari tabel, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: interpolasi antarbaris, skala sumbu grafik, catatan kaki tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81 untuk dipakai pada bab berikutnya, "Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Uji Laboratorium dengan Diagnosis Lapangan Buku 81: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan; Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan; Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan; Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Katalog Kesalahan Umum Pengujian Tribologi</h2></summary>
+<p><strong>Catatan:</strong> Merangkum jebakan teknis yang paling sering merusak akurasi hasil uji lab.</p>
   <details>
-  <summary><h3>A. Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Salah Menyamakan Kondisi Uji dengan Aplikasi Nyata</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kontak luncur murni vs gelinding-luncur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Tiga Minyak Diuji dengan Empat Bola dari timken dalam Satu Laporan: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk studi Penutup: Tiga Minyak Diuji dengan Empat Bola</li>
-    <li>Pokok timken dalam Satu Laporan pada subbab ini</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: lebar muka (mm), modul atau diametral pitch, putaran poros (rpm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Tiga Minyak Diuji dengan Empat Bola; timken dalam Satu Laporan: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan diambil kasus yang memuat studi Penutup: Tiga Minyak Diuji dengan Empat Bola, lalu studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Tiga Minyak Diuji dengan Empat Bola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan. Ke depan, hasilnya diteruskan ke "Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghindari pemilihan rig uji yang mekanisme keausannya tidak cocok.</p>
+  <h4>Poin bahasan</h4><p>Geser murni (pin-on-disk) vs kontak titik beban kejut (Four-Ball EP) vs kontak garis (Timken).</p>
+  <h4>Definisi &amp; notasi</h4><p>Daftar periksa kesesuaian mekanisme.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: identifikasi rezim pelumasan dan jenis kontak di lapangan. Langkah 2: pilih uji terdekat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memakai pin-on-disk kering untuk mengevaluasi oli transmisi otomotif tidak relevan karena pelumasnya tidak diuji pada tekanan EHL. Latihan: mengapa kesesuaian mekanisme penting (kunci: peringkat kandidat bisa terbalik total bila mekanisme ausnya berbeda).</p>
+  <h4>Batas Cakupan</h4><p>Pencegahan kesalahan desain uji.</p>
+  <h4>Keterkaitan</h4><p>Katalog kesalahan utama. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Mewajibkan nilai Timken tertinggi untuk semua jenis pelumas termasuk oli hidrolik berpresisi tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>B. Kontaminasi Silang Antar-Sampel Pelumas</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah sisa aditif oli lama memengaruhi hasil oli baru.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Tiga Minyak Diuji dengan Empat Bola dari timken dalam Satu Laporan: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk studi Penutup: Tiga Minyak Diuji dengan Empat Bola</li>
-    <li>Pokok timken dalam Satu Laporan pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, faktor beban aplikasi, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (studi Penutup: Tiga Minyak Diuji dengan Empat Bola; timken dalam Satu Laporan: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Tiga Minyak Diuji dengan Empat Bola dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Tiga Minyak Diuji dengan Empat Bola yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan protokol pencucian menyeluruh setiap kali berganti sampel pelumas.</p>
+  <h4>Poin bahasan</h4><p>Aditif EP/AW dapat melekat di dinding mangkuk dan menurunkan aus oli tanpa aditif berikutnya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bilas ganda dengan pelarut dan sedikit sampel oli baru sebelum uji.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: bongkar dan bersihkan ultrasonik mangkuk serta penjepit bola. Langkah 2: bilas sekali dengan oli baru yang akan diuji. Langkah 3: baru isi penuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sisa 0,1 mL oli EP pada mangkuk mampu menaikkan semu performa oli dasar murni hingga 30%. Latihan: bagaimana cara mencegah efek carry-over antar-sampel (kunci: pencucian ultrasonik penuh dan bilas dengan sampel berikutnya).</p>
+  <h4>Batas Cakupan</h4><p>Disiplin prosedur lab.</p>
+  <h4>Keterkaitan</h4><p>Standar operasi ASTM D4172. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengelap mangkuk dengan tisu kering ketika berganti jenis oli uji.</p>
   </details>
-
   <details>
-  <summary><h3>C. Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>C. Mengabaikan Suhu Bulk vs. Suhu Kontak</h3></summary>
+  <p><strong>Catatan:</strong> Menyadari perbedaan panas rata-rata bak oli dengan titik panas mikro.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk studi Penutup: Tiga Minyak Diuji dengan Empat Bola</li>
-    <li>Pokok timken dalam Satu Laporan pada subbab ini</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pencatatan hasil antara, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Tiga Minyak Diuji dengan Empat Bola; timken dalam Satu Laporan: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan diambil kasus yang memuat studi Penutup: Tiga Minyak Diuji dengan Empat Bola, lalu studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Tiga Minyak Diuji dengan Empat Bola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan timken dalam Satu Laporan: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengontrol suhu bak oli secara stabil dengan pemanas PID sebelum mulai.</p>
+  <h4>Poin bahasan</h4><p>Tunggu kesetimbangan termal 10-15 menit sebelum memutar motor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Viskositas berubah drastis terhadap fluktuasi suhu +/- 5 degC.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: panaskan bak ke 75 degC (D4172). Langkah 2: verifikasi stabil +/- 1 degC selama 5 menit. Langkah 3: mulai uji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memulai uji D4172 pada suhu ruang 25 degC (bukan 75 degC) membuat viskositas 4-6 kali lebih kental sehingga WSD tampak jauh lebih kecil secara palsu. Latihan: mengapa suhu awal sangat memengaruhi hasil D4172 (kunci: karena kekentalan menentukan ketebalan film pelumas).</p>
+  <h4>Batas Cakupan</h4><p>Kontrol lingkungan uji.</p>
+  <h4>Keterkaitan</h4><p>Mencegah deviasi viskositas. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Menyalakan motor tepat saat pemanas baru dinyalakan sebelum suhu mencapai target standar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>D. Menggunakan Ulang Bola atau Jalur Disk yang Sama</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin permukaan kontak awal selalu baru dan terstandar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Tiga Minyak Diuji dengan Empat Bola tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk studi Penutup: Tiga Minyak Diuji dengan Empat Bola</li>
-    <li>Pokok timken dalam Satu Laporan pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: interpolasi antarbaris, baris beban terdekat, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — studi Penutup: Tiga Minyak Diuji dengan Empat Bola; timken dalam Satu Laporan: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan diambil kasus yang memuat studi Penutup: Tiga Minyak Diuji dengan Empat Bola, lalu studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Tiga Minyak Diuji dengan Empat Bola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memastikan tidak ada bekas aus atau lapisan oksida lama ikut terbawa.</p>
+  <h4>Poin bahasan</h4><p>Satu kali uji = satu set bola baru atau satu jalur radial bersih.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji ulang wajib menggeser radius r_t atau memoles ulang disk penuh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: buang/arsipkan bola bekas uji setelah difoto. Langkah 2: tandai jalur disk yang sudah terpakai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menjalankan uji kedua tepat di atas jalur disk pertama langsung mengubah kontak titik baru menjadi kontak konformal beralur. Latihan: bolehkah memutar bola bawah D4172 ke sisi bersih untuk menghemat biaya (kunci: tidak disarankan karena bisa berubah dimensi dan suhu lokal).</p>
+  <h4>Batas Cakupan</h4><p>Kendali integritas spesimen.</p>
+  <h4>Keterkaitan</h4><p>Mencegah bias uji. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Menyimpan kembali bola bekas uji ke kotak bola baru.</p>
   </details>
-
   <details>
-  <summary><h3>E. Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>E. Ringkasan Disiplin Dokumentasi Foto dan Log</h3></summary>
+  <p><strong>Catatan:</strong> Menutup katalog kesalahan dengan standar arsip data.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Tiga Minyak Diuji dengan Empat Bola — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk studi Penutup: Tiga Minyak Diuji dengan Empat Bola</li>
-    <li>Pokok timken dalam Satu Laporan pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, syarat diterima atau ditolak, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — studi Penutup: Tiga Minyak Diuji dengan Empat Bola; timken dalam Satu Laporan: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan yang memuat studi Penutup: Tiga Minyak Diuji dengan Empat Bola: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Tiga Minyak Diuji dengan Empat Bola diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Tiga Minyak Diuji dengan Empat Bola dan Timken dalam Satu Laporan untuk dipakai pada bab berikutnya, "Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan setiap hasil numerik disertai bukti visual bekas aus.</p>
+  <h4>Poin bahasan</h4><p>Skala mikrometer pada foto mikroskop; nomor batch oli; tanggal dan operator.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tanpa skala, foto bekas aus sulit diverifikasi ulang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: selalu aktifkan scale bar pada kamera mikroskop. Langkah 2: beri nama berkas foto sesuai kode sampel dan nomor ulangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengarsipkan foto scar bersama tabel CSV memudahkan penelusuran kembali bila kelak muncul keluhan di lapangan. Latihan: informasi wajib apa yang harus tampak di foto bekas aus (kunci: skala ukuran / scale bar).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Standar penelusuran audit lab. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpan foto bekas aus tanpa skala ukuran sehingga tidak dapat dibandingkan ulang.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk; Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk; Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk; Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Bank Soal Terbimbing: Pin-on-Disk dan Archard</h2></summary>
+<p><strong>Catatan:</strong> Latihan perhitungan tangan bertahap untuk ASTM G99 dan hukum keausan.</p>
   <details>
-  <summary><h3>A. Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Soal 1: Kecepatan dan Jarak Tempuh Pin-on-Disk</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung parameter kinematika pengujian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: interpolasi antarbaris, catatan kaki tabel, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel dan Grafik Standar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan v (m/s) dan s (m) dari r_t, n, dan durasi t.</p>
+  <h4>Poin bahasan</h4><p>r_t = 18 mm, n = 400 rpm, t = 25 menit.</p>
+  <h4>Definisi &amp; notasi</h4><p>v = 2 pi r_t n / 60; s = v * (60 t).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ubah r_t ke 0,018 m. Langkah 2: hitung v. Langkah 3: kalikan 1.500 detik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: v = 0,754 m/s; s = 1.131 m. Latihan mandiri: hitung s jika durasi ditambah menjadi 50 menit (kunci: 2.262 m).</p>
+  <h4>Batas Cakupan</h4><p>Gerak rotasi stabil.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 1.B. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan nilai r_t dalam milimeter langsung ke rumus sehingga v meleset 1.000 kali.</p>
   </details>
-
   <details>
-  <summary><h3>B. Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Soal 2: Volume Keausan Bola dan Laju Keausan Spesifik</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung V_pin dan k dari diameter scar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: batas defleksi fungsional, pencatatan angka penentu, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman dan Faktor Keamanannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan rumus pendekatan pi d^4 / (64 R) dan membagi F_n * s.</p>
+  <h4>Poin bahasan</h4><p>R = 4,0 mm, d = 0,80 mm, F_n = 15 N, s = 1.000 m.</p>
+  <h4>Definisi &amp; notasi</h4><p>V ~ pi * d^4 / (64 R); k = V / (F_n * s).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung 0,80^4 = 0,4096. Langkah 2: hitung V. Langkah 3: bagi dengan 15.000 N.m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: V = 0,00503 mm^3; k = 3,35e-7 mm^3/(N.m). Latihan mandiri: berapa V jika d turun separuh menjadi 0,40 mm (kunci: 1/16 kali, ~0,000314 mm^3).</p>
+  <h4>Batas Cakupan</h4><p>Cakram dianggap jauh lebih keras.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 2.B. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Lupa pangkat empat pada diameter scar saat memakai rumus pendekatan bola.</p>
   </details>
-
   <details>
-  <summary><h3>C. Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Soal 3: Volume Keausan Cakram Lunak</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung kehilangan volume alur melingkar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: perubahan warna permukaan, pitting atau skor, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk yang memuat latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva Stribeck memetakan gesekan terhadap eta U per W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan rumus V_disk = pi r_d d_d^3 / (6 R).</p>
+  <h4>Poin bahasan</h4><p>R = 3,0 mm, r_d = 12 mm, d_d = 1,0 mm.</p>
+  <h4>Definisi &amp; notasi</h4><p>V_disk = pi * 12 * 1,0^3 / (6 * 3,0).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pastikan seluruh ukuran dalam mm. Langkah 2: hitung rasio.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: V_disk = 2,094 mm^3. Latihan mandiri: hitung V_disk bila r_d diperbesar ke 24 mm (kunci: 4,189 mm^3).</p>
+  <h4>Batas Cakupan</h4><p>Pin dianggap tidak aus.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 2.C. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Memakai pangkat dua alih-alih pangkat tiga untuk lebar alur d_d.</p>
   </details>
-
   <details>
-  <summary><h3>D. Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Soal 4: Kehilangan Massa ke Laju Keausan</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah data timbangan ke satuan baku k.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: perkakas pemasangan, kapasitas beban dinamis, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk diambil kasus yang memuat latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan, lalu latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung V (mm^3) dari delta_m (mg) dan rho (g/cm^3).</p>
+  <h4>Poin bahasan</h4><p>Baja (7,85 g/cm^3) kehilangan 15,7 mg; F_n = 40 N; s = 800 m.</p>
+  <h4>Definisi &amp; notasi</h4><p>V (mm^3) = delta_m (mg) / rho (g/cm^3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa bahwa mg / (g/cm^3) langsung menghasilkan mm^3! Langkah 2: bagi dengan F_n * s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: V = 15,7 / 7,85 = 2,0 mm^3; k = 2,0 / 32.000 = 6,25e-5 mm^3/(N.m). Latihan mandiri: berapa volume bila bahan aluminium (2,70 g/cm^3) kehilangan 5,4 mg (kunci: 2,0 mm^3).</p>
+  <h4>Batas Cakupan</h4><p>Tanpa oksidasi berat.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 2.D. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan ulang dengan 1.000 saat membagi mg dengan g/cm^3.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Soal 5: Konstanta Archard K Tak Berdimensi</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung K dari k dan kekerasan material H.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, toleransi selisih persen, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyamakan satuan sebelum menghitung konstanta Archard.</p>
+  <h4>Poin bahasan</h4><p>k = 2,0e-5 mm^3/(N.m), kekerasan H = 2.500 MPa (2.500 N/mm^2).</p>
+  <h4>Definisi &amp; notasi</h4><p>K = k (m^3/N.m) * H (N/m^2) = k (mm^3/N.m) * H (MPa) * 10^-3.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ubah k ke m^3/(N.m) (2,0e-14). Langkah 2: kalikan H dalam Pa (2,5e9).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: K = 5,0e-5 (tak berdimensi). Latihan mandiri: apakah K lebih kecil berarti material lebih tahan aus (kunci: ya).</p>
+  <h4>Batas Cakupan</h4><p>Aus adhesif/abrasif tunak.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 1.D. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan angka mm^3/(N.m) langsung dengan MPa tanpa faktor konversi 10^-3.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: arah beban terbalik, tanda tegangan terbalik, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk untuk dipakai pada bab berikutnya, "Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Laju Keausan Spesifik dari Data Uji Pin-on-Disk. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva Stribeck memetakan gesekan terhadap eta U per W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas; Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas; Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas; Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Bank Soal Terbimbing: Four-Ball, Timken, dan Statistik</h2></summary>
+<p><strong>Catatan:</strong> Latihan pengolahan data ASTM D4172, D5183, D2782, dan CV%.</p>
   <details>
-  <summary><h3>A. Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Soal 1: Perhitungan WSD Rata-Rata Enam Pembacaan</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan angka akhir laporan ASTM D4172.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kalibrasi Beban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kalibrasi Beban</li>
-    <li>Pokok kecepatan Alat Uji Tingkat Pengantar Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memastikan ketersediaan suku cadang selama umur mesin</li>
-    <li>Data kunci: alternatif merek setara, alternatif merek setara, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (kalibrasi Beban; kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas diambil kasus yang memuat kalibrasi Beban, lalu kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kalibrasi Beban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Ke depan, hasilnya diteruskan ke "Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Merata-ratakan pembacaan dua sumbu dari ketiga bola bawah.</p>
+  <h4>Poin bahasan</h4><p>Bola 1: 0,41 & 0,43; Bola 2: 0,44 & 0,42; Bola 3: 0,45 & 0,43 mm.</p>
+  <h4>Definisi &amp; notasi</h4><p>WSD = sum(6 pembacaan) / 6.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jumlahkan keenam nilai (2,58 mm). Langkah 2: bagi enam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: WSD = 0,43 mm. Latihan mandiri: hitung selisih bila dibandingkan oli acuan 0,55 mm (kunci: turun 0,12 mm atau 21,8%).</p>
+  <h4>Batas Cakupan</h4><p>Sesuai D4172.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 5.C. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Membagi jumlah 6 pembacaan dengan 3 karena hanya ingat jumlah bola.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Soal 2: Koefisien Gesekan Four-Ball dari Torsi</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan konstanta geometri empat bola 12,7 mm.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Pada akhir subbab, pembaca sanggup membedakan kalibrasi Beban dari kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kalibrasi Beban</li>
-    <li>Pokok kecepatan Alat Uji Tingkat Pengantar Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: sumber selisih utama, nama pemeriksa dan tanggal, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (kalibrasi Beban; kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kalibrasi Beban dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kalibrasi Beban yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva Stribeck memetakan gesekan terhadap eta U per W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung mu dari torsi lengan dan beban total.</p>
+  <h4>Poin bahasan</h4><p>F = 40 kgf, T = 18,0 kgf.cm.</p>
+  <h4>Definisi &amp; notasi</h4><p>mu = 0,22300 * T / F.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pastikan satuan kgf dan kgf.cm. Langkah 2: evaluasi rumus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: mu = 0,22300 * 18,0 / 40 = 0,100. Latihan mandiri: berapa mu bila torsi turun menjadi 12,0 kgf.cm pada beban sama (kunci: 0,067).</p>
+  <h4>Batas Cakupan</h4><p>Geometri standar ASTM D5183.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 5.D. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan satuan N.m ke rumus empiris 0,22300 yang khusus untuk kgf.cm dan kgf.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Soal 3: Daya Panas Gesek pada Kontak Pin-on-Disk</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung daya pemanasan lokal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kalibrasi Beban dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kalibrasi Beban</li>
-    <li>Pokok kecepatan Alat Uji Tingkat Pengantar Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, baris tabel bergeser, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — kalibrasi Beban; kecepatan Alat Uji Tingkat Pengantar Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas yang memuat kalibrasi Beban: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kalibrasi Beban diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva Stribeck memetakan gesekan terhadap eta U per W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung P_f = mu * F_n * v.</p>
+  <h4>Poin bahasan</h4><p>mu = 0,18, F_n = 30 N, v = 1,5 m/s.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_f = 0,18 * 30 * 1,5.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: kalikan ketiga besaran SI. Langkah 2: nyatakan dalam Watt.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: P_f = 8,1 W. Latihan mandiri: berapa P_f jika F_n dinaikkan ke 50 N dengan mu dan v tetap (kunci: 13,5 W).</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan energi awal.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 4.D. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan kecepatan v sehingga melaporkan gaya gesek newton sebagai daya watt.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Soal 4: Evaluasi Repeatability Dua Oli</h3></summary>
+  <p><strong>Catatan:</strong> Menilai apakah selisih WSD signifikan secara statistik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kalibrasi Beban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kalibrasi Beban</li>
-    <li>Pokok kecepatan Alat Uji Tingkat Pengantar Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: margin keamanan terpilih, biaya dan ketersediaan, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — kalibrasi Beban; kecepatan Alat Uji Tingkat Pengantar Sekilas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kalibrasi Beban dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kalibrasi Beban yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan |WSD_A - WSD_B| terhadap batas repeatability r = 0,12 mm.</p>
+  <h4>Poin bahasan</h4><p>Oli A: 0,40 mm; Oli B: 0,48 mm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selisih = 0,08 mm < r = 0,12 mm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung selisih absolut. Langkah 2: bandingkan dengan r.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: belum berbeda signifikan menurut batas repeatability r; perlu uji tambahan atau beban lebih berat. Latihan mandiri: berapa selisih minimum agar dianggap berbeda (kunci: > 0,12 mm).</p>
+  <h4>Batas Cakupan</h4><p>Batas standar ASTM.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 10.B. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Langsung memutuskan mengganti pemasok oli dari selisih yang masih di dalam rentang r.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Soal 5: Menghitung Mean, s, dan CV% Tiga Ulangan</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur kualitas repeatability uji.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kalibrasi Beban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk kalibrasi Beban</li>
-    <li>Pokok kecepatan Alat Uji Tingkat Pengantar Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: diameter nominal (mm), diameter nominal (mm), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — kalibrasi Beban; kecepatan Alat Uji Tingkat Pengantar Sekilas: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas diambil kasus yang memuat kalibrasi Beban, lalu kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kalibrasi Beban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung rata-rata, simpangan baku sampel, dan CV%.</p>
+  <h4>Poin bahasan</h4><p>Data mu = [0,080; 0,084; 0,088].</p>
+  <h4>Definisi &amp; notasi</h4><p>mean = 0,084; s = sqrt(((−0,004)^2 + 0 + (0,004)^2)/2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung mean. Langkah 2: hitung s (n-1 = 2). Langkah 3: hitung (s/mean)*100%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: mean = 0,084; s = 0,004; CV = 4,76% (sangat konsisten). Latihan mandiri: apakah CV < 10% umumnya dapat diterima di uji tribologi (kunci: ya).</p>
+  <h4>Batas Cakupan</h4><p>Statistik sampel kecil.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 10.A. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Membagi jumlah kuadrat deviasi dengan n (3) alih-alih n - 1 (2).</p>
   </details>
-
-  <details>
-  <summary><h3>F. Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kalibrasi Beban dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk kalibrasi Beban</li>
-    <li>Pokok kecepatan Alat Uji Tingkat Pengantar Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: batas tegangan izin, pengaruh beban kejut, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — kalibrasi Beban; kecepatan Alat Uji Tingkat Pengantar Sekilas: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas diambil kasus yang memuat kalibrasi Beban, lalu kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kalibrasi Beban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kalibrasi Beban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kalibrasi Beban</li>
-    <li>Pokok kecepatan Alat Uji Tingkat Pengantar Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, data beban dan putaran, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — kalibrasi Beban; kecepatan Alat Uji Tingkat Pengantar Sekilas: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas yang memuat kalibrasi Beban: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kalibrasi Beban diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas untuk dipakai pada bab berikutnya, "Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kalibrasi Beban dan Kecepatan Alat Uji Tingkat Pengantar Sekilas: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva Stribeck memetakan gesekan terhadap eta U per W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata; Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata; Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata; Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Studi Evaluasi Pelapisan Permukaan pada Pin-on-Disk</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan ASTM G99 dan uji goresan untuk menilai pelapis keras tipis.</p>
   <details>
-  <summary><h3>A. Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Pengujian Pelapis DLC dan TiN pada Substrat Baja</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan performa gesekan kering baja polos vs berlapis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Pada akhir subbab, pembaca sanggup membedakan pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: alasan kandidat gugur, kemudahan pasang dan ganti, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata yang memuat pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Ke depan, hasilnya diteruskan ke "Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menilai penurunan mu dan k setelah aplikasi pelapisan PVD.</p>
+  <h4>Poin bahasan</h4><p>Baja tanpa pelapis: mu ~0,6-0,8; DLC: mu ~0,1-0,2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor pengurangan aus = k_polos / k_lapis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: uji substrat baja polos sebagai acuan. Langkah 2: uji sampel berlapis pada parameter identik. Langkah 3: hitung rasio perbaikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila k baja polos 1e-4 dan DLC 2e-6 mm^3/(N.m), ketahanan aus meningkat 50 kali lipat. Latihan: mengapa beban terlalu besar pada pin tajam dapat menembus lapisan tipis (kunci: deformasi plastis substrat lunak di bawahnya menyebabkan egg-shell effect).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas proses deposisi PVD.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi industri manufaktur perkakas. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Menguji pelapis keras tipis pada beban ekstrem tanpa memeriksa kapasitas dukung substrat.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Mendeteksi Tembusnya Lapisan (Coating Breakthrough)</h3></summary>
+  <p><strong>Catatan:</strong> Membaca kenaikan tajam kurva COF saat substrat terbuka.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: sudut tekan (derajat), putaran poros (rpm), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata yang memuat pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan jarak tempuh umur lapisan s_kritis.</p>
+  <h4>Poin bahasan</h4><p>Kurva mu melandai rendah lalu melonjak tajam ke nilai substrat.</p>
+  <h4>Definisi &amp; notasi</h4><p>s_kritis adalah jarak saat mu melampaui batas ambang (mis. +50% dari mu tunak).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jalankan uji hingga lonjakan tajam muncul. Langkah 2: hentikan dan cek jejak aus di mikroskop untuk memastikan substrat tampak. Langkah 3: catat s_kritis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lapisan 2 mikrometer bertahan stabil 450 m pada mu = 0,15 lalu melonjak ke 0,62 pada 455 m. Latihan: apa yang terjadi bila uji dihentikan di 200 m (kunci: umur penuh lapisan belum diketahui).</p>
+  <h4>Batas Cakupan</h4><p>Metode peringkat lapisan tipis.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan praktis uji coating. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Mengira lonjakan gesek acak sebagai tanda selesainya uji tanpa konfirmasi mikroskop.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Uji Pasangan Polimer-Logam (PTFE/PEEK vs. Baja)</h3></summary>
+  <p><strong>Catatan:</strong> Menangani sifat transfer film unik material polimer.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: sifat material pada suhu kerja, rentang putaran operasi, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata yang memuat pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa keausan polimer sering menurun setelah film transfer terbentuk.</p>
+  <h4>Poin bahasan</h4><p>Baja bertekstur halus membantu menempelnya transfer film PTFE tipis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan beban dan kecepatan PV (P * v) di bawah batas termal polimer.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cek batas PV material polimer. Langkah 2: jaga kecepatan uji agar suhu permukaan tidak melelehkan polimer. Langkah 3: amati film transfer pada cakram baja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: PEEK tahan PV jauh lebih tinggi dibanding PTFE murni tanpa pengisi. Latihan: mengapa pembersihan ulang dengan pelarut kuat merusak uji polimer (kunci: dapat melarutkan atau meretakkan permukaan polimer).</p>
+  <h4>Batas Cakupan</h4><p>Pengantar tribologi polimer.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi bantalan kering dan seal. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan uji polimer pada kecepatan logam tinggi hingga spesimen meleleh.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Perbandingan Biaya vs. Peningkatan Umur Aus</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan data k laboratorium ke keputusan desain.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, pemeriksaan satuan tiap langkah, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem stick-slip muncul pada pelumasan batas kecepatan rendah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung rasio nilai ekonomis antara perlakuan permukaan murah dan mahal.</p>
+  <h4>Poin bahasan</h4><p>Indeks nilai = (k_lama / k_baru) / (biaya_baru / biaya_lama).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio > 1 berarti peningkatan performa melampaui kenaikan biaya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ambil nilai k kedua opsi dari uji G99. Langkah 2: bagi rasio penurunan aus oleh rasio harga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lapisan seharga 2x yang menurunkan aus 10x memberi indeks nilai 5,0 (sangat layak). Latihan: jika biaya naik 4x dan aus hanya turun 2x, apakah layak (kunci: tidak, indeks 0,5 < 1).</p>
+  <h4>Batas Cakupan</h4><p>Analisis tekno-ekonomi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani lab ke manajemen teknik. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Memilih pelapis termahal hanya dari nilai mu terkecil tanpa menghitung indeks biaya-umur.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Ringkasan Pengujian Material Padat</h3></summary>
+  <p><strong>Catatan:</strong> Menutup bab evaluasi material padat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: satuan kepala kolom, nomor tabel dan edisi standar, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata untuk dipakai pada bab berikutnya, "Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan Pasangan Material Spesimen agar Mewakili Kontak Mesin Nyata: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi kelengkapan data pasangan material.</p>
+  <h4>Poin bahasan</h4><p>Cantumkan kedua pasangan (pin + disk), beban, kecepatan, suhu, dan RH.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus baru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: arsipkan foto kedua permukaan (pin dan disk). Langkah 2: pastikan perbandingan memakai nilai k dan PV yang setara.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pasangan material yang cocok untuk geser kering belum tentu optimal untuk pelumasan batas. Latihan: sebutkan besaran yang membatasi uji polimer (kunci: batas PV / suhu leleh).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke validasi pelumas Bab 15. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Menarik kesimpulan dari uji polimer tanpa memastikan suhu tidak melampaui batas PV.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas; Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas; Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas; Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Validasi Pelumas terhadap Aplikasi Industri Nyata</h2></summary>
+<p><strong>Catatan:</strong> Menjembatani angka uji lab menjadi keputusan pemilihan pelumas di lapangan.</p>
   <details>
-  <summary><h3>A. Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Matriks Korelasi Uji Lab vs. Komponen Mesin</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan uji standar ke jenis mesin yang tepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pencatatan hasil antara, margin terhadap batas izin, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas diambil kasus yang memuat uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah, lalu uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Ke depan, hasilnya diteruskan ke "Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kombinasi uji ASTM wajib untuk oli hidrolik, roda gigi, dan gemuk bantalan.</p>
+  <h4>Poin bahasan</h4><p>Hidrolik: D4172 + D130 + D892. Roda gigi EP: D2783 + D2782 + FZG. Gemuk: D2266 + D2596.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus tambahan; pemetaan berbasis risiko kegagalan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: identifikasi komponen kritis (pompa, gigi, bantalan). Langkah 2: pilih minimal 2-3 uji relevan. Langkah 3: tetapkan ambang batas penerimaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menyeleksi oli hidrolik tekanan tinggi menuntut WSD D4172 rendah, korosi D130 1a/1b, dan stabilitas busa D892 nol. Latihan: uji apa yang paling relevan untuk memvalidasi kapasitas beban ekstrem gemuk bantalan beban berat (kunci: Four-Ball EP ASTM D2596).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan persetujuan OEM mesin.</p>
+  <h4>Keterkaitan</h4><p>Jembatan langsung menuju Buku 81. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Memakai standar uji tunggal yang sama untuk semua jenis mesin pabrik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Simulasi Uji Umur Dipercepat dan Risikonya</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan batas menaikkan beban/suhu agar uji cepat selesai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: skala sumbu grafik, kurva faktor koreksi, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali kapan percepatan uji mengubah mekanisme kerusakan asli.</p>
+  <h4>Poin bahasan</h4><p>Batas kenaikan suhu tidak boleh melewati ambang degradasi aditif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi foto bekas aus pada uji dipercepat vs komponen rusak asli.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: naikkan beban/suhu secara bertahap sambil memantau bentuk scar. Langkah 2: hentikan bila mekanisme bergeser dari abrasi ringan ke scuffing. Langkah 3: pastikan kesamaan morfologi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menaikkan suhu uji oli mineral dari 75 ke 160 degC langsung mengoksidasi oli sehingga tidak lagi mewakili umur pompa normal 60 degC. Latihan: bagaimana cara membuktikan uji dipercepat masih valid (kunci: morfologi keausan spesimen menyerupai kerusakan lapangan).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip dasar accelerated testing.</p>
+  <h4>Keterkaitan</h4><p>Menjaga validitas ekstrapolasi. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan beban 10x lipat agar uji selesai 1 jam lalu mengklaim hasilnya mewakili operasi 10.000 jam.</p>
   </details>
-
   <details>
-  <summary><h3>C. Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Uji Kompatibilitas Saat Mengganti Merek Pelumas</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah reaksi buruk aditif saat terjadi pencampuran residu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: batas suhu operasi, kriteria kekakuan, margin terhadap beban puncak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas diambil kasus yang memuat uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Kriteria Batas Aman, lalu uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjalankan uji cepat pada campuran 50/50 dan 90/10 sebelum transisi penuh.</p>
+  <h4>Poin bahasan</h4><p>Pemeriksaan kejernihan, endapan, busa, serta WSD campuran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lakukan D4172 dan D892 pada sampel campuran bila oli tak dapat dikuras 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: campur oli lama dan baru sesuai rasio sisa di sistem. Langkah 2: diamkan 24 jam pada suhu kerja. Langkah 3: uji keausan dan busa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pencampuran oli EP sulfur-fosfor dengan oli motor tanpa izin terkadang membentuk endapan lengket. Latihan: mengapa uji campuran 90/10 penting saat flushing terbatas (kunci: mensimulasikan sisa 10% oli lama yang terjebak di pipa/silinder).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup analisis kimia FTIR penuh.</p>
+  <h4>Keterkaitan</h4><p>Praktik aman transisi pelumas pabrik. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menuang oli sintetis baru untuk menambah level oli mineral lama tanpa cek kompatibilitas.</p>
   </details>
-
   <details>
-  <summary><h3>D. Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Menetapkan Ambang Lulus/Gagal untuk Pengadaan</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah data lab menjadi klausul teknis pengadaan yang jelas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Pada akhir subbab, pembaca sanggup membedakan uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: perubahan warna permukaan, deformasi permanen, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas diambil kasus yang memuat uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Mode Gagal yang Harus Dicegah, lalu uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menulis kriteria kuantitatif terukur (mis. WSD <= 0,45 mm) dalam dokumen tender.</p>
+  <h4>Poin bahasan</h4><p>Hindari kata kabur seperti 'berkualitas tinggi' atau 'tahan lama'.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cantumkan nama standar, parameter beban/suhu, dan nilai batas tegas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tetapkan nilai acuan dari pelumas OEM yang terbukti berhasil. Langkah 2: beri margin wajar berdasarkan batas repeatability r. Langkah 3: wajibkan sertifikat uji batch.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: klausul jelas berbunyi 'WSD <= 0,45 mm pada ASTM D4172 (40 kgf, 75 degC, 60 menit)'. Latihan: mengapa kata 'tahan aus tinggi' tidak layak di dokumen pengadaan (kunci: tidak dapat diukur atau diverifikasi secara objektif).</p>
+  <h4>Batas Cakupan</h4><p>Pedoman teknis pengadaan.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi industri nyata. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Menulis batas angka tanpa menyebutkan standar metode uji dan kondisi beban/suhunya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Ringkasan Jembatan ke Diagnosis Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Menutup bab validasi sebelum membahas evaluasi akhir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Pada akhir subbab, pembaca sanggup membedakan uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: kapasitas beban dinamis, kelas toleransi komponen, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas diambil kasus yang memuat uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemilihan Komponen dari Katalog Pabrikan, lalu uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan data uji awal (baseline) dengan pemantauan lapangan di Buku 81.</p>
+  <h4>Poin bahasan</h4><p>Baseline WSD/COF/viskositas menjadi patokan penurunan mutu oli pakai.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus tambahan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: simpan data uji oli baru sebagai baseline. Langkah 2: rujuk ke Buku 81 saat mendiagnosis panas atau keausan di lapangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penurunan tajam kemampuan EP pada oli pakai memberi peringatan dini jadwal penggantian oli. Latihan: di buku mana diagnosis panas berlebih dan foaming lapangan dibahas penuh (kunci: Buku 81).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Kaitan erat dengan Buku 81. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Memulai operasi pabrik dengan pelumas baru tanpa mengarsipkan baseline hasil labnya.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: pembanding dua kriteria, catatan pada lembar hitung, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas untuk dipakai pada bab berikutnya, "Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam uji pada Temperatur Terkendali untuk Meniru Mesin Panas Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva Stribeck memetakan gesekan terhadap eta U per W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain; Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain; Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain; Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Desain Rencana Eksperimen (DOE) Sederhana untuk Uji Tribologi</h2></summary>
+<p><strong>Catatan:</strong> Mengatur kombinasi beban, kecepatan, dan suhu agar efisien dalam jumlah uji.</p>
   <details>
-  <summary><h3>A. Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Uji Satu Faktor pada Satu Waktu (OFAT) vs. Faktorial 2^2</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan cara menghemat jumlah run uji sekaligus menangkap interaksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, perubahan warna permukaan, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain yang memuat dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain. Ke depan, hasilnya diteruskan ke "Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyusun matriks 4 kombinasi sudut untuk 2 faktor (beban dan kecepatan).</p>
+  <h4>Poin bahasan</h4><p>Faktor A: beban (rendah -1, tinggi +1); Faktor B: kecepatan (-1, +1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Total run dasar 2^2 = 4 kombinasi (plus ulangan atau titik tengah).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tetapkan batas rendah dan tinggi beban serta kecepatan. Langkah 2: susun tabel (-,-), (+,-), (-,+), (+,+). Langkah 3: jalankan secara acak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: efek interaksi positif muncul jika kenaikan beban sekaligus kenaikan kecepatan membuat WSD melonjak jauh lebih besar dari jumlah masing-masing efek. Latihan: mengapa pengacakan urutan run penting (kunci: menghindari bias drift suhu atau keausan mesin sepanjang hari).</p>
+  <h4>Batas Cakupan</h4><p>Pengantar desain eksperimen dasar.</p>
+  <h4>Keterkaitan</h4><p>Efisiensi waktu laboratorium. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah beban dan kecepatan bersamaan dalam satu perbandingan tanpa tabel faktorial sehingga tak tahu penyebab perubahan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Menghitung Efek Utama dan Efek Interaksi Sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Mengolah data tabel 2^2 tanpa perangkat lunak statistik rumit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: kode seri katalog, kode seri katalog, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung pengaruh rata-rata faktor beban, kecepatan, dan interaksinya.</p>
+  <h4>Poin bahasan</h4><p>Efek A = rata(+A) - rata(-A); Efek AB = selisih efek A pada kondisi B+ vs B-.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus aljabar 4 titik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung rata-rata respons pada tingkat +1 dan -1 tiap faktor. Langkah 2: kurangkan. Langkah 3: bandingkan terhadap simpangan baku ulangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila hasil WSD (-,-)=0,30; (+,-)=0,50; (-,+)=0,36; (+,+)=0,76 mm, efek beban = (0,50+0,76)/2 - (0,30+0,36)/2 = +0,30 mm; efek kecepatan = +0,16 mm; efek interaksi = +0,10 mm. Latihan: faktor mana yang paling dominan menaikkan WSD (kunci: beban).</p>
+  <h4>Batas Cakupan</h4><p>Analisis data eksperimen dasar.</p>
+  <h4>Keterkaitan</h4><p>Pengolahan cepat hasil uji lab. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan efek interaksi ketika nilainya hampir sebesar efek faktor utama.</p>
   </details>
-
   <details>
-  <summary><h3>C. Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Menjaga Faktor Gangguan (Nuisance Factors) Konstan</h3></summary>
+  <p><strong>Catatan:</strong> Mengendalikan variasi tersembunyi di luar peubah uji.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: sumber selisih utama, rumus perkiraan kasar, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain yang memuat dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (stick-slip muncul pada pelumasan batas kecepatan rendah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memastikan batch baja, pemolesan, dan kelembapan tetap sama selama seri uji.</p>
+  <h4>Poin bahasan</h4><p>Bola satu kotak lot; pelarut pembersih seragam; operator sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kontrol konstan mengurangi varians galat sehingga efek nyata mudah terlihat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: siapkan seluruh spesimen dari satu batang bahan. Langkah 2: uji dalam satu jadwal terencana dengan protokol sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mencampur bola 52100 dari dua pemasok berbeda bisa menyuntikkan selisih kekerasan 3 HRC yang mengaburkan perbandingan pelumas. Latihan: sebutkan satu cara mencegah bias operator (kunci: satu operator atau SOP tertulis baku yang sama).</p>
+  <h4>Batas Cakupan</h4><p>Praktik kendali mutu lab.</p>
+  <h4>Keterkaitan</h4><p>Meningkatkan sensitivitas uji. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan oli baru buruk padahal seluruh tesnya memakai batch bola berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>D. Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Menentukan Jumlah Ulangan Minimum</h3></summary>
+  <p><strong>Catatan:</strong> Menyeimbangkan biaya spesimen dengan keyakinan hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: baris tabel bergeser, daftar periksa satu halaman, daftar periksa satu halaman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain yang memuat dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (stick-slip muncul pada pelumasan batas kecepatan rendah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memilih n = 3 sebagai standar minimum industri dan kapan menaikkan ke n = 5.</p>
+  <h4>Poin bahasan</h4><p>Jika selisih antar-kandidat kecil, perbanyak ulangan untuk mempersempit galat baku.</p>
+  <h4>Definisi &amp; notasi</h4><p>Galat baku SE = s / sqrt(n).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jalankan 3 ulangan awal. Langkah 2: hitung CV% dan SE. Langkah 3: bila hasil meragukan di dekat batas r, tambah menjadi 5 ulangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menaikkan ulangan dari n = 1 menjadi n = 4 memangkas galat baku mean menjadi tepat separuhnya (1 / sqrt(4) = 0,5). Latihan: berapa ulangan diperlukan untuk memangkas SE menjadi 1/3 dari satu pengukuran (kunci: 9 ulangan).</p>
+  <h4>Batas Cakupan</h4><p>Pengantar penentuan sampel.</p>
+  <h4>Keterkaitan</h4><p>Menghindari pemborosan maupun kekurangan data. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan n = 1 untuk keputusan bernilai besar di pabrik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Ringkasan Perencanaan Uji Efisien</h3></summary>
+  <p><strong>Catatan:</strong> Menutup bab DOE dengan daftar periksa pra-eksekusi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: margin keamanan terpilih, biaya dan ketersediaan, biaya dan ketersediaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain yang memuat dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan rencana uji siap dijalankan tanpa revisi di tengah jalan.</p>
+  <h4>Poin bahasan</h4><p>Matriks faktor, acak urutan, batch seragam, n >= 3.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus baru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tetapkan tujuan utama (peringkat vs angka absolut). Langkah 2: buat matriks uji ringkas. Langkah 3: eksekusi konsisten.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rencana DOE yang matang memotong setengah konsumsi bola uji sekaligus memberi kesimpulan lebih tajam. Latihan: sebutkan satu bahaya uji tanpa pengacakan urutan (kunci: perubahan suhu ruangan sepanjang hari mengacaukan peringkat oli awal vs akhir).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke pengenalan instrumen & tren Bab 17. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah dua faktor sekaligus tanpa matriks faktorial sehingga efek interaksi terlewat.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain. Pada akhir subbab, pembaca sanggup membedakan dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: modul atau diametral pitch, kekasaran permukaan Ra (µm), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain diambil kasus yang memuat dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Notasi, lalu dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain. Pada akhir subbab, pembaca sanggup membedakan dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: faktor beban aplikasi, batas tegangan izin, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain diambil kasus yang memuat dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Persamaan Kerja, lalu dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain untuk dipakai pada bab berikutnya, "Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan dokumentasi Kondisi Uji agar Hasil Dapat Diulang Laboratorium Lain dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya; Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya; Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya; Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Kalibrasi, Pemeliharaan Alat, dan Keselamatan Laboratorium</h2></summary>
+<p><strong>Catatan:</strong> Menjaga keandalan jangka panjang tribotester dan keamanan operator.</p>
   <details>
-  <summary><h3>A. Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Jadwal Kalibrasi Beban, Torsi, Kecepatan, dan Suhu</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan interval verifikasi rutin peralatan tribologi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya. Pada akhir subbab, pembaca sanggup membedakan batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: baris tabel bergeser, jejak kesalahan pada angka lain, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya diambil kasus yang memuat batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya. Ke depan, hasilnya diteruskan ke "Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan cek harian cepat dari kalibrasi tahunan tersertifikasi.</p>
+  <h4>Poin bahasan</h4><p>Beban mati, takometer optik, termokopel bak oli, load cell gesekan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target deviasi cek harian: < 1% beban, < 2% kecepatan, < 1 degC suhu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cek nol load cell setiap sebelum run. Langkah 2: cek RPM dengan takometer eksternal tiap bulan. Langkah 3: lakukan kalibrasi resmi tahunan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pergeseran termokopel sebesar +5 degC membuat uji D4172 berjalan di 80 degC alih-alih 75 degC. Latihan: besaran mana yang paling cepat bergeser bila kabel kendor (kunci: pembacaan sinyal load cell).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perbaikan elektronik dalam alat.</p>
+  <h4>Keterkaitan</h4><p>Penjaminan mutu lab uji. Sumber: ASTM G99-17, Standard Test Method for Wear Testing with a Pin-on-Disk Apparatus.</p>
+  <h4>Kesalahan umum</h4><p>Memakai alat bertahun-tahun tanpa mencatat riwayat verifikasi kalibrasi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Verifikasi Menggunakan Sampel Acuan (Check Fluid)</h3></summary>
+  <p><strong>Catatan:</strong> Mendeteksi kerusakan tersembunyi pada mesin Four-Ball atau Timken.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya. Pada akhir subbab, pembaca sanggup membedakan batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: perbandingan antar-kandidat, syarat pembatal keputusan, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjalankan oli acuan standar secara berkala untuk memantau kestabilan WSD.</p>
+  <h4>Poin bahasan</h4><p>Oli referensi disimpan rapat kedap udara; plot control chart WSD.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika WSD check fluid keluar batas +/- 2s, hentikan pengujian klien.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: simpan satu botol besar oli acuan stabil. Langkah 2: uji tiap bulan atau setelah perbaikan mesin. Langkah 3: pantau tren pergeseran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila WSD oli acuan mendadak naik dari 0,42 ke 0,58 mm tanpa alasan, periksa kondisi bantalan spindel atau dudukan bola. Latihan: mengapa check fluid perlu disimpan kedap udara (kunci: mencegah oksidasi atau serapan uap air yang mengubah sifatnya).</p>
+  <h4>Batas Cakupan</h4><p>Praktik terbaik akreditasi ISO 17025 tingkat dasar.</p>
+  <h4>Keterkaitan</h4><p>Kendali mutu instrumen. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan lonjakan WSD pada oli acuan dan tetap menerbitkan laporan uji.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Keselamatan Pengujian Putar, Panas, dan Pelarut</h3></summary>
+  <p><strong>Catatan:</strong> Melindungi operator dari risiko percikan oli panas dan uap pelarut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: tegangan izin (MPa), putaran poros (rpm), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan APD wajib dan pelindung mekanis saat menjalankan tribotester.</p>
+  <h4>Poin bahasan</h4><p>Tutup pengaman (interlock), ventilasi lemari asam untuk aseton, sarung tangan tahan panas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prosedur keselamatan biner sebelum start.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pastikan pelindung mika tertutup sebelum memutar 1.760 rpm (EP). Langkah 2: gunakan lemari asam saat mencuci ultrasonik. Langkah 3: biarkan mangkuk mendingin sebelum membongkar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada uji weld load D2783 (250-500 kgf), percikan logam panas dan uap oli muncul jika bola terlas; penutup pengaman wajib terkunci. Latihan: mengapa sarung tangan kain biasa berbahaya di dekat poros berputar terbuka (kunci: berisiko tergulung masuk ke spindel).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan SOP K3 instansi.</p>
+  <h4>Keterkaitan</h4><p>Keselamatan kerja laboratorium. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Membuka penutup pengaman untuk mengintip bekas aus saat mesin masih berputar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Pengelolaan Limbah Pelarut dan Oli Bekas Uji</h3></summary>
+  <p><strong>Catatan:</strong> Menangani bahan kimia laboratorium secara bertanggung jawab.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: sifat material pada suhu kerja, rentang putaran operasi, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya yang memuat batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memisahkan wadah limbah oli bekas dari limbah pelarut mudah terbakar.</p>
+  <h4>Poin bahasan</h4><p>Wadah tertutup berlabel; tidak dibuang ke saluran air.</p>
+  <h4>Definisi &amp; notasi</h4><p>Klasifikasi limbah B3 dasar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: kumpulkan oli bekas di jeriken khusus. Langkah 2: pisahkan aseton/isopropanol kotor di botol tertutup berlabel. Langkah 3: serahkan ke pengolah berizin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mencampur pelarut aseton dengan oli bekas menurunkan titik nyala total campuran sehingga meningkatkan bahaya kebakaran. Latihan: mengapa pelarut tidak boleh dibuang ke wastafel lab (kunci: mencemari lingkungan air dan berisiko meledak di saluran).</p>
+  <h4>Batas Cakupan</h4><p>Pengingat operasional dasar.</p>
+  <h4>Keterkaitan</h4><p>Etika keselamatan laboratorium. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 10-12.</p>
+  <h4>Kesalahan umum</h4><p>Menumpuk tisu berlumur aseton di tempat sampah terbuka dekat pemanas.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Ringkasan Operasional Lab Tribologi</h3></summary>
+  <p><strong>Catatan:</strong> Menutup bab manajemen alat dan keselamatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pemeriksaan satuan tiap langkah, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya diambil kasus yang memuat batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah, lalu batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya untuk dipakai pada bab berikutnya, "Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara batas Uji Skala Kecil untuk Meramalkan Umur Bantalan Sebenarnya: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyatukan kalibrasi, check fluid, dan K3 dalam rutinitas harian.</p>
+  <h4>Poin bahasan</h4><p>Alat akurat + aman -> data dapat dipercaya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus baru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cek kalibrasi harian. Langkah 2: kenakan APD lengkap. Langkah 3: catat kondisi alat di logbook.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: logbook sederhana sering menyelamatkan tim dari investigasi panjang ketika terjadi perbedaan hasil uji. Latihan: sebutkan satu cara paling cepat mendeteksi pergeseran mesin Four-Ball (kunci: uji oli acuan / check fluid).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke studi kasus terpadu Bab 18. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Menerbitkan laporan klien saat hasil oli acuan bulanan sedang keluar batas kendali.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas; Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas; Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas; Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Studi Kasus Terpadu: Seleksi Oli Roda Gigi Industri</h2></summary>
+<p><strong>Catatan:</strong> Menyatukan seluruh metode uji, statistik, dan validasi menjadi satu keputusan seleksi pelumas.</p>
   <details>
-  <summary><h3>A. Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Spesifikasi Aplikasi dan Pemilihan Paket Uji</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan target performa oli roda gigi ISO VG 220 untuk beban sedang-berat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, faktor beban aplikasi, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas diambil kasus yang memuat uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Persamaan Kerja, lalu uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Ke depan, hasilnya diteruskan ke "Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memilih kombinasi uji standar ASTM yang relevan bagi dua kandidat oli (Oli X dan Oli Y).</p>
+  <h4>Poin bahasan</h4><p>Paket uji: viskositas/VI, D4172 (AW), D2783 (EP), D2782 (Timken), D130 (korosi tembaga), D892 (busa).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kriteria lulus awal: VG 220, WSD <= 0,48 mm, weld >= 250 kgf, D130 <= 1b, busa stabil 0 mL.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cek profil beban roda gigi (ada kontak geser & kejut). Langkah 2: tetapkan ambang lulus kuantitatif. Langkah 3: siapkan 3 ulangan per oli.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil tahap 1: kedua kandidat sama-sama ISO VG 220 (218 dan 222 cSt @ 40 degC), sah dibandingkan langsung. Latihan: mengapa kesamaan kelas viskositas wajib diperiksa pertama kali (kunci: agar hasil WSD tidak dibiaskan oleh beda ketebalan film hidrodinamik).</p>
+  <h4>Batas Cakupan</h4><p>Data ilustratif terpadu.</p>
+  <h4>Keterkaitan</h4><p>Tahap 1 studi kasus. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan oli VG 220 langsung dengan oli VG 68 tanpa menyamakan kelas kekentalannya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Evaluasi Hasil Uji Anti-Wear Four-Ball (ASTM D4172)</h3></summary>
+  <p><strong>Catatan:</strong> Mengolah data 3 ulangan WSD kedua kandidat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, ukuran akhir siap gambar, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem stick-slip muncul pada pelumasan batas kecepatan rendah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung rata-rata, simpangan baku, CV%, dan membandingkannya dengan batas r.</p>
+  <h4>Poin bahasan</h4><p>Oli X: [0,40; 0,42; 0,44] mm. Oli Y: [0,45; 0,47; 0,46] mm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mean_X = 0,42 +/- 0,02 mm (CV 4,8%); Mean_Y = 0,46 +/- 0,01 mm (CV 2,2%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung mean dan s kedua oli. Langkah 2: cek apakah lulus ambang <= 0,48 mm (keduanya lulus!). Langkah 3: cek selisih 0,04 mm terhadap repeatability r = 0,12 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil tahap 2: baik Oli X maupun Oli Y lulus ambang AW, tetapi selisih 0,04 mm jauh di bawah batas r sehingga keduanya secara statistik setara pada D4172. Latihan: bolehkah Oli Y langsung digugurkan dari data D4172 saja (kunci: tidak, lanjutkan ke uji EP dan korosi).</p>
+  <h4>Batas Cakupan</h4><p>Tahap seleksi statistik.</p>
+  <h4>Keterkaitan</h4><p>Tahap 2 studi kasus. Sumber: ASTM D4172-20, Standard Test Method for Wear Preventive Characteristics of Lubricating Fluid (Four-Ball Method).</p>
+  <h4>Kesalahan umum</h4><p>Memilih Oli X sebagai pemenang mutlak hanya karena 0,42 mm lebih kecil dari 0,46 mm.</p>
   </details>
-
   <details>
-  <summary><h3>C. Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Evaluasi Hasil Uji Four-Ball EP dan Timken</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan ketahanan beban ekstrem kedua oli.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: interpolasi antarbaris, catatan kaki tabel, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas diambil kasus yang memuat uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pembacaan Tabel, lalu uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menilai weld load, LWI, dan Timken OK load terhadap ambang penerimaan.</p>
+  <h4>Poin bahasan</h4><p>Oli X: weld 250 kgf, LWI 43 kgf, Timken 55 lbf. Oli Y: weld 315 kgf, LWI 56 kgf, Timken 65 lbf.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keduanya memenuhi syarat minimum >= 250 kgf, namun Oli Y unggul jelas di beban kejut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa syarat minimum weld point. Langkah 2: bandingkan LWI dan Timken sebagai pembeda ketahanan beban menengah-tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil tahap 3: Oli Y menunjukkan perlindungan beban kejut lebih tinggi (LWI +30% dibanding Oli X). Latihan: uji apa selanjutnya untuk memastikan aditif EP Oli Y tidak agresif terhadap logam lunak (kunci: uji korosi tembaga ASTM D130).</p>
+  <h4>Batas Cakupan</h4><p>Tahap pembeda performa EP.</p>
+  <h4>Keterkaitan</h4><p>Tahap 3 studi kasus. Sumber: ASTM D2782-19, Standard Test Method for Measurement of Extreme-Pressure Properties of Lubricating Fluids (Timken Method).</p>
+  <h4>Kesalahan umum</h4><p>Berhenti di uji EP tanpa memeriksa apakah keunggulan EP tersebut dibayar oleh korosi logam.</p>
   </details>
-
   <details>
-  <summary><h3>D. Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Verifikasi Korosi Tembaga (D130) dan Busa (D892)</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan keamanan kimiawi dan pelepasan udara kedua kandidat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Pada akhir subbab, pembaca sanggup membedakan uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: batas suhu operasi, pencatatan angka penentu, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas yang memuat uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menguji apakah Oli Y aman bagi bantalan/cincin kuningan di gearbox.</p>
+  <h4>Poin bahasan</h4><p>Oli X: D130 = 1a, D892 = 10/0 mL. Oli Y: D130 = 2d, D892 = 30/0 mL.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ambang aman D130 adalah <= 1b.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cocokkan hasil D130 terhadap keberadaan material kuningan/perunggu. Langkah 2: periksa apakah stabilitas busa sama-sama 0 mL.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil tahap 4: meski Oli Y unggul di EP, rating D130 = 2d gagal memenuhi ambang aman 1b untuk gearbox beroda gigi perunggu! Latihan: untuk gearbox baja-baja murni tanpa komponen tembaga, kandidat mana yang unggul (kunci: Oli Y).</p>
+  <h4>Batas Cakupan</h4><p>Penentu keputusan berbasis aplikasi.</p>
+  <h4>Keterkaitan</h4><p>Tahap 4 studi kasus. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Memaksakan pemakaian Oli Y pada roda gigi cacing perunggu hanya karena unggul di weld load.</p>
   </details>
-
   <details>
-  <summary><h3>E. Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Keputusan Akhir dan Rencana Validasi Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Menutup studi kasus dan keseluruhan Buku 80.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: umur pakai tersisa, deformasi permanen, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas diambil kasus yang memuat uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Mode Gagal yang Harus Dicegah, lalu uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun rekomendasi pelumas terdokumentasi lengkap dengan syarat uji campuran.</p>
+  <h4>Poin bahasan</h4><p>Rekomendasi: Oli X untuk gearbox mengandung perunggu; Oli Y untuk gearbox baja-baja beban kejut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lengkapi dengan baseline data oli baru dan rencana pemantauan lapangan di Buku 81.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tetapkan pemenang sesuai material internal mesin. Langkah 2: lakukan uji kompatibilitas 90/10 bila mengganti oli lama. Langkah 3: arsipkan hasil lab sebagai baseline.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil akhir: keputusan multi-kriteria menghindari kegagalan korosi sekaligus memaksimalkan perlindungan keausan. Latihan: sebutkan dua standar yang tidak dicampuradukkan dalam laporan akhir ini (kunci: D4172 untuk anti-wear 60 menit vs D2783 untuk weld point EP 10 detik).</p>
+  <h4>Batas Cakupan</h4><p>Penutup Buku 80.</p>
+  <h4>Keterkaitan</h4><p>Penutup studi kasus terpadu. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-3 & 8.</p>
+  <h4>Kesalahan umum</h4><p>Memilih pelumas tanpa menyimpan data uji oli baru sebagai acuan perbandingan oli pakai di lapangan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: kode seri katalog, kode seri katalog, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas untuk dipakai pada bab berikutnya, "Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil uji Keausan Komponen Sebenarnya pada Bangku Uji Sederhana Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan; Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan; Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan; Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok biaya Uji Tribologi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk biaya Uji Tribologi</li>
-    <li>Pokok pemilihan Uji Termurah yang Menjawab Pertanyaan pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: batas defleksi fungsional, batas defleksi fungsional, faktor keamanan beban tak pasti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — biaya Uji Tribologi; pemilihan Uji Termurah yang Menjawab Pertanyaan: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan diambil kasus yang memuat biaya Uji Tribologi, lalu biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya Uji Tribologi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Ke depan, hasilnya diteruskan ke "Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Pada akhir subbab, pembaca sanggup membedakan biaya Uji Tribologi dari pemilihan Uji Termurah yang Menjawab Pertanyaan: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk biaya Uji Tribologi</li>
-    <li>Pokok pemilihan Uji Termurah yang Menjawab Pertanyaan pada subbab ini</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: umur pakai tersisa, keausan berlebih, keausan berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — biaya Uji Tribologi; pemilihan Uji Termurah yang Menjawab Pertanyaan: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan diambil kasus yang memuat biaya Uji Tribologi, lalu biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya Uji Tribologi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil biaya Uji Tribologi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk biaya Uji Tribologi</li>
-    <li>Pokok pemilihan Uji Termurah yang Menjawab Pertanyaan pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: syarat pelumasan awal, syarat pelumasan awal, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — biaya Uji Tribologi; pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan yang memuat biaya Uji Tribologi: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya Uji Tribologi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai biaya Uji Tribologi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk biaya Uji Tribologi</li>
-    <li>Pokok pemilihan Uji Termurah yang Menjawab Pertanyaan pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: toleransi selisih persen, nama pemeriksa dan tanggal, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — biaya Uji Tribologi; pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan yang memuat biaya Uji Tribologi: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya Uji Tribologi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok biaya Uji Tribologi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk biaya Uji Tribologi</li>
-    <li>Pokok pemilihan Uji Termurah yang Menjawab Pertanyaan pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: arah beban terbalik, koreksi setempat yang sah, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — biaya Uji Tribologi; pemilihan Uji Termurah yang Menjawab Pertanyaan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus biaya Uji Tribologi dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data biaya Uji Tribologi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem stick-slip muncul pada pelumasan batas kecepatan rendah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Pada akhir subbab, pembaca sanggup membedakan biaya Uji Tribologi dari pemilihan Uji Termurah yang Menjawab Pertanyaan: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk biaya Uji Tribologi</li>
-    <li>Pokok pemilihan Uji Termurah yang Menjawab Pertanyaan pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: biaya dan ketersediaan, perbandingan antar-kandidat, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (biaya Uji Tribologi; pemilihan Uji Termurah yang Menjawab Pertanyaan: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan diambil kasus yang memuat biaya Uji Tribologi, lalu biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya Uji Tribologi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok biaya Uji Tribologi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk biaya Uji Tribologi</li>
-    <li>Pokok pemilihan Uji Termurah yang Menjawab Pertanyaan pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: sudut tekan (derajat), putaran poros (rpm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — biaya Uji Tribologi; pemilihan Uji Termurah yang Menjawab Pertanyaan: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan diambil kasus yang memuat biaya Uji Tribologi, lalu biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya Uji Tribologi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan untuk dipakai pada bab berikutnya, "Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan biaya Uji Tribologi dan Pemilihan Uji Termurah yang Menjawab Pertanyaan dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas; Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas; Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas; Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan Hasil Uji Antar Laboratorium tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk membandingkan Hasil Uji Antar Laboratorium</li>
-    <li>Pokok sumber Selisihnya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: rumus perkiraan kasar, pembanding dua kriteria, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — membandingkan Hasil Uji Antar Laboratorium; sumber Selisihnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan Hasil Uji Antar Laboratorium dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan Hasil Uji Antar Laboratorium yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas. Ke depan, hasilnya diteruskan ke "Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem stick-slip muncul pada pelumasan batas kecepatan rendah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan Hasil Uji Antar Laboratorium tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk membandingkan Hasil Uji Antar Laboratorium</li>
-    <li>Pokok sumber Selisihnya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: koreksi setempat yang sah, jejak kesalahan pada angka lain, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — membandingkan Hasil Uji Antar Laboratorium; sumber Selisihnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas yang memuat membandingkan Hasil Uji Antar Laboratorium: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan Hasil Uji Antar Laboratorium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teori Reynolds menjelaskan tekanan lapisan tipis pelumas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membandingkan Hasil Uji Antar Laboratorium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk membandingkan Hasil Uji Antar Laboratorium</li>
-    <li>Pokok sumber Selisihnya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: alasan kandidat gugur, kemudahan pasang dan ganti, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — membandingkan Hasil Uji Antar Laboratorium; sumber Selisihnya Sekilas: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas diambil kasus yang memuat membandingkan Hasil Uji Antar Laboratorium, lalu membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan Hasil Uji Antar Laboratorium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, kekeliruan khas pembaca adalah tertukar antara membandingkan Hasil Uji Antar Laboratorium dan sumber Selisihnya Sekilas: Keputusan Desain Akhir, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan Hasil Uji Antar Laboratorium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk membandingkan Hasil Uji Antar Laboratorium</li>
-    <li>Pokok sumber Selisihnya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: sudut tekan (derajat), tegangan izin (MPa), tegangan izin (MPa)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — membandingkan Hasil Uji Antar Laboratorium; sumber Selisihnya Sekilas: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas yang memuat membandingkan Hasil Uji Antar Laboratorium: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan Hasil Uji Antar Laboratorium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Notasi, Simbol, dan Satuannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membandingkan Hasil Uji Antar Laboratorium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk membandingkan Hasil Uji Antar Laboratorium</li>
-    <li>Pokok sumber Selisihnya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: distribusi beban tidak merata, rentang putaran operasi, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (membandingkan Hasil Uji Antar Laboratorium; sumber Selisihnya Sekilas: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas diambil kasus yang memuat membandingkan Hasil Uji Antar Laboratorium, lalu membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan Hasil Uji Antar Laboratorium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas untuk dipakai pada bab berikutnya, "Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan Hasil Uji Antar Laboratorium dan Sumber Selisihnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, kekeliruan khas pembaca adalah tertukar antara membandingkan Hasil Uji Antar Laboratorium dan sumber Selisihnya Sekilas: Persamaan Kerja, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Menguji Gesekan dan Keausan: Pin-on-Disk, Four-Ball, dan Timken" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan; Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan; Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan; Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengujian gesekan dan keausan laboratorium sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi</li>
-    <li>Pokok bukan Ganti Kesimpulan pada subbab ini</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: modul atau diametral pitch, sudut tekan (derajat), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi; bukan Ganti Kesimpulan: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan yang memuat kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan. Ke depan, hasilnya diteruskan ke "Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan. Pada akhir subbab, pembaca sanggup membedakan kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi dari bukan Ganti Kesimpulan: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi</li>
-    <li>Pokok bukan Ganti Kesimpulan pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: beban kerja terukur, batas tegangan izin, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi; bukan Ganti Kesimpulan: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan diambil kasus yang memuat kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, lalu kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi</li>
-    <li>Pokok bukan Ganti Kesimpulan pada subbab ini</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: data beban dan putaran, pemilihan ukuran awal dari tabel, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi; bukan Ganti Kesimpulan: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan diambil kasus yang memuat kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, lalu kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi dan bukan Ganti Kesimpulan: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi</li>
-    <li>Pokok bukan Ganti Kesimpulan pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: daerah larangan ekstrapolasi, satuan kepala kolom, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi; bukan Ganti Kesimpulan: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan yang memuat kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi</li>
-    <li>Pokok bukan Ganti Kesimpulan pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: kriteria kekakuan, tegangan kerja terbesar, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi; bukan Ganti Kesimpulan: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi</li>
-    <li>Pokok bukan Ganti Kesimpulan pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: keausan berlebih, panas berlebih, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi; bukan Ganti Kesimpulan: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke perancangan rig uji detail (belum dialokasikan — kandidat buku baru), uji skala penuh industri, dan standar pengujian non-ASTM selain sekilas, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Tribologi dan Pelumasan. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan Hasil Uji Gagal Mengharuskan Ganti Formulasi, Bukan Ganti Kesimpulan: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
