@@ -1,5572 +1,1468 @@
 <h1>Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC</h1>
 
-<h2>Daftar Bab Buku 79</h2>
+<p><strong>Identitas Buku:</strong> Bidang 02. Teknik Mesin — Cabang 01. Konstruksi dan Perancangan Mekanikal — Rumpun Tribologi dan Pelumasan — Blueprint Buku 79 (20 bab, 104 subbab).</p>
 
 <p><strong>Batas Cakupan:</strong> Pelumasan padat/kering: grafit, molibdenum disulfida (MoS₂), PTFE; aplikasi suhu ekstrem, vakum, dan pelumasan darurat; pelapisan anti-gesek (solid lubricants coating, DLC); rekayasa permukaan untuk tribologi (nitriding, carburizing, shot peening — pengantar); pemilihan pelumasan padat vs oli/grease. TIDAK membahas proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini).</p>
 
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+<li>Bhushan, B. (2013). <em>Introduction to Tribology</em> (Ed. 2). Wiley.</li>
+<li>Budynas, R. G., &amp; Nisbett, J. K. (2020). <em>Shigley's Mechanical Engineering Design</em> (Ed. 11). McGraw-Hill.</li>
+<li>Hutchings, I., &amp; Shipway, P. (2017). <em>Tribology: Friction and Wear of Engineering Materials</em> (Ed. 2). Butterworth-Heinemann.</li>
+<li>Mang, T., &amp; Dresel, W. (2017). <em>Lubricants and Lubrication</em> (Ed. 3). Wiley-VCH.</li>
+<li>Stachowiak, G. W., &amp; Batchelor, A. W. (2014). <em>Engineering Tribology</em> (Ed. 4). Butterworth-Heinemann.</li>
+</ul>
+
+<h2>Daftar Bab Buku 79</h2>
+
 <details>
 <summary><h2>Bab 1: Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya; Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya; Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya; Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memahami struktur kristal berlapis grafit yang mudah bergeser serta alasan mengapa ia wajib mendapat sedikit uap air agar tetap licin.</p>
   <details>
-  <summary><h3>A. Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Struktur kisi heksagonal berlapis grafit</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan mengapa ikatan antar-atom dalam satu bidang amat kuat sementara ikatan antar-bidang lemah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Pada akhir subbab, pembaca sanggup membedakan grafit sebagai Pelumas Padat Berlapis dari syarat Kelembapan Kerjanya: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk grafit sebagai Pelumas Padat Berlapis</li>
-    <li>Pokok syarat Kelembapan Kerjanya pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, kemudahan pasang dan ganti, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — grafit sebagai Pelumas Padat Berlapis; syarat Kelembapan Kerjanya: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya yang memuat grafit sebagai Pelumas Padat Berlapis: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafit sebagai Pelumas Padat Berlapis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Ke depan, hasilnya diteruskan ke "Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa ikatan antar-atom dalam satu bidang amat kuat sementara ikatan antar-bidang lemah.</p>
+  <h4>Poin bahasan</h4><p>Struktur lamellar (seperti tumpukan kartu bermain); mudah tergeser secara tangensial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Grafit bertindak sebagai pelumas padat karena lapisan atom karbonnya tersusun dalam lembaran datar yang sangat kuat terhadap tekan tetapi mudah meluncur satu di atas lainnya (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Amati sifat anisotropi grafit: kuat menahan beban normal tinggi (searah sumbu tegak), tetapi koefisien gesek rendah searah bidang geser.</p>
+  <h4>Contoh &amp; latihan</h4><p>Serbuk grafit ukuran 5–20 μm yang digosokkan pada permukaan besi kering langsung membentuk film tipis licin dengan koefisien gesek μ ≈ 0,10–0,15 di udara lembap! Latihan: Mengapa bentuk berlapis seperti tumpukan kartu sangat ideal untuk pelumas padat?</p>
+  <h4>Batas Cakupan</h4><p>Struktur kristal pengantar; tanpa kimia kuantum grafena.</p>
+  <h4>Keterkaitan</h4><p>Dibandingkan langsung dengan MoS₂ pada Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua bentuk karbon (seperti intan) juga memiliki sifat pelumas licin.</p>
   </details>
-
   <details>
-  <summary><h3>B. Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Mengapa grafit membutuhkan uap air atau gas terserap</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan kegagalan mengejutkan grafit menjadi kasar dan cepat aus di ruang vakum kering.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Pada akhir subbab, pembaca sanggup membedakan grafit sebagai Pelumas Padat Berlapis dari syarat Kelembapan Kerjanya: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk grafit sebagai Pelumas Padat Berlapis</li>
-    <li>Pokok syarat Kelembapan Kerjanya pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: tegangan izin (MPa), putaran poros (rpm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — grafit sebagai Pelumas Padat Berlapis; syarat Kelembapan Kerjanya: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya diambil kasus yang memuat grafit sebagai Pelumas Padat Berlapis, lalu grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grafit sebagai Pelumas Padat Berlapis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan kegagalan mengejutkan grafit menjadi kasar dan cepat aus di ruang vakum kering.</p>
+  <h4>Poin bahasan</h4><p>Udara lembap: μ ≈ 0,10–0,15; Vakum kering: μ melonjak ke 0,40–0,60+ (aus cepat!).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kelicinan grafit tidak berasal dari kelemahan ikatan internal semata, melainkan membutuhkan molekul air atau oksigen yang terserap di antara lapisan agar energi gesernya tetap rendah (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa kelembapan dan tekanan atmosfer kerja sebelum memilih grafit: udara normal → aman; ruang vakum atau ketinggian ekstrem kering → coret grafit!</p>
+  <h4>Contoh &amp; latihan</h4><p>Sikat karbon motor listrik pesawat di ketinggian ekstrem pernah aus habis hanya dalam hitungan jam karena udara sangat kering hingga uap air hilang dari celah grafit! Latihan: Pelumas padat apa yang wajib menggantikan grafit pada lingkungan vakum?</p>
+  <h4>Batas Cakupan</h4><p>Syarat lingkungan kerja grafit.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke aplikasi vakum Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Memakai grafit di dalam ruang pompa vakum dengan anggapan semua pelumas padat tahan vakum.</p>
   </details>
-
   <details>
-  <summary><h3>C. Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Ketahanan suhu tinggi grafit di atmosfer berudara</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan rentang kerja panas grafit jauh melampaui minyak dan gemuk konvensional.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grafit sebagai Pelumas Padat Berlapis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk grafit sebagai Pelumas Padat Berlapis</li>
-    <li>Pokok syarat Kelembapan Kerjanya pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: beban kerja terukur, kondisi tumpuan ujung, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — grafit sebagai Pelumas Padat Berlapis; syarat Kelembapan Kerjanya: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafit sebagai Pelumas Padat Berlapis dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grafit sebagai Pelumas Padat Berlapis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan rentang kerja panas grafit jauh melampaui minyak dan gemuk konvensional.</p>
+  <h4>Poin bahasan</h4><p>Minyak mineral: ~120–150 °C; Grafit di udara: stabil hingga ~400–450 °C (mulai teroksidasi di atas ~450 °C).</p>
+  <h4>Definisi &amp; notasi</h4><p>Keunggulan utama grafit dibandingkan oli maupun PTFE adalah kestabilan termalnya yang amat tinggi pada aplikasi kering bersuhu ratusan derajat Celsius seperti rantai oven dan cetakan cor (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan suhu operasi puncak komponen terhadap batas oksidasi grafit (~450 °C di udara; jauh lebih tinggi di gas inert).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rantai konveyor oven pengering cat bersuhu 250 °C, minyak biasa langsung terbakar menjadi kerak karbon keras sedangkan suspensi grafit terus melumasi tenang tanpa asap berlebih! Latihan: Apa yang terjadi bila grafit dipanaskan hingga 600 °C di udara terbuka?</p>
+  <h4>Batas Cakupan</h4><p>Batas suhu oksidasi grafit.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan aplikasi suhu ekstrem Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Memakai grafit di ruang bakar terbuka di atas 500 °C tanpa perlindungan atmosfer inert.</p>
   </details>
-
   <details>
-  <summary><h3>D. Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Sifat konduktif listrik dan keamanan terhadap permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali peran ganda grafit sebagai pelumas sekaligus penghantar arus pada sikat karbon.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grafit sebagai Pelumas Padat Berlapis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk grafit sebagai Pelumas Padat Berlapis</li>
-    <li>Pokok syarat Kelembapan Kerjanya pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: data beban dan putaran, ukuran akhir siap gambar, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (grafit sebagai Pelumas Padat Berlapis; syarat Kelembapan Kerjanya: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafit sebagai Pelumas Padat Berlapis dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grafit sebagai Pelumas Padat Berlapis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengenali peran ganda grafit sebagai pelumas sekaligus penghantar arus pada sikat karbon.</p>
+  <h4>Poin bahasan</h4><p>Grafit = konduktor listrik + tahan panas + murah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kombinasi gesekan rendah, tahan suhu tinggi, dan daya hantar listrik menjadikan grafit bahan tak tergantikan untuk sikat komutator motor listrik dan kontak rel listrik (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Waspadai serbuk grafit yang tercecer di dekat papan sirkuit elektronik terbuka karena berisiko memicu hubung singkat (korsleting).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada motor bor tangan, sepasang sikat grafit menyalurkan arus 5–10 A ke komutator tembaga yang berputar 15.000 rpm tanpa menggores permukaan tembaga! Latihan: Sebutkan 1 bahaya memakai semprotan grafit di dalam kotak panel elektronik.</p>
+  <h4>Batas Cakupan</h4><p>Sifat sekunder praktis grafit.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi latihan pemilihan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menyemprotkan serbuk grafit ke celah sakelar elektronik tegangan terbuka.</p>
   </details>
-
   <details>
-  <summary><h3>E. Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Ringkasan aplikasi klasik dan batas grafit</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menutup bab dengan panduan cepat kapan grafit menang dan kapan ia harus dihindari.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil grafit sebagai Pelumas Padat Berlapis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk grafit sebagai Pelumas Padat Berlapis</li>
-    <li>Pokok syarat Kelembapan Kerjanya pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: catatan kaki tabel, catatan kaki tabel, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (grafit sebagai Pelumas Padat Berlapis; syarat Kelembapan Kerjanya: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya diambil kasus yang memuat grafit sebagai Pelumas Padat Berlapis, lalu grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grafit sebagai Pelumas Padat Berlapis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menutup bab dengan panduan cepat kapan grafit menang dan kapan ia harus dihindari.</p>
+  <h4>Poin bahasan</h4><p>Menang: gembok, oven panas berudara, rantai tungku, sikat karbon. Kalah: vakum, ruang elektronik sensitif, kecepatan jurnal tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Grafit merupakan pelumas padat paling ekonomis untuk suhu tinggi berudara selama terdapat kelembapan lingkungan dan bukan aplikasi vakum maupun bantalan cepat (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek tiga syarat sebelum memilih grafit: (1) ada udara/kelembapan; (2) bukan area sensitif warna hitam/konduktif; (3) beban &amp; kecepatan sesuai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memasukkan sedikit serbuk grafit kering ke lubang kunci rumah (suhu ruang, lembap alami) menghindari penumpukan debu lengket seperti yang terjadi bila memakai minyak basah! Latihan: Pilih antara grafit atau oli untuk rantai penggerak oven 220 °C.</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab grafit.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan perbandingan terhadap MoS₂ Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Memakai grafit basah warna hitam pada peralatan makanan atau tekstil putih yang peka noda.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grafit sebagai Pelumas Padat Berlapis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk grafit sebagai Pelumas Padat Berlapis</li>
-    <li>Pokok syarat Kelembapan Kerjanya pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: margin terhadap beban puncak, pencatatan angka penentu, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — grafit sebagai Pelumas Padat Berlapis; syarat Kelembapan Kerjanya: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafit sebagai Pelumas Padat Berlapis dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data grafit sebagai Pelumas Padat Berlapis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya untuk dipakai pada bab berikutnya, "Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafit sebagai Pelumas Padat Berlapis dan Syarat Kelembapan Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 2: Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah; Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah; Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah; Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memahami struktur kristal MoS₂ yang secara alami licin bahkan di ruang vakum ekstrem serta unggul memikul tekanan kontak sangat berat.</p>
   <details>
-  <summary><h3>A. Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Mengapa MoS₂ tetap licin tanpa memerlukan uap air</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan ikatan lemah sulfur–sulfur pada MoS₂ dari ketergantungan kelembapan grafit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Pada akhir subbab, pembaca sanggup membedakan molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pemeriksaan satuan tiap langkah, pencatatan hasil antara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Ke depan, hasilnya diteruskan ke "Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membedakan ikatan lemah sulfur–sulfur pada MoS₂ dari ketergantungan kelembapan grafit.</p>
+  <h4>Poin bahasan</h4><p>Lapisan S–Mo–S: ikatan van der Waals antar-atom sulfur amat lemah secara intrinsik!</p>
+  <h4>Definisi &amp; notasi</h4><p>Berbeda dengan grafit yang butuh molekul air terserap, lapisan sulfur luar pada kristal MoS₂ saling menolak lembut sehingga koefisien geseknya tetap sangat rendah bahkan di ruang hampa udara (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan MoS₂ sebagai pilihan utama saat lingkungan kerja benar-benar kering, vakum, atau luar angkasa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di dalam ruang vakum tinggi (10⁻⁶ Pa), koefisien gesek MoS₂ tetap berada di kisaran μ ≈ 0,04–0,08 — hampir sepuluh kali lebih licin daripada grafit kering! Latihan: Apa keunggulan utama ikatan S–Mo–S dibanding struktur grafit?</p>
+  <h4>Batas Cakupan</h4><p>Dasar kimia-struktur MoS₂ pengantar.</p>
+  <h4>Keterkaitan</h4><p>Mengontraskan langsung terhadap grafit Bab 1.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira MoS₂ membutuhkan kelembapan udara agar dapat membentuk film geser.</p>
   </details>
-
   <details>
-  <summary><h3>B. Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Kapasitas beban tekan ekstrem dan kecepatan rendah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan mengapa MoS₂ populer pada sambungan sendi lambat bertekanan kontak amat tinggi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Pada akhir subbab, pembaca sanggup membedakan molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: catatan kaki tabel, skala sumbu grafik, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan mengapa MoS₂ populer pada sambungan sendi lambat bertekanan kontak amat tinggi.</p>
+  <h4>Poin bahasan</h4><p>Makin tinggi beban normal, μ MoS₂ cenderung makin stabil rendah; unggul di bawah ~1 m/s.</p>
+  <h4>Definisi &amp; notasi</h4><p>MoS₂ mampu melekat kuat pada permukaan logam baja membentuk film tipis padat yang tahan beban kontak sangat tinggi hingga mendekati batas luluh logam tanpa terjepit keluar (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan MoS₂ pada poros ayun lambat, sambungan CV joint, pasak, ulir berat, dan engsel crane.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pelumasan sendi tekan tinggi berkecepatan lambat menggunakan MoS₂ menghasilkan μ ≈ 0,05–0,10 dengan ketahanan terhadap scuffing jauh melampaui minyak tipis biasa! Latihan: Mengapa MoS₂ jarang dipakai sendirian pada bantalan jurnal berputar 10.000 rpm?</p>
+  <h4>Batas Cakupan</h4><p>Karakter beban-kecepatan MoS₂.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke aplikasi pasta rakitan Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Memakai MoS₂ serbuk kering sebagai pengganti sirkulasi oli pada mesin kecepatan tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Batas suhu oksidasi MoS₂ di udara terbuka dibanding vakum</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami bahwa MoS₂ mulai teroksidasi di udara pada suhu sekitar 350–400 °C menjadi MoO₃ yang abrasif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: batas defleksi fungsional, faktor keamanan beban tak pasti, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah yang memuat molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa MoS₂ mulai teroksidasi di udara pada suhu sekitar 350–400 °C menjadi MoO₃ yang abrasif.</p>
+  <h4>Poin bahasan</h4><p>Di udara: aman ≤ 350 °C; Di vakum/inert: tahan hingga 1.000 °C+!</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada suhu tinggi di udara beroksigen, molibdenum disulfida bereaksi membentuk molibdenum trioksida (MoO₃) yang kehilangan kelicinan dan justru sedikit mengikis logam (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah komponen panas bekerja di udara terbuka atau ruang kedap vakum sebelum memilih MoS₂ vs grafit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lingkungan udara terbuka bersuhu 420 °C, grafit lebih unggul dari MoS₂ karena batas oksidasinya sedikit lebih tinggi; namun di ruang vakum 500 °C, MoS₂ menang telak! Latihan: Senyawa apa yang terbentuk saat MoS₂ teroksidasi panas di udara?</p>
+  <h4>Batas Cakupan</h4><p>Batas suhu lingkungan MoS₂.</p>
+  <h4>Keterkaitan</h4><p>Dipakai langsung pada latihan 3 lingkungan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan MoS₂ di udara terbuka 550 °C mengira batas suhunya sama dengan kondisi vakum.</p>
   </details>
-
   <details>
-  <summary><h3>D. Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Daya lekat tinggi dan efek burnishing pada permukaan baja</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melihat bagaimana menggosokkan serbuk MoS₂ ke logam kasar menciptakan film tipis tahan lama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: keausan berlebih, keausan berlebih, keausan berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Melihat bagaimana menggosokkan serbuk MoS₂ ke logam kasar menciptakan film tipis tahan lama.</p>
+  <h4>Poin bahasan</h4><p>Lapisan burnished mengisi lembah kekasaran mikro dan bertahan meski serbuk luar habis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Atom sulfur di ujung kristal MoS₂ memiliki afinitas kimia kuat terhadap logam besi sehingga membentuk lapisan pelindung yang menempel erat saat digosok bertekanan (burnished) (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bersihkan permukaan logam bebas minyak lalu gosokkan lapisan tipis MoS₂ merata sebelum dirakit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lapisan MoS₂ tipis hasil burnishing setebal kurang dari 2 μm dapat mencegah penguncian (galling) pada ulir baja tahan karat bertekanan tinggi selama puluhan kali bongkar pasang! Latihan: Mengapa lapisan terlalu tebal justru mudah mengelupas menjadi serpih?</p>
+  <h4>Batas Cakupan</h4><p>Dasar aplikasi burnishing.</p>
+  <h4>Keterkaitan</h4><p>Diperdalam pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menumpuk serbuk MoS₂ setebal milimeter mengira makin tebal makin licin.</p>
   </details>
-
   <details>
-  <summary><h3>E. Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Kewaspadaan kelembapan berlebih dan korosi ringan MoS₂</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari sisi lemah MoS₂ bila berada di udara sangat lembap dalam waktu lama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: batas putaran katalog, kapasitas beban dinamis, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah diambil kasus yang memuat molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemilihan Komponen dari Katalog Pabrikan, lalu molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyadari sisi lemah MoS₂ bila berada di udara sangat lembap dalam waktu lama.</p>
+  <h4>Poin bahasan</h4><p>Kelembapan ekstrem + oksigen → sedikit pembentukan asam lemah dan kenaikan gesekan μ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Berbeda dengan grafit yang menyukai sedikit kelembapan, uap air berlebih justru dapat sedikit menaikkan gesekan MoS₂ serta memicu korosi ringan pada baja bila tidak diberi inhibitor (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hindari memakai lapisan MoS₂ kering murni di area terendam air laut terbuka tanpa pelindung resin atau minyak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sambungan rantai di luar ruang hujan terus-menerus, MoS₂ lebih aman dicampur ke dalam gemuk kedap air (Bab 17) dibanding dibiarkan sebagai serbuk kering! Latihan: Pilih antara grafit atau MoS₂ untuk mekanisme kering di dalam satelit vakum.</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab MoS₂.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan perbandingan terhadap PTFE Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap MoS₂ kebal terhadap seluruh kondisi air dan kelembapan ekstrem.</p>
   </details>
-
   <details>
-  <summary><h3>F. Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>F. Contoh perbandingan koefisien gesek dan batas suhu MoS₂ vs grafit</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melatih perbandingan angka cepat antara kedua pelumas padat hitam di udara vs vakum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Pada akhir subbab, pembaca sanggup membedakan molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: data ukur lapangan, pemeriksaan orde besaran, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem stick-slip muncul pada pelumasan batas kecepatan rendah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Melatih perbandingan angka cepat antara kedua pelumas padat hitam di udara vs vakum.</p>
+  <h4>Poin bahasan</h4><p>Udara lembap (25 °C), Udara panas (420 °C), Vakum tinggi (10⁻⁶ Pa, 200 °C).</p>
+  <h4>Definisi &amp; notasi</h4><p>Menyandingkan angka μ dan batas oksidasi kedua material menegaskan peran lingkungan atmosfer terhadap pilihan akhir (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat tabel 3 baris kondisi kerja lalu pilih material dengan μ terendah yang aman di bawah batas oksidasinya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Udara 25 °C: keduanya aman (MoS₂ μ ≈ 0,06; grafit μ ≈ 0,12). Udara 420 °C: grafit menang karena MoS₂ mulai teroksidasi di 350–400 °C. Vakum 200 °C: MoS₂ menang telak (μ ≈ 0,05 vs grafit μ ≈ 0,50)! Latihan: Kondisi mana yang membuat grafit wajib dicoret meski suhunya dingin?</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan numerik ringkas dua pelumas utama.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat Bab 1.B dan Bab 2.A–C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap grafit dan MoS₂ selalu memiliki performa identik hanya karena sama-sama berwarna hitam.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, pembacaan alat ukur, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah yang memuat molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah untuk dipakai pada bab berikutnya, "PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada molibdenum Disulfida (MoS2) sebagai Pelumas Padat Beban Tinggi Putaran Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 3: PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya; PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya; PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya; PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengenal sifat luar biasa politetrafluoroetilena (Teflon) yang amat licin, bersih, dan tahan kimia namun terbatas beban dan panas.</p>
   <details>
-  <summary><h3>A. PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Mengapa PTFE memiliki koefisien gesek terendah di kelas polimer</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghubungkan rantai molekul karbon-fluor yang halus dengan minimnya gaya tarik antar-permukaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah</li>
-    <li>Pokok batas Bebannya pada subbab ini</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: umur pakai tersisa, pola kegagalan tipikal, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah; batas Bebannya: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya. Ke depan, hasilnya diteruskan ke "PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan rantai molekul karbon-fluor yang halus dengan minimnya gaya tarik antar-permukaan.</p>
+  <h4>Poin bahasan</h4><p>Koefisien gesek μ PTFE terhadap baja halus ≈ 0,04–0,08 (hampir tanpa stick-slip!).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rantai molekul simetris PTFE diselubungi atom fluor yang menolak sebagian besar material lain sehingga menghasilkan luncuran sangat mulus bahkan pada kecepatan sangat rendah (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Manfaatkan sifat gesek statis ≈ gesek dinamis (μ_s ≈ μ_k) PTFE untuk menghilangkan getaran tersendat (stick-slip) pada gerak lambat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada meja geser instrumen laboratorium berkecepatan 1 mm/s, bantalan PTFE meluncur tanpa sentakan awal sama sekali, berbeda dari baja-baja kering yang selalu tersendat! Latihan: Mengapa sifat μ_s ≈ μ_k sangat menguntungkan pada alat ukur presisi?</p>
+  <h4>Batas Cakupan</h4><p>Dasar struktur polimer PTFE tingkat pengantar.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pasangan grafit dan MoS₂.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua plastik licin seperti nilon memiliki ketahanan kimia dan stick-slip serendah PTFE.</p>
   </details>
-
   <details>
-  <summary><h3>B. PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Keunggulan bersih, tidak meninggalkan noda, dan tahan bahan kimia</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih PTFE untuk industri makanan, farmasi, tekstil, dan peralatan kimia korosif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya. Pada akhir subbab, pembaca sanggup membedakan PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dari batas Bebannya: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah</li>
-    <li>Pokok batas Bebannya pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: batas putaran katalog, kelas toleransi komponen, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah; batas Bebannya: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memilih PTFE untuk industri makanan, farmasi, tekstil, dan peralatan kimia korosif.</p>
+  <h4>Poin bahasan</h4><p>Warna putih bersih, tahan hampir semua asam/basa, tidak mengotori produk.</p>
+  <h4>Definisi &amp; notasi</h4><p>Berbeda dari grafit dan MoS₂ yang berwarna hitam pekat dan meninggalkan noda, PTFE bersifat inert secara kimia dan bersih sehingga menjadi pilihan utama industri pangan dan medis (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih PTFE setiap kali kebersihan warna atau kontak bahan kimia agresif menjadi syarat mutlak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mesin pengemas roti maupun katup cairan asam kuat memakai cincin dan strip luncur PTFE putih bersih agar produk bebas noda hitam sekaligus kebal korosi! Latihan: Mengapa grafit dan MoS₂ jarang dipakai di dalam mesin tenun kain putih?</p>
+  <h4>Batas Cakupan</h4><p>Kelebihan lingkungan bersih dan kimia.</p>
+  <h4>Keterkaitan</h4><p>Dipakai pada latihan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memakai pelumas hitam pekat pada peralatan pengolah makanan tanpa sertifikasi pangan.</p>
   </details>
-
   <details>
-  <summary><h3>C. PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Batas fatal PTFE murni: creep (cold flow) dan laju aus tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami mengapa PTFE polos tidak boleh memikul beban tekan tinggi terus-menerus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah</li>
-    <li>Pokok batas Bebannya pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, pemeriksaan orde besaran, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah; batas Bebannya: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya yang memuat PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa PTFE polos tidak boleh memikul beban tekan tinggi terus-menerus.</p>
+  <h4>Poin bahasan</h4><p>PTFE murni lunak → mudah penyok/mengalir pelan (cold flow) &amp; k aus tinggi (~10⁻⁴ mm³/(N·m)).</p>
+  <h4>Definisi &amp; notasi</h4><p>Walaupun memiliki koefisien gesek sangat kecil, PTFE murni memiliki kekuatan tekan rendah sehingga mudah berubah bentuk secara permanen di bawah beban statis berat dan cepat habis tergerus (Hutchings dan Shipway, 2017, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Atasi kelemahan PTFE dengan pengisi (filler) seperti 15–25% serat kaca, karbon, atau perunggu yang menaikkan ketahanan aus 50–100×!</p>
+  <h4>Contoh &amp; latihan</h4><p>Bushing PTFE murni di bawah beban 5 MPa cepat memipih dan aus dalam hitungan hari, sementara bushing baja berlapis perunggu berpori yang diresapi PTFE mampu bekerja bertahun-tahun! Latihan: Sebutkan 2 bahan pengisi umum yang dicampurkan ke PTFE untuk menekan laju aus.</p>
+  <h4>Batas Cakupan</h4><p>Batasan mekanis penting PTFE.</p>
+  <h4>Keterkaitan</h4><p>Terhubung langsung ke specific wear rate Buku 77 Bab 7.B.</p>
+  <h4>Kesalahan umum</h4><p>Membuat roda gigi beban berat dari blok PTFE murni hanya karena tergiur angka μ = 0,05.</p>
   </details>
-
   <details>
-  <summary><h3>D. PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Batas suhu kerja kontinu PTFE (~260 °C) dan konduktivitas panas rendah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali batas suhu aman pemakaian dan bahaya panas terperangkap di permukaan gesek.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya. Pada akhir subbab, pembaca sanggup membedakan PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dari batas Bebannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah</li>
-    <li>Pokok batas Bebannya pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: daftar periksa satu halaman, pembacaan alat ukur, arah beban terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah; batas Bebannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengenali batas suhu aman pemakaian dan bahaya panas terperangkap di permukaan gesek.</p>
+  <h4>Poin bahasan</h4><p>T_max kontinu ≈ 250–260 °C; di atas ~300–350 °C mulai terurai melepaskan gas berbahaya.</p>
+  <h4>Definisi &amp; notasi</h4><p>PTFE unggul dibanding polimer umum lainnya (yang melunak di 80–120 °C), namun tetap kalah jauh dari batas suhu grafit di udara maupun MoS₂ di vakum (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jaga batas p·v tetap rendah karena sifat isolator panas PTFE memerangkap panas gesek tepat di bidang kontak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di atas kecepatan luncur tinggi tanpa pendinginan logam, panas gesek pada bushing PTFE tebal tidak cepat mengalir keluar sehingga permukaannya cepat melunak dan aus! Latihan: Bandingkan batas suhu aman kontinu PTFE terhadap grafit di udara terbuka.</p>
+  <h4>Batas Cakupan</h4><p>Batas termal dan keselamatan dasar PTFE.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan analisis p·v Buku 77 Bab 8.A.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan selongsong PTFE di dekat ruang pembakaran 400 °C.</p>
   </details>
-
   <details>
-  <summary><h3>E. PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Ringkasan posisi segitiga emas: Grafit vs MoS₂ vs PTFE</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyajikan satu peta keputusan cepat antara ketiga pelumas padat utama buku ini.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah</li>
-    <li>Pokok batas Bebannya pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: biaya dan ketersediaan, angka terpilih untuk gambar kerja, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah; batas Bebannya: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya yang memuat PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal PTFE sebagai Pelumas Padat Berkoefisien Gesek Sangat Rendah dan Batas Bebannya untuk dipakai pada bab berikutnya, "Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyajikan satu peta keputusan cepat antara ketiga pelumas padat utama buku ini.</p>
+  <h4>Poin bahasan</h4><p>Grafit (panas berudara/murah/konduktif) | MoS₂ (vakum/beban sangat berat) | PTFE (bersih/kimia/μ terendah).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketiga pelumas padat utama tidak saling menggantikan secara mutlak, melainkan menguasai ceruk kondisi lingkungan dan beban yang sangat berbeda (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji 3 pertanyaan saring: butuh bersih/kimia? → PTFE; ruang vakum/beban ekstrem? → MoS₂; suhu tinggi berudara murah? → grafit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pemilihan langsung di lapangan menjadi amat cepat begitu ketiga keunggulan khas tersebut dipetakan ke lingkungan produk! Latihan: Pelumas padat mana yang paling tepat untuk engsel pintu oven roti 230 °C berbeban ringan?</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab PTFE dan perbandingan segitiga.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan suhu ekstrem &amp; vakum Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap PTFE, MoS₂, dan grafit dapat saling ditukar bebas di semua kondisi kerja.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas; Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas; Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas; Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum</h2></summary>
+<p><strong>Catatan:</strong> Menjelaskan mengapa oli dan gemuk gagal di suhu beku ekstrem, oven ratusan derajat, maupun ruang hampa serta bagaimana pelumas padat mengambil alih.</p>
   <details>
-  <summary><h3>A. Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Mengapa oli dan gemuk gagal di suhu sangat tinggi dan sangat rendah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan batas fisik mengental beku (pour point) di dingin ekstrem dan menguap/terbakar di panas ekstrem.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Pada akhir subbab, pembaca sanggup membedakan aplikasi Pelumasan Padat pada Suhu Ekstrem dari lingkungan Vakum Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk aplikasi Pelumasan Padat pada Suhu Ekstrem</li>
-    <li>Pokok lingkungan Vakum Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: baris tabel bergeser, baris tabel bergeser, daftar periksa satu halaman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — aplikasi Pelumasan Padat pada Suhu Ekstrem; lingkungan Vakum Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi Pelumasan Padat pada Suhu Ekstrem dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi Pelumasan Padat pada Suhu Ekstrem yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Ke depan, hasilnya diteruskan ke "Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva Stribeck memetakan gesekan terhadap eta U per W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan batas fisik mengental beku (pour point) di dingin ekstrem dan menguap/terbakar di panas ekstrem.</p>
+  <h4>Poin bahasan</h4><p>Oli mineral beku di −20 s.d. −40 °C; menguap/berkerak di atas ~150 °C (sintetik ~220–250 °C).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pelumas cair terikat pada rentang suhu sempit antara titik beku dan titik penguapan atau oksidasinya, sementara pelumas padat tetap berwujud stabil di luar kedua batas tersebut (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila suhu kerja di luar rentang −40 °C hingga +220 °C, segera pertimbangkan pelumas padat atau pelapisan kering.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada troli oven pembakaran keramik 300 °C, gemuk biasa langsung meleleh menetes lalu mengeras menjadi kerak semen dalam satu hari — roda troli macet total kecuali memakai bantalan kering grafit! Latihan: Apa yang terjadi pada oli mineral biasa saat bekerja di tangki kriogenik −150 °C?</p>
+  <h4>Batas Cakupan</h4><p>Batas termal pelumas cair vs padat.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perbandingan Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menambah gemuk lebih banyak setiap hari pada rantai oven panas berharap bisa mengatasi penguapan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Masalah penguapan (outgassing) minyak di lingkungan vakum tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami mengapa tetes oli biasa langsung menguap habis dan mengotori lensa/sensor di ruang hampa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Pada akhir subbab, pembaca sanggup membedakan aplikasi Pelumasan Padat pada Suhu Ekstrem dari lingkungan Vakum Sekilas: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk aplikasi Pelumasan Padat pada Suhu Ekstrem</li>
-    <li>Pokok lingkungan Vakum Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: margin keamanan terpilih, penentu akhir suku cadang, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — aplikasi Pelumasan Padat pada Suhu Ekstrem; lingkungan Vakum Sekilas: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas diambil kasus yang memuat aplikasi Pelumasan Padat pada Suhu Ekstrem, lalu aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi Pelumasan Padat pada Suhu Ekstrem dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa tetes oli biasa langsung menguap habis dan mengotori lensa/sensor di ruang hampa.</p>
+  <h4>Poin bahasan</h4><p>Tekanan rendah → oli menguap cepat &amp; mengembun di permukaan optik/elektronik sensitif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Di ruang hampa tinggi seperti satelit atau mesin pelapisan vakum, minyak cair menguap meninggalkan logam kering dan membentuk kabut minyak yang merusak peralatan optik maupun elektronik presisi (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pelapisan MoS₂ terikat, PTFE komposit, atau pelapisan logam lunak (perak/emas tipis) khusus untuk ruang hampa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda gigi penggerak panel surya satelit di luar angkasa sepenuhnya bergantung pada lapisan tipis MoS₂ atau pelumas vakum khusus tanpa penguapan! Latihan: Mengapa grafit dilarang dipakai di engsel satelit luar angkasa?</p>
+  <h4>Batas Cakupan</h4><p>Kebutuhan aplikasi ruang hampa.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan studi sendi vakum Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Memasang bantalan beroli biasa di dalam ruang chamber vakum laboratorium.</p>
   </details>
-
   <details>
-  <summary><h3>C. Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Pengelolaan ekspansi termal dan celah bantalan di suhu ekstrem</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengingat bahwa selain pelumasnya, ukuran celah logam juga memuai besar pada perubahan suhu ratusan derajat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Pada akhir subbab, pembaca sanggup membedakan aplikasi Pelumasan Padat pada Suhu Ekstrem dari lingkungan Vakum Sekilas: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk aplikasi Pelumasan Padat pada Suhu Ekstrem</li>
-    <li>Pokok lingkungan Vakum Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: lebar muka (mm), tegangan izin (MPa), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (aplikasi Pelumasan Padat pada Suhu Ekstrem; lingkungan Vakum Sekilas: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas yang memuat aplikasi Pelumasan Padat pada Suhu Ekstrem: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi Pelumasan Padat pada Suhu Ekstrem diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengingat bahwa selain pelumasnya, ukuran celah logam juga memuai besar pada perubahan suhu ratusan derajat.</p>
+  <h4>Poin bahasan</h4><p>ΔD = α · D · ΔT; bantalan kering oven butuh kelonggaran lebih besar agar tidak menjepit poros.</p>
+  <h4>Definisi &amp; notasi</h4><p>Banyak kegagalan bantalan oven bersuhu tinggi terjadi bukan karena pelumas padatnya habis, melainkan karena poros memuai lebih cepat daripada rumah bantalan sehingga menjepit habis ruang geraknya (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung selisih pemuaian antara poros panas dan rumah dingin menggunakan ΔL = α·L·ΔT dan tambahkan ke celah awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros baja Ø50 mm yang memanas ΔT = 200 °C memuai sebesar 11,5×10⁻⁶ × 50 × 200 = 0,115 mm — langsung mengunci bantalan standar bercelah 0,03 mm! Latihan: Mengapa bantalan troli oven sering terasa agak &#x27;longgar goyang&#x27; saat masih dingin?</p>
+  <h4>Batas Cakupan</h4><p>Kait desain mekanis terhadap pelumas padat panas.</p>
+  <h4>Keterkaitan</h4><p>Selaras dengan pemuaian termal Buku 51 Bab 20.C.</p>
+  <h4>Kesalahan umum</h4><p>Memakai bantalan presisi celah rapat standar (CN) untuk aplikasi oven 300 °C.</p>
   </details>
-
   <details>
-  <summary><h3>D. Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Pelumasan padat tanpa asap dan residu di industri bersih</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melihat manfaat tambahan pelumas kering di ruang steril, oven makanan, dan semikonduktor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi Pelumasan Padat pada Suhu Ekstrem tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk aplikasi Pelumasan Padat pada Suhu Ekstrem</li>
-    <li>Pokok lingkungan Vakum Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: distribusi beban tidak merata, faktor beban aplikasi, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (aplikasi Pelumasan Padat pada Suhu Ekstrem; lingkungan Vakum Sekilas: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas yang memuat aplikasi Pelumasan Padat pada Suhu Ekstrem: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi Pelumasan Padat pada Suhu Ekstrem diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melihat manfaat tambahan pelumas kering di ruang steril, oven makanan, dan semikonduktor.</p>
+  <h4>Poin bahasan</h4><p>Bebas tetesan oli, bebas percikan kabut minyak, mudah dijaga higienis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selain suhu ekstrem dan vakum, pelumasan padat dipakai di ruang bersih (cleanroom) karena tidak menyebarkan uap hidrokarbon maupun menarik partikel debu udara (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi apakah pelumas kering terikat (bonding coating) jauh lebih rapi dibanding gemuk terbuka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rel luncur pada mesin cetak dokumen maupun pabrik semikonduktor memakai bantalan kering PTFE/DLC agar bebas bintik minyak pada kertas dan wafer! Latihan: Sebutkan 1 kelemahan pelumas padat bila terjadi panas gesek tinggi terus-menerus.</p>
+  <h4>Batas Cakupan</h4><p>Perluasan aplikasi ruang bersih.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan pelapisan terikat Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira pelumas padat mampu membuang panas seperti aliran sirkulasi oli.</p>
   </details>
-
   <details>
-  <summary><h3>E. Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Ringkasan cepat syarat pemakaian pelumas padat di kondisi ekstrem</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Tiga cek sebelum mengunci solusi kering di suhu ekstrem atau vakum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi Pelumasan Padat pada Suhu Ekstrem tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk aplikasi Pelumasan Padat pada Suhu Ekstrem</li>
-    <li>Pokok lingkungan Vakum Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pembulatan ukuran ke standar, margin terhadap batas izin, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — aplikasi Pelumasan Padat pada Suhu Ekstrem; lingkungan Vakum Sekilas: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi Pelumasan Padat pada Suhu Ekstrem dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi Pelumasan Padat pada Suhu Ekstrem yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Tiga cek sebelum mengunci solusi kering di suhu ekstrem atau vakum.</p>
+  <h4>Poin bahasan</h4><p>Cek batas oksidasi/penguapan → cek ada tidaknya uap air → cek celah pemuaian logam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menyatukan pengecekan kimia lingkungan dan celah termal memastikan solusi pelumasan padat bekerja andal pada kondisi paling ekstrem (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat kondisi atmosfer (udara/inert/vakum) secara tegas di sebelah suhu operasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada 380 °C di udara → pilih grafit; pada 380 °C di vakum → pilih MoS₂; pada −100 °C kering → pilih PTFE atau MoS₂! Latihan: Pilih pelumas padat tepat untuk katup nitrogen cair −196 °C.</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab suhu ekstrem &amp; vakum.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan pelumasan darurat Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan bahwa pelumas padat tidak dapat mendinginkan mesin dengan mengalirkan panas keluar.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Pada akhir subbab, pembaca sanggup membedakan aplikasi Pelumasan Padat pada Suhu Ekstrem dari lingkungan Vakum Sekilas: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk aplikasi Pelumasan Padat pada Suhu Ekstrem</li>
-    <li>Pokok lingkungan Vakum Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: satuan kepala kolom, satuan kepala kolom, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — aplikasi Pelumasan Padat pada Suhu Ekstrem; lingkungan Vakum Sekilas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi Pelumasan Padat pada Suhu Ekstrem dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi Pelumasan Padat pada Suhu Ekstrem yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas untuk dipakai pada bab berikutnya, "Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi Pelumasan Padat pada Suhu Ekstrem dan Lingkungan Vakum Sekilas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 5: Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau; Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau; Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau; Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memanfaatkan pelumas padat sebagai jaring pengaman ketika oli hilang sesaat atau pada komponen tertutup yang tidak pernah diservis lagi.</p>
   <details>
-  <summary><h3>A. Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Konsep pelumasan darurat (run-dry protection)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyimpan cadangan film tipis pelumas padat di permukaan agar mesin tidak langsung macet saat pasokan oli putus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelumasan Darurat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pelumasan Darurat</li>
-    <li>Pokok pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: batas tegangan izin, distribusi beban tidak merata, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (pelumasan Darurat; pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelumasan Darurat dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelumasan Darurat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Ke depan, hasilnya diteruskan ke "Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyimpan cadangan film tipis pelumas padat di permukaan agar mesin tidak langsung macet saat pasokan oli putus.</p>
+  <h4>Poin bahasan</h4><p>Lapisan awal mencegah pengelasan logam (seizure) selama menit-menit darurat sebelum mesin mati.</p>
+  <h4>Definisi &amp; notasi</h4><p>Banyak sistem transmisi kritis melapisi roda gigi atau bantalan dengan film MoS₂ tipis sebagai asuransi &#x27;jalan kering darurat&#x27; apabila pompa oli gagal sesaat (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan berapa lama komponen harus sanggup bertahan tanpa oli (misal 15–30 menit untuk pendaratan atau penghentian aman).</p>
+  <h4>Contoh &amp; latihan</h4><p>Gearbox baling-baling atau pompa penting dengan lapisan darurat pelumas padat memiliki waktu jeda aman jauh lebih panjang sebelum mengalami seizure saat tekanan oli anjlok! Latihan: Mengapa pelumasan darurat bukan berarti mesin boleh dioperasikan selamanya tanpa oli?</p>
+  <h4>Batas Cakupan</h4><p>Konsep perlindungan sementara saat kegagalan pelumas cair.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke scuffing Buku 77 Bab 1.C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap lapisan pelumas darurat menggantikan kewajiban memperbaiki pompa oli yang rusak.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Pelumasan sekali pasang (lubricated for life) pada komponen tersembunyi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Merancang engsel, mekanisme jendela, atau katup tersegel agar tidak perlu dilumasi ulang selama umur pakai produk.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelumasan Darurat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pelumasan Darurat</li>
-    <li>Pokok pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, margin terhadap batas izin, pencatatan hasil antara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (pelumasan Darurat; pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau diambil kasus yang memuat pelumasan Darurat, lalu pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelumasan Darurat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara pelumasan Darurat dan pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Merancang engsel, mekanisme jendela, atau katup tersegel agar tidak perlu dilumasi ulang selama umur pakai produk.</p>
+  <h4>Poin bahasan</h4><p>Cocok untuk gerak jarang/berbeban ringan-sedang di dalam produk konsumen maupun otomotif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk komponen yang tertanam di balik panel atau tidak pernah disentuh teknisi, pelumas padat terikat maupun bushing swa-lumasi memberikan keandalan bebas perawatan selama bertahun-tahun (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung total siklus kerja sepanjang umur produk (misal 20.000 kali buka-tutup) untuk memastikan umur lapisan cukup.</p>
+  <h4>Contoh &amp; latihan</h4><p>Engsel pintu mobil, mekanisme kunci, dan pengatur kursi menggunakan bushing berlapis PTFE/POM yang bekerja halus 10+ tahun tanpa satu pun tetes oli perawatan! Latihan: Sebutkan 2 contoh barang rumah tangga yang memakai pelumasan sekali pasang.</p>
+  <h4>Batas Cakupan</h4><p>Strategi bebas perawatan produk.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan umur lapisan terbatas Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Memakai pelumasan sekali pasang pada poros turbin yang berputar miliaran siklus tanpa henti.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Bushing swa-lumasi (self-lubricating): logam berpori &amp; sisipan grafit</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenal dua konstruksi bushing klasik yang menyuplai pelumas sendiri dari badan dindingnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelumasan Darurat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pelumasan Darurat</li>
-    <li>Pokok pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: kurva faktor koreksi, kurva faktor koreksi, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — pelumasan Darurat; pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau diambil kasus yang memuat pelumasan Darurat, lalu pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelumasan Darurat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenal dua konstruksi bushing klasik yang menyuplai pelumas sendiri dari badan dindingnya.</p>
+  <h4>Poin bahasan</h4><p>Perunggu sinter berpori (resap oli) dan bushing perunggu berlubang isi sumbat grafit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bushing perunggu berisikan sumbat grafit padat secara otomatis mengoleskan lapisan tipis grafit ke permukaan poros setiap kali poros berputar atau berayun lambat (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan sumbat grafit pada poros beban berat berkecepatan amat lambat di lokasi panas atau sulit dijangkau (seperti gerbang bendungan atau crane).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada engsel crane berat berkecepatan lambat, bushing berlubang sumbat grafit terus menyuplai pelumas selama bertahun-tahun tanpa butuh tangga naik untuk mengoleskan gemuk! Latihan: Apa perbedaan utama bushing perunggu sinter beroli vs bushing sumbat grafit?</p>
+  <h4>Batas Cakupan</h4><p>Gambaran umum konstruksi bushing kering.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi analisis bushing Buku 77 Bab 10.B.</p>
+  <h4>Kesalahan umum</h4><p>Menghaluskan permukaan dalam bushing sumbat grafit menggunakan kikir atau amplas kasar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Pelumasan kering agar tidak menangkap debu di ruang terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan keuntungan pelumas padat tidak lengket pada mekanisme yang bekerja di tengah debu, serat, atau pasir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelumasan Darurat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pelumasan Darurat</li>
-    <li>Pokok pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: tegangan kerja terbesar, faktor keamanan akibat gagal, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (pelumasan Darurat; pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau diambil kasus yang memuat pelumasan Darurat, lalu pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelumasan Darurat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan keuntungan pelumas padat tidak lengket pada mekanisme yang bekerja di tengah debu, serat, atau pasir.</p>
+  <h4>Poin bahasan</h4><p>Minyak basah + debu = pasta amplas abrasif! Pelumas kering tetap bersih tidak lengket.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada mesin pengolah kayu, tekstil, dan pertanian yang sangat berdebu, permukaan oli basah justru menangkap partikel keras membentuk pasta pengikis sehingga pelapisan kering kerap jauh lebih awet (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi lingkungan berdebu tinggi: jika mustahil disegel rapat, pilih bushing kering atau pelapisan anti-gesek daripada gemuk lengket terbuka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mekanisme geser gergaji kayu yang sebelumnya selalu macet akibat serbuk kayu menempel pada gemuk langsung bekerja lancar setelah beralih ke lapisan kering PTFE! Latihan: Mengapa engsel pintu luar berpasir lebih awet memakai semprotan kering dibanding gemuk kental?</p>
+  <h4>Batas Cakupan</h4><p>Strategi anti-debu mekanis.</p>
+  <h4>Keterkaitan</h4><p>Mencegah abrasi tiga benda Buku 77 Bab 2.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengoleskan gemuk tebal di atas rel terbuka di pabrik tepung atau semen.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Ringkasan tanda komponen cocok untuk pelumasan sekali pasang</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Tiga syarat praktis sebelum memilih desain bebas perawatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelumasan Darurat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pelumasan Darurat</li>
-    <li>Pokok pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: pola kegagalan tipikal, bunyi tidak normal, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — pelumasan Darurat; pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau diambil kasus yang memuat pelumasan Darurat, lalu pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelumasan Darurat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Tiga syarat praktis sebelum memilih desain bebas perawatan.</p>
+  <h4>Poin bahasan</h4><p>Total siklus terbatas, kecepatan sedang-lambat, akses perawatan mahal atau mustahil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Memilih pelumasan sekali pasang hanya pada kondisi yang memenuhi ketiganya menjamin produk mencapai umur desain tanpa macet prematur (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan ada cadangan keselamatan bila komponen akhirnya habis umur pelapisannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sakelar dan kunci mekanis memenuhi ketiga syarat tersebut sehingga pelumasan padat sekali pasang memberikan kepuasan pemakai tertinggi! Latihan: Sebutkan 1 alasan mengapa kotak roda gigi mobil tetap butuh ganti oli berkala dibanding sekali pasang.</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab pelumasan darurat.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan pelapisan terikat resin Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Memilih desain &#x27;sealed for life&#x27; hanya untuk menekan biaya tanpa menghitung total jarak geser umur pakai.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelumasan Darurat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pelumasan Darurat</li>
-    <li>Pokok pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: alternatif merek setara, ukuran pasang dan suaian, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (pelumasan Darurat; pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau yang memuat pelumasan Darurat: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelumasan Darurat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelumasan Darurat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pelumasan Darurat</li>
-    <li>Pokok pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: data ukur lapangan, keputusan terima atau hitung ulang, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — pelumasan Darurat; pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau yang memuat pelumasan Darurat: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelumasan Darurat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau untuk dipakai pada bab berikutnya, "Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pelumasan Darurat dan Pelumasan Sekali Pasang untuk Komponen Sulit Dijangkau: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (stick-slip muncul pada pelumasan batas kecepatan rendah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 6: Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam; Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam; Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam; Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memahami cara kerja lapisan tipis mirip cat khusus yang mengunci partikel MoS₂, grafit, atau PTFE ke permukaan logam memakai resin pengikat.</p>
   <details>
-  <summary><h3>A. Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Anatomi lapisan anti-gesek: pigmen pelumas + resin + pelarut</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan serbuk tabur lepas dari pelapisan terikat (bonded coating) yang menempel permanen.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: tegangan kerja terbesar, syarat diterima atau ditolak, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam diambil kasus yang memuat pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kriteria Batas Aman, lalu pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam. Ke depan, hasilnya diteruskan ke "Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membedakan serbuk tabur lepas dari pelapisan terikat (bonded coating) yang menempel permanen.</p>
+  <h4>Poin bahasan</h4><p>Pigmen (MoS₂/PTFE/grafit) memberi kelicinan; Resin (epoksi/fenolik/PAI) mengikat kuat ke logam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pelapisan pelumas padat terikat berfungsi seperti cat teknis super tipis (5–25 μm) yang mengunci partikel pelumas padat langsung di atas permukaan logam sehingga tidak mudah tertiup atau hanyut (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pahami fungsi tiap bahan: bila butuh tahan beban &amp; panas tinggi pilih resin fenolik/PAI; bila suhu rendah dan mudah aplikasi pilih epoksi/akrilik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Melapisi permukaan rok piston modern menggunakan lapisan resin-grafit/MoS₂ setebal ~10–15 μm menekan gesekan awal start-up serta mencegah scuffing dinding silinder! Latihan: Apa fungsi resin pengikat dalam pelapisan anti-gesek?</p>
+  <h4>Batas Cakupan</h4><p>Dasar formulasi pelapisan; proses kimia pabrik coating di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke ketebalan lapisan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menyemprotkan pelapisan terikat di atas permukaan berminyak tanpa pembersihan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Proses curing: pengeringan udara vs pemanggangan panas (oven)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali perbedaan kekuatan lekat dan daya tahan antara coating kering-udara dan oven-cured.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: deformasi permanen, umur pakai tersisa, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam yang memuat pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenali perbedaan kekuatan lekat dan daya tahan antara coating kering-udara dan oven-cured.</p>
+  <h4>Poin bahasan</h4><p>Air-dry: praktis lapangan, daya tahan sedang; Heat-cured (150–250 °C): lekat amat kuat &amp; tahan kimia.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemanggangan panas memicu reaksi ikat silang (cross-linking) penuh pada resin pengikat sehingga lapisan terikat panas jauh lebih tahan beban tinggi, pelarut, dan keausan dibanding versi kering udara (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah komponen tahan suhu pemanggangan (misal tidak boleh melunakkan baja yang sudah ditemper).</p>
+  <h4>Contoh &amp; latihan</h4><p>Lapisan MoS₂ terikat resin yang dipanggang pada 200 °C selama 60 menit memiliki ketahanan aus beberapa kali lebih panjang dibanding versi semprot kering-udara di suhu ruang! Latihan: Mengapa tidak semua komponen plastik atau aluminium temper bisa dipanggang 250 °C?</p>
+  <h4>Batas Cakupan</h4><p>Pemilihan tipe curing dasar.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan persiapan permukaan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Memanggang komponen plastik ABS di dalam oven curing pelapis logam.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Pengaruh ketebalan lapisan terhadap ketelitian ukuran dan celah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjaga agar ketebalan film 10–25 μm tidak membuat poros macet di dalam lubang presisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: batas putaran katalog, kapasitas beban dinamis, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam diambil kasus yang memuat pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemilihan Komponen dari Katalog Pabrikan, lalu pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjaga agar ketebalan film 10–25 μm tidak membuat poros macet di dalam lubang presisi.</p>
+  <h4>Poin bahasan</h4><p>Celah diametral minimum ≥ 2× ketebalan lapisan di tiap sisi (≥ 40–60 μm).</p>
+  <h4>Definisi &amp; notasi</h4><p>Berbeda dari minyak cair yang bebas menyingkir, lapisan pelumas padat terikat memiliki ketebalan fisik nyata yang wajib diperhitungkan dalam gambar toleransi pasangan poros-lubang (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan apakah ketebalan coating sudah termasuk dalam dimensi akhir gambar (masking ulir presisi bila perlu).</p>
+  <h4>Contoh &amp; latihan</h4><p>Menambahkan lapisan anti-gesek 20 μm pada poros Ø20 mm akan menaikkan diameternya +0,04 mm — cukup untuk mengubah suaian longgar menjadi suaian pas yang macet! Latihan: Hitung kenaikan diameter luar bila poros dilapisi coating setebal 15 μm di sekelilingnya.</p>
+  <h4>Batas Cakupan</h4><p>Kait erat antara ketebalan coating dan toleransi.</p>
+  <h4>Keterkaitan</h4><p>Diperdalam pada Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Melapisi permukaan dalam dan luar lubang presisi tanpa memperhitungkan tambahan ketebalan 2×t.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Kemampuan menahan percikan bahan bakar, oli, dan air</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan bahwa pelapisan terikat tetap dapat bekerja berdampingan dengan pelumas cair maupun cairan korosif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam. Pada akhir subbab, pembaca sanggup membedakan pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: data ukur lapangan, kondisi batas idealisasi, kondisi batas idealisasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem stick-slip muncul pada pelumasan batas kecepatan rendah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bahwa pelapisan terikat tetap dapat bekerja berdampingan dengan pelumas cair maupun cairan korosif.</p>
+  <h4>Poin bahasan</h4><p>Melindungi selama start dingin kering lalu bekerja serasi dengan oli saat mesin hangat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lapisan pelumas padat terikat resin sangat tahan terhadap pelarut dan minyak hidrolik sehingga aman dipasang di dalam ruang transmisi sebagai lapisan pengaman tambahan (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan lembar data resin menyatakan ketahanan terhadap fluida kerja yang ada di mesin (oli, solar, air laut).</p>
+  <h4>Contoh &amp; latihan</h4><p>Baut bawah laut yang dilapisi PTFE terikat resin tahan terhadap karat air asin sekaligus memiliki torsi pengencangan stabil meski dibongkar ulang! Latihan: Sebutkan 1 keuntungan melapisi baut tahan karat dengan film tipis PTFE terikat.</p>
+  <h4>Batas Cakupan</h4><p>Ketahanan lingkungan lapisan terikat.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembahasan korosi Buku 77 Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Memakai pelapisan kering-udara larut pelarut di dalam bak bensin.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Ringkasan keunggulan dan keterbatasan bonded coating</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menutup bab dengan penilaian jujur antara biaya rendah dan batas umur pakai terbatas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, tanda tegangan terbalik, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam diambil kasus yang memuat pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam untuk dipakai pada bab berikutnya, "Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara pelapisan Anti-Gesek (Solid Lubricant Coating) Terikat Resin pada Permukaan Logam: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menutup bab dengan penilaian jujur antara biaya rendah dan batas umur pakai terbatas.</p>
+  <h4>Poin bahasan</h4><p>Unggul: tipis, bersih, murah untuk bentuk rumit. Terbatas: sekali habis tidak tumbuh ulang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Berbeda dari sirkulasi oli yang terus mengisi kembali celah kontak, pelapisan terikat memiliki ketebalan terbatas yang pada akhirnya akan terkikis habis sesuai jumlah siklus kerja (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rencanakan jadwal pemeriksaan atau pelapisan ulang bila produk bekerja jauh melampaui umur film.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk mekanisme jendela mobil atau rok piston berumur terprediksi, bonded coating 15 μm merupakan solusi paling hemat dan andal! Latihan: Mengapa lapisan terikat tidak bisa memperbaiki permukaan logam yang sudah tergores dalam?</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab pelapisan terikat.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pengenalan DLC Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengira lapisan tipis resin-MoS₂ dapat meratakan alur goresan sedalam 0,2 mm.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas; Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas; Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas; Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya</h2></summary>
+<p><strong>Catatan:</strong> Mengenalkan pelapisan karbon tipis ultra-keras dan amat licin yang menjembatani performa tinggi keramik dan pelumas padat.</p>
   <details>
-  <summary><h3>A. Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Apa itu DLC: campuran ikatan karbon intan (sp³) dan grafit (sp²)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami mengapa lapisan karbon amorf tipis ini bisa sangat keras sekaligus sangat licin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelapisan DLC (Diamond-Like Carbon) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pelapisan DLC (Diamond-Like Carbon)</li>
-    <li>Pokok sifat Keras Licinnya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: pembanding dua kriteria, kondisi batas idealisasi, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — pelapisan DLC (Diamond-Like Carbon); sifat Keras Licinnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelapisan DLC (Diamond-Like Carbon) dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelapisan DLC (Diamond-Like Carbon) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Ke depan, hasilnya diteruskan ke "Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa lapisan karbon amorf tipis ini bisa sangat keras sekaligus sangat licin.</p>
+  <h4>Poin bahasan</h4><p>Ikatan intan (sp³) memberi kekerasan tinggi (1.500–4.000+ HV); ikatan grafit (sp²) memberi kelicinan rendah (μ ≈ 0,05–0,15).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pelapisan DLC menggabungkan kekerasan permukaan mendekati intan dengan koefisien gesek amat rendah sehingga tahan aus abrasif maupun adesif sekaligus tanpa perlu ketebalan besar (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Posisikan DLC di kelas premium ketika pelumas cair tipis, beban kontak tinggi, dan keausan ekstrem muncul bersamaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pin piston dan tappet katup mesin performa tinggi, lapisan DLC setebal 2–4 μm langsung memangkas kehilangan gesekan mesin serta menghentikan scuffing meski oli bekerja sangat encer! Latihan: Mengapa DLC lebih keras jauh dibanding pelapisan MoS₂ terikat resin?</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan DLC tingkat pengguna; proses PVD/PECVD penuh di luar cakupan seri.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke pelapisan keras Buku 77 Bab 10.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira lapisan DLC adalah cat tebal yang dapat disemprot manual di bengkel.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Ketebalan ultra-tipis (1–5 μm) sehingga dimensi komponen nyaris tak berubah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan keuntungan besar DLC bagi komponen presisi tinggi yang tak boleh berubah toleransi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelapisan DLC (Diamond-Like Carbon) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pelapisan DLC (Diamond-Like Carbon)</li>
-    <li>Pokok sifat Keras Licinnya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, pemeriksaan sebelum rakit, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — pelapisan DLC (Diamond-Like Carbon); sifat Keras Licinnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas diambil kasus yang memuat pelapisan DLC (Diamond-Like Carbon), lalu pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelapisan DLC (Diamond-Like Carbon) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara pelapisan DLC (Diamond-Like Carbon) dan sifat Keras Licinnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan keuntungan besar DLC bagi komponen presisi tinggi yang tak boleh berubah toleransi.</p>
+  <h4>Poin bahasan</h4><p>Tebal 2 μm = 0,002 mm (nyaris tidak mengubah ukuran komponen presisi!).</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena DLC hanya menambah beberapa mikrometer ketebalan, komponen presisi seperti jarum injektor dan plunger hidrolik dapat langsung dilapisi tanpa harus mengubah ukuran gambar pemesinan (Stachowiak dan Batchelor, 2014, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan permukaan dasar logam sudah dipoles halus (Ra ≤ 0,1–0,2 μm) karena DLC sangat tipis dan menjiplak kontur aslinya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lapisan DLC 3 μm pada poros Ø10 mm hanya menambah diameter sebesar 0,006 mm — tetap berada di dalam toleransi ketat h6! Latihan: Mengapa permukaan kasar Ra = 1,6 μm tidak boleh langsung dilapisi DLC tanpa pemolesan?</p>
+  <h4>Batas Cakupan</h4><p>Implikasi ketebalan ultra-tipis.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan persiapan permukaan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mengira lapisan DLC 3 μm akan menghaluskan permukaan bekas bubut kasar.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Syarat wajib substrat keras di bawah lapisan ultra-tipis (efek kulit telur)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari mengapa DLC tipis langsung retak jika dipasang di atas logam lunak berbeban berat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelapisan DLC (Diamond-Like Carbon) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pelapisan DLC (Diamond-Like Carbon)</li>
-    <li>Pokok sifat Keras Licinnya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: alasan kandidat gugur, angka terpilih untuk gambar kerja, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — pelapisan DLC (Diamond-Like Carbon); sifat Keras Licinnya Sekilas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas diambil kasus yang memuat pelapisan DLC (Diamond-Like Carbon), lalu pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelapisan DLC (Diamond-Like Carbon) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyadari mengapa DLC tipis langsung retak jika dipasang di atas logam lunak berbeban berat.</p>
+  <h4>Poin bahasan</h4><p>Substrat lunak melesak → lapisan keras getas di atasnya retak (eggshell effect).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sama seperti kulit telur keras di atas isi lunak yang mudah pecah saat ditekan jari, pelapisan ultra-tipis DLC wajib ditumpangkan di atas baja keras (umumnya ≥ 55–60 HRC) untuk beban kontak tinggi (Hutchings dan Shipway, 2017, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan pengerasan permukaan (misal nitriding atau karburasi) terlebih dahulu bila substrat masih lunak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memasang DLC 2 μm di atas aluminium lunak untuk roda gigi berat akan langsung retak mengelupas pada siklus pertama akibat substrat melesak plastis! Latihan: Apa solusi bila ingin melapisi komponen baja lunak dengan DLC agar tidak retak?</p>
+  <h4>Batas Cakupan</h4><p>Kaidah kompatibilitas substrat-lapisan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi analisis tegangan Hertz Buku 77 Bab 3.A.</p>
+  <h4>Kesalahan umum</h4><p>Melapisi baja lunak 200 HV dengan DLC mahal lalu kaget lapisannya retak terkelupas.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Pertimbangan biaya, suhu batas, dan interaksi dengan oli modern</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menilai kapan investasi DLC benar-benar sepadan dibanding pengerasan konvensional.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelapisan DLC (Diamond-Like Carbon) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pelapisan DLC (Diamond-Like Carbon)</li>
-    <li>Pokok sifat Keras Licinnya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: gaya tangensial (N), putaran poros (rpm), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — pelapisan DLC (Diamond-Like Carbon); sifat Keras Licinnya Sekilas: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas diambil kasus yang memuat pelapisan DLC (Diamond-Like Carbon), lalu pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelapisan DLC (Diamond-Like Carbon) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menilai kapan investasi DLC benar-benar sepadan dibanding pengerasan konvensional.</p>
+  <h4>Poin bahasan</h4><p>Biaya jauh lebih tinggi dari bonded coating; batas suhu kerja DLC hidrogen ~300–350 °C.</p>
+  <h4>Definisi &amp; notasi</h4><p>Meskipun performa tribologinya luar biasa, DLC diproses di dalam ruang vakum khusus sehingga biaya per unitnya hanya ekonomis untuk komponen kecil kritis bervolume memadai atau bernilai tinggi (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan biaya DLC + penurunan kerugian gesek/peningkatan umur terhadap biaya nitriding atau hard chrome.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada jarum injektor solar modern bertekanan 2.000 bar, biaya DLC kecil dibanding kehancuran seluruh sistem injeksi bila jarum macet atau aus! Latihan: Sebutkan 1 contoh komponen murah rumah tangga yang tidak ekonomis dilapisi DLC.</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi biaya-manfaat DLC.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan perbandingan Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengusulkan pelapisan DLC pada baut atau engsel pagar biasa.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Ringkasan posisi DLC di keluarga pelapisan anti-gesek</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menutup bab dengan ringkasan kapan memilih DLC vs bonded coating vs hard chrome.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelapisan DLC (Diamond-Like Carbon) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pelapisan DLC (Diamond-Like Carbon)</li>
-    <li>Pokok sifat Keras Licinnya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: distribusi beban tidak merata, asumsi beban statis ekivalen, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — pelapisan DLC (Diamond-Like Carbon); sifat Keras Licinnya Sekilas: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas diambil kasus yang memuat pelapisan DLC (Diamond-Like Carbon), lalu pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelapisan DLC (Diamond-Like Carbon) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menutup bab dengan ringkasan kapan memilih DLC vs bonded coating vs hard chrome.</p>
+  <h4>Poin bahasan</h4><p>Bonded coating: tebal/murah/kering; Hard chrome: tahan karat/tebal; DLC: ultra-tipis/ultra-keras/licin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketiga teknologi pelapisan melengkapi kebutuhan industri yang berbeda tanpa saling menghapus satu sama lain (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan pertanyaan: butuh nol ubah toleransi &amp; ultra-licin beban tinggi? → DLC; butuh murah &amp; tahan suhu kering? → bonded coating.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin balap dan pompa presisi modern, DLC tetap menjadi solusi puncak ketika oli encer bertemu beban kontak tinggi! Latihan: Apa sifat utama yang membedakan DLC dari krom keras biasa?</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab DLC.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pengantar rekayasa permukaan Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Memilih DLC hanya berdasarkan gengsi teknis tanpa memeriksa kekerasan substrat.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelapisan DLC (Diamond-Like Carbon) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pelapisan DLC (Diamond-Like Carbon)</li>
-    <li>Pokok sifat Keras Licinnya Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pemeriksaan tegangan yang terjadi, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — pelapisan DLC (Diamond-Like Carbon); sifat Keras Licinnya Sekilas: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelapisan DLC (Diamond-Like Carbon) dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelapisan DLC (Diamond-Like Carbon) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas untuk dipakai pada bab berikutnya, "Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pelapisan DLC (Diamond-Like Carbon) dan Sifat Keras Licinnya Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 8: Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi; Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi; Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi; Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengenal tiga proses pengubahan sifat kulit logam tanpa menambah lapisan asing tebal guna meningkatkan ketahanan aus dan lelah.</p>
   <details>
-  <summary><h3>A. Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Nitriding: pengerasan permukaan difusi nitrogen suhu rendah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami pengerasan kulit baja yang amat keras dengan distorsi ukuran paling minimal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Pada akhir subbab, pembaca sanggup membedakan rekayasa Permukaan Pengantar: Nitriding dari carburizing dan memilih pendekatan yang tepat untuk masing-masing di dalam rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk rekayasa Permukaan Pengantar: Nitriding</li>
-    <li>Pokok carburizing pada subbab ini</li>
-    <li>Pokok dan Shot Peening untuk Tribologi pada subbab ini</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), modul atau diametral pitch, modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — rekayasa Permukaan Pengantar: Nitriding; carburizing; dan Shot Peening untuk Tribologi: Notasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi yang memuat rekayasa Permukaan Pengantar: Nitriding: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rekayasa Permukaan Pengantar: Nitriding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Ke depan, hasilnya diteruskan ke "Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami pengerasan kulit baja yang amat keras dengan distorsi ukuran paling minimal.</p>
+  <h4>Poin bahasan</h4><p>Suhu proses ~500–550 °C (tanpa quench) → kekerasan kulit amat tinggi (~900–1.100 HV), tipis ~0,1–0,5 mm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena berlangsung jauh di bawah suhu transformasi fase baja dan tanpa pencelupan mendadak, nitriding menghasilkan perubahan dimensi sangat kecil sehingga ideal untuk poros dan roda gigi presisi jadi (Hutchings dan Shipway, 2017, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih nitriding bila komponen sudah selesai dimesin presisi tinggi dan tidak boleh melengkung oleh perlakuan panas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros engkol dan cetakan ekstrusi memakai nitriding karena permukaan luarnya menjadi amat tahan aus dan sedikit tahan korosi tanpa perlu penggerindaan ulang besar-besaran! Latihan: Apa keunggulan utama nitriding dibanding karburasi dalam hal perubahan bentuk benda?</p>
+  <h4>Batas Cakupan</h4><p>Pengantar tribologi; metalurgi rinci ada di rumpun Perlakuan Panas dan Pengerasan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi peningkatan kekerasan H Buku 77 Bab 10.A.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan nitriding menembus dalam beberapa milimeter seperti karburasi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>B. Carburizing (karburasi): lapisan keras dalam untuk beban kontak Hertz berat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami penambahan karbon ke kulit baja karbon rendah diikuti quenching untuk kedalaman keras besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok rekayasa Permukaan Pengantar: Nitriding tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk rekayasa Permukaan Pengantar: Nitriding</li>
-    <li>Pokok carburizing pada subbab ini</li>
-    <li>Pokok dan Shot Peening untuk Tribologi pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: faktor beban aplikasi, faktor beban aplikasi, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — rekayasa Permukaan Pengantar: Nitriding; carburizing; dan Shot Peening untuk Tribologi: Persamaan Kerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi yang memuat rekayasa Permukaan Pengantar: Nitriding: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rekayasa Permukaan Pengantar: Nitriding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami penambahan karbon ke kulit baja karbon rendah diikuti quenching untuk kedalaman keras besar.</p>
+  <h4>Poin bahasan</h4><p>Suhu ~900–950 °C → kedalaman keras 0,5–2,0 mm (~58–62 HRC) + inti tetap tangguh ulet.</p>
+  <h4>Definisi &amp; notasi</h4><p>Carburizing adalah standar utama industri untuk roda gigi beban berat dan lintasan bantalan karena mampu menghasilkan lapisan keras cukup dalam hingga melampaui titik puncak tegangan geser bawah permukaan Hertz (Stachowiak dan Batchelor, 2014, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan kedalaman kasus (case depth) melebihi kedalaman tegangan geser maksimum τ_max (Buku 77 Bab 3.A).</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda gigi transmisi mobil memakai baja karbon rendah yang dikarburasi sedalam 0,8–1,2 mm sehingga permukaannya amat tahan pitting sementara inti giginya tetap tahan patah kejut! Latihan: Mengapa komponen hasil karburasi sering membutuhkan penggerindaan akhir setelah quenching?</p>
+  <h4>Batas Cakupan</h4><p>Pengantar fungsi tribologi karburasi.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung ke kedalaman τ_max Buku 77 Bab 3.A.</p>
+  <h4>Kesalahan umum</h4><p>Memilih nitriding amat tipis untuk roda gigi beban kejut ekstrem yang menuntut kedalaman kasus 1,5 mm.</p>
   </details>
-
   <details>
-  <summary><h3>C. Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>C. Shot peening: menyuntikkan tegangan tekan sisa untuk melawan retak lelah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami penembakan bola baja kecil ke permukaan logam untuk menutup cikal bakal retak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil rekayasa Permukaan Pengantar: Nitriding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk rekayasa Permukaan Pengantar: Nitriding</li>
-    <li>Pokok carburizing pada subbab ini</li>
-    <li>Pokok dan Shot Peening untuk Tribologi pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, margin terhadap batas izin, ukuran akhir siap gambar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — rekayasa Permukaan Pengantar: Nitriding; carburizing; dan Shot Peening untuk Tribologi: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi yang memuat rekayasa Permukaan Pengantar: Nitriding: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rekayasa Permukaan Pengantar: Nitriding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami penembakan bola baja kecil ke permukaan logam untuk menutup cikal bakal retak.</p>
+  <h4>Poin bahasan</h4><p>Permukaan penuh tegangan sisa tekan (compressive residual stress) → umur lelah melonjak!</p>
+  <h4>Definisi &amp; notasi</h4><p>Shot peening tidak terutama mengeraskan bahan untuk menahan goresan abrasif, melainkan menanamkan tegangan tekan di kulit luar agar retak lelah pitting maupun lentur jauh lebih sulit terbuka dan merambat (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan shot peening pada pegas, akar gigi roda gigi, dan komponen berbeban bolak-balik tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pegas suspensi dan gigi transmisi yang melalui shot peening terkendali mampu meningkatkan umur tahan lelahnya hingga beberapa kali lipat tanpa mengubah ukuran luar atau berat! Latihan: Mengapa shot peening jarang dipakai untuk mencegah keausan abrasif pasir?</p>
+  <h4>Batas Cakupan</h4><p>Pengantar mekanisme tegangan sisa tekan.</p>
+  <h4>Keterkaitan</h4><p>Menunjang ketahanan pitting Buku 77 Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan tujuan shot peening (tahan lelah) dengan tujuan pelapisan keras (tahan gores).</p>
   </details>
-
   <details>
-  <summary><h3>D. Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>D. Membandingkan tiga metode rekayasa permukaan untuk kebutuhan berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyatukan nitriding, karburasi, dan shot peening dalam satu panduan pilihan cepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil rekayasa Permukaan Pengantar: Nitriding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk rekayasa Permukaan Pengantar: Nitriding</li>
-    <li>Pokok carburizing pada subbab ini</li>
-    <li>Pokok dan Shot Peening untuk Tribologi pada subbab ini</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: nomor tabel dan edisi standar, daerah larangan ekstrapolasi, skala sumbu grafik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — rekayasa Permukaan Pengantar: Nitriding; carburizing; dan Shot Peening untuk Tribologi: Pembacaan Tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus rekayasa Permukaan Pengantar: Nitriding dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data rekayasa Permukaan Pengantar: Nitriding yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyatukan nitriding, karburasi, dan shot peening dalam satu panduan pilihan cepat.</p>
+  <h4>Poin bahasan</h4><p>Nitriding (presisi/distorsi kecil/aus) | Carburizing (beban berat/kasus dalam) | Shot peening (tahan lelah).</p>
+  <h4>Definisi &amp; notasi</h4><p>Mengenali perbedaan fungsi ketiga proses memudahkan perancang memilih perlakuan kulit yang tepat tanpa membayar dua proses yang tidak saling melengkapi (Hutchings dan Shipway, 2017, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tanyakan dulu kegagalan mana yang paling mengancam: aus halus presisi, pitting beban berat, atau retak lentur?</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros panjang ramping takut bengkok → nitriding; gigi transmisi beban berat → karburasi; pegas koil mudah patah lelah → shot peening! Latihan: Proses mana yang paling tepat untuk mencegah retak lelah pada akar gigi roda gigi yang sudah selesai dikeraskan?</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan konseptual tiga metode.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab rekayasa permukaan pengantar.</p>
+  <h4>Kesalahan umum</h4><p>Menentukan spesifikasi pengerasan hanya dengan menulis &#x27;heat treat&#x27; tanpa menyebut jenis prosesnya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>E. Mengapa rekayasa permukaan tetap dapat dipadukan dengan pelapisan padat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melihat strategi berlapis (duplex treatment): keraskan kulit dulu baru tambah film tipis licin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok rekayasa Permukaan Pengantar: Nitriding tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk rekayasa Permukaan Pengantar: Nitriding</li>
-    <li>Pokok carburizing pada subbab ini</li>
-    <li>Pokok dan Shot Peening untuk Tribologi pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: syarat diterima atau ditolak, batas defleksi fungsional, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (rekayasa Permukaan Pengantar: Nitriding; carburizing; dan Shot Peening untuk Tribologi: Kriteria Batas Aman) diurai lebih dulu, sebab kekeliruan pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi diambil kasus yang memuat rekayasa Permukaan Pengantar: Nitriding, lalu rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data rekayasa Permukaan Pengantar: Nitriding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melihat strategi berlapis (duplex treatment): keraskan kulit dulu baru tambah film tipis licin.</p>
+  <h4>Poin bahasan</h4><p>Nitriding + DLC atau karburasi + MoS₂ = tahan lesak sekaligus ultra-licin!</p>
+  <h4>Definisi &amp; notasi</h4><p>Kombinasi pengerasan difusi di bawah dan pelapisan tipis licin di atas menyelesaikan masalah eggshell effect (Bab 7.C) sekaligus memberikan gesekan terendah (Stachowiak dan Batchelor, 2014, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan pendekatan duplex hanya pada titik paling berat di mana satu metode tunggal sudah tidak memadai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lapisan duplex (nitriding + DLC) pada pin dan cam pompa tekanan tinggi sanggup menanggung beban kontak besar sekaligus bekerja saat start kering! Latihan: Mengapa nitriding lebih sering dipasangkan dengan PVD/DLC dibanding baja lunak polos?</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab rekayasa permukaan.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan perbandingan pelumas padat vs oli/grease Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menumpuk lapisan licin ultra-tipis langsung pada logam lunak di beban tekan tinggi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil rekayasa Permukaan Pengantar: Nitriding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk rekayasa Permukaan Pengantar: Nitriding</li>
-    <li>Pokok carburizing pada subbab ini</li>
-    <li>Pokok dan Shot Peening untuk Tribologi pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: umur pakai tersisa, perubahan warna permukaan, pitting atau skor</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — rekayasa Permukaan Pengantar: Nitriding; carburizing; dan Shot Peening untuk Tribologi: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi yang memuat rekayasa Permukaan Pengantar: Nitriding: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rekayasa Permukaan Pengantar: Nitriding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Pada akhir subbab, pembaca sanggup membedakan rekayasa Permukaan Pengantar: Nitriding dari carburizing dan memilih pendekatan yang tepat untuk masing-masing di dalam rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk rekayasa Permukaan Pengantar: Nitriding</li>
-    <li>Pokok carburizing pada subbab ini</li>
-    <li>Pokok dan Shot Peening untuk Tribologi pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: batas putaran katalog, ukuran pasang dan suaian, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — rekayasa Permukaan Pengantar: Nitriding; carburizing; dan Shot Peening untuk Tribologi: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi diambil kasus yang memuat rekayasa Permukaan Pengantar: Nitriding, lalu rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data rekayasa Permukaan Pengantar: Nitriding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi untuk dipakai pada bab berikutnya, "Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan rekayasa Permukaan Pengantar: Nitriding, Carburizing, dan Shot Peening untuk Tribologi dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 9: Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban; Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban; Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban; Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Kerangka keputusan komprehensif memilih antara pelumas cair (oli), semi-padat (gemuk), dan pelumas padat berdasarkan kondisi kerja nyata.</p>
   <details>
-  <summary><h3>A. Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Kelebihan tak tergantikan minyak (oli) cair pada kecepatan tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengingat fungsi pendinginan dan pembersihan yang hanya dimiliki pelumas cair mengalir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan Pelumasan Padat versus Minyak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pemilihan Pelumasan Padat versus Minyak</li>
-    <li>Pokok gemuk menurut Suhu serta Beban pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: catatan kaki tabel, nomor tabel dan edisi standar, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (pemilihan Pelumasan Padat versus Minyak; gemuk menurut Suhu serta Beban: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban diambil kasus yang memuat pemilihan Pelumasan Padat versus Minyak, lalu pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan Pelumasan Padat versus Minyak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Ke depan, hasilnya diteruskan ke "Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengingat fungsi pendinginan dan pembersihan yang hanya dimiliki pelumas cair mengalir.</p>
+  <h4>Poin bahasan</h4><p>Oli: mendinginkan, membilas serpih, membentuk film EHL penuh (λ lebih dari 3) → aus nyaris nol!</p>
+  <h4>Definisi &amp; notasi</h4><p>Selama suhu kerja berada di rentang normal (−30 hingga ~150 °C) dan sistem dapat disegel rapi, minyak cair selalu menjadi pilihan utama untuk kecepatan tinggi dan beban berkesinambungan (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih oli sirkulasi jika daya gesek dan panas yang dihasilkan cukup besar sehingga membutuhkan pendinginan aktif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada bantalan jurnal turbin dan gearbox besar kecepatan tinggi, tidak ada pelumas padat yang mampu menyamai kemampuan oli mengalirkan puluhan kilowatt panas gesek keluar dari kontak! Latihan: Sebutkan 2 fungsi oli cair yang tidak dimiliki pelumas padat.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan lintas rezim pelumasan.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan peringatan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengusulkan pelumasan padat pada bantalan cepat hanya karena malas merawat kebocoran oli.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Posisi tengah gemuk (grease): menahan posisi tanpa sistem pompa</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami kapan gemuk menjadi kompromi terbaik antara kemudahan penyegelan dan pelumasan baik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan Pelumasan Padat versus Minyak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pemilihan Pelumasan Padat versus Minyak</li>
-    <li>Pokok gemuk menurut Suhu serta Beban pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: syarat diterima atau ditolak, batas suhu operasi, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — pemilihan Pelumasan Padat versus Minyak; gemuk menurut Suhu serta Beban: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan Pelumasan Padat versus Minyak dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan Pelumasan Padat versus Minyak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami kapan gemuk menjadi kompromi terbaik antara kemudahan penyegelan dan pelumasan baik.</p>
+  <h4>Poin bahasan</h4><p>Gemuk = oli + pengental (seperti spons) → tetap menempel di tempat &amp; menahan debu ringan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gemuk sangat cocok untuk bantalan bola/rol berkecepatan rendah hingga sedang yang tidak membutuhkan sirkulasi pendinginan aktif dan sulit disegel kedap cairan (Stachowiak dan Batchelor, 2014, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih gemuk apabila kecepatan relatif sedang, suhu normal (−20 hingga ~120–150 °C), dan tidak ada tuntutan buang panas besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada motor listrik rumah tangga dan bantalan roda mobil, satu isian gemuk bekerja tenang bertahun-tahun tanpa pompa oli maupun risiko menetes! Latihan: Kapan gemuk mulai kalah dibanding pelumas padat?</p>
+  <h4>Batas Cakupan</h4><p>Pemosisian praktis gemuk.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke gemuk beraditif padat Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan gemuk terlalu penuh hingga 100% ruang bantalan cepat sehingga justru memicu panas berlebih.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Zona kemenangan mutlak pelumas padat dan pelapisan kering</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Merangkum lima situasi spesifik ketika oli dan gemuk kalah atau gagal total.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Pada akhir subbab, pembaca sanggup membedakan pemilihan Pelumasan Padat versus Minyak dari gemuk menurut Suhu serta Beban: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pemilihan Pelumasan Padat versus Minyak</li>
-    <li>Pokok gemuk menurut Suhu serta Beban pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: pola kegagalan tipikal, keausan berlebih, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — pemilihan Pelumasan Padat versus Minyak; gemuk menurut Suhu serta Beban: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban diambil kasus yang memuat pemilihan Pelumasan Padat versus Minyak, lalu pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan Pelumasan Padat versus Minyak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Merangkum lima situasi spesifik ketika oli dan gemuk kalah atau gagal total.</p>
+  <h4>Poin bahasan</h4><p>Suhu lebih dari 220 °C, beku ekstrem, vakum, lingkungan sangat berdebu terbuka, atau beban lambat ekstrem.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pelumas padat bukan pengganti umum bagi oli, melainkan penyelamat rekayasa pada lingkungan ekstrem, kondisi bersih bebas noda, atau gerakan lambat berbeban berat (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek kelima pemicu di atas; bila minimal satu aktif, evaluasi kandidat grafit, MoS₂, PTFE, atau DLC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rel pintu oven 280 °C, engsel satelit vakum, atau sendi bersih mesin makanan, pelumas padat menjadi pilihan tunggal yang paling masuk akal dan andal! Latihan: Sebutkan 1 kondisi lingkungan di mana oli malah berbahaya karena mengundang debu.</p>
+  <h4>Batas Cakupan</h4><p>Kriteria pemilihan tegas.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi latihan tiga lingkungan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memilih pelumas padat hanya karena tren tanpa ada satu pun alasan suhu, vakum, debu, atau kebersihan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Pertimbangan perawatan dan biaya siklus hidup ketiga opsi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan biaya awal, biaya isi ulang, dan konsekuensi ketika pelumas mulai habis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan Pelumasan Padat versus Minyak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pemilihan Pelumasan Padat versus Minyak</li>
-    <li>Pokok gemuk menurut Suhu serta Beban pada subbab ini</li>
-    <li>Kegiatan pokok: memastikan ketersediaan suku cadang selama umur mesin</li>
-    <li>Data kunci: kode seri katalog, syarat pelumasan awal, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (pemilihan Pelumasan Padat versus Minyak; gemuk menurut Suhu serta Beban: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan Pelumasan Padat versus Minyak dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan Pelumasan Padat versus Minyak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan biaya awal, biaya isi ulang, dan konsekuensi ketika pelumas mulai habis.</p>
+  <h4>Poin bahasan</h4><p>Oli: butuh seal/pompa tapi umur komponen sangat panjang; Padat: tanpa pompa tapi umur film terbatas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan akhir sering ditentukan oleh total biaya perawatan jangka panjang antara merancang sistem sirkulasi oli vs mengganti bushing/lapisan kering secara berkala (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung kasar perbandingan biaya sistem untuk 5 tahun operasi mesin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk 50 unit engsel kecil berayun lambat di lantai pabrik, memasang bushing PTFE sekali pasang jauh lebih murah daripada menarik 50 selang pelumasan otomatis! Latihan: Sebaliknya, mengapa gearbox utama 200 kW tetap memilih sistem oli?</p>
+  <h4>Batas Cakupan</h4><p>Pertimbangan ekonomi pemeliharaan.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan batas umur lapisan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan biaya penyegelan dan filter saat membandingkan harga seliter oli terhadap harga coating.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Matriks saring cepat: Oli vs Gemuk vs Pelumas Padat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Satu tabel keputusan ringkas berbasis suhu, kecepatan, dan kebersihan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan Pelumasan Padat versus Minyak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pemilihan Pelumasan Padat versus Minyak</li>
-    <li>Pokok gemuk menurut Suhu serta Beban pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, nama pemeriksa dan tanggal, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — pemilihan Pelumasan Padat versus Minyak; gemuk menurut Suhu serta Beban: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan Pelumasan Padat versus Minyak dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan Pelumasan Padat versus Minyak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban untuk dipakai pada bab berikutnya, "Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemilihan Pelumasan Padat versus Minyak dan Gemuk menurut Suhu serta Beban. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva Stribeck memetakan gesekan terhadap eta U per W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Satu tabel keputusan ringkas berbasis suhu, kecepatan, dan kebersihan.</p>
+  <h4>Poin bahasan</h4><p>Cepat &amp; panas besar → Oli; Sedang &amp; praktis → Gemuk; Ekstrem/vakum/bersih/amat lambat → Padat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Matriks saring cepat menghindarkan kesalahan pemilihan kelas pelumas paling mahal sejak awal tahap perancangan mekanis (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Petakan setiap sambungan bergerak pada tabel 3 kolom (kecepatan, suhu, lingkungan) sebelum memilih pelumas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin pengaduk makanan bersuhu 100 °C, poros atas cepat tertutup memakai gemuk food-grade, sedangkan rel tutup bebas noda memakai PTFE kering! Latihan: Tentukan pilihan antara oli, gemuk, atau pelumas padat untuk bantalan bola kipas angin meja.</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab perbandingan tiga kelas pelumas.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan pasta rakitan Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan satu jenis pelumas tunggal untuk seluruh titik gerak yang berbeda karakter di satu mesin.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas; Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas; Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas; Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet</h2></summary>
+<p><strong>Catatan:</strong> Memahami peran konsentrasi tinggi pelumas padat di dalam pasta perakitan untuk mencegah baut macet (seizure), galling, dan fretting.</p>
   <details>
-  <summary><h3>A. Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Perbedaan pasta rakitan terhadap gemuk biasa</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan kandungan tinggi partikel padat (30%–60%) di dalam pembawa minyak/sintetik tipis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pasta Rakitan (Assembly Paste) untuk Baut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pasta Rakitan (Assembly Paste) untuk Baut</li>
-    <li>Pokok pasak agar Tidak Macet Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: kelas toleransi komponen, alternatif merek setara, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (pasta Rakitan (Assembly Paste) untuk Baut; pasak agar Tidak Macet Sekilas: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas yang memuat pasta Rakitan (Assembly Paste) untuk Baut: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pasta Rakitan (Assembly Paste) untuk Baut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Ke depan, hasilnya diteruskan ke "Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan kandungan tinggi partikel padat (30%–60%) di dalam pembawa minyak/sintetik tipis.</p>
+  <h4>Poin bahasan</h4><p>Gemuk: kurang dari 5% padat (untuk berputar); Pasta: 30%–60% padat (untuk diam/rakit &amp; beban amat tinggi).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pasta rakitan sengaja diisi partikel padat sangat rapat agar tetap meninggalkan bantalan pemisah antar-logam bahkan setelah cairan pembawanya menguap akibat suhu tinggi bertahun-tahun (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pasta rakitan hanya pada sambungan diam, ulir, pasak, atau gerak sangat lambat — jangan dipakai pada bantalan bola cepat!</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada baut flensa turbin uap 400 °C, minyak pembawa pasta menguap habis, namun partikel grafit/tembaga/nikel di dalamnya tetap mencegah ulir mengelas macet selama 5 tahun! Latihan: Mengapa pasta rakitan dengan 50% padat dilarang dimasukkan ke bantalan bola kecepatan tinggi?</p>
+  <h4>Batas Cakupan</h4><p>Fungsi pasta perakitan pengantar.</p>
+  <h4>Keterkaitan</h4><p>Membedakan dari gemuk beraditif padat Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Memompa pasta perakitan pekat ke dalam nipple gemuk bantalan rol cepat.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Mencegah galling (pengelasan dingin) pada baut baja tahan karat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan mengapa ulir stainless steel sering terkunci mati saat dikencangkan cepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pasta Rakitan (Assembly Paste) untuk Baut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pasta Rakitan (Assembly Paste) untuk Baut</li>
-    <li>Pokok pasak agar Tidak Macet Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: pemeriksaan orde besaran, rumus perkiraan kasar, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — pasta Rakitan (Assembly Paste) untuk Baut; pasak agar Tidak Macet Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pasta Rakitan (Assembly Paste) untuk Baut dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pasta Rakitan (Assembly Paste) untuk Baut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem stick-slip muncul pada pelumasan batas kecepatan rendah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa ulir stainless steel sering terkunci mati saat dikencangkan cepat.</p>
+  <h4>Poin bahasan</h4><p>Tekanan kontak ulir tinggi → lapisan oksida tipis robek → atom identik mengelas dingin!</p>
+  <h4>Definisi &amp; notasi</h4><p>Baja tahan karat austenitik sangat mudah mengalami galling karena gesekan lokal mengikis lapisan pasif tipisnya; olesan tipis pasta MoS₂ atau PTFE langsung memutus kontak logam-ke-logam (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Oleskan tipis pada ulir stainless dan kencangkan perlahan tanpa memicu panas gesek tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mur dan baut SS 304 M16 yang sering macet patah saat dikencangkan kering langsung dapat dibuka-pasang mulus berkali-kali setelah diberi olesan tipis pasta anti-seize! Latihan: Sebutkan 1 tanda awal bahwa ulir sedang mulai mengalami galling saat diputar.</p>
+  <h4>Batas Cakupan</h4><p>Pencegahan kegagalan ulir stainless.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke keausan adesif Buku 77 Bab 1.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengencangkan baut stainless kering memakai impact wrench kecepatan penuh.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Pengaruh pasta terhadap torsi pengencangan baut (efek koefisien gesek K)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Peringatan penting: melumasi ulir menurunkan gesekan sehingga torsi yang sama menghasilkan gaya jepit jauh lebih besar!.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Pada akhir subbab, pembaca sanggup membedakan pasta Rakitan (Assembly Paste) untuk Baut dari pasak agar Tidak Macet Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pasta Rakitan (Assembly Paste) untuk Baut</li>
-    <li>Pokok pasak agar Tidak Macet Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: tanda tegangan terbalik, diameter dalam dan luar tertukar, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — pasta Rakitan (Assembly Paste) untuk Baut; pasak agar Tidak Macet Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas yang memuat pasta Rakitan (Assembly Paste) untuk Baut: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pasta Rakitan (Assembly Paste) untuk Baut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teori Reynolds menjelaskan tekanan lapisan tipis pelumas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peringatan penting: melumasi ulir menurunkan gesekan sehingga torsi yang sama menghasilkan gaya jepit jauh lebih besar!</p>
+  <h4>Poin bahasan</h4><p>T = K · F_p · d; bila K turun dari ~0,20 (kering) ke ~0,12 (pasta), F_p melonjak +67% pada torsi sama!</p>
+  <h4>Definisi &amp; notasi</h4><p>Menggunakan angka torsi baut kering untuk baut yang diolesi pasta rakitan akan memaksa gaya tarik baut melampaui batas luluhnya dan berisiko mematahkan baut (Budynas dan Nisbett, 2020, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu turunkan nilai torsi pengencangan mengikuti nilai K pelumas dari katalog pasta atau pabrik baut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baut M12 yang membutuhkan torsi kering 80 N·m (K = 0,20) hanya membutuhkan sekitar 48 N·m (turun 40%!) saat diolesi pasta MoS₂ (K = 0,12) agar gaya jepit F_p tetap tepat sama! Latihan: Hitung persentase kenaikan gaya jepit jika K turun dari 0,20 ke 0,14 pada torsi T tetap.</p>
+  <h4>Batas Cakupan</h4><p>Kait perhitungan penting sambungan baut.</p>
+  <h4>Keterkaitan</h4><p>Mencegah putus baut akibat salah pakai torsi.</p>
+  <h4>Kesalahan umum</h4><p>Mengoleskan pasta pada baut roda/flensa lalu tetap mengencangkannya dengan angka torsi kering.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Mencegah fretting corrosion pada poros, spline, dan pasak</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghentikan bunyi derit dan serbuk karat merah akibat getaran mikro bertahun-tahun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pasta Rakitan (Assembly Paste) untuk Baut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pasta Rakitan (Assembly Paste) untuk Baut</li>
-    <li>Pokok pasak agar Tidak Macet Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: kemudahan pasang dan ganti, margin keamanan terpilih, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — pasta Rakitan (Assembly Paste) untuk Baut; pasak agar Tidak Macet Sekilas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pasta Rakitan (Assembly Paste) untuk Baut dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pasta Rakitan (Assembly Paste) untuk Baut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghentikan bunyi derit dan serbuk karat merah akibat getaran mikro bertahun-tahun.</p>
+  <h4>Poin bahasan</h4><p>Pasta mengisi celah mikro, mengusir oksigen, dan melumasi getaran amplitudo mikrometer.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada sambungan pasak, spline, dan dudukan cincin bantalan yang mengalami getaran kecil kontinu, lapisan tipis pasta rakitan mencegah masuknya oksigen sehingga memutus siklus fretting (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bersihkan permukaan dudukan bebas debu lalu oleskan lapisan tipis merata sebelum komponen ditekan masuk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sambungan spline poros penggerak industri yang diberi pasta MoS₂ tidak lagi memunculkan serbuk merah fretting sehingga mudah dilepas saat servis tahunan! Latihan: Sebutkan jenis mekanisme aus Buku 77 yang dicegah oleh pasta pada sambungan spline.</p>
+  <h4>Batas Cakupan</h4><p>Aplikasi anti-fretting praktis.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan fretting Buku 77 Bab 4.C.</p>
+  <h4>Kesalahan umum</h4><p>Merakit spline kering di area bergetar tinggi hingga akhirnya harus dipotong las saat servis.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Ringkasan kehati-hatian memakai pasta rakitan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Tiga aturan sederhana agar pasta rakitan membantu tanpa memicu masalah baru.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Pada akhir subbab, pembaca sanggup membedakan pasta Rakitan (Assembly Paste) untuk Baut dari pasak agar Tidak Macet Sekilas: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pasta Rakitan (Assembly Paste) untuk Baut</li>
-    <li>Pokok pasak agar Tidak Macet Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: jari-jari fillet (mm), putaran poros (rpm), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — pasta Rakitan (Assembly Paste) untuk Baut; pasak agar Tidak Macet Sekilas: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pasta Rakitan (Assembly Paste) untuk Baut dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pasta Rakitan (Assembly Paste) untuk Baut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Tiga aturan sederhana agar pasta rakitan membantu tanpa memicu masalah baru.</p>
+  <h4>Poin bahasan</h4><p>Oles tipis saja; sesuaikan torsi K; jauhkan dari bantalan gelinding cepat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penggunaan tepat sasaran menjadikan pasta rakitan salah satu alat perawatan paling murah untuk memperpanjang kemudahan bongkar pasang mesin (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis &#x27;pakai pasta + torsi basah XX N·m&#x27; langsung di prosedur perakitan bengkel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Catatan sederhana di instruksi kerja mencegah dua kesalahan terbesar sekaligus: ulir macet akibat lupa oles dan baut patah akibat kelebihan torsi! Latihan: Mengapa pasta berbasis tembaga sebaiknya tidak dipakai pada ulir aluminium di lingkungan basah?</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab pasta rakitan.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan peringatan kesalahan fatal Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengoleskan pasta rakitan terlalu tebal sampai menutupi sensor atau masuk ke ruang oli.</p>
   </details>
-
   <details>
-  <summary><h3>F. Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>F. Latihan menghitung penurunan torsi pengencangan baut akibat pasta</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melatih perhitungan nyata T = K·F_p·d agar baut tidak patah saat diolesi pasta rakitan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Pada akhir subbab, pembaca sanggup membedakan pasta Rakitan (Assembly Paste) untuk Baut dari pasak agar Tidak Macet Sekilas: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pasta Rakitan (Assembly Paste) untuk Baut</li>
-    <li>Pokok pasak agar Tidak Macet Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: distribusi beban tidak merata, beban kerja terukur, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — pasta Rakitan (Assembly Paste) untuk Baut; pasak agar Tidak Macet Sekilas: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas diambil kasus yang memuat pasta Rakitan (Assembly Paste) untuk Baut, lalu pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pasta Rakitan (Assembly Paste) untuk Baut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas untuk dipakai pada bab berikutnya, "Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pasta Rakitan (Assembly Paste) untuk Baut dan Pasak agar Tidak Macet Sekilas dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melatih perhitungan nyata T = K·F_p·d agar baut tidak patah saat diolesi pasta rakitan.</p>
+  <h4>Poin bahasan</h4><p>Baut M12 membutuhkan gaya jepit F_p = 33,3 kN; K_kering = 0,20 vs K_pasta = 0,12.</p>
+  <h4>Definisi &amp; notasi</h4><p>Melumasi ulir menurunkan faktor gesek K drastis sehingga menerapkan angka torsi kering langsung menaikkan gaya tarik baut melampaui batas aman (Budynas dan Nisbett, 2020, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung T_kering = K_kering·F_p·d dan T_pasta = K_pasta·F_p·d dengan d = 0,012 m.</p>
+  <h4>Contoh &amp; latihan</h4><p>T_kering = 0,20 × 33.300 × 0,012 = 79,9 N·m (≈ 80 N·m). Saat diolesi pasta (K = 0,12): T_pasta = 0,12 × 33.300 × 0,012 = 48,0 N·m! Pengurangan torsi sebesar 40%! Latihan: Hitung T_pasta bila digunakan pasta PTFE dengan K = 0,10.</p>
+  <h4>Batas Cakupan</h4><p>Contoh perhitungan sambungan baut terverifikasi SI.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat Bab 10.C.</p>
+  <h4>Kesalahan umum</h4><p>Tetap menyetel kunci torsi di 80 N·m saat baut sudah basah pasta sehingga baut melar patah.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 11: Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat; Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat; Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat; Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Meluruskan kekeliruan berbahaya yang mengganti oli sirkulasi bantalan kecepatan tinggi dengan serbuk atau lapisan kering.</p>
   <details>
-  <summary><h3>A. Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Tiga keunggulan film hidrodinamik cair yang tidak bisa ditiru pelumas padat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami pembuangan panas konvektif, pemulihan film mandiri, dan aus mendekati nol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: alasan kandidat gugur, kemudahan pasang dan ganti, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami pembuangan panas konvektif, pemulihan film mandiri, dan aus mendekati nol.</p>
+  <h4>Poin bahasan</h4><p>Film oli λ lebih dari 3: μ amat rendah (0,001–0,005!) + membuang panas + membilas kotoran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada bantalan jurnal berkecepatan tinggi, minyak cair menghasilkan gesekan jauh lebih rendah (hingga 20× lebih kecil!) daripada pelumas padat terbaik sekalipun sambil terus membuang panas gesek (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan daya gesek bantalan jurnal pada μ_oli = 0,003 vs μ_padat = 0,06 — daya panas melonjak 20 kali lipat!</p>
+  <h4>Contoh &amp; latihan</h4><p>Bantalan jurnal berbeban 2.000 N pada v = 10 m/s menghasilkan panas hanya 60 W dengan oli hidrodinamik (μ = 0,003), tetapi melonjak menjadi 1.200 W (langsung membara!) jika hanya diberi MoS₂ kering (μ = 0,06)! Latihan: Hitung daya panas gesek bila v turun menjadi 0,5 m/s dengan μ = 0,06.</p>
+  <h4>Batas Cakupan</h4><p>Pembuktian kuantitatif daya gesek P = μ·W·v.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat matriks pemilihan Bab 9.A.</p>
+  <h4>Kesalahan umum</h4><p>Mengganti oli bantalan jurnal cepat dengan semprotan kering demi &#x27;bebas bocor&#x27;.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Masalah penumpukan panas tanpa aliran sirkulasi pendingin</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari bahwa pelumas padat bersifat statis dan tidak pernah mengalir keluar membawa panas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: jari-jari fillet (mm), kekasaran permukaan Ra (µm), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat yang memuat kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyadari bahwa pelumas padat bersifat statis dan tidak pernah mengalir keluar membawa panas.</p>
+  <h4>Poin bahasan</h4><p>Panas terperangkap → suhu poros naik → pemuaian → celah hilang → seizure!</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena pelumas padat tidak mengalir keluar menuju pendingin (heat exchanger), seluruh panas gesek wajib dibuang melalui konduksi dinding logam yang sering terlalu lambat pada kecepatan tinggi (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi daya gesek total P = μ·W·v terhadap luas permukaan pembuangan panas rumah bantalan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kecepatan keliling tinggi di atas ~2–3 m/s dalam ruang tertutup tanpa pendinginan aktif, lapisan kering cepat menembus batas suhu oksidasi resin pengikat maupun oksidasi MoS₂! Latihan: Mengapa bushing kering selalu terbatas pada nilai p·v rendah?</p>
+  <h4>Batas Cakupan</h4><p>Keterbatasan termal pelumas padat.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke p·v Buku 77 Bab 8.A.</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan kecepatan putar bantalan kering tanpa mengecek pembuangan panas.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Sifat &#x27;tidak tumbuh ulang&#x27; (non-self-healing) lapisan padat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menunjukkan bahwa begitu lapisan kering habis tergosok pada ribuan putaran pertama, tidak ada oli baru yang menggantikan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, beban kerja terukur, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat diambil kasus yang memuat kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Persamaan Kerja, lalu kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bahwa begitu lapisan kering habis tergosok pada ribuan putaran pertama, tidak ada oli baru yang menggantikan.</p>
+  <h4>Poin bahasan</h4><p>Oli mengalir mengisi celah ulang terus-menerus; lapisan padat hanya satu kali pakai!</p>
+  <h4>Definisi &amp; notasi</h4><p>Berbeda dengan film hidrodinamik yang terbentuk otomatis oleh putaran poros selama oli tersedia, pelapisan padat terus menipis setiap meter jarak geser sampai logam dasar terbuka (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung jarak geser total L = π·D·N·t untuk melihat betapa cepat bantalan cepat menghabiskan lapisan tipis 15 μm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros Ø30 mm berputar 3.000 rpm menempuh 4,71 m/s atau hampir 17 km setiap 1 jam kerja — terlalu jauh bagi lapisan kering tipis yang dirancang untuk gerak osilasi lambat! Latihan: Hitung berapa km jarak tempuh per jam untuk poros Ø40 mm pada 1.500 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan kewajaran jarak geser.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan umur lapisan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Memakai pelapisan kering untuk menggantikan sirkulasi oli pada mesin bekerja 24 jam nonstop.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Kasus sah: melapisi bantalan jurnal untuk perlindungan start/stop saja</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan pelumas padat sebagai pengganti total oli vs sebagai lapisan pengaman saat mesin baru menyala.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Pada akhir subbab, pembaca sanggup membedakan kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: ukuran akhir siap gambar, pemilihan ukuran awal dari tabel, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membedakan pelumas padat sebagai pengganti total oli vs sebagai lapisan pengaman saat mesin baru menyala.</p>
+  <h4>Poin bahasan</h4><p>Start/stop = rezim batas (λ kurang dari 1) → lapisan padat sangat membantu bersama oli!</p>
+  <h4>Definisi &amp; notasi</h4><p>Pelapisan tipis seperti MoS₂ atau polimer resin sangat bermanfaat pada bantalan jurnal beroli sebagai pelindung selama beberapa detik awal start dan akhir stop ketika tekanan hidrodinamik belum terbentuk (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan ketebalan lapisan pengaman tidak memakan celah hidrodinamik poros terlalu rapat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bantalan utama mesin otomotif modern sering memakai lapisan polimer anti-gesek tipis di permukaan atasnya khusus untuk menyerap ribuan kali start-stop harian sambil tetap mengandalkan oli bertekanan penuh saat berjalan! Latihan: Kapan tekanan hidrodinamik bantalan jurnal paling lemah?</p>
+  <h4>Batas Cakupan</h4><p>Sinergi pelapisan padat + oli cair.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi konsep run-dry Bab 5.A.</p>
+  <h4>Kesalahan umum</h4><p>Menolak lapisan tipis pengaman karena salah mengira ia akan menggantikan oli.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Daftar periksa cepat sebelum mengganti oli dengan pelumas padat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Tiga pertanyaan saring agar terhindar dari kegagalan panas bantalan cepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: satuan kepala kolom, skala sumbu grafik, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat yang memuat kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Tiga pertanyaan saring agar terhindar dari kegagalan panas bantalan cepat.</p>
+  <h4>Poin bahasan</h4><p>Berapa v (m/s)? Berapa panas P = μ·W·v? Berapa km jarak tempuh L setahun?</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiga pemeriksaan singkat ini memastikan pelumas padat hanya dipakai di zona kekuatannya dan bukan dipaksakan ke domain pelumasan cair (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung v dan P sebelum menandatangani penggantian sistem oli menjadi bantalan kering.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila v = 0,05 m/s dan gerak hanya sesekali (engsel/katup), pelumas padat menang mutlak; bila v = 8 m/s kontinu, oli hidrodinamik wajib dipertahankan! Latihan: Sebutkan 1 batas v umum saat pelumas padat mulai berbahaya tanpa pendinginan.</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab koreksi kesalahan bantalan cepat.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan hubungan dengan Buku 77 pada Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menguji bantalan kering 10 menit di meja bengkel lalu menyimpulkan aman untuk operasi 8 jam penuh.</p>
   </details>
-
   <details>
-  <summary><h3>F. Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>F. Perbandingan daya panas gesek oli hidrodinamik vs pelumas padat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung selisih watt panas yang dihasilkan bantalan jurnal berputar cepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, batas defleksi fungsional, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung selisih watt panas yang dihasilkan bantalan jurnal berputar cepat.</p>
+  <h4>Poin bahasan</h4><p>W = 2.000 N, v = 8 m/s pada μ_oli = 0,004 vs μ_padat = 0,06.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus P = μ·W·v langsung membuktikan mengapa pelumas padat gagal membuang panas pada bantalan jurnal berkecepatan tinggi (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung P = μ × W × v (watt) untuk kedua kondisi dan bandingkan rasio panasnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan oli hidrodinamik: P = 0,004 × 2.000 × 8 = 64 W (mudah dibuang aliran oli). Dengan pelumas padat: P = 0,06 × 2.000 × 8 = 960 W — 15× lebih panas tanpa aliran pendingin! Latihan: Hitung daya panas gesek jika kecepatan diturunkan ke v = 0,2 m/s.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan daya panas gesek dasar.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat Bab 11.A–B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira koefisien gesek 0,06 selalu &#x27;cukup licin&#x27; untuk semua kecepatan putar.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: bunyi tidak normal, retak permukaan, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat yang memuat kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Memakai Pelumas Padat sebagai Pengganti Film Cair pada Bantalan Jurnal Cepat untuk dipakai pada bab berikutnya, "Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 12: Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77; Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77; Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77; Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menyatukan pemahaman mekanisme keausan dari Buku 77 dengan pilihan pelapisan anti-gesek dan pelumas padat di Buku 79.</p>
   <details>
-  <summary><h3>A. Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Mekanisme mana yang efektif ditekan oleh pelumas padat?</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memetakan hubungan satu-ke-satu antara lima mekanisme aus Buku 77 dan solusi pelapisan Buku 79.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan tegangan yang terjadi, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Ke depan, hasilnya diteruskan ke "Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memetakan hubungan satu-ke-satu antara lima mekanisme aus Buku 77 dan solusi pelapisan Buku 79.</p>
+  <h4>Poin bahasan</h4><p>Adesif/Scuffing → MoS₂/PTFE/DLC; Abrasif ringan → DLC/nitriding; Fretting → pasta MoS₂.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pelapisan anti-gesek tidak bekerja sama kuat pada semua mekanisme aus: lapisan tipis licin sangat ampuh memutus keausan adesif dan fretting, sedangkan keausan abrasif berat pasir tetap menuntut kekerasan tinggi (Hutchings dan Shipway, 2017, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi mekanisme aus dominan dari Buku 77 terlebih dahulu sebelum memilih jenis pelapisan di Buku 79.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengatasi abrasi pasir berat dengan lapisan PTFE lunak akan gagal cepat; sebaliknya menggantinya dengan lapisan keras karburasi atau hardfacing langsung menghentikan goresan! Latihan: Pelapisan mana dari Buku 79 paling cocok untuk mencegah scuffing pin baja?</p>
+  <h4>Batas Cakupan</h4><p>Penyatuan peta Buku 77 ↔ Buku 79.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan pencegahan aus Buku 77 Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap satu pelapisan PTFE mampu menyelesaikan seluruh masalah aus termasuk pasir kuarsa.</p>
   </details>
-
   <details>
-  <summary><h3>B. Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Menurunkan nilai K Archard melalui pemisahan permukaan berlapis</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melihat bagaimana lapisan pelumas padat memutus sambungan las mikro sehingga koefisien K anjlok.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: baris beban terdekat, catatan kaki tabel, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77 yang memuat hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melihat bagaimana lapisan pelumas padat memutus sambungan las mikro sehingga koefisien K anjlok.</p>
+  <h4>Poin bahasan</h4><p>V = K·W·L/H → pelapisan padat menekan K (geser rendah) atau menaikkan H (keras).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam kerangka persamaan Archard Buku 77, pelumas padat seperti MoS₂ dan PTFE terutama menurunkan koefisien aus K, sedangkan pengerasan permukaan (nitriding/karburasi) dan DLC sekaligus menaikkan H dan menurunkan K (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tunjukkan tuas mana yang dikerjakan setiap solusi Buku 79 di dalam rumus V = K·W·L/H.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penggabungan duplex (nitriding menaikkan H dari 2 menjadi 9 GPa + DLC menurunkan K hingga 10×) secara teoretis memotong laju volume aus lebih dari 45 kali lipat! Latihan: Tuas mana (K atau H) yang paling besar diubah oleh semprotan kering MoS₂?</p>
+  <h4>Batas Cakupan</h4><p>Kait kuantitatif langsung ke Buku 77 Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Memperdalam konsep duplex Bab 8.E.</p>
+  <h4>Kesalahan umum</h4><p>Mencari perubahan kekerasan H dari olesan tipis PTFE yang sebenarnya bekerja lewat penurunan K.</p>
   </details>
-
   <details>
-  <summary><h3>C. Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Menjaga ketahanan terhadap keausan lelah pitting dan spalling</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengingat bahwa pelapisan tipis saja tidak pernah menghapus tegangan kontak Hertz di dalam substrat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: batas defleksi fungsional, faktor keamanan akibat gagal, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77 yang memuat hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengingat bahwa pelapisan tipis saja tidak pernah menghapus tegangan kontak Hertz di dalam substrat.</p>
+  <h4>Poin bahasan</h4><p>Tegangan geser maksimum tetap berada di z ≈ 0,48·a di bawah permukaan logam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pencegahan pitting dan spalling tetap membutuhkan kedalaman pengerasan (carburizing) serta kekuatan inti baja dari Buku 77 Bab 3, bukan sekadar lapisan licin beberapa mikrometer (Stachowiak dan Batchelor, 2014, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa kedalaman lapisan pengerasan terhadap nilai 0,48·a sebelum berharap lapisan tipis menghentikan spalling.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lapisan DLC 3 μm membantu menekan micropitting awal akibat gesekan permukaan, tetapi tidak sanggup menahan spalling dalam pada z = 150 μm bila baja dasarnya lunak! Latihan: Proses Buku 79 mana yang paling tepat membantu menahan retak lelah permukaan?</p>
+  <h4>Batas Cakupan</h4><p>Batas fungsi pelapisan tipis terhadap kelelahan kontak.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke Buku 77 Bab 3.A.</p>
+  <h4>Kesalahan umum</h4><p>Menyemprotkan lapisan anti-gesek pada roda gigi lunak untuk mencegah pitting beban berat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Bagaimana lapisan anti-gesek mengubah masa running-in</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami bahwa film tipis pelumas padat membuat fase running-in lebih tenang tanpa risiko scuffing.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: panas berlebih, deformasi permanen, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77 diambil kasus yang memuat hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Mode Gagal yang Harus Dicegah, lalu hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77 dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa film tipis pelumas padat membuat fase running-in lebih tenang tanpa risiko scuffing.</p>
+  <h4>Poin bahasan</h4><p>Puncak asperity tetap diratakan halus sementara kontak logam telanjang dicegah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lapisan anti-gesek seperti fosfat mangan atau MoS₂ pada gigi baru bertindak sebagai pelindung pengorbanan selama jam-jam awal running-in hingga dataran kontak terbentuk sempurna (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih pelapisan running-in murah (misal fosfat mangan) untuk roda gigi industri yang mengalami beban penuh sejak awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lapisan tipis fosfat pada roda gigi atau poros nok menjaga film oli menempel erat selama 50 jam pertama operasi sehingga risiko scuffing dini anjlok tajam! Latihan: Apa bedanya peran pelapisan running-in dengan pelapisan DLC jangka panjang?</p>
+  <h4>Batas Cakupan</h4><p>Kaitan langsung ke running-in Buku 77 Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan studi kasus penutup Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Mengira lapisan fosfat tipis dirancang bertahan selama 10 tahun penuh tanpa terkikis.</p>
   </details>
-
   <details>
-  <summary><h3>E. Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Ringkasan sinergi Buku 77 dan Buku 79</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menutup bab penghubung dengan peta masalah → solusi terpadu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: perkakas pemasangan, alternatif merek setara, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77 yang memuat hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Pelapisan Anti-Gesek dengan Pencegahan Aus Buku 77 untuk dipakai pada bab berikutnya, "Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menutup bab penghubung dengan peta masalah → solusi terpadu.</p>
+  <h4>Poin bahasan</h4><p>Buku 77 mendiagnosis mekanisme &amp; menghitung Archard; Buku 79 memasok senjata pelumas padat &amp; rekayasa permukaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemaduan analisis mekanisme aus dan pilihan pelapisan permukaan melengkapi kemampuan perancang menangani kondisi kerja yang melampaui batas oli biasa (Hutchings dan Shipway, 2017, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pasangan cek Buku 77 + 79 setiap kali mendesain komponen yang bekerja panas, kering, atau bertekanan tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kombinasi perhitungan Archard Buku 77 dengan pilihan lapisan duplex Buku 79 melahirkan komponen tahan aus tanpa tebak-tebakan! Latihan: Sebutkan 1 keunggulan utama mempelajari kedua buku ini berurutan.</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab hubungan Buku 77.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan studi kasus penutup Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Memilih pelapisan permukaan mahal sebelum mendiagnosis mekanisme aus aslinya.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC; Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC; Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC; Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum, dan Pin Berlapis DLC</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan seluruh konsep Buku 79 pada tiga studi kasus rekayasa nyata dengan tuntutan ekstrem yang sangat berbeda.</p>
   <details>
-  <summary><h3>A. Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Kasus 1 — Ulir baut tungku suhu tinggi (400 °C di udara terbuka)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan pemilihan pasta grafit/nikel anti-seize agar baut mudah dibongkar setelah bertahun-tahun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Ulir Suhu Tinggi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk studi Penutup: Ulir Suhu Tinggi</li>
-    <li>Pokok sendi Vakum Sekilas pada subbab ini</li>
-    <li>Pokok dan Pin Berlapis DLC pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: deformasi permanen, retak permukaan, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Ulir Suhu Tinggi; sendi Vakum Sekilas; dan Pin Berlapis DLC: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC yang memuat studi Penutup: Ulir Suhu Tinggi: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Ulir Suhu Tinggi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Ke depan, hasilnya diteruskan ke "Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan pemilihan pasta grafit/nikel anti-seize agar baut mudah dibongkar setelah bertahun-tahun.</p>
+  <h4>Poin bahasan</h4><p>Lingkungan: 400 °C, berudara, diam lama → butuh tahan oksidasi &amp; tak mengelas macet.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada sambungan baut tungku panas, minyak apa pun langsung menguap menjadi kerak sehingga pasta berbasis grafit atau serpih logam tahan panas menjadi satu-satunya pelindung agar ulir tidak terkunci mati (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Oleskan pasta tipis merata di ulir dan sesuaikan torsi pengencangan basah (kurangi ~30–40% dari torsi kering!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada suhu 400 °C di udara terbuka, PTFE sudah terurai, MoS₂ mulai teroksidasi menjadi MoO₃, sehingga pasta grafit atau nikel-grafit menjadi pemenang mutlak! Latihan: Mengapa baut tungku yang diolesi pasta wajib diturunkan torsi pengencangannya?</p>
+  <h4>Batas Cakupan</h4><p>Studi kasus pertama: aplikasi suhu tinggi statis.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 1, 2, dan 10.</p>
+  <h4>Kesalahan umum</h4><p>Memakai pasta PTFE atau gemuk lithium biasa pada baut cerobong 400 °C.</p>
   </details>
-
   <details>
-  <summary><h3>B. Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Kasus 2 — Sendi engsel mekanisme satelit di ruang vakum</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih MoS₂ atau pelapisan vakum tanpa outgassing pada lingkungan tanpa udara maupun uap air.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Ulir Suhu Tinggi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk studi Penutup: Ulir Suhu Tinggi</li>
-    <li>Pokok sendi Vakum Sekilas pada subbab ini</li>
-    <li>Pokok dan Pin Berlapis DLC pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: kapasitas beban dinamis, kode seri katalog, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Ulir Suhu Tinggi; sendi Vakum Sekilas; dan Pin Berlapis DLC: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC diambil kasus yang memuat studi Penutup: Ulir Suhu Tinggi, lalu studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Ulir Suhu Tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memilih MoS₂ atau pelapisan vakum tanpa outgassing pada lingkungan tanpa udara maupun uap air.</p>
+  <h4>Poin bahasan</h4><p>Lingkungan: vakum tinggi, siklus suhu ekstrem (−120 °C s.d. +120 °C), bebas kontaminasi optik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada ruang hampa luar angkasa, grafit kehilangan kelicinannya dan minyak cair menguap mengotori lensa sehingga lapisan MoS₂ kering terikat atau pelapisan PVD khusus menjadi standar mutlak (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan pelapisan diproses bersih dalam ruang hampa dan uji gesekan di atmosfer kering tanpa kelembapan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di vakum tinggi, MoS₂ mempertahankan gesekan μ ≈ 0,04–0,08 sepanjang rentang suhu ekstrem tanpa menguap sedikit pun! Latihan: Mengapa uji gesekan sendi satelit tidak cukup dilakukan di udara ruangan lembap biasa?</p>
+  <h4>Batas Cakupan</h4><p>Studi kasus kedua: aplikasi ruang hampa.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 1.B, 2.A, dan 4.B.</p>
+  <h4>Kesalahan umum</h4><p>Memilih grafit kering untuk mekanisme vakum karena hanya melihat sifat tahan panasnya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Kasus 3 — Pin piston/cam otomotif berlapis DLC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menganalisis pemakaian lapisan karbon tipis ultra-keras di atas baja keras dengan oli encer.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Ulir Suhu Tinggi dari sendi Vakum Sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk studi Penutup: Ulir Suhu Tinggi</li>
-    <li>Pokok sendi Vakum Sekilas pada subbab ini</li>
-    <li>Pokok dan Pin Berlapis DLC pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: pemeriksaan orde besaran, rumus perkiraan kasar, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — studi Penutup: Ulir Suhu Tinggi; sendi Vakum Sekilas; dan Pin Berlapis DLC: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Ulir Suhu Tinggi dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Ulir Suhu Tinggi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis pemakaian lapisan karbon tipis ultra-keras di atas baja keras dengan oli encer.</p>
+  <h4>Poin bahasan</h4><p>Lingkungan: beban kontak sangat tinggi, kecepatan tinggi, start-stop berulang, oli encer 0W-20.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada komponen presisi mesin modern yang menuntut efisiensi bahan bakar maksimal, lapisan DLC 2–3 μm di atas baja keras memangkas gesekan batas dan mencegah scuffing tanpa mengubah ukuran toleransi (Stachowiak dan Batchelor, 2014, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan kekerasan substrat baja tinggi (≥ 58 HRC) dan kekasaran awal sangat halus (Ra ≤ 0,1 μm) sebelum pelapisan DLC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Melapisi pin piston Ø20 mm dengan DLC 2,5 μm hanya menambah diameter 0,005 mm sekaligus menekan gesekan batas hingga 30–50% pada saat mesin baru menyala dingin! Latihan: Mengapa DLC dipilih pada pin piston dibanding bonded coating tebal 20 μm?</p>
+  <h4>Batas Cakupan</h4><p>Studi kasus ketiga: aplikasi beban tinggi presisi.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 7 dan Bab 8.E.</p>
+  <h4>Kesalahan umum</h4><p>Melapisi DLC mahal di atas pin baja lunak tanpa pengerasan awal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Membandingkan alasan pemilihan ketiga kasus dalam satu tabel</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menampilkan ketajaman logika rekayasa: tiga lingkungan berbeda → tiga solusi berbeda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Ulir Suhu Tinggi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk studi Penutup: Ulir Suhu Tinggi</li>
-    <li>Pokok sendi Vakum Sekilas pada subbab ini</li>
-    <li>Pokok dan Pin Berlapis DLC pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: tanda tegangan terbalik, arah beban terbalik, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Ulir Suhu Tinggi; sendi Vakum Sekilas; dan Pin Berlapis DLC: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Ulir Suhu Tinggi dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Ulir Suhu Tinggi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menampilkan ketajaman logika rekayasa: tiga lingkungan berbeda → tiga solusi berbeda.</p>
+  <h4>Poin bahasan</h4><p>Tungku 400 °C → pasta grafit; Vakum → MoS₂; Pin presisi beban tinggi → DLC + baja keras.</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu studi komparatif tiga kasus menegaskan tidak ada pelumas padat &#x27;serba bisa&#x27;, melainkan kecocokan tepat antara mekanisme kerja dan kondisi lingkungan (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis satu kolom penentu utama (dealbreaker) untuk tiap kasus: udara panas, ketiadaan air/vakum, dan beban kontak presisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menukar posisi ketiga solusi tersebut langsung menyebabkan kegagalan total di masing-masing lingkungan! Latihan: Apa yang terjadi jika pasta grafit dipakai di sendi satelit dan DLC dipakai pada ulir tungku 400 °C?</p>
+  <h4>Batas Cakupan</h4><p>Sintesis perbandingan tiga kasus.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan latihan mandiri Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mencari satu jenis pelapisan paling mahal untuk digunakan di semua bagian mesin.</p>
   </details>
-
   <details>
-  <summary><h3>E. Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Pelajaran akhir tentang kecocokan lingkungan dan biaya</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menutup studi kasus dengan menekankan kesederhanaan solusi murah ketika memenuhi syarat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Ulir Suhu Tinggi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk studi Penutup: Ulir Suhu Tinggi</li>
-    <li>Pokok sendi Vakum Sekilas pada subbab ini</li>
-    <li>Pokok dan Pin Berlapis DLC pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: syarat pembatal keputusan, syarat pembatal keputusan, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (studi Penutup: Ulir Suhu Tinggi; sendi Vakum Sekilas; dan Pin Berlapis DLC: Keputusan Desain Akhir) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC diambil kasus yang memuat studi Penutup: Ulir Suhu Tinggi, lalu studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Ulir Suhu Tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menutup studi kasus dengan menekankan kesederhanaan solusi murah ketika memenuhi syarat.</p>
+  <h4>Poin bahasan</h4><p>Pasta grafit murah sudah cukup di tungku; DLC mahal hanya saat benar-benar dituntut presisi dan beban.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kematangan seorang insinyur terlihat dari keberanian memilih solusi sederhana dan murah yang tepat sasaran dibandingkan selalu memilih teknologi paling mahal (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi ketiga kasus memakai alur: cek atmosfer → cek suhu → cek beban/toleransi → cek biaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penghematan biaya paling besar datang dari menghindari over-engineering seperti memakai DLC pada baut biasa atau under-engineering seperti memakai oli biasa di ruang vakum! Latihan: Sebutkan 1 aplikasi sederhana di sekitar rumah yang cocok memakai pelumas padat termurah.</p>
+  <h4>Batas Cakupan</h4><p>Penutup studi kasus utama Buku 79.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan latihan pemilihan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memilih teknologi pelapisan berdasarkan popularitas tanpa menguji kondisi lingkungan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Ulir Suhu Tinggi dari sendi Vakum Sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk studi Penutup: Ulir Suhu Tinggi</li>
-    <li>Pokok sendi Vakum Sekilas pada subbab ini</li>
-    <li>Pokok dan Pin Berlapis DLC pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: putaran poros (rpm), gaya tangensial (N), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (studi Penutup: Ulir Suhu Tinggi; sendi Vakum Sekilas; dan Pin Berlapis DLC: Notasi) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Ulir Suhu Tinggi dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Ulir Suhu Tinggi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC untuk dipakai pada bab berikutnya, "Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Ulir Suhu Tinggi, Sendi Vakum Sekilas, dan Pin Berlapis DLC: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda; Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda; Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda; Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Latihan terpandu memutuskan secara sistematis satu pelumas padat terbaik dari tiga kandidat utama pada tiga skenario pabrik nyata.</p>
   <details>
-  <summary><h3>A. Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Skenario 1 — Rantai konveyor oven pengering cat 260 °C (berudara)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengevaluasi grafit, MoS₂, dan PTFE terhadap suhu 260 °C, paparan udara, dan biaya rendah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Pada akhir subbab, pembaca sanggup membedakan latihan Memilih antara Grafit dari moS2 dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk latihan Memilih antara Grafit</li>
-    <li>Pokok moS2 pada subbab ini</li>
-    <li>Pokok dan PTFE untuk Tiga Lingkungan Kerja Berbeda pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: arah beban terbalik, arah beban terbalik, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — latihan Memilih antara Grafit; moS2; dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda yang memuat latihan Memilih antara Grafit: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Memilih antara Grafit diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Ke depan, hasilnya diteruskan ke "Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rezim batas, campuran, hidrodinamik berurutan pada Stribeck); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi grafit, MoS₂, dan PTFE terhadap suhu 260 °C, paparan udara, dan biaya rendah.</p>
+  <h4>Poin bahasan</h4><p>Cek batas suhu: PTFE di ambang batas (260 °C), MoS₂ aman (≤ 350 °C), grafit aman (≤ 450 °C).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada rantai konveyor oven panas berudara terbuka sepanjang puluhan meter, ketahanan suhu panjang di atas batas oksidasi dan biaya ekonomis menjadi faktor penentu utama (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Coret kandidat yang mendekati batas suhu urai (PTFE) lalu bandingkan harga dan kelonggaran margin suhu antara grafit dan MoS₂.</p>
+  <h4>Contoh &amp; latihan</h4><p>Grafit dipilih sebagai pemenang skenario 1 karena memiliki margin suhu luas (+190 °C di bawah batas oksidasi 450 °C), ada kelembapan udara normal, dan biayanya paling ekonomis untuk rantai panjang! Latihan: Apa jadinya bila oven tersebut berubah memakai atmosfer nitrogen kering murni?</p>
+  <h4>Batas Cakupan</h4><p>Latihan terpandu skenario 1.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 1.C dan Bab 3.D.</p>
+  <h4>Kesalahan umum</h4><p>Memilih PTFE pada suhu kerja tepat di batas maksimumnya 260 °C tanpa margin aman.</p>
   </details>
-
   <details>
-  <summary><h3>B. Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Skenario 2 — Peluncur pintu kemasan makanan bersih di suhu ruang (25 °C)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengevaluasi kebersihan noda, bau, ketahanan cuci air, dan kelancaran gerak lambat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Memilih antara Grafit — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk latihan Memilih antara Grafit</li>
-    <li>Pokok moS2 pada subbab ini</li>
-    <li>Pokok dan PTFE untuk Tiga Lingkungan Kerja Berbeda pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, syarat pembatal keputusan, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — latihan Memilih antara Grafit; moS2; dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Keputusan Desain Akhir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda yang memuat latihan Memilih antara Grafit: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Memilih antara Grafit diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva Stribeck memetakan gesekan terhadap eta U per W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi kebersihan noda, bau, ketahanan cuci air, dan kelancaran gerak lambat.</p>
+  <h4>Poin bahasan</h4><p>Syarat mutlak: tidak boleh ada noda hitam, tanpa stick-slip, tahan air dan sabun ringan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada industri pangan dan farmasi, warna hitam pekat serta sifat konduktif grafit dan MoS₂ langsung menyingkirkan keduanya dari area kontak terbuka (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saring berdasarkan kebersihan visual dan ketahanan kimia pembersihan harian.</p>
+  <h4>Contoh &amp; latihan</h4><p>PTFE (terisi pengisi aman pangan bila berbeban) menang mutlak pada skenario 2 karena putih bersih, tahan pencucian harian, dan memberikan luncuran halus μ ≈ 0,05 tanpa stick-slip! Latihan: Apa kelemahan PTFE murni yang wajib diatasi bila pintu kemasan berbobot berat?</p>
+  <h4>Batas Cakupan</h4><p>Latihan terpandu skenario 2.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 3.B–C.</p>
+  <h4>Kesalahan umum</h4><p>Mengoleskan serbuk grafit hitam di dekat jalur pemotongan makanan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Skenario 3 — Pin pengunci aktuator ruang uji vakum suhu −80 °C hingga +120 °C</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengevaluasi perilaku tanpa uap air, tanpa penguapan, dan beban tekan tinggi lambat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Pada akhir subbab, pembaca sanggup membedakan latihan Memilih antara Grafit dari moS2 dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk latihan Memilih antara Grafit</li>
-    <li>Pokok moS2 pada subbab ini</li>
-    <li>Pokok dan PTFE untuk Tiga Lingkungan Kerja Berbeda pada subbab ini</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: torsi terpasang (N·m), kekasaran permukaan Ra (µm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (latihan Memilih antara Grafit; moS2; dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Notasi) diurai lebih dulu, sebab kekeliruan pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda diambil kasus yang memuat latihan Memilih antara Grafit, lalu latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Memilih antara Grafit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Notasi, Simbol, dan Satuannya, kekeliruan khas pembaca adalah tertukar antara latihan Memilih antara Grafit dan moS2, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi perilaku tanpa uap air, tanpa penguapan, dan beban tekan tinggi lambat.</p>
+  <h4>Poin bahasan</h4><p>Syarat mutlak: vakum tinggi (tanpa H₂O), rentang suhu lebar 200 °C, beban kontak tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketiadaan uap air di ruang vakum langsung menggugurkan grafit, sementara beban tekan tinggi berisiko memipihkan PTFE murni sehingga MoS₂ menjadi pilihan paling andal (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji syarat vakum terlebih dahulu untuk langsung menyaring kandidat yang butuh kelembapan.</p>
+  <h4>Contoh &amp; latihan</h4><p>MoS₂ terikat tipis (5–10 μm) menang telak pada skenario 3 karena tetap licin μ ≈ 0,05 di vakum dingin maupun panas serta kuat memikul beban tekan tinggi! Latihan: Mengapa baut baja tahan karat pada aktuator tersebut juga diuntungkan oleh lapisan MoS₂?</p>
+  <h4>Batas Cakupan</h4><p>Latihan terpandu skenario 3.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 2.A–B.</p>
+  <h4>Kesalahan umum</h4><p>Memilih grafit di ruang vakum hanya karena harganya murah.</p>
   </details>
-
   <details>
-  <summary><h3>D. Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Menyusun matriks skor sederhana ketiga skenario</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Merangkum keputusan Skenario 1–3 dalam satu tabel verifikasi silang agar mudah dibandingkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Pada akhir subbab, pembaca sanggup membedakan latihan Memilih antara Grafit dari moS2 dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk latihan Memilih antara Grafit</li>
-    <li>Pokok moS2 pada subbab ini</li>
-    <li>Pokok dan PTFE untuk Tiga Lingkungan Kerja Berbeda pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: kondisi tumpuan ujung, distribusi beban tidak merata, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — latihan Memilih antara Grafit; moS2; dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Persamaan Kerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Memilih antara Grafit dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Memilih antara Grafit yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Persamaan Kerja dan Asumsi Pemakaiannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem stick-slip muncul pada pelumasan batas kecepatan rendah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Merangkum keputusan Skenario 1–3 dalam satu tabel verifikasi silang agar mudah dibandingkan.</p>
+  <h4>Poin bahasan</h4><p>Baris: Kriteria (Suhu, Vakum, Bersih, Beban, Biaya); Kolom: Grafit, MoS₂, PTFE.</p>
+  <h4>Definisi &amp; notasi</h4><p>Memvisualisasikan hasil keputusan tiga skenario dalam satu matriks menegaskan bahwa keunggulan tiap material benar-benar saling melengkapi (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Beri tanda ✓ (cocok), ~ (terbatas), atau × (gugur) pada setiap sel sebelum mengesahkan pilihan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Skenario 1 → Grafit (✓), Skenario 2 → PTFE (✓), Skenario 3 → MoS₂ (✓) — ketiga kandidat sama-sama menjadi pemenang di lingkungannya sendiri! Latihan: Buat 1 skenario baru ketika PTFE dan MoS₂ sama-sama gugur dan Anda wajib kembali ke oli.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan verifikasi latihan.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan umur lapisan terbatas Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menguji hanya satu kriteria (misal harga) lalu memilih pemenang yang gagal di kriteria wajib.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Refleksi cepat: jebakan memilih hanya dari koefisien gesek terendah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menutup latihan dengan pengingat bahwa angka μ terkecil tidak pernah otomatis menjadi pilihan terbaik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Memilih antara Grafit — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk latihan Memilih antara Grafit</li>
-    <li>Pokok moS2 pada subbab ini</li>
-    <li>Pokok dan PTFE untuk Tiga Lingkungan Kerja Berbeda pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: margin terhadap batas izin, pengulangan hitung bila margin tipis, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — latihan Memilih antara Grafit; moS2; dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda diambil kasus yang memuat latihan Memilih antara Grafit, lalu latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Memilih antara Grafit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara latihan Memilih antara Grafit dan moS2, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menutup latihan dengan pengingat bahwa angka μ terkecil tidak pernah otomatis menjadi pilihan terbaik.</p>
+  <h4>Poin bahasan</h4><p>μ rendah + gagal suhu/vakum/creep = tetap gagal total di lapangan!</p>
+  <h4>Definisi &amp; notasi</h4><p>Banyak insinyur pemula terpaku pada daftar koefisien gesek (μ) tanpa memeriksa apakah pelumas tersebut tahan suhu, kelembapan, beban tekan, dan syarat kebersihan aplikasi (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu lakukan saring lingkungan dan beban dulu sebelum membandingkan angka μ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Meski PTFE memiliki μ sangat rendah (0,04–0,08), ia gugur di oven 350 °C dan beban geser ekstrem di mana grafit serta MoS₂ jauh lebih unggul! Latihan: Sebutkan 2 data lain yang wajib dicek selain angka μ saat memilih pelumas padat.</p>
+  <h4>Batas Cakupan</h4><p>Penutup latihan mandiri Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menuju analisis ketebalan dan umur lapisan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menyalin nilai μ laboratorium paling kecil langsung ke spesifikasi desain tanpa cek lingkungan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Memilih antara Grafit — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk latihan Memilih antara Grafit</li>
-    <li>Pokok moS2 pada subbab ini</li>
-    <li>Pokok dan PTFE untuk Tiga Lingkungan Kerja Berbeda pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: skala sumbu grafik, baris beban terdekat, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — latihan Memilih antara Grafit; moS2; dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Pembacaan Tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda yang memuat latihan Memilih antara Grafit: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Memilih antara Grafit diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Pembacaan Tabel dan Grafik Standar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rezim batas, campuran, hidrodinamik berurutan pada Stribeck); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Memilih antara Grafit — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk latihan Memilih antara Grafit</li>
-    <li>Pokok moS2 pada subbab ini</li>
-    <li>Pokok dan PTFE untuk Tiga Lingkungan Kerja Berbeda pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: batas defleksi fungsional, faktor keamanan akibat gagal, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — latihan Memilih antara Grafit; moS2; dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kriteria Batas Aman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda diambil kasus yang memuat latihan Memilih antara Grafit, lalu latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Memilih antara Grafit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda untuk dipakai pada bab berikutnya, "Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Memilih antara Grafit, MoS2, dan PTFE untuk Tiga Lingkungan Kerja Berbeda: Kriteria Batas Aman dan Faktor Keamanannya, kekeliruan khas pembaca adalah tertukar antara latihan Memilih antara Grafit dan moS2, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas; Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas; Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas; Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas</h2></summary>
+<p><strong>Catatan:</strong> Memahami bahwa setiap film pelumas padat memiliki tebal dan umur pakai hingga akhirnya terkikis habis, sehingga tidak boleh dianggap abadi.</p>
   <details>
-  <summary><h3>A. Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Rentang ketebalan optimum untuk tiap jenis pelapisan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali mengapa terlalu tipis cepat habis sementara terlalu tebal mudah mengelupas rapuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketebalan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk ketebalan</li>
-    <li>Pokok umur Pakai Lapisan Pelumas Padat Terbatas Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: asumsi beban statis ekivalen, rentang putaran operasi, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (ketebalan; umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas yang memuat ketebalan: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketebalan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas. Ke depan, hasilnya diteruskan ke "Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenali mengapa terlalu tipis cepat habis sementara terlalu tebal mudah mengelupas rapuh.</p>
+  <h4>Poin bahasan</h4><p>Burnished: kurang dari 2 μm; DLC/PVD: 1–5 μm; Bonded resin coating: 5–25 μm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketebalan optimum lapisan pelumas padat adalah kompromi antara cadangan umur pakai (makin tebal makin lama) dan kekuatan rekat/kekakuan terhadap beban tekan (makin tipis makin tahan retak) (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan ketebalan yang ditentukan sesuai standar jenis pelapisannya, tidak terlalu melebihi batas atas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lapisan MoS₂ terikat resin 15 μm ideal untuk rok piston; menebalkannya menjadi 100 μm justru menyebabkan film mudah pecah mengelupas di bawah tekanan samping! Latihan: Mengapa ketebalan DLC dijaga sangat tipis hanya 1–5 μm?</p>
+  <h4>Batas Cakupan</h4><p>Pedoman ketebalan lapisan praktis.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 6.C dan Bab 7.B.</p>
+  <h4>Kesalahan umum</h4><p>Meminta vendor menyemprot lapisan setebal mungkin mengira umur pakai pasti bertambah proporsional.</p>
   </details>
-
   <details>
-  <summary><h3>B. Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Cara menaksir orde umur pakai lapisan dari laju aus spesifik k</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghubungkan ketebalan film t dengan jarak geser maksimum L_max memakai rumus sederhana Buku 77.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas. Pada akhir subbab, pembaca sanggup membedakan ketebalan dari umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk ketebalan</li>
-    <li>Pokok umur Pakai Lapisan Pelumas Padat Terbatas Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, data beban dan putaran, pencatatan hasil antara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — ketebalan; umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas diambil kasus yang memuat ketebalan, lalu ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketebalan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara ketebalan dan umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan ketebalan film t dengan jarak geser maksimum L_max memakai rumus sederhana Buku 77.</p>
+  <h4>Poin bahasan</h4><p>L_max = t / (k · p); makin tinggi tekanan p, makin pendek umur lapisan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Meskipun laju aus lapisan tipis berubah saat substrat mulai tampak, rumus L_max = t/(k·p) memberikan taksiran awal yang berguna untuk menilai apakah suatu coating sanggup memenuhi target siklus produk (Hutchings dan Shipway, 2017, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Masukkan tebal t dalam mm (misal 15 μm = 0,015 mm), tekanan p (MPa), dan k (mm³/(N·m)) untuk mendapat estimasi L_max dalam meter.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lapisan 0,015 mm dengan k = 1×10⁻⁷ mm³/(N·m) pada tekanan 2 MPa memberi L_max = 0,015 / (2×10⁻⁷) = 75.000 m! Pada langkah 5 mm per siklus, umur teoretisnya jutaan siklus gerak kecil. Latihan: Hitung L_max bila tekanan p naik menjadi 5 MPa.</p>
+  <h4>Batas Cakupan</h4><p>Taksiran orde awal umur lapisan.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung Buku 77 Bab 7.D.</p>
+  <h4>Kesalahan umum</h4><p>Mempercayai angka L_max teoretis tanpa menguji apakah lapisan terkelupas akibat benturan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Faktor lingkungan yang memperpendek umur lapisan secara drastis</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali musuh utama film padat: partikel pasir abrasif, benturan tepi tajam, dan pelarut keras.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas. Pada akhir subbab, pembaca sanggup membedakan ketebalan dari umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk ketebalan</li>
-    <li>Pokok umur Pakai Lapisan Pelumas Padat Terbatas Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: satuan kepala kolom, satuan kepala kolom, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (ketebalan; umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas yang memuat ketebalan: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketebalan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenali musuh utama film padat: partikel pasir abrasif, benturan tepi tajam, dan pelarut keras.</p>
+  <h4>Poin bahasan</h4><p>Debu keras langsung menyayat habis lapisan 10 μm dalam hitungan jam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketebalan beberapa belas mikrometer sangat rentan terhadap partikel pasir yang berukuran sama besar atau lebih besar daripada tebal filmnya sendiri (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan tidak ada debu kasar keras terjepit maupun sudut tajam komponen lawan yang mengikis lapisan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menambahkan satu chamfer halus pada ujung poros lawan dapat memperpanjang umur lapisan anti-gesek di dalam bushing hingga dua kali lipat! Latihan: Mengapa membersihkan debu sebelum melapisi maupun selama pemakaian sangat krusial?</p>
+  <h4>Batas Cakupan</h4><p>Kewaspadaan umur pakai lapangan.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan keausan lapisan Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Memasang lapisan tipis di lingkungan penuh pasir tanpa pelindung atau chamfer tepi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Menentukan jadwal inspeksi atau pelapisan ulang untuk komponen bernilai tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Merencanakan kapan komponen kritis harus diperiksa sebelum film pelumas habis menelanjangi logam dasar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketebalan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk ketebalan</li>
-    <li>Pokok umur Pakai Lapisan Pelumas Padat Terbatas Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: pencatatan angka penentu, pencatatan angka penentu, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — ketebalan; umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketebalan dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketebalan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Merencanakan kapan komponen kritis harus diperiksa sebelum film pelumas habis menelanjangi logam dasar.</p>
+  <h4>Poin bahasan</h4><p>Periksa pada 60%–70% estimasi umur lapisan; jangan tunggu sampai suara berdecit atau macet.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk suku cadang mahal seperti cetakan, katup besar, atau poros khusus, melapisi ulang (re-coating) sebelum substrat rusak jauh lebih murah dibanding membeli komponen baru (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat tanggal pemasangan dan jam kerja saat lapisan pertama dipasang untuk membangun riwayat umur nyata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada cetakan industri, inspeksi visual tipisnya lapisan di sudut tajam tiap 10.000 kali tekan memungkinkan re-coating murah sebelum baja cetakan tergores parah! Latihan: Apa tanda paling awal bahwa lapisan tipis hitam mulai menipis di zona beban?</p>
+  <h4>Batas Cakupan</h4><p>Perencanaan perawatan pelapisan.</p>
+  <h4>Keterkaitan</h4><p>Menyambung langsung ke tanda habisnya lapisan Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Menunggu komponen macet total baru menyadari lapisan sudah lama habis bertahun-tahun lalu.</p>
   </details>
-
   <details>
-  <summary><h3>E. Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Ringkasan cepat ketebalan vs umur vs biaya</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menutup bab dengan kesadaran batas fisik lapisan pelumas padat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketebalan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk ketebalan</li>
-    <li>Pokok umur Pakai Lapisan Pelumas Padat Terbatas Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, keausan berlebih, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (ketebalan; umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketebalan dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketebalan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas untuk dipakai pada bab berikutnya, "Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketebalan dan Umur Pakai Lapisan Pelumas Padat Terbatas Sekilas: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menutup bab dengan kesadaran batas fisik lapisan pelumas padat.</p>
+  <h4>Poin bahasan</h4><p>Burnished (tipis sekali/darurat) | DLC (ultra-tipis/sangat tahan aus) | Bonded (sedang/ekonomis).</p>
+  <h4>Definisi &amp; notasi</h4><p>Memahami bahwa seluruh pelapisan padat berumur terbatas membantu insinyur menempatkan masing-masing teknologi secara realistis di dalam jadwal hidup produk (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat estimasi ketebalan dan target siklus langsung pada gambar spesifikasi coating.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menulis &#x27;MoS₂ terikat 12–18 μm, target ≥ 50.000 siklus&#x27; jauh lebih profesional daripada hanya menulis &#x27;lapisi MoS₂&#x27;! Latihan: Berapa batas tebal total penambahan diameter jika sebuah poros diberi coating 15 μm di sekeliling?</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab ketebalan dan umur lapisan.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan persiapan permukaan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pelapisan padat sekali pasang bersifat abadi tanpa batas jarak geser.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Contoh perhitungan umur lapisan PTFE terikat pada mekanisme geser</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung jarak geser total dan estimasi jumlah siklus hingga lapisan 20 μm habis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menghitung jarak geser total dan estimasi jumlah siklus hingga lapisan 20 μm habis.</p>
+  <h4>Poin bahasan</h4><p>t = 20 μm (0,020 mm), p = 1,5 MPa, k = 2×10⁻⁶ mm³/(N·m), langkah 20 mm/siklus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menerjemahkan ketebalan lapisan ke jumlah siklus pakai membantu perancang menilai kecukupan pelapisan sekali pasang (Hutchings dan Shipway, 2017, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung L_max = t/(k·p) dalam meter, lalu bagi dengan panjang langkah total satu siklus (bolak-balik = 2×20 mm = 0,04 m).</p>
+  <h4>Contoh &amp; latihan</h4><p>L_max = 0,020 / (2×10⁻⁶ × 1,5) = 6.667 m → jumlah siklus = 6.667 / 0,04 = 166.667 siklus! Untuk pintu yang dibuka 20×/hari, lapisan bertahan ~22 tahun! Latihan: Berapa siklus umur bila tekanan p naik menjadi 3,0 MPa?</p>
+  <h4>Batas Cakupan</h4><p>Taksiran umur ideal lapisan kering.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat Bab 15.B.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengalikan dua saat menghitung jarak geser satu siklus gerak bolak-balik.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan; Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan; Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan; Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memahami bahwa 80% keberhasilan pelapisan anti-gesek ditentukan oleh kebersihan dan kekasaran awal permukaan logam sebelum pelapisan dimulai.</p>
   <details>
-  <summary><h3>A. Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Penghilangan minyak dan lemak total (degreasing)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memastikan tidak ada satu lapis tipis minyak jari atau oli pemotongan tersisa di permukaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Pada akhir subbab, pembaca sanggup membedakan persiapan Permukaan sebelum Pelapisan dari pengaruhnya pada Daya Lekat Lapisan: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk persiapan Permukaan sebelum Pelapisan</li>
-    <li>Pokok pengaruhnya pada Daya Lekat Lapisan pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: margin terhadap beban puncak, tegangan luluh material, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — persiapan Permukaan sebelum Pelapisan; pengaruhnya pada Daya Lekat Lapisan: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan diambil kasus yang memuat persiapan Permukaan sebelum Pelapisan, lalu persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data persiapan Permukaan sebelum Pelapisan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Ke depan, hasilnya diteruskan ke "Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memastikan tidak ada satu lapis tipis minyak jari atau oli pemotongan tersisa di permukaan.</p>
+  <h4>Poin bahasan</h4><p>Uji tetes air sederhana (water-break test): air menyebar rata = bersih; mengumpul bulat = masih berminyak!</p>
+  <h4>Definisi &amp; notasi</h4><p>Minyak atau residu sidik jari sekecil apa pun bertindak sebagai pemisah yang membuat lapisan resin-MoS₂ maupun DLC langsung mengelupas seperti stiker di atas kaca berminyak (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bersihkan memakai pelarut bebas residu atau mandi ultrasonik, lalu pegang benda kerja hanya memakai sarung tangan bersih.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu sidik jari operator tepat sebelum pelapisan masuk oven sering meninggalkan lingkaran terkelupas berukuran 10 mm di tengah permukaan pelapisan yang sempurna! Latihan: Apa cara paling sederhana di bengkel untuk mengecek apakah permukaan logam masih mengandung minyak tipis?</p>
+  <h4>Batas Cakupan</h4><p>Prosedur pra-perlakuan dasar.</p>
+  <h4>Keterkaitan</h4><p>Menunjang kekuatan rekat Bab 6 dan Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menyentuh langsung benda kerja bersih menggunakan tangan kosong sebelum disemprot coating.</p>
   </details>
-
   <details>
-  <summary><h3>B. Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Kekasaran permukaan optimum untuk daya lekat (mechanical anchoring)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyesuaikan tekstur permukaan: agak kasar sedikit untuk bonded coating, sangat halus cermin untuk DLC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Pada akhir subbab, pembaca sanggup membedakan persiapan Permukaan sebelum Pelapisan dari pengaruhnya pada Daya Lekat Lapisan: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk persiapan Permukaan sebelum Pelapisan</li>
-    <li>Pokok pengaruhnya pada Daya Lekat Lapisan pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: pitting atau skor, keausan berlebih, panas berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — persiapan Permukaan sebelum Pelapisan; pengaruhnya pada Daya Lekat Lapisan: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan diambil kasus yang memuat persiapan Permukaan sebelum Pelapisan, lalu persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data persiapan Permukaan sebelum Pelapisan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyesuaikan tekstur permukaan: agak kasar sedikit untuk bonded coating, sangat halus cermin untuk DLC.</p>
+  <h4>Poin bahasan</h4><p>Bonded coating: Ra ≈ 0,8–1,6 μm (sandblast/fosfat); DLC/PVD: Ra ≤ 0,1–0,2 μm (poles halus).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pelapisan resin terikat membutuhkan lembah kekasaran mikro sebagai &#x27;jangkar&#x27; agar lapisan tidak mudah bergeser terkelupas, sementara DLC ultra-tipis justru menuntut permukaan amat rata agar puncak kasar tidak menembus film (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan spesifikasi kekasaran Ra pra-pelapisan sesuai jenis pelapisannya (bukan memakai satu angka sama untuk semua).</p>
+  <h4>Contoh &amp; latihan</h4><p>Menyemprot lapisan MoS₂-resin di atas baja dipoles cermin Ra = 0,05 μm membuatnya cepat terkelupas, sedangkan menyemprotnya di atas baja sandblasting halus atau berfosfat menghasilkan daya lekat amat kokoh! Latihan: Mengapa DLC wajib memakai Ra yang jauh lebih halus daripada bonded coating?</p>
+  <h4>Batas Cakupan</h4><p>Aturan kekasaran berbeda antar teknologi.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke Bab 6.A dan Bab 7.B.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan persiapan permukaan untuk bonded coating resin dan PVD/DLC.</p>
   </details>
-
   <details>
-  <summary><h3>C. Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Perlakuan awal kimia (fosfat mangan/seng atau anodizing aluminium)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenalkan lapisan perantara berpori yang sekaligus menahan karat dan mengikat pelapisan anti-gesek.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Pada akhir subbab, pembaca sanggup membedakan persiapan Permukaan sebelum Pelapisan dari pengaruhnya pada Daya Lekat Lapisan: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk persiapan Permukaan sebelum Pelapisan</li>
-    <li>Pokok pengaruhnya pada Daya Lekat Lapisan pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: alasan kandidat gugur, alasan kandidat gugur, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — persiapan Permukaan sebelum Pelapisan; pengaruhnya pada Daya Lekat Lapisan: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan diambil kasus yang memuat persiapan Permukaan sebelum Pelapisan, lalu persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data persiapan Permukaan sebelum Pelapisan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenalkan lapisan perantara berpori yang sekaligus menahan karat dan mengikat pelapisan anti-gesek.</p>
+  <h4>Poin bahasan</h4><p>Baja → fosfat; Aluminium → anodize/konversi kromat; Stainless → aktivasi ringan/blasting halus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menambahkan lapisan konversi kimia berpori seperti fosfat di bawah resin-MoS₂ meningkatkan luas kontak lekat serta mencegah karat merambat dari bawah ketika permukaan sedikit tergores (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih perlakuan awal sesuai jenis logam dasar (substrat) dan pastikan kering sempurna sebelum pelapisan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada roda gigi baja dan pin otomotif, urutan fosfat mangan + pelapisan MoS₂ memberikan daya tahan geser dan karat jauh melampaui baja polos yang langsung disemprot! Latihan: Perlakuan awal apa yang lazim dipakai pada aluminium sebelum pelapisan resin?</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan pra-perlakuan substrat.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi persiapan permukaan.</p>
+  <h4>Kesalahan umum</h4><p>Menyemprot resin pelumas langsung di atas lapisan oksida/karat lepas.</p>
   </details>
-
   <details>
-  <summary><h3>D. Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Masking area yang tidak boleh terlapisi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melindungi ulir presisi, lubang bantalan, permukaan las, dan jalur kontak listrik dari pelapisan tak diinginkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok persiapan Permukaan sebelum Pelapisan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk persiapan Permukaan sebelum Pelapisan</li>
-    <li>Pokok pengaruhnya pada Daya Lekat Lapisan pada subbab ini</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: data ukur lapangan, rumus perkiraan kasar, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — persiapan Permukaan sebelum Pelapisan; pengaruhnya pada Daya Lekat Lapisan: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus persiapan Permukaan sebelum Pelapisan dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data persiapan Permukaan sebelum Pelapisan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva Stribeck memetakan gesekan terhadap eta U per W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Melindungi ulir presisi, lubang bantalan, permukaan las, dan jalur kontak listrik dari pelapisan tak diinginkan.</p>
+  <h4>Poin bahasan</h4><p>Catat tegas area &#x27;Mask / No Coating&#x27; pada gambar kerja sebelum dikirim ke vendor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pelapisan anti-gesek berbasis resin maupun PTFE bersifat isolator listrik dan menambah ketebalan sehingga masuknya coating ke area kontak ground atau dudukan presisi bisa memicu gagal perakitan (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Beri garis arsir jelas pada area yang wajib ditutup selotip tahan panas atau sumbat silikon selama pelapisan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menyemprot seluruh bodi braket termasuk lubang pengelasan atau titik ground listrik membuat las gagal menyatu dan arus tanah terputus! Latihan: Sebutkan 2 area pada poros mesin yang sering wajib di-masking sebelum coating.</p>
+  <h4>Batas Cakupan</h4><p>Disiplin gambar spesifikasi coating.</p>
+  <h4>Keterkaitan</h4><p>Menunjang toleransi dimensi Bab 6.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengirim gambar komponen ke vendor pelapisan tanpa menandai area yang wajib ditutup.</p>
   </details>
-
   <details>
-  <summary><h3>E. Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Uji cepat daya lekat sederhana di lapangan (cross-hatch/tape test)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Cara memeriksa mutu lekatan pelapisan sampel uji sebelum melapisi ratusan unit produksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil persiapan Permukaan sebelum Pelapisan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk persiapan Permukaan sebelum Pelapisan</li>
-    <li>Pokok pengaruhnya pada Daya Lekat Lapisan pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, jejak kesalahan pada angka lain, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (persiapan Permukaan sebelum Pelapisan; pengaruhnya pada Daya Lekat Lapisan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan diambil kasus yang memuat persiapan Permukaan sebelum Pelapisan, lalu persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data persiapan Permukaan sebelum Pelapisan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara persiapan Permukaan sebelum Pelapisan dan pengaruhnya pada Daya Lekat Lapisan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Cara memeriksa mutu lekatan pelapisan sampel uji sebelum melapisi ratusan unit produksi.</p>
+  <h4>Poin bahasan</h4><p>Gores kisi kecil + tempel selotip kuat lalu tarik cepat → tidak ada serpih lepas = lekat baik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengujian daya lekat sederhana pada satu sampel uji (coupon) menangkap kegagalan pembersihan atau suhu oven sebelum seluruh batch produksi rusak (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Minta vendor menyertakan satu pelat uji kecil dari batch proses yang sama untuk diuji rekat dan ketebalannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila selotip uji langsung mengangkat 30% kotak pelapisan pada pelat sampel, seluruh batch segera ditahan untuk periksa ulang proses degreasing dan suhu curing! Latihan: Kapan waktu terbaik melakukan uji sampel lekatan tersebut?</p>
+  <h4>Batas Cakupan</h4><p>Kontrol mutu penerimaan pelapisan dasar.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan bahasan gemuk beraditif padat Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menerima ratusan komponen hasil coating tanpa pernah memeriksa daya lekat sampelnya.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil persiapan Permukaan sebelum Pelapisan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk persiapan Permukaan sebelum Pelapisan</li>
-    <li>Pokok pengaruhnya pada Daya Lekat Lapisan pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: perbandingan antar-kandidat, alasan kandidat gugur, penentu akhir suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — persiapan Permukaan sebelum Pelapisan; pengaruhnya pada Daya Lekat Lapisan: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus persiapan Permukaan sebelum Pelapisan dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data persiapan Permukaan sebelum Pelapisan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan untuk dipakai pada bab berikutnya, "Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil persiapan Permukaan sebelum Pelapisan dan Pengaruhnya pada Daya Lekat Lapisan: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas; Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas; Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas; Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas</h2></summary>
+<p><strong>Catatan:</strong> Memahami peran 1%–5% partikel MoS₂ atau grafit di dalam gemuk (moly grease) sebagai perlindungan darurat beban kejut.</p>
   <details>
-  <summary><h3>A. Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Bagaimana partikel padat bekerja sama dengan oli di dalam gemuk</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan sinergi ganda: oli memberi film normal, partikel padat menahan puncak beban kejut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: pemeriksaan orde besaran, catatan pada lembar hitung, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas diambil kasus yang memuat pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Ke depan, hasilnya diteruskan ke "Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan sinergi ganda: oli memberi film normal, partikel padat menahan puncak beban kejut.</p>
+  <h4>Poin bahasan</h4><p>Gemuk EP/moly mengandung ~1%–5% MoS₂ (jauh lebih sedikit daripada pasta rakitan 30%–60%!).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketika beban kejut besar atau gerakan lambat memeras keluar lapisan oli dari kontak logam, partikel MoS₂ di dalam gemuk tetap bertahan memisahkan puncak asperity agar tidak terjadi scuffing (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan gemuk beraditif padat (misal moly grease NLGI 2) untuk sambungan pin, CV joint, bushing eksentrik, dan engsel alat berat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pin bucket ekskavator yang menerima hentakan tanah berat setiap menit bertahan jauh lebih awet dengan gemuk litium-MoS₂ 3% dibanding gemuk litium polos tanpa padat! Latihan: Sebutkan perbedaan kadar partikel padat antara moly grease dan pasta rakitan.</p>
+  <h4>Batas Cakupan</h4><p>Peran pelumas padat sebagai aditif gemuk.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kembali ke Bab 10.A.</p>
+  <h4>Kesalahan umum</h4><p>Mengira gemuk moly mengandung 50% serbuk logam pekat sehingga merusak selang pompa.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Kapan gemuk berpelumas padat justru tidak dianjurkan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali batasan pada bantalan bola kecepatan tinggi dan celah sangat rapat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, arah beban terbalik, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas diambil kasus yang memuat pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali batasan pada bantalan bola kecepatan tinggi dan celah sangat rapat.</p>
+  <h4>Poin bahasan</h4><p>Kecepatan tinggi/dn tinggi: partikel padat berisiko memicu kebisingan, gesekan sedikit naik, atau mengendap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada bantalan bola berputar sangat cepat, partikel padat tersuspensi tidak dibutuhkan karena film oli EHL sudah memisahkan logam sepenuhnya dan justru dapat mengganggu kehalusan putaran (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan gemuk polos bersih berviskositas tepat untuk motor listrik cepat, dan simpan moly grease khusus untuk beban berat lambat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memakai gemuk hitam MoS₂ pada bantalan motor kipas berkecepatan 3.000 rpm berisiko menaikkan suhu operasi sedikit dan mempercepat kebisingan dibanding gemuk poliurea bersih! Latihan: Jenis gerak mana yang paling diuntungkan oleh moly grease: berputar 3.000 rpm ringan atau berayun 5 rpm berat?</p>
+  <h4>Batas Cakupan</h4><p>Batas penggunaan gemuk padat.</p>
+  <h4>Keterkaitan</h4><p>Sejalan dengan larangan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Memakai satu ember moly grease hitam untuk seluruh bantalan cepat maupun lambat di pabrik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Memilih jenis padat dalam gemuk: MoS₂ vs grafit vs PTFE</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyelaraskan aditif padat di dalam gemuk dengan sifat lingkungan dan warna yang dibutuhkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: biaya dan ketersediaan, syarat pembatal keputusan, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas diambil kasus yang memuat pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Keputusan Desain Akhir, lalu pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyelaraskan aditif padat di dalam gemuk dengan sifat lingkungan dan warna yang dibutuhkan.</p>
+  <h4>Poin bahasan</h4><p>MoS₂ (beban kejut/sendi berat), Grafit (panas/oven), PTFE (bersih/putih/beban sedang).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan jenis partikel padat di dalam gemuk mengikuti aturan fisika yang persis sama dengan pemakaian pelumas padat murninya (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek tuntutan utama aplikasi: beban kejut → MoS₂; suhu tinggi → grafit dalam gemuk sintetik; bersih makanan → PTFE food-grade.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin pengolah bahan pangan, gemuk putih beraditif PTFE menjadi pilihan aman agar tahan beban awal tanpa meninggalkan noda hitam pekat! Latihan: Gemuk beraditif apa yang paling tepat untuk engsel pin loader berat di tambang?</p>
+  <h4>Batas Cakupan</h4><p>Panduan pemilihan singkat aditif gemuk.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan segitiga perbandingan Bab 3.E.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur sembarangan gemuk hitam grafit dengan gemuk putih makanan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Pentingnya ukuran partikel halus di dalam gemuk agar tidak menyumbat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami mengapa partikel padat pelumas harus berukuran mikron halus dan terdispersi rata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: diameter nominal (mm), putaran poros (rpm), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa partikel padat pelumas harus berukuran mikron halus dan terdispersi rata.</p>
+  <h4>Poin bahasan</h4><p>Partikel seragam 1–5 μm aman melintasi celah rol; partikel menggumpal menyumbat jalur distribusi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kualitas dispersi partikel sangat menentukan apakah aditif padat mampu memasuki celah kontak aktif atau justru mengendap menyumbat pipa pelumas terpusat (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa lembar data gemuk untuk kelas ukuran partikel dan kompatibilitas terhadap sistem pompa pelumas otomatis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gemuk berkualitas tinggi memakai MoS₂ grade halus yang tersuspensi stabil sehingga tetap keluar merata di ujung nozel meski selang panjang! Latihan: Mengapa serbuk grafit kasar tukang kunci tidak boleh dicampur manual ke dalam gemuk bantalan?</p>
+  <h4>Batas Cakupan</h4><p>Kualitas dispersi aditif gemuk.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan bahaya penyumbatan saluran.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur serbuk padat kasar ke dalam gemuk standar memakai sendok di bengkel.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Ringkasan posisi gemuk beraditif padat dalam spektrum pelumasan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menempatkan moly grease tepat di jembatan antara gemuk biasa dan pelapisan padat murni.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Pada akhir subbab, pembaca sanggup membedakan pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: rentang putaran operasi, sifat material pada suhu kerja, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas yang memuat pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menempatkan moly grease tepat di jembatan antara gemuk biasa dan pelapisan padat murni.</p>
+  <h4>Poin bahasan</h4><p>Oli → Gemuk biasa → Gemuk beraditif padat (1–5%) → Pasta rakitan (30–60%) → Pelapisan kering.</p>
+  <h4>Definisi &amp; notasi</h4><p>Spektrum lima tingkat ini memudahkan insinyur menaikkan perlindungan rezim batas secara bertahap seiring naiknya beban dan turunnya kecepatan (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Posisi pilihan tepat pada spektrum sesuai kondisi kecepatan dan beban komponen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari motor cepat (oli/gemuk biasa), sendi excavator (moly grease), baut tungku (pasta), hingga engsel satelit (bonded MoS₂ kering)! Latihan: Urutkan kelima bentuk tersebut dari kadar padat terendah hingga tertinggi.</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab gemuk beraditif padat.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan burnished MoS₂ Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Melompat dari oli langsung ke pasta pekat pada komponen berputar.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan defleksi atau kekakuan, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas yang memuat pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (stick-slip muncul pada pelumasan batas kecepatan rendah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Pada akhir subbab, pembaca sanggup membedakan pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kurva faktor koreksi, pembulatan ke arah aman, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas yang memuat pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pelumas Padat dalam Gemuk sebagai Cadangan Rezim Batas Sekilas untuk dipakai pada bab berikutnya, "Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas; Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas; Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas; Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi</h2></summary>
+<p><strong>Catatan:</strong> Mengenal teknik gosok kering (burnishing) ultra-tipis untuk melumasi ulir mikrometer dan penyetel halus tanpa meninggalkan residu basah.</p>
   <details>
-  <summary><h3>A. Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Prinsip burnishing: menggosok serbuk tipis hingga menempel mekanis-kimia</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami bahwa proses gosokan bertekanan menyelaraskan kepingan MoS₂ sejajar permukaan logam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: tegangan izin (MPa), jari-jari fillet (mm), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas diambil kasus yang memuat pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Notasi, lalu pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Ke depan, hasilnya diteruskan ke "Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa proses gosokan bertekanan menyelaraskan kepingan MoS₂ sejajar permukaan logam.</p>
+  <h4>Poin bahasan</h4><p>Tanpa resin pengikat, tanpa oven, tebal kurang dari 1–2 μm, nol efek lengket debu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Burnishing mengarahkan lembaran kristal MoS₂ agar rebah datar sejajar arah geser sehingga menghasilkan lapisan ultra-tipis berkoefisien gesek amat rendah langsung pada logam telanjang (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bersihkan ulir bebas minyak (degreasing), aplikasikan sedikit serbuk MoS₂ halus, lalu gosok merata memakai kain bersih atau sikat lembut hingga mengilap abu-abu metalik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ulir penyetel halus pada peralatan optik dan jig presisi bergerak sangat mulus tanpa getaran stick-slip maupun perubahan dimensi akibat film tebal! Latihan: Mengapa ulir hasil burnishing tidak mudah menarik debu udara seperti ulir berminyak?</p>
+  <h4>Batas Cakupan</h4><p>Teknik pelumasan presisi kering tanpa resin.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 2.D.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan tumpukan serbuk lepas berlebih di dalam ulir tanpa diusap bersih.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>B. Keunggulan pada alat ukur dan instrumen presisi tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melihat mengapa oli basah justru mengganggu ketepatan alat ukur optik maupun vakum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, faktor beban aplikasi, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas diambil kasus yang memuat pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Persamaan Kerja, lalu pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melihat mengapa oli basah justru mengganggu ketepatan alat ukur optik maupun vakum.</p>
+  <h4>Poin bahasan</h4><p>Tanpa uap minyak, tanpa celah mengempis, putaran halus konsisten pada suhu dingin maupun hangat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Viskositas minyak cair berubah drastis saat suhu ruangan naik-turun sehingga mengubah rasa putaran penyetel presisi; lapisan burnished MoS₂ menjaga rasa torsi konstan lintas suhu (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih burnishing MoS₂ pada sekrup penyetel yang hanya diputar sesekali namun menuntut kepresisian posisi tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada penyetel fokus mikroskop atau cermin laser vakum, film burnished MoS₂ kurang dari 1 μm mencegah macet sekaligus menjaga lensa 100% bebas kabut minyak! Latihan: Sebutkan 1 kelemahan utama burnished MoS₂ dibanding bonded coating resin.</p>
+  <h4>Batas Cakupan</h4><p>Aplikasi instrumen presisi.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan aplikasi ruang bersih Bab 4.D.</p>
+  <h4>Kesalahan umum</h4><p>Memakai gemuk tebal di dalam ulir penyetel optik presisi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>C. Pengaruh jumlah putaran terhadap daya tahan lapisan burnished</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari umur pakainya jauh lebih pendek dibanding bonded coating oven namun cukup untuk penyetelan jarang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, pemeriksaan defleksi atau kekakuan, data beban dan putaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva Stribeck memetakan gesekan terhadap eta U per W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyadari umur pakainya jauh lebih pendek dibanding bonded coating oven namun cukup untuk penyetelan jarang.</p>
+  <h4>Poin bahasan</h4><p>Ideal untuk puluhan hingga ratusan siklus penyetelan; kurang cocok untuk putaran ribuan kali per menit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena tidak memiliki matriks resin pengikat yang kuat, lapisan hasil burnishing lebih mudah tersapu habis bila digunakan pada gerakan kontinu beban berat (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan apakah pemakaian ulir bersifat &#x27;sesekali disetel&#x27; (burnishing cocok) atau &#x27;bergerak terus-menerus&#x27; (butuh bonded/DLC/oli).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sekrup penyetel meja kalibrasi yang diputar rata-rata 10 kali sebulan tetap licin bertahun-tahun hanya dengan satu kali burnishing tipis! Latihan: Bagaimana solusi bila ulir penyetel tersebut digerakkan motor ratusan kali setiap hari?</p>
+  <h4>Batas Cakupan</h4><p>Keterbatasan umur pakai burnishing.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perbandingan ketebalan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan burnishing kering manual untuk poros penggerak utama pabrik.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>D. Keselamatan kerja saat menangani serbuk halus pelumas padat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengingat pencegahan sederhana agar serbuk halus tidak terhirup atau mengotori peralatan lain.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: daerah larangan ekstrapolasi, daerah larangan ekstrapolasi, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas diambil kasus yang memuat pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Pembacaan Tabel, lalu pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengingat pencegahan sederhana agar serbuk halus tidak terhirup atau mengotori peralatan lain.</p>
+  <h4>Poin bahasan</h4><p>Gunakan di ruang berventilasi baik, hindari meniup serbuk dengan angin kompresor, pakai sarung tangan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Partikel pelumas padat berukuran mikron dapat melayang lama di udara dan mudah menodai pakaian maupun masuk ke saluran pernapasan apabila ditangani ceroboh (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aplikasikan sedikit serbuk langsung ke kain bersih lembap tipis atau pakai botol aplikator terkendali, hindari menabur bebas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengusap sisa serbuk dengan kain lap tertutup jauh lebih bersih dan aman daripada menyemprotnya dengan pistol angin bertekanan! Latihan: Sebutkan 2 perlengkapan keselamatan sederhana saat melakukan burnishing serbuk kering.</p>
+  <h4>Batas Cakupan</h4><p>Keselamatan kerja bengkel sederhana.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan disiplin persiapan permukaan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Meniup sisa serbuk MoS₂ atau grafit memakai udara kompresor di dalam ruangan tertutup.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>E. Ringkasan cepat: Burnished vs Bonded Coating pada ulir</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menutup bab dengan perbandingan dua metode pelapisan kering untuk ulir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Pada akhir subbab, pembaca sanggup membedakan pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, syarat diterima atau ditolak, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas yang memuat pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pelapisan MoS2 Terbakar (Burnished) untuk Ulir Penyetel Presisi Sekilas untuk dipakai pada bab berikutnya, "Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menutup bab dengan perbandingan dua metode pelapisan kering untuk ulir.</p>
+  <h4>Poin bahasan</h4><p>Burnished: ultra-tipis (kurang dari 2 μm), murah, tanpa oven, untuk penyetelan jarang; Bonded: 10–20 μm, tahan lama, butuh persiapan ketat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Memilih antara kedua metode bergantung pada tuntutan presisi celah ulir, jumlah siklus putar, dan ketersediaan fasilitas oven pengeringan (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih burnished untuk prototipe dan penyetel halus; naikkan ke bonded coating untuk produksi massal beban lebih tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah sekrup penyetel laboratorium langsung aman dengan burnished MoS₂ dalam 5 menit, sementara ulir klem industri yang berputar 100 kali sehari memakai bonded coating tahan lama! Latihan: Metode mana yang nyaris tidak mengubah diameter pitch ulir presisi?</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab burnishing.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan analisis keausan dan habisnya lapisan Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan istilah &#x27;burnished&#x27; dan &#x27;oven-cured bonded&#x27; sebagai hal yang sama.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 19: Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan; Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan; Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan; Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengenali pola penipisan film pelumas padat serta tanda peringatan dini sebelum kedua logam dasar saling bersentuhan dan rusak.</p>
   <details>
-  <summary><h3>A. Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Tiga tahap hidup lapisan pelumas padat hingga gagal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami evolusi visual dan gesekan dari film baru → film aus stabil → tembus substrat (breakthrough).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keausan Lapisan Pelumas Padat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk keausan Lapisan Pelumas Padat</li>
-    <li>Pokok tanda Habisnya Masa Perlindungan pada subbab ini</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: catatan kaki tabel, nomor tabel dan edisi standar, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — keausan Lapisan Pelumas Padat; tanda Habisnya Masa Perlindungan: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan yang memuat keausan Lapisan Pelumas Padat: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keausan Lapisan Pelumas Padat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Ke depan, hasilnya diteruskan ke "Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami evolusi visual dan gesekan dari film baru → film aus stabil → tembus substrat (breakthrough).</p>
+  <h4>Poin bahasan</h4><p>Tahap 1: penyesuaian tipis; Tahap 2: gesekan stabil rendah; Tahap 3: μ melonjak tajam saat logam dasar terbuka!</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada tahap akhir umur lapisan pelumas padat, munculnya bintik logam dasar yang telanjang langsung memicu kontak adesif lokal sehingga koefisien gesek dan suara berubah drastis dalam waktu singkat (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pantau perubahan torsi putar, suhu, atau suara sebagai indikator masuknya tahap 3.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada uji gesekan lapisan MoS₂ terikat, koefisien gesek bertahan stabil di μ ≈ 0,06 selama 80.000 siklus sebelum tiba-tiba melonjak ke μ = 0,45 dalam 500 siklus terakhir ketika film tembus ke baja! Latihan: Mengapa lonjakan μ di akhir umur lapisan berlangsung sangat cepat?</p>
+  <h4>Batas Cakupan</h4><p>Pola umum degradasi lapisan padat.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke umur terbatas Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengira lapisan padat menurun performanya sangat pelan hingga selalu memberi waktu berbulan-bulan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Tanda visual penipisan di zona beban maksimum</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memeriksa perubahan warna hitam/abu-abu gelap lapisan menjadi kilap logam dasar mengkilat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keausan Lapisan Pelumas Padat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk keausan Lapisan Pelumas Padat</li>
-    <li>Pokok tanda Habisnya Masa Perlindungan pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: tegangan luluh material, tegangan luluh material, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — keausan Lapisan Pelumas Padat; tanda Habisnya Masa Perlindungan: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keausan Lapisan Pelumas Padat dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keausan Lapisan Pelumas Padat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memeriksa perubahan warna hitam/abu-abu gelap lapisan menjadi kilap logam dasar mengkilat.</p>
+  <h4>Poin bahasan</h4><p>Bintik perak/baja terang muncul di tengah lintasan geser gelap = tanda tegas film mulai habis!</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbedaan warna kontras antara lapisan gelap (MoS₂/grafit) dan substrat baja terang memberi keuntungan besar karena keausan lapisan langsung terlihat dengan mata telanjang tanpa alat mikroskop mahal (Hutchings dan Shipway, 2017, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Inspeksi garis kontak paling terbebani di bawah cahaya senter miring untuk menemukan kilau logam dasar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rel geser atau rok piston, munculnya garis logam mengilap selebar 3 mm di zona tekan utama menjadi sinyal waktu yang tepat untuk menjadwalkan re-coating! Latihan: Bagaimana mendeteksi penipisan jika lapisan berwarna putih (PTFE) di atas aluminium terang?</p>
+  <h4>Batas Cakupan</h4><p>Diagnosis visual lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menunjang jadwal re-coating Bab 15.D.</p>
+  <h4>Kesalahan umum</h4><p>Hanya memeriksa area luar lintasan beban yang masih tampak hitam mulus.</p>
   </details>
-
   <details>
-  <summary><h3>C. Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Munculnya serbuk hitam berlebih atau suara derit halus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali tanda mekanis bahwa lapisan terkelupas cepat akibat beban berlebih atau salah substrat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keausan Lapisan Pelumas Padat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk keausan Lapisan Pelumas Padat</li>
-    <li>Pokok tanda Habisnya Masa Perlindungan pada subbab ini</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: pola kegagalan tipikal, pola kegagalan tipikal, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — keausan Lapisan Pelumas Padat; tanda Habisnya Masa Perlindungan: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan diambil kasus yang memuat keausan Lapisan Pelumas Padat, lalu keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keausan Lapisan Pelumas Padat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali tanda mekanis bahwa lapisan terkelupas cepat akibat beban berlebih atau salah substrat.</p>
+  <h4>Poin bahasan</h4><p>Serbuk serpih mengelupas (spalling film) di sekitar celah → cek persiapan permukaan &amp; beban.</p>
+  <h4>Definisi &amp; notasi</h4><p>Apabila lapisan habis jauh lebih cepat dari estimasi dan meninggalkan serpih kasar di sekeliling sendi, masalahnya biasanya bukan umur normal melainkan kegagalan daya lekat atau kekasaran substrat yang keliru (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah logam dasar yang terbuka tampak kasar mengkilat (aus normal) atau bersih mendadak seperti terkelupas cat (gagal rekat).</p>
+  <h4>Contoh &amp; latihan</h4><p>Lapisan yang terkelupas sebagai lembaran kecil tipis tepat di samping sambungan menandakan proses degreasing sebelum coating kurang bersih! Latihan: Apa perbedaan antara penipisan merata normal dan pengelupasan akibat gagal rekat?</p>
+  <h4>Batas Cakupan</h4><p>Pembeda akar masalah habisnya lapisan.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan persiapan permukaan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mengganti merek coating tanpa memeriksa apakah permukaan awalnya bersih.</p>
   </details>
-
   <details>
-  <summary><h3>D. Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Mengapa ketiadaan oli berarti kita harus mengandalkan inspeksi fisik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengingat bahwa komponen kering tidak memiliki sampel oli laboratorium seperti pada Buku 78.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Pada akhir subbab, pembaca sanggup membedakan keausan Lapisan Pelumas Padat dari tanda Habisnya Masa Perlindungan: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk keausan Lapisan Pelumas Padat</li>
-    <li>Pokok tanda Habisnya Masa Perlindungan pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: kapasitas beban dinamis, syarat pelumasan awal, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — keausan Lapisan Pelumas Padat; tanda Habisnya Masa Perlindungan: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan yang memuat keausan Lapisan Pelumas Padat: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keausan Lapisan Pelumas Padat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengingat bahwa komponen kering tidak memiliki sampel oli laboratorium seperti pada Buku 78.</p>
+  <h4>Poin bahasan</h4><p>Tanpa cairan pembawa → pemantauan beralih ke visual, torsi gerak, suara, dan suhu permukaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada sistem pelumasan kering, tidak ada botol sampel minyak yang bisa dikirim ke spektrometri AES sehingga jadwal inspeksi fisik berkala dan pemantauan torsi menjadi penjaga utama keandalan (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat nilai torsi atau arus motor awal saat lapisan masih baru sebagai garis dasar pembanding.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila arus motor penggerak rel pintu oven naik dari 1,2 A menjadi 2,0 A selama 6 bulan, lonjakan gesekan tersebut menandakan lapisan kering mulai menipis sebelum rel macet! Latihan: Sebutkan 2 indikator non-oli yang efektif memantau kondisi engsel kering.</p>
+  <h4>Batas Cakupan</h4><p>Pembandingan pemantauan kering vs basah Buku 78.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan batas akhir kontak menggelinding Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan sistem pelumasan kering bekerja tanpa satu pun indikator pengawasan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Ringkasan respons tepat saat lapisan mulai tembus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Tindakan cepat agar logam dasar tetap selamat ketika tahap 3 mulai terlihat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keausan Lapisan Pelumas Padat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk keausan Lapisan Pelumas Padat</li>
-    <li>Pokok tanda Habisnya Masa Perlindungan pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: data ukur lapangan, pembanding dua kriteria, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — keausan Lapisan Pelumas Padat; tanda Habisnya Masa Perlindungan: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan yang memuat keausan Lapisan Pelumas Padat: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keausan Lapisan Pelumas Padat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Tindakan cepat agar logam dasar tetap selamat ketika tahap 3 mulai terlihat.</p>
+  <h4>Poin bahasan</h4><p>Jadwalkan pembersihan &amp; re-coating sebelum logam dasar tergores dalam (scuffing).</p>
+  <h4>Definisi &amp; notasi</h4><p>Menjadwalkan perbaikan pelapisan pada tanda visual pertama mencegah kerusakan mahal pada poros atau cetakan bernilai tinggi (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan batas: bila bintik substrat terbuka sudah melebihi 20–30% lebar lintasan beban, hentikan dan lapisi ulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Langkah re-coating tepat waktu membuat satu set rel geser mahal bertahan lima kali umur satu kali pelapisan! Latihan: Mengapa sangat merugikan menunda pelapisan ulang sampai logam dasar sudah tergores dalam?</p>
+  <h4>Batas Cakupan</h4><p>Penutup bab habisnya lapisan.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan bahasan akhir kontak menggelinding Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Mengoleskan oli biasa begitu saja di atas lapisan padat terkelupas tanpa membersihkan serpih lepasnya.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keausan Lapisan Pelumas Padat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk keausan Lapisan Pelumas Padat</li>
-    <li>Pokok tanda Habisnya Masa Perlindungan pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: pembacaan alat ukur, koreksi setempat yang sah, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — keausan Lapisan Pelumas Padat; tanda Habisnya Masa Perlindungan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan diambil kasus yang memuat keausan Lapisan Pelumas Padat, lalu keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keausan Lapisan Pelumas Padat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan untuk dipakai pada bab berikutnya, "Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada keausan Lapisan Pelumas Padat dan Tanda Habisnya Masa Perlindungan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara keausan Lapisan Pelumas Padat dan tanda Habisnya Masa Perlindungan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 20: Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pelumasan Padat dan Pelapisan Anti-Gesek: Grafit, MoS₂, PTFE, dan DLC" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus; Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus; Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus; Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelumasan padat dan pelapisan anti-gesek sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Sintesis akhir Buku 79: menjelaskan secara jujur mengapa bantalan bola/rol kecepatan tinggi berjuta siklus tetap membutuhkan pelumas cair atau gemuk.</p>
   <details>
-  <summary><h3>A. Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Perbedaan gerak luncur murni vs kontak menggelinding-luncur bantalan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami mengapa partikel padat yang terjepit di lintasan bola justru bisa menimbulkan penyok mikro.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: kapasitas beban dinamis, ukuran pasang dan suaian, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus yang memuat batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Ke depan, hasilnya diteruskan ke "Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa partikel padat yang terjepit di lintasan bola justru bisa menimbulkan penyok mikro.</p>
+  <h4>Poin bahasan</h4><p>Bola/rol menghasilkan tekanan Hertz amat tinggi dan titik kontak sempit → serpih padat tergiling keras!</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada bantalan bola dan rol yang berputar jutaan hingga miliaran siklus, partikel pelumas padat yang terlepas dapat menumpuk di depan titik kontak Hertz dan menimbulkan penyok mikro (denting) pemicu pitting dini (Hutchings dan Shipway, 2017, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jumlah siklus: engsel 50.000 siklus vs bantalan bola 1.800 rpm selama 1 tahun (~946 juta putaran!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bantalan bola yang berputar 1.800 rpm selama 8 jam/hari menempuh lebih dari 300 juta putaran setahun — jauh melampaui kemampuan lapisan padat tipis tanpa pengisian ulang! Latihan: Hitung jumlah total putaran bantalan pada 1.500 rpm selama 100 jam kerja.</p>
+  <h4>Batas Cakupan</h4><p>Batas fundamental pelumasan padat pada bantalan gelinding.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke pitting Hertz Buku 77 Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Memakai semprotan kering MoS₂ murni untuk melumasi bantalan bola motor listrik 3.000 rpm.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Masalah penumpukan serpih sangkar dan gangguan celah rol</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melihat bagaimana serpih padat yang rontok tidak dapat keluar dan berisiko membuat bantalan bergetar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: rumus perkiraan kasar, sumber selisih utama, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus diambil kasus yang memuat batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan, lalu batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Melihat bagaimana serpih padat yang rontok tidak dapat keluar dan berisiko membuat bantalan bergetar.</p>
+  <h4>Poin bahasan</h4><p>Di dalam bantalan tertutup, serbuk padat lepas menumpuk di sudut sangkar (cage).</p>
+  <h4>Definisi &amp; notasi</h4><p>Berbeda dari oli yang membawa pergi kotoran mikro, serpih pelapisan padat di dalam bantalan gelinding terjebak di lintasan sehingga perlahan merusak kelancaran putar serta memicu suara bising (Stachowiak dan Batchelor, 2014, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila terpaksa memakai bantalan kering (misal di ruang vakum atau oven ekstrem), gunakan sangkar komposit PTFE/grafit khusus yang sengaja menyuplai film ultra-tipis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bantalan keramik/baja tahan karat untuk ruang vakum atau suhu 300 °C memakai desain celah besar (C4/C5) dan sangkar khusus agar tetap berputar mulus pada kecepatan rendah-sedang! Latihan: Mengapa bantalan kering oven memerlukan kelas kelonggaran internal jauh lebih besar?</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan desain khusus bantalan kering.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemuaian termal Bab 4.C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap bantalan bola standar (CN) cukup disemprot grafit agar siap masuk oven 300 °C.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Meninjau kembali batas kecepatan dan pembuangan panas jutaan siklus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengingatkan bahwa setiap kontak menggelinding tetap mengalami sedikit geser mikro (spin/micro-slip).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Pada akhir subbab, pembaca sanggup membedakan batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, diameter dalam dan luar tertukar, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus diambil kasus yang memuat batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengingatkan bahwa setiap kontak menggelinding tetap mengalami sedikit geser mikro (spin/micro-slip).</p>
+  <h4>Poin bahasan</h4><p>Panas mikro terus timbul di jutaan putaran → tanpa oli/gemuk, suhu bantalan merangkak naik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada kontak bola-lintasan tetap terjadi mikro-geseran (Heathcote slip) yang menimbulkan panas kumulatif; tanpa media cair pendingin, suhu terus naik hingga merusak kekerasan baja lintasan (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek batas putaran (rpm) katalog bantalan kering sebelum menerapkannya pada mesin produksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bantalan bola berpelumas padat murni umumnya dibatasi hanya pada kecepatan rendah (ratusan rpm atau lebih rendah) dibanding bantalan beroli yang sanggup menembus puluhan ribu rpm! Latihan: Sebutkan 1 penyebab timbulnya panas kecil pada bantalan bola yang tampak &#x27;menggelinding murni&#x27;.</p>
+  <h4>Batas Cakupan</h4><p>Batas kecepatan dan termal bantalan gelinding kering.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan peringatan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan mikro-geseran saat menaksir panas bantalan bola kering.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Solusi jalan tengah: bantalan hibrida keramik atau sangkar swa-lumasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenalkan pendekatan khusus industri ketika oli/gemuk benar-benar dilarang pada jutaan putaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Pada akhir subbab, pembaca sanggup membedakan batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: rekaman alasan teknis, rekaman alasan teknis, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengenalkan pendekatan khusus industri ketika oli/gemuk benar-benar dilarang pada jutaan putaran.</p>
+  <h4>Poin bahasan</h4><p>Bola keramik Si₃N₄ + lintasan baja keras + sangkar PTFE/MoS₂ → gesekan amat rendah &amp; tahan macet.</p>
+  <h4>Definisi &amp; notasi</h4><p>Memadukan bola keramik yang keras-ringan dengan lintasan baja tahan korosi secara tajam menekan kecenderungan pengelasan adesif sehingga memungkinkan operasi kering lebih panjang pada kondisi khusus (Mang dan Dresel, 2017, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pertimbangkan bantalan hibrida khusus hanya bila oli dan gemuk memang 100% mustahil dipakai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pompa kriogenik atau peralatan vakum semikonduktor, bantalan hibrida bola keramik mampu berjalan mulus jauh melampaui bantalan baja-baja kering! Latihan: Mengapa bola keramik jauh lebih tahan terhadap keausan adesif saat berpasangan dengan baja?</p>
+  <h4>Batas Cakupan</h4><p>Gambaran solusi khusus tingkat lanjut sekilas.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan sintesis akhir Buku 79.</p>
+  <h4>Kesalahan umum</h4><p>Membeli bantalan hibrida keramik mahal untuk motor biasa yang mudah dilumasi gemuk.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Sintesis akhir rangkaian Buku 77–79 dan penutup</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyatukan tiga buku tribologi yang tuntas dibangun dalam satu peta pemahaman utuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: lebar muka (mm), diameter nominal (mm), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus diambil kasus yang memuat batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Notasi, lalu batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyatukan tiga buku tribologi yang tuntas dibangun dalam satu peta pemahaman utuh.</p>
+  <h4>Poin bahasan</h4><p>Buku 77 (Mekanisme Aus &amp; Archard) → Buku 78 (Analisis Minyak &amp; Tren Logam Aus) → Buku 79 (Pelumasan Padat &amp; Pelapisan Anti-Gesek).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan menuntaskan ketiga buku tribologi ini, perancang memiliki pandangan lengkap mulai dari cara kerja keausan, cara mendeteksinya lewat cairan pelumas, hingga cara menaklukkannya pada lingkungan ekstrem memakai pelumas padat dan rekayasa permukaan (Bhushan, 2013, Bab 9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan tiga pertanyaan akhir di tiap desain baru: (1) Apa mekanisme ausnya? (2) Bagaimana cara memantaunya? (3) Apakah butuh oli, gemuk, atau pelumas padat?</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari roda gigi baja beroli terpantau AES hingga sendi vakum berlapis MoS₂ dan pin presisi berlapis DLC, setiap keputusan tribologi kini berpijak pada data fisis dan batas lingkungan terukur! Latihan: Sebutkan 1 perbedaan mendasar antara aplikasi ideal Buku 78 (oli) dan Buku 79 (pelumas padat).</p>
+  <h4>Batas Cakupan</h4><p>Penutup resmi Blueprint Buku 79.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan seluruh fondasi menuju buku lanjutan di rumpun Tribologi dan Pelumasan.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan satu solusi pelumas favorit tanpa meninjau mekanisme aus, suhu, dan jumlah siklus.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: distribusi beban tidak merata, pengaruh beban kejut, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus diambil kasus yang memuat batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Persamaan Kerja, lalu batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, data beban dan putaran, pencatatan hasil antara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Hal-hal di luar itu, termasuk perluasan ke proses perlakuan panas dan metalurgi rinci (milik rumpun Perlakuan Panas dan Pengerasan), proses produksi coating penuh, dan tribologi antarmuka biologis (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Tribologi dan Pelumasan. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas Pelumasan Padat untuk Kontak Menggelinding Berjuta Siklus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
