@@ -1,5203 +1,1304 @@
 <h1>Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</h1>
 
+<p><strong>Identitas Buku:</strong> Bidang 02. Teknik Mesin | Cabang 02. Kontrol Mekatronika dan Robotika | Kelompok Sensor dan Aktuator | Blueprint Buku 42 | Cakupan 18 bab, 92 subbab | Bahasa Indonesia baku | Sistem satuan SI.</p>
+
+<p><strong>Batas Cakupan:</strong> Pengukuran gaya dan beban: load cell strain gauge bonded (shear beam, S-beam, compression, single-point); jembatan Wheatstone penuh/setengah/quarter; indikasi dan transmisi; drift suhu dan kompensasi; aplikasi timbangan platform, crane scale, checkweigher, dan force rig; pengukuran torsi (shaft torque meter telemetri/slip-ring dan torsi reaktif); beban dinamis versus statis; overload dan fatigue concern pada elemen sensor. Standar utama: OIML R 60:2021. TIDAK membahas desain struktur mesin timbang (milik rumpun Kekuatan Material dan Teori Kegagalan), tidak membahas kalibrasi metrologi massa tingkat primer, dan tidak membahas jembatan pengukuran detail tingkat komponen elektronik (milik bidang 04 KELISTRIKAN).</p>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+<li>OIML. (2021). <em>International Recommendation R 60: Metrological regulation for load cells</em> (Edition 2021; reconfirmed 2026). Paris: Organisation Internationale de Métrologie Légale.</li>
+<li>ISO. (2018). <em>ISO 7500-1:2018 — Metallic materials — Calibration and verification of static uniaxial testing machines — Part 1: Tension/compression testing machines</em>. Geneva: ISO.</li>
+<li>ISO. (2015). <em>ISO 9001:2015 — Quality management systems — Requirements</em>. Geneva: ISO.</li>
+<li>Fraden, J. (2016). <em>Handbook of Modern Sensors: Physics, Designs, and Applications</em> (Ed. 5). Cham: Springer.</li>
+<li>Doebelin, E. O. (2003). <em>Measurement Systems: Application and Design</em> (Ed. 5). New York: McGraw-Hill.</li>
+<li>Bentley, J. P. (2005). <em>Principles of Measurement Systems</em> (Ed. 4). Harlow: Pearson Prentice Hall.</li>
+<li>Alciatore, D. G., &amp; Histand, M. B. (2018). <em>Introduction to Mechatronics and Measurement Systems</em> (Ed. 5). New York: McGraw-Hill.</li>
+</ul>
+
 <h2>Daftar Bab Buku 42</h2>
 
-<p><strong>Batas Cakupan:</strong> Pengukuran gaya dan beban: load cell — strain gauge bonded (shear beam, S-beam, compression, single-point); jembatan Wheatstone penuh/setengah/quarter; indikasi dan transmisi; drift suhu dan kompensasi; aplikasi: timbangan platform, crane scale, checkweigher, force measurement rig; pengukuran torsi: shaft torque meter berbasis strain gauge (telemetri/ slip-ring), torsi reaktif; beban dinamis versus statis; overload dan fatigue concern pada elemen sensor. TIDAK membahas desain struktur mesin timbang (milik rumpun Kekuatan Material dan Teori Kegagalan di Konstruksi dan Perancangan Mekanikal), tidak membahas kalibrasi metrologi massa tingkat primer (di luar cakupan seri ini), dan tidak membahas jembatan pengukuran detail tingkat komponen elektronik (milik cabang Elektronika, Semikonduktor, dan Mikroelektronika di bidang 04 KELISTRIKAN)</p>
-
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Dasar Pengukuran Gaya, Massa, dan Torsi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan hubungan gaya (N), massa (kg), torsi (N·m), serta metrik metrologi utama load cell industri.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>A. Gaya, Massa, Berat, dan Gravitasi Lokal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan gaya mekanis yang diukur load cell dengan massa yang ditampilkan indikator timbangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sensor dan Aktuator — sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone dengan pakem servo berumpan-balik tertutup; stepper umumnya terbuka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan gaya mekanis yang diukur load cell dengan massa yang ditampilkan indikator timbangan.</p>
+  <h4>Poin bahasan</h4><p>Load cell secara fisis mengukur <strong>gaya</strong> yang melenturkan badan logam elastisnya. Ketika dipakai menimbang di bawah percepatan gravitasi standar (<code>g = 9,80665 m/s²</code>), gaya berat dikonversi menjadi satuan massa kilogram (kg).</p>
+  <h4>Definisi &amp; notasi</h4><p>Hubungan gaya berat <code>F = m × g</code>, dengan <code>F</code> gaya (N), <code>m</code> massa (kg), dan <code>g</code> percepatan gravitasi (m/s²) (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan <code>g</code> lokal (contoh 9,78 m/s² di khatulistiwa). 2. Hitung berat untuk <code>m = 100 kg</code>: <code>F = 100 × 9,78 = 978 N</code> (selisih ≈ 0,27% dibanding <code>g = 9,80665 m/s²</code>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Timbangan presisi kelas tinggi yang dikalibrasi di pabrik Eropa (g ≈ 9,815 m/s²) wajib dikalibrasi ulang di Indonesia (g ≈ 9,78 m/s²) agar tidak meleset ~0,35%. Latihan: hitung selisih gaya 500 kg antara g = 9,78 dan 9,81 m/s².</p>
+  <h4>Batas Cakupan</h4><p>Konsep dasar sebelum masuk elemen regangan.</p>
+  <h4>Keterkaitan</h4><p>Mendasari perhitungan torsi kalibrasi Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan perbedaan gravitasi lokal pada kalibrasi timbangan presisi lintas lintang.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Kapasitas Nominal, Sensitivitas (mV/V), dan Dead Load</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membaca tiga angka terpenting di pelat nama load cell untuk memilih penguat dan rentang kerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membaca tiga angka terpenting di pelat nama load cell untuk memilih penguat dan rentang kerja.</p>
+  <h4>Poin bahasan</h4><p><strong>E_max</strong> adalah kapasitas maksimum nominal sel (kg atau kN). <strong>Sensitivitas</strong> dinyatakan dalam <code>mV/V</code> (tegangan keluaran penuh per volt eksitasi). <strong>Dead load</strong> adalah berat tetap meja/tangki sebelum isi ditambahkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tegangan keluaran penuh <code>V_fs = S × V_ex</code>, dengan <code>S</code> sensitivitas (mV/V) dan <code>V_ex</code> tegangan eksitasi (V) (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ambil <code>S = 2,0 mV/V</code> dan <code>V_ex = 10 V</code>. 2. Hitung <code>V_fs = 2,0 × 10 = 20 mV</code>. 3. Pada beban 25% E_max, tegangan = <code>5,0 mV</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sel berkapasitas 1.000 kg dengan <code>S = 2 mV/V</code> dan <code>V_ex = 10 V</code> menghasilkan <code>0,02 mV/kg</code> (<code>20 µV/kg</code>). Latihan: hitung keluaran mV sel <code>3,0 mV/V</code> pada beban 400 kg dari E_max 1.000 kg dengan <code>V_ex = 5 V</code>.</p>
+  <h4>Batas Cakupan</h4><p>Dasar pemilihan amplifier pada Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Digunakan terus pada Bab 3 hingga Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menyambung load cell <code>2 mV/V</code> dan <code>3 mV/V</code> paralel dalam satu junction box tanpa penyesuaian.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Non-Linearitas, Histeresis, dan Repeatability</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali tiga indikator akurasi statis terpisah pada lembar data pabrikan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; kerangka kerja terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengenali tiga indikator akurasi statis terpisah pada lembar data pabrikan.</p>
+  <h4>Poin bahasan</h4><p><strong>Non-linearitas</strong> adalah penyimpangan maksimum kurva pembacaan dari garis lurus ideal. <strong>Histeresis</strong> adalah selisih bacaan saat beban naik versus beban turun di titik sama. <strong>Repeatability</strong> mengukur sebaran hasil saat beban identik diulang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Error persen skala penuh <code>%FS = (Δy_max / E_max) × 100%</code>, dengan <code>Δy_max</code> selisih pembacaan maksimum (N atau kg) (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Catat bacaan naik <code>50,02 kg</code> dan turun <code>50,05 kg</code> pada sel 200 kg. 2. Hitung histeresis: <code>(0,03 / 200) × 100% = 0,015% FS</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Load cell kelas industri C3 umumnya memiliki non-linearitas dan histeresis masing-masing di bawah <code>±0,02% FS</code>. Latihan: sebutkan perbedaan praktis antara repeatability buruk dan linearitas buruk saat proses kalibrasi.</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi spesifikasi akurasi statis.</p>
+  <h4>Keterkaitan</h4><p>Dirangkum dalam standar OIML R 60 pada Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kalibrasi dua titik (Zero dan Span) dapat menghilangkan histeresis mekanis.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Torsi (N·m) dan Konsep Lengan Momen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghubungkan gaya tangensial pada lengan terukur dengan torsi mekanis poros.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan gaya tangensial pada lengan terukur dengan torsi mekanis poros.</p>
+  <h4>Poin bahasan</h4><p><strong>Torsi</strong> mengukur kecenderungan gaya untuk memutar poros terhadap sumbu putar. Besarnya sebanding dengan gaya tegak lurus <code>F</code> dikalikan jarak tegak lurus <code>r</code> (lengan momen).</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan torsi <code>T = F × r</code>, dengan <code>T</code> torsi (N·m), <code>F</code> gaya (N), dan <code>r</code> panjang lengan tegak lurus (m) (Alciatore &amp; Histand, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ukur gaya <code>F = 120 N</code> di ujung lengan <code>r = 0,5 m</code>. 2. Hitung <code>T = 120 × 0,5 = 60 N·m</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lengan torsi 1 m yang menekan load cell 200 N menghasilkan torsi <code>200 N·m</code>. Latihan: berapa gaya yang dibaca load cell bila lengan diperpendek menjadi <code>0,25 m</code> untuk torsi yang sama?</p>
+  <h4>Batas Cakupan</h4><p>Dasar pengukuran torsi reaktif pada Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan pada rig uji motor Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan gaya dengan panjang lengan miring tanpa faktor sudut tegak lurus <code>sin θ</code>.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Resolusi Tampilan versus Akurasi Sebenarnya</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghindari jebakan menampilkan terlalu banyak digit desimal melampaui kemampuan sensor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghindari jebakan menampilkan terlalu banyak digit desimal melampaui kemampuan sensor.</p>
+  <h4>Poin bahasan</h4><p><strong>Resolusi</strong> adalah kenaikan terkecil yang dapat ditampilkan indikator (misal <code>0,01 kg</code>). <strong>Akurasi</strong> menyatakan seberapa dekat angka tampilan terhadap nilai massa sejati.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jumlah divisi tampilan <code>n = E_max / d</code>, dengan <code>d</code> nilai kenaikan skala tampil (kg); kelas C3 membatasi <code>n ≤ 3.000</code> (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Sel 300 kg kelas C3 → batas <code>n = 3.000</code>. 2. Nilai <code>d</code> minimum legal = <code>300 / 3.000 = 0,1 kg</code> (bukan <code>0,01 kg</code>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Menampilkan <code>0,001 kg</code> pada timbangan 300 kg tidak menambah akurasi sejati, hanya menampilkan derau termal dan getaran lantai. Latihan: hitung interval minimum legal untuk jembatan timbang 60.000 kg kelas C3.</p>
+  <h4>Batas Cakupan</h4><p>Menjaga ekspektasi metrologi realistis.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke Bab 10 tentang v_min.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah setting desimal indikator menjadi 1 gram agar timbangan 500 kg terlihat lebih presisi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; kerangka kerja terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem servo berumpan-balik tertutup; stepper umumnya terbuka pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone untuk dipakai pada bab berikutnya, "Teknik analisis terkait drift suhu dan kompensasi". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Teknik analisis terkait drift suhu dan kompensasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui bukti, data, dan contoh pendukung drift suhu dan kompensasi; Penerapan drift suhu dan kompensasi pada kasus nyata; Salah tafsir yang lazim mengenai drift suhu dan kompensasi; Sejarah singkat pemahaman tentang drift suhu dan kompensasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait drift suhu dan kompensasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Prinsip Strain Gauge dan Mekanika Regangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas perubahan dimensi mikroskopis logam (mikrostrain) yang diubah menjadi perubahan resistansi listrik pada foil.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>A. Regangan (Strain) dan Hukum Hooke</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung hubungan gaya aksial, tegangan tarik/tekan, dan regangan pada elemen pegas logam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian teknik analisis terkait drift suhu dan kompensasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai drift suhu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait drift suhu dan kompensasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung drift suhu pada subbab ini</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: drift suhu dan kompensasi dipahami mengikuti pakem kelompok Sensor dan Aktuator — RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — drift suhu; kompensasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait drift suhu dan kompensasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada drift suhu dan kompensasi bertumpu pada pakem kelompok ini: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal drift suhu dan kompensasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait drift suhu dan kompensasi diambil kasus yang memuat drift suhu, lalu drift suhu dan kompensasi dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data drift suhu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga drift suhu dan kompensasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait drift suhu dan kompensasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan drift suhu dan kompensasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, drift suhu dan kompensasi meletakkan bekal bagi seluruh rangkaian teknik analisis terkait drift suhu dan kompensasi. Ke depan, hasilnya diteruskan ke "Penerapan drift suhu dan kompensasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait drift suhu dan kompensasi dengan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung hubungan gaya aksial, tegangan tarik/tekan, dan regangan pada elemen pegas logam.</p>
+  <h4>Poin bahasan</h4><p>Load cell mengukur deformasi elastis (<strong>regangan</strong>, <code>ε = ΔL / L</code>) pada balok logam (<em>spring element</em>). Karena sangat kecil, nilainya dinyatakan dalam <strong>mikrostrain</strong> (<code>µε = 10⁻⁶ m/m</code>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Hukum Hooke satu sumbu: <code>σ = F / A</code> dan <code>ε = σ / E</code>, dengan <code>E</code> modulus Young (Pa) dan <code>A</code> luas penampang (m²) (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Baja <code>E = 200 GPa</code>, <code>A = 100 mm²</code> (<code>10⁻⁴ m²</code>), gaya <code>F = 20 kN</code>. 2. <code>σ = 200 MPa</code>, sehingga <code>ε = 200×10⁶ / 200×10⁹ = 1.000 µε</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Umumnya elemen pegas load cell dirancang bekerja pada <code>1.000–1.500 µε</code> saat beban penuh agar tetap jauh di bawah batas luluh. Latihan: hitung regangan jika gaya diturunkan menjadi <code>5 kN</code>.</p>
+  <h4>Batas Cakupan</h4><p>Dasar desain spring element Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Menjadi masukan langsung untuk jembatan Wheatstone Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Merancang balok logam melebihi batas elastis sehingga timbangan tidak kembali ke nol.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan drift suhu dan kompensasi pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Gauge Factor (GF) dan Perubahan Resistansi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan seberapa sensitif foil logam mengubah nilai tahanannya terhadap regangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian teknik analisis terkait drift suhu dan kompensasi. Pada akhir subbab, pembaca sanggup membedakan drift suhu dari kompensasi dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait drift suhu dan kompensasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan drift suhu dalam teknik analisis terkait drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: drift suhu dan kompensasi dipahami mengikuti pakem kelompok Sensor dan Aktuator — RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Unsur istilah yang menyusunnya (drift suhu; kompensasi) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait drift suhu dan kompensasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada drift suhu dan kompensasi bertumpu pada pakem kelompok ini: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal drift suhu dan kompensasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait drift suhu dan kompensasi diambil kasus yang memuat drift suhu, lalu drift suhu dan kompensasi dikerjakan mengikuti pakem servo berumpan-balik tertutup; stepper umumnya terbuka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data drift suhu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga drift suhu dan kompensasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait drift suhu dan kompensasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung drift suhu dan kompensasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait drift suhu dan kompensasi dengan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada drift suhu dan kompensasi, kekeliruan khas pembaca adalah tertukar antara drift suhu dan kompensasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan seberapa sensitif foil logam mengubah nilai tahanannya terhadap regangan.</p>
+  <h4>Poin bahasan</h4><p>Ketika foil konduktor diregangkan, panjangnya bertambah dan penampangnya menyempit, sehingga resistansinya naik. Kepekaan ini diringkas oleh <strong>Gauge Factor (GF)</strong>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan dasar: <code>ΔR / R = GF × ε</code>, dengan <code>R</code> resistansi nominal (Ω) dan <code>GF ≈ 2,0</code> untuk foil Constantan (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Gunakan <code>R = 350 Ω</code>, <code>GF = 2,0</code>, <code>ε = 1.000 µε</code> (<code>10⁻³</code>). 2. <code>ΔR = 350 × 2,0 × 10⁻³ = 0,70 Ω</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perubahan resistansi sangat kecil (<code>0,7 Ω</code> dari <code>350 Ω</code>, hanya <code>0,2%</code>), sehingga tidak mungkin diukur akurat oleh ohmmeter biasa. Latihan: hitung <code>ΔR</code> bila <code>R = 1.000 Ω</code> pada <code>ε = 500 µε</code>.</p>
+  <h4>Batas Cakupan</h4><p>Menjelaskan mengapa rangkaian jembatan wajib dipakai.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut langsung ke Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Mengira perubahan resistansi strain gauge mencapai puluhan ohm saat diberi beban penuh.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>C. Konstruksi Foil Strain Gauge dan Pemilihan Perekat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali lapisan backing, kisi foil, perekat epoksi, dan pelapis lembap pada strain gauge <em>bonded</em>.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian teknik analisis terkait drift suhu dan kompensasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai drift suhu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai drift suhu dalam teknik analisis terkait drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah drift suhu dan kompensasi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — drift suhu; kompensasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait drift suhu dan kompensasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks drift suhu dan kompensasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada drift suhu dan kompensasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait drift suhu dan kompensasi yang memuat drift suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem aktuator mengubah sinyal kendali menjadi gerak mekanik diterapkan pada drift suhu dan kompensasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada drift suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada drift suhu dan kompensasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait drift suhu dan kompensasi. Ruang subbab sebelumnya ("Penerapan drift suhu dan kompensasi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan drift suhu dan kompensasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem strain gauge: faktor gauge ±2 untuk foil logam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada drift suhu dan kompensasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengenali lapisan backing, kisi foil, perekat epoksi, dan pelapis lembap pada strain gauge <em>bonded</em>.</p>
+  <h4>Poin bahasan</h4><p>Strain gauge industri berjenis <strong>bonded metal foil</strong> terbuat dari paduan Constantan atau Karma di atas film polimida tipis, ditempel permanen dengan perekat epoksi yang dikeraskan pada suhu terkontrol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kualitas ikatan perekat menentukan perpindahan regangan tanpa selip (<em>creep</em> rendah) sepanjang umur elemen logam (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Amplas dan bersihkan logam. 2. Aplikasikan epoksi tipis merata. 3. Klem dan <em>cure</em> sesuai suhu lembar data. 4. Uji isolasi <code>&gt; 2.000 MΩ</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perekat umum yang terlalu tebal atau tidak kering sempurna menimbulkan efek <em>creep</em> dan pergeseran nol terus-menerus. Latihan: sebutkan dampak adanya gelembung udara mikro di bawah kisi foil.</p>
+  <h4>Batas Cakupan</h4><p>Praktik perakitan elemen sensor.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan kegagalan kelembapan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan lem instan cyanoacrylate untuk load cell industri berkelembapan tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>D. Rasio Poisson dan Penempatan Gauge Transversal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memanfaatkan sifat pemipihan samping logam saat ditekan untuk menambah sensitivitas jembatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian teknik analisis terkait drift suhu dan kompensasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok drift suhu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang drift suhu dalam teknik analisis terkait drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah drift suhu dan kompensasi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Pembaca dikenalkan pada kosakata pokoknya — drift suhu; kompensasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait drift suhu dan kompensasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks drift suhu dan kompensasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada drift suhu dan kompensasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait drift suhu dan kompensasi yang memuat drift suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas diterapkan pada drift suhu dan kompensasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada drift suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada drift suhu dan kompensasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait drift suhu dan kompensasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai drift suhu dan kompensasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem strain gauge: faktor gauge ±2 untuk foil logam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memanfaatkan sifat pemipihan samping logam saat ditekan untuk menambah sensitivitas jembatan.</p>
+  <h4>Poin bahasan</h4><p>Saat batang logam ditarik memanjang (<code>+ε</code>), dimensi lebarnya menyusut (<code>−ν × ε</code>). Nilai perbandingan ini adalah <strong>rasio Poisson</strong> (<code>ν</code>), sekitar <code>0,30</code> untuk baja dan <code>0,33</code> untuk aluminium.</p>
+  <h4>Definisi &amp; notasi</h4><p>Regangan transversal <code>ε_t = −ν × ε_a</code>, dengan <code>ν</code> rasio Poisson (tanpa satuan) (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tarikan aksial <code>ε_a = +1.000 µε</code> pada baja (<code>ν = 0,30</code>). 2. Regangan transversal <code>ε_t = −300 µε</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada load cell silinder tekan (<em>column</em>), dua gauge dipasang vertikal dan dua horizontal untuk menghasilkan jembatan penuh dengan kompensasi suhu otomatis. Latihan: hitung <code>ε_t</code> pada aluminium saat <code>ε_a = −1.200 µε</code>.</p>
+  <h4>Batas Cakupan</h4><p>Mendasari susunan jembatan penuh tekan.</p>
+  <h4>Keterkaitan</h4><p>Dilanjutkan ke Bab 3 dan Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Memasang keempat gauge searah semua pada sel kompresi sehingga kehilangan saling-hapus drift suhu.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>E. Self-Temperature Compensation (STC) pada Foil</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengurangi perubahan resistansi semu akibat pemuaian termal logam tempat gauge menempel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian teknik analisis terkait drift suhu dan kompensasi. Pada akhir subbab, pembaca sanggup membedakan drift suhu dari kompensasi dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait drift suhu dan kompensasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan drift suhu dalam teknik analisis terkait drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti drift suhu dan kompensasi sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — drift suhu; kompensasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait drift suhu dan kompensasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur drift suhu dan kompensasi diringkas oleh pakem kelompok berikut: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi drift suhu dan kompensasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus drift suhu dari awal sampai akhir: rumusan soal, penerapan pakem servo berumpan-balik tertutup; stepper umumnya terbuka pada drift suhu dan kompensasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data drift suhu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang drift suhu dan kompensasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait drift suhu dan kompensasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait drift suhu dan kompensasi untuk dipakai pada bab berikutnya, "Pengukuran torsi: shaft torque meter berbasis strain gauge". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil drift suhu dan kompensasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada drift suhu dan kompensasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait drift suhu dan kompensasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengurangi perubahan resistansi semu akibat pemuaian termal logam tempat gauge menempel.</p>
+  <h4>Poin bahasan</h4><p>Perubahan suhu mengubah resistansi foil sekaligus memuaikan bodi logam. Gauge bertanda <strong>STC</strong> disesuaikan koefisien termalnya dengan baja (<code>11 ppm/°C</code>) atau aluminium (<code>23 ppm/°C</code>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai regangan semu termal dikecilkan dengan mencocokkan kode STC foil terhadap koefisien muai termal <code>α</code> substrat (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Cek material bodi (baja tahan karat vs aluminium). 2. Pilih kode STC cocok (misal STC 06 untuk baja, STC 13 untuk aluminium). 3. Verifikasi drift nol di ruang uji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menempelkan gauge berkode aluminium pada bodi baja memicu <em>apparent strain</em> puluhan mikrostrain setiap suhu naik 10 °C. Latihan: mengapa dua gauge serupa pada sisi berlawanan tetap diperlukan meski sudah STC?</p>
+  <h4>Batas Cakupan</h4><p>Mitigasi awal efek temperatur.</p>
+  <h4>Keterkaitan</h4><p>Diperdalam pada Bab 6 tentang drift suhu.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan kecocokan kode STC saat mengganti atau merakit gauge khusus.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Pengukuran torsi: shaft torque meter berbasis strain gauge</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui besaran penentu dan hubungan dasar pengukuran torsi: shaft torque meter berbasis strain gauge; Mekanisme pengukuran torsi: shaft torque meter berbasis strain gauge langkah demi langkah; Penerapan pengukuran torsi: shaft torque meter berbasis strain gauge pada kasus nyata; Batas keabsahan dan kegagalan model pengukuran torsi: shaft torque meter berbasis strain gauge. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengukuran torsi: shaft torque meter berbasis strain gauge sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Jembatan Wheatstone: Quarter, Half, dan Full Bridge</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas susunan empat resistor jembatan untuk mengubah perubahan resistansi mikro menjadi tegangan diferensial stabil.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pengukuran torsi: shaft torque meter berbasis strain gauge</h3></summary>
-
+  <summary><h3>A. Konsep Jembatan Seimbang dan Keluaran Diferensial</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menurunkan tegangan keluar diferensial jembatan Wheatstone ketika satu atau lebih lengan berubah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian pengukuran torsi: shaft torque meter berbasis strain gauge. Pada akhir subbab, pembaca sanggup membedakan pengukuran torsi: shaft torque meter berbasis strain gauge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengukuran torsi: shaft torque meter berbasis strain gauge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Pokok hubungan dasar pengukuran torsi: shaft torque meter berbasis strain gauge pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengukuran torsi: shaft torque meter berbasis strain gauge dipahami mengikuti pakem kelompok Sensor dan Aktuator — strain gauge: faktor gauge ±2 untuk foil logam. Istilah penyusunnya — pengukuran torsi: shaft torque meter berbasis strain gauge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengukuran torsi: shaft torque meter berbasis strain gauge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengukuran torsi: shaft torque meter berbasis strain gauge bertumpu pada pakem kelompok ini: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengukuran torsi: shaft torque meter berbasis strain gauge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengukuran torsi: shaft torque meter berbasis strain gauge diambil kasus yang memuat pengukuran torsi: shaft torque meter berbasis strain gauge, lalu pengukuran torsi: shaft torque meter berbasis strain gauge dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengukuran torsi: shaft torque meter berbasis strain gauge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengukuran torsi: shaft torque meter berbasis strain gauge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengukuran torsi: shaft torque meter berbasis strain gauge dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme pengukuran torsi: shaft torque meter berbasis strain gauge langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengukuran torsi: shaft torque meter berbasis strain gauge meletakkan bekal bagi seluruh rangkaian pengukuran torsi: shaft torque meter berbasis strain gauge. Ke depan, hasilnya diteruskan ke "Mekanisme pengukuran torsi: shaft torque meter berbasis strain gauge langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pengukuran torsi: shaft torque meter berbasis strain gauge dengan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengukuran torsi: shaft torque meter berbasis strain gauge, kekeliruan khas pembaca adalah tertukar antara pengukuran torsi: shaft torque meter berbasis strain gauge dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan tegangan keluar diferensial jembatan Wheatstone ketika satu atau lebih lengan berubah.</p>
+  <h4>Poin bahasan</h4><p>Jembatan Wheatstone memiliki empat lengan resistor (<code>R1–R4</code>) dengan tegangan eksitasi <code>V_ex</code> dan pembacaan tegangan keluar diferensial <code>V_out</code> di simpul tengah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada jembatan seimbang (<code>R1=R2=R3=R4</code>), <code>V_out = 0</code>; untuk perubahan kecil <code>ΔR</code>, <code>V_out = V_ex × (ΔR1 − ΔR2 + ΔR3 − ΔR4) / (4R)</code> (Alciatore &amp; Histand, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>V_ex = 10 V</code>, <code>R = 350 Ω</code>, satu gauge berubah <code>ΔR1 = +0,70 Ω</code>. 2. <code>V_out = 10 × (0,70 / 1.400) = +5,0 mV</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Keluaran diferensial sangat kecil sehingga menuntut penguat instrumentasi ber-CMRR tinggi untuk menolak derau listrik 50 Hz. Latihan: hitung <code>V_out</code> jika <code>ΔR1 = +0,70 Ω</code> dan <code>ΔR2 = −0,70 Ω</code>.</p>
+  <h4>Batas Cakupan</h4><p>Fondasi seluruh rangkaian load cell.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan mV/V pada Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Membaca tegangan jembatan memakai kabel satu kawat ke ground biasa alih-alih input diferensial.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme pengukuran torsi: shaft torque meter berbasis strain gauge langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Konfigurasi Quarter Bridge dan Half Bridge</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan jumlah gauge aktif, sensitivitas, serta kemampuan menolak drift suhu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian pengukuran torsi: shaft torque meter berbasis strain gauge. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengukuran torsi: shaft torque meter berbasis strain gauge — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pengukuran torsi: shaft torque meter berbasis strain gauge langkah demi langkah dalam pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengukuran torsi: shaft torque meter berbasis strain gauge, dibaca persis dalam pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Pembaca dikenalkan pada kosakata pokoknya — pengukuran torsi: shaft torque meter berbasis strain gauge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengukuran torsi: shaft torque meter berbasis strain gauge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengukuran torsi: shaft torque meter berbasis strain gauge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengukuran torsi: shaft torque meter berbasis strain gauge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengukuran torsi: shaft torque meter berbasis strain gauge yang memuat pengukuran torsi: shaft torque meter berbasis strain gauge: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi diterapkan pada pengukuran torsi: shaft torque meter berbasis strain gauge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengukuran torsi: shaft torque meter berbasis strain gauge diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengukuran torsi: shaft torque meter berbasis strain gauge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengukuran torsi: shaft torque meter berbasis strain gauge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pengukuran torsi: shaft torque meter berbasis strain gauge") dan subbab berikutnya ("Penerapan pengukuran torsi: shaft torque meter berbasis strain gauge pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pengukuran torsi: shaft torque meter berbasis strain gauge" sebagai bekal masuk; tanpa bekal itu, pengukuran torsi: shaft torque meter berbasis strain gauge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pengukuran torsi: shaft torque meter berbasis strain gauge pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengukuran torsi: shaft torque meter berbasis strain gauge ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan jumlah gauge aktif, sensitivitas, serta kemampuan menolak drift suhu.</p>
+  <h4>Poin bahasan</h4><p><strong>Quarter bridge</strong> memakai 1 gauge aktif dan 3 resistor tetap (murah, sensitif suhu/kabel). <strong>Half bridge</strong> memakai 2 gauge aktif berlawanan tanda (tarik/tekan) sehingga sensitivitas 2× dan suhu seragam saling hapus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio keluaran linear: quarter <code>V_out/V_ex = (GF·ε)/4</code>, half <code>V_out/V_ex = (GF·ε)/2</code> (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>GF = 2,0</code>, <code>ε = 1.000 µε</code>, <code>V_ex = 10 V</code>. 2. Quarter memberi <code>5,0 mV</code>; half memberi <code>10,0 mV</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Half bridge cocok untuk uji lentur balok sederhana di laboratorium di mana satu gauge di atas (tarik) dan satu di bawah (tekan). Latihan: mengapa half bridge dua-gauge mampu meniadakan gaya aksial murni pada balok lentur?</p>
+  <h4>Batas Cakupan</h4><p>Pilihan ekonomis untuk rig uji eksperimental.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke full bridge pada subbab berikut.</p>
+  <h4>Kesalahan umum</h4><p>Menyambung dua gauge dengan tanda regangan sama pada lengan bersebelahan sehingga sinyal saling batal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan pengukuran torsi: shaft torque meter berbasis strain gauge pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Konfigurasi Full Bridge pada Load Cell Industri</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami mengapa seluruh load cell komersial menggunakan jembatan penuh empat gauge aktif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian pengukuran torsi: shaft torque meter berbasis strain gauge. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengukuran torsi: shaft torque meter berbasis strain gauge dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pengukuran torsi: shaft torque meter berbasis strain gauge pada kasus nyata dalam pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengukuran torsi: shaft torque meter berbasis strain gauge dipahami mengikuti pakem kelompok Sensor dan Aktuator — strain gauge: faktor gauge ±2 untuk foil logam. Istilah penyusunnya — pengukuran torsi: shaft torque meter berbasis strain gauge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengukuran torsi: shaft torque meter berbasis strain gauge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengukuran torsi: shaft torque meter berbasis strain gauge bertumpu pada pakem kelompok ini: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengukuran torsi: shaft torque meter berbasis strain gauge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengukuran torsi: shaft torque meter berbasis strain gauge diambil kasus yang memuat pengukuran torsi: shaft torque meter berbasis strain gauge, lalu pengukuran torsi: shaft torque meter berbasis strain gauge dikerjakan mengikuti pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengukuran torsi: shaft torque meter berbasis strain gauge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengukuran torsi: shaft torque meter berbasis strain gauge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengukuran torsi: shaft torque meter berbasis strain gauge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pengukuran torsi: shaft torque meter berbasis strain gauge langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pengukuran torsi: shaft torque meter berbasis strain gauge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pengukuran torsi: shaft torque meter berbasis strain gauge langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pengukuran torsi: shaft torque meter berbasis strain gauge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pengukuran torsi: shaft torque meter berbasis strain gauge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pengukuran torsi: shaft torque meter berbasis strain gauge dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengukuran torsi: shaft torque meter berbasis strain gauge, kekeliruan khas pembaca adalah tertukar antara pengukuran torsi: shaft torque meter berbasis strain gauge dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa seluruh load cell komersial menggunakan jembatan penuh empat gauge aktif.</p>
+  <h4>Poin bahasan</h4><p>Hampir seluruh load cell industri memakai <strong>full-bridge</strong> empat lengan simetris: dua mengalami tarik (<code>+ε</code>) dan dua mengalami tekan (<code>−ε</code>). Sensitivitas naik 4× lipat, drift suhu saling hapus, dan non-linearitas sangat kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keluaran full-bridge ideal: <code>V_out / V_ex = GF × ε</code> (contoh <code>2,0 × 10⁻³ = 2,0 mV/V</code>) (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>GF = 2,0</code>, <code>ε = 1.000 µε</code> → <code>2,0 mV/V</code>. 2. Pada <code>V_ex = 10 V</code> menghasilkan <code>20,0 mV</code> penuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Selain penguatan 4×, full-bridge menghilangkan efek resistansi kabel bila dipasang dekat elemen pegas dengan resistor trim internal. Latihan: sebutkan dampak jika satu dari empat gauge di dalam full-bridge putus sirkuit.</p>
+  <h4>Batas Cakupan</h4><p>Arsitektur standar load cell komersial.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan jenis sel Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Memasang resistor dummy tetap di dalam bodi sel komersial alih-alih empat gauge aktif.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model pengukuran torsi: shaft torque meter berbasis strain gauge</h3></summary>
-
+  <summary><h3>D. Sistem Pengawatan 4-Kawat versus 6-Kawat (Sense)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghilangkan error turun tegangan pada kabel panjang menuju junction box atau indikator.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian pengukuran torsi: shaft torque meter berbasis strain gauge. Pada akhir subbab, pembaca sanggup membedakan pengukuran torsi: shaft torque meter berbasis strain gauge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengukuran torsi: shaft torque meter berbasis strain gauge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Pokok kegagalan model pengukuran torsi: shaft torque meter berbasis strain gauge pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengukuran torsi: shaft torque meter berbasis strain gauge sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Istilah penyusunnya — pengukuran torsi: shaft torque meter berbasis strain gauge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengukuran torsi: shaft torque meter berbasis strain gauge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengukuran torsi: shaft torque meter berbasis strain gauge diringkas oleh pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengukuran torsi: shaft torque meter berbasis strain gauge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengukuran torsi: shaft torque meter berbasis strain gauge dari awal sampai akhir: rumusan soal, penerapan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas pada pengukuran torsi: shaft torque meter berbasis strain gauge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengukuran torsi: shaft torque meter berbasis strain gauge yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengukuran torsi: shaft torque meter berbasis strain gauge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengukuran torsi: shaft torque meter berbasis strain gauge. Ruang subbab sebelumnya ("Penerapan pengukuran torsi: shaft torque meter berbasis strain gauge pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pengukuran torsi: shaft torque meter berbasis strain gauge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pengukuran torsi: shaft torque meter berbasis strain gauge pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pengukuran torsi: shaft torque meter berbasis strain gauge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pengukuran torsi: shaft torque meter berbasis strain gauge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengukuran torsi: shaft torque meter berbasis strain gauge sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghilangkan error turun tegangan pada kabel panjang menuju junction box atau indikator.</p>
+  <h4>Poin bahasan</h4><p>Pada sistem <strong>4-kawat</strong>, arus eksitasi yang mengalir lewat kabel panjang menimbulkan jatuh tegangan sehingga tegangan tiba di jembatan lebih kecil dari <code>V_ex</code>. Sistem <strong>6-kawat</strong> menambah dua kabel <em>Sense</em> berarus nol untuk mengukur tegangan asli tepat di load cell.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jatuh tegangan kabel 2 arah <code>ΔV = I_ex × 2 R_kabel</code>, dengan <code>R_kabel = ρL/A</code> (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Jembatan 350 Ω pada <code>10 V</code> (<code>I ≈ 28,6 mA</code>), kabel 4-kawat panjang 30 m (<code>2R_k ≈ 1,8 Ω</code>). 2. Drop tegangan <code>≈ 0,05 V</code> (<code>0,5%</code> error span).</p>
+  <h4>Contoh &amp; latihan</h4><p>Indikator 6-kawat menaikkan tegangan eksitasi secara otomatis hingga kabel Sense tepat membaca 10,000 V di terminal sel. Latihan: apa akibatnya jika kabel <em>Sense</em> diputus pada indikator 6-kawat tanpa <em>jumper</em>?</p>
+  <h4>Batas Cakupan</h4><p>Kunci keakuratan instalasi kabel panjang.</p>
+  <h4>Keterkaitan</h4><p>Dilanjutkan ke junction box Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Memotong pendek kabel pabrik load cell 4-kawat yang sudah dikalibrasi suhu bersama kabelnya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam pengukuran torsi: shaft torque meter berbasis strain gauge</h3></summary>
-
+  <summary><h3>E. Pengujian Resistansi Jembatan untuk Diagnosis Awal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menggunakan multimeter digital untuk memastikan tidak ada foil putus, hubung singkat, atau sel melengkung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian pengukuran torsi: shaft torque meter berbasis strain gauge. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengukuran torsi: shaft torque meter berbasis strain gauge tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pengukuran torsi: shaft torque meter berbasis strain gauge dalam pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; kerangka kerja terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengukuran torsi: shaft torque meter berbasis strain gauge dipahami mengikuti pakem kelompok Sensor dan Aktuator — strain gauge: faktor gauge ±2 untuk foil logam. Pembaca dikenalkan pada kosakata pokoknya — pengukuran torsi: shaft torque meter berbasis strain gauge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengukuran torsi: shaft torque meter berbasis strain gauge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengukuran torsi: shaft torque meter berbasis strain gauge bertumpu pada pakem kelompok ini: servo berumpan-balik tertutup; stepper umumnya terbuka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengukuran torsi: shaft torque meter berbasis strain gauge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengukuran torsi: shaft torque meter berbasis strain gauge diambil kasus yang memuat pengukuran torsi: shaft torque meter berbasis strain gauge, lalu pengukuran torsi: shaft torque meter berbasis strain gauge dikerjakan mengikuti pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengukuran torsi: shaft torque meter berbasis strain gauge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengukuran torsi: shaft torque meter berbasis strain gauge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengukuran torsi: shaft torque meter berbasis strain gauge. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pengukuran torsi: shaft torque meter berbasis strain gauge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pengukuran torsi: shaft torque meter berbasis strain gauge" sebagai bekal masuk; tanpa bekal itu, pengukuran torsi: shaft torque meter berbasis strain gauge kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengukuran torsi: shaft torque meter berbasis strain gauge untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pengukuran torsi: shaft torque meter berbasis strain gauge dengan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan multimeter digital untuk memastikan tidak ada foil putus, hubung singkat, atau sel melengkung.</p>
+  <h4>Poin bahasan</h4><p>Pengukuran cepat ohmmeter memeriksa <strong>resistansi input</strong> (<code>EXC+</code> ke <code>EXC−</code>, tipikal 350 Ω atau 410 Ω) dan <strong>resistansi output</strong> (<code>SIG+</code> ke <code>SIG−</code>, tipikal 350 Ω). Nilai menyimpang jauh menandakan kerusakan internal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan normal: <code>R_in</code> (350–450 Ω) ≥ <code>R_out</code> (350 Ω), dengan perbedaan tiap pasangan diagonal jembatan <code>&lt; 1 Ω</code> (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Matikan daya indikator. 2. Ukur <code>EXC+/−</code> → <code>385 Ω</code>. 3. Ukur <code>SIG+/−</code> → <code>350 Ω</code>. 4. Ukur tegangan offset nol saat daya hidup (kurang dari ±1% FS).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sel yang tersambar petir atau arus las biasanya menunjukkan <code>R_out</code> terbuka (OL) atau offset nol di atas <code>5 mV/V</code>. Latihan: sebutkan penyebab bila <code>R_in</code> normal tetapi resistansi isolasi ke bodi logam turun ke <code>5 MΩ</code>.</p>
+  <h4>Batas Cakupan</h4><p>Alat diagnosis lapangan paling cepat.</p>
+  <h4>Keterkaitan</h4><p>Dipakai pada prosedur troubleshooting Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Memakai alat uji isolasi tegangan tinggi (<em>megger</em> 500 V) pada load cell yang merusak foil seketika.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi: timbangan platform, crane scale, checkweigher, force; Batas keabsahan dan kegagalan model aplikasi: timbangan platform, crane scale, checkweigher, force; Pertanyaan terbuka terkait aplikasi: timbangan platform, crane scale, checkweigher, force; Teknik pengukuran yang terkait dengan aplikasi: timbangan platform, crane scale, checkweigher, force. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Jenis-Jenis Load Cell: Single-Point, Shear Beam, S-Beam, dan Compression</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan empat bentuk mekanis utama load cell dan kecocokannya terhadap aplikasi timbangan industri.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi: timbangan platform, crane scale, checkweigher, force</h3></summary>
-
+  <summary><h3>A. Single-Point Load Cell untuk Platform Satu Sel</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami cara kerja balok paralel yang kebal terhadap beban eksentrik pada meja kecil-menengah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: timbangan platform, crane scale, checkweigher, force secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: timbangan platform dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force</li>
-    <li>Pokok hubungan dasar aplikasi: timbangan platform pada subbab ini</li>
-    <li>Pokok crane scale pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: timbangan platform, crane scale, checkweigher, force dipahami mengikuti pakem kelompok Sensor dan Aktuator — LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: timbangan platform; crane scale; checkweigher — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi: timbangan platform, crane scale, checkweigher, force bertumpu pada pakem kelompok ini: aktuator mengubah sinyal kendali menjadi gerak mekanik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi: timbangan platform, crane scale, checkweigher, force dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force diambil kasus yang memuat aplikasi: timbangan platform, lalu aplikasi: timbangan platform, crane scale, checkweigher, force dikerjakan mengikuti pakem strain gauge: faktor gauge ±2 untuk foil logam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: timbangan platform dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: timbangan platform, crane scale, checkweigher, force harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: timbangan platform, crane scale, checkweigher, force") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi: timbangan platform, crane scale, checkweigher, force meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi: timbangan platform, crane scale, checkweigher, force", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force dengan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi: timbangan platform, crane scale, checkweigher, force, kekeliruan khas pembaca adalah tertukar antara aplikasi: timbangan platform dan crane scale, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami cara kerja balok paralel yang kebal terhadap beban eksentrik pada meja kecil-menengah.</p>
+  <h4>Poin bahasan</h4><p><strong>Single-point</strong> menggunakan profil balok lubang ganda (<em>binocular</em>) sehingga regangan terkonsentrasi di leher tipis tanpa peka terhadap momen puntir akibat beban diletakkan di sudut meja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas ukuran platform maksimum tertera di katalog (contoh 400×400 mm untuk sel 50 kg) (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan ukuran meja maksimum <code>L × W</code>. 2. Pilih kapasitas sel <code>≥ (DL + LL) × 1,25</code>. 3. Uji beban 1/3 E_max di keempat sudut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Timbangan meja retail dan checkweigher kecil memakai satu sel single-point agar biaya dan pemasangan jauh lebih ringkas. Latihan: mengapa ukuran meja tidak boleh diperbesar melebihi rekomendasi datasheet?</p>
+  <h4>Batas Cakupan</h4><p>Solusi ekonomis platform di bawah 600 kg.</p>
+  <h4>Keterkaitan</h4><p>Dibandingkan dengan matriks seleksi Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Memasang platform baja lebar 1,5×1,5 m di atas satu sel single-point kecil.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model aplikasi: timbangan platform, crane scale, checkweigher, force</h3></summary>
-
+  <summary><h3>B. Shear Beam dan Double-Ended Shear Beam</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih sel balok geser untuk platform empat sel dan tangki proses berkapasitas menengah-besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: timbangan platform, crane scale, checkweigher, force secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force. Pada akhir subbab, pembaca sanggup membedakan aplikasi: timbangan platform dari crane scale dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force</li>
-    <li>Pokok kegagalan model aplikasi: timbangan platform pada subbab ini</li>
-    <li>Pokok crane scale pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: timbangan platform, crane scale, checkweigher, force, dibaca persis dalam pakem kelompok Sensor dan Aktuator: aktuator mengubah sinyal kendali menjadi gerak mekanik. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: timbangan platform; crane scale; checkweigher — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: timbangan platform, crane scale, checkweigher, force.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: timbangan platform, crane scale, checkweigher, force, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force yang memuat aplikasi: timbangan platform: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi diterapkan pada aplikasi: timbangan platform, crane scale, checkweigher, force baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: timbangan platform diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: timbangan platform, crane scale, checkweigher, force, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: timbangan platform, crane scale, checkweigher, force") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: timbangan platform, crane scale, checkweigher, force") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: timbangan platform, crane scale, checkweigher, force" sebagai bekal masuk; tanpa bekal itu, aplikasi: timbangan platform, crane scale, checkweigher, force kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi: timbangan platform, crane scale, checkweigher, force", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memilih sel balok geser untuk platform empat sel dan tangki proses berkapasitas menengah-besar.</p>
+  <h4>Poin bahasan</h4><p><strong>Shear beam</strong> membaca regangan geser pada sudut ±45° di bagian web tipis balok. Desain ini sangat tahan beban samping ringan dan menjadi standar pada platform lantai 4 sel (<code>500 kg</code> hingga <code>5 ton/sel</code>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya geser vertikal diukur murni di web tengah sehingga tidak sensitif terhadap pergeseran titik tekan beberapa milimeter (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung beban total 4.000 kg dengan 4 sel. 2. Kapasitas per sel = <code>1.500–2.000 kg</code> agar margin aman terjaga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Varian <strong>double-ended shear beam</strong> ditumpu di kedua ujung dan menerima beban di tengah, umum dipakai pada tangki besar dan jembatan timbang. Latihan: sebutkan perbedaan arah pemasangan beban pada single-ended vs double-ended shear beam.</p>
+  <h4>Batas Cakupan</h4><p>Tipe paling populer di timbangan lantai pabrik.</p>
+  <h4>Keterkaitan</h4><p>Diperkuat oleh mounting assembly Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Memasang baut kencang kaku di bawah ujung beban tanpa <em>load foot</em> atau sendi bola.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait aplikasi: timbangan platform, crane scale, checkweigher, force</h3></summary>
-
+  <summary><h3>C. S-Beam (S-Type) untuk Beban Tarik dan Hopper Gantung</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerapkan sel berbentuk huruf S untuk mengukur gaya tarik, derek, maupun pengujian material.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: timbangan platform, crane scale, checkweigher, force secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force. Pada akhir subbab, pembaca sanggup membedakan aplikasi: timbangan platform dari crane scale dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi: timbangan platform dalam perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force</li>
-    <li>Pokok crane scale pada subbab ini</li>
-    <li>Pokok checkweigher pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: timbangan platform, crane scale, checkweigher, force dipahami mengikuti pakem kelompok Sensor dan Aktuator — LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Unsur istilah yang menyusunnya (aplikasi: timbangan platform; crane scale; checkweigher) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi: timbangan platform, crane scale, checkweigher, force bertumpu pada pakem kelompok ini: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi: timbangan platform, crane scale, checkweigher, force dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force diambil kasus yang memuat aplikasi: timbangan platform, lalu aplikasi: timbangan platform, crane scale, checkweigher, force dikerjakan mengikuti pakem strain gauge: faktor gauge ±2 untuk foil logam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: timbangan platform dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: timbangan platform, crane scale, checkweigher, force harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: timbangan platform, crane scale, checkweigher, force") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: timbangan platform, crane scale, checkweigher, force") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi: timbangan platform, crane scale, checkweigher, force" sebagai bekal masuk; tanpa bekal itu, aplikasi: timbangan platform, crane scale, checkweigher, force kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: timbangan platform, crane scale, checkweigher, force", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force dengan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan sel berbentuk huruf S untuk mengukur gaya tarik, derek, maupun pengujian material.</p>
+  <h4>Poin bahasan</h4><p><strong>S-beam</strong> dirancang menerima gaya tarik maupun tekan sepanjang sumbu ulir tengah atas–bawah. Bentuk S yang simetris memungkinkan pemakaian <em>rod end</em> atau <em>shackle</em> agar gaya selalu lurus sejajar sumbu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penggunaan sendi bola (<em>rod end bearing</em>) menghilangkan momen tekuk parasit yang merusak linearitas sel (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pasang <em>rod end</em> di kedua lubang ulir. 2. Verifikasi sumbu gantung vertikal lurus. 3. Pastikan faktor keamanan tarik <code>≥ 1,5×</code> beban maksimum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hopper batching tepung yang digantung di tiga sudut memakai tiga S-beam untuk menghindari gangguan kotoran lantai di bawah mesin. Latihan: mengapa S-beam tidak cocok dipasang langsung menahan gaya miring tanpa sendi?</p>
+  <h4>Batas Cakupan</h4><p>Pilihan utama untuk pengukuran gaya tarik.</p>
+  <h4>Keterkaitan</h4><p>Digunakan pada torsi reaktif Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengencangkan rantai atau kawat pengaman kaku sejajar S-beam sehingga menopang sebagian beban.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi: timbangan platform, crane scale, checkweigher, force</h3></summary>
-
+  <summary><h3>D. Compression / Column Load Cell untuk Kapasitas Sangat Besar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengulas sel silinder kompak berkapasitas puluhan hingga ratusan ton untuk silo dan jembatan timbang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: timbangan platform, crane scale, checkweigher, force secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi: timbangan platform tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: timbangan platform dalam perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force</li>
-    <li>Pokok crane scale pada subbab ini</li>
-    <li>Pokok checkweigher pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: timbangan platform, crane scale, checkweigher, force, dibaca persis dalam pakem kelompok Sensor dan Aktuator: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: timbangan platform; crane scale; checkweigher — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: timbangan platform, crane scale, checkweigher, force.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: timbangan platform, crane scale, checkweigher, force, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force yang memuat aplikasi: timbangan platform: diketahui dan ditanyakan ditulis lebih dulu, pakem aktuator mengubah sinyal kendali menjadi gerak mekanik diterapkan pada aplikasi: timbangan platform, crane scale, checkweigher, force baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: timbangan platform diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: timbangan platform, crane scale, checkweigher, force, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: timbangan platform, crane scale, checkweigher, force") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: timbangan platform, crane scale, checkweigher, force") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi: timbangan platform, crane scale, checkweigher, force" sebagai bekal masuk; tanpa bekal itu, aplikasi: timbangan platform, crane scale, checkweigher, force kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi: timbangan platform, crane scale, checkweigher, force", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem strain gauge: faktor gauge ±2 untuk foil logam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi: timbangan platform, crane scale, checkweigher, force ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (servo berumpan-balik tertutup; stepper umumnya terbuka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengulas sel silinder kompak berkapasitas puluhan hingga ratusan ton untuk silo dan jembatan timbang.</p>
+  <h4>Poin bahasan</h4><p><strong>Compression/column (canister)</strong> memakai tabung atau kolom logam tegak berkapasitas besar (<code>10–500 ton</code>). Bentuk atasnya cembung (<em>rocker pin</em>) agar kembali tegak lurus sendiri saat dek mengalami pemuaian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keluaran aksial memanfaatkan rasio Poisson pada empat pasang gauge melingkar/tegak untuk akurasi tinggi pada beban berat (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Dek jembatan 80 ton memakai 8 sel kolom × 30 ton. 2. Total kapasitas nominal = <code>240 ton</code> untuk menjaga ketahanan beban kejut gandar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena sangat sensitif terhadap kemiringan, sel kolom wajib memakai <em>mounting kit</em> asli yang membatasi gaya horizontal dengan <em>bumper</em>. Latihan: apa dampak jika permukaan alas baja di bawah sel kolom miring 3°?</p>
+  <h4>Batas Cakupan</h4><p>Standar untuk jembatan timbang dan silo berat.</p>
+  <h4>Keterkaitan</h4><p>Dilanjutkan pada studi kasus Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Memakai sel kolom polos tanpa pengaman <em>lift-off</em> pada silo luar ruang tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi: timbangan platform, crane scale, checkweigher, force</h3></summary>
-
+  <summary><h3>E. Pancake / Low-Profile Load Cell untuk Uji Laboratorium</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenal sel pipih berdiameter besar yang sangat kaku dan tahan momen untuk rig uji tekan/tarik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: timbangan platform, crane scale, checkweigher, force secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: timbangan platform — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: timbangan platform dalam perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force</li>
-    <li>Pokok crane scale pada subbab ini</li>
-    <li>Pokok checkweigher pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: timbangan platform, crane scale, checkweigher, force dipahami mengikuti pakem kelompok Sensor dan Aktuator — aktuator mengubah sinyal kendali menjadi gerak mekanik. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: timbangan platform; crane scale; checkweigher — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi: timbangan platform, crane scale, checkweigher, force bertumpu pada pakem kelompok ini: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi: timbangan platform, crane scale, checkweigher, force dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force diambil kasus yang memuat aplikasi: timbangan platform, lalu aplikasi: timbangan platform, crane scale, checkweigher, force dikerjakan mengikuti pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: timbangan platform dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: timbangan platform, crane scale, checkweigher, force harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi: timbangan platform, crane scale, checkweigher, force") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi: timbangan platform, crane scale, checkweigher, force" sebagai bekal masuk; tanpa bekal itu, aplikasi: timbangan platform, crane scale, checkweigher, force kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi: timbangan platform, crane scale, checkweigher, force dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenal sel pipih berdiameter besar yang sangat kaku dan tahan momen untuk rig uji tekan/tarik.</p>
+  <h4>Poin bahasan</h4><p>Load cell <strong>pancake</strong> berprofil rendah, sangat kaku, dan memiliki cincin diafragma geser melingkar yang tahan beban samping serta kelelahan siklik tinggi. Ideal untuk <em>Universal Testing Machine</em> (UTM) dan press hidrolik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kekakuan tinggi menekan defleksi penuh hingga di bawah <code>0,1 mm</code>, menjaga frekuensi alami tetap tinggi pada uji dinamis (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pilih kapasitas pancake 2 arah (tarik/tekan) sesuai gaya uji. 2. Pasang pada permukaan rata tergerinda. 3. Kencangkan seluruh baut flens merata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mesin uji kursi atau pegas otomotif memakai pancake <em>fatigue-rated</em> agar tahan jutaan siklus tanpa retak lelah. Latihan: sebutkan alasan memilih pancake dibanding S-beam pada ruang tekan sangat sempit.</p>
+  <h4>Batas Cakupan</h4><p>Solusi ruang sempit dan beban dinamis siklik.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembahasan fatigue Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memasang pancake pada permukaan baja kasar tidak rata sehingga menimbulkan tekuk awal saat dibaut.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Pengujian Karakteristik Eksentrisitas Sudut Platform</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memverifikasi batas deviasi pembacaan saat beban ditempatkan di keempat sudut platform.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memverifikasi batas deviasi pembacaan saat beban ditempatkan di keempat sudut platform.</p>
+  <h4>Poin bahasan</h4><p>Uji sudut memastikan beban tidak berubah nilainya ketika berpindah posisi di atas meja. Kesalahan sudut besar menandakan kesalahan ukuran platform, dudukan miring, atau sel tunggal yang melengkung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Standar OIML menguji beban <code>1/3 E_max</code> di titik tengah serta empat kuadran sudut dalam pita toleransi MPE (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Nolkan timbangan. 2. Taruh beban uji 100 kg di tengah lalu sudut 1–4. 3. Catat selisih maksimum (target ≤ <code>±1 e</code>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika satu sudut meleset jauh lebih besar dari tiga sudut lainnya pada platform 4 sel, periksa sel tersebut dari kotoran atau kerusakan kabel. Latihan: mengapa uji sudut selalu dilakukan sebelum penyetelan akhir span?</p>
+  <h4>Batas Cakupan</h4><p>Validasi praktis pemasangan platform.</p>
+  <h4>Keterkaitan</h4><p>Menutup pembahasan mekanis jenis sel.</p>
+  <h4>Kesalahan umum</h4><p>Langsung melakukan kalibrasi span di tengah meja tanpa menguji keempat sudut terlebih dahulu.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme pengukuran torsi: shaft torque meter berbasis strain gauge langkah demi langkah; Bukti, data, dan contoh pendukung pengukuran torsi: shaft torque meter berbasis strain gauge; Penerapan pengukuran torsi: shaft torque meter berbasis strain gauge pada kasus nyata; Batas keabsahan dan kegagalan model pengukuran torsi: shaft torque meter berbasis strain gauge. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Pengondisi Sinyal, Amplifier, dan Junction Box</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penyatuan sinyal multi-sel, penguatan tegangan mV ke 4–20 mA/digital, serta penyaringan derau listrik.</p>
   <details>
-  <summary><h3>A. Mekanisme pengukuran torsi: shaft torque meter berbasis strain gauge langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Kotak Penjumlah (Junction Box) dan Penyetelan Sudut Analog</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyatukan 4 hingga 8 load cell paralel sekaligus menyamakan sensitivitas antar sudut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge. Pada akhir subbab, pembaca sanggup membedakan pengukuran torsi: shaft torque meter berbasis strain gauge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pengukuran torsi: shaft torque meter berbasis strain gauge langkah demi langkah dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengukuran torsi: shaft torque meter berbasis strain gauge, dibaca persis dalam pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Unsur istilah yang menyusunnya (pengukuran torsi: shaft torque meter berbasis strain gauge) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengukuran torsi: shaft torque meter berbasis strain gauge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengukuran torsi: shaft torque meter berbasis strain gauge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge yang memuat pengukuran torsi: shaft torque meter berbasis strain gauge: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi diterapkan pada pengukuran torsi: shaft torque meter berbasis strain gauge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengukuran torsi: shaft torque meter berbasis strain gauge diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengukuran torsi: shaft torque meter berbasis strain gauge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung pengukuran torsi: shaft torque meter berbasis strain gauge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengukuran torsi: shaft torque meter berbasis strain gauge meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pengukuran torsi: shaft torque meter berbasis strain gauge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem servo berumpan-balik tertutup; stepper umumnya terbuka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengukuran torsi: shaft torque meter berbasis strain gauge ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyatukan 4 hingga 8 load cell paralel sekaligus menyamakan sensitivitas antar sudut.</p>
+  <h4>Poin bahasan</h4><p>Karena sensitivitas tiap sel tidak 100% identik (misal <code>2,001</code> vs <code>1,998 mV/V</code>), <strong>junction box</strong> menyediakan potensiometer <em>trimpot</em> di tiap saluran untuk menyeimbangkan keluaran sudut (<em>corner trimming</em>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk N sel paralel identik, impedansi efektif <code>R_eff = R_sel / N</code> (contoh 4×350 Ω → <code>87,5 Ω</code>) (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Set seluruh trimpot ke posisi tengah. 2. Letakkan beban uji di tiap sudut. 3. Putar trimpot sudut yang menyimpang hingga semua sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kotak penjumlah luar ruang wajib ber-rating <code>IP65–IP68</code> dengan <em>desiccant</em> agar kelembapan tidak menyebabkan angka melayang hebat. Latihan: mengapa pemakaian 4 sel paralel menaikkan arus keluaran daya eksitasi 4× lipat?</p>
+  <h4>Batas Cakupan</h4><p>Komponen kunci timbangan lantai analog.</p>
+  <h4>Keterkaitan</h4><p>Dibandingkan dengan versi digital Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memutar trimpot junction box berkali-kali untuk mengompensasi kerikil yang masih mengganjal di bawah meja.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung pengukuran torsi: shaft torque meter berbasis strain gauge</h3></summary>
-
+  <summary><h3>B. Penguat Instrumentasi, CMRR, dan Penguatan Tegangan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menguatkan sinyal milivolt lemah menjadi tegangan 0–10 V atau arus 4–20 mA tanpa ikut memperkuat derau.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge. Pada akhir subbab, pembaca sanggup membedakan pengukuran torsi: shaft torque meter berbasis strain gauge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pengukuran torsi: shaft torque meter berbasis strain gauge pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengukuran torsi: shaft torque meter berbasis strain gauge dipahami mengikuti pakem kelompok Sensor dan Aktuator — strain gauge: faktor gauge ±2 untuk foil logam. Pembaca dikenalkan pada kosakata pokoknya — pengukuran torsi: shaft torque meter berbasis strain gauge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengukuran torsi: shaft torque meter berbasis strain gauge bertumpu pada pakem kelompok ini: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengukuran torsi: shaft torque meter berbasis strain gauge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge diambil kasus yang memuat pengukuran torsi: shaft torque meter berbasis strain gauge, lalu pengukuran torsi: shaft torque meter berbasis strain gauge dikerjakan mengikuti pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengukuran torsi: shaft torque meter berbasis strain gauge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengukuran torsi: shaft torque meter berbasis strain gauge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pengukuran torsi: shaft torque meter berbasis strain gauge langkah demi langkah") dan subbab berikutnya ("Penerapan pengukuran torsi: shaft torque meter berbasis strain gauge pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pengukuran torsi: shaft torque meter berbasis strain gauge langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pengukuran torsi: shaft torque meter berbasis strain gauge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pengukuran torsi: shaft torque meter berbasis strain gauge pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge dengan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menguatkan sinyal milivolt lemah menjadi tegangan 0–10 V atau arus 4–20 mA tanpa ikut memperkuat derau.</p>
+  <h4>Poin bahasan</h4><p><strong>Instrumentation amplifier</strong> memiliki impedansi masukan sangat tinggi dan kemampuan menolak sinyal gangguan mode bersama (<strong>CMRR</strong>, idealnya <code>≥ 100 dB</code>) dari kabel motor atau lampu di dekatnya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor penguatan <code>G = V_amp / V_fs</code>; contoh <code>20 mV → 10 V</code> membutuhkan <code>G = 500×</code> (Alciatore &amp; Histand, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>V_fs = 2 mV/V × 10 V = 20 mV</code>. 2. Target <code>10 V</code> → <code>G = 500</code>. 3. Derau mode bersama <code>1 V</code> dengan CMRR <code>100 dB</code> (<code>10⁵</code>) ditekan jadi <code>10 µV</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memilih amplifier industri terisolasi mencegah gangguan ground loop saat disambung ke panel PLC pabrik. Latihan: berapa keluaran penguat jika CMRR hanya <code>60 dB</code> untuk derau <code>1 V</code>?</p>
+  <h4>Batas Cakupan</h4><p>Inti elektronik pengkondisian sinyal analog.</p>
+  <h4>Keterkaitan</h4><p>Menunjang integrasi PLC Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menarik kabel sinyal mV di dalam satu pipa conduit bersama kabel daya motor 3 fasa inverter.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan pengukuran torsi: shaft torque meter berbasis strain gauge pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Transmisi Arus 4–20 mA versus Tegangan 0–10 V</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih standar transmisi analog yang paling kebal terhadap jatuh tegangan dan derau jarak jauh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengukuran torsi: shaft torque meter berbasis strain gauge — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pengukuran torsi: shaft torque meter berbasis strain gauge pada kasus nyata dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengukuran torsi: shaft torque meter berbasis strain gauge sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Istilah penyusunnya — pengukuran torsi: shaft torque meter berbasis strain gauge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengukuran torsi: shaft torque meter berbasis strain gauge diringkas oleh pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengukuran torsi: shaft torque meter berbasis strain gauge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengukuran torsi: shaft torque meter berbasis strain gauge dari awal sampai akhir: rumusan soal, penerapan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas pada pengukuran torsi: shaft torque meter berbasis strain gauge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengukuran torsi: shaft torque meter berbasis strain gauge yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengukuran torsi: shaft torque meter berbasis strain gauge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pengukuran torsi: shaft torque meter berbasis strain gauge") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pengukuran torsi: shaft torque meter berbasis strain gauge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pengukuran torsi: shaft torque meter berbasis strain gauge" sebagai bekal masuk; tanpa bekal itu, pengukuran torsi: shaft torque meter berbasis strain gauge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pengukuran torsi: shaft torque meter berbasis strain gauge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengukuran torsi: shaft torque meter berbasis strain gauge sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengukuran torsi: shaft torque meter berbasis strain gauge rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memilih standar transmisi analog yang paling kebal terhadap jatuh tegangan dan derau jarak jauh.</p>
+  <h4>Poin bahasan</h4><p>Sinyal <strong>4–20 mA</strong> mengalir dalam loop arus konstan sehingga kebal terhadap panjang kabel dan jatuh tegangan; selain itu, arus <code>0 mA</code> langsung menandakan kabel putus (<em>live zero</em>). Sinyal <strong>0–10 V</strong> hanya disarankan untuk jarak pendek dalam satu panel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konversi loop 4–20 mA: <code>I = 4 + 16 × (W / E_max)</code>, dengan <code>W</code> berat terbaca (kg) (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>E_max = 1.000 kg</code>, berat aktual <code>250 kg</code>. 2. <code>I = 4 + 16 × 0,25 = 8,0 mA</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk jarak 80 m dari silo ke ruang kontrol, 4–20 mA menjaga akurasi penuh sementara 0–10 V mudah meleset karena rugi kabel. Latihan: berapa nilai berat jika loop 4–20 mA membaca <code>14,0 mA</code> pada <code>E_max = 2.000 kg</code>?</p>
+  <h4>Batas Cakupan</h4><p>Standar komunikasi analog pabrik.</p>
+  <h4>Keterkaitan</h4><p>Dilanjutkan ke fieldbus digital Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan satu sumber daya tanpa isolasi untuk beberapa sinyal 0–10 V sehingga memicu <em>ground loop</em>.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model pengukuran torsi: shaft torque meter berbasis strain gauge</h3></summary>
-
+  <summary><h3>D. Konsep Gross, Tare, Net, dan Auto-Zero Tracking</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan mode tampilan operasional indikator timbangan industri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengukuran torsi: shaft torque meter berbasis strain gauge dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Pokok kegagalan model pengukuran torsi: shaft torque meter berbasis strain gauge pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengukuran torsi: shaft torque meter berbasis strain gauge, dibaca persis dalam pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Pembaca dikenalkan pada kosakata pokoknya — pengukuran torsi: shaft torque meter berbasis strain gauge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengukuran torsi: shaft torque meter berbasis strain gauge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengukuran torsi: shaft torque meter berbasis strain gauge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge yang memuat pengukuran torsi: shaft torque meter berbasis strain gauge: diketahui dan ditanyakan ditulis lebih dulu, pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar diterapkan pada pengukuran torsi: shaft torque meter berbasis strain gauge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengukuran torsi: shaft torque meter berbasis strain gauge diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengukuran torsi: shaft torque meter berbasis strain gauge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge. Ruang subbab sebelumnya ("Penerapan pengukuran torsi: shaft torque meter berbasis strain gauge pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait pengukuran torsi: shaft torque meter berbasis strain gauge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pengukuran torsi: shaft torque meter berbasis strain gauge pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pengukuran torsi: shaft torque meter berbasis strain gauge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pengukuran torsi: shaft torque meter berbasis strain gauge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan mode tampilan operasional indikator timbangan industri.</p>
+  <h4>Poin bahasan</h4><p><strong>Gross</strong> adalah berat total (wadah + isi). <strong>Tare</strong> mengurangkan berat wadah kosong agar tampil berat isi murni (<strong>Net = Gross − Tare</strong>). <strong>Auto-zero tracking</strong> perlahan mengoreksi sisa debu ringan pada meja kosong.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan dasar: <code>W_net = W_gross − W_tare</code> (kg) (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Berat wadah kosong (tare) = <code>2,5 kg</code>. 2. Total isi + wadah (gross) = <code>22,5 kg</code>. 3. Layar menampilkan <code>Net = 20,0 kg</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Auto-zero tracking berbahaya pada pengisian cairan tetes demi tetes karena tetesan awal sangat lambat dapat dianggap <em>drift nol</em> dan dihapus otomatis. Latihan: kapan fitur auto-zero tracking wajib dimatikan?</p>
+  <h4>Batas Cakupan</h4><p>Konfigurasi dasar perangkat lunak indikator.</p>
+  <h4>Keterkaitan</h4><p>Relevan untuk checkweigher dan batching Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan auto-zero tracking aktif pada sistem penakaran tetes sangat lambat.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait pengukuran torsi: shaft torque meter berbasis strain gauge</h3></summary>
-
+  <summary><h3>E. Perisai Kabel (Shielding) dan Grounding Satu Sisi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mencegah arus gangguan tanah masuk ke kabel sinyal mV melalui teknik pembumian tepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge. Pada akhir subbab, pembaca sanggup membedakan pengukuran torsi: shaft torque meter berbasis strain gauge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pengukuran torsi: shaft torque meter berbasis strain gauge dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengukuran torsi: shaft torque meter berbasis strain gauge, dibaca persis dalam pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Pembaca dikenalkan pada kosakata pokoknya — pengukuran torsi: shaft torque meter berbasis strain gauge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengukuran torsi: shaft torque meter berbasis strain gauge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengukuran torsi: shaft torque meter berbasis strain gauge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge yang memuat pengukuran torsi: shaft torque meter berbasis strain gauge: diketahui dan ditanyakan ditulis lebih dulu, pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas diterapkan pada pengukuran torsi: shaft torque meter berbasis strain gauge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengukuran torsi: shaft torque meter berbasis strain gauge diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengukuran torsi: shaft torque meter berbasis strain gauge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pengukuran torsi: shaft torque meter berbasis strain gauge") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pengukuran torsi: shaft torque meter berbasis strain gauge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pengukuran torsi: shaft torque meter berbasis strain gauge" sebagai bekal masuk; tanpa bekal itu, pengukuran torsi: shaft torque meter berbasis strain gauge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pengukuran torsi: shaft torque meter berbasis strain gauge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mencegah arus gangguan tanah masuk ke kabel sinyal mV melalui teknik pembumian tepat.</p>
+  <h4>Poin bahasan</h4><p>Gunakan kabel berpilin berpelindung (<strong>twisted shielded pair</strong>) untuk menolak medan magnetik (pilinan) dan medan listrik (pelindung foil/braid). Sambungkan perisai ke ground bersih <strong>hanya di satu sisi</strong> (umumnya panel indikator).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pembumian ganda pada dua titik berpotensi beda tegangan memicu arus <em>ground loop</em> <code>I = ΔV / R_shield</code> (Alciatore &amp; Histand, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Kupas perisai di sisi load cell dan isolasi rapi. 2. Sambung perisai di sisi panel ke terminal <em>earth/shield</em>. 3. Pisahkan jalur kabel minimal 30 cm dari kabel daya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menyambung perisai di kedua ujung (tangki dan panel) saat mesin las atau inverter bekerja sering menciptakan angka melompat puluhan kilogram. Latihan: sebutkan manfaat memutus jarak jalur kabel sinyal dan kabel motor.</p>
+  <h4>Batas Cakupan</h4><p>Praktik instalasi elektrikal bebas derau.</p>
+  <h4>Keterkaitan</h4><p>Menutup siklus pengondisian sinyal analog.</p>
+  <h4>Kesalahan umum</h4><p>Menyatukan kabel shield sinyal dengan terminal ground daya motor VFD.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang pengukuran torsi: shaft torque meter berbasis strain gauge</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge. Pada akhir subbab, pembaca sanggup membedakan pengukuran torsi: shaft torque meter berbasis strain gauge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pengukuran torsi: shaft torque meter berbasis strain gauge dalam perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengukuran torsi: shaft torque meter berbasis strain gauge dipahami mengikuti pakem kelompok Sensor dan Aktuator — strain gauge: faktor gauge ±2 untuk foil logam. Unsur istilah yang menyusunnya (pengukuran torsi: shaft torque meter berbasis strain gauge) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengukuran torsi: shaft torque meter berbasis strain gauge bertumpu pada pakem kelompok ini: servo berumpan-balik tertutup; stepper umumnya terbuka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengukuran torsi: shaft torque meter berbasis strain gauge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge diambil kasus yang memuat pengukuran torsi: shaft torque meter berbasis strain gauge, lalu pengukuran torsi: shaft torque meter berbasis strain gauge dikerjakan mengikuti pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengukuran torsi: shaft torque meter berbasis strain gauge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengukuran torsi: shaft torque meter berbasis strain gauge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pengukuran torsi: shaft torque meter berbasis strain gauge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pengukuran torsi: shaft torque meter berbasis strain gauge" sebagai bekal masuk; tanpa bekal itu, pengukuran torsi: shaft torque meter berbasis strain gauge kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar drift suhu dan kompensasi". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami pengukuran torsi: shaft torque meter berbasis strain gauge dengan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Pertanyaan terbuka seputar drift suhu dan kompensasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui pengertian drift suhu dan kompensasi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar drift suhu dan kompensasi; Mekanisme drift suhu dan kompensasi langkah demi langkah; Bukti, data, dan contoh pendukung drift suhu dan kompensasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar drift suhu dan kompensasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Drift Suhu, Pengaruh Lingkungan, dan Kompensasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas bagaimana perubahan temperatur merusak titik nol dan sensitivitas load cell serta cara kompensasinya.</p>
   <details>
-  <summary><h3>A. Pengertian drift suhu dan kompensasi dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Temperature Effect on Zero (TC0) dan Span (TCS)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung pergeseran pembacaan nol dan penguatan akibat perubahan suhu lingkungan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian pertanyaan terbuka seputar drift suhu dan kompensasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil drift suhu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian drift suhu dalam pertanyaan terbuka seputar drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: drift suhu dan kompensasi dipahami mengikuti pakem kelompok Sensor dan Aktuator — RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Pembaca dikenalkan pada kosakata pokoknya — drift suhu; kompensasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar drift suhu dan kompensasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada drift suhu dan kompensasi bertumpu pada pakem kelompok ini: servo berumpan-balik tertutup; stepper umumnya terbuka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal drift suhu dan kompensasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar drift suhu dan kompensasi diambil kasus yang memuat drift suhu, lalu drift suhu dan kompensasi dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data drift suhu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga drift suhu dan kompensasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar drift suhu dan kompensasi. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, drift suhu dan kompensasi meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar drift suhu dan kompensasi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar drift suhu dan kompensasi dengan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung pergeseran pembacaan nol dan penguatan akibat perubahan suhu lingkungan.</p>
+  <h4>Poin bahasan</h4><p>Temperatur menggeser keluaran tanpa beban (<strong>TC0</strong>, <code>%FS/10 °C</code>) sekaligus mengubah modulus Young logam (<strong>TCS</strong>, <code>%Reading/10 °C</code>). Kedua angka selalu tertera di lembar data.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pergeseran nol <code>ΔW_0 = TC0 × (ΔT / 10) × E_max</code>, dengan <code>ΔT</code> perubahan suhu (°C) (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>E_max = 1.000 kg</code>, <code>TC0 = 0,02% FS/10 °C</code>, suhu naik <code>20 °C</code>. 2. <code>ΔW_0 = 0,02% × 2 × 1.000 = 0,4 kg</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada jembatan timbang luar ruang yang mengalami perubahan 25 °C antara pagi dan siang, efek TC0 dan TCS harus dikendalikan oleh kompensasi pabrik. Latihan: hitung error span saat membaca <code>500 kg</code> jika <code>TCS = 0,015%/10 °C</code> dan <code>ΔT = 30 °C</code>.</p>
+  <h4>Batas Cakupan</h4><p>Dasar anggaran ketidakpastian Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi metrik akurasi Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Melakukan kalibrasi di pagi dingin lalu menganggap pembacaan pasti identik di siang terik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>B. Resistor Kompensasi Modulus di Dalam Jembatan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami peran resistor nikel peka suhu di dalam bodi load cell untuk menstabilkan span.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian pertanyaan terbuka seputar drift suhu dan kompensasi. Pada akhir subbab, pembaca sanggup membedakan drift suhu dari kompensasi dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar drift suhu dan kompensasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar drift suhu dan kompensasi</li>
-    <li>Pokok hubungan dasar drift suhu pada subbab ini</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dimensi hitung terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti drift suhu dan kompensasi sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Unsur istilah yang menyusunnya (drift suhu; kompensasi) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar drift suhu dan kompensasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur drift suhu dan kompensasi diringkas oleh pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi drift suhu dan kompensasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus drift suhu dari awal sampai akhir: rumusan soal, penerapan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti pada drift suhu dan kompensasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data drift suhu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang drift suhu dan kompensasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar drift suhu dan kompensasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian drift suhu dan kompensasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme drift suhu dan kompensasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian drift suhu dan kompensasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme drift suhu dan kompensasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem strain gauge: faktor gauge ±2 untuk foil logam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil drift suhu dan kompensasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada drift suhu dan kompensasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar drift suhu dan kompensasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem servo berumpan-balik tertutup; stepper umumnya terbuka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memahami peran resistor nikel peka suhu di dalam bodi load cell untuk menstabilkan span.</p>
+  <h4>Poin bahasan</h4><p>Ketika suhu naik, logam pegas menjadi sedikit lebih lunak (modulus Young turun ≈ <code>2–3%</code> per 100 °C). Pabrikan memasang resistor kawat peka suhu seri pada jalur eksitasi agar tegangan efektif jembatan ikut turun mengimbanginya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Resistor <code>R_mod</code> (koefisien suhu positif) menurunkan <code>V_bridge</code> tepat sebesar kenaikan sensitivitas logam <code>ΔE/E</code> (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Suhu naik → logam melunak (<code>S</code> naik). 2. <code>R_mod</code> naik → tegangan ke jembatan turun proporsional. 3. Keluaran <code>mV</code> tetap stabil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena setiap sel dikompensasi satu per satu di ruang oven kalibrasi, jangan pernah membongkar pelapis kedap air untuk mengubah resistor internal. Latihan: mengapa load cell kelas tinggi memiliki rentang suhu kompensasi sempit (misal -10 s.d. +40 °C)?</p>
+  <h4>Batas Cakupan</h4><p>Mekanisme koreksi suhu internal pasif.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengira rentang suhu operasi (<code>−30 s.d. +70 °C</code>) sama dengan rentang suhu terkompensasi (<code>−10 s.d. +40 °C</code>).</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme drift suhu dan kompensasi langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Pemuaian Termal Struktur Tangki dan Pipa</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan timbulnya beban samping semu akibat perbedaan muai antara rangka panas dan lantai beton.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian pertanyaan terbuka seputar drift suhu dan kompensasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok drift suhu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme drift suhu dalam pertanyaan terbuka seputar drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah drift suhu dan kompensasi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — drift suhu; kompensasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar drift suhu dan kompensasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks drift suhu dan kompensasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada drift suhu dan kompensasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar drift suhu dan kompensasi yang memuat drift suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem aktuator mengubah sinyal kendali menjadi gerak mekanik diterapkan pada drift suhu dan kompensasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada drift suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada drift suhu dan kompensasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar drift suhu dan kompensasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar drift suhu dan kompensasi") dan subbab berikutnya ("Bukti, data, dan contoh pendukung drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada drift suhu dan kompensasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (servo berumpan-balik tertutup; stepper umumnya terbuka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan timbulnya beban samping semu akibat perbedaan muai antara rangka panas dan lantai beton.</p>
+  <h4>Poin bahasan</h4><p>Pada tangki cairan panas, rangka baja memuai mendatar beberapa milimeter. Jika kaki load cell diikat kaku tanpa dudukan geser (<em>self-aligning</em>), gaya dorong termal masuk ke bodi sel sebagai error besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ekspansi linier <code>ΔL = α × L × ΔT</code>, dengan <code>α_baja ≈ 12×10⁻⁶ /°C</code> (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Diameter tangki <code>L = 3,0 m</code>, suhu naik <code>ΔT = 60 °C</code>. 2. <code>ΔL = 12×10⁻⁶ × 3.000 × 60 = 2,16 mm</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pergeseran 2,16 mm sudah cukup untuk menekuk sel balok geser dan merusak akurasi hingga puluhan kilogram tanpa mounting assembly yang tepat. Latihan: hitung pemuaian dek jembatan baja panjang <code>18 m</code> pada <code>ΔT = 25 °C</code>.</p>
+  <h4>Batas Cakupan</h4><p>Jembatan menuju perangkat mounting Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan pada jembatan timbang Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menyangga tangki air panas 90 °C langsung menggunakan baut rigid tanpa <em>ball-cup</em> atau <em>rocker pin</em>.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>D. Gradien Termal Lokal dan Sumber Panas Asimetris</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menangani kesalahan akibat sinar matahari langsung atau uap boiler yang hanya memanasi satu sisi sel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian pertanyaan terbuka seputar drift suhu dan kompensasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok drift suhu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar drift suhu dan kompensasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung drift suhu pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah drift suhu dan kompensasi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — drift suhu; kompensasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar drift suhu dan kompensasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks drift suhu dan kompensasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada drift suhu dan kompensasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar drift suhu dan kompensasi yang memuat drift suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada drift suhu dan kompensasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada drift suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada drift suhu dan kompensasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar drift suhu dan kompensasi. Ruang subbab sebelumnya ("Mekanisme drift suhu dan kompensasi langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme drift suhu dan kompensasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menangani kesalahan akibat sinar matahari langsung atau uap boiler yang hanya memanasi satu sisi sel.</p>
+  <h4>Poin bahasan</h4><p>Kompensasi jembatan Wheatstone bekerja sempurna bila keempat lengan berada pada suhu <strong>seragam</strong>. Jika satu sisi bodi sel tersinari matahari terik atau terhembus udara AC, keseimbangan jembatan pecah sementara.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbedaan suhu lokal <code>ΔT_lokal</code> memicu regangan diferensial langsung tanpa saling hapus di jembatan (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pasang pelindung panas (<em>sun/heat shield</em>) baja tahan karat. 2. Jaga jarak aman dari pipa uap telanjang. 3. Hindari hembusan kipas langsung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu sisi timbangan hopper yang terkena hembusan kipas pendingin motor menyebabkan angka bergeser perlahan 2–3 kg setiap kali motor menyala. Latihan: sebutkan dua cara ekonomis melindungi sel luar ruang dari radiasi matahari langsung.</p>
+  <h4>Batas Cakupan</h4><p>Praktik pengendalian suhu lokal.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi aplikasi luar ruang Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Meninggalkan satu sel menghadap sinar matahari sementara tiga sel lainnya teduh di bawah atap.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>E. Efek Kelembapan, Kondensasi, dan Kode Uji OIML</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjaga kestabilan isolasi elektrikal strain gauge di lingkungan lembap dan area cuci bertekanan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian pertanyaan terbuka seputar drift suhu dan kompensasi. Pada akhir subbab, pembaca sanggup membedakan drift suhu dari kompensasi dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar drift suhu dan kompensasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar drift suhu dan kompensasi</li>
-    <li>Pokok kegagalan model drift suhu pada subbab ini</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: drift suhu dan kompensasi dipahami mengikuti pakem kelompok Sensor dan Aktuator — RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Unsur istilah yang menyusunnya (drift suhu; kompensasi) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar drift suhu dan kompensasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada drift suhu dan kompensasi bertumpu pada pakem kelompok ini: servo berumpan-balik tertutup; stepper umumnya terbuka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal drift suhu dan kompensasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar drift suhu dan kompensasi diambil kasus yang memuat drift suhu, lalu drift suhu dan kompensasi dikerjakan mengikuti pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data drift suhu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga drift suhu dan kompensasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar drift suhu dan kompensasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung drift suhu dan kompensasi") dan subbab berikutnya ("Pertanyaan terbuka terkait drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar drift suhu dan kompensasi dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjaga kestabilan isolasi elektrikal strain gauge di lingkungan lembap dan area cuci bertekanan.</p>
+  <h4>Poin bahasan</h4><p>Masuknya uap air menurunkan resistansi isolasi perekat foil dan memicu <em>drift</em> liar. Standar OIML membedakan kode <strong>NH</strong> (kering), <strong>CH</strong> (<em>cyclic humidity</em> — lembap siklik), dan <strong>SH</strong> (<em>steady humidity</em>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Resistansi isolasi sehat wajib <code>&gt; 2.000 MΩ</code> pada tegangan uji rendah (50 VDC) antara kabel jembatan dan bodi logam (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pilih kode <code>CH</code> dan rating <code>IP68/IP69K</code> untuk area luar ruang/makanan. 2. Buat <em>drip loop</em> pada kabel sebelum masuk gland. 3. Cek segel tiap 6 bulan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Air yang merayap melalui ujung kabel terbuka (<em>wicking</em>) tetap bisa merusak sel bersegel las sekalipun jika junction box kemasukan air. Latihan: mengapa lubang <em>drip loop</em> sederhana sangat efektif mencegah air masuk ke kotak penjumlah?</p>
+  <h4>Batas Cakupan</h4><p>Perlindungan keandalan jangka panjang.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan Bab 10 dan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memasang load cell kode <code>NH</code> di ruang cuci pabrik pengolahan ikan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait drift suhu dan kompensasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian pertanyaan terbuka seputar drift suhu dan kompensasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil drift suhu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait drift suhu dalam pertanyaan terbuka seputar drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; kerangka kerja terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah drift suhu dan kompensasi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Pembaca dikenalkan pada kosakata pokoknya — drift suhu; kompensasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar drift suhu dan kompensasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks drift suhu dan kompensasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada drift suhu dan kompensasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar drift suhu dan kompensasi yang memuat drift suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada drift suhu dan kompensasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada drift suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada drift suhu dan kompensasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar drift suhu dan kompensasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar drift suhu dan kompensasi untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan drift suhu dan kompensasi". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Contoh penerapan gagasan drift suhu dan kompensasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme drift suhu dan kompensasi langkah demi langkah; Batas keabsahan dan kegagalan model drift suhu dan kompensasi; Salah tafsir yang lazim mengenai drift suhu dan kompensasi; Sejarah singkat pemahaman tentang drift suhu dan kompensasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan drift suhu dan kompensasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Aplikasi Timbangan: Platform, Crane Scale, dan Checkweigher</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas konfigurasi tipikal load cell pada empat aplikasi industri yang paling sering ditemui.</p>
   <details>
-  <summary><h3>A. Mekanisme drift suhu dan kompensasi langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Timbangan Platform Industri (Bench dan Floor Scale)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Merancang penempatan sel, kekakuan rangka, dan proteksi mekanis untuk penimbangan barang sehari-hari.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian contoh penerapan gagasan drift suhu dan kompensasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok drift suhu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme drift suhu dalam contoh penerapan gagasan drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: drift suhu dan kompensasi dipahami mengikuti pakem kelompok Sensor dan Aktuator — RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — drift suhu; kompensasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan drift suhu dan kompensasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada drift suhu dan kompensasi bertumpu pada pakem kelompok ini: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal drift suhu dan kompensasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan drift suhu dan kompensasi diambil kasus yang memuat drift suhu, lalu drift suhu dan kompensasi dikerjakan mengikuti pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data drift suhu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga drift suhu dan kompensasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan drift suhu dan kompensasi. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, drift suhu dan kompensasi meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan drift suhu dan kompensasi. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan drift suhu dan kompensasi dengan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada drift suhu dan kompensasi, kekeliruan khas pembaca adalah tertukar antara drift suhu dan kompensasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Merancang penempatan sel, kekakuan rangka, dan proteksi mekanis untuk penimbangan barang sehari-hari.</p>
+  <h4>Poin bahasan</h4><p>Timbangan meja (<em>bench</em>) umumnya memakai <strong>1 sel single-point</strong>, sedangkan timbangan lantai (<em>floor</em>) 1×1 m hingga 2×2 m memakai <strong>4 sel shear beam</strong> dengan kaki penyangga rata yang dapat disetel ketinggiannya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Beban tiap sel <code>F_sel = (DL + LL) / 4</code> pada distribusi merata; kapasitas per sel dipilih <code>≥ 1,25 × F_sel_max</code> (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Beban maksimum 1.200 kg + rangka 200 kg = 1.400 kg. 2. Per sel rata-rata 350 kg; pilih 4× sel <code>500 kg</code> atau <code>1.000 kg</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lantai beton tidak rata menyebabkan tiga sel memikul berat sementara satu sel menggantung (<em>soft foot</em>), membuat sudut bacaan kacau. Latihan: mengapa rangka platform wajib kaku agar tidak melendut saat forklift lewat?</p>
+  <h4>Batas Cakupan</h4><p>Penerapan dasar Bab 4 dan Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Diperluas ke jembatan timbang Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan timbangan lantai di atas lantai miring tanpa menyetel keempat kaki perata (<em>leveling feet</em>).</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>B. Crane Scale dan Timbangan Gantung</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengukur beban di kait derek dengan mempertimbangkan keamanan tarik dan goyangan dinamis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian contoh penerapan gagasan drift suhu dan kompensasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil drift suhu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan drift suhu dan kompensasi</li>
-    <li>Pokok kegagalan model drift suhu pada subbab ini</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; kerangka kerja terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti drift suhu dan kompensasi sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Pembaca dikenalkan pada kosakata pokoknya — drift suhu; kompensasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan drift suhu dan kompensasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur drift suhu dan kompensasi diringkas oleh pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi drift suhu dan kompensasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus drift suhu dari awal sampai akhir: rumusan soal, penerapan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas pada drift suhu dan kompensasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data drift suhu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang drift suhu dan kompensasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan drift suhu dan kompensasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme drift suhu dan kompensasi langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme drift suhu dan kompensasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil drift suhu dan kompensasi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengukur beban di kait derek dengan mempertimbangkan keamanan tarik dan goyangan dinamis.</p>
+  <h4>Poin bahasan</h4><p><strong>Crane scale</strong> menggantungkan beban pada satu <strong>S-beam</strong> atau sel tarik khusus berpelindung baja. Karena beban bisa terayun atau menyentak saat derek mengangkat, faktor keamanan mekanis dibuat tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor keamanan struktural minimum kait dan pin gantung umumnya <code>4×–5×</code> beban kerja aman (<em>Safe Working Load</em>) (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Beban angkat maksimum <code>2.000 kg</code>. 2. Pilih sel dan belenggu (<em>shackle</em>) dengan rating SWL ≥ 2.000 kg dan ultimate load ≥ 10 ton.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ayunan beban saat derek berhenti menghasilkan puncak gaya ekstra; indikator crane scale memakai filter <em>peak/hold</em> atau peredam digital. Latihan: sebutkan alasan crane scale wajib dilengkapi pengunci kait (<em>safety latch</em>).</p>
+  <h4>Batas Cakupan</h4><p>Keselamatan pengangkatan industri berat.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan overload Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memakai load cell timbangan biasa tanpa rating beban tarik pengangkatan pada kait derek.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>C. Checkweigher Otomatis pada Jalur Konveyor</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menilai berat ratusan kemasan per menit sambil memisahkan produk kurang atau lebih timbang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian contoh penerapan gagasan drift suhu dan kompensasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai drift suhu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai drift suhu dalam contoh penerapan gagasan drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah drift suhu dan kompensasi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Unsur istilah yang menyusunnya (drift suhu; kompensasi) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan drift suhu dan kompensasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks drift suhu dan kompensasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada drift suhu dan kompensasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan drift suhu dan kompensasi yang memuat drift suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada drift suhu dan kompensasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada drift suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada drift suhu dan kompensasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan drift suhu dan kompensasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model drift suhu dan kompensasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada drift suhu dan kompensasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (servo berumpan-balik tertutup; stepper umumnya terbuka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menilai berat ratusan kemasan per menit sambil memisahkan produk kurang atau lebih timbang.</p>
+  <h4>Poin bahasan</h4><p><strong>Checkweigher</strong> menyambungkan konveyor timbang ringan di atas load cell cepat (atau <em>EMFR</em>) dengan sensor fotolistrik pemicu dan lengan penolak (<em>rejector</em>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Panjang jendela ukur bersih <code>t_ukur = (L_meja − L_paket) / v_sabuk</code>, dikurangi waktu settling (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>L_meja = 0,5 m</code>, <code>L_paket = 0,2 m</code>, <code>v_sabuk = 1,0 m/s</code>. 2. Waktu gerak penuh = <code>300 ms</code> (misal 150 ms settling + 150 ms rata-rata).</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat mengganti kemasan ke kotak lebih panjang, kecepatan sabuk harus dikurangi agar paket sempat terukur penuh sebelum meninggalkan meja. Latihan: hitung <code>t_ukur</code> bruto jika <code>L_meja = 0,6 m</code>, <code>L_paket = 0,25 m</code>, <code>v_sabuk = 1,2 m/s</code>.</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan sistem penimbangan dinamis.</p>
+  <h4>Keterkaitan</h4><p>Diperdalam pada Bab 11 dan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Meletakkan kipas angin ruang produksi mengarah langsung ke meja checkweigher berketelitian gram.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>D. Timbangan Hopper dan Batching Silo</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengontrol penakaran resep bahan baku cair maupun bubuk secara otomatis dari sinyal berat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian contoh penerapan gagasan drift suhu dan kompensasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai drift suhu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang drift suhu dalam contoh penerapan gagasan drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti drift suhu dan kompensasi sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — drift suhu; kompensasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan drift suhu dan kompensasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur drift suhu dan kompensasi diringkas oleh pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi drift suhu dan kompensasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus drift suhu dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada drift suhu dan kompensasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data drift suhu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang drift suhu dan kompensasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan drift suhu dan kompensasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai drift suhu dan kompensasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem servo berumpan-balik tertutup; stepper umumnya terbuka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil drift suhu dan kompensasi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengontrol penakaran resep bahan baku cair maupun bubuk secara otomatis dari sinyal berat.</p>
+  <h4>Poin bahasan</h4><p>Tangki timbang atau <em>hopper</em> menopang seluruh beban isi di atas 3 atau 4 load cell. Karena tangki berbentuk silinder, penggunaan <strong>3 sel simetris 120°</strong> menjamin ketiga titik selalu menapak bidang rata tanpa <em>soft foot</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keseimbangan gaya 3 titik selalu statis tertentu (<em>statically determinate</em>) sehingga bebas risiko satu kaki menggantung (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tiga kaki simetris pada tangki 3.000 kg (kosong 600 kg). 2. Beban per sel = <code>1.200 kg</code>; pilih 3× sel <code>2.000 kg</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penggunaan pipa fleksibel (<em>bellows</em>) pada saluran masuk/keluar tangki wajib agar berat isi tidak tertahan oleh kekakuan pipa baja. Latihan: kapan sistem 4 sel lebih dipilih dibanding 3 sel pada tangki besar?</p>
+  <h4>Batas Cakupan</h4><p>Aplikasi otomasi proses industri.</p>
+  <h4>Keterkaitan</h4><p>Dilanjutkan ke sambungan pipa fleksibel Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menyambung pipa baja vertikal kaku tepat di leher tangki penimbang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>E. Force Measurement Rig untuk Uji Kualitas Produk</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengukur gaya tekan tombol, tarikan kabel, atau kuat cabut konektor secara berulang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian contoh penerapan gagasan drift suhu dan kompensasi. Pada akhir subbab, pembaca sanggup membedakan drift suhu dari kompensasi dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan drift suhu dan kompensasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan drift suhu dalam contoh penerapan gagasan drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; kerangka kerja terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti drift suhu dan kompensasi sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Pembaca dikenalkan pada kosakata pokoknya — drift suhu; kompensasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan drift suhu dan kompensasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur drift suhu dan kompensasi diringkas oleh pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi drift suhu dan kompensasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus drift suhu dari awal sampai akhir: rumusan soal, penerapan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti pada drift suhu dan kompensasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data drift suhu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang drift suhu dan kompensasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan drift suhu dan kompensasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang drift suhu dan kompensasi") dan subbab berikutnya ("Sintesis sementara mengenai drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil drift suhu dan kompensasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada drift suhu dan kompensasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan drift suhu dan kompensasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengukur gaya tekan tombol, tarikan kabel, atau kuat cabut konektor secara berulang.</p>
+  <h4>Poin bahasan</h4><p><strong>Force rig</strong> menggunakan load cell dua arah (S-beam atau pancake) di atas meja uji berpenggerak sekrup bola atau pneumatik untuk merekam gaya puncak (<em>peak force</em>) saat produk diuji.</p>
+  <h4>Definisi &amp; notasi</h4><p>Laju pencuplikan ADC harus cukup tinggi (<code>≥ 500–1.000 SPS</code>) agar puncak gaya sesaat saat sampel patah tidak terlewat (Alciatore &amp; Histand, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Uji cabut terminal kabel dengan target gaya <code>50 N</code>. 2. Pilih sel <code>100 N</code> dengan sampling <code>1.000 Hz</code> dan mode <em>Peak Hold</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memakai indikator timbangan lambat (<code>10 Hz</code>) pada uji patah getas sering mencatat nilai puncak 20–30% lebih rendah dari sebenarnya. Latihan: sebutkan manfaat menggabungkan kurva gaya dan sensor perpindahan pada rig uji pegas.</p>
+  <h4>Batas Cakupan</h4><p>Jembatan menuju rig UTM Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menunjang evaluasi fatigue Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menguji gaya cabut kecil <code>5 N</code> memakai load cell kapasitas <code>500 N</code>.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai drift suhu dan kompensasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian contoh penerapan gagasan drift suhu dan kompensasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil drift suhu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai drift suhu dalam contoh penerapan gagasan drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: drift suhu dan kompensasi dipahami mengikuti pakem kelompok Sensor dan Aktuator — RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Unsur istilah yang menyusunnya (drift suhu; kompensasi) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan drift suhu dan kompensasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada drift suhu dan kompensasi bertumpu pada pakem kelompok ini: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal drift suhu dan kompensasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan drift suhu dan kompensasi diambil kasus yang memuat drift suhu, lalu drift suhu dan kompensasi dikerjakan mengikuti pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data drift suhu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga drift suhu dan kompensasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan drift suhu dan kompensasi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan drift suhu dan kompensasi untuk dipakai pada bab berikutnya, "Bukti dan data mengenai indikasi dan transmisi". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan drift suhu dan kompensasi dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Bukti dan data mengenai indikasi dan transmisi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme indikasi dan transmisi langkah demi langkah; Penerapan indikasi dan transmisi pada kasus nyata; Salah tafsir yang lazim mengenai indikasi dan transmisi; Teknik pengukuran yang terkait dengan indikasi dan transmisi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai indikasi dan transmisi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Pengukuran Torsi: Shaft Torque Meter dan Torsi Reaktif</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas pengukuran momen puntir baik pada poros berputar maupun stator diam.</p>
   <details>
-  <summary><h3>A. Mekanisme indikasi dan transmisi langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Penempatan Strain Gauge 45° pada Poros Puntir</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memaksimalkan sensitivitas geser puntir murni sambil menolak gangguan lentur dan tarikan aksial.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian bukti dan data mengenai indikasi dan transmisi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil indikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme indikasi dalam bukti dan data mengenai indikasi dan transmisi</li>
-    <li>Pokok transmisi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: indikasi dan transmisi dipahami mengikuti pakem kelompok Sensor dan Aktuator — LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Pembaca dikenalkan pada kosakata pokoknya — indikasi; transmisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai indikasi dan transmisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada indikasi dan transmisi bertumpu pada pakem kelompok ini: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal indikasi dan transmisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai indikasi dan transmisi diambil kasus yang memuat indikasi, lalu indikasi dan transmisi dikerjakan mengikuti pakem strain gauge: faktor gauge ±2 untuk foil logam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data indikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga indikasi dan transmisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai indikasi dan transmisi. Ruang subbab berikutnya ("Penerapan indikasi dan transmisi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, indikasi dan transmisi meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai indikasi dan transmisi. Ke depan, hasilnya diteruskan ke "Penerapan indikasi dan transmisi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai indikasi dan transmisi dengan pakem servo berumpan-balik tertutup; stepper umumnya terbuka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada indikasi dan transmisi, kekeliruan khas pembaca adalah tertukar antara indikasi dan transmisi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memaksimalkan sensitivitas geser puntir murni sambil menolak gangguan lentur dan tarikan aksial.</p>
+  <h4>Poin bahasan</h4><p>Puntiran murni menciptakan tegangan tarik dan tekan utama pada sudut <strong>±45°</strong> terhadap sumbu poros. Memasang empat gauge pada sudut ±45° membentuk jembatan penuh berkepekaan 4× lipat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Regangan geser utama pada permukaan poros pejal diameter <code>d</code>: <code>ε_45 = (16 × T) / (π × d³ × G)</code>, dengan <code>G</code> modulus geser (Pa) (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Poros baja <code>G = 80 GPa</code>, <code>d = 0,04 m</code>, <code>T = 200 N·m</code>. 2. Hitung <code>ε_45 ≈ (3.200) / (π × 6,4×10⁻⁵ × 80×10⁹) ≈ 199 µε</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Semakin besar diameter poros untuk torsi yang sama, semakin kecil regangan yang timbul (sebanding <code>1/d³</code>), sehingga sensor torsi presisi sering memiliki bagian tengah yang diperkecil. Latihan: apa akibatnya jika satu gauge melenceng dari sudut 45°?</p>
+  <h4>Batas Cakupan</h4><p>Fisika dasar transduser torsi poros.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 2 dan Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menempelkan gauge sejajar sumbu poros (0°) untuk mengukur torsi murni.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan indikasi dan transmisi pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Slip-Ring versus Telemetri Nirkabel</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih teknik penyaluran eksitasi dan sinyal jembatan dari poros berputar ke instrumen diam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian bukti dan data mengenai indikasi dan transmisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok indikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan indikasi dalam bukti dan data mengenai indikasi dan transmisi</li>
-    <li>Pokok transmisi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dimensi hitung terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti indikasi dan transmisi sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Pembaca dikenalkan pada kosakata pokoknya — indikasi; transmisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai indikasi dan transmisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur indikasi dan transmisi diringkas oleh pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi indikasi dan transmisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus indikasi dari awal sampai akhir: rumusan soal, penerapan pakem servo berumpan-balik tertutup; stepper umumnya terbuka pada indikasi dan transmisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data indikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang indikasi dan transmisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai indikasi dan transmisi. Ruang subbab sebelumnya ("Mekanisme indikasi dan transmisi langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme indikasi dan transmisi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai indikasi dan transmisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil indikasi dan transmisi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada indikasi dan transmisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai indikasi dan transmisi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strain gauge: faktor gauge ±2 untuk foil logam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memilih teknik penyaluran eksitasi dan sinyal jembatan dari poros berputar ke instrumen diam.</p>
+  <h4>Poin bahasan</h4><p><strong>Slip-ring</strong> memakai cincin logam dan sikat geser (ekonomis, kecepatan sedang, perlu perawatan sikat). <strong>Telemetri nirkabel/induktif</strong> menyalurkan daya tanpa kontak dan mengirim data digital (tahan RPM tinggi dan bebas aus).</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas praktis slip-ring konvensional sekitar <code>3.000–5.000 RPM</code> sebelum derau gesekan dan panas sikat naik drastis (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Uji gearbox <code>1.000 RPM</code> → slip-ring masih ekonomis. 2. Uji turbo/spindle <code>15.000 RPM</code> → wajib telemetri nirkabel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Telemetri digital juga kebal terhadap percikan oli di ruang uji mesin otomotif. Latihan: sebutkan dua keuntungan perawatan sistem telemetri dibanding slip-ring.</p>
+  <h4>Batas Cakupan</h4><p>Pilihan teknologi transmisi putar.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan pada dinamometer Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Memakai slip-ring kecepatan rendah pada poros motor listrik 12.000 RPM.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai indikasi dan transmisi</h3></summary>
-
+  <summary><h3>C. Pengukuran Torsi Reaktif dengan Cradle Dynamometer</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengukur torsi motor tanpa sensor berputar dengan menimbang gaya pada lengan rangka stator.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian bukti dan data mengenai indikasi dan transmisi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil indikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai indikasi dalam bukti dan data mengenai indikasi dan transmisi</li>
-    <li>Pokok transmisi pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah indikasi dan transmisi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Unsur istilah yang menyusunnya (indikasi; transmisi) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai indikasi dan transmisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks indikasi dan transmisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada indikasi dan transmisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai indikasi dan transmisi yang memuat indikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada indikasi dan transmisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada indikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada indikasi dan transmisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai indikasi dan transmisi. Ruang subbab sebelumnya ("Penerapan indikasi dan transmisi pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan indikasi dan transmisi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan indikasi dan transmisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada indikasi dan transmisi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (karakteristik statis: linearitas, histeresis, resolusi, sensitivitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengukur torsi motor tanpa sensor berputar dengan menimbang gaya pada lengan rangka stator.</p>
+  <h4>Poin bahasan</h4><p>Torsi reaksi pada rangka stator motor yang ditumpu bantalan ayun sama besar dan berlawanan arah dengan torsi poros. Sebuah lengan sepanjang <code>r</code> yang menekan load cell S-beam statis langsung membaca torsi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Torsi reaktif <code>T = F × r</code> (N·m); contoh <code>r = 0,5 m</code> dan <code>F = 100 N</code> menghasilkan <code>T = 50 N·m</code> (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ukur panjang efektif lengan <code>r = 0,4 m</code>. 2. Nolkan beban awal berat lengan (<em>tare</em>). 3. Baca <code>F = 75 N</code> → <code>T = 30 N·m</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sistem torsi reaktif menghilangkan kebutuhan kopling presisi ganda dan perawatan sikat putar pada uji motor industri kecil-menengah. Latihan: mengapa load cell pada lengan reaktif harus dipasang memakai sendi tarik tegak lurus?</p>
+  <h4>Batas Cakupan</h4><p>Alternatif ekonomis pengukuran torsi.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan Bab 1 dan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Lupa melakukan <em>tare</em> terhadap berat lengan baja sebelum mencatat torsi skala kecil.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan indikasi dan transmisi</h3></summary>
-
+  <summary><h3>D. Perhitungan Daya Mekanis Poros dari Torsi dan RPM</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengubah bacaan torsi dan kecepatan putar menjadi daya mekanis aktual dalam watt atau kilowatt.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian bukti dan data mengenai indikasi dan transmisi. Pada akhir subbab, pembaca sanggup membedakan indikasi dari transmisi dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai indikasi dan transmisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan indikasi dalam bukti dan data mengenai indikasi dan transmisi</li>
-    <li>Pokok transmisi pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah indikasi dan transmisi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Pembaca dikenalkan pada kosakata pokoknya — indikasi; transmisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai indikasi dan transmisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks indikasi dan transmisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada indikasi dan transmisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai indikasi dan transmisi yang memuat indikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti diterapkan pada indikasi dan transmisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada indikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada indikasi dan transmisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai indikasi dan transmisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai indikasi dan transmisi") dan subbab berikutnya ("Sintesis sementara mengenai indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai indikasi dan transmisi" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai indikasi dan transmisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada indikasi dan transmisi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (karakteristik statis: linearitas, histeresis, resolusi, sensitivitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengubah bacaan torsi dan kecepatan putar menjadi daya mekanis aktual dalam watt atau kilowatt.</p>
+  <h4>Poin bahasan</h4><p>Menggabungkan torsi <code>T</code> dari torque meter dengan kecepatan putar <code>N</code> (RPM) dari tachometer atau encoder langsung memberi daya mekanis poros untuk menghitung efisiensi motor dan gearbox.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya poros <code>P = T × ω = (2π × N × T) / 60</code>, dengan <code>P</code> (W), <code>T</code> (N·m), dan <code>N</code> (RPM) (Alciatore &amp; Histand, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>T = 19,1 N·m</code>, <code>N = 1.500 RPM</code>. 2. <code>P = (2π × 1.500 × 19,1) / 60 ≈ 3.000 W</code> (<code>3,0 kW</code>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Membandingkan daya mekanis keluaran (<code>3,0 kW</code>) terhadap daya listrik masukan (<code>3,5 kW</code>) langsung memberi efisiensi motor <code>85,7%</code>. Latihan: hitung daya poros jika <code>T = 40 N·m</code> pada <code>3.000 RPM</code>.</p>
+  <h4>Batas Cakupan</h4><p>Output utama pengujian dinamometer.</p>
+  <h4>Keterkaitan</h4><p>Dipakai pada studi kasus Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan nilai <code>N</code> dalam RPM langsung ke rumus <code>P = T × N</code> tanpa dibagi konstanta <code>60/2π</code>.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai indikasi dan transmisi</h3></summary>
-
+  <summary><h3>E. Kopling Fleksibel Ganda dan Penyelarasan Poros</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mencegah gaya lentur atau geser poros mengotori hasil pembacaan sensor torsi <em>in-line</em>.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian bukti dan data mengenai indikasi dan transmisi. Pada akhir subbab, pembaca sanggup membedakan indikasi dari transmisi dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai indikasi dan transmisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai indikasi dalam bukti dan data mengenai indikasi dan transmisi</li>
-    <li>Pokok transmisi pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; kerangka kerja terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: indikasi dan transmisi dipahami mengikuti pakem kelompok Sensor dan Aktuator — encoder inkremental menghitung pulsa; absolut membaca kode posisi. Unsur istilah yang menyusunnya (indikasi; transmisi) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai indikasi dan transmisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada indikasi dan transmisi bertumpu pada pakem kelompok ini: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal indikasi dan transmisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai indikasi dan transmisi diambil kasus yang memuat indikasi, lalu indikasi dan transmisi dikerjakan mengikuti pakem servo berumpan-balik tertutup; stepper umumnya terbuka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data indikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga indikasi dan transmisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai indikasi dan transmisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan indikasi dan transmisi" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai indikasi dan transmisi untuk dipakai pada bab berikutnya, "Model teoretis untuk beban dinamis versus statis". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai indikasi dan transmisi dengan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mencegah gaya lentur atau geser poros mengotori hasil pembacaan sensor torsi <em>in-line</em>.</p>
+  <h4>Poin bahasan</h4><p>Sensor torsi <em>in-line</em> berputar harus diapit dua kopling fleksibel bebas kelonggaran (<em>zero-backlash disc/bellows coupling</em>) agar sedikit ketidaksejajaran sudut dan paralel tidak berubah menjadi beban parasit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penyelarasan awal (<em>alignment</em>) umumnya dibatasi <code>&lt; 0,05 mm</code> paralel dan <code>&lt; 0,1°</code> sudut sebelum uji beban (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pasang dial indicator pada poros. 2. Setel <em>shim</em> kaki motor hingga simpangan di bawah batas. 3. Kencangkan baut kopling sesuai torsi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kopling karet biasa yang memiliki kelonggaran (<em>backlash</em>) mengaburkan bacaan torsi bolak-balik dan mempercepat getaran resonansi. Latihan: sebutkan mengapa <em>double-flex coupling</em> lebih baik daripada <em>single-flex</em> pada torque meter?</p>
+  <h4>Batas Cakupan</h4><p>Kunci keakuratan instalasi poros.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 13 tentang beban samping.</p>
+  <h4>Kesalahan umum</h4><p>Membaut sensor torsi putar secara kaku langsung di antara dua poros tanpa kopling fleksibel.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Kompensasi Beban Aksial dan Bending pada Sensor Torsi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan bagaimana jembatan 45° menolak regangan bukan puntir pada poros industri nyata.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana jembatan 45° menolak regangan bukan puntir pada poros industri nyata.</p>
+  <h4>Poin bahasan</h4><p>Bila poros mendapat tarikan lurus (aksial), keempat gauge sudut 45° memanjang identik sehingga rasio jembatan tidak berubah. Bila poros melengkung, pasangan sisi atas dan bawah saling meniadakan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penolakan beban parasit (<em>crosstalk</em>) sensor torsi berkualitas umumnya ditekan hingga <code>&lt; 0,1%–0,2% FS</code> (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Beri gaya aksial murni tanpa puntiran. 2. Pastikan pergeseran bacaan torsi di bawah <code>0,2% FS</code>. 3. Catat bila melampaui batas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kualitas pemasangan dan presisi sudut foil saat pabrikasi menentukan seberapa baik penolakan crosstalk tercapai. Latihan: mengapa beban aksial murni bisa terbaca sebagai torsi bila sudut gauge melenceng?</p>
+  <h4>Batas Cakupan</h4><p>Verifikasi kualitas sensor multiaxial.</p>
+  <h4>Keterkaitan</h4><p>Menutup pembahasan teori torsi Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan batas beban aksial maksimum sensor torsi saat menguji pompa sentrifugal.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Model teoretis untuk beban dinamis versus statis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui penerapan beban dinamis versus statis pada kasus nyata; Pertanyaan terbuka terkait beban dinamis versus statis; Sejarah singkat pemahaman tentang beban dinamis versus statis; Teknik pengukuran yang terkait dengan beban dinamis versus statis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk beban dinamis versus statis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Kalibrasi Lapangan, Verifikasi, dan Penanganan Error</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyusun langkah kalibrasi praktis menggunakan anak timbang standar serta pelacakan gejala gangguan lapangan.</p>
   <details>
-  <summary><h3>A. Penerapan beban dinamis versus statis pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Prosedur Kalibrasi Zero, Span, dan Linearitas</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melakukan penyesuaian titik nol dan faktor penguatan secara tertelusur memakai anak timbang standar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban dinamis versus statis secara tepat dalam rangkaian model teoretis untuk beban dinamis versus statis. Pada akhir subbab, pembaca sanggup membedakan beban dinamis versus statis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk beban dinamis versus statis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan beban dinamis versus statis pada kasus nyata dalam model teoretis untuk beban dinamis versus statis</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah beban dinamis versus statis, dibaca persis dalam pakem kelompok Sensor dan Aktuator: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Unsur istilah yang menyusunnya (beban dinamis versus statis) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk beban dinamis versus statis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks beban dinamis versus statis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada beban dinamis versus statis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk beban dinamis versus statis yang memuat beban dinamis versus statis: diketahui dan ditanyakan ditulis lebih dulu, pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti diterapkan pada beban dinamis versus statis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada beban dinamis versus statis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada beban dinamis versus statis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk beban dinamis versus statis. Ruang subbab berikutnya ("Pertanyaan terbuka terkait beban dinamis versus statis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, beban dinamis versus statis meletakkan bekal bagi seluruh rangkaian model teoretis untuk beban dinamis versus statis. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait beban dinamis versus statis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem servo berumpan-balik tertutup; stepper umumnya terbuka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada beban dinamis versus statis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aktuator mengubah sinyal kendali menjadi gerak mekanik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Melakukan penyesuaian titik nol dan faktor penguatan secara tertelusur memakai anak timbang standar.</p>
+  <h4>Poin bahasan</h4><p>Kalibrasi dasar menetapkan dua titik acuan: <strong>Zero</strong> (platform kosong) dan <strong>Span</strong> (beban uji standar, idealnya <code>50%–100% E_max</code>), dilanjutkan verifikasi titik tengah untuk memeriksa linearitas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio koreksi span: <code>k_span = W_standar / W_terbaca</code>, dengan selisih sisa ditargetkan <code>≤ MPE</code> sistem (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Bersihkan platform dan jalankan <em>Zero</em>. 2. Naikkan anak timbang 500 kg. 3. Jalankan <em>Span</em>. 4. Cek kembali titik 0 kg, 250 kg, dan 500 kg.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kalibrasi hanya memakai satu beban kecil 10 kg untuk timbangan 1.000 kg berisiko memperbesar error puluhan kali lipat di ujung skala penuh. Latihan: mengapa beban uji dianjurkan di atas 50% E_max?</p>
+  <h4>Batas Cakupan</h4><p>Prosedur baku komisioning awal.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan audit berkala Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menyetel <em>Span</em> menggunakan karung bahan baku yang beratnya hanya diperkirakan saja.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait beban dinamis versus statis</h3></summary>
-
+  <summary><h3>B. Metode Kalibrasi Substitusi untuk Kapasitas Sangat Besar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengkalibrasi silo atau jembatan timbang 60 ton ketika anak timbang standar terbatas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban dinamis versus statis secara tepat dalam rangkaian model teoretis untuk beban dinamis versus statis. Pada akhir subbab, pembaca sanggup membedakan beban dinamis versus statis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk beban dinamis versus statis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait beban dinamis versus statis dalam model teoretis untuk beban dinamis versus statis</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; kerangka kerja terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti beban dinamis versus statis sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Istilah penyusunnya — beban dinamis versus statis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk beban dinamis versus statis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur beban dinamis versus statis diringkas oleh pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi beban dinamis versus statis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus beban dinamis versus statis dari awal sampai akhir: rumusan soal, penerapan pakem strain gauge: faktor gauge ±2 untuk foil logam pada beban dinamis versus statis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data beban dinamis versus statis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang beban dinamis versus statis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk beban dinamis versus statis. Ruang subbab sebelumnya ("Penerapan beban dinamis versus statis pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang beban dinamis versus statis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan beban dinamis versus statis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, beban dinamis versus statis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang beban dinamis versus statis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil beban dinamis versus statis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengkalibrasi silo atau jembatan timbang 60 ton ketika anak timbang standar terbatas.</p>
+  <h4>Poin bahasan</h4><p>Saat anak timbang tersertifikasi hanya tersedia 10 ton untuk jembatan 60 ton, digunakan <strong>metode substitusi</strong>: ukur 10 ton anak timbang, turunkan lalu ganti dengan material/truk sampai terbaca sama, kemudian naikkan kembali 10 ton di atasnya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Langkah ini membangun rentang uji bertahap hingga mendekati kapasitas penuh dengan mencatat ketidakpastian kumulatif (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Naikkan 10 t standar → catat. 2. Turunkan, ganti dengan beban truk <code>10 t</code> persis. 3. Tambah 10 t standar → uji <code>20 t</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penggunaan substitusi menghemat biaya sewa ratusan ton anak timbang tanpa mengorbankan verifikasi di titik beban atas. Latihan: sebutkan syarat utama beban substitusi (seperti truk berisi pasir) selama pengujian.</p>
+  <h4>Batas Cakupan</h4><p>Teknik praktis kalibrasi kapasitas besar.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan pada jembatan timbang Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Memakai cairan mudah menguap atau pasir basah tanpa memastikan berat beban substitusi tetap stabil.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang beban dinamis versus statis</h3></summary>
-
+  <summary><h3>C. Shunt Calibration (Kalibrasi Elektrikal Cepat)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memverifikasi penguatan amplifier dan jalur kabel menggunakan resistor paralel terukur tanpa beban fisik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban dinamis versus statis secara tepat dalam rangkaian model teoretis untuk beban dinamis versus statis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai beban dinamis versus statis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang beban dinamis versus statis dalam model teoretis untuk beban dinamis versus statis</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti beban dinamis versus statis sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Istilah penyusunnya — beban dinamis versus statis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk beban dinamis versus statis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur beban dinamis versus statis diringkas oleh pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi beban dinamis versus statis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus beban dinamis versus statis dari awal sampai akhir: rumusan soal, penerapan pakem strain gauge: faktor gauge ±2 untuk foil logam pada beban dinamis versus statis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data beban dinamis versus statis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang beban dinamis versus statis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk beban dinamis versus statis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait beban dinamis versus statis") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan beban dinamis versus statis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait beban dinamis versus statis" sebagai bekal masuk; tanpa bekal itu, beban dinamis versus statis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan beban dinamis versus statis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil beban dinamis versus statis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi penguatan amplifier dan jalur kabel menggunakan resistor paralel terukur tanpa beban fisik.</p>
+  <h4>Poin bahasan</h4><p><strong>Shunt calibration</strong> menghubungkan resistor presisi besar (misal <code>100 kΩ</code>) paralel ke salah satu lengan jembatan untuk mensimulasikan perubahan resistansi <code>ΔR</code> dan keluaran mV yang diketahui pasti.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perubahan resistansi efektif <code>ΔR / R = −R / (R + R_shunt)</code> (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Jembatan <code>R = 350 Ω</code>, <code>R_shunt = 100 kΩ</code>. 2. <code>ΔR/R ≈ −0,3488%</code> → setara beban sekitar <code>87,2%</code> untuk sel <code>2 mV/V</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Metode ini cepat memvalidasi amplifier dan kabel sebelum proses uji laboratorium, tetapi <strong>tidak</strong> menggantikan kalibrasi fisik anak timbang untuk mengecek kerusakan mekanis sel. Latihan: apa yang tidak dapat dideteksi oleh shunt calibration?</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan cepat kesehatan jalur elektronik.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 3 dan Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan shunt calibration sebagai pengganti sah sertifikat kalibrasi anak timbang resmi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan beban dinamis versus statis</h3></summary>
-
+  <summary><h3>D. Diagnosis Gejala Umum: Drift, Sudut Beda, dan Stuck</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memetakan gejala lapangan ke akar penyebab mekanis, kelembapan, atau pengawatan kabel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban dinamis versus statis secara tepat dalam rangkaian model teoretis untuk beban dinamis versus statis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil beban dinamis versus statis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan beban dinamis versus statis dalam model teoretis untuk beban dinamis versus statis</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti beban dinamis versus statis sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Pembaca dikenalkan pada kosakata pokoknya — beban dinamis versus statis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk beban dinamis versus statis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur beban dinamis versus statis diringkas oleh pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi beban dinamis versus statis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus beban dinamis versus statis dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada beban dinamis versus statis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data beban dinamis versus statis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang beban dinamis versus statis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk beban dinamis versus statis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang beban dinamis versus statis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam beban dinamis versus statis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang beban dinamis versus statis" sebagai bekal masuk; tanpa bekal itu, beban dinamis versus statis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam beban dinamis versus statis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem strain gauge: faktor gauge ±2 untuk foil logam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil beban dinamis versus statis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada beban dinamis versus statis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk beban dinamis versus statis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem servo berumpan-balik tertutup; stepper umumnya terbuka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memetakan gejala lapangan ke akar penyebab mekanis, kelembapan, atau pengawatan kabel.</p>
+  <h4>Poin bahasan</h4><p>Angka <strong>mengambang/drifting</strong> sering dipicu kelembapan di junction box/sel atau angin/panas lokal. <strong>Sudut berbeda</strong> menandakan kaki goyang (<em>soft foot</em>), kotoran terjepit, atau sel bengkok. <strong>Stuck</strong> menandakan kabel putus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Urutan pelacakan selalu dimulai dari pemeriksaan visual mekanis → cek listrik jembatan → cek indikator (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Sorot celah bawah meja dengan senter. 2. Pastikan nol benda tersangkut. 3. Lepas kabel satu per satu dan ukur <code>R_in/R_out</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Timbangan lantai 1 ton yang meleset −120 kg hanya di sudut kanan ternyata disebabkan balok kayu tipis terselip di bawah plat sudut tersebut. Latihan: sebutkan kemungkinan penyebab angka melonjak liar hanya saat pengaduk dekat dinyalakan.</p>
+  <h4>Batas Cakupan</h4><p>Alur pemecahan masalah sistematis.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 5 dan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mengganti indikator mahal sebelum memeriksa celah bawah platform dan kondisi kabel.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam beban dinamis versus statis</h3></summary>
-
+  <summary><h3>E. Pencegahan Kerusakan Akibat Pengelasan, Petir, dan Air</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melindungi jembatan Wheatstone dari lonjakan arus ratusan ampere saat perbaikan struktur logam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban dinamis versus statis secara tepat dalam rangkaian model teoretis untuk beban dinamis versus statis. Pada akhir subbab, pembaca sanggup membedakan beban dinamis versus statis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk beban dinamis versus statis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam beban dinamis versus statis dalam model teoretis untuk beban dinamis versus statis</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: beban dinamis versus statis dipahami mengikuti pakem kelompok Sensor dan Aktuator — karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Istilah penyusunnya — beban dinamis versus statis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk beban dinamis versus statis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada beban dinamis versus statis bertumpu pada pakem kelompok ini: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal beban dinamis versus statis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk beban dinamis versus statis diambil kasus yang memuat beban dinamis versus statis, lalu beban dinamis versus statis dikerjakan mengikuti pakem strain gauge: faktor gauge ±2 untuk foil logam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data beban dinamis versus statis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga beban dinamis versus statis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk beban dinamis versus statis. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan beban dinamis versus statis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan beban dinamis versus statis" sebagai bekal masuk; tanpa bekal itu, beban dinamis versus statis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk beban dinamis versus statis untuk dipakai pada bab berikutnya, "Mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan model teoretis untuk beban dinamis versus statis dengan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melindungi jembatan Wheatstone dari lonjakan arus ratusan ampere saat perbaikan struktur logam.</p>
+  <h4>Poin bahasan</h4><p>Arus las listrik yang melintas di dalam bodi load cell langsung melelehkan jalur foil dalam sepersekian detik. Wajib pasang klem ground las tepat di sisi benda yang dilas atau lepas sel / pasang <em>dummy block</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Proteksi surja (<em>surge arrestor</em>) di junction box dan grounding terpusat melindungi jembatan luar ruang dari induksi petir (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Lepas konektor sel sebelum las. 2. Pasang jumper tembaga besar memintas bodi sel. 3. Jepit klem ground sedekat mungkin dengan titik las.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada proyek silo baru, seluruh sel asli baru dipasang setelah seluruh pekerjaan pengelasan struktur tuntas 100%. Latihan: mengapa menjepit klem massa las jauh di lantai berbahaya bagi keempat load cell?</p>
+  <h4>Batas Cakupan</h4><p>Perlindungan keandalan jangka panjang.</p>
+  <h4>Keterkaitan</h4><p>Diperkuat oleh K3 Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengelas kaki rangka tangki saat load cell masih terpasang dan kabel masih terhubung ke indikator.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui besaran penentu dan hubungan dasar pengukuran torsi: shaft torque meter berbasis strain gauge; Bukti, data, dan contoh pendukung pengukuran torsi: shaft torque meter berbasis strain gauge; Pertanyaan terbuka terkait pengukuran torsi: shaft torque meter berbasis strain gauge; Sejarah singkat pemahaman tentang pengukuran torsi: shaft torque meter berbasis strain gauge. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Standar OIML R 60:2021 dan Klasifikasi Metrologi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan klasifikasi akurasi, batasan error gabungan, dan penandaan resmi load cell berdasarkan OIML R 60:2021.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pengukuran torsi: shaft torque meter berbasis strain gauge</h3></summary>
-
+  <summary><h3>A. Kelas Akurasi A, B, C, dan D dalam OIML R 60:2021</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengelompokkan kelas akurasi load cell berdasarkan jumlah interval verifikasi maksimum (<code>n_LC</code>).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengukuran torsi: shaft torque meter berbasis strain gauge dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Pokok hubungan dasar pengukuran torsi: shaft torque meter berbasis strain gauge pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengukuran torsi: shaft torque meter berbasis strain gauge sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Pembaca dikenalkan pada kosakata pokoknya — pengukuran torsi: shaft torque meter berbasis strain gauge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengukuran torsi: shaft torque meter berbasis strain gauge diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengukuran torsi: shaft torque meter berbasis strain gauge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengukuran torsi: shaft torque meter berbasis strain gauge dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada pengukuran torsi: shaft torque meter berbasis strain gauge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengukuran torsi: shaft torque meter berbasis strain gauge yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengukuran torsi: shaft torque meter berbasis strain gauge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung pengukuran torsi: shaft torque meter berbasis strain gauge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengukuran torsi: shaft torque meter berbasis strain gauge meletakkan bekal bagi seluruh rangkaian mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pengukuran torsi: shaft torque meter berbasis strain gauge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengukuran torsi: shaft torque meter berbasis strain gauge sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengukuran torsi: shaft torque meter berbasis strain gauge rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengelompokkan kelas akurasi load cell berdasarkan jumlah interval verifikasi maksimum (<code>n_LC</code>).</p>
+  <h4>Poin bahasan</h4><p>OIML R 60:2021 membagi kelas akurasi <strong>A, B, C, dan D</strong>. Kelas <strong>C</strong> (umumnya C3 = 3.000 interval hingga C6 = 6.000 interval) menjadi standar industri dan perdagangan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Semakin tinggi <code>n_LC</code>, semakin sempit amplop kesalahan maksimum yang diizinkan (<em>Maximum Permissible Error</em>, MPE) (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ambil sel kelas C3 berkapasitas <code>3.000 kg</code>. 2. Interval verifikasi <code>e = 3.000 / 3.000 = 1,0 kg</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jembatan timbang komersial memakai sertifikat OIML C3 atau C4 agar lolos tera ulang metrologi. Latihan: sebutkan perbedaan aplikasi antara kelas C3 dan D1.</p>
+  <h4>Batas Cakupan</h4><p>Rujukan normatif spesifikasi pengadaan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 1 tentang resolusi tampilan.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kelas C3 berarti akurasi absolut ±3% dari kapasitas maksimum.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung pengukuran torsi: shaft torque meter berbasis strain gauge</h3></summary>
-
+  <summary><h3>B. Error Gabungan (Combined Error) dan Faktor Fraksi p_LC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menilai gabungan non-linearitas, histeresis, dan efek suhu terhadap amplop toleransi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengukuran torsi: shaft torque meter berbasis strain gauge tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pengukuran torsi: shaft torque meter berbasis strain gauge pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengukuran torsi: shaft torque meter berbasis strain gauge sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Istilah penyusunnya — pengukuran torsi: shaft torque meter berbasis strain gauge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengukuran torsi: shaft torque meter berbasis strain gauge diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengukuran torsi: shaft torque meter berbasis strain gauge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengukuran torsi: shaft torque meter berbasis strain gauge dari awal sampai akhir: rumusan soal, penerapan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi pada pengukuran torsi: shaft torque meter berbasis strain gauge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengukuran torsi: shaft torque meter berbasis strain gauge yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengukuran torsi: shaft torque meter berbasis strain gauge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pengukuran torsi: shaft torque meter berbasis strain gauge") dan subbab berikutnya ("Pertanyaan terbuka terkait pengukuran torsi: shaft torque meter berbasis strain gauge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pengukuran torsi: shaft torque meter berbasis strain gauge" sebagai bekal masuk; tanpa bekal itu, pengukuran torsi: shaft torque meter berbasis strain gauge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pengukuran torsi: shaft torque meter berbasis strain gauge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengukuran torsi: shaft torque meter berbasis strain gauge sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menilai gabungan non-linearitas, histeresis, dan efek suhu terhadap amplop toleransi.</p>
+  <h4>Poin bahasan</h4><p>Amplop toleransi OIML mengalikan MPE sistem dengan faktor pecahan <strong>p_LC</strong> (tipikal <code>0,7</code> untuk load cell agar tersisa margin bagi indikator dan mekanika).</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas error gabungan sel dinyatakan sebagai <code>p_LC × MPE</code>; pada kelas C3 tipikal di dalam <code>±0,02%–0,03% FS</code> (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan kelas C3 dan <code>p_LC = 0,7</code>. 2. Ukur error naik-turun di −10 °C, +20 °C, +40 °C. 3. Pastikan semua titik tetap dalam amplop.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kurva <em>combined error</em> yang berada jauh di dalam amplop MPE menjamin margin keamanan produksi massal. Latihan: mengapa <code>p_LC</code> tidak ditetapkan <code>1,0</code> pada timbangan lengkap?</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi batas akurasi terpadu.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan metrik Bab 1 ke uji sertifikasi.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan langsung linearitas, histeresis, dan creep tanpa metode statistik RSS.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait pengukuran torsi: shaft torque meter berbasis strain gauge</h3></summary>
-
+  <summary><h3>C. Creep dan Minimum Dead Load Output Return (MDLOR)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan pergeseran sinyal saat beban diam lama dengan kemampuan kembali ke nol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengukuran torsi: shaft torque meter berbasis strain gauge tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pengukuran torsi: shaft torque meter berbasis strain gauge dalam mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengukuran torsi: shaft torque meter berbasis strain gauge, dibaca persis dalam pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Istilah penyusunnya — pengukuran torsi: shaft torque meter berbasis strain gauge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengukuran torsi: shaft torque meter berbasis strain gauge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengukuran torsi: shaft torque meter berbasis strain gauge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge yang memuat pengukuran torsi: shaft torque meter berbasis strain gauge: diketahui dan ditanyakan ditulis lebih dulu, pakem servo berumpan-balik tertutup; stepper umumnya terbuka diterapkan pada pengukuran torsi: shaft torque meter berbasis strain gauge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengukuran torsi: shaft torque meter berbasis strain gauge diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengukuran torsi: shaft torque meter berbasis strain gauge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pengukuran torsi: shaft torque meter berbasis strain gauge") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pengukuran torsi: shaft torque meter berbasis strain gauge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pengukuran torsi: shaft torque meter berbasis strain gauge" sebagai bekal masuk; tanpa bekal itu, pengukuran torsi: shaft torque meter berbasis strain gauge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pengukuran torsi: shaft torque meter berbasis strain gauge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan pergeseran sinyal saat beban diam lama dengan kemampuan kembali ke nol.</p>
+  <h4>Poin bahasan</h4><p><strong>Creep</strong> adalah perubahan keluaran sepanjang waktu ketika beban konstan dipertahankan (uji 30 menit). <strong>MDLOR</strong> mengukur selisih bacaan nol sebelum dan tepat setelah beban maksimum diangkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>OIML R 60:2021 membatasi perubahan creep 30 menit dan rentang 20–30 menit agar tidak melampaui fraksi ketat <code>e</code> (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Beri beban penuh selama 30 menit. 2. Catat deviasi tiap 5 menit. 3. Angkat beban dan catat selisih nol (<em>MDLOR</em>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Silo pengisian lambat sangat sensitif terhadap creep karena beban diam berjam-jam. Latihan: mengapa pembacaan nol MDLOR harus dicatat dalam waktu singkat usai beban dilepas?</p>
+  <h4>Batas Cakupan</h4><p>Penilaian kestabilan jangka pendek beban statis.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembahasan suhu Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira perubahan angka silo setelah 4 jam penuh pasti akibat kebocoran katup.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang pengukuran torsi: shaft torque meter berbasis strain gauge</h3></summary>
-
+  <summary><h3>D. Kapasitas Minimum E_min, v_min, dan Rasio Y</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memastikan resolusi internal sel mencukupi pembagian skala indikator yang diinginkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge. Pada akhir subbab, pembaca sanggup membedakan pengukuran torsi: shaft torque meter berbasis strain gauge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pengukuran torsi: shaft torque meter berbasis strain gauge dalam mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengukuran torsi: shaft torque meter berbasis strain gauge dipahami mengikuti pakem kelompok Sensor dan Aktuator — strain gauge: faktor gauge ±2 untuk foil logam. Unsur istilah yang menyusunnya (pengukuran torsi: shaft torque meter berbasis strain gauge) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengukuran torsi: shaft torque meter berbasis strain gauge bertumpu pada pakem kelompok ini: servo berumpan-balik tertutup; stepper umumnya terbuka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengukuran torsi: shaft torque meter berbasis strain gauge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge diambil kasus yang memuat pengukuran torsi: shaft torque meter berbasis strain gauge, lalu pengukuran torsi: shaft torque meter berbasis strain gauge dikerjakan mengikuti pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengukuran torsi: shaft torque meter berbasis strain gauge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengukuran torsi: shaft torque meter berbasis strain gauge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pengukuran torsi: shaft torque meter berbasis strain gauge") dan subbab berikutnya ("Sintesis sementara mengenai pengukuran torsi: shaft torque meter berbasis strain gauge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pengukuran torsi: shaft torque meter berbasis strain gauge" sebagai bekal masuk; tanpa bekal itu, pengukuran torsi: shaft torque meter berbasis strain gauge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pengukuran torsi: shaft torque meter berbasis strain gauge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge dengan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memastikan resolusi internal sel mencukupi pembagian skala indikator yang diinginkan.</p>
+  <h4>Poin bahasan</h4><p><strong>v_min</strong> adalah interval verifikasi minimum yang mampu diukur akurat. <strong>Rasio Y</strong> (<code>= E_max / v_min</code>) memudahkan perbandingan cepat resolusi internal antar model sel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat kecocokan multi-sel: <code>v_min ≤ e × √N</code>, dengan <code>N</code> jumlah sel paralel (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Platform 4 sel (<code>N = 4</code>), interval diinginkan <code>e = 0,5 kg</code>. 2. Batas <code>v_min ≤ 0,5 × 2 = 1,0 kg</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memilih sel kapasitas terlalu besar menghasilkan <code>v_min</code> lebih besar dari batas <code>e</code> sehingga gagal verifikasi metrologi. Latihan: hitung <code>v_min</code> maksimum untuk 4 sel dengan <code>e = 0,2 kg</code>.</p>
+  <h4>Batas Cakupan</h4><p>Pencocokan kapasitas sel dengan indikator.</p>
+  <h4>Keterkaitan</h4><p>Menunjang matriks seleksi Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Memilih sel 5× lebih besar dari kebutuhan tanpa mengecek batas <code>v_min</code>.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai pengukuran torsi: shaft torque meter berbasis strain gauge</h3></summary>
-
+  <summary><h3>E. Penandaan Fisik, Kode Kelembapan (NH/CH/SH), dan Sertifikat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memverifikasi kecocokan kode lingkungan dan nomor seri saat menerima kiriman unit baru.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengukuran torsi: shaft torque meter berbasis strain gauge secara tepat dalam rangkaian mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengukuran torsi: shaft torque meter berbasis strain gauge dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pengukuran torsi: shaft torque meter berbasis strain gauge dalam mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengukuran torsi: shaft torque meter berbasis strain gauge dipahami mengikuti pakem kelompok Sensor dan Aktuator — strain gauge: faktor gauge ±2 untuk foil logam. Pembaca dikenalkan pada kosakata pokoknya — pengukuran torsi: shaft torque meter berbasis strain gauge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengukuran torsi: shaft torque meter berbasis strain gauge bertumpu pada pakem kelompok ini: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengukuran torsi: shaft torque meter berbasis strain gauge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge diambil kasus yang memuat pengukuran torsi: shaft torque meter berbasis strain gauge, lalu pengukuran torsi: shaft torque meter berbasis strain gauge dikerjakan mengikuti pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengukuran torsi: shaft torque meter berbasis strain gauge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengukuran torsi: shaft torque meter berbasis strain gauge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pengukuran torsi: shaft torque meter berbasis strain gauge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pengukuran torsi: shaft torque meter berbasis strain gauge" sebagai bekal masuk; tanpa bekal itu, pengukuran torsi: shaft torque meter berbasis strain gauge kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge untuk dipakai pada bab berikutnya, "Studi kasus: drift suhu dan kompensasi pada sistem nyata". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik pengukuran torsi: shaft torque meter berbasis strain gauge dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi kecocokan kode lingkungan dan nomor seri saat menerima kiriman unit baru.</p>
+  <h4>Poin bahasan</h4><p>Label OIML memuat kelas, kapasitas, <code>v_min</code>, rasio <code>Y</code>, kode kelembapan (<strong>NH</strong> kering, <strong>CH</strong> lembap siklik, <strong>SH</strong> lembap stabil), serta rentang suhu terkompensasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemakaian sel kode <code>NH</code> di ruang cuci bertekanan melanggar batas sertifikat lingkungan metrologi (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Baca label: <code>C3 | Emax 500 kg | Y=10000 | CH | IP68</code>. 2. Cocokkan nomor seri dengan lembar uji pabrik (<em>test certificate</em>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengecekan kode <code>CH</code> saat penerimaan barang mencegah kegagalan isolasi pada pabrik makanan basah. Latihan: apa makna nilai <code>Y = 10.000</code> pada label?</p>
+  <h4>Batas Cakupan</h4><p>Kepatuhan pengadaan instrumen resmi.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan perlindungan IP Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memasang sel kode <code>NH</code> di luar ruang tanpa atap pelindung.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Studi kasus: drift suhu dan kompensasi pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme drift suhu dan kompensasi langkah demi langkah; Bukti, data, dan contoh pendukung drift suhu dan kompensasi; Penerapan drift suhu dan kompensasi pada kasus nyata; Pertanyaan terbuka terkait drift suhu dan kompensasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: drift suhu dan kompensasi pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Respons Dinamis, Redaman, dan Peredaman Getaran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas perilaku load cell saat menerima beban cepat, konveyor berjalan, dan getaran lantai.</p>
   <details>
-  <summary><h3>A. Mekanisme drift suhu dan kompensasi langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Model Massa–Pegas dan Frekuensi Alami Sistem Timbang</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung frekuensi alami mekanis yang membatasi kecepatan penimbangan dinamis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian studi kasus: drift suhu dan kompensasi pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok drift suhu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme drift suhu dalam studi kasus: drift suhu dan kompensasi pada sistem nyata</li>
-    <li>Pokok kompensasi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah drift suhu dan kompensasi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — drift suhu; kompensasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: drift suhu dan kompensasi pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks drift suhu dan kompensasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada drift suhu dan kompensasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: drift suhu dan kompensasi pada sistem nyata yang memuat drift suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem servo berumpan-balik tertutup; stepper umumnya terbuka diterapkan pada drift suhu dan kompensasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada drift suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada drift suhu dan kompensasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: drift suhu dan kompensasi pada sistem nyata. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, drift suhu dan kompensasi meletakkan bekal bagi seluruh rangkaian studi kasus: drift suhu dan kompensasi pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada drift suhu dan kompensasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strain gauge: faktor gauge ±2 untuk foil logam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung frekuensi alami mekanis yang membatasi kecepatan penimbangan dinamis.</p>
+  <h4>Poin bahasan</h4><p>Elemen pegas load cell memiliki kekakuan tinggi <code>k</code> (defleksi penuh hanya <code>0,1–0,5 mm</code>). Bersama massa meja dan beban (<code>m</code>), terbentuk frekuensi alami <code>f_n</code>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan: <code>f_n = (1 / 2π) × √(k / m)</code>, sehingga beban makin berat selalu menurunkan <code>f_n</code> (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>k = 4,9×10⁶ N/m</code>, massa total <code>m = 20 kg</code>. 2. <code>f_n = (1 / 6,283) × √(245.000) ≈ 78,8 Hz</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Checkweigher cepat butuh <code>f_n</code> tinggi agar osilasi berhenti dalam hitungan milidetik. Latihan: apa dampak menebalkan pelat meja baja berlebihan terhadap <code>f_n</code>?</p>
+  <h4>Batas Cakupan</h4><p>Analisis kecepatan respons mekanis.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembahasan checkweigher Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menambah beban mati meja baja berat tanpa menghitung penurunan frekuensi alami.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>B. Waktu Stabilisasi (Settling Time) dan Redaman</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menilai lama waktu osilasi pasca-benturan benda sebelum angka masuk pita stabil ±2%.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian studi kasus: drift suhu dan kompensasi pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan drift suhu dari kompensasi dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: drift suhu dan kompensasi pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: drift suhu dan kompensasi pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung drift suhu pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah drift suhu dan kompensasi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — drift suhu; kompensasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: drift suhu dan kompensasi pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks drift suhu dan kompensasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada drift suhu dan kompensasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: drift suhu dan kompensasi pada sistem nyata yang memuat drift suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada drift suhu dan kompensasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada drift suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada drift suhu dan kompensasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: drift suhu dan kompensasi pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme drift suhu dan kompensasi langkah demi langkah") dan subbab berikutnya ("Penerapan drift suhu dan kompensasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme drift suhu dan kompensasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan drift suhu dan kompensasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menilai lama waktu osilasi pasca-benturan benda sebelum angka masuk pita stabil ±2%.</p>
+  <h4>Poin bahasan</h4><p>Logam pegas polos beredaman kecil (<code>ζ ≈ 0,01–0,05</code>), sehingga getaran benturan membutuhkan waktu lama untuk mereda tanpa peredam luar atau filter digital.</p>
+  <h4>Definisi &amp; notasi</h4><p>Waktu settling orde dua <code>t_s ≈ 4 / (ζ × ω_n)</code> untuk pita toleransi 2% (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>ω_n = 2π × 50 = 314 rad/s</code>, <code>ζ = 0,05</code>. 2. <code>t_s ≈ 4 / (15,7) ≈ 0,255 s</code> (<code>255 ms</code>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Mesin timbang farmasi sering menambah peredam fluida tipis atau elastomer terkendali agar settling lebih singkat. Latihan: mengapa redaman berlebihan (<code>ζ lebih dari 1</code>) justru memperlambat pembacaan?</p>
+  <h4>Batas Cakupan</h4><p>Optimalisasi kecepatan siklus produksi.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke filter digital berikut.</p>
+  <h4>Kesalahan umum</h4><p>Memasang bantalan karet lunak tebal di bawah meja checkweigher hingga mengayun lambat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan drift suhu dan kompensasi pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Filter Digital: Low-Pass, Moving Average, dan Notch</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih algoritma penyaring sinyal yang menekan getaran mesin tanpa memperlambat siklus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian studi kasus: drift suhu dan kompensasi pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok drift suhu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan drift suhu dalam studi kasus: drift suhu dan kompensasi pada sistem nyata</li>
-    <li>Pokok kompensasi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: drift suhu dan kompensasi dipahami mengikuti pakem kelompok Sensor dan Aktuator — RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — drift suhu; kompensasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: drift suhu dan kompensasi pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada drift suhu dan kompensasi bertumpu pada pakem kelompok ini: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal drift suhu dan kompensasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: drift suhu dan kompensasi pada sistem nyata diambil kasus yang memuat drift suhu, lalu drift suhu dan kompensasi dikerjakan mengikuti pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data drift suhu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga drift suhu dan kompensasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: drift suhu dan kompensasi pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung drift suhu dan kompensasi") dan subbab berikutnya ("Pertanyaan terbuka terkait drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan studi kasus: drift suhu dan kompensasi pada sistem nyata dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada drift suhu dan kompensasi, kekeliruan khas pembaca adalah tertukar antara drift suhu dan kompensasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memilih algoritma penyaring sinyal yang menekan getaran mesin tanpa memperlambat siklus.</p>
+  <h4>Poin bahasan</h4><p><strong>Low-pass</strong> memangkas frekuensi di atas titik potong <code>f_c</code>. <strong>Moving average</strong> merata-ratakan <code>N</code> sampel terakhir. <strong>Notch</strong> memotong satu frekuensi sempit spesifik (misal dengungan 50 Hz atau motor 25 Hz).</p>
+  <h4>Definisi &amp; notasi</h4><p>Filter anti-aliasing analog wajib dipasang sebelum ADC dengan titik potong di bawah <code>f_s / 2</code> (Nyquist) (Alciatore &amp; Histand, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Laju sampling <code>400 Hz</code>, getaran motor <code>1.500 RPM</code> (<code>25 Hz</code>). 2. Pasang <em>notch filter</em> di <code>25 Hz</code> agar respons tetap gesit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kombinasi notch 25 Hz + low-pass ringan memangkas jeda tampilan jauh lebih baik dibanding moving average panjang. Latihan: sebutkan dampak negatif moving average 100 titik pada pengisian otomatis.</p>
+  <h4>Batas Cakupan</h4><p>Pemrosesan sinyal sistem timbang dinamis.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pengondisi sinyal Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Memasang filter perangkat lunak ekstrem untuk menutupi baut meja yang longgar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>D. Isolasi Getaran Lantai dan Rasio Frekuensi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memutus jalur rambatan getaran dari kompresor, mesin pres, atau lalu lintas forklift.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian studi kasus: drift suhu dan kompensasi pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai drift suhu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait drift suhu dalam studi kasus: drift suhu dan kompensasi pada sistem nyata</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah drift suhu dan kompensasi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — drift suhu; kompensasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: drift suhu dan kompensasi pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks drift suhu dan kompensasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada drift suhu dan kompensasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: drift suhu dan kompensasi pada sistem nyata yang memuat drift suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi diterapkan pada drift suhu dan kompensasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada drift suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada drift suhu dan kompensasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: drift suhu dan kompensasi pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan drift suhu dan kompensasi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan drift suhu dan kompensasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memutus jalur rambatan getaran dari kompresor, mesin pres, atau lalu lintas forklift.</p>
+  <h4>Poin bahasan</h4><p>Isolator getar baru efektif meredam gangguan ketika rasio frekuensi gangguan terhadap frekuensi alami dudukan melampaui <code>√2</code> (<code>≈ 1,41</code>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Transmisibilitas getaran turun di bawah 1 jika <code>f_gangguan / f_n lebih dari √2</code> (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Gangguan lantai <code>20 Hz</code>. 2. Pilih dudukan isolator ber-<code>f_n ≈ 5 Hz</code> → rasio <code>4:1</code> (isolasi sangat efektif).</p>
+  <h4>Contoh &amp; latihan</h4><p>Timbangan laboratorium diletakkan di atas blok granit berat dengan kaki elastomer terpisah dari rangka meja kerja. Latihan: mengapa menempelkan timbangan kecil langsung ke rangka konveyor besar memicu error?</p>
+  <h4>Batas Cakupan</h4><p>Desain isolasi mekanis area kerja.</p>
+  <h4>Keterkaitan</h4><p>Dilanjutkan ke mounting Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Memakai karet tipis keras sebagai satu-satunya peredam untuk getaran rendah 10 Hz.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>E. Sinkronisasi Jendela Ukur pada Checkweigher</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengatur waktu mulai dan akhir pencuplikan saat paket sepenuhnya bebas sentuhan luar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian studi kasus: drift suhu dan kompensasi pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok drift suhu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang drift suhu dalam studi kasus: drift suhu dan kompensasi pada sistem nyata</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: drift suhu dan kompensasi dipahami mengikuti pakem kelompok Sensor dan Aktuator — RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Unsur istilah yang menyusunnya (drift suhu; kompensasi) diurai lebih dulu, sebab kekeliruan pada studi kasus: drift suhu dan kompensasi pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada drift suhu dan kompensasi bertumpu pada pakem kelompok ini: strain gauge: faktor gauge ±2 untuk foil logam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal drift suhu dan kompensasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: drift suhu dan kompensasi pada sistem nyata diambil kasus yang memuat drift suhu, lalu drift suhu dan kompensasi dikerjakan mengikuti pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data drift suhu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga drift suhu dan kompensasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: drift suhu dan kompensasi pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait drift suhu dan kompensasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan studi kasus: drift suhu dan kompensasi pada sistem nyata dengan pakem servo berumpan-balik tertutup; stepper umumnya terbuka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengatur waktu mulai dan akhir pencuplikan saat paket sepenuhnya bebas sentuhan luar.</p>
+  <h4>Poin bahasan</h4><p>Sensor fotolistrik memicu timer tunda hingga paket lepas penuh dari sabuk pengumpan. Nilai berat dirata-ratakan hanya di dalam jendela bebas sentuhan tersebut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Panjang jendela bruto <code>t_ukur = (L_meja − L_paket) / v_sabuk</code> (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>L_meja = 0,5 m</code>, <code>L_paket = 0,2 m</code>, <code>v_sabuk = 1,0 m/s</code>. 2. Ruang bebas <code>0,3 m</code> → waktu <code>300 ms</code> sebelum dikurangi settling.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat mengganti kemasan lebih panjang, turunkan kecepatan sabuk agar jendela ukur bersih tidak habis oleh osilasi awal. Latihan: hitung waktu bruto bila <code>L_meja = 0,6 m</code>, <code>L_paket = 0,3 m</code>, <code>v_sabuk = 1,5 m/s</code>.</p>
+  <h4>Batas Cakupan</h4><p>Pengaturan timing akuisisi konveyor.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan pada studi kasus Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Merekam sampel berat sejak ujung depan kotak baru menyentuh tepi meja timbang.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan drift suhu dan kompensasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian studi kasus: drift suhu dan kompensasi pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok drift suhu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan drift suhu dalam studi kasus: drift suhu dan kompensasi pada sistem nyata</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; kerangka kerja terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah drift suhu dan kompensasi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Pembaca dikenalkan pada kosakata pokoknya — drift suhu; kompensasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: drift suhu dan kompensasi pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks drift suhu dan kompensasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada drift suhu dan kompensasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: drift suhu dan kompensasi pada sistem nyata yang memuat drift suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi diterapkan pada drift suhu dan kompensasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada drift suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada drift suhu dan kompensasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: drift suhu dan kompensasi pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: drift suhu dan kompensasi pada sistem nyata untuk dipakai pada bab berikutnya, "Bukti dan data mengenai beban dinamis versus statis". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada drift suhu dan kompensasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (servo berumpan-balik tertutup; stepper umumnya terbuka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Bukti dan data mengenai beban dinamis versus statis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme beban dinamis versus statis langkah demi langkah; Penerapan beban dinamis versus statis pada kasus nyata; Salah tafsir yang lazim mengenai beban dinamis versus statis; Pertanyaan terbuka terkait beban dinamis versus statis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai beban dinamis versus statis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Arsitektur Load Cell Digital dan Integrasi PLC</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas transisi dari sinyal analog mV/V menuju load cell digital berprosesor internal dan komunikasi fieldbus.</p>
   <details>
-  <summary><h3>A. Mekanisme beban dinamis versus statis langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Konversi ADC 24-Bit di Dalam Bodi Load Cell</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memahami keunggulan digitalisasi langsung di dalam sel bersegel las terhadap derau kabel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban dinamis versus statis secara tepat dalam rangkaian bukti dan data mengenai beban dinamis versus statis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai beban dinamis versus statis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme beban dinamis versus statis langkah demi langkah dalam bukti dan data mengenai beban dinamis versus statis</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti beban dinamis versus statis sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Pembaca dikenalkan pada kosakata pokoknya — beban dinamis versus statis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai beban dinamis versus statis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur beban dinamis versus statis diringkas oleh pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi beban dinamis versus statis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus beban dinamis versus statis dari awal sampai akhir: rumusan soal, penerapan pakem servo berumpan-balik tertutup; stepper umumnya terbuka pada beban dinamis versus statis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data beban dinamis versus statis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang beban dinamis versus statis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai beban dinamis versus statis. Ruang subbab berikutnya ("Penerapan beban dinamis versus statis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, beban dinamis versus statis meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai beban dinamis versus statis. Ke depan, hasilnya diteruskan ke "Penerapan beban dinamis versus statis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil beban dinamis versus statis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada beban dinamis versus statis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai beban dinamis versus statis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strain gauge: faktor gauge ±2 untuk foil logam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memahami keunggulan digitalisasi langsung di dalam sel bersegel las terhadap derau kabel.</p>
+  <h4>Poin bahasan</h4><p>Pada <strong>load cell digital</strong>, penguat, ADC 24-bit Sigma-Delta, dan sensor suhu tertanam di dalam bodi kedap air. Kabel panjang hanya membawa paket data digital tahan gangguan.</p>
+  <h4>Definisi &amp; notasi</h4><p>ADC Sigma-Delta 24-bit menyediakan <code>2²⁴ ≈ 16,7 juta</code> cacahan internal dengan penolakan derau 50/60 Hz bawaan (Alciatore &amp; Histand, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tarik kabel 100 m dari jembatan ke pos jaga. 2. Bandingkan analog mV (drop tegangan + derau) vs digital (data bit utuh).</p>
+  <h4>Contoh &amp; latihan</h4><p>Selain berat, sel digital melaporkan suhu lokal, tegangan jembatan, dan histori overload tiap unit. Latihan: sebutkan dua keuntungan perawatan sel digital pada jembatan luar ruang.</p>
+  <h4>Batas Cakupan</h4><p>Evolusi arsitektur transmisi sinyal.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pengondisi sinyal Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menyambung keluaran data sel digital langsung ke input analog 4–20 mA pada PLC.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan beban dinamis versus statis pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Kalibrasi Sudut Digital Tanpa Trimpot</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyelaraskan sensitivitas multi-sel lewat perangkat lunak dengan alamat unik tiap unit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban dinamis versus statis secara tepat dalam rangkaian bukti dan data mengenai beban dinamis versus statis. Pada akhir subbab, pembaca sanggup membedakan beban dinamis versus statis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai beban dinamis versus statis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan beban dinamis versus statis pada kasus nyata dalam bukti dan data mengenai beban dinamis versus statis</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah beban dinamis versus statis, dibaca persis dalam pakem kelompok Sensor dan Aktuator: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Unsur istilah yang menyusunnya (beban dinamis versus statis) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai beban dinamis versus statis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks beban dinamis versus statis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada beban dinamis versus statis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai beban dinamis versus statis yang memuat beban dinamis versus statis: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada beban dinamis versus statis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada beban dinamis versus statis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada beban dinamis versus statis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai beban dinamis versus statis. Ruang subbab sebelumnya ("Mekanisme beban dinamis versus statis langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai beban dinamis versus statis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme beban dinamis versus statis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, beban dinamis versus statis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai beban dinamis versus statis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada beban dinamis versus statis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyelaraskan sensitivitas multi-sel lewat perangkat lunak dengan alamat unik tiap unit.</p>
+  <h4>Poin bahasan</h4><p>Sistem digital menggantikan potensiometer trimpot fisik dengan koefisien penguatan (<em>gain factor</em>) yang tersimpan di memori non-volatil masing-masing alamat sel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Berat total dihitung sebagai jumlah terbobot <code>W_total = Σ (k_i × D_i)</code> (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Cek alamat sel #1–#8. 2. Letakkan beban uji di tiap sudut. 3. Jalankan <em>auto corner trim</em> di layar indikator.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penggantian satu sel rusak pada jembatan 8 sel tidak lagi membutuhkan penyetelan ulang seluruh trimpot manual. Latihan: mengapa gangguan putus kabel satu sel langsung terlihat jelas pada sistem digital?</p>
+  <h4>Batas Cakupan</h4><p>Efisiensi perawatan jembatan multi-sel.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan Bab 5 dan Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengganti satu sel digital rusak tanpa menetapkan ulang alamat node dan kalibrasinya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai beban dinamis versus statis</h3></summary>
-
+  <summary><h3>C. Protokol Modbus RTU, CANopen, dan EtherNet/IP</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih antarmuka komunikasi untuk menyambung transmiter berat ke PLC atau SCADA.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban dinamis versus statis secara tepat dalam rangkaian bukti dan data mengenai beban dinamis versus statis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok beban dinamis versus statis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai beban dinamis versus statis dalam bukti dan data mengenai beban dinamis versus statis</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: beban dinamis versus statis dipahami mengikuti pakem kelompok Sensor dan Aktuator — karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Pembaca dikenalkan pada kosakata pokoknya — beban dinamis versus statis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai beban dinamis versus statis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada beban dinamis versus statis bertumpu pada pakem kelompok ini: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal beban dinamis versus statis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai beban dinamis versus statis diambil kasus yang memuat beban dinamis versus statis, lalu beban dinamis versus statis dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data beban dinamis versus statis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga beban dinamis versus statis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai beban dinamis versus statis. Ruang subbab sebelumnya ("Penerapan beban dinamis versus statis pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait beban dinamis versus statis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan beban dinamis versus statis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, beban dinamis versus statis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait beban dinamis versus statis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai beban dinamis versus statis dengan pakem strain gauge: faktor gauge ±2 untuk foil logam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada beban dinamis versus statis, kekeliruan khas pembaca adalah tertukar antara beban dinamis versus statis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memilih antarmuka komunikasi untuk menyambung transmiter berat ke PLC atau SCADA.</p>
+  <h4>Poin bahasan</h4><p><strong>RS-485/Modbus RTU</strong> hemat kabel untuk jarak jauh serial. <strong>CANopen</strong> populer di mesin modular. <strong>EtherNet/IP</strong> dan <strong>PROFINET</strong> mendukung pertukaran cepat bersama jaringan utama PLC.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengaturan wajib meliputi laju baud, alamat node/IP, format register (INT32 vs IEEE 754), dan resistor terminator <code>120 Ω</code> (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Set alamat slave Modbus = <code>5</code>, <code>19.200 bps</code>. 2. Baca register <code>40001–40002</code> (INT32). 3. Bagi <code>100</code> untuk skala <code>0,01 kg</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Integrasi PROFINET menyatukan data berat, status stabil, dan perintah <em>Zero/Tare</em> lewat satu kabel Ethernet industri. Latihan: apa gejala bila urutan byte (<em>endianness</em>) register terbaca terbalik di PLC?</p>
+  <h4>Batas Cakupan</h4><p>Integrasi jaringan otomasi pabrik.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi antarmuka sinyal Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memasang resistor terminator <code>120 Ω</code> di ujung jalur RS-485 panjang.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait beban dinamis versus statis</h3></summary>
-
+  <summary><h3>D. Resolusi Efektif (ENOB) versus Bit Nominal ADC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan jumlah bit brosur dengan bit bersih bebas derau pada laju sampling berbeda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban dinamis versus statis secara tepat dalam rangkaian bukti dan data mengenai beban dinamis versus statis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok beban dinamis versus statis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait beban dinamis versus statis dalam bukti dan data mengenai beban dinamis versus statis</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah beban dinamis versus statis, dibaca persis dalam pakem kelompok Sensor dan Aktuator: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Pembaca dikenalkan pada kosakata pokoknya — beban dinamis versus statis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai beban dinamis versus statis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks beban dinamis versus statis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada beban dinamis versus statis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai beban dinamis versus statis yang memuat beban dinamis versus statis: diketahui dan ditanyakan ditulis lebih dulu, pakem aktuator mengubah sinyal kendali menjadi gerak mekanik diterapkan pada beban dinamis versus statis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada beban dinamis versus statis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada beban dinamis versus statis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai beban dinamis versus statis. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai beban dinamis versus statis") dan subbab berikutnya ("Sejarah singkat pemahaman tentang beban dinamis versus statis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai beban dinamis versus statis" sebagai bekal masuk; tanpa bekal itu, beban dinamis versus statis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang beban dinamis versus statis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan jumlah bit brosur dengan bit bersih bebas derau pada laju sampling berbeda.</p>
+  <h4>Poin bahasan</h4><p><strong>Noise-free resolution</strong> selalu lebih kecil dari bit nominal akibat derau termal penguat dan lebar pita sampling. Menaikkan laju update menambah derau secara akar lebar pita.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hubungan derau dan bandwidth mengikuti <code>V_noise ∝ √BW</code> (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. ADC 24-bit pada <code>10 SPS</code> memberi ~<code>19 bit</code> bebas derau (<code>~500.000</code> divisi). 2. Pada <code>1.000 SPS</code>, bit bebas derau turun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mesin pengisi bubuk cepat memakai 200 SPS untuk menutup katup tepat waktu meski digit terakhir bergetar sebelum dirata-rata. Latihan: mengapa brosur ADC 24-bit tidak otomatis menghasilkan timbangan 16 juta divisi?</p>
+  <h4>Batas Cakupan</h4><p>Pemahaman batas realistis akuisisi digital.</p>
+  <h4>Keterkaitan</h4><p>Menunjang spesifikasi tender Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengatur tampilan layar melampaui resolusi bebas derau sehingga digit akhir terus berkedip acak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang beban dinamis versus statis</h3></summary>
-
+  <summary><h3>E. Diagnostik Mandiri dan Pemantauan Prediktif</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memanfaatkan log internal transmiter untuk menjadwalkan perawatan sebelum terjadi downtime.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban dinamis versus statis secara tepat dalam rangkaian bukti dan data mengenai beban dinamis versus statis. Pada akhir subbab, pembaca sanggup membedakan beban dinamis versus statis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai beban dinamis versus statis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang beban dinamis versus statis dalam bukti dan data mengenai beban dinamis versus statis</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti beban dinamis versus statis sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Pembaca dikenalkan pada kosakata pokoknya — beban dinamis versus statis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai beban dinamis versus statis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur beban dinamis versus statis diringkas oleh pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi beban dinamis versus statis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus beban dinamis versus statis dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada beban dinamis versus statis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data beban dinamis versus statis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang beban dinamis versus statis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai beban dinamis versus statis. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait beban dinamis versus statis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam beban dinamis versus statis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait beban dinamis versus statis" sebagai bekal masuk; tanpa bekal itu, beban dinamis versus statis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam beban dinamis versus statis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil beban dinamis versus statis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memanfaatkan log internal transmiter untuk menjadwalkan perawatan sebelum terjadi downtime.</p>
+  <h4>Poin bahasan</h4><p>Transmiter modern merekam tren drift nol, ketidakseimbangan beban tiap sel, suhu puncak, dan jumlah kejadian overload sebagai indikator kesehatan prediktif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Alarm aktif bila kontribusi beban mati satu sel menyimpang di luar pita historis (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pantau rasio sel #1–#4 kosong tiap minggu. 2. Sel #3 turun 15 kg → jadwalkan inspeksi baut dan kerak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pemantauan ini memangkas kejadian penghentian jalur mendadak akibat kabel terkelupas atau sel miring. Latihan: sebutkan manfaat mencatat jumlah overload pada mesin uji laboratorium.</p>
+  <h4>Batas Cakupan</h4><p>Pemeliharaan berbasis kondisi digital.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan audit berkala Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mematikan semua alarm diagnostik internal karena dianggap mengganggu operator.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam beban dinamis versus statis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban dinamis versus statis secara tepat dalam rangkaian bukti dan data mengenai beban dinamis versus statis. Pada akhir subbab, pembaca sanggup membedakan beban dinamis versus statis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai beban dinamis versus statis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam beban dinamis versus statis dalam bukti dan data mengenai beban dinamis versus statis</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah beban dinamis versus statis, dibaca persis dalam pakem kelompok Sensor dan Aktuator: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Istilah penyusunnya — beban dinamis versus statis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai beban dinamis versus statis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks beban dinamis versus statis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada beban dinamis versus statis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai beban dinamis versus statis yang memuat beban dinamis versus statis: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi diterapkan pada beban dinamis versus statis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada beban dinamis versus statis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada beban dinamis versus statis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai beban dinamis versus statis. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang beban dinamis versus statis") dan subbab berikutnya ("Sintesis sementara mengenai beban dinamis versus statis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang beban dinamis versus statis" sebagai bekal masuk; tanpa bekal itu, beban dinamis versus statis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai beban dinamis versus statis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem servo berumpan-balik tertutup; stepper umumnya terbuka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai beban dinamis versus statis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban dinamis versus statis secara tepat dalam rangkaian bukti dan data mengenai beban dinamis versus statis. Pada akhir subbab, pembaca sanggup membedakan beban dinamis versus statis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai beban dinamis versus statis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai beban dinamis versus statis dalam bukti dan data mengenai beban dinamis versus statis</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah beban dinamis versus statis, dibaca persis dalam pakem kelompok Sensor dan Aktuator: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Pembaca dikenalkan pada kosakata pokoknya — beban dinamis versus statis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai beban dinamis versus statis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks beban dinamis versus statis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada beban dinamis versus statis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai beban dinamis versus statis yang memuat beban dinamis versus statis: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi diterapkan pada beban dinamis versus statis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada beban dinamis versus statis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada beban dinamis versus statis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai beban dinamis versus statis. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam beban dinamis versus statis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam beban dinamis versus statis" sebagai bekal masuk; tanpa bekal itu, beban dinamis versus statis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai beban dinamis versus statis untuk dipakai pada bab berikutnya, "Pendalaman: overload dan fatigue concern pada elemen sensor". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Pendalaman: overload dan fatigue concern pada elemen sensor</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui pengertian overload dan fatigue concern pada elemen sensor dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model overload dan fatigue concern pada elemen sensor; Sejarah singkat pemahaman tentang overload dan fatigue concern pada elemen sensor; Teknik pengukuran yang terkait dengan overload dan fatigue concern pada elemen sensor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: overload dan fatigue concern pada elemen sensor sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Beban Samping, Torsi Liar, dan Mounting Assembly</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas perangkat keras mekanis yang menjaga resultan gaya selalu lurus di sumbu ukur load cell.</p>
   <details>
-  <summary><h3>A. Pengertian overload dan fatigue concern pada elemen sensor dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pengaruh Beban Samping dan Eksentrisitas</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung komponen gaya lateral parasit akibat kemiringan struktur atau pemuaian pipa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan overload dan fatigue concern pada elemen sensor secara tepat dalam rangkaian pendalaman: overload dan fatigue concern pada elemen sensor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil overload dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian overload dalam pendalaman: overload dan fatigue concern pada elemen sensor</li>
-    <li>Pokok fatigue concern pada elemen sensor pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; kerangka kerja terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: overload dan fatigue concern pada elemen sensor dipahami mengikuti pakem kelompok Sensor dan Aktuator — RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — overload; fatigue concern pada elemen sensor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: overload dan fatigue concern pada elemen sensor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada overload dan fatigue concern pada elemen sensor bertumpu pada pakem kelompok ini: strain gauge: faktor gauge ±2 untuk foil logam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal overload dan fatigue concern pada elemen sensor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: overload dan fatigue concern pada elemen sensor diambil kasus yang memuat overload, lalu overload dan fatigue concern pada elemen sensor dikerjakan mengikuti pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data overload dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga overload dan fatigue concern pada elemen sensor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: overload dan fatigue concern pada elemen sensor. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model overload dan fatigue concern pada elemen sensor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, overload dan fatigue concern pada elemen sensor meletakkan bekal bagi seluruh rangkaian pendalaman: overload dan fatigue concern pada elemen sensor. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model overload dan fatigue concern pada elemen sensor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: overload dan fatigue concern pada elemen sensor dengan pakem servo berumpan-balik tertutup; stepper umumnya terbuka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung komponen gaya lateral parasit akibat kemiringan struktur atau pemuaian pipa.</p>
+  <h4>Poin bahasan</h4><p><strong>Beban samping</strong> memicu regangan luar sumbu yang merusak akurasi dan menggeser titik nol. Semakin besar sudut miring <code>θ</code>, semakin besar fraksi gaya horizontal yang masuk ke leher sel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya samping <code>F_s = F × sin θ</code>; pada <code>θ = 3°</code>, <code>F_s ≈ 0,052 × F</code> (<code>5,2%</code>) (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Beban vertikal tangki <code>F = 100 kN</code>, kemiringan <code>θ = 2°</code>. 2. Hitung <code>F_s = 100 × sin 2° ≈ 3,49 kN</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memasang sel kompresi polos tanpa sendi penyeimbang membuat gaya lateral 3,5 kN merusak linearitas pembacaan. Latihan: hitung <code>F_s</code> jika tangki <code>50 kN</code> miring <code>3°</code>.</p>
+  <h4>Batas Cakupan</h4><p>Identifikasi sumber gaya parasit.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 4 dan Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Membaut mati kaki tangki panas langsung ke permukaan bodi load cell.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model overload dan fatigue concern pada elemen sensor</h3></summary>
-
+  <summary><h3>B. Rocker Pin, Ball-Cup, dan Dudukan Self-Aligning</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih sendi penyeimbang gravitasi agar rangka dapat memuai mendatar tanpa mengunci sel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan overload dan fatigue concern pada elemen sensor secara tepat dalam rangkaian pendalaman: overload dan fatigue concern pada elemen sensor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai overload — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: overload dan fatigue concern pada elemen sensor</li>
-    <li>Pokok kegagalan model overload pada subbab ini</li>
-    <li>Pokok fatigue concern pada elemen sensor pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti overload dan fatigue concern pada elemen sensor sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Istilah penyusunnya — overload; fatigue concern pada elemen sensor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: overload dan fatigue concern pada elemen sensor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur overload dan fatigue concern pada elemen sensor diringkas oleh pakem kelompok berikut: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi overload dan fatigue concern pada elemen sensor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus overload dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada overload dan fatigue concern pada elemen sensor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data overload yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang overload dan fatigue concern pada elemen sensor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: overload dan fatigue concern pada elemen sensor. Ruang subbab sebelumnya ("Pengertian overload dan fatigue concern pada elemen sensor dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang overload dan fatigue concern pada elemen sensor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian overload dan fatigue concern pada elemen sensor dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, overload dan fatigue concern pada elemen sensor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang overload dan fatigue concern pada elemen sensor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem servo berumpan-balik tertutup; stepper umumnya terbuka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil overload dan fatigue concern pada elemen sensor sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memilih sendi penyeimbang gravitasi agar rangka dapat memuai mendatar tanpa mengunci sel.</p>
+  <h4>Poin bahasan</h4><p><strong>Rocker pin</strong> pada sel kolom dan <strong>ball-cup</strong> pada sel kompresi membiarkan pelat atas bergeser beberapa milimeter lalu kembali ke posisi tengah oleh gravitasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mekanisme restorasi gravitasi menjaga resultan gaya tetap melewati sumbu tengah sel saat pemuaian termal terjadi (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pasang bola baja keras (<em>hardened ball</em>) berlumur tipis. 2. Pastikan pelat atas-bawah sejajar datar. 3. Uji gerak bebas kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tangki baja panas yang memuai +3 mm tetap terbaca akurat tanpa gaya tekuk pada keempat sel. Latihan: mengapa permukaan bola-mangkuk pada mounting assembly tidak boleh dibiarkan berkarat?</p>
+  <h4>Batas Cakupan</h4><p>Pelepasan tegangan termal otomatis.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan pada jembatan timbang Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mengelas piringan atas <em>ball-cup</em> agar rangka tidak goyang saat pemasangan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang overload dan fatigue concern pada elemen sensor</h3></summary>
-
+  <summary><h3>C. Check Rod (Tie Rod) dan Bumper Penahan Lateral</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menahan gaya angin, pengaduk, atau pengereman truk tanpa menyerap beban vertikal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan overload dan fatigue concern pada elemen sensor secara tepat dalam rangkaian pendalaman: overload dan fatigue concern pada elemen sensor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil overload dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang overload dalam pendalaman: overload dan fatigue concern pada elemen sensor</li>
-    <li>Pokok fatigue concern pada elemen sensor pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; kerangka kerja terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: overload dan fatigue concern pada elemen sensor dipahami mengikuti pakem kelompok Sensor dan Aktuator — karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Pembaca dikenalkan pada kosakata pokoknya — overload; fatigue concern pada elemen sensor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: overload dan fatigue concern pada elemen sensor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada overload dan fatigue concern pada elemen sensor bertumpu pada pakem kelompok ini: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal overload dan fatigue concern pada elemen sensor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: overload dan fatigue concern pada elemen sensor diambil kasus yang memuat overload, lalu overload dan fatigue concern pada elemen sensor dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data overload dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga overload dan fatigue concern pada elemen sensor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: overload dan fatigue concern pada elemen sensor dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model overload dan fatigue concern pada elemen sensor") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan overload dan fatigue concern pada elemen sensor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model overload dan fatigue concern pada elemen sensor" sebagai bekal masuk; tanpa bekal itu, overload dan fatigue concern pada elemen sensor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan overload dan fatigue concern pada elemen sensor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: overload dan fatigue concern pada elemen sensor dengan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menahan gaya angin, pengaduk, atau pengereman truk tanpa menyerap beban vertikal.</p>
+  <h4>Poin bahasan</h4><p><strong>Check rod</strong> adalah batang horizontal berujung sendi bola yang membatasi gerak mendatar struktur tetapi bebas berputar sedikit naik-turun sehingga tidak memikul berat isi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kemiringan <code>α</code> pada check rod membocorkan gaya vertikal sebesar <code>F_v = F_h × sin α</code>; targetkan <code>α ≈ 0°</code> (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pasang batang tepat sejajar waterpass. 2. Gunakan <em>rod end</em> bebas seret. 3. Uji nol sesudah mengencangkan baut pengunci.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tangki luar ruang berisiko angin kencang memakai 3–4 check rod tangensial di sekeliling penyangga. Latihan: jelaskan perbedaan fungsi antara <em>check rod</em> dan <em>bumper gap</em>.</p>
+  <h4>Batas Cakupan</h4><p>Penahan gaya horizontal bebas error.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi aplikasi tangki Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengencangkan check rod dalam posisi miring 5° sehingga menyerap sebagian berat tangki.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan overload dan fatigue concern pada elemen sensor</h3></summary>
-
+  <summary><h3>D. Lift-Off Protection (Anti-Tipping) untuk Angin dan Gempa</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mencegah tangki tinggi terguling saat kosong terkena hembusan angin kuat atau gempa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan overload dan fatigue concern pada elemen sensor secara tepat dalam rangkaian pendalaman: overload dan fatigue concern pada elemen sensor. Pada akhir subbab, pembaca sanggup membedakan overload dari fatigue concern pada elemen sensor dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: overload dan fatigue concern pada elemen sensor.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan overload dalam pendalaman: overload dan fatigue concern pada elemen sensor</li>
-    <li>Pokok fatigue concern pada elemen sensor pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti overload dan fatigue concern pada elemen sensor sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Istilah penyusunnya — overload; fatigue concern pada elemen sensor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: overload dan fatigue concern pada elemen sensor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur overload dan fatigue concern pada elemen sensor diringkas oleh pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi overload dan fatigue concern pada elemen sensor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus overload dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada overload dan fatigue concern pada elemen sensor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data overload yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang overload dan fatigue concern pada elemen sensor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: overload dan fatigue concern pada elemen sensor. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang overload dan fatigue concern pada elemen sensor") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam overload dan fatigue concern pada elemen sensor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang overload dan fatigue concern pada elemen sensor" sebagai bekal masuk; tanpa bekal itu, overload dan fatigue concern pada elemen sensor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam overload dan fatigue concern pada elemen sensor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil overload dan fatigue concern pada elemen sensor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada overload dan fatigue concern pada elemen sensor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: overload dan fatigue concern pada elemen sensor. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem servo berumpan-balik tertutup; stepper umumnya terbuka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mencegah tangki tinggi terguling saat kosong terkena hembusan angin kuat atau gempa.</p>
+  <h4>Poin bahasan</h4><p>Baut penahan <strong>lift-off</strong> dipasang dengan celah bebas (misal 2–3 mm) di lubang mounting kit. Saat beban normal bekerja, baut tidak menyentuh; saat gaya angkat terjadi, kepala baut langsung menahan rangka.</p>
+  <h4>Definisi &amp; notasi</h4><p>Celah bebas harus melebihi defleksi penuh sel ditambah pemuaian termal agar tidak memicu <em>load shunting</em> (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Cek rasio tinggi/diameter silo. 2. Setel celah baut lift-off <code>2–3 mm</code>. 3. Pastikan mur terkunci <em>locknut</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengaman guling menjaga keselamatan pekerja sekaligus melindungi sel dari patah tarik saat badai. Latihan: apa akibatnya bila baut lift-off dikencangkan tanpa celah bebas?</p>
+  <h4>Batas Cakupan</h4><p>Aspek keselamatan struktur tangki.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke overload Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan fitur anti-tipping pada silo ramping luar ruang setinggi 12 meter.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam overload dan fatigue concern pada elemen sensor</h3></summary>
-
+  <summary><h3>E. Sambungan Pipa Fleksibel (Bellows) pada Tangki Timbang</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghilangkan gaya tarik pipa baja kaku yang membocorkan pembacaan berat tangki.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan overload dan fatigue concern pada elemen sensor secara tepat dalam rangkaian pendalaman: overload dan fatigue concern pada elemen sensor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai overload — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam overload dalam pendalaman: overload dan fatigue concern pada elemen sensor</li>
-    <li>Pokok fatigue concern pada elemen sensor pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti overload dan fatigue concern pada elemen sensor sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Istilah penyusunnya — overload; fatigue concern pada elemen sensor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: overload dan fatigue concern pada elemen sensor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur overload dan fatigue concern pada elemen sensor diringkas oleh pakem kelompok berikut: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi overload dan fatigue concern pada elemen sensor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus overload dari awal sampai akhir: rumusan soal, penerapan pakem strain gauge: faktor gauge ±2 untuk foil logam pada overload dan fatigue concern pada elemen sensor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data overload yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang overload dan fatigue concern pada elemen sensor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: overload dan fatigue concern pada elemen sensor. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan overload dan fatigue concern pada elemen sensor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan overload dan fatigue concern pada elemen sensor" sebagai bekal masuk; tanpa bekal itu, overload dan fatigue concern pada elemen sensor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: overload dan fatigue concern pada elemen sensor untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang indikasi dan transmisi". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil overload dan fatigue concern pada elemen sensor sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghilangkan gaya tarik pipa baja kaku yang membocorkan pembacaan berat tangki.</p>
+  <h4>Poin bahasan</h4><p>Pipa baja kaku berfungsi seperti pegas paralel yang menahan sebagian berat isi tangki. Sambungan lunak (<strong>bellows elastomer</strong>, selang braided) memutus rambatan gaya tersebut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak bentang pipa horizontal bebas minimal dianjurkan <code>10–15 ×</code> diameter pipa sebelum klem terdekat (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ganti flens baja kaku dengan bellows EPDM tahan kimia. 2. Beri penyangga pipa di sisi luar bellows. 3. Verifikasi uji linearitas isi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penggantian satu pipa kaku DN50 dengan sambungan fleksibel menghilangkan error 8 kg pada tangki 500 kg. Latihan: mengapa selang fleksibel yang melengkung tajam tetap bisa memicu error?</p>
+  <h4>Batas Cakupan</h4><p>Isolasi mekanis jaringan perpipaan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi audit instalasi Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Memasang klem pipa baja kaku hanya 15 cm dari leher tangki penimbang.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Sejarah perkembangan pemahaman tentang indikasi dan transmisi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme indikasi dan transmisi langkah demi langkah; Bukti, data, dan contoh pendukung indikasi dan transmisi; Salah tafsir yang lazim mengenai indikasi dan transmisi; Pertanyaan terbuka terkait indikasi dan transmisi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang indikasi dan transmisi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Perlindungan Overload, Fatigue, dan Siklus Hidup</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas batas keamanan beban kejut sesaat serta kelelahan material pada pembebanan berulang.</p>
   <details>
-  <summary><h3>A. Mekanisme indikasi dan transmisi langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Safe Overload versus Ultimate Overload</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan ambang aman kalibrasi dengan titik patah struktur logam load cell.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang indikasi dan transmisi. Pada akhir subbab, pembaca sanggup membedakan indikasi dari transmisi dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang indikasi dan transmisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme indikasi dalam sejarah perkembangan pemahaman tentang indikasi dan transmisi</li>
-    <li>Pokok transmisi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; kerangka kerja terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah indikasi dan transmisi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Unsur istilah yang menyusunnya (indikasi; transmisi) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang indikasi dan transmisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks indikasi dan transmisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada indikasi dan transmisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang indikasi dan transmisi yang memuat indikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada indikasi dan transmisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada indikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada indikasi dan transmisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang indikasi dan transmisi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, indikasi dan transmisi meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang indikasi dan transmisi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung indikasi dan transmisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada indikasi dan transmisi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membedakan ambang aman kalibrasi dengan titik patah struktur logam load cell.</p>
+  <h4>Poin bahasan</h4><p><strong>Safe Overload</strong> tipikal berada pada <code>120%–150% E_max</code> (tidak merusak kalibrasi). <strong>Ultimate Overload</strong> berada pada <code>200%–300% E_max</code> (tidak patah, namun sel melengkung permanen).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kapasitas nominal dipilih memenuhi <code>E_max ≥ (DL + LL × f_d) / N</code>, dengan <code>f_d</code> faktor kejut dinamis (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>DL = 100 kg</code>, <code>LL = 400 kg</code>, faktor kejut <code>f_d = 1,5</code>, <code>N = 1</code>. 2. Pilih <code>E_max ≥ 700 kg</code> (misal <code>750 kg</code> atau <code>1.000 kg</code>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Menjatuhkan karung 50 kg dari ketinggian 30 cm menimbulkan tumbukan sesaat jauh di atas 50 kg. Latihan: mengapa beban di antara Safe dan Ultimate Overload tetap membuat sel harus diganti?</p>
+  <h4>Batas Cakupan</h4><p>Penentuan margin aman kapasitas.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 1 dan Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menjadikan angka Ultimate Overload sebagai batas kerja harian normal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung indikasi dan transmisi</h3></summary>
-
+  <summary><h3>B. Mechanical Overload Stopper dan Pengaturan Celah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyetel baut pengaman fisik tepat di atas defleksi beban penuh load cell.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang indikasi dan transmisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok indikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang indikasi dan transmisi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung indikasi pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah indikasi dan transmisi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Pembaca dikenalkan pada kosakata pokoknya — indikasi; transmisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang indikasi dan transmisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks indikasi dan transmisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada indikasi dan transmisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang indikasi dan transmisi yang memuat indikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada indikasi dan transmisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada indikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada indikasi dan transmisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang indikasi dan transmisi. Ruang subbab sebelumnya ("Mekanisme indikasi dan transmisi langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme indikasi dan transmisi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai indikasi dan transmisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyetel baut pengaman fisik tepat di atas defleksi beban penuh load cell.</p>
+  <h4>Poin bahasan</h4><p>Karena defleksi penuh load cell sangat kecil (<code>0,15–0,4 mm</code>), <strong>overload stopper</strong> baja keras disetel menggunakan <em>feeler gauge</em> sedikit di atas defleksi nominal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Celah aman <code>δ_stop ≈ 1,1–1,2 × δ_nom</code> agar stopper aktif sebelum tegangan luluh tercapai (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ukur/baca <code>δ_nom = 0,25 mm</code>. 2. Setel celah baut stopper ke <code>0,30 mm</code> di bawah pelat meja. 3. Uji beban 100% memastikan belum menyentuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Empat baut stopper di sudut meja timbangan melindungi sel single-point dari benturan kotak berat. Latihan: apa yang terjadi jika celah stopper disetel terlalu sempit (<code>0,15 mm</code>)?</p>
+  <h4>Batas Cakupan</h4><p>Proteksi fisik lokal platform.</p>
+  <h4>Keterkaitan</h4><p>Relevan untuk timbangan bench Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Memakai stopper karet lunak alih-alih baut baja keras pada defleksi 0,3 mm.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai indikasi dan transmisi</h3></summary>
-
+  <summary><h3>C. Kelelahan Material (Fatigue) pada Beban Siklik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan faktor <em>derating</em> untuk mesin uji, checkweigher, dan axle weigher berjuta siklus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang indikasi dan transmisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok indikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai indikasi dalam sejarah perkembangan pemahaman tentang indikasi dan transmisi</li>
-    <li>Pokok transmisi pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: indikasi dan transmisi dipahami mengikuti pakem kelompok Sensor dan Aktuator — sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Istilah penyusunnya — indikasi; transmisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang indikasi dan transmisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada indikasi dan transmisi bertumpu pada pakem kelompok ini: aktuator mengubah sinyal kendali menjadi gerak mekanik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal indikasi dan transmisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang indikasi dan transmisi diambil kasus yang memuat indikasi, lalu indikasi dan transmisi dikerjakan mengikuti pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data indikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga indikasi dan transmisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang indikasi dan transmisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung indikasi dan transmisi") dan subbab berikutnya ("Pertanyaan terbuka terkait indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung indikasi dan transmisi" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait indikasi dan transmisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang indikasi dan transmisi dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada indikasi dan transmisi, kekeliruan khas pembaca adalah tertukar antara indikasi dan transmisi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan faktor <em>derating</em> untuk mesin uji, checkweigher, dan axle weigher berjuta siklus.</p>
+  <h4>Poin bahasan</h4><p>Pembebanan berulang memicu retak mikro (<em>fatigue crack</em>). Baja paduan/tahan karat memiliki batas ketahanan lelah (<em>endurance limit</em>) yang lebih tegas dibanding aluminium.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk umur panjang (lebih dari <code>10⁷</code> siklus), tegangan kerja siklik dijaga di bawah <em>endurance limit</em> lewat <em>derating</em> kapasitas (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Target <code>10⁷</code> siklus uji bolak-balik <code>±5 kN</code>. 2. Pilih sel <em>fatigue-rated</em> kapasitas <code>10 kN</code> (derating 50%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Rig uji kursi otomotif jutaan siklus wajib memakai sel <em>fatigue-rated</em> berfillet halus. Latihan: mengapa sel aluminium lebih rentan patah lelah dibanding baja paduan pada siklus sangat tinggi?</p>
+  <h4>Batas Cakupan</h4><p>Desain keandalan beban berulang.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan pada rig UTM Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Memakai load cell timbangan statis biasa pada mesin uji tekan 5 juta siklus penuh.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait indikasi dan transmisi</h3></summary>
-
+  <summary><h3>D. Rating IP68/IP69K dan Segel Las Laser (Hermetic Seal)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melindungi elemen foil terhadap uap air panas, bahan kimia korosif, dan pencucian bertekanan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang indikasi dan transmisi. Pada akhir subbab, pembaca sanggup membedakan indikasi dari transmisi dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang indikasi dan transmisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait indikasi dalam sejarah perkembangan pemahaman tentang indikasi dan transmisi</li>
-    <li>Pokok transmisi pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti indikasi dan transmisi sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Pembaca dikenalkan pada kosakata pokoknya — indikasi; transmisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang indikasi dan transmisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur indikasi dan transmisi diringkas oleh pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi indikasi dan transmisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus indikasi dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada indikasi dan transmisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data indikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang indikasi dan transmisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang indikasi dan transmisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai indikasi dan transmisi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai indikasi dan transmisi" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam indikasi dan transmisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem servo berumpan-balik tertutup; stepper umumnya terbuka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil indikasi dan transmisi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Melindungi elemen foil terhadap uap air panas, bahan kimia korosif, dan pencucian bertekanan.</p>
+  <h4>Poin bahasan</h4><p>Area basah (<em>washdown</em>) mewajibkan bodi baja tahan karat 316L bersegel <strong>las laser (hermetic)</strong> dengan rating <strong>IP68/IP69K</strong> agar uap tidak meresap masuk ke perekat foil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Resistansi isolasi sehat wajib melampaui <code>2.000–5.000 MΩ</code> pada uji tegangan rendah (50 VDC) (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Lingkungan cuci air panas 80 °C → pilih baja tahan karat <em>hermetic seal</em> IP69K. 2. Gunakan konektor bersegel atau junction box IP68.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sel berlapis karet silikon (<em>potted</em>) cepat retak saat terkena siklus uap panas berulang. Latihan: mengapa megger 500–1.000 V dilarang dipakai menguji isolasi load cell?</p>
+  <h4>Batas Cakupan</h4><p>Perlindungan kimia dan kelembapan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi kode <code>CH</code> Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menyemprot langsung kabel gland sel IP65 memakai water jet bertekanan tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam indikasi dan transmisi</h3></summary>
-
+  <summary><h3>E. Kriteria Pensiun dan Penggantian Berbasis Kondisi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menetapkan ambang batas teknis untuk mengganti load cell sebelum akurasi gagal total.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang indikasi dan transmisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok indikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam indikasi dalam sejarah perkembangan pemahaman tentang indikasi dan transmisi</li>
-    <li>Pokok transmisi pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah indikasi dan transmisi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Pembaca dikenalkan pada kosakata pokoknya — indikasi; transmisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang indikasi dan transmisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks indikasi dan transmisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada indikasi dan transmisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang indikasi dan transmisi yang memuat indikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem servo berumpan-balik tertutup; stepper umumnya terbuka diterapkan pada indikasi dan transmisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada indikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada indikasi dan transmisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang indikasi dan transmisi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait indikasi dan transmisi" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang indikasi dan transmisi untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar indikasi dan transmisi". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan ambang batas teknis untuk mengganti load cell sebelum akurasi gagal total.</p>
+  <h4>Poin bahasan</h4><p>Tanda penuaan kritis meliputi pergeseran titik nol permanen di atas <code>2%–5%</code> kapasitas, ketidakseimbangan resistansi jembatan, serta lonjakan histeresis pasca-kalibrasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas offset nol normal pabrikan umumnya <code>≤ ±1%</code> hingga <code>±2% mV/V</code> tanpa beban (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan offset nol tahun ini vs tahun lalu. 2. Offset melonjak <code>+0,35 mV/V</code> (<code>17,5%</code> dari <code>2 mV/V</code>) → indikasi melengkung, ganti unit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pencatatan <em>zero balance</em> tahunan menangkap sel yang mulai rusak lebih dini sebelum audit mutu gagal. Latihan: apa makna jika resistansi kaki jembatan berubah 10 Ω dari datasheet?</p>
+  <h4>Batas Cakupan</h4><p>Manajemen siklus hidup sensor.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan jadwal audit Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Terus melakukan <em>re-zero</em> perangkat lunak pada sel yang sudah mengalami deformasi plastis.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Pertanyaan terbuka seputar indikasi dan transmisi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui besaran penentu dan hubungan dasar indikasi dan transmisi; Mekanisme indikasi dan transmisi langkah demi langkah; Bukti, data, dan contoh pendukung indikasi dan transmisi; Penerapan indikasi dan transmisi pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar indikasi dan transmisi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Matriks Seleksi Load Cell dan Anggaran Ketidakpastian</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merangkum panduan memilih tipe load cell sekaligus menyusun <em>uncertainty budget</em> praktis.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar indikasi dan transmisi</h3></summary>
-
+  <summary><h3>A. Matriks Seleksi Berdasarkan Bentuk dan Arah Gaya</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih tipe sel paling cocok untuk platform, tangki, derek, jembatan, dan rig uji.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian pertanyaan terbuka seputar indikasi dan transmisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai indikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar indikasi dan transmisi</li>
-    <li>Pokok hubungan dasar indikasi pada subbab ini</li>
-    <li>Pokok transmisi pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; kerangka kerja terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti indikasi dan transmisi sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — indikasi; transmisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar indikasi dan transmisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur indikasi dan transmisi diringkas oleh pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi indikasi dan transmisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus indikasi dari awal sampai akhir: rumusan soal, penerapan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi pada indikasi dan transmisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data indikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang indikasi dan transmisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar indikasi dan transmisi. Ruang subbab berikutnya ("Mekanisme indikasi dan transmisi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, indikasi dan transmisi meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar indikasi dan transmisi. Ke depan, hasilnya diteruskan ke "Mekanisme indikasi dan transmisi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil indikasi dan transmisi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada indikasi dan transmisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar indikasi dan transmisi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memilih tipe sel paling cocok untuk platform, tangki, derek, jembatan, dan rig uji.</p>
+  <h4>Poin bahasan</h4><p>Tentukan arah gaya (tarik/tekan), jumlah titik tumpu, ruang fisik, dan kebutuhan sertifikasi. <strong>Single-point</strong> untuk meja kecil 1 sel, <strong>shear beam</strong> untuk lantai 4 sel, <strong>S-beam</strong> untuk tarik, <strong>column</strong> untuk jembatan truk.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan seimbang mencakup <code>E_max</code>, faktor kejut, eksentrisitas, dan rating lingkungan IP/material (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Silo 20 t luar ruang → 4× compression SS IP68 + anti-lift. 2. Uji tarik kabel → 1× S-beam presisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu sel single-point jauh lebih ringkas dan akurat untuk meja 40×40 cm dibanding merakit empat sel kecil. Latihan: tipe sel mana yang paling sesuai untuk crane scale 5 ton?</p>
+  <h4>Batas Cakupan</h4><p>Panduan pengambilan keputusan desain.</p>
+  <h4>Keterkaitan</h4><p>Merangkum Bab 4, Bab 7, dan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Memilih single-point untuk platform lantai berukuran 2×2 meter.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme indikasi dan transmisi langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Optimasi Rentang Kapasitas (Hindari Over-Sizing)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjaga rasio sinyal terhadap derau (SNR) tinggi tanpa mengorbankan batas overload.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian pertanyaan terbuka seputar indikasi dan transmisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai indikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme indikasi dalam pertanyaan terbuka seputar indikasi dan transmisi</li>
-    <li>Pokok transmisi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; kerangka kerja terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah indikasi dan transmisi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (indikasi; transmisi) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar indikasi dan transmisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks indikasi dan transmisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada indikasi dan transmisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar indikasi dan transmisi yang memuat indikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada indikasi dan transmisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada indikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada indikasi dan transmisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar indikasi dan transmisi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar indikasi dan transmisi") dan subbab berikutnya ("Bukti, data, dan contoh pendukung indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar indikasi dan transmisi" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung indikasi dan transmisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada indikasi dan transmisi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aktuator mengubah sinyal kendali menjadi gerak mekanik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjaga rasio sinyal terhadap derau (SNR) tinggi tanpa mengorbankan batas overload.</p>
+  <h4>Poin bahasan</h4><p>Kapasitas terlalu kecil rawan patah kejut; kapasitas terlalu besar (<em>over-sizing</em> 10×) membuat tegangan sinyal aktual tenggelam oleh derau dan drift suhu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rentang beban kerja ideal berada di <code>30%–80%</code> dari kapasitas total gabungan seluruh sel (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Meja <code>100 kg</code> + beban kerja <code>600 kg</code> = <code>700 kg</code>. 2. Pilih kapasitas total <code>1.000–1.500 kg</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menimbang aditif 5 kg di atas sel 500 kg membuat resolusi efektif anjlok dan angin ruangan langsung mengganggu angka. Latihan: tentukan kapasitas ideal per sel jika 4 sel menopang DL 200 kg + LL 1.800 kg dengan faktor kejut 1,2.</p>
+  <h4>Batas Cakupan</h4><p>Keseimbangan keamanan dan resolusi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 10 tentang <code>v_min</code>.</p>
+  <h4>Kesalahan umum</h4><p>Membeli sel 5 ton hanya agar &#x27;awet selamanya&#x27; untuk menimbang barang rutin 50 kg.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung indikasi dan transmisi</h3></summary>
-
+  <summary><h3>C. Anggaran Ketidakpastian (Uncertainty Budget) RSS</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menggabungkan seluruh komponen ketidakpastian gaya menjadi satu nilai diperluas <code>U</code>.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian pertanyaan terbuka seputar indikasi dan transmisi. Pada akhir subbab, pembaca sanggup membedakan indikasi dari transmisi dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar indikasi dan transmisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar indikasi dan transmisi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung indikasi pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah indikasi dan transmisi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — indikasi; transmisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar indikasi dan transmisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks indikasi dan transmisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada indikasi dan transmisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar indikasi dan transmisi yang memuat indikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti diterapkan pada indikasi dan transmisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada indikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada indikasi dan transmisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar indikasi dan transmisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme indikasi dan transmisi langkah demi langkah") dan subbab berikutnya ("Penerapan indikasi dan transmisi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme indikasi dan transmisi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan indikasi dan transmisi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menggabungkan seluruh komponen ketidakpastian gaya menjadi satu nilai diperluas <code>U</code>.</p>
+  <h4>Poin bahasan</h4><p>Sumber meliputi error gabungan sel, drift suhu, anak timbang standar, resolusi indikator, serta eksentrisitas. Komponen independen dijumlahkan memakai akar jumlah kuadrat (<strong>RSS</strong>).</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan: <code>u_c = √(u₁² + u₂² + ... + u_k²)</code> dan <code>U = k × u_c</code> (<code>k = 2</code> untuk kepercayaan ~95%) (Alciatore &amp; Histand, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>u_sel = 0,02%</code>, <code>u_suhu = 0,015%</code>, <code>u_ind = 0,005%</code>, <code>u_kal = 0,01%</code>. 2. <code>u_c = √(0,00075) ≈ 0,027%</code>. 3. <code>U = 2 × 0,027% ≈ 0,055%</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Melihat penyumbang kuadrat terbesar langsung menunjukkan prioritas perbaikan paling hemat biaya. Latihan: mengapa komponen kecil <code>0,005%</code> hampir tidak mengubah total <code>u_c</code>?</p>
+  <h4>Batas Cakupan</h4><p>Kuantifikasi mutu pengukuran berbasis risiko.</p>
+  <h4>Keterkaitan</h4><p>Menunjang kepatuhan ISO 9001 Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengutip nilai non-linearitas brosur sebagai &#x27;akurasi terpasang seluruh sistem timbang&#x27;.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan indikasi dan transmisi pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Evaluasi Total Cost of Ownership (TCO)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan biaya beli awal terhadap rugi <em>overfill</em>, perawatan, dan downtime.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian pertanyaan terbuka seputar indikasi dan transmisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok indikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan indikasi dalam pertanyaan terbuka seputar indikasi dan transmisi</li>
-    <li>Pokok transmisi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; kerangka kerja terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti indikasi dan transmisi sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (indikasi; transmisi) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar indikasi dan transmisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur indikasi dan transmisi diringkas oleh pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi indikasi dan transmisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus indikasi dari awal sampai akhir: rumusan soal, penerapan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi pada indikasi dan transmisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data indikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang indikasi dan transmisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar indikasi dan transmisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung indikasi dan transmisi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung indikasi dan transmisi" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model indikasi dan transmisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil indikasi dan transmisi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada indikasi dan transmisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar indikasi dan transmisi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan biaya beli awal terhadap rugi <em>overfill</em>, perawatan, dan downtime.</p>
+  <h4>Poin bahasan</h4><p>Sel murah tanpa kompensasi suhu baik atau rating IP memadai sering menimbulkan kehilangan bahan baku berlebih (<em>giveaway</em>) serta biaya penggantian berulang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Analisis TCO menggabungkan harga beli, mounting assembly, kabel, biaya kalibrasi, serta nilai ekonomi error timbang (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Jalur kopi <code>10.000 kg/hari</code>, error overfill <code>0,5%</code>. 2. Kerugian = <code>50 kg/hari</code> — jauh melampaui selisih harga sel presisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sel baja tahan karat bersegel las di pabrik ikan bertahan 5 tahun dibanding sel berlapis yang mati setiap 8 bulan. Latihan: sebutkan dua biaya tersembunyi akibat tanpa mounting kit tepat.</p>
+  <h4>Batas Cakupan</h4><p>Dasar bisnis pengadaan instrumen.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teknik ke manajemen proyek.</p>
+  <h4>Kesalahan umum</h4><p>Menjadikan harga satuan terendah sebagai satu-satunya kriteria tender.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model indikasi dan transmisi</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Spesifikasi Tender dan Penerimaan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memastikan seluruh parameter teknis tertulis jelas sebelum pemesanan unit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian pertanyaan terbuka seputar indikasi dan transmisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai indikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar indikasi dan transmisi</li>
-    <li>Pokok kegagalan model indikasi pada subbab ini</li>
-    <li>Pokok transmisi pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: indikasi dan transmisi dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — indikasi; transmisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar indikasi dan transmisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada indikasi dan transmisi bertumpu pada pakem kelompok ini: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal indikasi dan transmisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar indikasi dan transmisi diambil kasus yang memuat indikasi, lalu indikasi dan transmisi dikerjakan mengikuti pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data indikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga indikasi dan transmisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar indikasi dan transmisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan indikasi dan transmisi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan indikasi dan transmisi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar indikasi dan transmisi untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar indikasi dan transmisi dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memastikan seluruh parameter teknis tertulis jelas sebelum pemesanan unit.</p>
+  <h4>Poin bahasan</h4><p>Cantumkan <code>E_max</code>, kelas OIML, sensitivitas <code>mV/V</code>, material &amp; rating IP, kode kelembapan <code>CH/NH</code>, panjang kabel, rentang suhu kompensasi, serta sertifikat uji pabrik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi fisik penerimaan mencakup nomor seri, keutuhan segel kabel, dan kecocokan tabel sertifikat (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Periksa kesamaan <code>mV/V</code> antar sel pengganti. 2. Pastikan kode <code>CH</code> untuk ruang basah. 3. Arsipkan sertifikat uji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu verifikasi sertifikat 2 menit mencegah pencampuran sel <code>3,0 mV/V</code> dengan sel lama <code>2,0 mV/V</code>. Latihan: mengapa mencantumkan kode kelembapan wajib dalam tender silo luar ruang?</p>
+  <h4>Batas Cakupan</h4><p>Standarisasi pengadaan instrumen.</p>
+  <h4>Keterkaitan</h4><p>Menutup perancangan sebelum studi kasus Bab 16–17.</p>
+  <h4>Kesalahan umum</h4><p>Memesan sel pengganti hanya berdasarkan foto fisik dan angka kilogram saja.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme aplikasi: timbangan platform, crane scale, checkweigher, force langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi: timbangan platform, crane scale, checkweigher, force; Teknik pengukuran yang terkait dengan aplikasi: timbangan platform, crane scale, checkweigher, force; Perbandingan dengan pendekatan lain dalam aplikasi: timbangan platform, crane scale, checkweigher, force. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Studi Kasus 1: Jembatan Timbang Truk dan Checkweigher</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas dua aplikasi skala besar dan berkecepatan tinggi dengan tantangan lapangan berbeda.</p>
   <details>
-  <summary><h3>A. Mekanisme aplikasi: timbangan platform, crane scale, checkweigher, force langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Struktur Multi-Sel dan Pondasi Jembatan Timbang Truk</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menganalisis distribusi beban gandar pada dek baja/beton dengan 6 hingga 10 sel kolom.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: timbangan platform, crane scale, checkweigher, force secara tepat dalam rangkaian contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force. Pada akhir subbab, pembaca sanggup membedakan aplikasi: timbangan platform dari crane scale dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi: timbangan platform dalam contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force</li>
-    <li>Pokok crane scale pada subbab ini</li>
-    <li>Pokok checkweigher pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: timbangan platform, crane scale, checkweigher, force, dibaca persis dalam pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: timbangan platform; crane scale; checkweigher — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: timbangan platform, crane scale, checkweigher, force.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: timbangan platform, crane scale, checkweigher, force, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force yang memuat aplikasi: timbangan platform: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi diterapkan pada aplikasi: timbangan platform, crane scale, checkweigher, force baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: timbangan platform diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: timbangan platform, crane scale, checkweigher, force, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi: timbangan platform, crane scale, checkweigher, force") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi: timbangan platform, crane scale, checkweigher, force meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi: timbangan platform, crane scale, checkweigher, force", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi: timbangan platform, crane scale, checkweigher, force ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (servo berumpan-balik tertutup; stepper umumnya terbuka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis distribusi beban gandar pada dek baja/beton dengan 6 hingga 10 sel kolom.</p>
+  <h4>Poin bahasan</h4><p>Jembatan timbang (<em>weighbridge</em>) 60–80 ton menuntut pondasi beton rata dan drainase baik agar tiap sel menopang beban mati seimbang. Umumnya memakai <strong>sel kolom digital IP68/IP69K</strong>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kapasitas total sel dibuat jauh di atas beban truk maksimum untuk menampung beban gandar terkonsentrasi (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Dek 18 m memakai 8 sel digital × 30 ton. 2. Kapasitas gabungan = <code>240 ton</code> untuk melayani truk penuh 60–80 ton.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saluran kabel berpelindung pipa baja mencegah kerusakan gigitan tikus yang sering mengganggu jembatan luar ruang. Latihan: mengapa celah ujung jembatan harus selalu bebas dari kerikil?</p>
+  <h4>Batas Cakupan</h4><p>Desain infrastruktur timbang berat.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 12 dan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan genangan air dan lumpur merendam sel kolom di dasar lubang pondasi (<em>pit</em>).</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi: timbangan platform, crane scale, checkweigher, force</h3></summary>
-
+  <summary><h3>B. Pemuaian Termal Dek Baja dan Uji Beban Truk</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengelola pemuaian siang hari pada dek panjang serta prosedur verifikasi kalibrasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: timbangan platform, crane scale, checkweigher, force secara tepat dalam rangkaian contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: timbangan platform dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi: timbangan platform pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: timbangan platform, crane scale, checkweigher, force sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: strain gauge: faktor gauge ±2 untuk foil logam. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: timbangan platform; crane scale; checkweigher — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: timbangan platform, crane scale, checkweigher, force diringkas oleh pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: timbangan platform, crane scale, checkweigher, force pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: timbangan platform dari awal sampai akhir: rumusan soal, penerapan pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi pada aplikasi: timbangan platform, crane scale, checkweigher, force, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: timbangan platform yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: timbangan platform, crane scale, checkweigher, force dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force. Ruang subbab sebelumnya ("Mekanisme aplikasi: timbangan platform, crane scale, checkweigher, force langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: timbangan platform, crane scale, checkweigher, force") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi: timbangan platform, crane scale, checkweigher, force langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi: timbangan platform, crane scale, checkweigher, force kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: timbangan platform, crane scale, checkweigher, force", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: timbangan platform, crane scale, checkweigher, force sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengelola pemuaian siang hari pada dek panjang serta prosedur verifikasi kalibrasi.</p>
+  <h4>Poin bahasan</h4><p>Dek baja 18 m yang memanas <code>25 °C</code> dari pagi ke siang memuai beberapa milimeter. Dudukan <em>rocker pin</em> wajib bebas menyerap pemuaian agar tidak muncul gaya dorong termal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ekspansi linier dek <code>ΔL = α × L × ΔT</code>, dengan <code>α_baja = 12×10⁻⁶ /°C</code> (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>L = 18 m</code>, <code>ΔT = 25 °C</code>. 2. <code>ΔL = 12×10⁻⁶ × 18.000 × 25 = 5,4 mm</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kalibrasi menggunakan anak timbang 20 ton ditambah metode substitusi terkendali hingga beban atas, termasuk uji sudut tiap pasangan sel. Latihan: sebutkan dampak bila bumper samping menjepit pemuaian 5,4 mm tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Kompensasi gangguan luar ruang skala besar.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan Bab 6 dan Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Melakukan pengesahan jembatan 80 ton hanya memakai satu mobil pikap 1 ton.</p>
   </details>
-
   <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan aplikasi: timbangan platform, crane scale, checkweigher, force</h3></summary>
-
+  <summary><h3>C. Desain Checkweigher Kecepatan Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyusun konveyor penimbang cepat untuk ratusan kemasan per menit dengan akurasi gram.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: timbangan platform, crane scale, checkweigher, force secara tepat dalam rangkaian contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: timbangan platform — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: timbangan platform dalam contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force</li>
-    <li>Pokok crane scale pada subbab ini</li>
-    <li>Pokok checkweigher pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; kerangka kerja terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: timbangan platform, crane scale, checkweigher, force sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Istilah penyusunnya — aplikasi: timbangan platform; crane scale; checkweigher — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: timbangan platform, crane scale, checkweigher, force diringkas oleh pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: timbangan platform, crane scale, checkweigher, force pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: timbangan platform dari awal sampai akhir: rumusan soal, penerapan pakem servo berumpan-balik tertutup; stepper umumnya terbuka pada aplikasi: timbangan platform, crane scale, checkweigher, force, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: timbangan platform yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: timbangan platform, crane scale, checkweigher, force dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi: timbangan platform, crane scale, checkweigher, force") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: timbangan platform, crane scale, checkweigher, force") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi: timbangan platform, crane scale, checkweigher, force" sebagai bekal masuk; tanpa bekal itu, aplikasi: timbangan platform, crane scale, checkweigher, force kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi: timbangan platform, crane scale, checkweigher, force", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: timbangan platform, crane scale, checkweigher, force sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi: timbangan platform, crane scale, checkweigher, force rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strain gauge: faktor gauge ±2 untuk foil logam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun konveyor penimbang cepat untuk ratusan kemasan per menit dengan akurasi gram.</p>
+  <h4>Poin bahasan</h4><p>Checkweigher menggabungkan sabuk pengumpan (<em>infeed</em>), sabuk timbang ringan di atas sel cepat, sensor fotolistrik pemicu, dan unit penolak (<em>rejector</em>) otomatis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kinerja dievaluasi dari throughput (paket/menit), batas akurasi <code>±3σ</code>, dan konsistensi jarak antar paket (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Target <code>200 paket/menit</code> → siklus <code>300 ms/paket</code>. 2. Jaga sabuk rata dan rol bebas lengket untuk menekan getaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penambahan tudung akrilik (<em>draft shield</em>) melindungi meja timbang dari tiupan AC ruang produksi. Latihan: mengapa jarak antar paket (<em>pitch</em>) harus lebih besar daripada panjang meja timbang?</p>
+  <h4>Batas Cakupan</h4><p>Integrasi sensor cepat dan aktuator pemilah.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 11 tentang settling time.</p>
+  <h4>Kesalahan umum</h4><p>Menggantung motor penggerak konveyor berat langsung pada rangka meja timbang.</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam aplikasi: timbangan platform, crane scale, checkweigher, force</h3></summary>
-
+  <summary><h3>D. Kontrol Statistik Net Weight dan Umpan Balik Pengisi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memakai aliran data berat untuk menjaga kepatuhan kemasan sekaligus menekan <em>giveaway</em>.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: timbangan platform, crane scale, checkweigher, force secara tepat dalam rangkaian contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: timbangan platform — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: timbangan platform dalam contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force</li>
-    <li>Pokok crane scale pada subbab ini</li>
-    <li>Pokok checkweigher pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; kerangka kerja terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: timbangan platform, crane scale, checkweigher, force dipahami mengikuti pakem kelompok Sensor dan Aktuator — RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — aplikasi: timbangan platform; crane scale; checkweigher — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi: timbangan platform, crane scale, checkweigher, force bertumpu pada pakem kelompok ini: aktuator mengubah sinyal kendali menjadi gerak mekanik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi: timbangan platform, crane scale, checkweigher, force dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force diambil kasus yang memuat aplikasi: timbangan platform, lalu aplikasi: timbangan platform, crane scale, checkweigher, force dikerjakan mengikuti pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: timbangan platform dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: timbangan platform, crane scale, checkweigher, force harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi: timbangan platform, crane scale, checkweigher, force") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi: timbangan platform, crane scale, checkweigher, force") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi: timbangan platform, crane scale, checkweigher, force" sebagai bekal masuk; tanpa bekal itu, aplikasi: timbangan platform, crane scale, checkweigher, force kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi: timbangan platform, crane scale, checkweigher, force", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force dengan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memakai aliran data berat untuk menjaga kepatuhan kemasan sekaligus menekan <em>giveaway</em>.</p>
+  <h4>Poin bahasan</h4><p>Perangkat lunak menghitung rata-rata (<code>μ</code>) dan simpangan baku (<code>σ</code>) untuk mengirim umpan balik otomatis ke mesin pengisi serta menyimpan log paket yang ditolak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penurunan <code>σ</code> memungkinkan target isi nominal mendekati batas legal dengan risiko gagal minimal (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Perbaiki filter &amp; ketegangan sabuk → <code>σ</code> turun dari <code>1,2 g</code> ke <code>0,5 g</code>. 2. Hemat produk per kemasan tanpa melanggar batas legal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sensor konfirmasi di keranjang <em>reject</em> menjamin produk kurang timbang benar-benar keluar jalur. Latihan: sebutkan risiko jika sensor fotolistrik pemicu kotor tertutup tepung.</p>
+  <h4>Batas Cakupan</h4><p>Pengendalian proses statistik otomatis.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke audit Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menyetel ambang batas tolak terlalu sempit di bawah <code>3σ</code> alami mesin pengisi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi: timbangan platform, crane scale, checkweigher, force</h3></summary>
-
+  <summary><h3>E. Perbandingan Titik Cek Jembatan versus Checkweigher</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Merangkum daftar inspeksi cepat berbeda sesuai karakter fisik kedua sistem.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: timbangan platform, crane scale, checkweigher, force secara tepat dalam rangkaian contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force. Pada akhir subbab, pembaca sanggup membedakan aplikasi: timbangan platform dari crane scale dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi: timbangan platform dalam contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force</li>
-    <li>Pokok crane scale pada subbab ini</li>
-    <li>Pokok checkweigher pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: timbangan platform, crane scale, checkweigher, force, dibaca persis dalam pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: timbangan platform; crane scale; checkweigher — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: timbangan platform, crane scale, checkweigher, force.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: timbangan platform, crane scale, checkweigher, force, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force yang memuat aplikasi: timbangan platform: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada aplikasi: timbangan platform, crane scale, checkweigher, force baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: timbangan platform diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: timbangan platform, crane scale, checkweigher, force, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi: timbangan platform, crane scale, checkweigher, force") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi: timbangan platform, crane scale, checkweigher, force" sebagai bekal masuk; tanpa bekal itu, aplikasi: timbangan platform, crane scale, checkweigher, force kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan aplikasi: timbangan platform, crane scale, checkweigher, force untuk dipakai pada bab berikutnya, "Mekanisme di balik drift suhu dan kompensasi". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Merangkum daftar inspeksi cepat berbeda sesuai karakter fisik kedua sistem.</p>
+  <h4>Poin bahasan</h4><p>Pada <strong>jembatan timbang</strong>: cek genangan air, kotoran celah dek/bumper, dan kabel sel digital. Pada <strong>checkweigher</strong>: cek ketegangan sabuk, sambungan roller, celah paket, dan hembusan angin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Urutan inspeksi selalu mendahulukan verifikasi mekanis bersih sebelum melakukan ulang kalibrasi (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Bersihkan celah mekanis. 2. Pastikan tidak ada gaya luar (angin/air/gesekan). 3. Uji beban standar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Langkah ini mempercepat waktu pemulihan produksi dibanding berulang kali memutar setting perangkat lunak. Latihan: sebutkan perbedaan gangguan utama kedua sistem.</p>
+  <h4>Batas Cakupan</h4><p>Sintesis praktik pemecahan masalah.</p>
+  <h4>Keterkaitan</h4><p>Menutup studi kasus pertama.</p>
+  <h4>Kesalahan umum</h4><p>Mengulang kalibrasi checkweigher terus-menerus ketika bantalan roller sabuk sudah aus.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Mekanisme di balik drift suhu dan kompensasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui besaran penentu dan hubungan dasar drift suhu dan kompensasi; Mekanisme drift suhu dan kompensasi langkah demi langkah; Bukti, data, dan contoh pendukung drift suhu dan kompensasi; Sejarah singkat pemahaman tentang drift suhu dan kompensasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik drift suhu dan kompensasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Studi Kasus 2: Torsi Poros Motor dan Rig Uji Gaya Material</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas aplikasi jembatan Wheatstone untuk dinamometer motor dan mesin uji tarik/tekan material.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>A. Dinamometer Motor dengan Torque Meter In-Line</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengukur daya mekanis motor listrik secara akurat lewat bacaan torsi dan RPM serempak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian mekanisme di balik drift suhu dan kompensasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil drift suhu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik drift suhu dan kompensasi</li>
-    <li>Pokok hubungan dasar drift suhu pada subbab ini</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; kerangka kerja terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti drift suhu dan kompensasi sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — drift suhu; kompensasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik drift suhu dan kompensasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur drift suhu dan kompensasi diringkas oleh pakem kelompok berikut: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi drift suhu dan kompensasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus drift suhu dari awal sampai akhir: rumusan soal, penerapan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi pada drift suhu dan kompensasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data drift suhu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang drift suhu dan kompensasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik drift suhu dan kompensasi. Ruang subbab berikutnya ("Mekanisme drift suhu dan kompensasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, drift suhu dan kompensasi meletakkan bekal bagi seluruh rangkaian mekanisme di balik drift suhu dan kompensasi. Ke depan, hasilnya diteruskan ke "Mekanisme drift suhu dan kompensasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem strain gauge: faktor gauge ±2 untuk foil logam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil drift suhu dan kompensasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada drift suhu dan kompensasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik drift suhu dan kompensasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengukur daya mekanis motor listrik secara akurat lewat bacaan torsi dan RPM serempak.</p>
+  <h4>Poin bahasan</h4><p>Sensor torsi <em>in-line</em> dipasang di antara motor uji dan rem beban dengan <strong>kopling fleksibel ganda</strong> agar hanya momen puntir murni yang masuk ke elemen regangan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya poros <code>P = (2π × N × T) / 60</code> (W), efisiensi <code>η = P_mekanis / P_listrik</code> (Alciatore &amp; Histand, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>T = 25 N·m</code>, <code>N = 1.500 RPM</code> → <code>P_mek ≈ 3.927 W</code>. 2. <code>P_listrik = 4.600 W</code> → <code>η ≈ 85,4%</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kopling cakram atau bellows tanpa <em>backlash</em> menjaga akurasi torsi di bawah 0,2%. Latihan: hitung efisiensi motor jika <code>P_listrik = 5.000 W</code> dan <code>T = 28 N·m</code> pada <code>1.500 RPM</code>.</p>
+  <h4>Batas Cakupan</h4><p>Penerapan pengukuran torsi putar.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 8 secara langsung.</p>
+  <h4>Kesalahan umum</h4><p>Memasang torque meter tanpa kopling fleksibel sehingga beban lentur mengacaukan hasil.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme drift suhu dan kompensasi langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Pemilihan Slip-Ring vs Telemetri pada Rig Kecepatan Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan teknologi transmisi sinyal putar sesuai RPM dan kebersihan lingkungan uji.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian mekanisme di balik drift suhu dan kompensasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai drift suhu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme drift suhu dalam mekanisme di balik drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; kerangka kerja terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah drift suhu dan kompensasi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Unsur istilah yang menyusunnya (drift suhu; kompensasi) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik drift suhu dan kompensasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks drift suhu dan kompensasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada drift suhu dan kompensasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik drift suhu dan kompensasi yang memuat drift suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem strain gauge: faktor gauge ±2 untuk foil logam diterapkan pada drift suhu dan kompensasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada drift suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada drift suhu dan kompensasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik drift suhu dan kompensasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar drift suhu dan kompensasi") dan subbab berikutnya ("Bukti, data, dan contoh pendukung drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada drift suhu dan kompensasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (encoder inkremental menghitung pulsa; absolut membaca kode posisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan teknologi transmisi sinyal putar sesuai RPM dan kebersihan lingkungan uji.</p>
+  <h4>Poin bahasan</h4><p>Rig putar di bawah 3.000 RPM dapat memakai slip-ring ekonomis dengan jadwal ganti sikat. Rig kecepatan tinggi atau berminyak wajib memakai <strong>telemetri induktif digital</strong> bebas kontak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penghilangan sikat geser meniadakan derau kontak serta batas panas gesekan pada RPM tinggi (Doebelin, 2003).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Uji poros pompa <code>1.450 RPM</code> → slip-ring cukup. 2. Uji turbocharger <code>25.000 RPM</code> → wajib telemetri nirkabel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Telemetri modern juga dapat mengirim data torsi langsung ke CAN bus rig pengujian. Latihan: sebutkan dua keuntungan pemeliharaan telemetri dibanding slip-ring.</p>
+  <h4>Batas Cakupan</h4><p>Pilihan teknologi transmisi putar.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 8 dan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan slip-ring standar untuk pengujian spindle berkecepatan 15.000 RPM.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>C. Uji Torsi Reaktif pada Cradle Dynamometer</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengukur torsi motor secara ekonomis memakai lengan momen dan load cell S-beam statis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian mekanisme di balik drift suhu dan kompensasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok drift suhu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik drift suhu dan kompensasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung drift suhu pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: drift suhu dan kompensasi dipahami mengikuti pakem kelompok Sensor dan Aktuator — RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Pembaca dikenalkan pada kosakata pokoknya — drift suhu; kompensasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik drift suhu dan kompensasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada drift suhu dan kompensasi bertumpu pada pakem kelompok ini: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal drift suhu dan kompensasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik drift suhu dan kompensasi diambil kasus yang memuat drift suhu, lalu drift suhu dan kompensasi dikerjakan mengikuti pakem aktuator mengubah sinyal kendali menjadi gerak mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data drift suhu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga drift suhu dan kompensasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik drift suhu dan kompensasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme drift suhu dan kompensasi langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme drift suhu dan kompensasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik drift suhu dan kompensasi dengan pakem servo berumpan-balik tertutup; stepper umumnya terbuka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengukur torsi motor secara ekonomis memakai lengan momen dan load cell S-beam statis.</p>
+  <h4>Poin bahasan</h4><p>Rangka stator motor ditumpu bantalan ayun sehingga torsi reaksi disalurkan melalui lengan sepanjang <code>r</code> menuju load cell statis yang dikalibrasi tanpa bagian berputar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Torsi reaktif <code>T = F × r</code> (N·m) dengan gaya tegak lurus lengan (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>r = 0,5 m</code>, tare berat lengan ke nol. 2. Gaya terbaca <code>F = 84 N</code> → <code>T = 42 N·m</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Metode ini menghindari biaya kopling ganda mahal namun menuntut perawatan bantalan ayun rendah gesekan. Latihan: mengapa sendi tarik pada ujung lengan wajib dipasang tegak lurus?</p>
+  <h4>Batas Cakupan</h4><p>Alternatif ekonomis rig uji motor.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan Bab 1 dan Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Lupa melakukan <em>tare</em> terhadap berat lengan baja sebelum uji beban kecil.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>D. Universal Testing Machine (UTM) Sesuai ISO 7500-1</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Merekam kurva gaya–perpindahan sampel uji tarik dan tekan hingga titik patah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian mekanisme di balik drift suhu dan kompensasi. Pada akhir subbab, pembaca sanggup membedakan drift suhu dari kompensasi dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik drift suhu dan kompensasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang drift suhu dalam mekanisme di balik drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah drift suhu dan kompensasi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Unsur istilah yang menyusunnya (drift suhu; kompensasi) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik drift suhu dan kompensasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks drift suhu dan kompensasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada drift suhu dan kompensasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik drift suhu dan kompensasi yang memuat drift suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti diterapkan pada drift suhu dan kompensasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada drift suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada drift suhu dan kompensasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik drift suhu dan kompensasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung drift suhu dan kompensasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan drift suhu dan kompensasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Merekam kurva gaya–perpindahan sampel uji tarik dan tekan hingga titik patah.</p>
+  <h4>Poin bahasan</h4><p>UTM memakai load cell <em>pancake</em> atau S-beam dua arah berakurasi tinggi yang diklasifikasikan berdasarkan <strong>ISO 7500-1:2018</strong> (kelas 0,5 atau kelas 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tegangan teknik <code>σ = F / A₀</code> (Pa), dengan <code>F</code> gaya load cell (N) dan <code>A₀</code> luas penampang awal (m²) (ISO, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Sampel baja <code>A₀ = 100 mm²</code> (<code>10⁻⁴ m²</code>), patah pada <code>F = 45 kN</code>. 2. Kuat tarik <code>σ_u = 450 MPa</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Aktifkan batas pengaman perangkat lunak agar benturan balik (<em>recoil</em>) saat spesimen getas patah tidak merusak sel. Latihan: hitung kuat tarik jika <code>A₀ = 50 mm²</code> dan <code>F = 20 kN</code>.</p>
+  <h4>Batas Cakupan</h4><p>Metrologi gaya pengujian material.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 14 tentang overload.</p>
+  <h4>Kesalahan umum</h4><p>Mengganti <em>grip</em> penjepit sampel berat tanpa melakukan <em>zero</em> ulang sebelum uji tarik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan drift suhu dan kompensasi</h3></summary>
-
+  <summary><h3>E. Kalibrasi Torsi dengan Lengan Momen dan Gravitasi Lokal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memverifikasi keakuratan sensor torsi statis memakai anak timbang tertelusur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan drift suhu dan kompensasi secara tepat dalam rangkaian mekanisme di balik drift suhu dan kompensasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai drift suhu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan drift suhu dalam mekanisme di balik drift suhu dan kompensasi</li>
-    <li>Pokok kompensasi pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti drift suhu dan kompensasi sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Pembaca dikenalkan pada kosakata pokoknya — drift suhu; kompensasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik drift suhu dan kompensasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur drift suhu dan kompensasi diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi drift suhu dan kompensasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus drift suhu dari awal sampai akhir: rumusan soal, penerapan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik pada drift suhu dan kompensasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data drift suhu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang drift suhu dan kompensasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik drift suhu dan kompensasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang drift suhu dan kompensasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang drift suhu dan kompensasi" sebagai bekal masuk; tanpa bekal itu, drift suhu dan kompensasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik drift suhu dan kompensasi untuk dipakai pada bab berikutnya, "Keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem servo berumpan-balik tertutup; stepper umumnya terbuka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil drift suhu dan kompensasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada drift suhu dan kompensasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik drift suhu dan kompensasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi keakuratan sensor torsi statis memakai anak timbang tertelusur.</p>
+  <h4>Poin bahasan</h4><p>Lengan kalibrasi presisi berwaterpass diberi anak timbang standar pada kedua arah putar (CW dan CCW) untuk memverifikasi linearitas dan histeresis torsi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Torsi acuan <code>T_ref = m × g × L_lengan</code>, memakai nilai percepatan gravitasi lokal <code>g</code> (OIML, 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. <code>m = 10 kg</code>, <code>g = 9,78 m/s²</code>, <code>L = 1,0 m</code>. 2. <code>T_ref = 97,8 N·m</code> (bukan <code>100 N·m</code>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Memakai nilai bulat <code>g = 10 m/s²</code> menimbulkan error sistematis <code>~2,2%</code>, jauh melampaui toleransi sensor kelas <code>0,1%</code>. Latihan: mengapa lengan kalibrasi harus benar-benar horizontal?</p>
+  <h4>Batas Cakupan</h4><p>Ketelusuran kalibrasi rig laboratorium.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 1 dan Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Memakai <code>g = 10 m/s²</code> saat menghitung torsi referensi sertifikat kalibrasi presisi.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme overload dan fatigue concern pada elemen sensor langkah demi langkah; Penerapan overload dan fatigue concern pada elemen sensor pada kasus nyata; Batas keabsahan dan kegagalan model overload dan fatigue concern pada elemen sensor; Salah tafsir yang lazim mengenai overload dan fatigue concern pada elemen sensor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Pemeliharaan Preventif, Audit Berkala, dan Peta Pengembangan</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum jadwal pemeliharaan, audit mutu berkala, keselamatan kerja, serta arah belajar lanjut.</p>
   <details>
-  <summary><h3>A. Mekanisme overload dan fatigue concern pada elemen sensor langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Jadwal Inspeksi Harian, Bulanan, dan Tahunan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyusun kalender perawatan preventif terstruktur guna mencegah kegagalan mendadak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan overload dan fatigue concern pada elemen sensor secara tepat dalam rangkaian keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil overload dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme overload dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini</li>
-    <li>Pokok fatigue concern pada elemen sensor langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti overload dan fatigue concern pada elemen sensor sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Istilah penyusunnya — overload; fatigue concern pada elemen sensor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur overload dan fatigue concern pada elemen sensor diringkas oleh pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi overload dan fatigue concern pada elemen sensor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus overload dari awal sampai akhir: rumusan soal, penerapan pakem servo berumpan-balik tertutup; stepper umumnya terbuka pada overload dan fatigue concern pada elemen sensor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data overload yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang overload dan fatigue concern pada elemen sensor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Penerapan overload dan fatigue concern pada elemen sensor pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, overload dan fatigue concern pada elemen sensor meletakkan bekal bagi seluruh rangkaian keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Penerapan overload dan fatigue concern pada elemen sensor pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil overload dan fatigue concern pada elemen sensor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada overload dan fatigue concern pada elemen sensor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strain gauge: faktor gauge ±2 untuk foil logam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun kalender perawatan preventif terstruktur guna mencegah kegagalan mendadak.</p>
+  <h4>Poin bahasan</h4><p><strong>Harian:</strong> cek nol kosong dan celah meja. <strong>Bulanan:</strong> cek baut mounting, bellows pipa, dan segel junction box. <strong>Tahunan:</strong> kalibrasi menyeluruh serta uji sudut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bandingkan hasil berkala terhadap batas toleransi untuk mendeteksi tren drift lebih awal (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pagi hari: taruh <em>check weight</em> 20 kg. 2. Catat deviasi pada log shift. 3. Eskalasi bila melampaui batas peringatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Inspeksi 1 menit tiap shift menangkap serpihan yang mengganjal bawah platform sebelum produksi salah takar. Latihan: sebutkan tiga poin inspeksi bulanan junction box luar ruang.</p>
+  <h4>Batas Cakupan</h4><p>Operasional keandalan harian.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 9 tentang diagnosis error.</p>
+  <h4>Kesalahan umum</h4><p>Menunggu komplain pelanggan atau sel mati baru memeriksa kondisi fisik timbangan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan overload dan fatigue concern pada elemen sensor pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Penggunaan Check Weight dan Bagan Kendali</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memantau stabilitas timbangan antar jadwal kalibrasi tahunan dengan kendali statistik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan overload dan fatigue concern pada elemen sensor secara tepat dalam rangkaian keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil overload dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan overload dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini</li>
-    <li>Pokok fatigue concern pada elemen sensor pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah overload dan fatigue concern pada elemen sensor, dibaca persis dalam pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Istilah penyusunnya — overload; fatigue concern pada elemen sensor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks overload dan fatigue concern pada elemen sensor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada overload dan fatigue concern pada elemen sensor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini yang memuat overload: diketahui dan ditanyakan ditulis lebih dulu, pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas diterapkan pada overload dan fatigue concern pada elemen sensor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada overload diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada overload dan fatigue concern pada elemen sensor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme overload dan fatigue concern pada elemen sensor langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model overload dan fatigue concern pada elemen sensor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme overload dan fatigue concern pada elemen sensor langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, overload dan fatigue concern pada elemen sensor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model overload dan fatigue concern pada elemen sensor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada overload dan fatigue concern pada elemen sensor ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strain gauge: faktor gauge ±2 untuk foil logam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memantau stabilitas timbangan antar jadwal kalibrasi tahunan dengan kendali statistik.</p>
+  <h4>Poin bahasan</h4><p>Hasil uji <em>check weight</em> harian diplot pada grafik dengan batas peringatan (<code>±2σ</code>) dan batas tindakan (<code>±3σ</code>) untuk membedakan variasi acak dari pergeseran sistematis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua atau tiga titik berurutan melewati <code>±2σ</code> menjadi sinyal investigasi mekanis sebelum <em>re-span</em> (Bentley, 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Check weight <code>50 kg</code> terbaca <code>+0,05 → +0,18 → +0,35 kg</code> dalam 3 minggu. 2. Cek kerak mengeras di bawah meja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bagan kendali menjadi bukti kuat kepatuhan sistem mutu <strong>ISO 9001:2015</strong> saat audit pelanggan. Latihan: apa tindakan tepat bila pembacaan hanya melompat satu kali saat pagi sangat dingin?</p>
+  <h4>Batas Cakupan</h4><p>Jaminan mutu statistik harian.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan Bab 15 ke operasi pabrik.</p>
+  <h4>Kesalahan umum</h4><p>Mengkalibrasi ulang <em>span</em> setiap hari mengikuti fluktuasi acak kecil dari check weight.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model overload dan fatigue concern pada elemen sensor</h3></summary>
-
+  <summary><h3>C. Dokumentasi Riwayat, Label Status, dan ISO 9001:2015</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengelola berkas kalibrasi, histori penggantian sel, serta stiker layak pakai tiap aset.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan overload dan fatigue concern pada elemen sensor secara tepat dalam rangkaian keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok overload tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model overload pada subbab ini</li>
-    <li>Pokok fatigue concern pada elemen sensor pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah overload dan fatigue concern pada elemen sensor, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — overload; fatigue concern pada elemen sensor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks overload dan fatigue concern pada elemen sensor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada overload dan fatigue concern pada elemen sensor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini yang memuat overload: diketahui dan ditanyakan ditulis lebih dulu, pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas diterapkan pada overload dan fatigue concern pada elemen sensor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada overload diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada overload dan fatigue concern pada elemen sensor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan overload dan fatigue concern pada elemen sensor pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai overload dan fatigue concern pada elemen sensor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan overload dan fatigue concern pada elemen sensor pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, overload dan fatigue concern pada elemen sensor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai overload dan fatigue concern pada elemen sensor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengelola berkas kalibrasi, histori penggantian sel, serta stiker layak pakai tiap aset.</p>
+  <h4>Poin bahasan</h4><p>Setiap aset timbangan harus terhubung ke riwayat nomor seri sel, sertifikat kalibrasi, ketidakpastian, dan tanggal jatuh tempo berikutnya sesuai klausul pemantauan alat ukur <strong>ISO 9001:2015</strong>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketelusuran menuntut rantai sertifikat tak terputus dari lantai pabrik ke standar nasional/internasional (ISO, 2015).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pasang stiker hijau (Layak), kuning (Peringatan), atau merah (Dilarang Pakai). 2. Arsipkan digital terpusat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Akses cepat arsip digital memangkas waktu persiapan audit mutu pelanggan farmasi menjadi hitungan menit. Latihan: mengapa histori nomor seri sel lama tetap wajib disimpan?</p>
+  <h4>Batas Cakupan</h4><p>Tata kelola kepatuhan mutu resmi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 10 tentang OIML.</p>
+  <h4>Kesalahan umum</h4><p>Tetap memakai timbangan tanpa stiker masa berlaku kalibrasi di jalur pengemasan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai overload dan fatigue concern pada elemen sensor</h3></summary>
-
+  <summary><h3>D. Keselamatan Kerja (K3) dan LOTO Saat Servis</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerapkan prosedur aman saat bekerja di bawah silo berat, jembatan timbang, dan area las.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan overload dan fatigue concern pada elemen sensor secara tepat dalam rangkaian keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil overload dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai overload dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini</li>
-    <li>Pokok fatigue concern pada elemen sensor pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; kerangka kerja terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah overload dan fatigue concern pada elemen sensor, dibaca persis dalam pakem kelompok Sensor dan Aktuator: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Unsur istilah yang menyusunnya (overload; fatigue concern pada elemen sensor) diurai lebih dulu, sebab kekeliruan pada keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks overload dan fatigue concern pada elemen sensor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada overload dan fatigue concern pada elemen sensor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini yang memuat overload: diketahui dan ditanyakan ditulis lebih dulu, pakem servo berumpan-balik tertutup; stepper umumnya terbuka diterapkan pada overload dan fatigue concern pada elemen sensor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada overload diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada overload dan fatigue concern pada elemen sensor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model overload dan fatigue concern pada elemen sensor") dan subbab berikutnya ("Pertanyaan terbuka terkait overload dan fatigue concern pada elemen sensor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model overload dan fatigue concern pada elemen sensor" sebagai bekal masuk; tanpa bekal itu, overload dan fatigue concern pada elemen sensor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait overload dan fatigue concern pada elemen sensor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada overload dan fatigue concern pada elemen sensor ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (encoder inkremental menghitung pulsa; absolut membaca kode posisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan prosedur aman saat bekerja di bawah silo berat, jembatan timbang, dan area las.</p>
+  <h4>Poin bahasan</h4><p>Penggantian sel tangki besar wajib memakai <strong>dummy block baja</strong> bersertifikat atau dongkrak terkunci, serta <strong>LOTO</strong> (<em>Lockout/Tagout</em>) pada motor pengaduk, konveyor, dan katup pengisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Isolasi energi mekanis, listrik, dan fluida mencegah cedera himpit serta kerusakan foil oleh arus las (Alciatore &amp; Histand, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Terapkan LOTO pada panel. 2. Topang dek memakai balok baja bersertifikat. 3. Lepas kabel sel sebelum perbaikan rangka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kepatuhan prosedur K3 melindungi keselamatan teknisi sekaligus menghemat biaya kerusakan indikator akibat lonjakan las. Latihan: mengapa mengganti sel di bawah tangki berisi cairan tanpa penopang pengunci berbahaya?</p>
+  <h4>Batas Cakupan</h4><p>Keselamatan kerja lapangan.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat Bab 9 tentang las.</p>
+  <h4>Kesalahan umum</h4><p>Mendongkrak jembatan timbang truk tanpa balok penahan mekanis pengunci.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait overload dan fatigue concern pada elemen sensor</h3></summary>
-
+  <summary><h3>E. Peta Pengembangan: IIoT, Force-Feedback, dan Lintas Bidang</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghubungkan fondasi load cell dan torsi ke otomasi modern serta buku lanjutan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan overload dan fatigue concern pada elemen sensor secara tepat dalam rangkaian keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan overload dari fatigue concern pada elemen sensor dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait overload dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini</li>
-    <li>Pokok fatigue concern pada elemen sensor pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; kerangka kerja terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti overload dan fatigue concern pada elemen sensor sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: aktuator mengubah sinyal kendali menjadi gerak mekanik. Unsur istilah yang menyusunnya (overload; fatigue concern pada elemen sensor) diurai lebih dulu, sebab kekeliruan pada keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur overload dan fatigue concern pada elemen sensor diringkas oleh pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi overload dan fatigue concern pada elemen sensor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus overload dari awal sampai akhir: rumusan soal, penerapan pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti pada overload dan fatigue concern pada elemen sensor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data overload yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang overload dan fatigue concern pada elemen sensor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai overload dan fatigue concern pada elemen sensor") dan subbab berikutnya ("Sejarah singkat pemahaman tentang overload dan fatigue concern pada elemen sensor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai overload dan fatigue concern pada elemen sensor" sebagai bekal masuk; tanpa bekal itu, overload dan fatigue concern pada elemen sensor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang overload dan fatigue concern pada elemen sensor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil overload dan fatigue concern pada elemen sensor sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan fondasi load cell dan torsi ke otomasi modern serta buku lanjutan.</p>
+  <h4>Poin bahasan</h4><p>Penguasaan strain gauge, jembatan Wheatstone, standar OIML R 60:2021, dan isolasi mekanis menjadi landasan menuju <strong>IIoT</strong>, analitik prediktif, dan kendali robotik berbasis umpan balik gaya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Integrasi data register transmiter ke gerbang edge memungkinkan deteksi anomali getaran dan drift secara otomatis (Fraden, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Hubungkan transmiter berat ke Modbus/EtherNet-IP. 2. Kirim tren <em>zero drift</em> ke dasbor edge. 3. Lanjutkan ke sistem kontrol robotik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Setelah menuntaskan seluruh 18 bab ini, pembaca siap merancang, mengintegrasikan, dan mengaudit sistem pengukuran gaya maupun timbangan industri. Latihan: tentukan satu parameter prediktif yang layak dipantau pada silo pabrik Anda.</p>
+  <h4>Batas Cakupan</h4><p>Penutup sintesis seri Buku 42.</p>
+  <h4>Keterkaitan</h4><p>Menutup rangkaian 18 bab secara utuh.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan analitik AI cloud tanpa memastikan dasar mekanis dan kalibrasi lapangan sudah benar.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang overload dan fatigue concern pada elemen sensor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan overload dan fatigue concern pada elemen sensor secara tepat dalam rangkaian keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai overload — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang overload dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini</li>
-    <li>Pokok fatigue concern pada elemen sensor pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah overload dan fatigue concern pada elemen sensor, dibaca persis dalam pakem kelompok Sensor dan Aktuator: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Unsur istilah yang menyusunnya (overload; fatigue concern pada elemen sensor) diurai lebih dulu, sebab kekeliruan pada keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks overload dan fatigue concern pada elemen sensor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada overload dan fatigue concern pada elemen sensor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini yang memuat overload: diketahui dan ditanyakan ditulis lebih dulu, pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar diterapkan pada overload dan fatigue concern pada elemen sensor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada overload diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada overload dan fatigue concern pada elemen sensor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait overload dan fatigue concern pada elemen sensor") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan overload dan fatigue concern pada elemen sensor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait overload dan fatigue concern pada elemen sensor" sebagai bekal masuk; tanpa bekal itu, overload dan fatigue concern pada elemen sensor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan overload dan fatigue concern pada elemen sensor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan overload dan fatigue concern pada elemen sensor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan overload dan fatigue concern pada elemen sensor secara tepat dalam rangkaian keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan overload dari fatigue concern pada elemen sensor dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan overload dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini</li>
-    <li>Pokok fatigue concern pada elemen sensor pada subbab ini</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: strain gauge: faktor gauge ±2 untuk foil logam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti overload dan fatigue concern pada elemen sensor sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Istilah penyusunnya — overload; fatigue concern pada elemen sensor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur overload dan fatigue concern pada elemen sensor diringkas oleh pakem kelompok berikut: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi overload dan fatigue concern pada elemen sensor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus overload dari awal sampai akhir: rumusan soal, penerapan pakem strain gauge: faktor gauge ±2 untuk foil logam pada overload dan fatigue concern pada elemen sensor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data overload yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang overload dan fatigue concern pada elemen sensor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang overload dan fatigue concern pada elemen sensor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang overload dan fatigue concern pada elemen sensor" sebagai bekal masuk; tanpa bekal itu, overload dan fatigue concern pada elemen sensor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Mekanisme di balik indikasi dan transmisi". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil overload dan fatigue concern pada elemen sensor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada overload dan fatigue concern pada elemen sensor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan overload dan fatigue concern pada elemen sensor dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Mekanisme di balik indikasi dan transmisi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui mekanisme indikasi dan transmisi langkah demi langkah; Penerapan indikasi dan transmisi pada kasus nyata; Batas keabsahan dan kegagalan model indikasi dan transmisi; Salah tafsir yang lazim mengenai indikasi dan transmisi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik indikasi dan transmisi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme indikasi dan transmisi langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian mekanisme di balik indikasi dan transmisi. Pada akhir subbab, pembaca sanggup membedakan indikasi dari transmisi dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik indikasi dan transmisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme indikasi dalam mekanisme di balik indikasi dan transmisi</li>
-    <li>Pokok transmisi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; dimensi hitung terkait: encoder inkremental menghitung pulsa; absolut membaca kode posisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti indikasi dan transmisi sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — indikasi; transmisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik indikasi dan transmisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur indikasi dan transmisi diringkas oleh pakem kelompok berikut: servo berumpan-balik tertutup; stepper umumnya terbuka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi indikasi dan transmisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus indikasi dari awal sampai akhir: rumusan soal, penerapan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas pada indikasi dan transmisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data indikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang indikasi dan transmisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik indikasi dan transmisi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan indikasi dan transmisi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, indikasi dan transmisi meletakkan bekal bagi seluruh rangkaian mekanisme di balik indikasi dan transmisi. Ke depan, hasilnya diteruskan ke "Penerapan indikasi dan transmisi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil indikasi dan transmisi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada indikasi dan transmisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik indikasi dan transmisi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem servo berumpan-balik tertutup; stepper umumnya terbuka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan indikasi dan transmisi pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian mekanisme di balik indikasi dan transmisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok indikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan indikasi dalam mekanisme di balik indikasi dan transmisi</li>
-    <li>Pokok transmisi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: strain gauge: faktor gauge ±2 untuk foil logam; kerangka kerja terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah indikasi dan transmisi, dibaca persis dalam pakem kelompok Sensor dan Aktuator: aktuator mengubah sinyal kendali menjadi gerak mekanik. Unsur istilah yang menyusunnya (indikasi; transmisi) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik indikasi dan transmisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks indikasi dan transmisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada indikasi dan transmisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik indikasi dan transmisi yang memuat indikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi diterapkan pada indikasi dan transmisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada indikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada indikasi dan transmisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik indikasi dan transmisi. Ruang subbab sebelumnya ("Mekanisme indikasi dan transmisi langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme indikasi dan transmisi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model indikasi dan transmisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada indikasi dan transmisi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strain gauge: faktor gauge ±2 untuk foil logam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model indikasi dan transmisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian mekanisme di balik indikasi dan transmisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai indikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik indikasi dan transmisi</li>
-    <li>Pokok kegagalan model indikasi pada subbab ini</li>
-    <li>Pokok transmisi pada subbab ini</li>
-    <li>Kerangka: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; kerangka kerja terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: indikasi dan transmisi dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — indikasi; transmisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik indikasi dan transmisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada indikasi dan transmisi bertumpu pada pakem kelompok ini: aktuator mengubah sinyal kendali menjadi gerak mekanik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal indikasi dan transmisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik indikasi dan transmisi diambil kasus yang memuat indikasi, lalu indikasi dan transmisi dikerjakan mengikuti pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data indikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga indikasi dan transmisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik indikasi dan transmisi. Ruang subbab sebelumnya ("Penerapan indikasi dan transmisi pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan indikasi dan transmisi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai indikasi dan transmisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik indikasi dan transmisi dengan pakem strain gauge: faktor gauge ±2 untuk foil logam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai indikasi dan transmisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian mekanisme di balik indikasi dan transmisi. Pada akhir subbab, pembaca sanggup membedakan indikasi dari transmisi dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik indikasi dan transmisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai indikasi dalam mekanisme di balik indikasi dan transmisi</li>
-    <li>Pokok transmisi pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; kerangka kerja terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti indikasi dan transmisi sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Istilah penyusunnya — indikasi; transmisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik indikasi dan transmisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur indikasi dan transmisi diringkas oleh pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi indikasi dan transmisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus indikasi dari awal sampai akhir: rumusan soal, penerapan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas pada indikasi dan transmisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data indikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang indikasi dan transmisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik indikasi dan transmisi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model indikasi dan transmisi") dan subbab berikutnya ("Pertanyaan terbuka terkait indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model indikasi dan transmisi" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait indikasi dan transmisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil indikasi dan transmisi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada indikasi dan transmisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik indikasi dan transmisi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aktuator mengubah sinyal kendali menjadi gerak mekanik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait indikasi dan transmisi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indikasi dan transmisi secara tepat dalam rangkaian mekanisme di balik indikasi dan transmisi. Pada akhir subbab, pembaca sanggup membedakan indikasi dari transmisi dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik indikasi dan transmisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait indikasi dalam mekanisme di balik indikasi dan transmisi</li>
-    <li>Pokok transmisi pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: indikasi dan transmisi dipahami mengikuti pakem kelompok Sensor dan Aktuator — encoder inkremental menghitung pulsa; absolut membaca kode posisi. Unsur istilah yang menyusunnya (indikasi; transmisi) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik indikasi dan transmisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada indikasi dan transmisi bertumpu pada pakem kelompok ini: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal indikasi dan transmisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik indikasi dan transmisi diambil kasus yang memuat indikasi, lalu indikasi dan transmisi dikerjakan mengikuti pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data indikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga indikasi dan transmisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik indikasi dan transmisi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai indikasi dan transmisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai indikasi dan transmisi" sebagai bekal masuk; tanpa bekal itu, indikasi dan transmisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik indikasi dan transmisi untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik indikasi dan transmisi dengan pakem strain gauge: faktor gauge ±2 untuk foil logam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Sensor dan Aktuator). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti; dimensi hitung terkait: aktuator mengubah sinyal kendali menjadi gerak mekanik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem aktuator mengubah sinyal kendali menjadi gerak mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: encoder inkremental menghitung pulsa; absolut membaca kode posisi; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: aktuator mengubah sinyal kendali menjadi gerak mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aktuator mengubah sinyal kendali menjadi gerak mekanik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar; kerangka kerja terkait: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: strain gauge: faktor gauge ±2 untuk foil logam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem aktuator mengubah sinyal kendali menjadi gerak mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strain gauge: faktor gauge ±2 untuk foil logam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: aktuator mengubah sinyal kendali menjadi gerak mekanik; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem aktuator mengubah sinyal kendali menjadi gerak mekanik diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; dimensi hitung terkait: servo berumpan-balik tertutup; stepper umumnya terbuka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone dengan pakem karakteristik statis: linearitas, histeresis, resolusi, sensitivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; kerangka kerja terkait: RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sensor dan Aktuator — servo berumpan-balik tertutup; stepper umumnya terbuka. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem encoder inkremental menghitung pulsa; absolut membaca kode posisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone dengan pakem sinyal standar 4-20 mA kebal gangguan dan putus terdeteksi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: servo berumpan-balik tertutup; stepper umumnya terbuka; dimensi hitung terkait: karakteristik statis: linearitas, histeresis, resolusi, sensitivitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sensor dan Aktuator: servo berumpan-balik tertutup; stepper umumnya terbuka. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: encoder inkremental menghitung pulsa; absolut membaca kode posisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem RTD Pt100 linear; termokopel berjangkauan suhu lebih lebar diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: gaya, Torsi, dan Beban: Load Cell dan Jembatan Wheatstone. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Sensor dan Aktuator. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem LVDT mengukur 0,25 mm sampai 250 mm tanpa gesekan inti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (encoder inkremental menghitung pulsa; absolut membaca kode posisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
