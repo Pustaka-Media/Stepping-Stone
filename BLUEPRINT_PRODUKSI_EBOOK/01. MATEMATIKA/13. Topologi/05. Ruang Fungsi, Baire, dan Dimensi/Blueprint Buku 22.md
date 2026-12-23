@@ -777,7 +777,7 @@
   <h4>Keterkaitan</h4>
   <p>Menjadi langkah awal kunci yang disempurnakan di subbab B–D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih tanda $+1$ secara tetap sehingga terkadang melintasi puncak $1/2$ dan merusak linearitas suku $m$.</p>
+  <p>Menggeser selang uji menjadi $[x, x+4^{-m-1}]$ alih-alih memakai titik grid $[u_m, v_m]$, sehingga kelipatan $1/(2\cdot 4^n)$ dapat masuk ke bagian dalam selang.</p>
   </details>
 
   <details>
@@ -785,15 +785,15 @@
   <p><strong>Catatan:</strong> Menyederhanakan kuosien selisih tak hingga menjadi jumlah berhingga.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan bahwa $\phi(4^n(x+h_m))=\phi(4^n x)$ untuk setiap indeks $n\gt m$.</p>
+  <p>Pembaca mampu membuktikan bahwa $\phi(4^n v_m)=\phi(4^n u_m)$ untuk setiap indeks $n\gt m$.</p>
   <h4>Poin bahasan</h4>
-  <p>Memanfaatkan sifat periodik $\phi(u+k)=\phi(u)$ untuk semua bilangan bulat $k=4^{n-m-1}\varepsilon_m$. Teknik estimasi kuosien selisih maju-mundur pada titik dyadik merujuk pada metode pembuktian analitis [S3] Bab 11.</p>
+  <p>Memanfaatkan sifat periodik $\phi(u+k)=\phi(u)$ untuk bilangan bulat $k=4^n(v_m-u_m)=4^{n-m-1}$. Teknik estimasi kuosien selisih maju-mundur pada titik dyadik merujuk pada metode pembuktian analitis [S3] Bab 11.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Karena $n\ge m+1$, maka $4^n h_m = 4^{n-m-1}\varepsilon_m \in \mathbb{Z}$.</p>
+  <p>Karena $n\ge m+1$ dan $v_m-u_m=4^{-m-1}$, maka $4^n v_m - 4^n u_m = 4^{n-m-1}\in\mathbb{Z}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Substitusikan $h_m=\varepsilon_m 4^{-m-1}$ ke suku $n\ge m+1$; 2) Periksa bahwa $4^n h_m$ bilangan bulat; 3) Simpulkan seluruh selisih suku ekor bernilai nol tepat.</p>
+  <p>1) Hitung selisih argumen $4^n(v_m-u_m)=4^{n-m-1}$ untuk $n\ge m+1$; 2) Pastikan hasilnya bilangan bulat; 3) Simpulkan $\phi(4^n v_m)-\phi(4^n u_m)=0$ tepat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila $m=2$, maka $h_2=\pm 4^{-3}=\pm 1/64$; untuk $n=3$, $4^3 h_2=\pm 1\in\mathbb{Z}$ sehingga $\phi(64(x+h_2))-\phi(64x)=0$; latihan: verifikasi untuk $m=1$ dan $n=4$.</p>
+  <p>Contoh: bila $m=2$ dan $n=3$, maka $v_2-u_2=4^{-3}=1/64$ sehingga $4^3(v_2-u_2)=64\cdot(1/64)=1\in\mathbb{Z}$ dan $\phi(64v_2)-\phi(64u_2)=0$; latihan: verifikasi untuk $m=1$ dan $n=4$.</p>
   <h4>Batas Cakupan</h4>
   <p>Penghapusan eksak ini memerlukan $b$ bilangan bulat dan tidak berlaku pada rasio tak bulat.</p>
   <h4>Keterkaitan</h4>
@@ -875,11 +875,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun kembali bukti ketakterdiferensialan $W(x)$ secara mandiri dalam empat tahap terpadu.</p>
   <h4>Poin bahasan</h4>
-  <p>Mengorganisasi: kekontinuan (Uji-M), pemilihan $h_m$, pemotongan ekor ($n\gt m$), dan kontradiksi paritas. Teknik estimasi kuosien selisih maju-mundur pada titik dyadik merujuk pada metode pembuktian analitis [S3] Bab 11.</p>
+  <p>Mengorganisasi: kekontinuan (Uji-M), pemilihan selang grid $[u_m,v_m]$, pemotongan ekor ($n\gt m$), dan kontradiksi paritas. Teknik estimasi kuosien selisih maju-mundur pada titik dyadik merujuk pada metode pembuktian analitis [S3] Bab 11.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pola pembuktian <em>nowhere differentiable</em> van der Waerden menjadi tolok ukur bagi latihan di Bab 14 dan studi kasus Bab 18.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Verifikasi syarat seragam untuk kekontinuan; 2) Bangun langkah $h_m\to 0$; 3) Evaluasi kuosien selisih modulo 2; 4) Tolak keberadaan limit berhingga.</p>
+  <p>1) Verifikasi syarat seragam untuk kekontinuan; 2) Bangun selang grid $[u_m,v_m]$ dengan $v_m-u_m=4^{-m-1}\to 0$; 3) Evaluasi kuosien selisih modulo 2; 4) Tolak keberadaan limit berhingga.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: terapkan kerangka 4 langkah tersebut untuk membuktikan $g(x)=\sum 8^{-n}\phi(8^n x)$ (uji apakah $ab=1$ masih bekerja); latihan: tunjukkan perubahan $4$ menjadi $10$ tetap mempertahankan paritas.</p>
   <h4>Batas Cakupan</h4>
@@ -1653,7 +1653,7 @@
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada basis 4 seperti pada Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan langsung algoritma Bab 7.A.</p>
+  <p>Membandingkan varian titik uji $x+h_m$ dengan metode selang grid $[u_m,v_m]$ pada Bab 7.A.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan pembagian rentang $[1/2,3/4)$ vs $[3/4,1)$ sehingga melintasi titik batas $1$.</p>
   </details>
