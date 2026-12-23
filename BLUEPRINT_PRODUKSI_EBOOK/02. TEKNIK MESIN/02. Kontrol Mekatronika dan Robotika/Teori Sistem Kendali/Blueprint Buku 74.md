@@ -1,6623 +1,2449 @@
-<h1>PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</h1>
+# Blueprint Buku 74: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan
 
-<h2>Daftar Bab Buku 74</h2>
+<p><strong>Batas Cakupan:</strong> Buku 74 membahas teori praktis dan implementasi lapangan kontroler PID: aksi Proporsional (P), Integral (I), dan Derivatif (D), bentuk paralel vs standar/seri, offset keadaan tunak, metode penalaan klasik dan modern (Ziegler-Nichols open/closed-loop, Cohen-Coon, SIMC/IMC, relay autotuning), mitigasi implementasi nyata (integrator windup & anti-windup, filter derivatif orde-1, derivative-on-measurement, bumpless transfer manual-auto, deadband), diskretisasi PID pada mikrokontroler (Euler/Tustin, velocity form), serta dua studi kasus (pengendali suhu pemanas dan pengendali kecepatan motor DC). Tidak membahas analisis penuh domain frekuensi Bode/Nyquist (Buku 73), kontrol optimal LQR/MPC, atau perancangan PLC/SCADA pabrik (Buku 13-24).</p>
 
-<p><strong>Batas Cakupan:</strong> Aksi kontrol P, I, D dan kombinasi PI, PD, PID; efek terhadap rise time, overshoot, steady-state error; PID dua-derajat kebebasan (2-DOF) pengantar; struktur industrial (series/parallel); penalaan: Ziegler–Nichols (ultimate gain dan kurva reaksi), Cohen–Coon, IMC/lambda tuning pengantar; masalah integral windup dan anti-windup; derivative kick dan filter derivative; modifikasi PID (setpoint weighting); penalaan lapangan dan bump test; kriteria kualitas loop industri (IAE/ITAE sekilas). TIDAK membahas teori kendali modern keadaan (milik Buku 75 (Kontrol Mekatronika dan Robotika)), tidak membahas kendali proses multi-loop (milik Buku 79 (Kontrol Mekatronika dan Robotika)), dan tidak membahas implementasi PID di PLC (milik Buku 19 di rumpun PLC, SCADA, dan Otomasi Pabrik)</p>
+## Daftar Rujukan Utama
+<ol>
+  <li>Åström, K. J., & Murray, R. M. (2021). <em>Feedback Systems: An Introduction for Scientists and Engineers</em> (ed. ke-2). Princeton University Press. ISBN <code>978-0-691-19398-4</code>. https://books.google.com/books/about/Feedback_Systems.html?hl=id&id=l50DEAAAQBAJ</li>
+  <li>Ogata, K. (2010). <em>Modern Control Engineering</em> (ed. ke-5). Pearson. ISBN <code>978-0-13-615673-4</code>. https://www.pearson.com/en-us/subject-catalog/p/modern-control-engineering/P200000003521/9780136156734</li>
+  <li>Nise, N. S. (2019). <em>Control Systems Engineering</em> (ed. ke-8). John Wiley & Sons. ISBN <code>978-1-119-47422-7</code>. https://www.wiley.com/en-us/shop/general-introductory-electrical-electronics-engineering/control-systems-engineering-8th-edition-p-9781119474227</li>
+</ol>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini; Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+<summary><h2>Bab 1: Anatomi Kontroler PID dan Tanda Umpan Balik</h2></summary>
+<p><strong>Catatan:</strong> Bab 1 memfokuskan pembahasan pada anatomi kontroler pid dan tanda umpan balik sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>1.A Pengertian error, setpoint, process variable, dan output kendali</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 1.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memetakan empat sinyal dasar pada lup umpan balik negatif sebelum menyusun persamaan PID.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Peran setpoint ($r$ atau $SP$), process variable ($y$ atau $PV$), dan sinyal kendali ($u$ atau $CO$)</li>
+    <li>Definisi error standar: $e(t) = r(t) - y(t)$</li>
+    <li>Arti kontrol aksi-langsung (direct acting) vs aksi-terbalik (reverse acting)</li>
+    <li>Risiko fatal jika tanda umpan balik terbalik (runaway)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Teori Sistem Kendali: PID menggabungkan koreksi kini, lampau, dan antisipasi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kontroler PID membaca selisih antara target ($SP$) dan pengukuran aktual ($PV$), lalu menghitung perintah aktuator ($CO$) agar selisih tersebut mengecil menuju nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$e(t) = SP(t) - PV(t)$. Reverse-acting (pemanas): $e > 0 \Rightarrow u$ naik. Direct-acting (pendingin): $u$ naik saat $PV > SP$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem root locus Evans (1948): jejak kutub saat gain berubah diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada tungku $SP = 80\,^\circ$C dan suhu aktual $PV = 72\,^\circ$C, error bernilai $e = +8\,^\circ$C sehingga pemanas harus menambah daya. Latihan: bila ruang ber-AC sedang bersuhu $28\,^\circ$C dengan target $22\,^\circ$C, apakah error positif atau negatif dan ke mana arah output kompresor? Jawaban: $e = -6\,^\circ$C, dan pendingin wajib menambah daya (direct-acting).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas arsitektur kaskade multi-lup (dibahas di Bab 13).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem margin gain dan fasa Bode mengukur kestabilan relatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; kerangka kerja terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: fungsi transfer: rasio Laplace keluaran terhadap masukan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem root locus Evans (1948): jejak kutub saat gain berubah pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PID menggabungkan koreksi kini, lampau, dan antisipasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; kerangka kerja terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Teori Sistem Kendali — root locus Evans (1948): jejak kutub saat gain berubah. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: fungsi transfer: rasio Laplace keluaran terhadap masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan dengan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi dasar seluruh Bab 2 hingga Bab 18. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Teori Sistem Kendali: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PID menggabungkan koreksi kini, lampau, dan antisipasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi transfer: rasio Laplace keluaran terhadap masukan diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem root locus Evans (1948): jejak kutub saat gain berubah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; dimensi hitung terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Teori Sistem Kendali — kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: galat tunak ditentukan tipe sistem dan bentuk masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang derivative kick dan filter derivative". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan dengan pakem margin gain dan fasa Bode mengukur kestabilan relatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+  <p>Lupa membalik tanda error pada sistem pendingin sehingga suhu ruangan justru makin panas.</p>
 </details>
-
 <details>
-<summary><h2>Bab 2: Salah tafsir yang lazim tentang derivative kick dan filter derivative</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar derivative kick dan filter derivative; Bukti, data, dan contoh pendukung derivative kick dan filter derivative; Batas keabsahan dan kegagalan model derivative kick dan filter derivative. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang derivative kick dan filter derivative sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini</h3></summary>
-
+<summary><h3>1.B Tiga bentuk persamaan PID: paralel, standar (ISA), dan seri</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 1.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian salah tafsir yang lazim tentang derivative kick dan filter derivative. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil derivative kick dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengonversi parameter antara bentuk paralel ($K_p, K_i, K_d$) dan bentuk ISA ($K_p, T_i, T_d$) tanpa salah satuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian derivative kick dalam salah tafsir yang lazim tentang derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; dimensi hitung terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Bentuk paralel: $u = K_p e + K_i \int e\,dt + K_d \dot{e}$</li>
+    <li>Bentuk standar/ISA: $u = K_p \big(e + \frac{1}{T_i}\int e\,dt + T_d \dot{e}\big)$</li>
+    <li>Bentuk seri (interacting): umum di instrumen PLC lama</li>
+    <li>Satuan waktu integral $T_i$ (detik) dan waktu derivatif $T_d$ (detik)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: derivative kick dan filter derivative dipahami mengikuti pakem kelompok Teori Sistem Kendali — fungsi transfer: rasio Laplace keluaran terhadap masukan. Istilah penyusunnya — derivative kick; filter derivative — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang derivative kick dan filter derivative. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Meskipun secara matematis dapat diubah satu sama lain, bentuk paralel lebih mudah diprogram di kode C/Python sedangkan bentuk ISA lebih intuitif karena $K_p$ menskalakan ketiga aksi serentak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada derivative kick dan filter derivative bertumpu pada pakem kelompok ini: root locus Evans (1948): jejak kutub saat gain berubah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal derivative kick dan filter derivative dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Konversi paralel $\leftrightarrow$ ISA: $K_i = K_p / T_i$ dan $K_d = K_p \cdot T_d$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang derivative kick dan filter derivative diambil kasus yang memuat derivative kick, lalu derivative kick dan filter derivative dikerjakan mengikuti pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data derivative kick dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga derivative kick dan filter derivative harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: kontroler ISA dengan $K_p = 2,0$, $T_i = 4,0$ s, dan $T_d = 0,5$ s setara bentuk paralel dengan $K_p = 2,0$, $K_i = 2,0/4,0 = 0,5\,\text{s}^{-1}$, dan $K_d = 2,0 \times 0,5 = 1,0$ s. Latihan: jika pada sebuah PLC tertulis <code>Ti = 0</code> untuk mematikan integral, bagaimana mematikannya di bentuk paralel? Jawaban: set <code>Ki = 0</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang derivative kick dan filter derivative dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rumus konversi seri ke paralel ketika $T_i < 4 T_d$.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, derivative kick dan filter derivative meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang derivative kick dan filter derivative. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang derivative kick dan filter derivative dengan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian salah tafsir yang lazim tentang derivative kick dan filter derivative. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok derivative kick tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang derivative kick dan filter derivative</li>
-    <li>Pokok hubungan dasar derivative kick pada subbab ini</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; kerangka kerja terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: derivative kick dan filter derivative dipahami mengikuti pakem kelompok Teori Sistem Kendali — margin gain dan fasa Bode mengukur kestabilan relatif. Unsur istilah yang menyusunnya (derivative kick; filter derivative) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang derivative kick dan filter derivative umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada derivative kick dan filter derivative bertumpu pada pakem kelompok ini: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal derivative kick dan filter derivative dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang derivative kick dan filter derivative diambil kasus yang memuat derivative kick, lalu derivative kick dan filter derivative dikerjakan mengikuti pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data derivative kick dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga derivative kick dan filter derivative harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang derivative kick dan filter derivative dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang derivative kick dan filter derivative dengan pakem galat tunak ditentukan tipe sistem dan bentuk masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Wajib dikuasai saat membaca tabel penalaan Bab 6-7. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada derivative kick dan filter derivative, kekeliruan khas pembaca adalah tertukar antara derivative kick dan filter derivative, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian salah tafsir yang lazim tentang derivative kick dan filter derivative. Pada akhir subbab, pembaca sanggup membedakan derivative kick dari filter derivative dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang derivative kick dan filter derivative.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang derivative kick dan filter derivative</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung derivative kick pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dimensi hitung terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: derivative kick dan filter derivative dipahami mengikuti pakem kelompok Teori Sistem Kendali — sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Istilah penyusunnya — derivative kick; filter derivative — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang derivative kick dan filter derivative. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada derivative kick dan filter derivative bertumpu pada pakem kelompok ini: fungsi transfer: rasio Laplace keluaran terhadap masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal derivative kick dan filter derivative dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang derivative kick dan filter derivative diambil kasus yang memuat derivative kick, lalu derivative kick dan filter derivative dikerjakan mengikuti pakem margin gain dan fasa Bode mengukur kestabilan relatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data derivative kick dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga derivative kick dan filter derivative harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang derivative kick dan filter derivative. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar derivative kick dan filter derivative") dan subbab berikutnya ("Batas keabsahan dan kegagalan model derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang derivative kick dan filter derivative dengan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian salah tafsir yang lazim tentang derivative kick dan filter derivative. Pada akhir subbab, pembaca sanggup membedakan derivative kick dari filter derivative dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang derivative kick dan filter derivative.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang derivative kick dan filter derivative</li>
-    <li>Pokok kegagalan model derivative kick pada subbab ini</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; kerangka kerja terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: derivative kick dan filter derivative dipahami mengikuti pakem kelompok Teori Sistem Kendali — fungsi transfer: rasio Laplace keluaran terhadap masukan. Unsur istilah yang menyusunnya (derivative kick; filter derivative) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang derivative kick dan filter derivative umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada derivative kick dan filter derivative bertumpu pada pakem kelompok ini: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal derivative kick dan filter derivative dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang derivative kick dan filter derivative diambil kasus yang memuat derivative kick, lalu derivative kick dan filter derivative dikerjakan mengikuti pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data derivative kick dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga derivative kick dan filter derivative harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang derivative kick dan filter derivative. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung derivative kick dan filter derivative") dan subbab berikutnya ("Sejarah singkat pemahaman tentang derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang derivative kick dan filter derivative dengan pakem galat tunak ditentukan tipe sistem dan bentuk masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian salah tafsir yang lazim tentang derivative kick dan filter derivative. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok derivative kick tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang derivative kick dalam salah tafsir yang lazim tentang derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; kerangka kerja terkait: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti derivative kick dan filter derivative sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: margin gain dan fasa Bode mengukur kestabilan relatif. Pembaca dikenalkan pada kosakata pokoknya — derivative kick; filter derivative — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang derivative kick dan filter derivative, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur derivative kick dan filter derivative diringkas oleh pakem kelompok berikut: galat tunak ditentukan tipe sistem dan bentuk masukan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi derivative kick dan filter derivative pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus derivative kick dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama pada derivative kick dan filter derivative, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data derivative kick yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang derivative kick dan filter derivative dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang derivative kick dan filter derivative. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model derivative kick dan filter derivative") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PID menggabungkan koreksi kini, lampau, dan antisipasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil derivative kick dan filter derivative sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian salah tafsir yang lazim tentang derivative kick dan filter derivative. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok derivative kick tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam derivative kick dalam salah tafsir yang lazim tentang derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; kerangka kerja terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti derivative kick dan filter derivative sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Pembaca dikenalkan pada kosakata pokoknya — derivative kick; filter derivative — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang derivative kick dan filter derivative, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur derivative kick dan filter derivative diringkas oleh pakem kelompok berikut: galat tunak ditentukan tipe sistem dan bentuk masukan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi derivative kick dan filter derivative pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus derivative kick dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama pada derivative kick dan filter derivative, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data derivative kick yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang derivative kick dan filter derivative dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang derivative kick dan filter derivative. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang derivative kick dan filter derivative untuk dipakai pada bab berikutnya, "Mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem root locus Evans (1948): jejak kutub saat gain berubah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil derivative kick dan filter derivative sebagai bahan mentahnya.</p>
-
-  </details>
-
+  <p>Memasukkan angka $T_i$ (detik) langsung ke variabel $K_i$ pada rumus bentuk paralel.</p>
 </details>
-
 <details>
-<summary><h2>Bab 3: Mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian aksi kontrol P, I, D dan kombinasi PI, PD, PID dan kedudukannya dalam bab ini; Penerapan aksi kontrol P, I, D dan kombinasi PI, PD, PID pada kasus nyata; Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID; Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aksi kontrol P, I, D dan kombinasi PI, PD, PID dan kedudukannya dalam bab ini</h3></summary>
-
+<summary><h3>1.C Normalisasi rentang fisik, persentase (%), dan satuan rekayasa</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 1.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Pada akhir subbab, pembaca sanggup membedakan aksi kontrol P dari kombinasi PI dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-
+  <p>Menghindari pergeseran penguatan tak sengaja akibat mencampur satuan Celsius, kode ADC, dan duty cycle PWM.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aksi kontrol P dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; kerangka kerja terkait: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Skalakan $SP$ dan $PV$ dalam satuan fisik yang sama (°C, RPM, mm)</li>
+    <li>Keluaran $CO$ dalam rentang standar $0\text{--}100\%$ atau $-100\text{--}+100\%$</li>
+    <li>Pengaruh perubahan rentang sensor terhadap nilai efektif $K_p$</li>
+    <li>Keuntungan menaruh batas saturasi $[u_{\text{min}}, u_{\text{maks}}]$ eksplisit</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aksi kontrol P, I, D dan kombinasi PI, PD, PID, dibaca persis dalam pakem kelompok Teori Sistem Kendali: fungsi transfer: rasio Laplace keluaran terhadap masukan. Pembaca dikenalkan pada kosakata pokoknya — aksi kontrol P; kombinasi PI — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai numerik $K_p = 2$ pada pembacaan ADC mentah ($0\text{--}4095$) memiliki kekuatan jauh berbeda dibanding $K_p = 2$ pada satuan persen ($0\text{--}100\%$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PID menggabungkan koreksi kini, lampau, dan antisipasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Normalisasi: $e_{\%} = \frac{SP - PV}{\text{Span}_{\text{PV}}} \times 100\%$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID yang memuat aksi kontrol P: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n diterapkan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aksi kontrol P diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sensor suhu $0\text{--}200\,^\circ$C memiliki span $200\,^\circ$C; selisih $10\,^\circ$C setara $e_{\%} = 5\%$. Dengan $K_p = 4$ (% per %), keluaran proporsional bertambah $20\%$. Latihan: apa yang terjadi bila sensor diganti dari 10-bit (1024) ke 12-bit (4096) tetapi PID memakai angka mentah ADC? Jawaban: penguatan efektif melonjak $4$ kali lipat sehingga sistem berisiko berosilasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab berikutnya ("Penerapan aksi kontrol P, I, D dan kombinasi PI, PD, PID pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kalibrasi sensor (sudah di Buku 61 Bab 12.E).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aksi kontrol P, I, D dan kombinasi PI, PD, PID meletakkan bekal bagi seluruh rangkaian mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ke depan, hasilnya diteruskan ke "Penerapan aksi kontrol P, I, D dan kombinasi PI, PD, PID pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem galat tunak ditentukan tipe sistem dan bentuk masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan aksi kontrol P, I, D dan kombinasi PI, PD, PID pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aksi kontrol P tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aksi kontrol P dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Pokok PID pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; kerangka kerja terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aksi kontrol P, I, D dan kombinasi PI, PD, PID, dibaca persis dalam pakem kelompok Teori Sistem Kendali: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fungsi transfer: rasio Laplace keluaran terhadap masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID yang memuat aksi kontrol P: diketahui dan ditanyakan ditulis lebih dulu, pakem PID menggabungkan koreksi kini, lampau, dan antisipasi diterapkan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aksi kontrol P diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Pengertian aksi kontrol P, I, D dan kombinasi PI, PD, PID dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aksi kontrol P, I, D dan kombinasi PI, PD, PID dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem root locus Evans (1948): jejak kutub saat gain berubah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mencegah salah skala pada studi kasus Bab 16-17. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aksi kontrol P, I, D dan kombinasi PI, PD, PID ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fungsi transfer: rasio Laplace keluaran terhadap masukan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aksi kontrol P tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kegagalan model aksi kontrol P pada subbab ini</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; kerangka kerja terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aksi kontrol P, I, D dan kombinasi PI, PD, PID dipahami mengikuti pakem kelompok Teori Sistem Kendali — root locus Evans (1948): jejak kutub saat gain berubah. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aksi kontrol P, I, D dan kombinasi PI, PD, PID bertumpu pada pakem kelompok ini: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID diambil kasus yang memuat aksi kontrol P, lalu aksi kontrol P, I, D dan kombinasi PI, PD, PID dikerjakan mengikuti pakem margin gain dan fasa Bode mengukur kestabilan relatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aksi kontrol P dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aksi kontrol P, I, D dan kombinasi PI, PD, PID harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Penerapan aksi kontrol P, I, D dan kombinasi PI, PD, PID pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aksi kontrol P, I, D dan kombinasi PI, PD, PID pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Pada akhir subbab, pembaca sanggup membedakan aksi kontrol P dari kombinasi PI dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aksi kontrol P dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; kerangka kerja terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: root locus Evans (1948): jejak kutub saat gain berubah. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aksi kontrol P, I, D dan kombinasi PI, PD, PID diringkas oleh pakem kelompok berikut: margin gain dan fasa Bode mengukur kestabilan relatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aksi kontrol P, I, D dan kombinasi PI, PD, PID pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aksi kontrol P dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aksi kontrol P yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Pertanyaan terbuka terkait aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aksi kontrol P, I, D dan kombinasi PI, PD, PID rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem margin gain dan fasa Bode mengukur kestabilan relatif, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Pada akhir subbab, pembaca sanggup membedakan aksi kontrol P dari kombinasi PI dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aksi kontrol P dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aksi kontrol P, I, D dan kombinasi PI, PD, PID dipahami mengikuti pakem kelompok Teori Sistem Kendali — galat tunak ditentukan tipe sistem dan bentuk masukan. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aksi kontrol P, I, D dan kombinasi PI, PD, PID bertumpu pada pakem kelompok ini: root locus Evans (1948): jejak kutub saat gain berubah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID diambil kasus yang memuat aksi kontrol P, lalu aksi kontrol P, I, D dan kombinasi PI, PD, PID dikerjakan mengikuti pakem margin gain dan fasa Bode mengukur kestabilan relatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aksi kontrol P dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aksi kontrol P, I, D dan kombinasi PI, PD, PID harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Pada akhir subbab, pembaca sanggup membedakan aksi kontrol P dari kombinasi PI dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aksi kontrol P dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; dimensi hitung terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aksi kontrol P, I, D dan kombinasi PI, PD, PID, dibaca persis dalam pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID yang memuat aksi kontrol P: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi transfer: rasio Laplace keluaran terhadap masukan diterapkan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aksi kontrol P diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik aksi kontrol P, I, D dan kombinasi PI, PD, PID untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami struktur industrial (series/parallel)". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem PID menggabungkan koreksi kini, lampau, dan antisipasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+  <p>Mengubah resolusi ADC atau satuan suhu (°C ke °F) tanpa menyesuaikan nilai penguatan $K_p, K_i, K_d$.</p>
 </details>
-
 <details>
-<summary><h2>Bab 4: Perbandingan pendekatan dalam memahami struktur industrial (series/parallel)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian struktur industrial (series/parallel) dan kedudukannya dalam bab ini; Mekanisme struktur industrial (series/parallel) langkah demi langkah; Penerapan struktur industrial (series/parallel) pada kasus nyata; Pertanyaan terbuka terkait struktur industrial (series/parallel). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami struktur industrial (series/parallel) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian struktur industrial (series/parallel) dan kedudukannya dalam bab ini</h3></summary>
-
+<summary><h3>1.D Peran bias / feedforward $u_0$ pada titik kerja nominal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 1.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur industrial (series/parallel) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil struktur industrial (series/parallel) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memahami mengapa keluaran proporsional membutuhkan nilai dasar $u_0$ agar aktuator tidak mulai dari nol saat error nol.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian struktur industrial (series/parallel) dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; dimensi hitung terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Persamaan P dengan bias: $u(t) = u_0 + K_p e(t)$</li>
+    <li>Arti fisik $u_0$: daya pemanas atau throttle yang menahan plant tepat di setpoint</li>
+    <li>Dampak tidak adanya $u_0$ pada kontroler P murni (offset permanen)</li>
+    <li>Pengenalan singkat kombinasi feedforward + PID</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: struktur industrial (series/parallel) dipahami mengikuti pakem kelompok Teori Sistem Kendali — PID menggabungkan koreksi kini, lampau, dan antisipasi. Istilah penyusunnya — struktur industrial (series/parallel) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bias $u_0$ adalah nilai output kondisi tunak yang dibutuhkan untuk melawan kehilangan panas, gravitasi, atau beban tetap saat error tepat bernilai nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada struktur industrial (series/parallel) bertumpu pada pakem kelompok ini: margin gain dan fasa Bode mengukur kestabilan relatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal struktur industrial (series/parallel) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tanpa integral, saat $e = 0$, keluaran $u$ hanya sama dengan $u_0$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami struktur industrial (series/parallel) diambil kasus yang memuat struktur industrial (series/parallel), lalu struktur industrial (series/parallel) dikerjakan mengikuti pakem fungsi transfer: rasio Laplace keluaran terhadap masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data struktur industrial (series/parallel) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga struktur industrial (series/parallel) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tungku membutuhkan daya $35\%$ agar stabil di $100\,^\circ$C. Menetapkan $u_0 = 35\%$ membuat kontroler P bekerja simetris di sekitar daya $35\%$ alih-alih turun ke $0\%$ tiap kali suhu menyentuh target. Latihan: mengapa kontroler PI secara otomatis menghilangkan keharusan menebak $u_0$ secara persis? Jawaban: karena suku integral akan menaikkan atau menurunkan nilainya sendiri sampai tepat sama dengan $u_0$ yang dibutuhkan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami struktur industrial (series/parallel) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme struktur industrial (series/parallel) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas model feedforward invers penuh (dibahas ringkas di Bab 13.C).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, struktur industrial (series/parallel) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Ke depan, hasilnya diteruskan ke "Mekanisme struktur industrial (series/parallel) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami struktur industrial (series/parallel) dengan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme struktur industrial (series/parallel) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur industrial (series/parallel) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Pada akhir subbab, pembaca sanggup membedakan struktur industrial (series/parallel) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme struktur industrial (series/parallel) langkah demi langkah dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel)</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti struktur industrial (series/parallel) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Istilah penyusunnya — struktur industrial (series/parallel) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur struktur industrial (series/parallel) diringkas oleh pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi struktur industrial (series/parallel) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus struktur industrial (series/parallel) dari awal sampai akhir: rumusan soal, penerapan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan pada struktur industrial (series/parallel), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data struktur industrial (series/parallel) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang struktur industrial (series/parallel) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Ruang subbab sebelumnya ("Pengertian struktur industrial (series/parallel) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan struktur industrial (series/parallel) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian struktur industrial (series/parallel) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, struktur industrial (series/parallel) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan struktur industrial (series/parallel) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem margin gain dan fasa Bode mengukur kestabilan relatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil struktur industrial (series/parallel) sebagai bahan mentahnya.</p>
-
+  <p>Menjelaskan konsep offset Bab 2.B. Rujukan: Ogata (2010), Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada struktur industrial (series/parallel) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan struktur industrial (series/parallel) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur industrial (series/parallel) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil struktur industrial (series/parallel) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan struktur industrial (series/parallel) pada kasus nyata dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel)</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; kerangka kerja terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti struktur industrial (series/parallel) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Unsur istilah yang menyusunnya (struktur industrial (series/parallel)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami struktur industrial (series/parallel) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur struktur industrial (series/parallel) diringkas oleh pakem kelompok berikut: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi struktur industrial (series/parallel) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus struktur industrial (series/parallel) dari awal sampai akhir: rumusan soal, penerapan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n pada struktur industrial (series/parallel), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data struktur industrial (series/parallel) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang struktur industrial (series/parallel) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami struktur industrial (series/parallel) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme struktur industrial (series/parallel) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait struktur industrial (series/parallel)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme struktur industrial (series/parallel) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, struktur industrial (series/parallel) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait struktur industrial (series/parallel)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem margin gain dan fasa Bode mengukur kestabilan relatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil struktur industrial (series/parallel) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada struktur industrial (series/parallel) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait struktur industrial (series/parallel)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur industrial (series/parallel) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok struktur industrial (series/parallel) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait struktur industrial (series/parallel) dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel)</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; dimensi hitung terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti struktur industrial (series/parallel) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: root locus Evans (1948): jejak kutub saat gain berubah. Pembaca dikenalkan pada kosakata pokoknya — struktur industrial (series/parallel) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami struktur industrial (series/parallel), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur struktur industrial (series/parallel) diringkas oleh pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi struktur industrial (series/parallel) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus struktur industrial (series/parallel) dari awal sampai akhir: rumusan soal, penerapan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi pada struktur industrial (series/parallel), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data struktur industrial (series/parallel) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang struktur industrial (series/parallel) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Ruang subbab sebelumnya ("Penerapan struktur industrial (series/parallel) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan struktur industrial (series/parallel)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan struktur industrial (series/parallel) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, struktur industrial (series/parallel) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan struktur industrial (series/parallel)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil struktur industrial (series/parallel) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan struktur industrial (series/parallel)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur industrial (series/parallel) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok struktur industrial (series/parallel) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan struktur industrial (series/parallel) dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel)</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti struktur industrial (series/parallel) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Istilah penyusunnya — struktur industrial (series/parallel) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur struktur industrial (series/parallel) diringkas oleh pakem kelompok berikut: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi struktur industrial (series/parallel) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus struktur industrial (series/parallel) dari awal sampai akhir: rumusan soal, penerapan pakem root locus Evans (1948): jejak kutub saat gain berubah pada struktur industrial (series/parallel), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data struktur industrial (series/parallel) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang struktur industrial (series/parallel) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait struktur industrial (series/parallel)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait struktur industrial (series/parallel)" sebagai bekal masuk; tanpa bekal itu, struktur industrial (series/parallel) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami struktur industrial (series/parallel) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil struktur industrial (series/parallel) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada struktur industrial (series/parallel) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami struktur industrial (series/parallel). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+  <p>Mengharapkan kontroler P murni tanpa bias mampu menahan suhu $100\,^\circ$C dengan error $0,0\,^\circ$C.</p>
 </details>
-
 <details>
-<summary><h2>Bab 5: Perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui mekanisme masalah integral windup dan anti-windup langkah demi langkah; Batas keabsahan dan kegagalan model masalah integral windup dan anti-windup; Pertanyaan terbuka terkait masalah integral windup dan anti-windup; Sejarah singkat pemahaman tentang masalah integral windup dan anti-windup. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme masalah integral windup dan anti-windup langkah demi langkah</h3></summary>
-
+<summary><h3>1.E Kriteria mutu respons kendali: rise time, overshoot, dan settling</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 1.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masalah integral windup dan anti-windup secara tepat dalam rangkaian perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai masalah integral windup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menetapkan indikator kuantitatif terukur untuk menilai apakah hasil penalaan PID sudah baik atau belum.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme masalah integral windup dalam perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup</li>
-    <li>Pokok anti-windup langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Rise time ($t_r$): kecepatan mencapai target (10-90% atau 0-100%)</li>
+    <li>Percent overshoot ($\%OS$): lonjakan puncak melampaui setpoint</li>
+    <li>Settling time ($t_s$): waktu hingga keluaran diam di pita $\pm 2\%$ atau $\pm 5\%$</li>
+    <li>Indeks kesalahan integral: IAE, ISE, dan ITAE</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: masalah integral windup dan anti-windup dipahami mengikuti pakem kelompok Teori Sistem Kendali — margin gain dan fasa Bode mengukur kestabilan relatif. Pembaca dikenalkan pada kosakata pokoknya — masalah integral windup; anti-windup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menilai penalaan PID hanya dari 'kelihatannya bagus' tidak cukup; metrik domain waktu dan indeks integral memungkinkan perbandingan objektif antar dua set parameter PID.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada masalah integral windup dan anti-windup bertumpu pada pakem kelompok ini: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal masalah integral windup dan anti-windup dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$\text{IAE} = \int_0^\infty |e(t)|\,dt$; $\text{ITAE} = \int_0^\infty t |e(t)|\,dt$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup diambil kasus yang memuat masalah integral windup, lalu masalah integral windup dan anti-windup dikerjakan mengikuti pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data masalah integral windup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga masalah integral windup dan anti-windup harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: setpoint naik dari $0$ ke $100$ RPM, respons memuncak di $108$ RPM lalu tenang di $98\text{--}102$ RPM pada $1,2$ s; maka $\%OS = 8\%$ dan $t_s (2\%) = 1,2$ s. Latihan: indeks mana yang paling menghukum osilasi kecil yang berlangsung sangat lama? Jawaban: ITAE karena mengalikan besar error dengan waktu $t$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model masalah integral windup dan anti-windup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rumus margin frekuensi GM/PM (fokus Buku 73).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, masalah integral windup dan anti-windup meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model masalah integral windup dan anti-windup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup dengan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Digunakan untuk mengevaluasi hasil penalaan Bab 6-8. Rujukan: Nise (2019), Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada masalah integral windup dan anti-windup, kekeliruan khas pembaca adalah tertukar antara masalah integral windup dan anti-windup, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model masalah integral windup dan anti-windup</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masalah integral windup dan anti-windup secara tepat dalam rangkaian perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok masalah integral windup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup</li>
-    <li>Pokok kegagalan model masalah integral windup pada subbab ini</li>
-    <li>Pokok anti-windup pada subbab ini</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; kerangka kerja terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah masalah integral windup dan anti-windup, dibaca persis dalam pakem kelompok Teori Sistem Kendali: margin gain dan fasa Bode mengukur kestabilan relatif. Istilah penyusunnya — masalah integral windup; anti-windup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks masalah integral windup dan anti-windup.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada masalah integral windup dan anti-windup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup yang memuat masalah integral windup: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi transfer: rasio Laplace keluaran terhadap masukan diterapkan pada masalah integral windup dan anti-windup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada masalah integral windup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada masalah integral windup dan anti-windup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup. Ruang subbab sebelumnya ("Mekanisme masalah integral windup dan anti-windup langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait masalah integral windup dan anti-windup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme masalah integral windup dan anti-windup langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, masalah integral windup dan anti-windup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait masalah integral windup dan anti-windup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem PID menggabungkan koreksi kini, lampau, dan antisipasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait masalah integral windup dan anti-windup</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masalah integral windup dan anti-windup secara tepat dalam rangkaian perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil masalah integral windup dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait masalah integral windup dalam perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup</li>
-    <li>Pokok anti-windup pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; dimensi hitung terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah masalah integral windup dan anti-windup, dibaca persis dalam pakem kelompok Teori Sistem Kendali: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Istilah penyusunnya — masalah integral windup; anti-windup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks masalah integral windup dan anti-windup.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada masalah integral windup dan anti-windup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup yang memuat masalah integral windup: diketahui dan ditanyakan ditulis lebih dulu, pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak diterapkan pada masalah integral windup dan anti-windup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada masalah integral windup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada masalah integral windup dan anti-windup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model masalah integral windup dan anti-windup") dan subbab berikutnya ("Sejarah singkat pemahaman tentang masalah integral windup dan anti-windup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model masalah integral windup dan anti-windup" sebagai bekal masuk; tanpa bekal itu, masalah integral windup dan anti-windup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang masalah integral windup dan anti-windup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang masalah integral windup dan anti-windup</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masalah integral windup dan anti-windup secara tepat dalam rangkaian perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai masalah integral windup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang masalah integral windup dalam perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup</li>
-    <li>Pokok anti-windup pada subbab ini</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; kerangka kerja terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: masalah integral windup dan anti-windup dipahami mengikuti pakem kelompok Teori Sistem Kendali — PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Pembaca dikenalkan pada kosakata pokoknya — masalah integral windup; anti-windup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada masalah integral windup dan anti-windup bertumpu pada pakem kelompok ini: margin gain dan fasa Bode mengukur kestabilan relatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal masalah integral windup dan anti-windup dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup diambil kasus yang memuat masalah integral windup, lalu masalah integral windup dan anti-windup dikerjakan mengikuti pakem root locus Evans (1948): jejak kutub saat gain berubah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data masalah integral windup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga masalah integral windup dan anti-windup harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait masalah integral windup dan anti-windup") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan masalah integral windup dan anti-windup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait masalah integral windup dan anti-windup" sebagai bekal masuk; tanpa bekal itu, masalah integral windup dan anti-windup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan masalah integral windup dan anti-windup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup dengan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan masalah integral windup dan anti-windup</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masalah integral windup dan anti-windup secara tepat dalam rangkaian perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok masalah integral windup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan masalah integral windup dalam perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup</li>
-    <li>Pokok anti-windup pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dimensi hitung terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti masalah integral windup dan anti-windup sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: root locus Evans (1948): jejak kutub saat gain berubah. Istilah penyusunnya — masalah integral windup; anti-windup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur masalah integral windup dan anti-windup diringkas oleh pakem kelompok berikut: PID menggabungkan koreksi kini, lampau, dan antisipasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi masalah integral windup dan anti-windup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus masalah integral windup dari awal sampai akhir: rumusan soal, penerapan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan pada masalah integral windup dan anti-windup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data masalah integral windup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang masalah integral windup dan anti-windup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang masalah integral windup dan anti-windup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang masalah integral windup dan anti-windup" sebagai bekal masuk; tanpa bekal itu, masalah integral windup dan anti-windup kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem galat tunak ditentukan tipe sistem dan bentuk masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil masalah integral windup dan anti-windup sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada masalah integral windup dan anti-windup rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami masalah integral windup dan anti-windup. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+  <p>Memilih parameter yang sedikit lebih cepat tetapi memperburuk keausan mekanis akibat overshoot besar dan dering berkepanjangan.</p>
 </details>
-
 <details>
-<summary><h2>Bab 6: Perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian PID dua-derajat kebebasan (2-DOF) pengantar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar PID dua-derajat kebebasan (2-DOF) pengantar; Mekanisme PID dua-derajat kebebasan (2-DOF) pengantar langkah demi langkah; Bukti, data, dan contoh pendukung PID dua-derajat kebebasan (2-DOF) pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian PID dua-derajat kebebasan (2-DOF) pengantar dan kedudukannya dalam bab ini</h3></summary>
-
+<summary><h3>1.F Perbandingan P, PI, PD, dan PID pada satu bagan keputusan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 1.F menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PID dua-derajat kebebasan (2-DOF) pengantar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Pada akhir subbab, pembaca sanggup membedakan PID dua-derajat kebebasan (2-DOF) pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar.</p>
-
+  <p>Menentukan kombinasi suku paling sederhana yang sudah cukup memenuhi kebutuhan mesin tanpa menambah kerumitan tak perlu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian PID dua-derajat kebebasan (2-DOF) pengantar dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; dimensi hitung terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>P: cepat dan sangat sederhana, tetapi ada offset tunak</li>
+    <li>PI: paling umum di industri (75-85% loop), menghapus offset tanpa peka noise</li>
+    <li>PD: sangat cocok untuk posisi motor/servo yang sudah punya integrator alami</li>
+    <li>PID: untuk plant lambat orde tinggi (termal) yang butuh cepat dan nol offset</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PID dua-derajat kebebasan (2-DOF) pengantar dipahami mengikuti pakem kelompok Teori Sistem Kendali — PID menggabungkan koreksi kini, lampau, dan antisipasi. Istilah penyusunnya — PID dua-derajat kebebasan (2-DOF) pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Prinsip terbaik dalam rekayasa kendali adalah memakai suku paling sedikit yang memenuhi spesifikasi: jangan aktifkan suku D pada sensor bising bila PI sudah cukup.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PID dua-derajat kebebasan (2-DOF) pengantar bertumpu pada pakem kelompok ini: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PID dua-derajat kebebasan (2-DOF) pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pilih: aliran/level/suhu bising $\rightarrow$ PI; posisi motor DC $\rightarrow$ PD (atau PID ringan); tungku lambat bebas noise $\rightarrow$ PID.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar diambil kasus yang memuat PID dua-derajat kebebasan (2-DOF) pengantar, lalu PID dua-derajat kebebasan (2-DOF) pengantar dikerjakan mengikuti pakem galat tunak ditentukan tipe sistem dan bentuk masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PID dua-derajat kebebasan (2-DOF) pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PID dua-derajat kebebasan (2-DOF) pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: loop kendali aliran air berisik turbulensi sebaiknya memakai kontroler PI karena suku D justru akan memperkuat getaran acak pada katup. Latihan: mengapa kontroler P/PD saja sering sudah cukup tanpa suku I untuk kendali posisi motor servo? Jawaban: karena motor posisi sudah memiliki integrator alami $1/s$ (selama tidak ada torsi gravitasi/beban tetap).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar PID dua-derajat kebebasan (2-DOF) pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kontrol adaptif atau fuzzy logic.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PID dua-derajat kebebasan (2-DOF) pengantar meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar PID dua-derajat kebebasan (2-DOF) pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar dengan pakem root locus Evans (1948): jejak kutub saat gain berubah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar PID dua-derajat kebebasan (2-DOF) pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PID dua-derajat kebebasan (2-DOF) pengantar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PID dua-derajat kebebasan (2-DOF) pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar</li>
-    <li>Pokok hubungan dasar PID dua-derajat kebebasan (2-DOF) pengantar pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; kerangka kerja terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PID dua-derajat kebebasan (2-DOF) pengantar, dibaca persis dalam pakem kelompok Teori Sistem Kendali: fungsi transfer: rasio Laplace keluaran terhadap masukan. Pembaca dikenalkan pada kosakata pokoknya — PID dua-derajat kebebasan (2-DOF) pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PID dua-derajat kebebasan (2-DOF) pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PID dua-derajat kebebasan (2-DOF) pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar yang memuat PID dua-derajat kebebasan (2-DOF) pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n diterapkan pada PID dua-derajat kebebasan (2-DOF) pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PID dua-derajat kebebasan (2-DOF) pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PID dua-derajat kebebasan (2-DOF) pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Ruang subbab sebelumnya ("Pengertian PID dua-derajat kebebasan (2-DOF) pengantar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme PID dua-derajat kebebasan (2-DOF) pengantar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian PID dua-derajat kebebasan (2-DOF) pengantar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, PID dua-derajat kebebasan (2-DOF) pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme PID dua-derajat kebebasan (2-DOF) pengantar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem margin gain dan fasa Bode mengukur kestabilan relatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi peta jalan seluruh Buku 74. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada PID dua-derajat kebebasan (2-DOF) pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (root locus Evans (1948): jejak kutub saat gain berubah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme PID dua-derajat kebebasan (2-DOF) pengantar langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PID dua-derajat kebebasan (2-DOF) pengantar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PID dua-derajat kebebasan (2-DOF) pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme PID dua-derajat kebebasan (2-DOF) pengantar langkah demi langkah dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; kerangka kerja terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PID dua-derajat kebebasan (2-DOF) pengantar dipahami mengikuti pakem kelompok Teori Sistem Kendali — fungsi transfer: rasio Laplace keluaran terhadap masukan. Unsur istilah yang menyusunnya (PID dua-derajat kebebasan (2-DOF) pengantar) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PID dua-derajat kebebasan (2-DOF) pengantar bertumpu pada pakem kelompok ini: root locus Evans (1948): jejak kutub saat gain berubah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PID dua-derajat kebebasan (2-DOF) pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar diambil kasus yang memuat PID dua-derajat kebebasan (2-DOF) pengantar, lalu PID dua-derajat kebebasan (2-DOF) pengantar dikerjakan mengikuti pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PID dua-derajat kebebasan (2-DOF) pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PID dua-derajat kebebasan (2-DOF) pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar PID dua-derajat kebebasan (2-DOF) pengantar") dan subbab berikutnya ("Bukti, data, dan contoh pendukung PID dua-derajat kebebasan (2-DOF) pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar PID dua-derajat kebebasan (2-DOF) pengantar" sebagai bekal masuk; tanpa bekal itu, PID dua-derajat kebebasan (2-DOF) pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung PID dua-derajat kebebasan (2-DOF) pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar dengan pakem galat tunak ditentukan tipe sistem dan bentuk masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada PID dua-derajat kebebasan (2-DOF) pengantar, kekeliruan khas pembaca adalah tertukar antara PID dua-derajat kebebasan (2-DOF) pengantar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung PID dua-derajat kebebasan (2-DOF) pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PID dua-derajat kebebasan (2-DOF) pengantar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PID dua-derajat kebebasan (2-DOF) pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung PID dua-derajat kebebasan (2-DOF) pengantar pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PID dua-derajat kebebasan (2-DOF) pengantar sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: margin gain dan fasa Bode mengukur kestabilan relatif. Istilah penyusunnya — PID dua-derajat kebebasan (2-DOF) pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PID dua-derajat kebebasan (2-DOF) pengantar diringkas oleh pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PID dua-derajat kebebasan (2-DOF) pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PID dua-derajat kebebasan (2-DOF) pengantar dari awal sampai akhir: rumusan soal, penerapan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi pada PID dua-derajat kebebasan (2-DOF) pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PID dua-derajat kebebasan (2-DOF) pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PID dua-derajat kebebasan (2-DOF) pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Ruang subbab sebelumnya ("Mekanisme PID dua-derajat kebebasan (2-DOF) pengantar langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai PID dua-derajat kebebasan (2-DOF) pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme PID dua-derajat kebebasan (2-DOF) pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, PID dua-derajat kebebasan (2-DOF) pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai PID dua-derajat kebebasan (2-DOF) pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PID dua-derajat kebebasan (2-DOF) pengantar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai PID dua-derajat kebebasan (2-DOF) pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PID dua-derajat kebebasan (2-DOF) pengantar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PID dua-derajat kebebasan (2-DOF) pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai PID dua-derajat kebebasan (2-DOF) pengantar dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; kerangka kerja terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PID dua-derajat kebebasan (2-DOF) pengantar sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: root locus Evans (1948): jejak kutub saat gain berubah. Pembaca dikenalkan pada kosakata pokoknya — PID dua-derajat kebebasan (2-DOF) pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PID dua-derajat kebebasan (2-DOF) pengantar diringkas oleh pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PID dua-derajat kebebasan (2-DOF) pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PID dua-derajat kebebasan (2-DOF) pengantar dari awal sampai akhir: rumusan soal, penerapan pakem galat tunak ditentukan tipe sistem dan bentuk masukan pada PID dua-derajat kebebasan (2-DOF) pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PID dua-derajat kebebasan (2-DOF) pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PID dua-derajat kebebasan (2-DOF) pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung PID dua-derajat kebebasan (2-DOF) pengantar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang PID dua-derajat kebebasan (2-DOF) pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung PID dua-derajat kebebasan (2-DOF) pengantar" sebagai bekal masuk; tanpa bekal itu, PID dua-derajat kebebasan (2-DOF) pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang PID dua-derajat kebebasan (2-DOF) pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem margin gain dan fasa Bode mengukur kestabilan relatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PID dua-derajat kebebasan (2-DOF) pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada PID dua-derajat kebebasan (2-DOF) pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang PID dua-derajat kebebasan (2-DOF) pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PID dua-derajat kebebasan (2-DOF) pengantar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Pada akhir subbab, pembaca sanggup membedakan PID dua-derajat kebebasan (2-DOF) pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang PID dua-derajat kebebasan (2-DOF) pengantar dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; kerangka kerja terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PID dua-derajat kebebasan (2-DOF) pengantar sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: fungsi transfer: rasio Laplace keluaran terhadap masukan. Istilah penyusunnya — PID dua-derajat kebebasan (2-DOF) pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PID dua-derajat kebebasan (2-DOF) pengantar diringkas oleh pakem kelompok berikut: galat tunak ditentukan tipe sistem dan bentuk masukan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PID dua-derajat kebebasan (2-DOF) pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PID dua-derajat kebebasan (2-DOF) pengantar dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama pada PID dua-derajat kebebasan (2-DOF) pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PID dua-derajat kebebasan (2-DOF) pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PID dua-derajat kebebasan (2-DOF) pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai PID dua-derajat kebebasan (2-DOF) pengantar") dan subbab berikutnya ("Sintesis sementara mengenai PID dua-derajat kebebasan (2-DOF) pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai PID dua-derajat kebebasan (2-DOF) pengantar" sebagai bekal masuk; tanpa bekal itu, PID dua-derajat kebebasan (2-DOF) pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai PID dua-derajat kebebasan (2-DOF) pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PID menggabungkan koreksi kini, lampau, dan antisipasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PID dua-derajat kebebasan (2-DOF) pengantar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai PID dua-derajat kebebasan (2-DOF) pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PID dua-derajat kebebasan (2-DOF) pengantar secara tepat dalam rangkaian perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PID dua-derajat kebebasan (2-DOF) pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai PID dua-derajat kebebasan (2-DOF) pengantar dalam perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; kerangka kerja terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PID dua-derajat kebebasan (2-DOF) pengantar dipahami mengikuti pakem kelompok Teori Sistem Kendali — margin gain dan fasa Bode mengukur kestabilan relatif. Pembaca dikenalkan pada kosakata pokoknya — PID dua-derajat kebebasan (2-DOF) pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PID dua-derajat kebebasan (2-DOF) pengantar bertumpu pada pakem kelompok ini: fungsi transfer: rasio Laplace keluaran terhadap masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PID dua-derajat kebebasan (2-DOF) pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar diambil kasus yang memuat PID dua-derajat kebebasan (2-DOF) pengantar, lalu PID dua-derajat kebebasan (2-DOF) pengantar dikerjakan mengikuti pakem PID menggabungkan koreksi kini, lampau, dan antisipasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PID dua-derajat kebebasan (2-DOF) pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PID dua-derajat kebebasan (2-DOF) pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang PID dua-derajat kebebasan (2-DOF) pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang PID dua-derajat kebebasan (2-DOF) pengantar" sebagai bekal masuk; tanpa bekal itu, PID dua-derajat kebebasan (2-DOF) pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami derivative kick dan filter derivative". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami PID dua-derajat kebebasan (2-DOF) pengantar dengan pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+  <p>Selalu mengaktifkan ketiga suku P, I, dan D secara default pada setiap loop.</p>
 </details>
-
-<details>
-<summary><h2>Bab 7: Perbandingan pendekatan dalam memahami derivative kick dan filter derivative</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui besaran penentu dan hubungan dasar derivative kick dan filter derivative; Penerapan derivative kick dan filter derivative pada kasus nyata; Salah tafsir yang lazim mengenai derivative kick dan filter derivative; Pertanyaan terbuka terkait derivative kick dan filter derivative. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami derivative kick dan filter derivative sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian perbandingan pendekatan dalam memahami derivative kick dan filter derivative. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok derivative kick tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative</li>
-    <li>Pokok hubungan dasar derivative kick pada subbab ini</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; dimensi hitung terkait: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti derivative kick dan filter derivative sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: fungsi transfer: rasio Laplace keluaran terhadap masukan. Pembaca dikenalkan pada kosakata pokoknya — derivative kick; filter derivative — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami derivative kick dan filter derivative, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur derivative kick dan filter derivative diringkas oleh pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi derivative kick dan filter derivative pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus derivative kick dari awal sampai akhir: rumusan soal, penerapan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n pada derivative kick dan filter derivative, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data derivative kick yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang derivative kick dan filter derivative dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative. Ruang subbab berikutnya ("Penerapan derivative kick dan filter derivative pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, derivative kick dan filter derivative meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami derivative kick dan filter derivative. Ke depan, hasilnya diteruskan ke "Penerapan derivative kick dan filter derivative pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PID menggabungkan koreksi kini, lampau, dan antisipasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil derivative kick dan filter derivative sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada derivative kick dan filter derivative rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem root locus Evans (1948): jejak kutub saat gain berubah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan derivative kick dan filter derivative pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian perbandingan pendekatan dalam memahami derivative kick dan filter derivative. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok derivative kick tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan derivative kick dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: derivative kick dan filter derivative dipahami mengikuti pakem kelompok Teori Sistem Kendali — PID menggabungkan koreksi kini, lampau, dan antisipasi. Pembaca dikenalkan pada kosakata pokoknya — derivative kick; filter derivative — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami derivative kick dan filter derivative, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada derivative kick dan filter derivative bertumpu pada pakem kelompok ini: root locus Evans (1948): jejak kutub saat gain berubah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal derivative kick dan filter derivative dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami derivative kick dan filter derivative diambil kasus yang memuat derivative kick, lalu derivative kick dan filter derivative dikerjakan mengikuti pakem margin gain dan fasa Bode mengukur kestabilan relatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data derivative kick dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga derivative kick dan filter derivative harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami derivative kick dan filter derivative dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar derivative kick dan filter derivative") dan subbab berikutnya ("Salah tafsir yang lazim mengenai derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami derivative kick dan filter derivative dengan pakem galat tunak ditentukan tipe sistem dan bentuk masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada derivative kick dan filter derivative, kekeliruan khas pembaca adalah tertukar antara derivative kick dan filter derivative, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian perbandingan pendekatan dalam memahami derivative kick dan filter derivative. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil derivative kick dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai derivative kick dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; kerangka kerja terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti derivative kick dan filter derivative sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: galat tunak ditentukan tipe sistem dan bentuk masukan. Istilah penyusunnya — derivative kick; filter derivative — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur derivative kick dan filter derivative diringkas oleh pakem kelompok berikut: margin gain dan fasa Bode mengukur kestabilan relatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi derivative kick dan filter derivative pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus derivative kick dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama pada derivative kick dan filter derivative, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data derivative kick yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang derivative kick dan filter derivative dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative. Ruang subbab sebelumnya ("Penerapan derivative kick dan filter derivative pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan derivative kick dan filter derivative pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil derivative kick dan filter derivative sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada derivative kick dan filter derivative rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem margin gain dan fasa Bode mengukur kestabilan relatif, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian perbandingan pendekatan dalam memahami derivative kick dan filter derivative. Pada akhir subbab, pembaca sanggup membedakan derivative kick dari filter derivative dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait derivative kick dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; dimensi hitung terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti derivative kick dan filter derivative sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: galat tunak ditentukan tipe sistem dan bentuk masukan. Unsur istilah yang menyusunnya (derivative kick; filter derivative) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami derivative kick dan filter derivative umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur derivative kick dan filter derivative diringkas oleh pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi derivative kick dan filter derivative pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus derivative kick dari awal sampai akhir: rumusan soal, penerapan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi pada derivative kick dan filter derivative, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data derivative kick yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang derivative kick dan filter derivative dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai derivative kick dan filter derivative") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil derivative kick dan filter derivative sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian perbandingan pendekatan dalam memahami derivative kick dan filter derivative. Pada akhir subbab, pembaca sanggup membedakan derivative kick dari filter derivative dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan derivative kick dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dimensi hitung terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: derivative kick dan filter derivative dipahami mengikuti pakem kelompok Teori Sistem Kendali — kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Pembaca dikenalkan pada kosakata pokoknya — derivative kick; filter derivative — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami derivative kick dan filter derivative, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada derivative kick dan filter derivative bertumpu pada pakem kelompok ini: root locus Evans (1948): jejak kutub saat gain berubah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal derivative kick dan filter derivative dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami derivative kick dan filter derivative diambil kasus yang memuat derivative kick, lalu derivative kick dan filter derivative dikerjakan mengikuti pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data derivative kick dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga derivative kick dan filter derivative harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami derivative kick dan filter derivative dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait derivative kick dan filter derivative") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami derivative kick dan filter derivative dengan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada derivative kick dan filter derivative, kekeliruan khas pembaca adalah tertukar antara derivative kick dan filter derivative, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian perbandingan pendekatan dalam memahami derivative kick dan filter derivative. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil derivative kick dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam derivative kick dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; kerangka kerja terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah derivative kick dan filter derivative, dibaca persis dalam pakem kelompok Teori Sistem Kendali: root locus Evans (1948): jejak kutub saat gain berubah. Pembaca dikenalkan pada kosakata pokoknya — derivative kick; filter derivative — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami derivative kick dan filter derivative, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PID menggabungkan koreksi kini, lampau, dan antisipasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks derivative kick dan filter derivative.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada derivative kick dan filter derivative, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami derivative kick dan filter derivative yang memuat derivative kick: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama diterapkan pada derivative kick dan filter derivative baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada derivative kick diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada derivative kick dan filter derivative, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami derivative kick dan filter derivative. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami derivative kick dan filter derivative untuk dipakai pada bab berikutnya, "Teknik analisis terkait masalah integral windup dan anti-windup". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem margin gain dan fasa Bode mengukur kestabilan relatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 8: Teknik analisis terkait masalah integral windup dan anti-windup</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian masalah integral windup dan anti-windup dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar masalah integral windup dan anti-windup; Penerapan masalah integral windup dan anti-windup pada kasus nyata; Salah tafsir yang lazim mengenai masalah integral windup dan anti-windup. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait masalah integral windup dan anti-windup sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian masalah integral windup dan anti-windup dan kedudukannya dalam bab ini</h3></summary>
-
+<summary><h2>Bab 2: Aksi Proporsional (P) dan Offset Keadaan Tunak</h2></summary>
+<p><strong>Catatan:</strong> Bab 2 memfokuskan pembahasan pada aksi proporsional (p) dan offset keadaan tunak sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>2.A Prinsip kerja aksi proporsional $u_P = K_p e(t)$</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 2.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masalah integral windup dan anti-windup secara tepat dalam rangkaian teknik analisis terkait masalah integral windup dan anti-windup. Pada akhir subbab, pembaca sanggup membedakan masalah integral windup dari anti-windup dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait masalah integral windup dan anti-windup.</p>
-
+  <p>Memahami hubungan langsung antara besarnya penguatan $K_p$ dengan kecepatan reaksi dan kecenderungan berosilasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian masalah integral windup dalam teknik analisis terkait masalah integral windup dan anti-windup</li>
-    <li>Pokok anti-windup pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; kerangka kerja terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Reaksi seketika sebanding dengan besar error saat ini</li>
+    <li>Pengertian pita proporsional ($PB = 100\% / K_p$)</li>
+    <li>Efek menaikkan $K_p$: rise time lebih cepat, offset mengecil, risiko osilasi naik</li>
+    <li>Batas atas $K_p$ akibat saturasi aktuator dan margin fasa</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: masalah integral windup dan anti-windup dipahami mengikuti pakem kelompok Teori Sistem Kendali — root locus Evans (1948): jejak kutub saat gain berubah. Istilah penyusunnya — masalah integral windup; anti-windup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait masalah integral windup dan anti-windup. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penguatan proporsional $K_p$ bertindak seperti pegas virtual: makin besar error, makin kuat dorongan pengembalian ke target. Pada instrumen proses, istilah pita proporsional ($PB$) sering dipakai sebagai kebalikan $K_p$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada masalah integral windup dan anti-windup bertumpu pada pakem kelompok ini: PID menggabungkan koreksi kini, lampau, dan antisipasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal masalah integral windup dan anti-windup dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$PB(\%) = 100 / K_p$ (saat $K_p$ dalam satuan %/%).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait masalah integral windup dan anti-windup diambil kasus yang memuat masalah integral windup, lalu masalah integral windup dan anti-windup dikerjakan mengikuti pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data masalah integral windup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga masalah integral windup dan anti-windup harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $K_p = 4$ setara pita proporsional $PB = 25\%$, artinya error sebesar $25\%$ sudah mendorong keluaran aktuator penuh $100\%$. Latihan: bila $PB = 50\%$, berapa nilai $K_p$ ekuivalennya? Jawaban: $K_p = 100 / 50 = 2,0$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait masalah integral windup dan anti-windup. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar masalah integral windup dan anti-windup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penalaan $K_u$ (Bab 6.B).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, masalah integral windup dan anti-windup meletakkan bekal bagi seluruh rangkaian teknik analisis terkait masalah integral windup dan anti-windup. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar masalah integral windup dan anti-windup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait masalah integral windup dan anti-windup dengan pakem galat tunak ditentukan tipe sistem dan bentuk masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar masalah integral windup dan anti-windup</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masalah integral windup dan anti-windup secara tepat dalam rangkaian teknik analisis terkait masalah integral windup dan anti-windup. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok masalah integral windup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait masalah integral windup dan anti-windup</li>
-    <li>Pokok hubungan dasar masalah integral windup pada subbab ini</li>
-    <li>Pokok anti-windup pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; kerangka kerja terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti masalah integral windup dan anti-windup sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: PID menggabungkan koreksi kini, lampau, dan antisipasi. Unsur istilah yang menyusunnya (masalah integral windup; anti-windup) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait masalah integral windup dan anti-windup umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur masalah integral windup dan anti-windup diringkas oleh pakem kelompok berikut: margin gain dan fasa Bode mengukur kestabilan relatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi masalah integral windup dan anti-windup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus masalah integral windup dari awal sampai akhir: rumusan soal, penerapan pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak pada masalah integral windup dan anti-windup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data masalah integral windup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang masalah integral windup dan anti-windup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait masalah integral windup dan anti-windup dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian masalah integral windup dan anti-windup dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan masalah integral windup dan anti-windup pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian masalah integral windup dan anti-windup dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, masalah integral windup dan anti-windup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan masalah integral windup dan anti-windup pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil masalah integral windup dan anti-windup sebagai bahan mentahnya.</p>
-
+  <p>Menjadi blok dasar PI dan PID pada Bab 3-4. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada masalah integral windup dan anti-windup rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait masalah integral windup dan anti-windup. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem margin gain dan fasa Bode mengukur kestabilan relatif, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan masalah integral windup dan anti-windup pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masalah integral windup dan anti-windup secara tepat dalam rangkaian teknik analisis terkait masalah integral windup dan anti-windup. Pada akhir subbab, pembaca sanggup membedakan masalah integral windup dari anti-windup dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait masalah integral windup dan anti-windup.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan masalah integral windup dalam teknik analisis terkait masalah integral windup dan anti-windup</li>
-    <li>Pokok anti-windup pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; kerangka kerja terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah masalah integral windup dan anti-windup, dibaca persis dalam pakem kelompok Teori Sistem Kendali: galat tunak ditentukan tipe sistem dan bentuk masukan. Unsur istilah yang menyusunnya (masalah integral windup; anti-windup) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait masalah integral windup dan anti-windup umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks masalah integral windup dan anti-windup.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada masalah integral windup dan anti-windup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait masalah integral windup dan anti-windup yang memuat masalah integral windup: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi transfer: rasio Laplace keluaran terhadap masukan diterapkan pada masalah integral windup dan anti-windup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada masalah integral windup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada masalah integral windup dan anti-windup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait masalah integral windup dan anti-windup. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar masalah integral windup dan anti-windup") dan subbab berikutnya ("Salah tafsir yang lazim mengenai masalah integral windup dan anti-windup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar masalah integral windup dan anti-windup" sebagai bekal masuk; tanpa bekal itu, masalah integral windup dan anti-windup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai masalah integral windup dan anti-windup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada masalah integral windup dan anti-windup ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (root locus Evans (1948): jejak kutub saat gain berubah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai masalah integral windup dan anti-windup</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masalah integral windup dan anti-windup secara tepat dalam rangkaian teknik analisis terkait masalah integral windup dan anti-windup. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok masalah integral windup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai masalah integral windup dalam teknik analisis terkait masalah integral windup dan anti-windup</li>
-    <li>Pokok anti-windup pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dimensi hitung terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah masalah integral windup dan anti-windup, dibaca persis dalam pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Istilah penyusunnya — masalah integral windup; anti-windup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait masalah integral windup dan anti-windup. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: margin gain dan fasa Bode mengukur kestabilan relatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks masalah integral windup dan anti-windup.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada masalah integral windup dan anti-windup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait masalah integral windup dan anti-windup yang memuat masalah integral windup: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n diterapkan pada masalah integral windup dan anti-windup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada masalah integral windup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada masalah integral windup dan anti-windup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait masalah integral windup dan anti-windup. Ruang subbab sebelumnya ("Penerapan masalah integral windup dan anti-windup pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait masalah integral windup dan anti-windup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan masalah integral windup dan anti-windup pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, masalah integral windup dan anti-windup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait masalah integral windup dan anti-windup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem galat tunak ditentukan tipe sistem dan bentuk masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada masalah integral windup dan anti-windup ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (margin gain dan fasa Bode mengukur kestabilan relatif); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait masalah integral windup dan anti-windup</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masalah integral windup dan anti-windup secara tepat dalam rangkaian teknik analisis terkait masalah integral windup dan anti-windup. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil masalah integral windup dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait masalah integral windup dalam teknik analisis terkait masalah integral windup dan anti-windup</li>
-    <li>Pokok anti-windup pada subbab ini</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; kerangka kerja terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: masalah integral windup dan anti-windup dipahami mengikuti pakem kelompok Teori Sistem Kendali — kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Unsur istilah yang menyusunnya (masalah integral windup; anti-windup) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait masalah integral windup dan anti-windup umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada masalah integral windup dan anti-windup bertumpu pada pakem kelompok ini: margin gain dan fasa Bode mengukur kestabilan relatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal masalah integral windup dan anti-windup dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait masalah integral windup dan anti-windup diambil kasus yang memuat masalah integral windup, lalu masalah integral windup dan anti-windup dikerjakan mengikuti pakem galat tunak ditentukan tipe sistem dan bentuk masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data masalah integral windup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga masalah integral windup dan anti-windup harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait masalah integral windup dan anti-windup. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai masalah integral windup dan anti-windup") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam masalah integral windup dan anti-windup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai masalah integral windup dan anti-windup" sebagai bekal masuk; tanpa bekal itu, masalah integral windup dan anti-windup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam masalah integral windup dan anti-windup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait masalah integral windup dan anti-windup dengan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam masalah integral windup dan anti-windup</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masalah integral windup dan anti-windup secara tepat dalam rangkaian teknik analisis terkait masalah integral windup dan anti-windup. Pada akhir subbab, pembaca sanggup membedakan masalah integral windup dari anti-windup dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait masalah integral windup dan anti-windup.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam masalah integral windup dalam teknik analisis terkait masalah integral windup dan anti-windup</li>
-    <li>Pokok anti-windup pada subbab ini</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: masalah integral windup dan anti-windup dipahami mengikuti pakem kelompok Teori Sistem Kendali — margin gain dan fasa Bode mengukur kestabilan relatif. Pembaca dikenalkan pada kosakata pokoknya — masalah integral windup; anti-windup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait masalah integral windup dan anti-windup, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada masalah integral windup dan anti-windup bertumpu pada pakem kelompok ini: fungsi transfer: rasio Laplace keluaran terhadap masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal masalah integral windup dan anti-windup dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait masalah integral windup dan anti-windup diambil kasus yang memuat masalah integral windup, lalu masalah integral windup dan anti-windup dikerjakan mengikuti pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data masalah integral windup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga masalah integral windup dan anti-windup harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait masalah integral windup dan anti-windup dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait masalah integral windup dan anti-windup") dan subbab berikutnya ("Sintesis sementara mengenai masalah integral windup dan anti-windup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait masalah integral windup dan anti-windup" sebagai bekal masuk; tanpa bekal itu, masalah integral windup dan anti-windup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai masalah integral windup dan anti-windup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait masalah integral windup dan anti-windup dengan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai masalah integral windup dan anti-windup</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masalah integral windup dan anti-windup secara tepat dalam rangkaian teknik analisis terkait masalah integral windup dan anti-windup. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai masalah integral windup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai masalah integral windup dalam teknik analisis terkait masalah integral windup dan anti-windup</li>
-    <li>Pokok anti-windup pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dimensi hitung terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: masalah integral windup dan anti-windup dipahami mengikuti pakem kelompok Teori Sistem Kendali — root locus Evans (1948): jejak kutub saat gain berubah. Pembaca dikenalkan pada kosakata pokoknya — masalah integral windup; anti-windup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait masalah integral windup dan anti-windup, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada masalah integral windup dan anti-windup bertumpu pada pakem kelompok ini: galat tunak ditentukan tipe sistem dan bentuk masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal masalah integral windup dan anti-windup dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait masalah integral windup dan anti-windup diambil kasus yang memuat masalah integral windup, lalu masalah integral windup dan anti-windup dikerjakan mengikuti pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data masalah integral windup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga masalah integral windup dan anti-windup harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait masalah integral windup dan anti-windup dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam masalah integral windup dan anti-windup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam masalah integral windup dan anti-windup" sebagai bekal masuk; tanpa bekal itu, masalah integral windup dan anti-windup kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait masalah integral windup dan anti-windup untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang derivative kick dan filter derivative". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan teknik analisis terkait masalah integral windup dan anti-windup dengan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+  <p>Mengira $PB$ besar berarti aksi kontrol lebih agresif (padahal sebaliknya: $PB$ kecil = $K_p$ besar = agresif).</p>
 </details>
-
 <details>
-<summary><h2>Bab 9: Batas keabsahan uraian tentang derivative kick dan filter derivative</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar derivative kick dan filter derivative; Batas keabsahan dan kegagalan model derivative kick dan filter derivative; Salah tafsir yang lazim mengenai derivative kick dan filter derivative. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang derivative kick dan filter derivative sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini</h3></summary>
-
+<summary><h3>2.B Mengapa kontroler P murni selalu menyisakan offset tunak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 2.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian batas keabsahan uraian tentang derivative kick dan filter derivative. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok derivative kick tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan secara aljabar bahwa pada plant Tipe 0, error tidak dapat menjadi nol selama keluaran dibutuhkan bukan nol.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian derivative kick dalam batas keabsahan uraian tentang derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; dimensi hitung terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Untuk plant $P(s) = K / (\tau s + 1)$, penguatan DC lup terbuka adalah $K_p K$</li>
+    <li>Rumus kesalahan tunak: $e_{ss} = r_0 / (1 + K_p K)$</li>
+    <li>Semakin besar $K_p$, semakin kecil offset tetapi tidak pernah tepat nol</li>
+    <li>Alasan gangguan beban konstan juga memicu offset permanen</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah derivative kick dan filter derivative, dibaca persis dalam pakem kelompok Teori Sistem Kendali: root locus Evans (1948): jejak kutub saat gain berubah. Unsur istilah yang menyusunnya (derivative kick; filter derivative) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang derivative kick dan filter derivative umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Offset (droop) adalah selisih tetap antara target dan keluaran aktual ketika sistem sudah tenang; hal ini tak terelakkan pada kontroler P murni tanpa bias sempurna karena dibutuhkan error tak nol agar $K_p e$ sanggup menyuplai daya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: galat tunak ditentukan tipe sistem dan bentuk masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks derivative kick dan filter derivative.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada derivative kick dan filter derivative, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$y_{\text{ss}} = \frac{K_p K}{1 + K_p K} r_0$; $e_{\text{ss}} = \frac{1}{1 + K_p K} r_0$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang derivative kick dan filter derivative yang memuat derivative kick: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama diterapkan pada derivative kick dan filter derivative baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada derivative kick diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada derivative kick dan filter derivative, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: plant $K = 2$ dikendalikan P murni dengan $K_p = 4$ diberi target $r_0 = 100$; maka keluaran berhenti di $8/9 \times 100 = 88,89$ dengan offset tetap $11,11$. Menaikkan $K_p$ ke $19$ mengecilkan offset ke $1/39 \times 100 \approx 2,56$. Latihan: berapa nilai $K_p$ agar offset turun menjadi tepat $1\%$ pada plant $K = 2$? Jawaban: $1 + 2K_p = 100 \Rightarrow K_p = 49,5$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang derivative kick dan filter derivative. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas plant ber-integrator (Tipe 1).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, derivative kick dan filter derivative meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang derivative kick dan filter derivative. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian batas keabsahan uraian tentang derivative kick dan filter derivative. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok derivative kick tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang derivative kick dan filter derivative</li>
-    <li>Pokok hubungan dasar derivative kick pada subbab ini</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; kerangka kerja terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti derivative kick dan filter derivative sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: fungsi transfer: rasio Laplace keluaran terhadap masukan. Istilah penyusunnya — derivative kick; filter derivative — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang derivative kick dan filter derivative. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur derivative kick dan filter derivative diringkas oleh pakem kelompok berikut: margin gain dan fasa Bode mengukur kestabilan relatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi derivative kick dan filter derivative pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus derivative kick dari awal sampai akhir: rumusan soal, penerapan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi pada derivative kick dan filter derivative, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data derivative kick yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang derivative kick dan filter derivative dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang derivative kick dan filter derivative. Ruang subbab sebelumnya ("Pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem root locus Evans (1948): jejak kutub saat gain berubah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil derivative kick dan filter derivative sebagai bahan mentahnya.</p>
-
+  <p>Menjadi motivasi langsung penambahan suku integral pada Bab 3. Rujukan: Ogata (2010), Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada derivative kick dan filter derivative rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang derivative kick dan filter derivative. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem margin gain dan fasa Bode mengukur kestabilan relatif, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian batas keabsahan uraian tentang derivative kick dan filter derivative. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok derivative kick tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang derivative kick dan filter derivative</li>
-    <li>Pokok kegagalan model derivative kick pada subbab ini</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah derivative kick dan filter derivative, dibaca persis dalam pakem kelompok Teori Sistem Kendali: galat tunak ditentukan tipe sistem dan bentuk masukan. Pembaca dikenalkan pada kosakata pokoknya — derivative kick; filter derivative — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang derivative kick dan filter derivative, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks derivative kick dan filter derivative.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada derivative kick dan filter derivative, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang derivative kick dan filter derivative yang memuat derivative kick: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi transfer: rasio Laplace keluaran terhadap masukan diterapkan pada derivative kick dan filter derivative baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada derivative kick diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada derivative kick dan filter derivative, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang derivative kick dan filter derivative. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar derivative kick dan filter derivative") dan subbab berikutnya ("Salah tafsir yang lazim mengenai derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian batas keabsahan uraian tentang derivative kick dan filter derivative. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok derivative kick tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai derivative kick dalam batas keabsahan uraian tentang derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; kerangka kerja terkait: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah derivative kick dan filter derivative, dibaca persis dalam pakem kelompok Teori Sistem Kendali: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Pembaca dikenalkan pada kosakata pokoknya — derivative kick; filter derivative — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang derivative kick dan filter derivative, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks derivative kick dan filter derivative.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada derivative kick dan filter derivative, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang derivative kick dan filter derivative yang memuat derivative kick: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi transfer: rasio Laplace keluaran terhadap masukan diterapkan pada derivative kick dan filter derivative baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada derivative kick diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada derivative kick dan filter derivative, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang derivative kick dan filter derivative dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model derivative kick dan filter derivative") dan subbab berikutnya ("Pertanyaan terbuka terkait derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem galat tunak ditentukan tipe sistem dan bentuk masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada derivative kick dan filter derivative ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian batas keabsahan uraian tentang derivative kick dan filter derivative. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai derivative kick — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait derivative kick dalam batas keabsahan uraian tentang derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; dimensi hitung terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah derivative kick dan filter derivative, dibaca persis dalam pakem kelompok Teori Sistem Kendali: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Unsur istilah yang menyusunnya (derivative kick; filter derivative) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang derivative kick dan filter derivative umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PID menggabungkan koreksi kini, lampau, dan antisipasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks derivative kick dan filter derivative.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada derivative kick dan filter derivative, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang derivative kick dan filter derivative yang memuat derivative kick: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi transfer: rasio Laplace keluaran terhadap masukan diterapkan pada derivative kick dan filter derivative baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada derivative kick diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada derivative kick dan filter derivative, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang derivative kick dan filter derivative. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai derivative kick dan filter derivative") dan subbab berikutnya ("Sintesis sementara mengenai derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian batas keabsahan uraian tentang derivative kick dan filter derivative. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil derivative kick dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai derivative kick dalam batas keabsahan uraian tentang derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dimensi hitung terkait: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: derivative kick dan filter derivative dipahami mengikuti pakem kelompok Teori Sistem Kendali — sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Pembaca dikenalkan pada kosakata pokoknya — derivative kick; filter derivative — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang derivative kick dan filter derivative, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada derivative kick dan filter derivative bertumpu pada pakem kelompok ini: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal derivative kick dan filter derivative dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang derivative kick dan filter derivative diambil kasus yang memuat derivative kick, lalu derivative kick dan filter derivative dikerjakan mengikuti pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data derivative kick dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga derivative kick dan filter derivative harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang derivative kick dan filter derivative. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang derivative kick dan filter derivative untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar struktur industrial (series/parallel)". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang derivative kick dan filter derivative dengan pakem root locus Evans (1948): jejak kutub saat gain berubah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+  <p>Terus menaikkan $K_p$ demi menghapus 100% offset hingga mesin mulai bergetar dan tidak stabil.</p>
 </details>
-
 <details>
-<summary><h2>Bab 10: Pertanyaan terbuka seputar struktur industrial (series/parallel)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian struktur industrial (series/parallel) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar struktur industrial (series/parallel); Mekanisme struktur industrial (series/parallel) langkah demi langkah; Pertanyaan terbuka terkait struktur industrial (series/parallel). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar struktur industrial (series/parallel) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian struktur industrial (series/parallel) dan kedudukannya dalam bab ini</h3></summary>
-
+<summary><h3>2.C Dampak penguatan P terhadap respons undak plant orde-2</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 2.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur industrial (series/parallel) secara tepat dalam rangkaian pertanyaan terbuka seputar struktur industrial (series/parallel). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok struktur industrial (series/parallel) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Melihat bagaimana $K_p$ menggeser rasio redaman $\zeta$ dan frekuensi alami lup tertutup pada beban mekanis.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian struktur industrial (series/parallel) dalam pertanyaan terbuka seputar struktur industrial (series/parallel)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; kerangka kerja terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menaikkan $K_p$ memperbesar $\omega_{n,\text{cl}}$ (respons lebih cepat)</li>
+    <li>Menaikkan $K_p$ memperkecil $\zeta_{\text{cl}}$ (overshoot makin besar)</li>
+    <li>Pengaitan antara konstanta kekakuan pegas virtual dan $K_p$</li>
+    <li>Titik kompromi ideal sebelum mulai butuh redaman D</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah struktur industrial (series/parallel), dibaca persis dalam pakem kelompok Teori Sistem Kendali: PID menggabungkan koreksi kini, lampau, dan antisipasi. Unsur istilah yang menyusunnya (struktur industrial (series/parallel)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar struktur industrial (series/parallel) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada sistem massa-pegas-peredam atau motor posisi, aksi P menambah kekakuan tanpa menambah peredaman sehingga menaikkan $K_p$ selalu memperbesar kecenderungan memantul (overshoot).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks struktur industrial (series/parallel).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada struktur industrial (series/parallel), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pada $P(s) = \frac{1}{J s^2 + b s}$: polinomial lup tertutup $J s^2 + b s + K_p = 0 \Rightarrow \omega_n = \sqrt{K_p/J}$ dan $\zeta = \frac{b}{2\sqrt{J K_p}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar struktur industrial (series/parallel) yang memuat struktur industrial (series/parallel): diketahui dan ditanyakan ditulis lebih dulu, pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak diterapkan pada struktur industrial (series/parallel) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada struktur industrial (series/parallel) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada struktur industrial (series/parallel), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: motor dengan $J = 0,01$, $b = 0,2$ diberi $K_p = 1$ memiliki $\omega_n = 10$ rad/s dan $\zeta = 1,0$ (critically damped). Jika $K_p$ dinaikkan ke $4$, $\omega_n = 20$ rad/s namun $\zeta$ turun menjadi $0,5$ (overshoot $\approx 16,3\%$). Latihan: apa yang harus dilakukan jika ingin tetap $\omega_n = 20$ rad/s tetapi $\zeta = 1,0$? Jawaban: tambahkan suku derivatif $K_d$ untuk menaikkan redaman efektif $b_{\text{eff}} = b + K_d$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar struktur industrial (series/parallel). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar struktur industrial (series/parallel)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas nonlinieritas gesekan statis (stiction).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, struktur industrial (series/parallel) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar struktur industrial (series/parallel). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar struktur industrial (series/parallel)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem fungsi transfer: rasio Laplace keluaran terhadap masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar struktur industrial (series/parallel)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur industrial (series/parallel) secara tepat dalam rangkaian pertanyaan terbuka seputar struktur industrial (series/parallel). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok struktur industrial (series/parallel) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar struktur industrial (series/parallel)</li>
-    <li>Pokok hubungan dasar struktur industrial (series/parallel) pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti struktur industrial (series/parallel) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: root locus Evans (1948): jejak kutub saat gain berubah. Unsur istilah yang menyusunnya (struktur industrial (series/parallel)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar struktur industrial (series/parallel) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur struktur industrial (series/parallel) diringkas oleh pakem kelompok berikut: PID menggabungkan koreksi kini, lampau, dan antisipasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi struktur industrial (series/parallel) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus struktur industrial (series/parallel) dari awal sampai akhir: rumusan soal, penerapan pakem galat tunak ditentukan tipe sistem dan bentuk masukan pada struktur industrial (series/parallel), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data struktur industrial (series/parallel) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang struktur industrial (series/parallel) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar struktur industrial (series/parallel). Ruang subbab sebelumnya ("Pengertian struktur industrial (series/parallel) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme struktur industrial (series/parallel) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian struktur industrial (series/parallel) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, struktur industrial (series/parallel) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme struktur industrial (series/parallel) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil struktur industrial (series/parallel) sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan intuisi redaman virtual pada Bab 4. Rujukan: Nise (2019), Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada struktur industrial (series/parallel) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar struktur industrial (series/parallel). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme struktur industrial (series/parallel) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur industrial (series/parallel) secara tepat dalam rangkaian pertanyaan terbuka seputar struktur industrial (series/parallel). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil struktur industrial (series/parallel) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme struktur industrial (series/parallel) langkah demi langkah dalam pertanyaan terbuka seputar struktur industrial (series/parallel)</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; kerangka kerja terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti struktur industrial (series/parallel) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Istilah penyusunnya — struktur industrial (series/parallel) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar struktur industrial (series/parallel). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur struktur industrial (series/parallel) diringkas oleh pakem kelompok berikut: margin gain dan fasa Bode mengukur kestabilan relatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi struktur industrial (series/parallel) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus struktur industrial (series/parallel) dari awal sampai akhir: rumusan soal, penerapan pakem galat tunak ditentukan tipe sistem dan bentuk masukan pada struktur industrial (series/parallel), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data struktur industrial (series/parallel) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang struktur industrial (series/parallel) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar struktur industrial (series/parallel). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar struktur industrial (series/parallel)") dan subbab berikutnya ("Pertanyaan terbuka terkait struktur industrial (series/parallel)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar struktur industrial (series/parallel)" sebagai bekal masuk; tanpa bekal itu, struktur industrial (series/parallel) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait struktur industrial (series/parallel)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil struktur industrial (series/parallel) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada struktur industrial (series/parallel) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar struktur industrial (series/parallel). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem margin gain dan fasa Bode mengukur kestabilan relatif, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait struktur industrial (series/parallel)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur industrial (series/parallel) secara tepat dalam rangkaian pertanyaan terbuka seputar struktur industrial (series/parallel). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai struktur industrial (series/parallel) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait struktur industrial (series/parallel) dalam pertanyaan terbuka seputar struktur industrial (series/parallel)</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; dimensi hitung terkait: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti struktur industrial (series/parallel) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: root locus Evans (1948): jejak kutub saat gain berubah. Pembaca dikenalkan pada kosakata pokoknya — struktur industrial (series/parallel) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar struktur industrial (series/parallel), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur struktur industrial (series/parallel) diringkas oleh pakem kelompok berikut: fungsi transfer: rasio Laplace keluaran terhadap masukan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi struktur industrial (series/parallel) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus struktur industrial (series/parallel) dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama pada struktur industrial (series/parallel), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data struktur industrial (series/parallel) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang struktur industrial (series/parallel) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar struktur industrial (series/parallel). Ruang subbab sebelumnya ("Mekanisme struktur industrial (series/parallel) langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam struktur industrial (series/parallel)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme struktur industrial (series/parallel) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, struktur industrial (series/parallel) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam struktur industrial (series/parallel)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem galat tunak ditentukan tipe sistem dan bentuk masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil struktur industrial (series/parallel) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam struktur industrial (series/parallel)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur industrial (series/parallel) secara tepat dalam rangkaian pertanyaan terbuka seputar struktur industrial (series/parallel). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil struktur industrial (series/parallel) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam struktur industrial (series/parallel) dalam pertanyaan terbuka seputar struktur industrial (series/parallel)</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: struktur industrial (series/parallel) dipahami mengikuti pakem kelompok Teori Sistem Kendali — root locus Evans (1948): jejak kutub saat gain berubah. Istilah penyusunnya — struktur industrial (series/parallel) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar struktur industrial (series/parallel). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada struktur industrial (series/parallel) bertumpu pada pakem kelompok ini: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal struktur industrial (series/parallel) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar struktur industrial (series/parallel) diambil kasus yang memuat struktur industrial (series/parallel), lalu struktur industrial (series/parallel) dikerjakan mengikuti pakem margin gain dan fasa Bode mengukur kestabilan relatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data struktur industrial (series/parallel) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga struktur industrial (series/parallel) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar struktur industrial (series/parallel) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait struktur industrial (series/parallel)") dan subbab berikutnya ("Sintesis sementara mengenai struktur industrial (series/parallel)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait struktur industrial (series/parallel)" sebagai bekal masuk; tanpa bekal itu, struktur industrial (series/parallel) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai struktur industrial (series/parallel)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar struktur industrial (series/parallel) dengan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai struktur industrial (series/parallel)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur industrial (series/parallel) secara tepat dalam rangkaian pertanyaan terbuka seputar struktur industrial (series/parallel). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai struktur industrial (series/parallel) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai struktur industrial (series/parallel) dalam pertanyaan terbuka seputar struktur industrial (series/parallel)</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; kerangka kerja terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah struktur industrial (series/parallel), dibaca persis dalam pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Istilah penyusunnya — struktur industrial (series/parallel) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar struktur industrial (series/parallel). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks struktur industrial (series/parallel).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada struktur industrial (series/parallel), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar struktur industrial (series/parallel) yang memuat struktur industrial (series/parallel): diketahui dan ditanyakan ditulis lebih dulu, pakem PID menggabungkan koreksi kini, lampau, dan antisipasi diterapkan pada struktur industrial (series/parallel) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada struktur industrial (series/parallel) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada struktur industrial (series/parallel), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar struktur industrial (series/parallel). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam struktur industrial (series/parallel)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam struktur industrial (series/parallel)" sebagai bekal masuk; tanpa bekal itu, struktur industrial (series/parallel) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar struktur industrial (series/parallel) untuk dipakai pada bab berikutnya, "Pendalaman: derivative kick dan filter derivative". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem margin gain dan fasa Bode mengukur kestabilan relatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+  <p>Mengharapkan penaikan $K_p$ saja mampu membuat motor lebih cepat sekaligus mengurangi overshoot.</p>
 </details>
-
 <details>
-<summary><h2>Bab 11: Pendalaman: derivative kick dan filter derivative</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar derivative kick dan filter derivative; Penerapan derivative kick dan filter derivative pada kasus nyata; Batas keabsahan dan kegagalan model derivative kick dan filter derivative. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: derivative kick dan filter derivative sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini</h3></summary>
-
+<summary><h3>2.D Penguatan proporsional tinggi dan saturasi aktuator</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 2.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian pendalaman: derivative kick dan filter derivative. Pada akhir subbab, pembaca sanggup membedakan derivative kick dari filter derivative dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: derivative kick dan filter derivative.</p>
-
+  <p>Menghitung batas nilai error di mana keluaran proporsional langsung mentok ke 100%.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian derivative kick dalam pendalaman: derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; kerangka kerja terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Definisi zona linier $|e| \le u_{\text{maks}} / K_p$</li>
+    <li>Perilaku kontroler saat di luar zona linier (mirip bang-bang/on-off)</li>
+    <li>Dampak lonjakan arus puncak saat setpoint melompat mendadak</li>
+    <li>Pencegahan dengan setpoint ramping (rate limiter)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: derivative kick dan filter derivative dipahami mengikuti pakem kelompok Teori Sistem Kendali — root locus Evans (1948): jejak kutub saat gain berubah. Istilah penyusunnya — derivative kick; filter derivative — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: derivative kick dan filter derivative. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Apabila error melampaui $u_{\text{maks}}/K_p$, keluaran P langsung jenuh di nilai maksimumnya sehingga menaikkan $K_p$ lebih tinggi lagi tidak mempercepat awal start tetapi membuat akhir pengereman jadi sangat kasar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada derivative kick dan filter derivative bertumpu pada pakem kelompok ini: margin gain dan fasa Bode mengukur kestabilan relatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal derivative kick dan filter derivative dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Batas error jenuh: $e_{\text{sat}} = u_{\text{maks}} / K_p$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: derivative kick dan filter derivative diambil kasus yang memuat derivative kick, lalu derivative kick dan filter derivative dikerjakan mengikuti pakem fungsi transfer: rasio Laplace keluaran terhadap masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data derivative kick dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga derivative kick dan filter derivative harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: motor berbatas $12$ V dengan $K_p = 2,4$ V/deg sudah jenuh penuh di error $12 / 2,4 = 5^\circ$. Jika target diubah langsung sebesar $90^\circ$, motor menerima $12$ V penuh selama $85^\circ$ pertama lalu baru melambat di $5^\circ$ terakhir. Latihan: bagaimana cara mengurangi hentakan mekanis tanpa menurunkan $K_p$? Jawaban: batasi kecepatan perubahan target (setpoint ramping).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: derivative kick dan filter derivative. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kontrol time-optimal bang-bang.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, derivative kick dan filter derivative meletakkan bekal bagi seluruh rangkaian pendalaman: derivative kick dan filter derivative. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: derivative kick dan filter derivative dengan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian pendalaman: derivative kick dan filter derivative. Pada akhir subbab, pembaca sanggup membedakan derivative kick dari filter derivative dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: derivative kick dan filter derivative.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: derivative kick dan filter derivative</li>
-    <li>Pokok hubungan dasar derivative kick pada subbab ini</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dimensi hitung terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti derivative kick dan filter derivative sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: galat tunak ditentukan tipe sistem dan bentuk masukan. Istilah penyusunnya — derivative kick; filter derivative — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: derivative kick dan filter derivative. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur derivative kick dan filter derivative diringkas oleh pakem kelompok berikut: PID menggabungkan koreksi kini, lampau, dan antisipasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi derivative kick dan filter derivative pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus derivative kick dari awal sampai akhir: rumusan soal, penerapan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n pada derivative kick dan filter derivative, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data derivative kick yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang derivative kick dan filter derivative dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: derivative kick dan filter derivative. Ruang subbab sebelumnya ("Pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan derivative kick dan filter derivative pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan derivative kick dan filter derivative pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil derivative kick dan filter derivative sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi bahasan saturasi di Bab 8 (anti-windup). Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada derivative kick dan filter derivative rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: derivative kick dan filter derivative. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan derivative kick dan filter derivative pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian pendalaman: derivative kick dan filter derivative. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok derivative kick tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan derivative kick dalam pendalaman: derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dimensi hitung terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah derivative kick dan filter derivative, dibaca persis dalam pakem kelompok Teori Sistem Kendali: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Unsur istilah yang menyusunnya (derivative kick; filter derivative) diurai lebih dulu, sebab kekeliruan pada pendalaman: derivative kick dan filter derivative umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks derivative kick dan filter derivative.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada derivative kick dan filter derivative, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: derivative kick dan filter derivative yang memuat derivative kick: diketahui dan ditanyakan ditulis lebih dulu, pakem root locus Evans (1948): jejak kutub saat gain berubah diterapkan pada derivative kick dan filter derivative baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada derivative kick diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada derivative kick dan filter derivative, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: derivative kick dan filter derivative. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar derivative kick dan filter derivative") dan subbab berikutnya ("Batas keabsahan dan kegagalan model derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem margin gain dan fasa Bode mengukur kestabilan relatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada derivative kick dan filter derivative ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian pendalaman: derivative kick dan filter derivative. Pada akhir subbab, pembaca sanggup membedakan derivative kick dari filter derivative dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: derivative kick dan filter derivative.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: derivative kick dan filter derivative</li>
-    <li>Pokok kegagalan model derivative kick pada subbab ini</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dimensi hitung terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: derivative kick dan filter derivative dipahami mengikuti pakem kelompok Teori Sistem Kendali — sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Pembaca dikenalkan pada kosakata pokoknya — derivative kick; filter derivative — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: derivative kick dan filter derivative, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada derivative kick dan filter derivative bertumpu pada pakem kelompok ini: root locus Evans (1948): jejak kutub saat gain berubah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal derivative kick dan filter derivative dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: derivative kick dan filter derivative diambil kasus yang memuat derivative kick, lalu derivative kick dan filter derivative dikerjakan mengikuti pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data derivative kick dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga derivative kick dan filter derivative harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: derivative kick dan filter derivative dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan derivative kick dan filter derivative pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan derivative kick dan filter derivative pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: derivative kick dan filter derivative dengan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian pendalaman: derivative kick dan filter derivative. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil derivative kick dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai derivative kick dalam pendalaman: derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; dimensi hitung terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti derivative kick dan filter derivative sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: PID menggabungkan koreksi kini, lampau, dan antisipasi. Unsur istilah yang menyusunnya (derivative kick; filter derivative) diurai lebih dulu, sebab kekeliruan pada pendalaman: derivative kick dan filter derivative umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur derivative kick dan filter derivative diringkas oleh pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi derivative kick dan filter derivative pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus derivative kick dari awal sampai akhir: rumusan soal, penerapan pakem root locus Evans (1948): jejak kutub saat gain berubah pada derivative kick dan filter derivative, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data derivative kick yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang derivative kick dan filter derivative dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: derivative kick dan filter derivative. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model derivative kick dan filter derivative") dan subbab berikutnya ("Sintesis sementara mengenai derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem galat tunak ditentukan tipe sistem dan bentuk masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil derivative kick dan filter derivative sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada derivative kick dan filter derivative rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: derivative kick dan filter derivative. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian pendalaman: derivative kick dan filter derivative. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok derivative kick tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai derivative kick dalam pendalaman: derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; dimensi hitung terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti derivative kick dan filter derivative sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Istilah penyusunnya — derivative kick; filter derivative — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: derivative kick dan filter derivative. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur derivative kick dan filter derivative diringkas oleh pakem kelompok berikut: PID menggabungkan koreksi kini, lampau, dan antisipasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi derivative kick dan filter derivative pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus derivative kick dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama pada derivative kick dan filter derivative, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data derivative kick yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang derivative kick dan filter derivative dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: derivative kick dan filter derivative. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: derivative kick dan filter derivative untuk dipakai pada bab berikutnya, "Mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem galat tunak ditentukan tipe sistem dan bentuk masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil derivative kick dan filter derivative sebagai bahan mentahnya.</p>
-
-  </details>
-
+  <p>Menaikkan $K_p$ sepuluh kali lipat untuk mempercepat lonjakan besar saat motor sebenarnya sudah jenuh di 100%.</p>
 </details>
-
 <details>
-<summary><h2>Bab 12: Mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian PID dua-derajat kebebasan (2-DOF) pengantar dan kedudukannya dalam bab ini; Penerapan PID dua-derajat kebebasan (2-DOF) pengantar pada kasus nyata; Batas keabsahan dan kegagalan model PID dua-derajat kebebasan (2-DOF) pengantar; Teknik pengukuran yang terkait dengan PID dua-derajat kebebasan (2-DOF) pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian PID dua-derajat kebebasan (2-DOF) pengantar dan kedudukannya dalam bab ini</h3></summary>
-
+<summary><h3>2.E Kapan kontroler P saja sudah memadai</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 2.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PID dua-derajat kebebasan (2-DOF) pengantar secara tepat dalam rangkaian mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PID dua-derajat kebebasan (2-DOF) pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengenali situasi praktis di mana kesederhanaan kontroler P lebih unggul daripada menambahkan I dan D.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian PID dua-derajat kebebasan (2-DOF) pengantar dalam mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dimensi hitung terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kontrol level tangki penyangga (averaging level control)</li>
+    <li>Indikator kasar yang mentoleransi offset kecil</li>
+    <li>Sistem dengan integrator alami di dalam plant (misal posisi motor bebas beban)</li>
+    <li>Keunggulan mutlak: nol risiko windup dan bebas penguatan noise derivatif</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PID dua-derajat kebebasan (2-DOF) pengantar sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Unsur istilah yang menyusunnya (PID dua-derajat kebebasan (2-DOF) pengantar) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada tangki penyangga (buffer tank), kita tidak perlu menahan tinggi air tepat di 50,0%; membiarkannya naik-turun di sekitar 40-60% dengan kontroler P justru meratakan aliran keluar ke proses berikutnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PID dua-derajat kebebasan (2-DOF) pengantar diringkas oleh pakem kelompok berikut: PID menggabungkan koreksi kini, lampau, dan antisipasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PID dua-derajat kebebasan (2-DOF) pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Cek toleransi offset maksimum. 2. Pastikan $K_p$ yang dibutuhkan masih stabil dan tidak jenuh. 3. Jika lolos, P saja sudah optimal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PID dua-derajat kebebasan (2-DOF) pengantar dari awal sampai akhir: rumusan soal, penerapan pakem root locus Evans (1948): jejak kutub saat gain berubah pada PID dua-derajat kebebasan (2-DOF) pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PID dua-derajat kebebasan (2-DOF) pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PID dua-derajat kebebasan (2-DOF) pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tangki penyangga 1000 L boleh bervariasi $\pm 10\%$ level; memakai kontroler P dengan $PB = 20\%$ menjaga pompa bekerja halus tanpa osilasi. Latihan: mengapa kontroler P aman dipakai pada pengisian tangki biasa tanpa takut integrator windup? Jawaban: karena tidak ada suku integrator yang bisa menumpuk nilai saat katup jenuh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan PID dua-derajat kebebasan (2-DOF) pengantar pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kontrol rasio.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PID dua-derajat kebebasan (2-DOF) pengantar meletakkan bekal bagi seluruh rangkaian mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar. Ke depan, hasilnya diteruskan ke "Penerapan PID dua-derajat kebebasan (2-DOF) pengantar pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem margin gain dan fasa Bode mengukur kestabilan relatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PID dua-derajat kebebasan (2-DOF) pengantar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan PID dua-derajat kebebasan (2-DOF) pengantar pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PID dua-derajat kebebasan (2-DOF) pengantar secara tepat dalam rangkaian mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PID dua-derajat kebebasan (2-DOF) pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan PID dua-derajat kebebasan (2-DOF) pengantar pada kasus nyata dalam mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dimensi hitung terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PID dua-derajat kebebasan (2-DOF) pengantar, dibaca persis dalam pakem kelompok Teori Sistem Kendali: fungsi transfer: rasio Laplace keluaran terhadap masukan. Unsur istilah yang menyusunnya (PID dua-derajat kebebasan (2-DOF) pengantar) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PID dua-derajat kebebasan (2-DOF) pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PID dua-derajat kebebasan (2-DOF) pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar yang memuat PID dua-derajat kebebasan (2-DOF) pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak diterapkan pada PID dua-derajat kebebasan (2-DOF) pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PID dua-derajat kebebasan (2-DOF) pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PID dua-derajat kebebasan (2-DOF) pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar. Ruang subbab sebelumnya ("Pengertian PID dua-derajat kebebasan (2-DOF) pengantar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model PID dua-derajat kebebasan (2-DOF) pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian PID dua-derajat kebebasan (2-DOF) pengantar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, PID dua-derajat kebebasan (2-DOF) pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model PID dua-derajat kebebasan (2-DOF) pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup pembahasan murni P sebelum masuk ke aksi integral (Bab 3). Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada PID dua-derajat kebebasan (2-DOF) pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model PID dua-derajat kebebasan (2-DOF) pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PID dua-derajat kebebasan (2-DOF) pengantar secara tepat dalam rangkaian mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar. Pada akhir subbab, pembaca sanggup membedakan PID dua-derajat kebebasan (2-DOF) pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar</li>
-    <li>Pokok kegagalan model PID dua-derajat kebebasan (2-DOF) pengantar pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dimensi hitung terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PID dua-derajat kebebasan (2-DOF) pengantar dipahami mengikuti pakem kelompok Teori Sistem Kendali — margin gain dan fasa Bode mengukur kestabilan relatif. Istilah penyusunnya — PID dua-derajat kebebasan (2-DOF) pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PID dua-derajat kebebasan (2-DOF) pengantar bertumpu pada pakem kelompok ini: galat tunak ditentukan tipe sistem dan bentuk masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PID dua-derajat kebebasan (2-DOF) pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar diambil kasus yang memuat PID dua-derajat kebebasan (2-DOF) pengantar, lalu PID dua-derajat kebebasan (2-DOF) pengantar dikerjakan mengikuti pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PID dua-derajat kebebasan (2-DOF) pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PID dua-derajat kebebasan (2-DOF) pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan PID dua-derajat kebebasan (2-DOF) pengantar pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan PID dua-derajat kebebasan (2-DOF) pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan PID dua-derajat kebebasan (2-DOF) pengantar pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, PID dua-derajat kebebasan (2-DOF) pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan PID dua-derajat kebebasan (2-DOF) pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar dengan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan PID dua-derajat kebebasan (2-DOF) pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PID dua-derajat kebebasan (2-DOF) pengantar secara tepat dalam rangkaian mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar. Pada akhir subbab, pembaca sanggup membedakan PID dua-derajat kebebasan (2-DOF) pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan PID dua-derajat kebebasan (2-DOF) pengantar dalam mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; kerangka kerja terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PID dua-derajat kebebasan (2-DOF) pengantar sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Istilah penyusunnya — PID dua-derajat kebebasan (2-DOF) pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PID dua-derajat kebebasan (2-DOF) pengantar diringkas oleh pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PID dua-derajat kebebasan (2-DOF) pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PID dua-derajat kebebasan (2-DOF) pengantar dari awal sampai akhir: rumusan soal, penerapan pakem root locus Evans (1948): jejak kutub saat gain berubah pada PID dua-derajat kebebasan (2-DOF) pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PID dua-derajat kebebasan (2-DOF) pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PID dua-derajat kebebasan (2-DOF) pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model PID dua-derajat kebebasan (2-DOF) pengantar") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam PID dua-derajat kebebasan (2-DOF) pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model PID dua-derajat kebebasan (2-DOF) pengantar" sebagai bekal masuk; tanpa bekal itu, PID dua-derajat kebebasan (2-DOF) pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam PID dua-derajat kebebasan (2-DOF) pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PID dua-derajat kebebasan (2-DOF) pengantar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada PID dua-derajat kebebasan (2-DOF) pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam PID dua-derajat kebebasan (2-DOF) pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PID dua-derajat kebebasan (2-DOF) pengantar secara tepat dalam rangkaian mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PID dua-derajat kebebasan (2-DOF) pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam PID dua-derajat kebebasan (2-DOF) pengantar dalam mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; dimensi hitung terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PID dua-derajat kebebasan (2-DOF) pengantar sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Unsur istilah yang menyusunnya (PID dua-derajat kebebasan (2-DOF) pengantar) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PID dua-derajat kebebasan (2-DOF) pengantar diringkas oleh pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PID dua-derajat kebebasan (2-DOF) pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PID dua-derajat kebebasan (2-DOF) pengantar dari awal sampai akhir: rumusan soal, penerapan pakem margin gain dan fasa Bode mengukur kestabilan relatif pada PID dua-derajat kebebasan (2-DOF) pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PID dua-derajat kebebasan (2-DOF) pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PID dua-derajat kebebasan (2-DOF) pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan PID dua-derajat kebebasan (2-DOF) pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan PID dua-derajat kebebasan (2-DOF) pengantar" sebagai bekal masuk; tanpa bekal itu, PID dua-derajat kebebasan (2-DOF) pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik PID dua-derajat kebebasan (2-DOF) pengantar untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PID menggabungkan koreksi kini, lampau, dan antisipasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PID dua-derajat kebebasan (2-DOF) pengantar sebagai bahan mentahnya.</p>
-
-  </details>
-
+  <p>Memaksakan offset $0,0$ mm pada tangki penyangga sehingga aliran keluar menjadi tersentak-sentak.</p>
 </details>
-
-<details>
-<summary><h2>Bab 13: Perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui besaran penentu dan hubungan dasar efek terhadap rise time, overshoot, steady-state error; Mekanisme efek terhadap rise time, overshoot, steady-state error langkah demi langkah; Bukti, data, dan contoh pendukung efek terhadap rise time, overshoot, steady-state error; Batas keabsahan dan kegagalan model efek terhadap rise time, overshoot, steady-state error. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar efek terhadap rise time, overshoot, steady-state error</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek terhadap rise time, overshoot, steady-state error secara tepat dalam rangkaian perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efek terhadap rise time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error</li>
-    <li>Pokok hubungan dasar efek terhadap rise time pada subbab ini</li>
-    <li>Pokok overshoot pada subbab ini</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efek terhadap rise time, overshoot, steady-state error dipahami mengikuti pakem kelompok Teori Sistem Kendali — fungsi transfer: rasio Laplace keluaran terhadap masukan. Unsur istilah yang menyusunnya (efek terhadap rise time; overshoot; steady-state error) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efek terhadap rise time, overshoot, steady-state error bertumpu pada pakem kelompok ini: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efek terhadap rise time, overshoot, steady-state error dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error diambil kasus yang memuat efek terhadap rise time, lalu efek terhadap rise time, overshoot, steady-state error dikerjakan mengikuti pakem PID menggabungkan koreksi kini, lampau, dan antisipasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efek terhadap rise time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efek terhadap rise time, overshoot, steady-state error harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme efek terhadap rise time, overshoot, steady-state error langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efek terhadap rise time, overshoot, steady-state error meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error. Ke depan, hasilnya diteruskan ke "Mekanisme efek terhadap rise time, overshoot, steady-state error langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error dengan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efek terhadap rise time, overshoot, steady-state error, kekeliruan khas pembaca adalah tertukar antara efek terhadap rise time dan overshoot, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme efek terhadap rise time, overshoot, steady-state error langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek terhadap rise time, overshoot, steady-state error secara tepat dalam rangkaian perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efek terhadap rise time — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme efek terhadap rise time dalam perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error</li>
-    <li>Pokok overshoot pada subbab ini</li>
-    <li>Pokok steady-state error langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; kerangka kerja terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efek terhadap rise time, overshoot, steady-state error sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Unsur istilah yang menyusunnya (efek terhadap rise time; overshoot; steady-state error) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efek terhadap rise time, overshoot, steady-state error diringkas oleh pakem kelompok berikut: fungsi transfer: rasio Laplace keluaran terhadap masukan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efek terhadap rise time, overshoot, steady-state error pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efek terhadap rise time dari awal sampai akhir: rumusan soal, penerapan pakem root locus Evans (1948): jejak kutub saat gain berubah pada efek terhadap rise time, overshoot, steady-state error, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efek terhadap rise time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efek terhadap rise time, overshoot, steady-state error dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar efek terhadap rise time, overshoot, steady-state error") dan subbab berikutnya ("Bukti, data, dan contoh pendukung efek terhadap rise time, overshoot, steady-state error") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar efek terhadap rise time, overshoot, steady-state error" sebagai bekal masuk; tanpa bekal itu, efek terhadap rise time, overshoot, steady-state error kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung efek terhadap rise time, overshoot, steady-state error", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efek terhadap rise time, overshoot, steady-state error sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada efek terhadap rise time, overshoot, steady-state error rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung efek terhadap rise time, overshoot, steady-state error</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek terhadap rise time, overshoot, steady-state error secara tepat dalam rangkaian perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efek terhadap rise time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung efek terhadap rise time pada subbab ini</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efek terhadap rise time, overshoot, steady-state error dipahami mengikuti pakem kelompok Teori Sistem Kendali — fungsi transfer: rasio Laplace keluaran terhadap masukan. Pembaca dikenalkan pada kosakata pokoknya — efek terhadap rise time; overshoot; steady-state error — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efek terhadap rise time, overshoot, steady-state error bertumpu pada pakem kelompok ini: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efek terhadap rise time, overshoot, steady-state error dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error diambil kasus yang memuat efek terhadap rise time, lalu efek terhadap rise time, overshoot, steady-state error dikerjakan mengikuti pakem galat tunak ditentukan tipe sistem dan bentuk masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efek terhadap rise time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efek terhadap rise time, overshoot, steady-state error harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error. Ruang subbab sebelumnya ("Mekanisme efek terhadap rise time, overshoot, steady-state error langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model efek terhadap rise time, overshoot, steady-state error") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme efek terhadap rise time, overshoot, steady-state error langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, efek terhadap rise time, overshoot, steady-state error kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model efek terhadap rise time, overshoot, steady-state error", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error dengan pakem root locus Evans (1948): jejak kutub saat gain berubah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model efek terhadap rise time, overshoot, steady-state error</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek terhadap rise time, overshoot, steady-state error secara tepat dalam rangkaian perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efek terhadap rise time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error</li>
-    <li>Pokok kegagalan model efek terhadap rise time pada subbab ini</li>
-    <li>Pokok overshoot pada subbab ini</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; kerangka kerja terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efek terhadap rise time, overshoot, steady-state error, dibaca persis dalam pakem kelompok Teori Sistem Kendali: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Pembaca dikenalkan pada kosakata pokoknya — efek terhadap rise time; overshoot; steady-state error — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fungsi transfer: rasio Laplace keluaran terhadap masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efek terhadap rise time, overshoot, steady-state error.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efek terhadap rise time, overshoot, steady-state error, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error yang memuat efek terhadap rise time: diketahui dan ditanyakan ditulis lebih dulu, pakem root locus Evans (1948): jejak kutub saat gain berubah diterapkan pada efek terhadap rise time, overshoot, steady-state error baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efek terhadap rise time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efek terhadap rise time, overshoot, steady-state error, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung efek terhadap rise time, overshoot, steady-state error") dan subbab berikutnya ("Sintesis sementara mengenai efek terhadap rise time, overshoot, steady-state error") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung efek terhadap rise time, overshoot, steady-state error" sebagai bekal masuk; tanpa bekal itu, efek terhadap rise time, overshoot, steady-state error kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai efek terhadap rise time, overshoot, steady-state error", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem galat tunak ditentukan tipe sistem dan bentuk masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai efek terhadap rise time, overshoot, steady-state error</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek terhadap rise time, overshoot, steady-state error secara tepat dalam rangkaian perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efek terhadap rise time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai efek terhadap rise time dalam perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error</li>
-    <li>Pokok overshoot pada subbab ini</li>
-    <li>Pokok steady-state error pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efek terhadap rise time, overshoot, steady-state error dipahami mengikuti pakem kelompok Teori Sistem Kendali — sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Unsur istilah yang menyusunnya (efek terhadap rise time; overshoot; steady-state error) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efek terhadap rise time, overshoot, steady-state error bertumpu pada pakem kelompok ini: fungsi transfer: rasio Laplace keluaran terhadap masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efek terhadap rise time, overshoot, steady-state error dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error diambil kasus yang memuat efek terhadap rise time, lalu efek terhadap rise time, overshoot, steady-state error dikerjakan mengikuti pakem root locus Evans (1948): jejak kutub saat gain berubah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efek terhadap rise time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efek terhadap rise time, overshoot, steady-state error harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model efek terhadap rise time, overshoot, steady-state error") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model efek terhadap rise time, overshoot, steady-state error" sebagai bekal masuk; tanpa bekal itu, efek terhadap rise time, overshoot, steady-state error kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error untuk dipakai pada bab berikutnya, "Studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami efek terhadap rise time, overshoot, steady-state error dengan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 14: Studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui besaran penentu dan hubungan dasar aksi kontrol P, I, D dan kombinasi PI, PD, PID; Mekanisme aksi kontrol P, I, D dan kombinasi PI, PD, PID langkah demi langkah; Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID; Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
+<summary><h2>Bab 3: Aksi Integral (I) dan Penghapusan Offset</h2></summary>
+<p><strong>Catatan:</strong> Bab 3 memfokuskan pembahasan pada aksi integral (i) dan penghapusan offset sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>3.A Mekanisme memori masa lalu aksi integral $u_I = K_i \int e\,dt$</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 3.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aksi kontrol P — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memahami bagaimana penjumlahan error terhadap waktu terus mendorong aktuator hingga selisih tepat menjadi nol.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata</li>
-    <li>Pokok hubungan dasar aksi kontrol P pada subbab ini</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dimensi hitung terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Peran suku I sebagai 'memori' dari akumulasi error masa lalu</li>
+    <li>Kondisi tunak: agar $u_I$ berhenti berubah, wajib $e(t) = 0$</li>
+    <li>Arti fisik waktu integral $T_i$: waktu yang dibutuhkan aksi I untuk menyamai aksi P pada error konstan</li>
+    <li>Efek samping: memperlambat fasa (mengurangi margin fasa)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aksi kontrol P, I, D dan kombinasi PI, PD, PID dipahami mengikuti pakem kelompok Teori Sistem Kendali — galat tunak ditentukan tipe sistem dan bentuk masukan. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Selama masih tersisa error sekecil apapun (positif atau negatif), suku integral terus naik atau turun; akibatnya sistem hanya dapat berhenti diam ketika error benar-benar tepat nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aksi kontrol P, I, D dan kombinasi PI, PD, PID bertumpu pada pakem kelompok ini: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$u_I(t) = K_i \int_0^t e(\tau)\,d\tau = \frac{K_p}{T_i} \int_0^t e(\tau)\,d\tau$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata diambil kasus yang memuat aksi kontrol P, lalu aksi kontrol P, I, D dan kombinasi PI, PD, PID dikerjakan mengikuti pakem root locus Evans (1948): jejak kutub saat gain berubah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aksi kontrol P dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aksi kontrol P, I, D dan kombinasi PI, PD, PID harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada error tetap $e = 2$, $K_p = 3$ memberi $u_P = 6$. Dengan $T_i = 4$ s ($K_i = 0,75$), suku integral menambah $0,75 \times 2 = 1,5$ per detik sehingga tepat setelah $4$ detik $u_I = 6$ (menyamai $u_P$). Latihan: jika error tiba-tiba menjadi $0$ setelah lama positif, apakah nilai $u_I$ ikut langsung jatuh ke $0$? Jawaban: tidak, $u_I$ bertahan pada nilai akumulasi terakhir untuk menahan beban titik kerja.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Ruang subbab berikutnya ("Mekanisme aksi kontrol P, I, D dan kombinasi PI, PD, PID langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas integrator windup saat saturasi (dibahas mendalam di Bab 8).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aksi kontrol P, I, D dan kombinasi PI, PD, PID meletakkan bekal bagi seluruh rangkaian studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme aksi kontrol P, I, D dan kombinasi PI, PD, PID langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata dengan pakem margin gain dan fasa Bode mengukur kestabilan relatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjawab masalah offset Bab 2.B. Rujukan: Ogata (2010), Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, kekeliruan khas pembaca adalah tertukar antara aksi kontrol P dan kombinasi PI, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme aksi kontrol P, I, D dan kombinasi PI, PD, PID langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aksi kontrol P tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aksi kontrol P dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Pokok PID langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aksi kontrol P, I, D dan kombinasi PI, PD, PID, dibaca persis dalam pakem kelompok Teori Sistem Kendali: galat tunak ditentukan tipe sistem dan bentuk masukan. Unsur istilah yang menyusunnya (aksi kontrol P; kombinasi PI) diurai lebih dulu, sebab kekeliruan pada studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata yang memuat aksi kontrol P: diketahui dan ditanyakan ditulis lebih dulu, pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak diterapkan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aksi kontrol P diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem fungsi transfer: rasio Laplace keluaran terhadap masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aksi kontrol P, I, D dan kombinasi PI, PD, PID ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aksi kontrol P dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aksi kontrol P pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aksi kontrol P, I, D dan kombinasi PI, PD, PID, dibaca persis dalam pakem kelompok Teori Sistem Kendali: galat tunak ditentukan tipe sistem dan bentuk masukan. Unsur istilah yang menyusunnya (aksi kontrol P; kombinasi PI) diurai lebih dulu, sebab kekeliruan pada studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata yang memuat aksi kontrol P: diketahui dan ditanyakan ditulis lebih dulu, pakem PID menggabungkan koreksi kini, lampau, dan antisipasi diterapkan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aksi kontrol P diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme aksi kontrol P, I, D dan kombinasi PI, PD, PID langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aksi kontrol P, I, D dan kombinasi PI, PD, PID langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem fungsi transfer: rasio Laplace keluaran terhadap masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan aksi kontrol P dari kombinasi PI dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aksi kontrol P dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; kerangka kerja terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: galat tunak ditentukan tipe sistem dan bentuk masukan. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aksi kontrol P, I, D dan kombinasi PI, PD, PID diringkas oleh pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aksi kontrol P, I, D dan kombinasi PI, PD, PID pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aksi kontrol P dari awal sampai akhir: rumusan soal, penerapan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aksi kontrol P yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Sintesis sementara mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aksi kontrol P, I, D dan kombinasi PI, PD, PID rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan aksi kontrol P dari kombinasi PI dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aksi kontrol P dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aksi kontrol P, I, D dan kombinasi PI, PD, PID, dibaca persis dalam pakem kelompok Teori Sistem Kendali: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: galat tunak ditentukan tipe sistem dan bentuk masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata yang memuat aksi kontrol P: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi transfer: rasio Laplace keluaran terhadap masukan diterapkan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aksi kontrol P diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: aksi kontrol P, I, D dan kombinasi PI, PD, PID pada sistem nyata untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas)". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+  <p>Mengira $T_i$ besar berarti aksi integral makin kuat (padahal sebaliknya: $T_i$ kecil = $K_i$ besar = makin kuat).</p>
 </details>
-
 <details>
-<summary><h2>Bab 15: Parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui besaran penentu dan hubungan dasar kriteria kualitas loop industri (IAE/ITAE sekilas); Bukti, data, dan contoh pendukung kriteria kualitas loop industri (IAE/ITAE sekilas); Batas keabsahan dan kegagalan model kriteria kualitas loop industri (IAE/ITAE sekilas); Salah tafsir yang lazim mengenai kriteria kualitas loop industri (IAE/ITAE sekilas). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar kriteria kualitas loop industri (IAE/ITAE sekilas)</h3></summary>
-
+<summary><h3>3.B Penghapusan gangguan beban konstan oleh kontroler PI</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 3.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menganalisis mengapa penambahan beban mendadak (step disturbance) akhirnya kembali pulih sempurna ke setpoint.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Pokok hubungan dasar kriteria kualitas loop industri (IAE/ITAE sekilas) pada subbab ini</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Respon awal sesaat setelah gangguan: PV turun sementara</li>
+    <li>Aksi P segera bereaksi menahan penurunan</li>
+    <li>Aksi I perlahan membangun bias baru hingga PV tepat kembali ke setpoint</li>
+    <li>Pengaruh $K_i$ terhadap lamanya waktu pemulihan beban</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kriteria kualitas loop industri (IAE/ITAE sekilas), dibaca persis dalam pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Unsur istilah yang menyusunnya (kriteria kualitas loop industri (IAE/ITAE sekilas)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kontroler PI secara otomatis menemukan ulang nilai bias $u_0$ yang baru tiap kali beban mesin berubah (misal berat barang di konveyor bertambah atau suhu lingkungan turun).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: galat tunak ditentukan tipe sistem dan bentuk masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kriteria kualitas loop industri (IAE/ITAE sekilas).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kriteria kualitas loop industri (IAE/ITAE sekilas), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Zero PI berada di $\omega_z = 1 / T_i$ rad/s.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas) yang memuat kriteria kualitas loop industri (IAE/ITAE sekilas): diketahui dan ditanyakan ditulis lebih dulu, pakem root locus Evans (1948): jejak kutub saat gain berubah diterapkan pada kriteria kualitas loop industri (IAE/ITAE sekilas) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kriteria kualitas loop industri (IAE/ITAE sekilas) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kriteria kualitas loop industri (IAE/ITAE sekilas), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ketika pintu oven dibuka sebentar dan suhu anjlok $10\,^\circ$C, aksi P segera menaikkan daya, dan aksi I membiarkan daya rata-rata sedikit lebih tinggi bila pintu agak bocor sampai suhu kembali tepat $100,0\,^\circ$C. Latihan: mengapa menaikkan $K_i$ berlebihan membuat pemulihan gangguan justru berayun lama? Jawaban: karena suku I mengurangi margin fasa lup tertutup.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas gangguan periodik cepat.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kriteria kualitas loop industri (IAE/ITAE sekilas) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kriteria kualitas loop industri (IAE/ITAE sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem PID menggabungkan koreksi kini, lampau, dan antisipasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi Bab 1.D. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kriteria kualitas loop industri (IAE/ITAE sekilas) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (galat tunak ditentukan tipe sistem dan bentuk masukan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kriteria kualitas loop industri (IAE/ITAE sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kriteria kualitas loop industri (IAE/ITAE sekilas) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kriteria kualitas loop industri (IAE/ITAE sekilas) pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; dimensi hitung terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kriteria kualitas loop industri (IAE/ITAE sekilas) dipahami mengikuti pakem kelompok Teori Sistem Kendali — kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Unsur istilah yang menyusunnya (kriteria kualitas loop industri (IAE/ITAE sekilas)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kriteria kualitas loop industri (IAE/ITAE sekilas) bertumpu pada pakem kelompok ini: PID menggabungkan koreksi kini, lampau, dan antisipasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kriteria kualitas loop industri (IAE/ITAE sekilas) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas) diambil kasus yang memuat kriteria kualitas loop industri (IAE/ITAE sekilas), lalu kriteria kualitas loop industri (IAE/ITAE sekilas) dikerjakan mengikuti pakem root locus Evans (1948): jejak kutub saat gain berubah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kriteria kualitas loop industri (IAE/ITAE sekilas) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kriteria kualitas loop industri (IAE/ITAE sekilas) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar kriteria kualitas loop industri (IAE/ITAE sekilas)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar kriteria kualitas loop industri (IAE/ITAE sekilas)" sebagai bekal masuk; tanpa bekal itu, kriteria kualitas loop industri (IAE/ITAE sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model kriteria kualitas loop industri (IAE/ITAE sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas) dengan pakem margin gain dan fasa Bode mengukur kestabilan relatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model kriteria kualitas loop industri (IAE/ITAE sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas). Pada akhir subbab, pembaca sanggup membedakan kriteria kualitas loop industri (IAE/ITAE sekilas) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Pokok kegagalan model kriteria kualitas loop industri (IAE/ITAE sekilas) pada subbab ini</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kriteria kualitas loop industri (IAE/ITAE sekilas), dibaca persis dalam pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Pembaca dikenalkan pada kosakata pokoknya — kriteria kualitas loop industri (IAE/ITAE sekilas) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kriteria kualitas loop industri (IAE/ITAE sekilas).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kriteria kualitas loop industri (IAE/ITAE sekilas), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas) yang memuat kriteria kualitas loop industri (IAE/ITAE sekilas): diketahui dan ditanyakan ditulis lebih dulu, pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n diterapkan pada kriteria kualitas loop industri (IAE/ITAE sekilas) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kriteria kualitas loop industri (IAE/ITAE sekilas) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kriteria kualitas loop industri (IAE/ITAE sekilas), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kriteria kualitas loop industri (IAE/ITAE sekilas)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kriteria kualitas loop industri (IAE/ITAE sekilas)" sebagai bekal masuk; tanpa bekal itu, kriteria kualitas loop industri (IAE/ITAE sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem root locus Evans (1948): jejak kutub saat gain berubah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kriteria kualitas loop industri (IAE/ITAE sekilas) dalam parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kriteria kualitas loop industri (IAE/ITAE sekilas), dibaca persis dalam pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Unsur istilah yang menyusunnya (kriteria kualitas loop industri (IAE/ITAE sekilas)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: margin gain dan fasa Bode mengukur kestabilan relatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kriteria kualitas loop industri (IAE/ITAE sekilas).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kriteria kualitas loop industri (IAE/ITAE sekilas), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas) yang memuat kriteria kualitas loop industri (IAE/ITAE sekilas): diketahui dan ditanyakan ditulis lebih dulu, pakem galat tunak ditentukan tipe sistem dan bentuk masukan diterapkan pada kriteria kualitas loop industri (IAE/ITAE sekilas) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kriteria kualitas loop industri (IAE/ITAE sekilas) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kriteria kualitas loop industri (IAE/ITAE sekilas), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model kriteria kualitas loop industri (IAE/ITAE sekilas)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model kriteria kualitas loop industri (IAE/ITAE sekilas)" sebagai bekal masuk; tanpa bekal itu, kriteria kualitas loop industri (IAE/ITAE sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem root locus Evans (1948): jejak kutub saat gain berubah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kriteria kualitas loop industri (IAE/ITAE sekilas) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (margin gain dan fasa Bode mengukur kestabilan relatif); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kriteria kualitas loop industri (IAE/ITAE sekilas) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas) dalam parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; dimensi hitung terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kriteria kualitas loop industri (IAE/ITAE sekilas) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Unsur istilah yang menyusunnya (kriteria kualitas loop industri (IAE/ITAE sekilas)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kriteria kualitas loop industri (IAE/ITAE sekilas) diringkas oleh pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kriteria kualitas loop industri (IAE/ITAE sekilas) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kriteria kualitas loop industri (IAE/ITAE sekilas) dari awal sampai akhir: rumusan soal, penerapan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi pada kriteria kualitas loop industri (IAE/ITAE sekilas), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kriteria kualitas loop industri (IAE/ITAE sekilas) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kriteria kualitas loop industri (IAE/ITAE sekilas) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)") dan subbab berikutnya ("Sintesis sementara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)" sebagai bekal masuk; tanpa bekal itu, kriteria kualitas loop industri (IAE/ITAE sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem margin gain dan fasa Bode mengukur kestabilan relatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kriteria kualitas loop industri (IAE/ITAE sekilas) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas) dalam parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; kerangka kerja terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kriteria kualitas loop industri (IAE/ITAE sekilas) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Istilah penyusunnya — kriteria kualitas loop industri (IAE/ITAE sekilas) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kriteria kualitas loop industri (IAE/ITAE sekilas) diringkas oleh pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kriteria kualitas loop industri (IAE/ITAE sekilas) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kriteria kualitas loop industri (IAE/ITAE sekilas) dari awal sampai akhir: rumusan soal, penerapan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi pada kriteria kualitas loop industri (IAE/ITAE sekilas), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kriteria kualitas loop industri (IAE/ITAE sekilas) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kriteria kualitas loop industri (IAE/ITAE sekilas) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)" sebagai bekal masuk; tanpa bekal itu, kriteria kualitas loop industri (IAE/ITAE sekilas) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada kriteria kualitas loop industri (IAE/ITAE sekilas) untuk dipakai pada bab berikutnya, "Aksi kontrol P, I, D dan kombinasi PI, PD, PID". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kriteria kualitas loop industri (IAE/ITAE sekilas) sebagai bahan mentahnya.</p>
-
-  </details>
-
+  <p>Mengecilkan $T_i$ ke angka mendekati nol untuk mempercepat pemulihan gangguan hingga lup berosilasi lambat.</p>
 </details>
-
 <details>
-<summary><h2>Bab 16: Aksi kontrol P, I, D dan kombinasi PI, PD, PID</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian aksi kontrol P, I, D dan kombinasi PI, PD, PID dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID; Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID; Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aksi kontrol P, I, D dan kombinasi PI, PD, PID dan kedudukannya dalam bab ini</h3></summary>
-
+<summary><h3>3.C Trade-off stabilitas saat menambahkan suku integral</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 3.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian aksi kontrol P, I, D dan kombinasi PI, PD, PID. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aksi kontrol P dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memahami kerugian fasa $-90^\circ$ di frekuensi rendah dari integrator dan aturan memilih $T_i$ aman.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aksi kontrol P dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; kerangka kerja terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penurunan margin fasa di dekat frekuensi crossover $\omega_{gc}$</li>
+    <li>Munculnya overshoot lebih besar pada respons undak PI dibanding P</li>
+    <li>Aturan praktis awal: letakkan $1/T_i \ll \omega_{gc}$ (sekitar 3-10x lebih lambat)</li>
+    <li>Penyesuaian sedikit turun $K_p$ saat pertama kali mengaktifkan suku I</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aksi kontrol P, I, D dan kombinasi PI, PD, PID, dibaca persis dalam pakem kelompok Teori Sistem Kendali: margin gain dan fasa Bode mengukur kestabilan relatif. Pembaca dikenalkan pada kosakata pokoknya — aksi kontrol P; kombinasi PI — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aksi kontrol P, I, D dan kombinasi PI, PD, PID, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Integrator menambah penguatan tak hingga di DC tetapi membawa beban fasa negatif; karena itu saat beralih dari P ke PI, $K_p$ umumnya sedikit diturunkan (misal 10%) agar margin fasa tetap nyaman.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fungsi transfer: rasio Laplace keluaran terhadap masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerugian fasa PI di $\omega_{gc}$: $\Delta\phi_{\text{PI}} = -\arctan(1 / (\omega_{gc} T_i))$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID yang memuat aksi kontrol P: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n diterapkan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aksi kontrol P diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bila $\omega_{gc} = 2$ rad/s dan dipilih $T_i = 2$ s ($1/T_i = 0,5$ rad/s), rugi fasa di crossover adalah $-\arctan(0,25) \approx -14,0^\circ$. Jika $T_i$ diperbesar ke $5$ s, rugi fasa turun menjadi $-\arctan(0,1) \approx -5,7^\circ$. Latihan: apa gejala utama jika $T_i$ diset terlalu kecil? Jawaban: muncul osilasi lembut berperiode panjang yang lamban mereda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas desain pole placement PI penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aksi kontrol P, I, D dan kombinasi PI, PD, PID meletakkan bekal bagi seluruh rangkaian aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem galat tunak ditentukan tipe sistem dan bentuk masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian aksi kontrol P, I, D dan kombinasi PI, PD, PID. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aksi kontrol P — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aksi kontrol P pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; kerangka kerja terkait: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aksi kontrol P, I, D dan kombinasi PI, PD, PID dipahami mengikuti pakem kelompok Teori Sistem Kendali — kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Pembaca dikenalkan pada kosakata pokoknya — aksi kontrol P; kombinasi PI — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aksi kontrol P, I, D dan kombinasi PI, PD, PID, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aksi kontrol P, I, D dan kombinasi PI, PD, PID bertumpu pada pakem kelompok ini: fungsi transfer: rasio Laplace keluaran terhadap masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aksi kontrol P, I, D dan kombinasi PI, PD, PID diambil kasus yang memuat aksi kontrol P, lalu aksi kontrol P, I, D dan kombinasi PI, PD, PID dikerjakan mengikuti pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aksi kontrol P dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aksi kontrol P, I, D dan kombinasi PI, PD, PID harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Pengertian aksi kontrol P, I, D dan kombinasi PI, PD, PID dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aksi kontrol P, I, D dan kombinasi PI, PD, PID dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan pakem root locus Evans (1948): jejak kutub saat gain berubah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian aksi kontrol P, I, D dan kombinasi PI, PD, PID. Pada akhir subbab, pembaca sanggup membedakan aksi kontrol P dari kombinasi PI dan memilih pendekatan yang tepat untuk masing-masing di dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kegagalan model aksi kontrol P pada subbab ini</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; kerangka kerja terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aksi kontrol P, I, D dan kombinasi PI, PD, PID dipahami mengikuti pakem kelompok Teori Sistem Kendali — margin gain dan fasa Bode mengukur kestabilan relatif. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aksi kontrol P, I, D dan kombinasi PI, PD, PID bertumpu pada pakem kelompok ini: PID menggabungkan koreksi kini, lampau, dan antisipasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aksi kontrol P, I, D dan kombinasi PI, PD, PID diambil kasus yang memuat aksi kontrol P, lalu aksi kontrol P, I, D dan kombinasi PI, PD, PID dikerjakan mengikuti pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aksi kontrol P dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aksi kontrol P, I, D dan kombinasi PI, PD, PID harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian aksi kontrol P, I, D dan kombinasi PI, PD, PID. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aksi kontrol P tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aksi kontrol P dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Unsur istilah yang menyusunnya (aksi kontrol P; kombinasi PI) diurai lebih dulu, sebab kekeliruan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aksi kontrol P, I, D dan kombinasi PI, PD, PID diringkas oleh pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aksi kontrol P, I, D dan kombinasi PI, PD, PID pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aksi kontrol P dari awal sampai akhir: rumusan soal, penerapan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aksi kontrol P yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem galat tunak ditentukan tipe sistem dan bentuk masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan Buku 73 Bab 11.E dengan penalaan praktis. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aksi kontrol P, I, D dan kombinasi PI, PD, PID rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem root locus Evans (1948): jejak kutub saat gain berubah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian aksi kontrol P, I, D dan kombinasi PI, PD, PID. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aksi kontrol P tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aksi kontrol P dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aksi kontrol P, I, D dan kombinasi PI, PD, PID, dibaca persis dalam pakem kelompok Teori Sistem Kendali: fungsi transfer: rasio Laplace keluaran terhadap masukan. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: margin gain dan fasa Bode mengukur kestabilan relatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID yang memuat aksi kontrol P: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama diterapkan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aksi kontrol P diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aksi kontrol P, I, D dan kombinasi PI, PD, PID untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem galat tunak ditentukan tipe sistem dan bentuk masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+  <p>Menyalin nilai $K_p$ batas atas dari kontroler P lalu langsung menambahkan $K_i$ besar.</p>
 </details>
-
 <details>
-<summary><h2>Bab 17: Parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian efek terhadap rise time, overshoot, steady-state error dan kedudukannya dalam bab ini; Mekanisme efek terhadap rise time, overshoot, steady-state error langkah demi langkah; Bukti, data, dan contoh pendukung efek terhadap rise time, overshoot, steady-state error; Penerapan efek terhadap rise time, overshoot, steady-state error pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian efek terhadap rise time, overshoot, steady-state error dan kedudukannya dalam bab ini</h3></summary>
-
+<summary><h3>3.D Perbedaan kebutuhan integral pada plant Tipe 0 vs Tipe 1</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 3.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek terhadap rise time, overshoot, steady-state error secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error. Pada akhir subbab, pembaca sanggup membedakan efek terhadap rise time dari overshoot dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error.</p>
-
+  <p>Mengetahui kapan suku I wajib ada dan kapan kehadirannya justru perlu dihindari atau diperkecil.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian efek terhadap rise time dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error</li>
-    <li>Pokok overshoot pada subbab ini</li>
-    <li>Pokok steady-state error pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; kerangka kerja terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Plant Tipe 0 (suhu, kecepatan motor, tekanan): suku I hampir selalu wajib</li>
+    <li>Plant Tipe 1 (posisi motor tanpa beban berat): penguatan I kecil atau nol</li>
+    <li>Bahaya menempatkan dua integrator berurutan ($1/s^2$) tanpa redaman D</li>
+    <li>Fenomena osilasi <em>limit cycle</em> akibat gabungan integral + gesekan/backlash</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efek terhadap rise time, overshoot, steady-state error, dibaca persis dalam pakem kelompok Teori Sistem Kendali: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Unsur istilah yang menyusunnya (efek terhadap rise time; overshoot; steady-state error) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menambahkan suku I pada plant yang sudah memiliki integrator alami (seperti tangki atau posisi motor) menaikkan fase dasar menjadi $-180^\circ$ sehingga lebih mudah tidak stabil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fungsi transfer: rasio Laplace keluaran terhadap masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efek terhadap rise time, overshoot, steady-state error.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efek terhadap rise time, overshoot, steady-state error, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pada plant Tipe 1 dengan gesekan kering (stiction), kombinasi integral + stiction memicu osilasi berulang (<em>hunting</em>).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error yang memuat efek terhadap rise time: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama diterapkan pada efek terhadap rise time, overshoot, steady-state error baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efek terhadap rise time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efek terhadap rise time, overshoot, steady-state error, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada kendali posisi motor ber-backlash, error kecil $0,1^\circ$ di dalam zona mati gigi terus dijumlahkan oleh suku I sampai torsi melompat melewati gesekan, menabrak sisi gigi seberang, lalu berulang terus. Latihan: solusi sederhana apa untuk menghentikan hunting mikro akibat backlash? Jawaban: tambahkan deadband kecil di sekitar error nol atau matikan suku I saat sudah dalam pita toleransi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error. Ruang subbab berikutnya ("Mekanisme efek terhadap rise time, overshoot, steady-state error langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kompensasi backlash lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efek terhadap rise time, overshoot, steady-state error meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error. Ke depan, hasilnya diteruskan ke "Mekanisme efek terhadap rise time, overshoot, steady-state error langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme efek terhadap rise time, overshoot, steady-state error langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek terhadap rise time, overshoot, steady-state error secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efek terhadap rise time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme efek terhadap rise time dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error</li>
-    <li>Pokok overshoot pada subbab ini</li>
-    <li>Pokok steady-state error langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; dimensi hitung terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efek terhadap rise time, overshoot, steady-state error dipahami mengikuti pakem kelompok Teori Sistem Kendali — sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Unsur istilah yang menyusunnya (efek terhadap rise time; overshoot; steady-state error) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efek terhadap rise time, overshoot, steady-state error bertumpu pada pakem kelompok ini: fungsi transfer: rasio Laplace keluaran terhadap masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efek terhadap rise time, overshoot, steady-state error dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error diambil kasus yang memuat efek terhadap rise time, lalu efek terhadap rise time, overshoot, steady-state error dikerjakan mengikuti pakem margin gain dan fasa Bode mengukur kestabilan relatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efek terhadap rise time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efek terhadap rise time, overshoot, steady-state error harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian efek terhadap rise time, overshoot, steady-state error dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung efek terhadap rise time, overshoot, steady-state error") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian efek terhadap rise time, overshoot, steady-state error dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, efek terhadap rise time, overshoot, steady-state error kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung efek terhadap rise time, overshoot, steady-state error", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error dengan pakem galat tunak ditentukan tipe sistem dan bentuk masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi Bab 1.F. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada efek terhadap rise time, overshoot, steady-state error, kekeliruan khas pembaca adalah tertukar antara efek terhadap rise time dan overshoot, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung efek terhadap rise time, overshoot, steady-state error</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek terhadap rise time, overshoot, steady-state error secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efek terhadap rise time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung efek terhadap rise time pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; dimensi hitung terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efek terhadap rise time, overshoot, steady-state error, dibaca persis dalam pakem kelompok Teori Sistem Kendali: fungsi transfer: rasio Laplace keluaran terhadap masukan. Pembaca dikenalkan pada kosakata pokoknya — efek terhadap rise time; overshoot; steady-state error — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efek terhadap rise time, overshoot, steady-state error.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efek terhadap rise time, overshoot, steady-state error, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error yang memuat efek terhadap rise time: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tunak ditentukan tipe sistem dan bentuk masukan diterapkan pada efek terhadap rise time, overshoot, steady-state error baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efek terhadap rise time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efek terhadap rise time, overshoot, steady-state error, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error. Ruang subbab sebelumnya ("Mekanisme efek terhadap rise time, overshoot, steady-state error langkah demi langkah") dan subbab berikutnya ("Penerapan efek terhadap rise time, overshoot, steady-state error pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme efek terhadap rise time, overshoot, steady-state error langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, efek terhadap rise time, overshoot, steady-state error kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan efek terhadap rise time, overshoot, steady-state error pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan efek terhadap rise time, overshoot, steady-state error pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek terhadap rise time, overshoot, steady-state error secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efek terhadap rise time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan efek terhadap rise time dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error</li>
-    <li>Pokok overshoot pada subbab ini</li>
-    <li>Pokok steady-state error pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; dimensi hitung terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efek terhadap rise time, overshoot, steady-state error sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Istilah penyusunnya — efek terhadap rise time; overshoot; steady-state error — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efek terhadap rise time, overshoot, steady-state error diringkas oleh pakem kelompok berikut: fungsi transfer: rasio Laplace keluaran terhadap masukan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efek terhadap rise time, overshoot, steady-state error pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efek terhadap rise time dari awal sampai akhir: rumusan soal, penerapan pakem root locus Evans (1948): jejak kutub saat gain berubah pada efek terhadap rise time, overshoot, steady-state error, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efek terhadap rise time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efek terhadap rise time, overshoot, steady-state error dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung efek terhadap rise time, overshoot, steady-state error") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan efek terhadap rise time, overshoot, steady-state error") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung efek terhadap rise time, overshoot, steady-state error" sebagai bekal masuk; tanpa bekal itu, efek terhadap rise time, overshoot, steady-state error kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan efek terhadap rise time, overshoot, steady-state error", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efek terhadap rise time, overshoot, steady-state error sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada efek terhadap rise time, overshoot, steady-state error rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan efek terhadap rise time, overshoot, steady-state error</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek terhadap rise time, overshoot, steady-state error secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efek terhadap rise time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan efek terhadap rise time dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error</li>
-    <li>Pokok overshoot pada subbab ini</li>
-    <li>Pokok steady-state error pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dimensi hitung terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efek terhadap rise time, overshoot, steady-state error dipahami mengikuti pakem kelompok Teori Sistem Kendali — sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Unsur istilah yang menyusunnya (efek terhadap rise time; overshoot; steady-state error) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efek terhadap rise time, overshoot, steady-state error bertumpu pada pakem kelompok ini: fungsi transfer: rasio Laplace keluaran terhadap masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efek terhadap rise time, overshoot, steady-state error dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error diambil kasus yang memuat efek terhadap rise time, lalu efek terhadap rise time, overshoot, steady-state error dikerjakan mengikuti pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efek terhadap rise time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efek terhadap rise time, overshoot, steady-state error harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan efek terhadap rise time, overshoot, steady-state error pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam efek terhadap rise time, overshoot, steady-state error") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan efek terhadap rise time, overshoot, steady-state error pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, efek terhadap rise time, overshoot, steady-state error kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam efek terhadap rise time, overshoot, steady-state error", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error dengan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efek terhadap rise time, overshoot, steady-state error, kekeliruan khas pembaca adalah tertukar antara efek terhadap rise time dan overshoot, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam efek terhadap rise time, overshoot, steady-state error</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek terhadap rise time, overshoot, steady-state error secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error. Pada akhir subbab, pembaca sanggup membedakan efek terhadap rise time dari overshoot dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam efek terhadap rise time dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error</li>
-    <li>Pokok overshoot pada subbab ini</li>
-    <li>Pokok steady-state error pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efek terhadap rise time, overshoot, steady-state error sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: fungsi transfer: rasio Laplace keluaran terhadap masukan. Unsur istilah yang menyusunnya (efek terhadap rise time; overshoot; steady-state error) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efek terhadap rise time, overshoot, steady-state error diringkas oleh pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efek terhadap rise time, overshoot, steady-state error pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efek terhadap rise time dari awal sampai akhir: rumusan soal, penerapan pakem margin gain dan fasa Bode mengukur kestabilan relatif pada efek terhadap rise time, overshoot, steady-state error, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efek terhadap rise time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efek terhadap rise time, overshoot, steady-state error dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan efek terhadap rise time, overshoot, steady-state error") dan subbab berikutnya ("Sintesis sementara mengenai efek terhadap rise time, overshoot, steady-state error") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan efek terhadap rise time, overshoot, steady-state error" sebagai bekal masuk; tanpa bekal itu, efek terhadap rise time, overshoot, steady-state error kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai efek terhadap rise time, overshoot, steady-state error", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem root locus Evans (1948): jejak kutub saat gain berubah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efek terhadap rise time, overshoot, steady-state error sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai efek terhadap rise time, overshoot, steady-state error</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efek terhadap rise time, overshoot, steady-state error secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efek terhadap rise time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai efek terhadap rise time dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error</li>
-    <li>Pokok overshoot pada subbab ini</li>
-    <li>Pokok steady-state error pada subbab ini</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; kerangka kerja terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efek terhadap rise time, overshoot, steady-state error sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Istilah penyusunnya — efek terhadap rise time; overshoot; steady-state error — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efek terhadap rise time, overshoot, steady-state error diringkas oleh pakem kelompok berikut: fungsi transfer: rasio Laplace keluaran terhadap masukan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efek terhadap rise time, overshoot, steady-state error pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efek terhadap rise time dari awal sampai akhir: rumusan soal, penerapan pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak pada efek terhadap rise time, overshoot, steady-state error, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efek terhadap rise time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efek terhadap rise time, overshoot, steady-state error dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam efek terhadap rise time, overshoot, steady-state error") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam efek terhadap rise time, overshoot, steady-state error" sebagai bekal masuk; tanpa bekal itu, efek terhadap rise time, overshoot, steady-state error kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada efek terhadap rise time, overshoot, steady-state error untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang penalaan lapangan dan bump test". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PID menggabungkan koreksi kini, lampau, dan antisipasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efek terhadap rise time, overshoot, steady-state error sebagai bahan mentahnya.</p>
-
-  </details>
-
+  <p>Memakai nilai integral besar pada motor posisi presisi ber-backlash mekanis.</p>
 </details>
-
 <details>
-<summary><h2>Bab 18: Salah tafsir yang lazim tentang penalaan lapangan dan bump test</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian penalaan lapangan dan bump test dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar penalaan lapangan dan bump test; Mekanisme penalaan lapangan dan bump test langkah demi langkah; Penerapan penalaan lapangan dan bump test pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang penalaan lapangan dan bump test sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian penalaan lapangan dan bump test dan kedudukannya dalam bab ini</h3></summary>
-
+<summary><h3>3.E Implementasi integral diskrit: persegi panjang vs trapesium</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 3.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penalaan lapangan dan bump test secara tepat dalam rangkaian salah tafsir yang lazim tentang penalaan lapangan dan bump test. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penalaan lapangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung penjumlahan integral waktu-diskrit pada periode sampling $T_s$ tetap dengan akurat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian penalaan lapangan dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test</li>
-    <li>Pokok bump test pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; dimensi hitung terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Forward Euler: $I[k] = I[k-1] + K_i T_s e[k-1]$</li>
+    <li>Backward Euler: $I[k] = I[k-1] + K_i T_s e[k]$</li>
+    <li>Trapesium (Tustin): $I[k] = I[k-1] + \frac{K_i T_s}{2} (e[k] + e[k-1])$</li>
+    <li>Kewajiban menggunakan $T_s$ yang terukur pasti (bukan <code>delay()</code> sembarang)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penalaan lapangan dan bump test dipahami mengikuti pakem kelompok Teori Sistem Kendali — margin gain dan fasa Bode mengukur kestabilan relatif. Pembaca dikenalkan pada kosakata pokoknya — penalaan lapangan; bump test — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang penalaan lapangan dan bump test, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam firmware mikrokontroler, integral berubah menjadi penjumlahan berulang dikalikan interval waktu sampling $T_s$; menggunakan trapesium mengurangi error fase pada laju sampling sedang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penalaan lapangan dan bump test bertumpu pada pakem kelompok ini: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penalaan lapangan dan bump test dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Trapesium: $I[k] = I[k-1] + 0,5 \cdot K_i T_s \cdot (e[k] + e[k-1])$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang penalaan lapangan dan bump test diambil kasus yang memuat penalaan lapangan, lalu penalaan lapangan dan bump test dikerjakan mengikuti pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penalaan lapangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penalaan lapangan dan bump test harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: dengan $K_i = 0,4$, $T_s = 0,05$ s, error lama $e[k-1] = 10$ dan baru $e[k] = 8$; metode trapesium menambah $0,5 \times 0,4 \times 0,05 \times 18 = +0,18$ ke akumulator integral. Latihan: apa yang terjadi jika $K_i$ ditala pada $T_s = 10$ ms lalu loop diubah ke $20$ ms tanpa mengalikan ulang $T_s$? Jawaban: laju integral menjadi dua kali lebih lambat atau cepat tergantung apakah $T_s$ ikut diperbarui.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar penalaan lapangan dan bump test") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas anti-windup (Bab 8).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penalaan lapangan dan bump test meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang penalaan lapangan dan bump test. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar penalaan lapangan dan bump test", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang penalaan lapangan dan bump test dengan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar penalaan lapangan dan bump test</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penalaan lapangan dan bump test secara tepat dalam rangkaian salah tafsir yang lazim tentang penalaan lapangan dan bump test. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penalaan lapangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test</li>
-    <li>Pokok hubungan dasar penalaan lapangan pada subbab ini</li>
-    <li>Pokok bump test pada subbab ini</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; kerangka kerja terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penalaan lapangan dan bump test, dibaca persis dalam pakem kelompok Teori Sistem Kendali: fungsi transfer: rasio Laplace keluaran terhadap masukan. Istilah penyusunnya — penalaan lapangan; bump test — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penalaan lapangan dan bump test.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penalaan lapangan dan bump test, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang penalaan lapangan dan bump test yang memuat penalaan lapangan: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tunak ditentukan tipe sistem dan bentuk masukan diterapkan pada penalaan lapangan dan bump test baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penalaan lapangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penalaan lapangan dan bump test, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test. Ruang subbab sebelumnya ("Pengertian penalaan lapangan dan bump test dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme penalaan lapangan dan bump test langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian penalaan lapangan dan bump test dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penalaan lapangan dan bump test kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme penalaan lapangan dan bump test langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem margin gain dan fasa Bode mengukur kestabilan relatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dasar kode PID mikrokontroler Bab 11. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penalaan lapangan dan bump test ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme penalaan lapangan dan bump test langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penalaan lapangan dan bump test secara tepat dalam rangkaian salah tafsir yang lazim tentang penalaan lapangan dan bump test. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penalaan lapangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme penalaan lapangan dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test</li>
-    <li>Pokok bump test langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penalaan lapangan dan bump test, dibaca persis dalam pakem kelompok Teori Sistem Kendali: root locus Evans (1948): jejak kutub saat gain berubah. Pembaca dikenalkan pada kosakata pokoknya — penalaan lapangan; bump test — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang penalaan lapangan dan bump test, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penalaan lapangan dan bump test.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penalaan lapangan dan bump test, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang penalaan lapangan dan bump test yang memuat penalaan lapangan: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n diterapkan pada penalaan lapangan dan bump test baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penalaan lapangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penalaan lapangan dan bump test, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang penalaan lapangan dan bump test dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar penalaan lapangan dan bump test") dan subbab berikutnya ("Penerapan penalaan lapangan dan bump test pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar penalaan lapangan dan bump test" sebagai bekal masuk; tanpa bekal itu, penalaan lapangan dan bump test kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan penalaan lapangan dan bump test pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem fungsi transfer: rasio Laplace keluaran terhadap masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penalaan lapangan dan bump test ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan penalaan lapangan dan bump test pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penalaan lapangan dan bump test secara tepat dalam rangkaian salah tafsir yang lazim tentang penalaan lapangan dan bump test. Pada akhir subbab, pembaca sanggup membedakan penalaan lapangan dari bump test dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan penalaan lapangan dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test</li>
-    <li>Pokok bump test pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; dimensi hitung terkait: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penalaan lapangan dan bump test, dibaca persis dalam pakem kelompok Teori Sistem Kendali: galat tunak ditentukan tipe sistem dan bentuk masukan. Pembaca dikenalkan pada kosakata pokoknya — penalaan lapangan; bump test — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang penalaan lapangan dan bump test, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penalaan lapangan dan bump test.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penalaan lapangan dan bump test, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang penalaan lapangan dan bump test yang memuat penalaan lapangan: diketahui dan ditanyakan ditulis lebih dulu, pakem margin gain dan fasa Bode mengukur kestabilan relatif diterapkan pada penalaan lapangan dan bump test baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penalaan lapangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penalaan lapangan dan bump test, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test. Ruang subbab sebelumnya ("Mekanisme penalaan lapangan dan bump test langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai penalaan lapangan dan bump test") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme penalaan lapangan dan bump test langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penalaan lapangan dan bump test kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penalaan lapangan dan bump test", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penalaan lapangan dan bump test ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai penalaan lapangan dan bump test</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penalaan lapangan dan bump test secara tepat dalam rangkaian salah tafsir yang lazim tentang penalaan lapangan dan bump test. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penalaan lapangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penalaan lapangan dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test</li>
-    <li>Pokok bump test pada subbab ini</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; kerangka kerja terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penalaan lapangan dan bump test, dibaca persis dalam pakem kelompok Teori Sistem Kendali: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Istilah penyusunnya — penalaan lapangan; bump test — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PID menggabungkan koreksi kini, lampau, dan antisipasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penalaan lapangan dan bump test.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penalaan lapangan dan bump test, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang penalaan lapangan dan bump test yang memuat penalaan lapangan: diketahui dan ditanyakan ditulis lebih dulu, pakem root locus Evans (1948): jejak kutub saat gain berubah diterapkan pada penalaan lapangan dan bump test baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penalaan lapangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penalaan lapangan dan bump test, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test. Ruang subbab sebelumnya ("Penerapan penalaan lapangan dan bump test pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang penalaan lapangan dan bump test") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan penalaan lapangan dan bump test pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, penalaan lapangan dan bump test kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang penalaan lapangan dan bump test", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem margin gain dan fasa Bode mengukur kestabilan relatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penalaan lapangan dan bump test ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PID menggabungkan koreksi kini, lampau, dan antisipasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang penalaan lapangan dan bump test</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penalaan lapangan dan bump test secara tepat dalam rangkaian salah tafsir yang lazim tentang penalaan lapangan dan bump test. Pada akhir subbab, pembaca sanggup membedakan penalaan lapangan dari bump test dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang penalaan lapangan dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test</li>
-    <li>Pokok bump test pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; kerangka kerja terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penalaan lapangan dan bump test sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Unsur istilah yang menyusunnya (penalaan lapangan; bump test) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang penalaan lapangan dan bump test umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penalaan lapangan dan bump test diringkas oleh pakem kelompok berikut: margin gain dan fasa Bode mengukur kestabilan relatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penalaan lapangan dan bump test pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penalaan lapangan dari awal sampai akhir: rumusan soal, penerapan pakem galat tunak ditentukan tipe sistem dan bentuk masukan pada penalaan lapangan dan bump test, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penalaan lapangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penalaan lapangan dan bump test dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penalaan lapangan dan bump test") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan penalaan lapangan dan bump test") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penalaan lapangan dan bump test" sebagai bekal masuk; tanpa bekal itu, penalaan lapangan dan bump test kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan penalaan lapangan dan bump test", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penalaan lapangan dan bump test sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan penalaan lapangan dan bump test</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penalaan lapangan dan bump test secara tepat dalam rangkaian salah tafsir yang lazim tentang penalaan lapangan dan bump test. Pada akhir subbab, pembaca sanggup membedakan penalaan lapangan dari bump test dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan penalaan lapangan dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test</li>
-    <li>Pokok bump test pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; kerangka kerja terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penalaan lapangan dan bump test dipahami mengikuti pakem kelompok Teori Sistem Kendali — kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Istilah penyusunnya — penalaan lapangan; bump test — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penalaan lapangan dan bump test bertumpu pada pakem kelompok ini: margin gain dan fasa Bode mengukur kestabilan relatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penalaan lapangan dan bump test dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang penalaan lapangan dan bump test diambil kasus yang memuat penalaan lapangan, lalu penalaan lapangan dan bump test dikerjakan mengikuti pakem galat tunak ditentukan tipe sistem dan bentuk masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penalaan lapangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penalaan lapangan dan bump test harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang penalaan lapangan dan bump test. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang penalaan lapangan dan bump test") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang penalaan lapangan dan bump test" sebagai bekal masuk; tanpa bekal itu, penalaan lapangan dan bump test kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang penalaan lapangan dan bump test untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan derivative kick dan filter derivative". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang penalaan lapangan dan bump test dengan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penalaan lapangan dan bump test, kekeliruan khas pembaca adalah tertukar antara penalaan lapangan dan bump test, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+  <p>Mengabaikan faktor <code>dt</code> (<code>I += Ki * e</code>) sehingga seluruh penalaan rusak begitu frekuensi loop berubah.</p>
 </details>
-
-<details>
-<summary><h2>Bab 19: Contoh penerapan gagasan derivative kick dan filter derivative</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar derivative kick dan filter derivative; Bukti, data, dan contoh pendukung derivative kick dan filter derivative; Penerapan derivative kick dan filter derivative pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan derivative kick dan filter derivative sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian contoh penerapan gagasan derivative kick dan filter derivative. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai derivative kick — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian derivative kick dalam contoh penerapan gagasan derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; dimensi hitung terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah derivative kick dan filter derivative, dibaca persis dalam pakem kelompok Teori Sistem Kendali: fungsi transfer: rasio Laplace keluaran terhadap masukan. Pembaca dikenalkan pada kosakata pokoknya — derivative kick; filter derivative — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan derivative kick dan filter derivative, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks derivative kick dan filter derivative.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada derivative kick dan filter derivative, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan derivative kick dan filter derivative yang memuat derivative kick: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama diterapkan pada derivative kick dan filter derivative baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada derivative kick diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada derivative kick dan filter derivative, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan derivative kick dan filter derivative. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, derivative kick dan filter derivative meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan derivative kick dan filter derivative. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem margin gain dan fasa Bode mengukur kestabilan relatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian contoh penerapan gagasan derivative kick dan filter derivative. Pada akhir subbab, pembaca sanggup membedakan derivative kick dari filter derivative dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan derivative kick dan filter derivative.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan derivative kick dan filter derivative</li>
-    <li>Pokok hubungan dasar derivative kick pada subbab ini</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; kerangka kerja terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: derivative kick dan filter derivative dipahami mengikuti pakem kelompok Teori Sistem Kendali — margin gain dan fasa Bode mengukur kestabilan relatif. Unsur istilah yang menyusunnya (derivative kick; filter derivative) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan derivative kick dan filter derivative umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada derivative kick dan filter derivative bertumpu pada pakem kelompok ini: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal derivative kick dan filter derivative dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan derivative kick dan filter derivative diambil kasus yang memuat derivative kick, lalu derivative kick dan filter derivative dikerjakan mengikuti pakem root locus Evans (1948): jejak kutub saat gain berubah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data derivative kick dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga derivative kick dan filter derivative harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan derivative kick dan filter derivative. Ruang subbab sebelumnya ("Pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian derivative kick dan filter derivative dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan derivative kick dan filter derivative dengan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada derivative kick dan filter derivative, kekeliruan khas pembaca adalah tertukar antara derivative kick dan filter derivative, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian contoh penerapan gagasan derivative kick dan filter derivative. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil derivative kick dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan derivative kick dan filter derivative</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung derivative kick pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti derivative kick dan filter derivative sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Unsur istilah yang menyusunnya (derivative kick; filter derivative) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan derivative kick dan filter derivative umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur derivative kick dan filter derivative diringkas oleh pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi derivative kick dan filter derivative pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus derivative kick dari awal sampai akhir: rumusan soal, penerapan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi pada derivative kick dan filter derivative, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data derivative kick yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang derivative kick dan filter derivative dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan derivative kick dan filter derivative. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar derivative kick dan filter derivative") dan subbab berikutnya ("Penerapan derivative kick dan filter derivative pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan derivative kick dan filter derivative pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem root locus Evans (1948): jejak kutub saat gain berubah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil derivative kick dan filter derivative sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan derivative kick dan filter derivative pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian contoh penerapan gagasan derivative kick dan filter derivative. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai derivative kick — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan derivative kick dalam contoh penerapan gagasan derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; dimensi hitung terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah derivative kick dan filter derivative, dibaca persis dalam pakem kelompok Teori Sistem Kendali: margin gain dan fasa Bode mengukur kestabilan relatif. Istilah penyusunnya — derivative kick; filter derivative — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan derivative kick dan filter derivative. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks derivative kick dan filter derivative.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada derivative kick dan filter derivative, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan derivative kick dan filter derivative yang memuat derivative kick: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi transfer: rasio Laplace keluaran terhadap masukan diterapkan pada derivative kick dan filter derivative baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada derivative kick diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada derivative kick dan filter derivative, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan derivative kick dan filter derivative dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung derivative kick dan filter derivative") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan derivative kick dan filter derivative") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung derivative kick dan filter derivative" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan derivative kick dan filter derivative", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem galat tunak ditentukan tipe sistem dan bentuk masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada derivative kick dan filter derivative ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan derivative kick dan filter derivative</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derivative kick dan filter derivative secara tepat dalam rangkaian contoh penerapan gagasan derivative kick dan filter derivative. Pada akhir subbab, pembaca sanggup membedakan derivative kick dari filter derivative dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan derivative kick dan filter derivative.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan derivative kick dalam contoh penerapan gagasan derivative kick dan filter derivative</li>
-    <li>Pokok filter derivative pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; dimensi hitung terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti derivative kick dan filter derivative sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: fungsi transfer: rasio Laplace keluaran terhadap masukan. Istilah penyusunnya — derivative kick; filter derivative — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan derivative kick dan filter derivative. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur derivative kick dan filter derivative diringkas oleh pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi derivative kick dan filter derivative pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus derivative kick dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama pada derivative kick dan filter derivative, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data derivative kick yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang derivative kick dan filter derivative dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan derivative kick dan filter derivative. Ruang subbab sebelumnya ("Penerapan derivative kick dan filter derivative pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan derivative kick dan filter derivative pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, derivative kick dan filter derivative kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan derivative kick dan filter derivative untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas)". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem galat tunak ditentukan tipe sistem dan bentuk masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil derivative kick dan filter derivative sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada derivative kick dan filter derivative rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan derivative kick dan filter derivative. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 20: Perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui pengertian kriteria kualitas loop industri (IAE/ITAE sekilas) dan kedudukannya dalam bab ini; Mekanisme kriteria kualitas loop industri (IAE/ITAE sekilas) langkah demi langkah; Penerapan kriteria kualitas loop industri (IAE/ITAE sekilas) pada kasus nyata; Sejarah singkat pemahaman tentang kriteria kualitas loop industri (IAE/ITAE sekilas). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian kriteria kualitas loop industri (IAE/ITAE sekilas) dan kedudukannya dalam bab ini</h3></summary>
-
+<summary><h2>Bab 4: Aksi Derivatif (D), Filter Noise, dan Derivative-on-Measurement</h2></summary>
+<p><strong>Catatan:</strong> Bab 4 memfokuskan pembahasan pada aksi derivatif (d), filter noise, dan derivative-on-measurement sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>4.A Prinsip kerja aksi derivatif sebagai peredam prediktif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 4.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas). Pada akhir subbab, pembaca sanggup membedakan kriteria kualitas loop industri (IAE/ITAE sekilas) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas).</p>
-
+  <p>Memahami bagaimana kemiringan perubahan error membantu mengerem gerakan sistem sebelum melewati setpoint.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian kriteria kualitas loop industri (IAE/ITAE sekilas) dalam perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dimensi hitung terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Suku D memprediksi arah error di masa depan berdasarkan laju perubahannya</li>
+    <li>Efek fisik identik dengan peredam viskos (shock absorber)</li>
+    <li>Menambah margin fasa dan menekan overshoot secara efektif</li>
+    <li>Nilai $u_D = 0$ pada keadaan tunak ketika error konstan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kriteria kualitas loop industri (IAE/ITAE sekilas) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Pembaca dikenalkan pada kosakata pokoknya — kriteria kualitas loop industri (IAE/ITAE sekilas) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Aksi derivatif tidak peduli seberapa besar error saat ini, melainkan seberapa cepat error berubah; saat suhu atau posisi melaju terlalu cepat ke arah target, suku D segera menarik rem sebelum terjadi overshoot.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kriteria kualitas loop industri (IAE/ITAE sekilas) diringkas oleh pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kriteria kualitas loop industri (IAE/ITAE sekilas) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$u_D(t) = K_d \frac{de(t)}{dt} = K_p T_d \frac{de(t)}{dt}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kriteria kualitas loop industri (IAE/ITAE sekilas) dari awal sampai akhir: rumusan soal, penerapan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan pada kriteria kualitas loop industri (IAE/ITAE sekilas), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kriteria kualitas loop industri (IAE/ITAE sekilas) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kriteria kualitas loop industri (IAE/ITAE sekilas) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: saat motor melesat cepat mendekati target sehingga error turun dari $+10^\circ$ ke $+8^\circ$ dalam $0,1$ s ($\dot{e} = -20^\circ$/s), suku D dengan $K_d = 0,5$ menyumbang perintah rem $-10$ untuk mencegah motor bablas melewati target. Latihan: apakah suku D mampu menghapus offset tunak konstan? Jawaban: tidak, karena turunan dari konstanta selalu nol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas). Ruang subbab berikutnya ("Mekanisme kriteria kualitas loop industri (IAE/ITAE sekilas) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas observasi kecepatan lewat Kalman filter.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kriteria kualitas loop industri (IAE/ITAE sekilas) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas). Ke depan, hasilnya diteruskan ke "Mekanisme kriteria kualitas loop industri (IAE/ITAE sekilas) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PID menggabungkan koreksi kini, lampau, dan antisipasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kriteria kualitas loop industri (IAE/ITAE sekilas) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme kriteria kualitas loop industri (IAE/ITAE sekilas) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kriteria kualitas loop industri (IAE/ITAE sekilas) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kriteria kualitas loop industri (IAE/ITAE sekilas) langkah demi langkah dalam perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; kerangka kerja terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kriteria kualitas loop industri (IAE/ITAE sekilas) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Istilah penyusunnya — kriteria kualitas loop industri (IAE/ITAE sekilas) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kriteria kualitas loop industri (IAE/ITAE sekilas) diringkas oleh pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kriteria kualitas loop industri (IAE/ITAE sekilas) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kriteria kualitas loop industri (IAE/ITAE sekilas) dari awal sampai akhir: rumusan soal, penerapan pakem root locus Evans (1948): jejak kutub saat gain berubah pada kriteria kualitas loop industri (IAE/ITAE sekilas), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kriteria kualitas loop industri (IAE/ITAE sekilas) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kriteria kualitas loop industri (IAE/ITAE sekilas) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian kriteria kualitas loop industri (IAE/ITAE sekilas) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan kriteria kualitas loop industri (IAE/ITAE sekilas) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kriteria kualitas loop industri (IAE/ITAE sekilas) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kriteria kualitas loop industri (IAE/ITAE sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kriteria kualitas loop industri (IAE/ITAE sekilas) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kriteria kualitas loop industri (IAE/ITAE sekilas) sebagai bahan mentahnya.</p>
-
+  <p>Menyempurnakan redaman motor dari Bab 2.C. Rujukan: Ogata (2010), Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kriteria kualitas loop industri (IAE/ITAE sekilas) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan kriteria kualitas loop industri (IAE/ITAE sekilas) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kriteria kualitas loop industri (IAE/ITAE sekilas) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kriteria kualitas loop industri (IAE/ITAE sekilas) pada kasus nyata dalam perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; kerangka kerja terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kriteria kualitas loop industri (IAE/ITAE sekilas), dibaca persis dalam pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Unsur istilah yang menyusunnya (kriteria kualitas loop industri (IAE/ITAE sekilas)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kriteria kualitas loop industri (IAE/ITAE sekilas).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kriteria kualitas loop industri (IAE/ITAE sekilas), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas) yang memuat kriteria kualitas loop industri (IAE/ITAE sekilas): diketahui dan ditanyakan ditulis lebih dulu, pakem margin gain dan fasa Bode mengukur kestabilan relatif diterapkan pada kriteria kualitas loop industri (IAE/ITAE sekilas) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kriteria kualitas loop industri (IAE/ITAE sekilas) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kriteria kualitas loop industri (IAE/ITAE sekilas), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas). Ruang subbab sebelumnya ("Mekanisme kriteria kualitas loop industri (IAE/ITAE sekilas) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kriteria kualitas loop industri (IAE/ITAE sekilas) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kriteria kualitas loop industri (IAE/ITAE sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kriteria kualitas loop industri (IAE/ITAE sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem galat tunak ditentukan tipe sistem dan bentuk masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kriteria kualitas loop industri (IAE/ITAE sekilas) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang kriteria kualitas loop industri (IAE/ITAE sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kriteria kualitas loop industri (IAE/ITAE sekilas) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kriteria kualitas loop industri (IAE/ITAE sekilas) dalam perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; kerangka kerja terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kriteria kualitas loop industri (IAE/ITAE sekilas) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Unsur istilah yang menyusunnya (kriteria kualitas loop industri (IAE/ITAE sekilas)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kriteria kualitas loop industri (IAE/ITAE sekilas) diringkas oleh pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kriteria kualitas loop industri (IAE/ITAE sekilas) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kriteria kualitas loop industri (IAE/ITAE sekilas) dari awal sampai akhir: rumusan soal, penerapan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n pada kriteria kualitas loop industri (IAE/ITAE sekilas), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kriteria kualitas loop industri (IAE/ITAE sekilas) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kriteria kualitas loop industri (IAE/ITAE sekilas) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan kriteria kualitas loop industri (IAE/ITAE sekilas) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kriteria kualitas loop industri (IAE/ITAE sekilas) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kriteria kualitas loop industri (IAE/ITAE sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kriteria kualitas loop industri (IAE/ITAE sekilas) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas) dalam perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; dimensi hitung terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kriteria kualitas loop industri (IAE/ITAE sekilas) dipahami mengikuti pakem kelompok Teori Sistem Kendali — kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Pembaca dikenalkan pada kosakata pokoknya — kriteria kualitas loop industri (IAE/ITAE sekilas) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kriteria kualitas loop industri (IAE/ITAE sekilas) bertumpu pada pakem kelompok ini: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kriteria kualitas loop industri (IAE/ITAE sekilas) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas) diambil kasus yang memuat kriteria kualitas loop industri (IAE/ITAE sekilas), lalu kriteria kualitas loop industri (IAE/ITAE sekilas) dikerjakan mengikuti pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kriteria kualitas loop industri (IAE/ITAE sekilas) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kriteria kualitas loop industri (IAE/ITAE sekilas) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kriteria kualitas loop industri (IAE/ITAE sekilas)") dan subbab berikutnya ("Sintesis sementara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kriteria kualitas loop industri (IAE/ITAE sekilas)" sebagai bekal masuk; tanpa bekal itu, kriteria kualitas loop industri (IAE/ITAE sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas) dengan pakem margin gain dan fasa Bode mengukur kestabilan relatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas) dalam perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; dimensi hitung terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kriteria kualitas loop industri (IAE/ITAE sekilas) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Unsur istilah yang menyusunnya (kriteria kualitas loop industri (IAE/ITAE sekilas)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kriteria kualitas loop industri (IAE/ITAE sekilas) diringkas oleh pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kriteria kualitas loop industri (IAE/ITAE sekilas) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kriteria kualitas loop industri (IAE/ITAE sekilas) dari awal sampai akhir: rumusan soal, penerapan pakem margin gain dan fasa Bode mengukur kestabilan relatif pada kriteria kualitas loop industri (IAE/ITAE sekilas), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kriteria kualitas loop industri (IAE/ITAE sekilas) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kriteria kualitas loop industri (IAE/ITAE sekilas) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)" sebagai bekal masuk; tanpa bekal itu, kriteria kualitas loop industri (IAE/ITAE sekilas) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami kriteria kualitas loop industri (IAE/ITAE sekilas) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kriteria kualitas loop industri (IAE/ITAE sekilas) sebagai bahan mentahnya.</p>
-
-  </details>
-
+  <p>Mengharapkan suku D membantu memperbaiki kesalahan suhu tunak yang tidak bergerak.</p>
 </details>
-
 <details>
-<summary><h2>Bab 21: Batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID; Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID; Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID; Sejarah singkat pemahaman tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
+<summary><h3>4.B Mengapa derivatif murni gagal: masalah amplifikasi noise</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 4.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Pada akhir subbab, pembaca sanggup membedakan aksi kontrol P dari kombinasi PI dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-
+  <p>Menghitung seberapa parah lonjakan kecil derau sensor diperbesar ketika diturunkan secara langsung.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aksi kontrol P pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dimensi hitung terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penguatan frekuensi tinggi derivatif ideal naik $+20$ dB/dekade tanpa batas</li>
+    <li>Contoh lonjakan 1 LSB pada $T_s$ pendek menghasilkan perintah aktuator liar</li>
+    <li>Kerusakan mekanis dan pemanasan motor akibat chatter dari suku D</li>
+    <li>Kebutuhan mutlak filter lolos rendah orde-1 pada suku D</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: fungsi transfer: rasio Laplace keluaran terhadap masukan. Pembaca dikenalkan pada kosakata pokoknya — aksi kontrol P; kombinasi PI — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menghitung $(x[k] - x[k-1]) / T_s$ secara langsung memperkuat noise sensor sebesar $1 / T_s$; makin cepat laju sampling, makin besar lonjakan palsu yang keluar ke aktuator.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aksi kontrol P, I, D dan kombinasi PI, PD, PID diringkas oleh pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aksi kontrol P, I, D dan kombinasi PI, PD, PID pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Noise sinus $n(t) = A \sin(\omega t)$ setelah turunan murni memiliki amplitudo $\omega A$ (membesar linier terhadap frekuensi!).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aksi kontrol P dari awal sampai akhir: rumusan soal, penerapan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aksi kontrol P yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: derau sensor kecil $A = 0,1^\circ$ pada $f = 10$ Hz ($\omega = 62,8$ rad/s) setelah diturunkan menjadi $6,28^\circ$/s sehingga lebih besar $62,8\times$ lipat! Pada $T_s = 1$ ms, satu lompatan noise $0,1^\circ$ memberi lonjakan $100^\circ$/s. Latihan: apa dampak langsung ke aktuator jika kita menggandakan laju sampling PID tanpa memfilter suku D? Jawaban: lonjakan noise pada output derivatif ikut berlipat ganda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas filter FIR diferensiator Savitzky-Golay.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aksi kontrol P, I, D dan kombinasi PI, PD, PID meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aksi kontrol P — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kegagalan model aksi kontrol P pada subbab ini</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; kerangka kerja terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aksi kontrol P, I, D dan kombinasi PI, PD, PID, dibaca persis dalam pakem kelompok Teori Sistem Kendali: PID menggabungkan koreksi kini, lampau, dan antisipasi. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID yang memuat aksi kontrol P: diketahui dan ditanyakan ditulis lebih dulu, pakem root locus Evans (1948): jejak kutub saat gain berubah diterapkan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aksi kontrol P diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem margin gain dan fasa Bode mengukur kestabilan relatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Pada akhir subbab, pembaca sanggup membedakan aksi kontrol P dari kombinasi PI dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aksi kontrol P dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; kerangka kerja terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aksi kontrol P, I, D dan kombinasi PI, PD, PID dipahami mengikuti pakem kelompok Teori Sistem Kendali — sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n. Unsur istilah yang menyusunnya (aksi kontrol P; kombinasi PI) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aksi kontrol P, I, D dan kombinasi PI, PD, PID bertumpu pada pakem kelompok ini: PID menggabungkan koreksi kini, lampau, dan antisipasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID diambil kasus yang memuat aksi kontrol P, lalu aksi kontrol P, I, D dan kombinasi PI, PD, PID dikerjakan mengikuti pakem root locus Evans (1948): jejak kutub saat gain berubah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aksi kontrol P dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aksi kontrol P, I, D dan kombinasi PI, PD, PID harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menindaklanjuti roll-off frekuensi tinggi pada Buku 73 Bab 5.D. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, kekeliruan khas pembaca adalah tertukar antara aksi kontrol P dan kombinasi PI, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aksi kontrol P — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aksi kontrol P dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dimensi hitung terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: PID menggabungkan koreksi kini, lampau, dan antisipasi. Pembaca dikenalkan pada kosakata pokoknya — aksi kontrol P; kombinasi PI — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aksi kontrol P, I, D dan kombinasi PI, PD, PID diringkas oleh pakem kelompok berikut: galat tunak ditentukan tipe sistem dan bentuk masukan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aksi kontrol P, I, D dan kombinasi PI, PD, PID pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aksi kontrol P dari awal sampai akhir: rumusan soal, penerapan pakem margin gain dan fasa Bode mengukur kestabilan relatif pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aksi kontrol P yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aksi kontrol P dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aksi kontrol P dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; dimensi hitung terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aksi kontrol P, I, D dan kombinasi PI, PD, PID, dibaca persis dalam pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Unsur istilah yang menyusunnya (aksi kontrol P; kombinasi PI) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID yang memuat aksi kontrol P: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n diterapkan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aksi kontrol P diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem galat tunak ditentukan tipe sistem dan bentuk masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aksi kontrol P, I, D dan kombinasi PI, PD, PID ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (root locus Evans (1948): jejak kutub saat gain berubah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aksi kontrol P tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aksi kontrol P dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; dimensi hitung terkait: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: root locus Evans (1948): jejak kutub saat gain berubah. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aksi kontrol P, I, D dan kombinasi PI, PD, PID diringkas oleh pakem kelompok berikut: fungsi transfer: rasio Laplace keluaran terhadap masukan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aksi kontrol P, I, D dan kombinasi PI, PD, PID pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aksi kontrol P dari awal sampai akhir: rumusan soal, penerapan pakem galat tunak ditentukan tipe sistem dan bentuk masukan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aksi kontrol P yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Sintesis sementara mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem margin gain dan fasa Bode mengukur kestabilan relatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aksi kontrol P — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aksi kontrol P dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aksi kontrol P, I, D dan kombinasi PI, PD, PID diringkas oleh pakem kelompok berikut: PID menggabungkan koreksi kini, lampau, dan antisipasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aksi kontrol P, I, D dan kombinasi PI, PD, PID pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aksi kontrol P dari awal sampai akhir: rumusan soal, penerapan pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aksi kontrol P yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang aksi kontrol P, I, D dan kombinasi PI, PD, PID untuk dipakai pada bab berikutnya, "Mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas)". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem fungsi transfer: rasio Laplace keluaran terhadap masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagai bahan mentahnya.</p>
-
-  </details>
-
+  <p>Mengimplementasikan <code>(e - e_prev) / dt</code> murni tanpa filter pada sinyal sensor dunia nyata.</p>
 </details>
-
 <details>
-<summary><h2>Bab 22: Mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui mekanisme kriteria kualitas loop industri (IAE/ITAE sekilas) langkah demi langkah; Salah tafsir yang lazim mengenai kriteria kualitas loop industri (IAE/ITAE sekilas); Sejarah singkat pemahaman tentang kriteria kualitas loop industri (IAE/ITAE sekilas); Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme kriteria kualitas loop industri (IAE/ITAE sekilas) langkah demi langkah</h3></summary>
-
+<summary><h3>4.C Filter derivatif orde-1 dan pemilihan konstanta $N$</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 4.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kriteria kualitas loop industri (IAE/ITAE sekilas) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membatasi penguatan frekuensi tinggi suku D agar tetap efektif meredam gerak tanpa meneruskan noise.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme kriteria kualitas loop industri (IAE/ITAE sekilas) langkah demi langkah dalam mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; kerangka kerja terkait: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Bentuk standar terfilter: $D(s) = \frac{K_p T_d s}{1 + (T_d / N) s}$</li>
+    <li>Penguatan maksimum frekuensi tinggi dibatasi sebesar $K_p \cdot N$</li>
+    <li>Rentang nilai praktis $N$ antara $5$ dan $20$ (umumnya $N = 10$)</li>
+    <li>Pemilihan konstanta waktu filter $\tau_f = T_d / N$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kriteria kualitas loop industri (IAE/ITAE sekilas) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Unsur istilah yang menyusunnya (kriteria kualitas loop industri (IAE/ITAE sekilas)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menambahkan satu pole cepat pada suku D membatasi kemiringan naik di frekuensi tinggi menjadi datar pada penguatan maksimum $K_p \cdot N$ sehingga noise berfrekuensi sangat tinggi tidak lagi membahayakan aktuator.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kriteria kualitas loop industri (IAE/ITAE sekilas) diringkas oleh pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kriteria kualitas loop industri (IAE/ITAE sekilas) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Cutoff filter derivatif: $\omega_f = N / T_d$ rad/s. Penguatan maks: $N \cdot K_p$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kriteria kualitas loop industri (IAE/ITAE sekilas) dari awal sampai akhir: rumusan soal, penerapan pakem PID menggabungkan koreksi kini, lampau, dan antisipasi pada kriteria kualitas loop industri (IAE/ITAE sekilas), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kriteria kualitas loop industri (IAE/ITAE sekilas) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kriteria kualitas loop industri (IAE/ITAE sekilas) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: dengan $T_d = 0,5$ s dan $N = 10$, maka $\tau_f = 0,05$ s ($\omega_f = 20$ rad/s $\approx 3,2$ Hz); gerakan lambat di bawah 1 Hz tetap diredam efektif sementara noise sensor 50 Hz tertahan di batas penguatan $10 K_p$. Latihan: apa yang terjadi bila $N$ dipilih terlalu kecil (misal $N = 1$)? Jawaban: fasa positif derivatif ikut menyusut sehingga fungsi peredamnya melemah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas). Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas filter orde-2 Butterworth.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kriteria kualitas loop industri (IAE/ITAE sekilas) meletakkan bekal bagi seluruh rangkaian mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas). Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem margin gain dan fasa Bode mengukur kestabilan relatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kriteria kualitas loop industri (IAE/ITAE sekilas) sebagai bahan mentahnya.</p>
-
+  <p>Standar wajib implementasi PID industri. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kriteria kualitas loop industri (IAE/ITAE sekilas) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem root locus Evans (1948): jejak kutub saat gain berubah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kriteria kualitas loop industri (IAE/ITAE sekilas) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kriteria kualitas loop industri (IAE/ITAE sekilas) dalam mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; kerangka kerja terkait: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kriteria kualitas loop industri (IAE/ITAE sekilas), dibaca persis dalam pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Unsur istilah yang menyusunnya (kriteria kualitas loop industri (IAE/ITAE sekilas)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kriteria kualitas loop industri (IAE/ITAE sekilas).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kriteria kualitas loop industri (IAE/ITAE sekilas), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas) yang memuat kriteria kualitas loop industri (IAE/ITAE sekilas): diketahui dan ditanyakan ditulis lebih dulu, pakem PID menggabungkan koreksi kini, lampau, dan antisipasi diterapkan pada kriteria kualitas loop industri (IAE/ITAE sekilas) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kriteria kualitas loop industri (IAE/ITAE sekilas) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kriteria kualitas loop industri (IAE/ITAE sekilas), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme kriteria kualitas loop industri (IAE/ITAE sekilas) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kriteria kualitas loop industri (IAE/ITAE sekilas) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kriteria kualitas loop industri (IAE/ITAE sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kriteria kualitas loop industri (IAE/ITAE sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem margin gain dan fasa Bode mengukur kestabilan relatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kriteria kualitas loop industri (IAE/ITAE sekilas) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang kriteria kualitas loop industri (IAE/ITAE sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas). Pada akhir subbab, pembaca sanggup membedakan kriteria kualitas loop industri (IAE/ITAE sekilas) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kriteria kualitas loop industri (IAE/ITAE sekilas) dalam mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; kerangka kerja terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kriteria kualitas loop industri (IAE/ITAE sekilas), dibaca persis dalam pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Pembaca dikenalkan pada kosakata pokoknya — kriteria kualitas loop industri (IAE/ITAE sekilas) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PID menggabungkan koreksi kini, lampau, dan antisipasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kriteria kualitas loop industri (IAE/ITAE sekilas).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kriteria kualitas loop industri (IAE/ITAE sekilas), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas) yang memuat kriteria kualitas loop industri (IAE/ITAE sekilas): diketahui dan ditanyakan ditulis lebih dulu, pakem margin gain dan fasa Bode mengukur kestabilan relatif diterapkan pada kriteria kualitas loop industri (IAE/ITAE sekilas) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kriteria kualitas loop industri (IAE/ITAE sekilas) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kriteria kualitas loop industri (IAE/ITAE sekilas), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)" sebagai bekal masuk; tanpa bekal itu, kriteria kualitas loop industri (IAE/ITAE sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kriteria kualitas loop industri (IAE/ITAE sekilas) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas) dalam mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; kerangka kerja terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kriteria kualitas loop industri (IAE/ITAE sekilas), dibaca persis dalam pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Istilah penyusunnya — kriteria kualitas loop industri (IAE/ITAE sekilas) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PID menggabungkan koreksi kini, lampau, dan antisipasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kriteria kualitas loop industri (IAE/ITAE sekilas).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kriteria kualitas loop industri (IAE/ITAE sekilas), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas) yang memuat kriteria kualitas loop industri (IAE/ITAE sekilas): diketahui dan ditanyakan ditulis lebih dulu, pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak diterapkan pada kriteria kualitas loop industri (IAE/ITAE sekilas) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kriteria kualitas loop industri (IAE/ITAE sekilas) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kriteria kualitas loop industri (IAE/ITAE sekilas), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kriteria kualitas loop industri (IAE/ITAE sekilas)") dan subbab berikutnya ("Sintesis sementara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kriteria kualitas loop industri (IAE/ITAE sekilas)" sebagai bekal masuk; tanpa bekal itu, kriteria kualitas loop industri (IAE/ITAE sekilas) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem galat tunak ditentukan tipe sistem dan bentuk masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria kualitas loop industri (IAE/ITAE sekilas) secara tepat dalam rangkaian mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kriteria kualitas loop industri (IAE/ITAE sekilas) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kriteria kualitas loop industri (IAE/ITAE sekilas) dalam mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas)</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kriteria kualitas loop industri (IAE/ITAE sekilas) sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Istilah penyusunnya — kriteria kualitas loop industri (IAE/ITAE sekilas) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kriteria kualitas loop industri (IAE/ITAE sekilas) diringkas oleh pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kriteria kualitas loop industri (IAE/ITAE sekilas) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kriteria kualitas loop industri (IAE/ITAE sekilas) dari awal sampai akhir: rumusan soal, penerapan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n pada kriteria kualitas loop industri (IAE/ITAE sekilas), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kriteria kualitas loop industri (IAE/ITAE sekilas) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kriteria kualitas loop industri (IAE/ITAE sekilas) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam kriteria kualitas loop industri (IAE/ITAE sekilas)" sebagai bekal masuk; tanpa bekal itu, kriteria kualitas loop industri (IAE/ITAE sekilas) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik kriteria kualitas loop industri (IAE/ITAE sekilas) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem margin gain dan fasa Bode mengukur kestabilan relatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kriteria kualitas loop industri (IAE/ITAE sekilas) sebagai bahan mentahnya.</p>
-
-  </details>
-
+  <p>Menyetel $N = 1000$ pada sensor bising sehingga filter hampir tidak berfungsi sama sekali.</p>
 </details>
-
 <details>
-<summary><h2>Bab 23: Contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui besaran penentu dan hubungan dasar aksi kontrol P, I, D dan kombinasi PI, PD, PID; Mekanisme aksi kontrol P, I, D dan kombinasi PI, PD, PID langkah demi langkah; Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID; Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
+<summary><h3>4.D Derivative kick dan solusi Derivative-on-Measurement ($-dPV/dt$)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 4.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Pada akhir subbab, pembaca sanggup membedakan aksi kontrol P dari kombinasi PI dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-
+  <p>Menghapus lonjakan tajam aktuator saat operator mengubah setpoint secara mendadak.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok hubungan dasar aksi kontrol P pada subbab ini</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dimensi hitung terkait: galat tunak ditentukan tipe sistem dan bentuk masukan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Penyebab derivative kick: turunan dari lompatan tangga setpoint mendekati tak hingga</li>
+    <li>Substitusi $de/dt = dr/dt - dy/dt \rightarrow$ buang $dr/dt$, pakai $-dy/dt$</li>
+    <li>Sifat identik terhadap gangguan beban maupun respons alami plant</li>
+    <li>Keunggulan mutlak pada sistem suhu, tekanan, dan kecepatan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aksi kontrol P, I, D dan kombinasi PI, PD, PID dipahami mengikuti pakem kelompok Teori Sistem Kendali — galat tunak ditentukan tipe sistem dan bentuk masukan. Unsur istilah yang menyusunnya (aksi kontrol P; kombinasi PI) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Saat target ($SP$) digeser mendadak dari $50$ ke $80$, error melompat $+30$ dalam satu tick sehingga $de/dt$ meledak (derivative kick); menggantinya dengan $-dPV/dt$ membuat aksi D hanya bereaksi pada gerak fisik plant.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aksi kontrol P, I, D dan kombinasi PI, PD, PID bertumpu pada pakem kelompok ini: fungsi transfer: rasio Laplace keluaran terhadap masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$u_D(s) = -\frac{K_p T_d s}{1 + (T_d/N)s} Y(s)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID diambil kasus yang memuat aksi kontrol P, lalu aksi kontrol P, I, D dan kombinasi PI, PD, PID dikerjakan mengikuti pakem PID menggabungkan koreksi kini, lampau, dan antisipasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aksi kontrol P dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aksi kontrol P, I, D dan kombinasi PI, PD, PID harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: jika operator menaikkan target suhu $20\,^\circ$C seketika pada $T_s = 0,1$ s dengan $K_d = 1$, derivative-on-error menembakkan pulsa $+200$ (saturasi instan), sedangkan derivative-on-measurement bernilai $0$ di tick pertama lalu bekerja halus saat suhu mulai naik. Latihan: apakah perubahan dari $de/dt$ ke $-dPV/dt$ mengubah kemampuan PID menolak gangguan beban? Jawaban: tidak, karena saat gangguan beban masuk nilai $SP$ konstan ($dSP/dt = 0$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aksi kontrol P, I, D dan kombinasi PI, PD, PID langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembobotan setpoint pada suku P ($b \cdot r - y$, dibahas di Bab 9.B).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aksi kontrol P, I, D dan kombinasi PI, PD, PID meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ke depan, hasilnya diteruskan ke "Mekanisme aksi kontrol P, I, D dan kombinasi PI, PD, PID langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi pola baku kode PID di Bab 11. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, kekeliruan khas pembaca adalah tertukar antara aksi kontrol P dan kombinasi PI, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme aksi kontrol P, I, D dan kombinasi PI, PD, PID langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Pada akhir subbab, pembaca sanggup membedakan aksi kontrol P dari kombinasi PI dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aksi kontrol P dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Pokok PID langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; kerangka kerja terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aksi kontrol P, I, D dan kombinasi PI, PD, PID, dibaca persis dalam pakem kelompok Teori Sistem Kendali: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID yang memuat aksi kontrol P: diketahui dan ditanyakan ditulis lebih dulu, pakem PID menggabungkan koreksi kini, lampau, dan antisipasi diterapkan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aksi kontrol P diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aksi kontrol P, I, D dan kombinasi PI, PD, PID ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Pada akhir subbab, pembaca sanggup membedakan aksi kontrol P dari kombinasi PI dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aksi kontrol P pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; kerangka kerja terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aksi kontrol P, I, D dan kombinasi PI, PD, PID, dibaca persis dalam pakem kelompok Teori Sistem Kendali: galat tunak ditentukan tipe sistem dan bentuk masukan. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID yang memuat aksi kontrol P: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama diterapkan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aksi kontrol P diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Mekanisme aksi kontrol P, I, D dan kombinasi PI, PD, PID langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aksi kontrol P, I, D dan kombinasi PI, PD, PID langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aksi kontrol P tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kegagalan model aksi kontrol P pada subbab ini</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; dimensi hitung terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aksi kontrol P, I, D dan kombinasi PI, PD, PID dipahami mengikuti pakem kelompok Teori Sistem Kendali — root locus Evans (1948): jejak kutub saat gain berubah. Unsur istilah yang menyusunnya (aksi kontrol P; kombinasi PI) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aksi kontrol P, I, D dan kombinasi PI, PD, PID bertumpu pada pakem kelompok ini: fungsi transfer: rasio Laplace keluaran terhadap masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID diambil kasus yang memuat aksi kontrol P, lalu aksi kontrol P, I, D dan kombinasi PI, PD, PID dikerjakan mengikuti pakem galat tunak ditentukan tipe sistem dan bentuk masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aksi kontrol P dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aksi kontrol P, I, D dan kombinasi PI, PD, PID harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Pertanyaan terbuka terkait aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aksi kontrol P — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aksi kontrol P dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n; dimensi hitung terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aksi kontrol P, I, D dan kombinasi PI, PD, PID dipahami mengikuti pakem kelompok Teori Sistem Kendali — fungsi transfer: rasio Laplace keluaran terhadap masukan. Pembaca dikenalkan pada kosakata pokoknya — aksi kontrol P; kombinasi PI — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aksi kontrol P, I, D dan kombinasi PI, PD, PID bertumpu pada pakem kelompok ini: margin gain dan fasa Bode mengukur kestabilan relatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID diambil kasus yang memuat aksi kontrol P, lalu aksi kontrol P, I, D dan kombinasi PI, PD, PID dikerjakan mengikuti pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aksi kontrol P dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aksi kontrol P, I, D dan kombinasi PI, PD, PID harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID dengan pakem root locus Evans (1948): jejak kutub saat gain berubah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Pada akhir subbab, pembaca sanggup membedakan aksi kontrol P dari kombinasi PI dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aksi kontrol P dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; dimensi hitung terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aksi kontrol P, I, D dan kombinasi PI, PD, PID, dibaca persis dalam pakem kelompok Teori Sistem Kendali: galat tunak ditentukan tipe sistem dan bentuk masukan. Unsur istilah yang menyusunnya (aksi kontrol P; kombinasi PI) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID yang memuat aksi kontrol P: diketahui dan ditanyakan ditulis lebih dulu, pakem PID menggabungkan koreksi kini, lampau, dan antisipasi diterapkan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aksi kontrol P diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aksi kontrol P, I, D dan kombinasi PI, PD, PID") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem root locus Evans (1948): jejak kutub saat gain berubah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aksi kontrol P, I, D dan kombinasi PI, PD, PID ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam aksi kontrol P, I, D dan kombinasi PI, PD, PID</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aksi kontrol P, I, D dan kombinasi PI, PD, PID secara tepat dalam rangkaian contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Pada akhir subbab, pembaca sanggup membedakan aksi kontrol P dari kombinasi PI dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aksi kontrol P dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID</li>
-    <li>Pokok kombinasi PI pada subbab ini</li>
-    <li>Kerangka: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak; dimensi hitung terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aksi kontrol P, I, D dan kombinasi PI, PD, PID, dibaca persis dalam pakem kelompok Teori Sistem Kendali: galat tunak ditentukan tipe sistem dan bentuk masukan. Istilah penyusunnya — aksi kontrol P; kombinasi PI — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aksi kontrol P, I, D dan kombinasi PI, PD, PID.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID yang memuat aksi kontrol P: diketahui dan ditanyakan ditulis lebih dulu, pakem margin gain dan fasa Bode mengukur kestabilan relatif diterapkan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aksi kontrol P diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aksi kontrol P, I, D dan kombinasi PI, PD, PID, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aksi kontrol P, I, D dan kombinasi PI, PD, PID") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aksi kontrol P, I, D dan kombinasi PI, PD, PID" sebagai bekal masuk; tanpa bekal itu, aksi kontrol P, I, D dan kombinasi PI, PD, PID kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan aksi kontrol P, I, D dan kombinasi PI, PD, PID untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+  <p>Menurunkan variabel <code>error</code> alih-alih <code>measurement</code> pada antarmuka yang sering diubah operator.</p>
 </details>
-
 <details>
-<summary><h2>Bab 24: Sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Teori Sistem Kendali). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+<summary><h3>4.E Kapan mematikan suku derivatif sepenuhnya (cukup PI)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 4.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengenali kondisi plant di mana suku D membawa lebih banyak masalah daripada manfaat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; kerangka kerja terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Plant dengan waktu tunda murni dominan ($T > 0,5\tau$)</li>
+    <li>Sensor dengan resolusi sangat kasar (kuantisasi besar) atau bising</li>
+    <li>Loop aliran fluida yang sangat turbulen</li>
+    <li>Bila target spesifikasi sudah tercapai nyaman oleh kontroler PI</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Teori Sistem Kendali: root locus Evans (1948): jejak kutub saat gain berubah. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada banyak proses industri seperti aliran pipa dan tekanan cepat, suku D justru menular-tularkan noise tanpa meningkatkan kinerja karena tidak ada inersia mekanis besar yang perlu direm.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fungsi transfer: rasio Laplace keluaran terhadap masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Aturan praktis: bila $T_d / T_i$ hasil penalaan terlalu kecil atau noise tinggi, atur $K_d = 0$ dan rapikan ulang PI.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem margin gain dan fasa Bode mengukur kestabilan relatif diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada pompa aliran air yang bergetar tiap 0,2 s akibat bilah impeler, mematikan D (memakai PI) menurunkan keausan katup drastis tanpa mengurangi ketepatan aliran. Latihan: pada sistem servo tanpa sensor kecepatan terpisah, kapan suku D terfilter tetap penting? Jawaban: ketika kita butuh mempercepat respons posisi sekaligus menjaga overshoot tetap kecil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kontrol prediktif model (MPC).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem PID menggabungkan koreksi kini, lampau, dan antisipasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup pembahasan tiga aksi dasar sebelum metode penalaan (Bab 5-7). Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fungsi transfer: rasio Laplace keluaran terhadap masukan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
+  <p>Mempertahankan suku D aktif padahal sinyal keluarannya lebih banyak berisi noise acak daripada sinyal gerak.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 5: Uji Langkah Terbuka (Step Test) dan Model FOPDT</h2></summary>
+<p><strong>Catatan:</strong> Bab 5 memfokuskan pembahasan pada uji langkah terbuka (step test) dan model fopdt sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>5.A Pelaksanaan uji bump/step test lup terbuka yang aman</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 5.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengambil kurva reaksi proses nyata ($K, L, \tau$) secara aman tanpa mendorong mesin melewati batas operasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: PID menggabungkan koreksi kini, lampau, dan antisipasi; dimensi hitung terkait: fungsi transfer: rasio Laplace keluaran terhadap masukan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pastikan plant berada dalam kondisi tunak pada mode manual sebelum uji</li>
+    <li>Berikan kenaikan langkah kecil ($\Delta u = 5\text{--}10\%$)</li>
+    <li>Rekam data PV sampai kembali datar stabil</li>
+    <li>Pengulangan langkah naik dan turun untuk mengecek asimetri (misal pemanas vs pendingin)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Teori Sistem Kendali — margin gain dan fasa Bode mengukur kestabilan relatif. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Uji reaksi proses dilakukan pada mode manual (lup terbuka) untuk mendapatkan model FOPDT sederhana yang menjadi input bagi metode penalaan Ziegler-Nichols, Cohen-Coon, dan SIMC.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: root locus Evans (1948): jejak kutub saat gain berubah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Catat $(u_0, y_0)$ tunak. 2. Naikkan $u$ sebesar $\Delta u$. 3. Rekam $y(t)$ hingga mencapai nilai tunak baru $y_1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tungku berada stabil di $60\,^\circ$C pada daya $25\%$. Daya dinaikkan ke $35\%$ ($\Delta u = +10\%$), dan suhu akhirnya tenang di $85\,^\circ$C ($\Delta y = +25\,^\circ$C), sehingga $K = 25/10 = 2,5\,^\circ$C/%. Latihan: mengapa uji langkah terlalu besar (misal $+50\%$) berbahaya di pabrik? Jawaban: dapat memicu alarm batas suhu tinggi atau merusak produk/mesin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas identifikasi PRBS multi-variabel.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan dengan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendasari penalaan Bab 6 dan Bab 7. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <p>Memulai uji bump test saat suhu plant masih sedang naik atau turun tajam.</p>
+</details>
+<details>
+<summary><h3>5.B Ekstraksi parameter $K, \tau,$ dan $L$ (metode dua titik 28,3% dan 63,2%)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 5.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung konstanta waktu $\tau$ dan waktu tunda $L$ secara objektif tanpa harus menggambar garis singgung yang rawan salah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: galat tunak ditentukan tipe sistem dan bentuk masukan; kerangka kerja terkait: margin gain dan fasa Bode mengukur kestabilan relatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menentukan waktu saat respons mencapai $28,3\%$ ($t_1$) dan $63,2\%$ ($t_2$) dari $\Delta y$</li>
+    <li>Rumus $\tau = 1,5(t_2 - t_1)$ dan $L = t_2 - \tau$</li>
+    <li>Perbandingan ketelitian terhadap metode garis singgung titik belok</li>
+    <li>Pemeriksaan apakah hasil $L \ge 0$ masuk akal secara fisik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Teori Sistem Kendali: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Metode dua titik 28,3% dan 63,2% jauh lebih konsisten dan tahan terhadap noise kecil dibanding menggambar garis singgung manual pada titik belok kurva.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: PID menggabungkan koreksi kini, lampau, dan antisipasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$\tau = 1,5(t_{63,2\%} - t_{28,3\%})$; $L = t_{63,2\%} - \tau$; $K = \Delta y / \Delta u$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem root locus Evans (1948): jejak kutub saat gain berubah pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: respons mencapai $28,3\%$ pada $t_1 = 6$ s dan $63,2\%$ pada $t_2 = 14$ s. Maka $\tau = 1,5(14 - 6) = 12$ s dan waktu tunda $L = 14 - 12 = 2$ s. Latihan: mengapa kita tidak memakai nilai $t = 0$ langsung sebagai awal naiknya suhu? Jawaban: karena adanya noise pengukuran dan kelengkungan orde tinggi membuat titik awal sulit dilihat secara kasat mata.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas fitting kuadrat terkecil non-linier.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem margin gain dan fasa Bode mengukur kestabilan relatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: fungsi transfer: rasio Laplace keluaran terhadap masukan; kerangka kerja terkait: PID menggabungkan koreksi kini, lampau, dan antisipasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Teori Sistem Kendali: margin gain dan fasa Bode mengukur kestabilan relatif. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: root locus Evans (1948): jejak kutub saat gain berubah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem PID menggabungkan koreksi kini, lampau, dan antisipasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: margin gain dan fasa Bode mengukur kestabilan relatif; kerangka kerja terkait: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Teori Sistem Kendali — PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: margin gain dan fasa Bode mengukur kestabilan relatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem fungsi transfer: rasio Laplace keluaran terhadap masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan dengan pakem kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Langsung dipakai pada rumus Bab 6.A dan Bab 7.A. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <p>Mengira $t_{63,2\%}$ langsung sama dengan $\tau$ tanpa mengurangkan waktu tunda $L$ terlebih dahulu.</p>
+</details>
+<details>
+<summary><h3>5.C Rasio tunda waktu ternormalisasi ($L / \tau$) dan tingkat kesulitan kontrol</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 5.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menilai seberapa sulit sebuah proses dikendalikan hanya dari perbandingan waktu tunda $L$ terhadap konstanta waktu $\tau$.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: root locus Evans (1948): jejak kutub saat gain berubah; kerangka kerja terkait: sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>$L/\tau < 0,1$: sangat mudah dikendalikan (bandwidth tinggi memungkinkan)</li>
+    <li>$0,1 \le L/\tau \le 0,5$: sedang (umum pada pemanas, motor, dan proses)</li>
+    <li>$L/\tau > 1,0$: didominasi tunda waktu (dead-time dominant, sulit bagi PID standar)</li>
+    <li>Aturan kapan mulai mempertimbangkan prediktor Smith</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Teori Sistem Kendali: PID menggabungkan koreksi kini, lampau, dan antisipasi. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rasio $L/\tau$ (controllability ratio) menunjukkan seberapa besar porsi waktu respons yang dihabiskan dalam 'kebutaan' sebelum keluaran mulai bergerak bereaksi terhadap perintah aktuator.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: galat tunak ditentukan tipe sistem dan bentuk masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Rasio ketertundaan: $r = L / \tau$ (tak berdimensi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi transfer: rasio Laplace keluaran terhadap masukan diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: proses dengan $L = 2$ s dan $\tau = 12$ s memiliki $L/\tau = 0,167$ (relatif mudah dikendalikan dengan PI/PID). Sebaliknya proses $L = 15$ s dan $\tau = 5$ s memiliki $L/\tau = 3,0$ (sangat sulit dan membutuhkan kontroler konservatif). Latihan: bagaimana cara memperbaiki rasio $L/\tau$ di lapangan secara fisik? Jawaban: pindahkan sensor suhu lebih dekat ke sumber panas atau percepat laju aliran pipa untuk memperkecil $L$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kontrol adaptif prediktor Smith penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem root locus Evans (1948): jejak kutub saat gain berubah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <p>Selaras dengan batas fundamental Buku 73 Bab 11.C. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan aturan penalaan agresif pada plant ber-rasio $L/\tau > 1$.</p>
+</details>
+<details>
+<summary><h3>5.D Plant pemanas non-simetris dan perbedaan pemanasan vs pendinginan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 5.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengenali mengapa laju kenaikan suhu sering jauh lebih cepat daripada laju pendinginan pasif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: kriteria Routh-Hurwitz membaca kestabilan dari kolom pertama; kerangka kerja terkait: root locus Evans (1948): jejak kutub saat gain berubah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Daya pemanas aktif tinggi vs pendinginan alami bergantung suhu ruang</li>
+    <li>Efek perubahan penguatan $K$ pada titik kerja tinggi vs rendah</li>
+    <li>Kebutuhan validasi model di sekitar suhu kerja normal</li>
+    <li>Penyesuaian penguatan konservatif agar aman di kedua arah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Teori Sistem Kendali: root locus Evans (1948): jejak kutub saat gain berubah. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Banyak plant nyata bersifat non-linier; karena itu penalaan PID dari uji langkah hanya akurat secara lokal di sekitar titik operasi tempat uji dilakukan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: PD dan lead memperbaiki transien; PI dan lag memperbaiki tunak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Lakukan uji bump di sekitar $80\%$ dari target operasi normal untuk menangkap perilaku sesungguhnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tunak ditentukan tipe sistem dan bentuk masukan diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: oven memanas $+5\,^\circ$C/menit saat daya penuh tetapi hanya mendingin $-1\,^\circ$C/menit secara pasif; jika terjadi overshoot besar, pemulihan turunnya jauh lebih lamban sehingga penalaan dengan overshoot minimal ($<5\%$) wajib diutamakan. Latihan: mengapa PID dengan target 25% decay ratio sering buruk untuk tungku pendinginan pasif? Jawaban: karena overshoot panas membutuhkan waktu sangat lama untuk turun kembali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kontrol split-range pemanas-pendingin.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Teori Sistem Kendali. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem orde dua: overshoot dan waktu puncak dari zeta dan omega-n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+  <p>Diterapkan pada Studi Kasus 1 (Bab 16). Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan uji bump pada suhu kamar lalu mengharapkan parameter sama persis di suhu $250\,^\circ$C.</p>
+</details>
+<details>
+<summary><h3>5.E Validasi model FOPDT terhadap data eksperimen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 5.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memeriksa apakah kurva teoritis $y(t) = K\Delta u(1 - e^{-(t-L)/\tau})$ cukup berimpit dengan data pengukuran sebelum menala.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji visual tumpang tindih kurva model dan data lapangan</li>
+    <li>Pengecekan kesalahan puncak dan kemiringan tengah</li>
+    <li>Penyebab ketidakcocokan: plant ternyata integrator (level tangki) atau berosilasi</li>
+    <li>Alternatif uji lup tertutup bila uji terbuka tidak diizinkan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika model FOPDT gagal mencocokkan kurva uji lapangan, seluruh rumus penalaan berbasis FOPDT di Bab 6 dan Bab 7 akan menghasilkan parameter yang meleset.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Model waktu: $y(t) = y_0 + K\Delta u (1 - e^{-(t-L)/\tau})$ untuk $t \ge L$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: saat menguji pengisian tangki dengan pompa konstan, tinggi air terus naik lurus tanpa pernah mendatar; ini adalah plant integrator (IPDT), bukan FOPDT, sehingga rumus $K, \tau$ FOPDT tidak boleh dipaksakan. Latihan: apa yang harus dilakukan bila plant memiliki banyak osilasi mekanis tajam sehingga kurva step tidak berbentuk huruf S halus? Jawaban: gunakan metode uji lup tertutup atau domain frekuensi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas identifikasi orde-2 SOPDT penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup tahap pemodelan uji terbuka sebelum penalaan (Bab 6). Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan rumus FOPDT pada plant integrator murni seperti level tangki tertutup.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 6: Metode Penalaan Klasik: Ziegler-Nichols dan Cohen-Coon</h2></summary>
+<p><strong>Catatan:</strong> Bab 6 memfokuskan pembahasan pada metode penalaan klasik: ziegler-nichols dan cohen-coon sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>6.A Ziegler-Nichols lup terbuka (kurva reaksi FOPDT)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 6.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung parameter awal P, PI, dan PID dari $(K, L, \tau)$ memakai tabel klasik 1942 beserta pemahaman batasannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus P: $K_p = \tau / (K L)$</li>
+    <li>Rumus PI: $K_p = 0,9\,\tau / (K L)$, $T_i = 3,33 L$</li>
+    <li>Rumus PID: $K_p = 1,2\,\tau / (K L)$, $T_i = 2 L$, $T_d = 0,5 L$</li>
+    <li>Ciri khas: quarter-amplitude decay ratio (overshoot besar ~25-50%)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ziegler-Nichols kurva reaksi memberi respons penolakan gangguan yang sangat cepat, tetapi terkenal terlalu agresif bagi mesin yang tidak mentoleransi overshoot tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>PID ZN terbuka: $K_p = 1,2\tau/(KL)$, $T_i = 2L$, $T_d = 0,5L$ (rasio $T_d/T_i = 0,25$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk FOPDT dengan $K = 2,5, \tau = 12$ s, dan $L = 2$ s (Bab 5.B), aturan PI ZN memberi $K_p = 0,9 \times 12 / (2,5 \times 2) = 2,16$ dan $T_i = 6,66$ s; aturan PID ZN memberi $K_p = 2,88$, $T_i = 4$ s, dan $T_d = 1$ s. Latihan: mengapa parameter hasil ZN hampir selalu diperlunak lagi di lapangan? Jawaban: karena rasio peluruhan 1/4 terlalu agresif dan hanya menyisakan margin ketahanan kecil ($M_s$ bisa $> 2,5$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas metode Tyreus-Luyben penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dibandingkan langsung dengan metode lebih halus SIMC pada Bab 7. Rujukan: Ogata (2010), Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai hasil Ziegler-Nichols mentah tanpa pemangkasan $K_p$ pada sistem yang peka terhadap overshoot.</p>
+</details>
+<details>
+<summary><h3>6.B Ziegler-Nichols lup tertutup (penguatan batas $K_u$ dan periode $P_u$)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 6.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menemukan batas osilasi kontinu pada mode P murni untuk menghitung parameter awal P, PI, dan PID.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Matikan I dan D, lalu naikkan $K_p$ perlahan hingga keluaran berosilasi sinus konstan</li>
+    <li>Catat penguatan batas $K_u$ (ultimate gain) dan periode osilasi $P_u$ (ultimate period)</li>
+    <li>Rumus PI: $K_p = 0,45 K_u$, $T_i = P_u / 1,2$</li>
+    <li>Rumus PID: $K_p = 0,60 K_u$, $T_i = 0,5 P_u$, $T_d = 0,125 P_u$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode lup tertutup bekerja tanpa memerlukan model FOPDT terlebih dahulu; namun mendorong mesin nyata ke batas osilasi kontinu harus dilakukan sangat hati-hati.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>PID ZN tertutup: $K_p = 0,60 K_u$, $T_i = 0,5 P_u$, $T_d = 0,125 P_u$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: motor mulai berosilasi stabil saat $K_u = 8,0$ dengan periode $P_u = 0,8$ s. Maka PID ZN memberi $K_p = 4,8$, $T_i = 0,4$ s, dan $T_d = 0,1$ s. Latihan: berapa nilai $K_i$ dan $K_d$ paralel yang setara? Jawaban: $K_i = 4,8/0,4 = 12\,\text{s}^{-1}$ dan $K_d = 4,8 \times 0,1 = 0,48$ s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas bahaya osilasi pada peralatan tekanan tinggi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pendahulu bagi relay autotuning yang jauh lebih aman (Bab 7.C). Rujukan: Ogata (2010), Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menunggu osilasi membesar terus tanpa membatasi amplitudo sehingga mesin terhentak.</p>
+</details>
+<details>
+<summary><h3>6.C Metode Cohen-Coon untuk plant dengan rasio $L/\tau$ menengah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 6.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan koreksi rasio $r = L/\tau$ agar penalaan lebih cocok untuk plant berwaktu tunda agak besar ($0,3 < L/\tau < 1$).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengenalan faktor koreksi $(1 + r/3)$ dan $(1 + r/4)$</li>
+    <li>Rumus PI Cohen-Coon dari $K, \tau, L$</li>
+    <li>Rumus PID Cohen-Coon dari $K, \tau, L$</li>
+    <li>Sifat tetap berorientasi pada penolakan gangguan yang agak agresif</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cohen-Coon memperbaiki Ziegler-Nichols ketika waktu tunda $L$ tidak lagi sangat kecil dibanding $\tau$, tetapi tetap menghasilkan respons cukup agresif.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>PI Cohen-Coon ($r = L/\tau$): $K_p = \frac{\tau}{KL}\big(0,9 + \frac{r}{12}\big)$; $T_i = L \cdot \frac{30 + 3r}{9 + 20r}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk $K = 2, \tau = 10$ s, $L = 4$ s ($r = 0,4$), PI Cohen-Coon memberi $K_p = (10/8)(0,9 + 0,033) \approx 1,17$ dan $T_i = 4 \times 31,2 / 17 \approx 7,34$ s. Latihan: kapan Cohen-Coon lebih baik dari ZN terbuka? Jawaban: saat rasio $L/\tau$ berada di rentang menengah ($0,3\text{--}1,0$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas optimasi ITAE penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dibandingkan dengan SIMC Bab 7.A. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap Cohen-Coon menjamin nol overshoot pada perubahan setpoint.</p>
+</details>
+<details>
+<summary><h3>6.D Varian lembut 'No Overshoot' dan 'Some Overshoot' dari ZN</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 6.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyesuaikan faktor pengali Ziegler-Nichols tertutup agar aman untuk beban rapuh dan suhu pemanas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Some Overshoot PID: $K_p = 0,33 K_u$, $T_i = 0,5 P_u$, $T_d = 0,33 P_u$</li>
+    <li>No Overshoot PID: $K_p = 0,20 K_u$, $T_i = 0,5 P_u$, $T_d = 0,33 P_u$</li>
+    <li>Peningkatan stabilitas dan penurunan puncak sensitivitas $M_s$</li>
+    <li>Trade-off: pemulihan gangguan agak lebih pelan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Memangkas $K_p$ dari $0,60 K_u$ menjadi $0,20 K_u$ dan memperbesar porsi redaman $T_d$ mengubah karakter ZN yang liar menjadi respons tenang bebas lonjakan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>No-Overshoot: $K_p = 0,20 K_u$, $T_i = 0,5 P_u$, $T_d = 0,33 P_u$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari data $K_u = 8,0$ dan $P_u = 0,8$ s (Bab 6.B), varian No Overshoot memberi $K_p = 1,6$, $T_i = 0,4$ s, dan $T_d = 0,264$ s. Latihan: berapa kali lipat penguatan proporsional diperkecil dari ZN standar ke No Overshoot? Jawaban: menjadi sepertiganya ($0,20/0,60 = 1/3$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas filter derivatif (tetap wajib dipasang).</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan sebagai alternatif aman pada pemanas Bab 16. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai varian No Overshoot tanpa memasang filter derivatif padahal $T_d$ naik lebih dari dua kali lipat.</p>
+</details>
+<details>
+<summary><h3>6.E Ringkasan kelemahan metode klasik dan alasan beralih ke SIMC</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 6.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memahami mengapa para praktisi modern lebih memilih metode berbasis parameter tunggal $\tau_c$ (seperti SIMC/IMC).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ketidakpastian margin ketahanan $M_s$ pada ZN klasik</li>
+    <li>Tidak adanya tombol tunggal untuk mengatur kecepatan vs kelembutan</li>
+    <li>Kualitas buruk saat $L/\tau$ sangat kecil maupun sangat besar</li>
+    <li>Kesiapan melangkah ke penalaan modern Bab 7</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ziegler-Nichols adalah tonggak sejarah berharga sebagai tebakan awal, tetapi tidak memberi desainer kendali langsung atas keseimbangan antara kecepatan dan ketahanan stabilitas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pakai ZN hanya sebagai estimasi kasar jika tidak punya target $\tau_c$. 2. Untuk produksi industri, utamakan SIMC atau penalaan manual berbasis tren.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada dua proses berbeda, ZN bisa menghasilkan $M_s = 1,6$ di satu mesin namun $M_s = 3,5$ (nyaris berosilasi) di mesin lain. Latihan: kelebihan utama apa yang ditawarkan metode modern seperti SIMC dibanding ZN? Jawaban: memiliki satu parameter desain eksplisit ($\tau_c$) untuk menyetel seberapa cepat atau lembut respons yang diinginkan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penalaan adaptif AI.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membuka Bab 7 (SIMC dan relay autotuning). Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menutup proses komisioning pabrik segera setelah memasukkan angka mentah tabel Ziegler-Nichols.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 7: Penalaan Modern: SIMC/IMC, Relay Autotuning, dan Fine-Tuning</h2></summary>
+<p><strong>Catatan:</strong> Bab 7 memfokuskan pembahasan pada penalaan modern: simc/imc, relay autotuning, dan fine-tuning sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>7.A Metode SIMC (Skogestad Internal Model Control) untuk PI/PID</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 7.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung parameter PI tenang dan kokoh hanya dari model FOPDT $(K, \tau, L)$ dan satu pilihan kecepatan $\tau_c$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pilihan default ketahanan tinggi: $\tau_c = L$</li>
+    <li>Rumus $K_p = \frac{1}{K} \cdot \frac{\tau}{\tau_c + L}$</li>
+    <li>Rumus $T_i = \min\big(\tau,\; 4(\tau_c + L)\big)$</li>
+    <li>Kemudahan mengatur kehalusan cukup dengan membesarkan/mengecilkan $\tau_c$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan SIMC (Skogestad) menjadi standar favorit praktisi kontrol proses karena sederhana, mudah diingat, memberi respons mulus minim overshoot, serta selalu menjaga margin ketahanan ($M_s \approx 1,6\text{--}1,7$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk pilihan default $\tau_c = L$: $K_p = \frac{\tau}{2 K L}$; $T_i = \min(\tau,\; 8L)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada plant $K = 2,5, \tau = 12$ s, $L = 2$ s (Bab 5.B), memilih $\tau_c = L = 2$ s menghasilkan $K_p = 12 / (2 \times 2,5 \times 2) = 1,2$ dan $T_i = \min(12, 16) = 12$ s. Dibanding ZN ($K_p = 2,16$), SIMC jauh lebih tenang dan aman! Latihan: jika ingin respons lebih lembut lagi, naikkan $\tau_c$ menjadi $4$ s; berapa $K_p$ barunya? Jawaban: $K_p = 12 / (2,5 \times 6) = 0,8$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas aturan SIMC untuk plant orde-2 SOPDT penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Diterapkan pada Studi Kasus 1 (Bab 16). Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan $\tau_c$ jauh lebih kecil daripada waktu tunda $L$ sehingga margin ketahanan runtuh.</p>
+</details>
+<details>
+<summary><h3>7.B Penalaan SIMC untuk plant integrator (level tangki dan posisi)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 7.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menala kontroler PI pada sistem tanpa peredaman sendiri ($P(s) = k' e^{-sL} / s$).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengenalan kemiringan integrasi $k'$ dari uji step terbuka</li>
+    <li>Rumus $K_p = \frac{1}{k' (\tau_c + L)}$</li>
+    <li>Rumus $T_i = 4(\tau_c + L)$</li>
+    <li>Keunggulan langsung bekerja pada sistem level tangki atau pemanas terisolasi sempurna</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Banyak proses seperti tangki air dan oven terisolasi sangat baik berperilaku mendekati integrator murni; aturan integrator SIMC memberi parameter langsung tanpa mencari $\tau = \infty$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk default $\tau_c = L$: $K_p = \frac{1}{2 k' L}$; $T_i = 8 L$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tangki dengan $k' = 0,05$ (cm/s per %) dan tunda $L = 2$ s memakai $\tau_c = 2$ s memberi $K_p = 1 / (0,05 \times 4) = 5,0$ dan $T_i = 16$ s. Latihan: mengapa $T_i$ tidak boleh diset $0$ pada plant integrator? Jawaban: menonaktifkan/terlalu mengecilkan $T_i$ menciptakan dua integrator berurutan yang membuat sistem berosilasi liar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kompensasi feedforward aliran keluar tangki.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjawab batasan FOPDT pada Bab 5.E. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan $T_i$ kecil pada tangki level sehingga level terus mengayun naik-turun perlahan.</p>
+</details>
+<details>
+<summary><h3>7.C Relay autotuning Åström-Hägglund yang aman</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 7.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menemukan $K_u$ dan $P_u$ secara otomatis tanpa mendorong mesin ke tepi ketidakstabilan menggunakan osilasi relay terbatas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengganti kontroler sementara dengan sakelar on-off beramplitudo kecil $d$ dan histeresis $\epsilon$</li>
+    <li>Menghitung $K_u \approx \frac{4 d}{\pi \sqrt{a^2 - \epsilon^2}}$ dari amplitudo osilasi $a$</li>
+    <li>Membaca langsung periode $P_u$ dari puncak ke puncak</li>
+    <li>Kelebihan: amplitudo osilasi terkendali aman dan tidak pernah kabur tak hingga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Relay autotuning adalah algoritma yang ada di balik tombol 'Autotune' pada pengontrol suhu PID industri modern karena mampu mengukur $(K_u, P_u)$ dalam beberapa siklus secara otomatis dan aman.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tanpa histeresis ($\epsilon = 0$): $K_u = \frac{4 d}{\pi a}$, di mana $d$ adalah amplitudo langkah daya relay dan $a$ adalah amplitudo osilasi PV.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: relay mengayun daya sebesar $d = \pm 10\%$ menghasilkan gelombang suhu lembut beramplitudo $a = \pm 2,0\,^\circ$C dengan periode $P_u = 30$ s; maka $K_u = 4(10) / (\pi \times 2,0) \approx 6,37$. Latihan: apa fungsi penambahan pita histeresis kecil $\epsilon$ pada relay? Jawaban: mencegah sakelar relay berbunyi/berkedip liar akibat noise kecil di sekitar titik tengah setpoint.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas desain relay asimetris untuk identifikasi FOPDT lengkap.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penyempurnaan aman dari ZN tertutup Bab 6.B. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang amplitudo relay $d$ sebesar 100% yang dapat merusak plant saat autotune.</p>
+</details>
+<details>
+<summary><h3>7.D Panduan penalaan manual berurutan (fine-tuning di lapangan)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 7.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyempurnakan angka hasil tabel atau autotune berdasarkan pengamatan langsung grafik respons PV dan CO.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah 1: set I = 0, D = 0; naikkan $K_p$ hingga respons cukup cepat dengan sedikit ayunan</li>
+    <li>Langkah 2: aktifkan $K_i$ bertahap sampai offset tunak hilang dalam waktu wajar</li>
+    <li>Langkah 3: aktifkan $K_d$ (terfilter) kecil bila perlu menekan overshoot lebih jauh</li>
+    <li>Ubah <strong>satu parameter saja</strong> per percobaan dan catat hasilnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penalaan lapangan yang disiplin selalu memisahkan efek masing-masing parameter dan mencatat perubahan agar tidak tersesat kembali ke setelan buruk.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tabel gejala cepat: terlalu lambat -> naikkan $K_p$; offset sisa -> naikkan $K_i$; overshoot tajam -> naikkan $K_d$ atau kecilkan $K_p$; getar kasar -> kecilkan $K_d$ atau perbesar filter.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: setelah memasukkan parameter SIMC, respons bebas overshoot namun butuh 45 s menuju setpoint; menaikkan $K_p$ bertahap dari 1,2 ke 1,5 lalu ke 1,8 memangkas waktu ke 30 s sambil mempertahankan overshoot di bawah $3\%$. Latihan: mengapa berbahaya mengubah $K_p, K_i,$ dan $K_d$ serentak? Jawaban: jika respons membaik atau memburuk, kita tidak tahu parameter mana yang menyebabkannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penalaan otomatis berbasis Bayesian optimization.</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan pada tahap akhir kedua studi kasus (Bab 16-17). Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah tiga parameter sekaligus berdasarkan tebakan tanpa menyimpan angka lama yang sudah bekerja.</p>
+</details>
+<details>
+<summary><h3>7.E Pencatatan baseline dan metrik keberhasilan sebelum selesai</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 7.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengunci hasil penalaan terbaik dengan bukti rekaman uji setpoint step maupun uji gangguan beban.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji step naik dan turun di area kerja utama</li>
+    <li>Uji gangguan beban (buka pintu oven / beri beban poros motor)</li>
+    <li>Catat nilai akhir $K_p, K_i, K_d, N, T_s,$ dan batas saturasi</li>
+    <li>Simpan tangkapan grafik PV dan CO untuk arsip perawatan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil penalaan baru sah dinyatakan tuntas apabila lolos uji pelacakan setpoint sekaligus uji penolakan gangguan beban tanpa menjenuhkan aktuator secara berlebihan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dokumentasi minimal: <code>[K_p, K_i, K_d, N, T_s, u_min, u_maks, %OS, t_s, error_tunak]</code>.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dokumentasi mencatat <code>Kp=1.5, Ti=10s, Td=0, Ts=0.2s, %OS=2.5%, ts=28s</code> pada suhu $100\,^\circ$C beserta toleransi beban normal. Latihan: mengapa uji gangguan beban wajib dilakukan selain uji perubahan setpoint? Jawaban: karena banyak mesin industri berjalan hampir sepanjang hari pada setpoint tetap dan hanya terganggu oleh perubahan beban.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas audit mutu ISO 9001.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok penalaan sebelum membahas jebakan implementasi nyata (Bab 8-10). Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak mencatat nilai akhir parameter dan periode sampling $T_s$ sehingga sulit direproduksi.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 8: Saturasi Aktuator, Integrator Windup, dan Anti-Windup</h2></summary>
+<p><strong>Catatan:</strong> Bab 8 memfokuskan pembahasan pada saturasi aktuator, integrator windup, dan anti-windup sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>8.A Fenomena integrator windup dan mengapa menyebabkan overshoot besar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 8.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memahami bagaimana nilai akumulator integral terus membengkak saat aktuator sudah mentok di batas 0% atau 100%.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Saturasi fisik aktuator: motor 12 V tidak bisa mengeluarkan 25 V</li>
+    <li>Error tetap positif lama selama pemanasan awal/lonjakan besar</li>
+    <li>Suku I terisi nilai raksasa yang tidak terpakai oleh aktuator</li>
+    <li>Akibat: pemanas tetap menyala 100% jauh setelah melewati setpoint</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integrator windup terjadi karena umpan balik menjadi putus secara efektif selama aktuator jenuh; kontroler terus menumpuk error tanpa sadar bahwa keluaran fisiknya sudah mentok di batas maksimum.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat $u_{\text{raw}} > u_{\text{maks}}$, kelebihan $e_{\text{sat}} = u_{\text{raw}} - u_{\text{maks}}$ memicu keterlambatan keluar dari saturasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tungku dipanaskan dari $25\,^\circ$C ke $200\,^\circ$C; pemanas mentok 100% selama 5 menit sementara akumulator integral menumpuk hingga nilainya $400\%$. Saat suhu mencapai $200\,^\circ$C, error baru jadi nol tetapi pemanas tetap terkunci di 100% hingga suhu melambung jauh ke $235\,^\circ$C sebelum integral sempat terkuras kembali negatif! Latihan: mengapa aksi P murni tidak pernah mengalami windup? Jawaban: karena P tidak punya memori akumulator sehingga nilainya langsung nol begitu error nol.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas saturasi kecepatan (rate limit) aktuator.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi masalah nomor 1 dalam implementasi PID nyata. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan perintah <code>clamp(u, 0, 100)</code> hanya di keluaran akhir tanpa menghentikan atau mengoreksi akumulator integral.</p>
+</details>
+<details>
+<summary><h3>8.B Anti-windup metode clamping (conditional integration)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 8.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghentikan penjumlahan integral secara cerdas hanya ketika keluaran sudah jenuh dan error masih mendorong makin dalam ke arah jenuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat pembekuan: output jenuh DAN tanda <code>error</code> sama dengan tanda saturasi</li>
+    <li>Keunggulan: sangat ringan dan mudah ditulis dalam 3 baris kode</li>
+    <li>Kelemahan kecil: agak lambat saat setpoint diganti ke arah berlawanan ketika penuh</li>
+    <li>Pengujian transisi keluar dari saturasi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Conditional integration (clamping) membekukan pembaruan integral tepat saat perintah sudah mentok dan error masih mencoba mendorong lebih jauh, tetapi tetap mengizinkan integral bergerak turun begitu error berubah tanda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Update integral hanya jika <code>(not saturated) or (sign(e) != sign(u_raw - u_sat))</code>.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pemanas mentok di $100\%$ dan suhu masih di bawah target ($e > 0$): integral dibekukan. Begitu suhu sedikit melewati target ($e < 0$), tanda error berlawanan arah saturasi sehingga integral segera diizinkan turun kembali. Latihan: mengapa membekukan integral secara mutlak hanya dengan <code>if (u == 100) skip</code> bisa menyebabkan macet permanen? Jawaban: karena saat suhu melewati target, integral tidak boleh dibekukan agar bisa melepaskan daya pemanas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas model anti-windup berbasis observer.</p>
+  <h4>Keterkaitan</h4>
+  <p>Metode paling populer untuk mikrokontroler. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghentikan update integral saat output jenuh tanpa memeriksa apakah error sudah berbalik tanda.</p>
+</details>
+<details>
+<summary><h3>8.C Anti-windup metode back-calculation (tracking)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 8.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyalurkan balik selisih antara keluaran tak-terbatas ($u_{\text{raw}}$) dan keluaran tersaturasi ($u_{\text{sat}}$) untuk menguras integral secara mulus.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sinyal koreksi: $e_s = u_{\text{sat}} - u_{\text{raw}}$</li>
+    <li>Konstanta waktu pelacakan $T_t$ (umumnya $T_t = \sqrt{T_i T_d}$ untuk PID, atau $T_t \approx T_i$ untuk PI)</li>
+    <li>Persamaan: $\dot{I} = K_i e + \frac{1}{T_t}(u_{\text{sat}} - u_{\text{raw}})$</li>
+    <li>Keunggulan bekerja mulus bahkan saat gangguan eksternal atau override manual</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Back-calculation secara aktif menarik nilai akumulator integral menuju batas fisik yang benar melalui umpan balik proporsional terhadap besar kelebihan saturasi $u_{\text{sat}} - u_{\text{raw}}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$I[k] = I[k-1] + T_s \big(K_i e[k] + \frac{1}{T_t}(u_{\text{sat}} - u_{\text{raw}})\big)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: saat $u_{\text{raw}} = 140\%$ dan batas fisik $u_{\text{sat}} = 100\%$, selisih $-40\%$ dikalikan $1/T_t$ terus menekan integral agar cepat kembali wajar sehingga pemanas turun dari 100% tepat saat mendekati target. Latihan: apa yang terjadi jika $T_t$ dipilih terlalu kecil mendekati $0$? Jawaban: umpan balik terlalu agresif sehingga nilai integral berfluktuasi akibat noise pada suku D.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sintesis anti-windup LMI modern.</p>
+  <h4>Keterkaitan</h4>
+  <p>Standar kontrol industri untuk loop multi-aktuator dan override. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda $(u_{\text{raw}} - u_{\text{sat}})$ yang justru memperparah windup menjadi ledakan tak terhingga.</p>
+</details>
+<details>
+<summary><h3>8.D Pembatasan akumulator integral dan skala aman</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 8.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menambahkan pengaman sederhana batas atas-bawah khusus untuk suku integral $[I_{\text{min}}, I_{\text{maks}}]$.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penetapan $I_{\text{maks}} \le u_{\text{maks}}$ dan $I_{\text{min}} \ge u_{\text{min}}$</li>
+    <li>Penggunaan tipe <code>float</code> atau <code>double</code> tanpa risiko overflow integer</li>
+    <li>Pencegahan pembagian nol saat <code>Ti == 0</code></li>
+    <li>Kombinasi batas keras integral dengan back-calculation</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selain anti-windup dinamis, membatasi nilai absolut akumulator integral di dalam rentang kerja aktuator bertindak sebagai jaring pengaman terakhir terhadap kondisi anomali.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jaring pengaman: <code>I = clamp(I, u_min, u_max)</code>.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada pengendali pemanas 0-100%, nilai integral tidak pernah boleh menyimpan lebih dari $100\%$ atau kurang dari $0\%$ (karena pemanas tidak bisa mendinginkan aktif). Latihan: mengapa <code>I_min = 0</code> penting pada pemanas satu arah (tanpa pendingin)? Jawaban: agar suhu yang terlalu tinggi sesaat tidak menumpuk nilai integral negatif besar yang menghambat pemanas saat suhu kembali turun.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas proteksi hardware sekering termal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 8.B dan Bab 8.C. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan <code>I_min = -100</code> pada aktuator pemanas searah yang hanya bekerja pada rentang $0\text{--}100\%$.</p>
+</details>
+<details>
+<summary><h3>8.E Perbandingan visual respons dengan dan tanpa anti-windup</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 8.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan perbedaan nyata kedua skenario pada satu uji pemanasan besar dari suhu ruang ke setpoint.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji tanpa anti-windup: overshoot tinggi dan settling lama</li>
+    <li>Uji dengan clamping: pemulihan cepat tepat saat mendekati target</li>
+    <li>Uji dengan back-calculation: transisi keluar saturasi halus</li>
+    <li>Indikator verifikasi: grafik <code>I_term</code> tidak pernah melampaui <code>u_maks</code></li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mengamati plot terpisah dari <code>P_term</code>, <code>I_term</code>, <code>D_term</code>, dan <code>u_sat</code> adalah cara tercepat membuktikan bahwa anti-windup benar-benar berfungsi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kriteria lulus uji: pada lonjakan setpoint 50% rentang, <code>I_term</code> tetap berada di pita wajar $[u_{\text{min}}, u_{\text{maks}}]$ dan tidak ada ekor overshoot berkepanjangan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: penambahan clamping pada tungku memangkas overshoot lonjakan besar dari $+35\,^\circ$C menjadi hanya $+3\,^\circ$C dan mempercepat waktu tenang lebih dari setengahnya. Latihan: komponen log mana yang paling membantu mendiagnosis apakah overshoot disebabkan oleh windup atau oleh $K_p$ terlalu besar? Jawaban: plot nilai <code>I_term</code> terhadap waktu tepat saat PV melewati setpoint.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pengujian otomasi CI.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok anti-windup sebelum masuk ke fitur praktis industri (Bab 9). Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya merekam grafik PV tanpa mencatat kontribusi <code>P</code>, <code>I</code>, dan <code>D</code> terpisah saat melakukan debugging.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 9: Fitur Industri: Setpoint Weighting, Bumpless Transfer, dan Deadband</h2></summary>
+<p><strong>Catatan:</strong> Bab 9 memfokuskan pembahasan pada fitur industri: setpoint weighting, bumpless transfer, dan deadband sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>9.A Setpoint weighting ($b$ dan $c$) untuk meredam lonjakan respons target</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 9.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memisahkan respons penolakan gangguan dari respons perubahan setpoint menggunakan dua derajat kebebasan (2-DOF PID).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Struktur 2-DOF PID dengan bobot $b \in [0, 1]$ pada P dan $c \in [0, 1]$ pada D</li>
+    <li>Memilih $c = 0$ (derivative-on-measurement) untuk menghindari tendangan derivatif</li>
+    <li>Memilih $b < 1$ guna menekan overshoot saat setpoint berubah mendadak</li>
+    <li>Keterkaitan bobot $b$ dengan metode penalaan SIMC</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setpoint weighting memberi fleksibilitas agar kontroler tetap tangkas menolak gangguan beban tanpa mengayunkan keluaran secara berlebihan setiap kali operator mengubah nilai target.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$u(t) = K_p(b r - y) + K_i \int (r - y)\,dt + K_d \frac{d}{dt}(c r - y)$. Jika $b = 1, c = 1$ kembali ke PID standar 1-DOF.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan $K_p = 3$, $b = 0,5$, $c = 0$, kenaikan setpoint mendadak $\Delta r = +10$ hanya menghasilkan lonjakan proporsional $3 \times 0,5 \times 10 = 15$ (setengah dari $30$ bila $b = 1$). Latihan: gangguan beban memengaruhi $y$ atau $r$? Jawaban: memengaruhi $y$, sehingga penolakan gangguan tetap menggunakan $K_p$ penuh.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas gain scheduling multi-titik (lihat Bab 13).</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi anti-windup Bab 8 dan filter derivatif Bab 4. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan nilai $K_p$ terlalu kecil demi meredam overshoot setpoint, padahal cukup menurunkan bobot $b$.</p>
+</details>
+<details>
+<summary><h3>9.B Bumpless transfer saat berpindah mode Manual ke Otomatis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 9.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mencegah hentakan aktuator ketika operator mengembalikan kendali dari mode manual ke mode PID otomatis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengapa lonjakan output terjadi saat pindah ke Auto bila integral masih menyimpan nilai lama</li>
+    <li>Rumus inisialisasi integral: $I = u_{\text{manual}} - P - D$</li>
+    <li>Penyelarasan tracking mode saat PID berada di status Manual</li>
+    <li>Uji verifikasi transisi mulus di panel HMI/PLC</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bumpless transfer menjamin keluaran kontroler PID tepat sama dengan keluaran manual sesaat sebelum perpindahan mode, sehingga aktuator tidak melompat kasar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada mode Manual: $I(k) \leftarrow u_{\text{manual}}(k) - K_p(b r(k) - y(k)) - D(k)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada mode manual, bukaan katup $u_{\text{manual}} = 45\%$, $P = 5\%$, $D = 0\%$. Sesaat sebelum pindah ke Auto, integral diinisialisasi ke $I = 45 - 5 - 0 = 40\%$. Latihan: apa yang terjadi jika pada kondisi tersebut $I$ dibiarkan nol? Jawaban: katup langsung melompat turun dari $45\%$ ke $5\%$ (bump $-40\%$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas protokol komunikasi SCADA.</p>
+  <h4>Keterkaitan</h4>
+  <p>Wajib diimplementasikan bersama velocity form Bab 11. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mereset akumulator integral ke nol setiap kali operator menekan tombol Auto.</p>
+</details>
+<details>
+<summary><h3>9.C Deadband error dan pembatasan laju perubahan output (slew-rate limit)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 9.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melindungi katup mekanis, relai, dan kontaktor dari keausan akibat osilasi kecil maupun perintah mendadak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Deadband error: mengabaikan $|e| < e_{\text{db}}$ di sekitar setpoint</li>
+    <li>Risiko osilasi siklus batas (limit cycle) jika deadband terlalu lebar</li>
+    <li>Slew-rate limiter $|\Delta u| \le \Delta u_{\max}$ per siklus sampling</li>
+    <li>Pemilihan hysteresis untuk keluaran on-off/relai</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Deadband mencegah aktuator terus bergerak karena derau sensor mikro, sementara pembatas laju menjaga agar perubahan daya tidak merusak motor, pemanas, atau katup pneumatik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Deadband: $e_{\text{eff}} = 0$ jika $|e| \le e_{\text{db}}$. Slew limit: $u_k = u_{k-1} + \text{clip}(u^*_k - u_{k-1}, -\Delta u_{\max}, +\Delta u_{\max})$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: termokopel memiliki noise $\pm 0,2\,^\circ$C. Memasang deadband $\pm 0,3\,^\circ$C mencegah SSR berbunyi terus di sekitar titik tunak. Latihan: bila katup hanya boleh bergerak maksimal $2\%$ per detik dan $T_s = 0,1$ s, berapa $\Delta u_{\max}$? Jawaban: $0,2\%$ per siklus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas model gesekan statis Stribeck secara rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjang keawetan aktuator di studi kasus Bab 14-15. Rujukan: Nise (2019), Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai deadband lebar untuk menyembunyikan masalah penalaan $K_p$ yang terlalu agresif.</p>
+</details>
+<details>
+<summary><h3>9.D Batas keluaran (clamping) dan pengamanan fail-safe sensor putus</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 9.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merancang logika pengaman bila sensor terlepas, bernilai NaN, atau keluar rentang pengukuran fisik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Deteksi wire-break (misal arus 4-20 mA turun di bawah $3,6$ mA)</li>
+    <li>Peralihan otomatis ke mode aman (fail-safe output, misal pemanas 0%)</li>
+    <li>Mencegah propagasi nilai <code>NaN</code>/<code>Inf</code> ke dalam akumulator integral</li>
+    <li>Alarm diagnostik dan prosedur pemulihan manual operator</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kontroler PID di lapangan harus tahan terhadap kegagalan perangkat keras; jika sensor putus, PID tidak boleh menafsirkan suhu $0\,^\circ$C lalu memanaskan tungku pada daya $100\%$ tanpa henti.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika <code>not isfinite(PV)</code> atau <code>PV < PV_min_fault</code>: set <code>mode = FAULT</code>, <code>u = u_safe</code>, bekukan <code>I</code>.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sensor PT100 putus sehingga pembacaan melompat ke $999\,^\circ$C atau $-200\,^\circ$C. Rutin fail-safe langsung mematikan kontaktor pemanas (<code>u_safe = 0%</code>) dan menyalakan alarm. Latihan: mengapa pemeriksaan <code>isnan()</code> penting pada kode float C? Jawaban: satu nilai <code>NaN</code> akan meracuni variabel integral selamanya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup standar keselamatan fungsional SIL/IEC 61508.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi implementasi perangkat lunak Bab 11. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membatasi nilai <code>u</code> di akhir fungsi PID tanpa memeriksa validitas pembacaan <code>PV</code>.</p>
+</details>
+<details>
+<summary><h3>9.E Penanganan asimetri pemanas-pendingin (split-range) dan kompensasi bias</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 9.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengendalikan proses yang memiliki dua aktuator berbeda arah atau membutuhkan nilai bias nominal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Output bipolar $u \in [-100\%, +100\%]$ untuk pemanas (+) dan pendingin (-)</li>
+    <li>Pemisahan rentang (split-range) dengan pita mati kecil di sekitar nol</li>
+    <li>Nilai bias (feedforward manual $u_0$) saat $K_i = 0$ atau saat startup</li>
+    <li>Penyetelan penguatan berbeda bila daya pemanas dan pendingin tidak simetris</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Banyak proses termal memakai elemen pemanas listrik dan kipas/pendingin terpisah sehingga kontroler harus memetakan satu sinyal PID menjadi dua perintah aktuator yang tidak saling melawan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk $u > u_{\text{db}}$: pemanas $= u$, pendingin $= 0$. Untuk $u < -u_{\text{db}}$: pemanas $= 0$, pendingin $= |u|$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada reaktor jaket air, saat $u = +30\%$ katup uap dibuka $30\%$ dan katup air dingin ditutup penuh ($0\%$). Saat $u = -20\%$, katup uap $0\%$ dan air dingin $20\%$. Latihan: apa akibatnya jika pemanas dan pendingin sama-sama aktif pada $u = 0$? Jawaban: pemborosan energi dan osilasi di sekitar nol.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas katup tiga arah hidraulik khusus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berlanjut ke arsitektur lanjutan Bab 12. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak memberi jeda mati kecil di sekitar nol sehingga pemanas dan pendingin bertarung terus-menerus.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 10: Diskretisasi PID: Euler, Backward Difference, dan Tustin</h2></summary>
+<p><strong>Catatan:</strong> Bab 10 memfokuskan pembahasan pada diskretisasi pid: euler, backward difference, dan tustin sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>10.A Pemilihan periode sampling $T_s$ berdasarkan dinamika plant</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 10.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menentukan frekuensi eksekusi loop PID agar kinerja setara kontroler kontinu tanpa memboroskan CPU.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan praktis: $f_s = 10$ hingga $20$ kali bandwidth loop tertutup</li>
+    <li>Kaitan $T_s$ dengan konstanta waktu $\tau$ dan waktu tunda $L$</li>
+    <li>Risiko $T_s$ terlalu lambat (keterlambatan fasa tambahan $T_s/2$)</li>
+    <li>Risiko $T_s$ terlalu cepat (resolusi derivatif buruk dan noise teramplifikasi)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kontroler digital membaca sensor dan memperbarui aktuator secara periodik setiap $T_s$ detik; periode sampling yang tepat menyeimbangkan kestabilan fasa dan ketelitian numerik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan awal: $0,05\tau \le T_s \le 0,1\tau$ (atau minimal $T_s \le 0,1 L$ bila waktu tunda dominan).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: motor DC dengan konstanta waktu mekanik $\tau = 0,2$ s sebaiknya disampel pada $T_s = 0,01$ s ($100$ Hz) hingga $0,02$ s ($50$ Hz). Latihan: jika sebuah oven lambat memiliki $\tau = 300$ s, apakah perlu disampel pada $1000$ Hz? Jawaban: tidak; $T_s = 1$ s hingga $5$ s sudah sangat memadai.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teori aliasing filter anti-aliasing orde tinggi secara mendalam.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar bagi seluruh diskretisasi Bab 10 dan kode C Bab 11. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai <code>delay()</code> variabel atau sampling tidak teratur di loop utama mikrokontroler.</p>
+</details>
+<details>
+<summary><h3>10.B Aproksimasi integral: forward Euler, backward Euler, dan trapesium (Tustin)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 10.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengubah suku integral kontinu menjadi persamaan beda yang stabil dan akurat pada sistem digital.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Forward Euler: $I_k = I_{k-1} + K_i T_s e_{k-1}$</li>
+    <li>Backward Euler: $I_k = I_{k-1} + K_i T_s e_k$</li>
+    <li>Trapesium (Tustin): $I_k = I_{k-1} + K_i \frac{T_s}{2}(e_k + e_{k-1})$</li>
+    <li>Perbandingan akurasi dan kestabilan numerik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aproksimasi Tustin (bilinear) memiliki galat pemotongan lebih kecil dan memetakan bidang-s stabil tepat ke dalam lingkaran satuan bidang-z sehingga paling banyak direkomendasikan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tustin: $I(k) = I(k-1) + \frac{K_i T_s}{2}[e(k) + e(k-1)]$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk $K_i = 0,5$, $T_s = 0,1$ s, $e_{k-1} = 2$, $e_k = 4$, nilai kenaikan integral Tustin adalah $0,5 \times 0,05 \times (2+4) = 0,15$. Latihan: bandingkan dengan backward Euler! Jawaban: $0,5 \times 0,1 \times 4 = 0,20$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas metode integrasi Runge-Kutta.</p>
+  <h4>Keterkaitan</h4>
+  <p>Langsung dipakai pada struktur kode Bab 11. Rujukan: Ogata (2010), Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan koefisien integral dengan $T_s$, sehingga nilai integral bergantung pada kecepatan CPU.</p>
+</details>
+<details>
+<summary><h3>10.C Diskretisasi derivatif terfilter (Tustin dan backward difference)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 10.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghasilkan suku derivatif diskrit yang selalu stabil secara numerik dan tahan derau sensor.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Derivatif murni $\frac{y_k - y_{k-1}}{T_s}$ sangat rentan lonjakan noise</li>
+    <li>Backward difference pada filter $\frac{K_d s}{1 + T_f s}$</li>
+    <li>Bentuk Tustin untuk filter derivatif orde-1</li>
+    <li>Kestabilan koefisien rekursif $a = \frac{T_f}{T_f + T_s}$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diskretisasi derivatif harus selalu menyertakan filter lolos-rendah dengan konstanta waktu $T_f = T_d / N$ (umumnya $N = 8\text{--}20$) agar pole digital berada di dalam lingkaran satuan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Backward difference (derivative-on-measurement): $D_k = \frac{T_f}{T_f + T_s} D_{k-1} - \frac{K_d}{T_f + T_s}(y_k - y_{k-1})$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila $T_d = 0,5$ s, $N = 10$ ($T_f = 0,05$ s), $T_s = 0,01$ s, $K_d = 1,0$, maka $D_k = \frac{0,05}{0,06} D_{k-1} - \frac{1,0}{0,06}(y_k - y_{k-1}) \approx 0,833 D_{k-1} - 16,67(y_k - y_{k-1})$. Latihan: apa yang terjadi jika $T_f = 0$? Jawaban: kembali menjadi beda mundur tanpa filter yang sangat berisik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas filter notch digital untuk resonansi mekanis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan konsep Bab 4.B dalam bentuk kode siap pakai. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai <code>Tustin</code> dengan $T_f < T_s / 2$ tanpa memeriksa osilasi kutub negatif $z \approx -1$.</p>
+</details>
+<details>
+<summary><h3>10.D Menjaga waktu sampling deterministik menggunakan timer interrupt</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 10.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memastikan jeda antar siklus PID tetap seragam (jitter rendah) agar hitungan integral dan derivatif akurat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bahaya jitter pada loop utama berbasis polling</li>
+    <li>Pola arsitektur ISR timer menetapkan flag dan loop utama mengeksekusi PID</li>
+    <li>Alternatif RTOS periodic task (<code>vTaskDelayUntil</code>)</li>
+    <li>Pengukuran aktual <code>dt</code> dan batas pengaman jika terjadi overrun</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kualitas pengendalian digital bergantung pada keseragaman $T_s$; jika $T_s$ berubah-ubah karena komunikasi UART atau layar LCD, aksi D akan melonjak liar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ukur selisih timer perangkat keras: $T_{s,\text{aktual}} = (t_k - t_{k-1})$; aktifkan flag overrun bila $T_{s,\text{aktual}} > 1,2 T_{s,\text{target}}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jika mikrokontroler STM32 menjalankan PID $100$ Hz dari interrupt TIM6 ($10$ ms), fungsi PID tidak boleh memanggil <code>printf</code> blocking di dalam ISR. Latihan: mengapa <code>vTaskDelayUntil</code> lebih baik daripada <code>vTaskDelay</code>? Jawaban: <code>vTaskDelayUntil</code> menjaga jadwal periodik tetap tanpa tergeser durasi eksekusi tugas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas konfigurasi register timer spesifik satu seri chip.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terhubung langsung dengan implementasi C Bab 11. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai <code>HAL_Delay(10)</code> di akhir <code>while(1)</code> sehingga waktu eksekusi PID menambah panjang periode aktual.</p>
+</details>
+<details>
+<summary><h3>10.E Efek kuantisasi ADC/PWM dan presisi bilangan (float vs fixed-point)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 10.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menganalisis bagaimana resolusi sensor dan aktuator membatasi kinerja loop PID digital.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lebar langkah kuantisasi $q = V_{\text{ref}} / 2^n$ pada ADC</li>
+    <li>Amplifikasi noise kuantisasi oleh suku derivatif $K_d / T_s$</li>
+    <li>Kelebihan <code>float</code> (IEEE-754 32-bit) vs <code>double</code> vs <code>fixed-point</code></li>
+    <li>Kapan <code>fixed-point</code> masih diperlukan pada MCU tanpa FPU</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sensor beresolusi rendah (misal 8-bit atau 10-bit) menghasilkan tangga diskrit kecil yang bila dibagi $T_s$ kecil akan memicu hentakan tajam pada sinyal derivatif.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Galat kuantisasi RMS $\approx q / \sqrt{12}$. Lonjakan D akibat 1 LSB $= K_d \cdot q / T_s$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ADC 10-bit dengan rentang $0\text{--}100\,^\circ$C memiliki $q \approx 0,1\,^\circ$C. Jika $T_s = 0,01$ s dan $K_d = 0,5$, perubahan 1 LSB menghasilkan lonjakan $D = 0,5 \times 0,1 / 0,01 = 5\%$ pada daya pemanas. Latihan: bagaimana meredam lonjakan ini? Jawaban: perbesar $T_s$ sesuai dinamika termal atau tambahkan filter $T_f$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas arsitektur DSP SIMD.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup landasan numerik sebelum menulis kode di Bab 11. Rujukan: Ogata (2010), Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan <code>int16_t</code> untuk akumulator integral tanpa memeriksa risiko overflow tanda (wrap-around).</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 11: Implementasi Kode PID: Positional Form dan Velocity Form</h2></summary>
+<p><strong>Catatan:</strong> Bab 11 memfokuskan pembahasan pada implementasi kode pid: positional form dan velocity form sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>11.A Bentuk posisional (positional form) lengkap dengan anti-windup</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 11.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menulis struktur data dan fungsi C/Python bersih untuk PID posisional standar industri.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Variabel state: <code>integrator</code>, <code>prev_meas</code>, <code>prev_deriv</code>, <code>prev_error</code></li>
+    <li>Urutan eksekusi: hitung <code>P</code>, <code>D</code> (filtered, derivative-on-measurement), <code>I</code> (Tustin)</li>
+    <li>Penerapan clamping & back-calculation anti-windup</li>
+    <li>Pengembalian nilai output terbatas <code>[u_min, u_max]</code></li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>PID posisional menghitung langsung nilai absolut perintah aktuator $u(k)$ dan mudah dipahami serta di-debug menggunakan log grafik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pseudokode: <code>u_unsat = P + I + D; u = clamp(u_unsat, u_min, u_max); I += Kb <em> Ts </em> (u - u_unsat);</code>.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: <code>typedef struct { float kp, ki, kd, tf, kb, ts, umin, umax, I, prev_y, D; } PID_t;</code>. Dengan satu struct per loop, kode yang sama dapat melayani banyak zona suhu sekaligus tanpa variabel global bertabrakan. Latihan: mengapa variabel state wajib diinisialisasi ke nol saat startup? Jawaban: memori stack/heap tidak terinisialisasi berisi angka acak.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pustaka pihak ketiga CMSIS-DSP.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi template dasar studi kasus Bab 14 dan 15. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan variabel <code>prev_error</code> atau <code>integrator</code> sebagai <code>static</code> di dalam fungsi sehingga tidak bisa dipakai ulang untuk dua motor.</p>
+</details>
+<details>
+<summary><h3>11.B Bentuk inkremental (velocity form) untuk aktuator berintegrator</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 11.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menulis persamaan beda $\Delta u(k)$ yang secara alami tahan terhadap windup dan mempermudah bumpless transfer.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Derivasi $\Delta u(k) = u(k) - u(k-1)$ dari PID posisional</li>
+    <li>Keunggulan alami: tidak membutuhkan akumulator integral terpisah</li>
+    <li>Penggunaan ideal untuk motor stepper, katup bermotor, dan sistem dengan batas laju</li>
+    <li>Batasan: tidak bisa bekerja murni sebagai P-only tanpa bias eksternal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Velocity form hanya menghitung selisih perubahan keluaran per siklus sehingga keluaran cukup dijumlahkan dan dibatasi langsung pada posisi akhir aktuator.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\Delta u_k = K_p(e_k - e_{k-1}) + K_i T_s e_k + \frac{K_d}{T_s}(e_k - 2e_{k-1} + e_{k-2})$; lalu $u_k = \text{clamp}(u_{k-1} + \Delta u_k, u_{\min}, u_{\max})$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jika aktuator sudah jenuh di $u_{k-1} = 100\%$ dan $\Delta u_k = +2\%$, clamping menjaga $u_k = 100\%$ tanpa ada akumulator integral yang terus membengkak. Latihan: apa yang terjadi begitu $e_k$ berubah negatif? Jawaban: $\Delta u_k$ segera negatif dan $u_k$ langsung turun dari $100\%$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup versi velocity form dengan filter derivatif orde-2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Alternatif langsung dari bentuk posisional Bab 11.A. Rujukan: Ogata (2010), Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan perintah <code>clamp</code> pada <code>du</code> saja tetapi lupa membatasi total <code>u</code>.</p>
+</details>
+<details>
+<summary><h3>11.C Uji unit (unit test) dan verifikasi kode sebelum dihubungkan ke perangkat keras</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 11.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membangun skenario uji otomatis pada PC agar bug tanda, pembagian nol, atau overflow tertangkap sebelum merusak mesin.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji respons langkah P-only ($K_i = K_d = 0$)</li>
+    <li>Uji ramp error untuk memverifikasi laju kenaikan integral</li>
+    <li>Uji saturasi dan pemulihan anti-windup (windup recovery test)</li>
+    <li>Uji perlindungan <code>NaN</code>, pembagian <code>Ts = 0</code>, dan transisi Manual-Auto</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menghubungkan kode PID baru langsung ke pemanas kilowatt atau motor berdaya tinggi berisiko merusak alat jika terdapat bug tanda atau konversi satuan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Skenario wajib: (1) <code>e = +10</code>, cek <code>u = Kp<em>10</code>; (2) <code>Ts = 0.1, e = +1</code> selama 10 langkah, cek <code>I = Ki</em>1.0</code>; (3) tahan <code>u > umax</code>, lalu balik <code>e = -1</code>, cek waktu keluar saturasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada uji unit Python, jika simulasi <code>pid.step(sp=10, y=10)</code> dengan <code>prev_y=10</code> tidak menghasilkan <code>u = I</code>, artinya ada bias atau error tanda pada suku derivatif. Latihan: mengapa uji <code>sp</code> loncat mendadak saat <code>Ki = 0, Kp = 0, Kd > 0</code> penting? Jawaban: untuk memastikan derivative-on-measurement bekerja (<code>D</code> harus tetap nol!).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas Hardware-in-the-Loop (HIL) berkecepatan tinggi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjamin kualitas implementasi pada Bab 14 dan 15. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan uji simulasi di PC dan langsung menyalakan aktuator penuh saat debugging pertama.</p>
+</details>
+<details>
+<summary><h3>11.D Pencatatan data (data logging) dan visualisasi real-time</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 11.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merekam sinyal penting ($SP, PV, P, I, D, u_{\text{unsat}}, u$) untuk diagnosis akurat di lapangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Format CSV/serial ringan berstempel waktu (<code>t, sp, pv, p, i, d, u</code>) tanpa memblokir loop</li>
+    <li>Menghindari bottleneck baudrate UART pada $f_s$ tinggi</li>
+    <li>Plot terpisah komponen $P, I, D$ untuk melihat siapa pemicu osilasi</li>
+    <li>Indikator cepat: jika $I$ dan $u$ berlawanan arah, curigai windup/noise</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menala PID tanpa grafik bagaikan mengemudi dengan mata tertutup; memisahkan kontribusi $P, I,$ dan $D$ pada log membuat sumber masalah terlihat dalam hitungan detik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Trafik serial minimal: jika $1$ baris CSV berukuran $40$ byte dan dikirim $20$ Hz, butuh $800$ B/s ($\ge 9600$ bps; disarankan $115200$ bps).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari log terlihat $P = +5\%$, $I = +35\%$, namun $D$ berosilasi liar $\pm 40\%$. Tanpa grafik, orang mungkin menyalahkan $K_p$; padahal masalah utamanya adalah $K_d$ dan kurangnya filter. Latihan: mengapa pengiriman log lebih baik dilakukan dengan DMA atau ring buffer? Jawaban: agar fungsi PID tidak tertunda menunggu transmisi UART selesai.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas protokol telemetri MQTT/InfluxDB.</p>
+  <h4>Keterkaitan</h4>
+  <p>Alat bantu utama diagnostik Bab 13. Rujukan: Nise (2019), Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mencetak <code>PV</code> dan <code>SP</code> tanpa mencetak komponen <code>P</code>, <code>I</code>, <code>D</code>, dan <code>u</code>.</p>
+</details>
+<details>
+<summary><h3>11.E Daftar periksa integrasi antarmuka sensor dan aktuator</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 11.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memvalidasi skala satuan, orientasi aktuator, dan frekuensi PWM sebelum menutup umpan balik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji gerak manual pada $10\%, 25\%, 50\%$ untuk memastikan arah respons benar</li>
+    <li>Kalibrasi titik nol (offset) dan penguatan sensor terhadap alat ukur rujukan</li>
+    <li>Pemilihan frekuensi PWM yang tepat bagi driver motor atau SSR</li>
+    <li>Pemeriksaan isolasi listrik agar noise daya tidak masuk ke sinyal analog sensor</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian besar kegagalan komisioning PID bukan berasal dari rumus kontroler, melainkan dari kabel sensor terbalik, skala ADC keliru, atau grounding bising.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur 3 langkah: (1) pastikan <code>PV</code> naik saat sensor dipanaskan/motor diputar tangan; (2) pastikan aktuator merespons positif saat <code>u</code> manual dinaikkan; (3) baru aktifkan mode Auto.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada driver motor DC 12 V, jika kabel encoder fase A dan B terbalik, pembacaan kecepatan bernilai negatif saat motor maju sehingga loop tertutup langsung mendorong motor ke kecepatan maksimum. Latihan: bagaimana mengecek ini dalam 5 detik? Jawaban: jalankan mode manual <code>u = +20%</code> dan periksa apakah tanda <code>PV</code> positif.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup desain PCB EMC/EMI.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani kode Bab 11 ke studi kasus Bab 14-15. Rujukan: Nise (2019), Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyalakan mode Auto tanpa melakukan uji manual singkat terlebih dahulu.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 12: Arsitektur Lanjutan Berbasis PID: Cascade, Feedforward, dan Gain Scheduling</h2></summary>
+<p><strong>Catatan:</strong> Bab 12 memfokuskan pembahasan pada arsitektur lanjutan berbasis pid: cascade, feedforward, dan gain scheduling sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>12.A Kontrol kaskade (cascade control) dua lup bersarang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 12.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mempercepat penolakan gangguan lokal dengan memasang lup dalam (cepat) di dalam lup luar (lambat).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Struktur master (lup luar, misal suhu produk) dan slave (lup dalam, misal suhu pemanas/arus motor)</li>
+    <li>Syarat mutlak: dinamika lup dalam minimal $3$ hingga $5$ kali lebih cepat dari lup luar</li>
+    <li>Urutan penalaan: selalu tala lup dalam sampai stabil dahulu, baru lup luar</li>
+    <li>Penerapan umum pada motor DC (arus $\rightarrow$ kecepatan $\rightarrow$ posisi)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kontrol kaskade meredam gangguan yang terjadi dekat aktuator (seperti fluktuasi tegangan listrik atau tekanan uap) sebelum gangguan tersebut sempat mengacaukan variabel utama proses.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$r_{\text{slave}}(t) = u_{\text{master}}(t)$; $u_{\text{aktual}}(t) = u_{\text{slave}}(t)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada pengendali posisi lengan robot, lup arus/torsi berjalan pada $10$ kHz, lup kecepatan $1$ kHz, dan lup posisi $200$ Hz. Gangguan gesekan atau fluktuasi tegangan baterai langsung diselesaikan oleh lup dalam. Latihan: bolehkah lup luar ditala lebih agresif sebelum lup dalam stabil? Jawaban: tidak, karena lup luar akan menganggap ketidakstabilan lup dalam sebagai bagian dari plant.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas arsitektur MPC multi-variabel.</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan untuk meningkatkan studi kasus Bab 14-15. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjadikan kedua lup memiliki kecepatan serupa sehingga keduanya saling berosilasi (hunting).</p>
+</details>
+<details>
+<summary><h3>12.B Kombinasi PID dengan feedforward untuk gangguan terukur</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 12.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memperbaiki respons terhadap perubahan beban yang dapat diukur sebelum error sempat membesar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip feedforward: $u = u_{\text{FB}} + u_{\text{FF}}$</li>
+    <li>Keunggulan: memperbaiki respons tanpa mengubah kutub kestabilan lup tertutup</li>
+    <li>Kebutuhan model terbalik sederhana $G_{\text{FF}} \approx -G_d / G_p$</li>
+    <li>Contoh klasik: kompensasi laju aliran masuk pada pemanas air kontinu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Umpan balik (PID) bersifat reaktif karena menunggu error muncul terlebih dahulu; menambahkan feedforward membuat sistem bersifat proaktif terhadap perubahan target maupun gangguan terukur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Feedforward statis: $u_{\text{FF}} = K_{\text{FF}} \cdot d(t)$ atau $K_{\text{FF,sp}} \cdot r(t)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada motor DC, untuk memutar poros dengan kecepatan $\omega$, feedforward sederhana $u_{\text{FF}} = k_v \omega_{\text{ref}}$ langsung memberi tegangan kira-kira yang diperlukan; PID tinggal mengoreksi selisih kecil akibat gesekan dan beban. Latihan: mengapa feedforward murni tanpa PID jarang dipakai? Jawaban: karena kesalahan model sekecil apa pun akan meninggalkan offset permanen.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas model adaptif real-time.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi setpoint weighting Bab 9.A. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang penguatan feedforward terlalu besar sehingga sistem selalu melewati target (overshoot).</p>
+</details>
+<details>
+<summary><h3>12.C Gain scheduling untuk plant nonlinier lintas titik operasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 12.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyesuaikan parameter $(K_p, T_i, T_d)$ secara halus ketika dinamika proses berubah menurut suhu, kecepatan, atau bukaan katup.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi variabel penjadwal (scheduling variable, misal laju aliran atau sudut lengan)</li>
+    <li>Pemetaan tabel parameter per zona operasi dengan interpolasi linier</li>
+    <li>Mencegah lonjakan saat perpindahan tabel (bumpless parameter scheduling)</li>
+    <li>Contoh: reaktor kimia, drone multi-ketinggian, katup air nonlinier</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu set parameter PID sering kali optimal hanya di sekitar satu titik operasi; gain scheduling menjembatani perubahan penguatan dan waktu tunda di seluruh rentang kerja mesin.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Interpolasi linier antara titik $(x_1, K_1)$ dan $(x_2, K_2)$: $K(x) = K_1 + \frac{x - x_1}{x_2 - x_1}(K_2 - K_1)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada tungku yang berubah dari $50\,^\circ$C hingga $400\,^\circ$C, kehilangan panas radiasi naik tajam di suhu tinggi sehingga dibutuhkan penguatan lebih besar. Dengan gain scheduling 3 zona ($50, 200, 400\,^\circ$C), waktu stabil merata di semua suhu. Latihan: mengapa perpindahan parameter harus diinterpolasi bukan melompat diskrit? Jawaban: lompatan mendadak $K_p$ memicu hentakan output aktuator.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teori stabilitas LPV (Linear Parameter-Varying) formal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan batasan FOPDT Bab 5. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai variabel yang cepat berubah dan berisik sebagai variabel penjadwal tanpa memfilternya dulu.</p>
+</details>
+<details>
+<summary><h3>12.D Kontrol rasio dan override/selector control di industri</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 12.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memilih sinyal kendali teraman secara otomatis ketika dua sasaran operasi harus dipenuhi bersamaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prinsip override selector: memilih <code>min(u1, u2)</code> atau <code>max(u1, u2)</code></li>
+    <li>Menghindari windup pada kontroler yang sedang tidak terpilih (tracking/external reset)</li>
+    <li>Konsep kontrol rasio bahan bakar-udara pada pembakaran</li>
+    <li>Skenario proteksi suhu/tekanan berlebih tanpa mematikan sistem</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada banyak instalasi industri, kontroler utama mengatur laju produksi, sementara kontroler kedua siap mengambil alih lewat pemilih minimum/maksimum jika batas keselamatan hampir terlampaui.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selector: $u = \min(u_{\text{produksi}}, u_{\text{batas}})$; kedua kontroler menggunakan <code>u</code> aktual untuk anti-windup back-calculation.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pompa menjaga debit air $50$ L/menit, tetapi bila tekanan pipa melewati $4$ bar, kontroler tekanan mengambil alih melalui <code>min()</code> untuk mencegah pipa pecah. Latihan: apa yang terjadi pada integral kontroler yang sedang kalah bila tidak diberi tracking? Jawaban: mengalami windup berat dan terlambat kembali mengambil alih.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas koordinasi plantwide penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan kembali back-calculation Bab 8. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan umpan balik status <code>u_terpilih</code> ke kontroler yang sedang tidak aktif.</p>
+</details>
+<details>
+<summary><h3>12.E Kapan PID cukup dan kapan harus beralih ke LQR atau MPC</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 12.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengambil keputusan rekayasa rasional berdasarkan kompleksitas interaksi multi-variabel dan batasan sistem.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kekuatan PID: sederhana, tahan banting, hanya 3 parameter inti</li>
+    <li>Tanda PID mulai kewalahan: interaksi kuat MIMO, waktu tunda jauh lebih besar dari $\tau$, kendala ketat</li>
+    <li>Pengenalan singkat Smith Predictor untuk waktu tunda besar ($L > \tau$)</li>
+    <li>Pengenalan singkat LQR dan MPC sebagai langkah lanjutan pasca buku ini</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lebih dari $90\%$ lup kendali industri cukup diselesaikan dengan PID yang ditala baik beserta anti-windup dan feedforward; arsitektur lebih rumit hanya layak jika manfaatnya melebihi biaya pemodelan dan pemeliharaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Indikator waktu tunda dominan: rasio $L / \tau > 1$ menandakan PID standar mulai lambat dan layak mempertimbangkan Smith Predictor atau kontrol prediktif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: suhu ruangan atau kecepatan motor DC tunggal cukup diselesaikan dengan PID ($1$ input, $1$ output). Sebaliknya, pendaratan roket atau kolom distilasi multi-keluaran berinteraksi kuat lebih sesuai memakai LQR/MPC. Latihan: jika sebuah pemanas berosilasi karena kabel sensor longgar, apakah mengganti PID ke MPC akan memperbaiki masalah? Jawaban: tidak; perbaiki perangkat keras terlebih dahulu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengajarkan penurunan matematis persamaan Riccati LQR atau optimasi QP pada MPC.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup cakupan arsitektur lanjutan sebelum masuk ke diagnostik Bab 13. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan kontroler kompleks pada sistem SISO sederhana yang belum selesai diidentifikasi dengan benar.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 13: Diagnostik Gangguan Lapangan dan Daftar Periksa Komisioning</h2></summary>
+<p><strong>Catatan:</strong> Bab 13 memfokuskan pembahasan pada diagnostik gangguan lapangan dan daftar periksa komisioning sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>13.A Pohon keputusan diagnosis gejala osilasi pada lup PID</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 13.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan penyebab osilasi akibat salah tala, noise sensor, gesekan katup, atau gangguan periodik eksternal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Osilasi cepat bergerigi: biasanya $K_d$ terlalu tinggi atau kurang filter $T_f$</li>
+    <li>Osilasi sinusoidal sedang: $K_p$ terlalu besar atau $T_i$ terlalu kecil</li>
+    <li>Osilasi lambat berbentuk gergaji: gesekan statis (stiction) pada katup atau deadband terlalu lebar</li>
+    <li>Osilasi yang hilang saat pindah ke mode Manual: masalah berada di dalam kontroler/loop</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji pemutusan loop (berpindah sebentar ke Manual) adalah langkah pertama paling cepat untuk memastikan apakah osilasi diciptakan oleh PID itu sendiri atau berasal dari gangguan luar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan uji cepat: Manual tenang & Auto berosilasi $\Rightarrow$ masalah internal lup (tuning/stiction). Manual tetap berosilasi $\Rightarrow$ gangguan eksternal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: suhu reaktor berosilasi dengan periode $20$ menit. Saat dipindah ke Manual, suhu langsung datar dalam $5$ menit. Artinya PID perlu ditala ulang (kemungkinan $T_i$ terlalu kecil atau katup macet). Latihan: jika output <code>u</code> bergerak halus tetapi <code>PV</code> tetap diam lalu melompat tiba-tiba, apa penyebab paling mungkin? Jawaban: gesekan statis (stiction) atau backlash mekanis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teknik analisis spektral FFT lintas pabrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memanfaatkan log grafik Bab 11.D. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengecilkan $K_p$ tanpa membedakan apakah osilasi berasal dari gangguan beban atau stiction.</p>
+</details>
+<details>
+<summary><h3>13.B Mengatasi respons terlalu lambat atau offset yang tidak kunjung hilang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 13.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memeriksa akar masalah respons lamban maupun offset permanen secara sistematis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Periksa apakah aktuator sudah mentok di batas saturasi ($u = 100\%$)</li>
+    <li>Periksa apakah $K_i$ terlalu kecil ($T_i$ terlalu besar) atau dimatikan</li>
+    <li>Periksa apakah ada deadband berlebihan atau bias termal besar</li>
+    <li>Periksa apakah sinyal <code>u</code> tertahan oleh slew-rate limiter</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika kontroler sudah memerintahkan $100\%$ tetapi <code>PV</code> tetap gagal mencapai <code>SP</code>, masalahnya adalah kekurangan kapasitas aktuator, bukan kelemahan algoritma PID.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Checklist offset: (1) cek saturasi aktuator; (2) cek nilai <code>I</code> bergerak; (3) cek <code>SP - PV</code> melampaui deadband; (4) cek arah tanda error.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pemanas 200 W dipasang di tangki air 50 liter terbuka. Walaupun PID memacu daya $100\%$, suhu tertahan di $65\,^\circ$C padahal $SP = 80\,^\circ$C. Mengubah $K_p, K_i, K_d$ tidak akan menaikkan suhu. Latihan: tindakan apa yang benar? Jawaban: tambah daya pemanas atau perbaiki insulasi tangki.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perhitungan daya elemen pemanas termodinamika secara rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan langsung dengan studi kasus pemanas Bab 14. Rujukan: Nise (2019), Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan $K_i$ drastis saat aktuator sudah mentok di $100\%$, yang hanya memperparah windup.</p>
+</details>
+<details>
+<summary><h3>13.C Mengatasi lonjakan tajam saat perubahan setpoint atau gangguan mendadak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 13.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memilih kombinasi penyesuaian paling tepat untuk memotong overshoot dan hentakan awal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Periksa keberadaan derivative kick (pastikan derivative-on-measurement)</li>
+    <li>Periksa efek integrator windup saat transien awal</li>
+    <li>Kurangi setpoint weight $b$ (misal ke $0,5$) bila lonjakan hanya terjadi saat perubahan SP</li>
+    <li>Tambahkan pembatas laju perubahan target (setpoint ramping)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mengubah setpoint secara bertahap (ramp) sering kali menjadi solusi termudah dan paling aman di industri untuk menghindari lonjakan arus maupun tekanan tanpa mengorbankan ketangguhan penolakan gangguan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ramp target: $r_k = r_{k-1} + \text{clip}(SP - r_{k-1}, -\Delta r_{\max}, +\Delta r_{\max})$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tungku keramik diprogram naik $5\,^\circ$C/menit dari $30\,^\circ$C ke $500\,^\circ$C alih-alih langsung diberi step $+470\,^\circ$C. Tegangan termal berkurang drastis dan overshoot nyaris nol. Latihan: kapan <code>setpoint ramping</code> lebih tepat dibanding mengecilkan $K_p$? Jawaban: ketika kita tetap butuh penolakan gangguan yang sangat cepat saat proses sudah di target.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perancangan profil gerak S-curve penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 8 dan Bab 9.A. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengaktifkan filter $PV$ terlalu berat sehingga memperkenalkan lag fasa besar dan justru memicu overshoot.</p>
+</details>
+<details>
+<summary><h3>13.D Indeks kinerja kuantitatif: IAE, ISE, ITAE, dan metrik transien</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 13.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menilai apakah suatu setelan PID benar-benar lebih baik secara objektif daripada setelan sebelumnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Metrik waktu: rise time, settling time ($2\%$), overshoot (%), offset</li>
+    <li>Indeks integral error: IAE ($\int |e|\,dt$), ISE ($\int e^2\,dt$), ITAE ($\int t|e|\,dt$)</li>
+    <li>Metrik usaha kendali: Total Variation (TV) untuk mengukur keausan aktuator</li>
+    <li>Kompromi Pareto antara kecepatan respons dan kehalusan sinyal kendali</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Membandingkan dua setelan PID memakai angka objektif (bukan sekadar perasaan mata) memastikan perbaikan kecepatan tidak diam-diam merusak motor atau katup lewat usaha kendali yang kasar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{IAE} = \sum |e_k| T_s$; $\text{ITAE} = \sum t_k |e_k| T_s$; $\text{TV} = \sum |u_k - u_{k-1}|$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Setelan A menghasilkan $\text{IAE} = 12,4$ dengan $\text{TV} = 180$ (katup bergetar keras), sedangkan Setelan B menghasilkan $\text{IAE} = 13,1$ dengan $\text{TV} = 42$. Setelan B jauh lebih unggul untuk operasi tahunan. Latihan: indeks mana yang paling menghukum error yang bertahan lama? Jawaban: ITAE karena error dikalikan waktu $t$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas optimasi numerik multi-objektif otomatis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai untuk mengevaluasi hasil studi kasus Bab 14 dan 15. Rujukan: Nise (2019), Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengejar waktu naik tercepat sambil mengabaikan nilai TV dan batas saturasi aktuator.</p>
+</details>
+<details>
+<summary><h3>13.E Daftar periksa komisioning dan dokumentasi akhir serah terima</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 13.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun catatan parameter, batas aman, dan hasil uji agar mudah dipelihara oleh teknisi berikutnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Catat bentuk persamaan PID (paralel vs ISA) dan satuan tiap parameter</li>
+    <li>Simpan parameter akhir, nilai <code>Ts</code>, filter <code>Tf</code>, batas <code>u_min/u_max</code>, dan <code>b</code></li>
+    <li>Dokumentasikan kurva step test asli serta grafik respons saat komisioning</li>
+    <li>Tulis prosedur darurat untuk memindahkan sistem kembali ke mode Manual</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sistem kendali yang terdokumentasi rapi dapat dipulihkan dalam hitungan menit saat terjadi penggantian sensor atau pergantian teknisi, tanpa harus mengulang eksperimen dari nol.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Template arsip: <code>[Loop ID | Plant | Bentuk PID | Kp, Ti/Ki, Td/Kd, Tf | Ts | Batas u | Tanggal & Pelaksana]</code>.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: mencantumkan <code>Kp=2.5, Ki=0.2 s^-1, Kd=0.5 s, bentuk=PARALEL, Ts=0.05 s, Tf=0.05 s</code> menghindarkan teknisi berikutnya dari salah memasukkan <code>Ki</code> sebagai <code>Ti</code>. Latihan: mengapa mencantumkan tanggal dan suhu lingkungan saat uji penting? Jawaban: karena kinerja proses termal dapat berubah di musim atau beban produksi yang berbeda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas manajemen revisi PLC enterprise.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembaca masuk ke dua studi kasus nyata di Bab 14-15. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meninggalkan parameter akhir hanya di memori RAM perangkat tanpa dicatat atau disimpan permanen.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 14: Studi Kasus 1: Pengendali Suhu Pemanas (Thermal Plant)</h2></summary>
+<p><strong>Catatan:</strong> Bab 14 memfokuskan pembahasan pada studi kasus 1: pengendali suhu pemanas (thermal plant) sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>14.A Deskripsi fisik sistem pemanas, sensor termokopel, dan SSR</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 14.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memodelkan sistem termal laboratorium lengkap dengan batas daya, sensor, dan jeda transportasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ruang pemanas aluminium 500 g dengan elemen cartridge heater 120 W (12 V PWM/SSR)</li>
+    <li>Sensor PT100 atau termokopel tipe-K dengan pengondisi sinyal MAX31855</li>
+    <li>Penggerak Solid-State Relay (SSR) mode zero-cross berbasis time-proportioning PWM</li>
+    <li>Batas aman suhu maksimum 180 C dan fail-safe pemutusan daya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Plant termal bersifat lambat, selalu positif (hanya memanaskan aktif dan mendingin pasif ke udara ruang), serta memiliki waktu tunda nyata antara daya listrik dan pembacaan sensor.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Daya rata-rata: $P_{\text{avg}} = (u / 100\%) \cdot P_{\max}$, dengan $u \in [0\%, 100\%]$ dan suhu ambien $T_{\text{amb}} = 25\,^\circ$C.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada periode window SSR $T_w = 2$ s, perintah PID $u = 35\%$ berarti SSR menyala selama $0,70$ s dan mati selama $1,30$ s. Latihan: mengapa frekuensi PWM $20$ kHz tidak cocok untuk SSR zero-cross AC 50 Hz? Jawaban: satu setengah siklus AC saja berdurasi $10$ ms ($50$ Hz), sehingga SSR hanya bisa berubah kondisi setiap kelipatan $10$ ms.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perancangan mekanik tungku industri besar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan seluruh teori Bab 1-13 pada studi kasus pertama. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan relai mekanik biasa dengan siklus pensaklaran cepat yang membuatnya aus dalam beberapa hari.</p>
+</details>
+<details>
+<summary><h3>14.B Ekstraksi model FOPDT dari uji langkah terbuka pemanas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 14.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menurunkan nilai $K, \tau,$ dan $L$ dari data eksperimen step test pemanas secara langsung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Stabilkan suhu awal pada $u_0 = 10\%$ ($y_0 = 40\,^\circ$C)</li>
+    <li>Berikan langkah $\Delta u = +20\%$ hingga tunak baru $y_1 = 90\,^\circ$C</li>
+    <li>Catat $t_{28,3\%} = 28$ s dan $t_{63,2\%} = 68$ s</li>
+    <li>Hitung $K, \tau, L,$ serta rasio $L/\tau$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kurva reaksi pemanas nyata selalu memiliki keterlambatan awal ($L$) akibat perpindahan panas konduksi dari elemen pemanas menuju ujung sensor suhu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$K = (90 - 40)/20 = 2,5\,^\circ$C/%; $\tau = 1,5(68 - 28) = 60$ s; $L = 68 - 60 = 8$ s; $L/\tau = 0,133$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: karena rasio $L/\tau = 0,133 < 0,3$, proses ini sangat cocok dikendalikan dengan PID maupun PI menggunakan penalaan SIMC. Latihan: jika suhu awal $40\,^\circ$C dan target akhir $90\,^\circ$C, pada suhu berapa kita mencatat $t_{28,3\%}$ dan $t_{63,2\%}$? Jawaban: $40 + 0,283(50) = 54,15\,^\circ$C dan $40 + 0,632(50) = 71,6\,^\circ$C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas koreksi nonlinier radiasi Stefan-Boltzmann di atas 500 C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan metode dua titik Bab 5.B. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan waktu tunda $L = 8$ s sehingga menala $K_p$ terlalu agresif dan memicu overshoot termal.</p>
+</details>
+<details>
+<summary><h3>14.C Perhitungan parameter PID awal (SIMC vs Ziegler-Nichols)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 14.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan hasil penalaan lembut (SIMC) dengan agresif (Ziegler-Nichols) untuk pemanas yang sama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penalaan SIMC untuk PI dengan pilihan $\tau_c = L = 8$ s</li>
+    <li>Konversi parameter ISA ke bentuk paralel</li>
+    <li>Perbandingan terhadap nilai Ziegler-Nichols reaksi proses</li>
+    <li>Pemilihan periode sampling $T_s = 1$ s (cukup lambat dibanding $L = 8$ s)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk sistem pemanas yang pendinginannya hanya pasif, penalaan SIMC lebih aman daripada Ziegler-Nichols karena mencegah overshoot besar yang sulit diturunkan kembali.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>SIMC: $K_c = \frac{\tau}{K(\tau_c + L)} = \frac{60}{2,5(8 + 8)} = 1,5\,\%/^\circ$C; $T_i = \min(\tau, 4(\tau_c + L)) = \min(60, 64) = 60$ s.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dalam bentuk paralel, $K_p = 1,5$, $K_i = 1,5/60 = 0,025\,\%/(^\circ\text{C}\cdot\text{s})$. Sebagai pembanding, ZN open-loop menghasilkan $K_c = 0,9 \cdot 60 / (2,5 \cdot 8) = 2,7$ (hampir dua kali lebih agresif) dan $T_i = 3,33(8) = 26,6$ s. Latihan: mengapa ZN berisiko overshoot pada pemanas? Jawaban: ZN menargetkan quarter-amplitude decay ($\%OS \approx 25\%$ atau lebih).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas optimasi otomatis auto-tuning di mikrokontroler.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan rumus Bab 6 dan Bab 7. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai hasil ZN langsung pada pemanas produk sensitif panas tanpa mengecilkan $K_p$ terlebih dahulu.</p>
+</details>
+<details>
+<summary><h3>14.D Implementasi anti-windup, setpoint weighting, dan proteksi sensor</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 14.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melengkapi loop suhu dengan perlindungan praktis saat pemanasan awal (startup) dari suhu ruang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemanasan awal dari $25\,^\circ$C ke $120\,^\circ$C akan langsung membuat $u$ jenuh di $100\%$</li>
+    <li>Pengaktifan back-calculation anti-windup ($K_b = 1/T_i$ atau clamping)</li>
+    <li>Pemilihan $b = 0,7$ dan $c = 0$ (derivative-on-measurement)</li>
+    <li>Fail-safe <code>u = 0%</code> jika pembacaan sensor $< 0\,^\circ$C atau $> 200\,^\circ$C atau <code>NaN</code></li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat pemanas dinyalakan dari dingin, selisih suhu sangat besar sehingga PID selalu jenuh di $100\%$ selama puluhan detik; tanpa anti-windup, suhu pasti melambung jauh melewati target.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat <code>u_unsat > 100%</code> dan <code>e > 0</code>, hentikan penambahan akumulator integral (clamping) atau tarik mundur dengan $K_b \approx 1/T_i = 0,017\,\text{s}^{-1}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada pemanasan $25\,^\circ$C $\rightarrow 120\,^\circ$C tanpa anti-windup, integral menumpuk hingga $+80\%$ dan menyebabkan overshoot $+18\,^\circ$C. Dengan anti-windup aktif, overshoot turun menjadi $< 2\,^\circ$C. Latihan: mengapa kita perlu menunda aktifnya pendinginan pasif tidak tersedia? Jawaban: karena <code>u_min = 0%</code> tidak bisa bernilai negatif, suhu hanya turun akibat rugi panas ke udara.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kontrol PID pemanas-pendingin simultan (lihat Bab 9.E).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan Bab 8 dan Bab 9 secara nyata. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak memasang batas deteksi kabel termokopel putus saat pengujian tanpa pengawasan.</p>
+</details>
+<details>
+<summary><h3>14.E Evaluasi respons gangguan pintu terbuka dan ringkasan metrik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 14.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguji ketangguhan loop suhu ketika terjadi gangguan kehilangan panas mendadak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Simulasi/uji pembukaan pintu ruang pemanas selama $10$ detik</li>
+    <li>Pengukuran penurunan suhu maksimum (peak dip) dan waktu pulih</li>
+    <li>Perhitungan IAE dan Total Variation (TV) sebelum dan sesudah fine-tuning</li>
+    <li>Dokumentasi tabel akhir parameter siap pakai</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kualitas pengendali suhu yang baik tidak hanya dinilai saat pemanasan awal, tetapi terutama dari seberapa cepat ia memulihkan suhu ketika beban baru dimasukkan atau pintu dibuka.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Target kinerja: overshoot startup $\le 2\,^\circ$C, offset tunak $< 0,3\,^\circ$C, pemulihan gangguan $< 45$ s.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: saat pintu dibuka sehingga suhu anjlok $-6\,^\circ$C, kontroler menaikkan daya dari $28\%$ ke $42\%$ lalu pulih ke $120\,^\circ$C dalam $34$ s dengan $\text{IAE} = 112\,^\circ\text{C}\cdot\text{s}$. Latihan: jika waktu pulih masih terlalu lambat tetapi tidak ada osilasi, parameter mana yang boleh sedikit disesuaikan? Jawaban: kurangi $\tau_c$ sedikit (naikkan $K_p$ $15\text{--}20\%$) atau kecilkan $T_i$ perlahan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas analisis energi kWh jangka panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memakai metrik Bab 13.D. Rujukan: Nise (2019), Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menguji perubahan setpoint tanpa menguji gangguan beban nyata.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 15: Studi Kasus 2: Pengendali Kecepatan Motor DC dengan Encoder</h2></summary>
+<p><strong>Catatan:</strong> Bab 15 memfokuskan pembahasan pada studi kasus 2: pengendali kecepatan motor dc dengan encoder sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>15.A Deskripsi plant motor DC, driver H-bridge, dan quadrature encoder</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 15.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memetakan sistem elektromekanik berdinamika cepat yang dikendalikan dengan PWM beresolusi tinggi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Motor DC 12 V dengan encoder kuadratur $600$ PPR (4x decoding $= 2400$ hitungan/putaran)</li>
+    <li>Driver H-bridge PWM pada frekuensi $20$ kHz (di luar jangkauan dengar)</li>
+    <li>Pengukuran kecepatan $\omega$ melalui perhitungan pulsa per $T_s = 10$ ms</li>
+    <li>Batas aman arus dan tegangan suplai ($u \in [-100\%, +100\%]$)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Berbeda dari pemanas, motor DC memiliki dinamika sangat cepat (puluhan hingga ratusan milidetik), bersifat dua arah (bipolar), serta rentan terhadap derau kuantisasi kecepatan encoder.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kecepatan (RPM) $= \frac{\Delta \text{count}}{2400} \cdot \frac{60}{T_s}$. Pada $T_s = 0,01$ s, $1$ hitungan $= 2,5$ RPM.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jika dalam $10$ ms terbaca $40$ hitungan, kecepatan aktual adalah $(40/2400) \times (60/0,01) = 100$ RPM. Latihan: mengapa frekuensi PWM $20$ kHz dipilih untuk motor DC? Jawaban: agar arus kumparan mulus dan motor tidak mengeluarkan bunyi mendengung.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kontrol medan FOC untuk motor BLDC tiga fasa.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan Bab 10-11 pada plant cepat. Rujukan: Nise (2019), Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil nilai turunan posisi mentah pada $T_s = 1$ ms sehingga 1 pulsa memicu lonjakan noise raksasa.</p>
+</details>
+<details>
+<summary><h3>15.B Identifikasi konstanta motor ($K, \tau, L$) dan filter kecepatan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 15.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengukur penguatan kecepatan, konstanta waktu mekanik, serta merancang filter lolos-rendah untuk sinyal RPM.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji langkah manual dari PWM $20\%$ ke $40\%$ pada kondisi tanpa beban</li>
+    <li>Ekstraksi $K = 3,0$ RPM/%, $\tau = 0,18$ s, dan $L \approx 0,015$ s</li>
+    <li>Pemilihan filter ema ringan pada pembacaan RPM agar tetap responsif</li>
+    <li>Pemeriksaan zona mati gesekan (deadzone PWM minimum saat mulai bergerak)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Motor DC murah hampir selalu memiliki gesekan statis sehingga tidak mulai berputar sebelum duty cycle melampaui nilai ambang (misal $8\%$–$12\%$ PWM).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$y_f(k) = \alpha y(k) + (1 - \alpha) y_f(k-1)$, misal $\alpha = 0,4$ pada $T_s = 10$ ms ($\tau_f \approx 15$ ms).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan $\Delta u = 20\%$, kecepatan naik dari $60$ RPM ke $120$ RPM ($\Delta y = 60$ RPM), sehingga $K = 3,0$ RPM/%. Waktu $t_{28,3\%} = 0,075$ s dan $t_{63,2\%} = 0,195$ s memberi $\tau = 1,5(0,12) = 0,18$ s dan $L = 0,015$ s. Latihan: mengapa filter kecepatan tidak boleh terlalu berat ($\alpha = 0,02$)? Jawaban: karena menambah keterlambatan fasa besar yang memperburuk margin kestabilan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas estimasi kecepatan berbasis observer Luenberger.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan Bab 5.B dan Bab 10.E. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan deadzone gesekan awal sehingga integral harus menumpuk lama sebelum poros mulai berputar.</p>
+</details>
+<details>
+<summary><h3>15.C Penalaan PI + Feedforward untuk kecepatan motor DC</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 15.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggabungkan kompensasi feedforward linier dengan kontroler PI yang responsif dan mulus.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengapa PI + Feedforward sering lebih unggul daripada PID penuh untuk kecepatan motor</li>
+    <li>Feedforward kecepatan: $u_{\text{FF}} = \omega_{\text{ref}} / K$</li>
+    <li>Penalaan PI SIMC dengan $\tau_c = 0,08$ s</li>
+    <li>Kompensasi tanda deadzone $u_{\text{dz}} \cdot \text{sign}(\omega_{\text{ref}})$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Feedforward langsung menempatkan tegangan di dekat nilai kerja yang dibutuhkan, sehingga PI cukup mengoreksi perubahan beban gesekan dan fluktuasi tegangan baterai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$u_{\text{FF}} = \frac{\omega_{\text{ref}}}{3,0}$; $K_p = \frac{\tau}{K(\tau_c + L)} = \frac{0,18}{3,0(0,08 + 0,015)} \approx 0,63\,\%/\text{RPM}$; $T_i = \min(0,18, 4(0,095)) = 0,18$ s.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk target $150$ RPM, feedforward langsung memberi $u_{\text{FF}} = 50\%$ pada siklus pertama; PI tinggal menambahkan koreksi kecil bila ada beban tambahan. Latihan: berapa $K_i$ paralel dari nilai $K_p = 0,63$ dan $T_i = 0,18$ s? Jawaban: $K_i = 0,63 / 0,18 = 3,5\,\%/(\text{RPM}\cdot\text{s})$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas lup arus kaskade dengan sensor shunt.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan feedforward Bab 12.B dan SIMC Bab 7.A. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa suku derivatif besar pada sinyal encoder beresolusi rendah sehingga motor bergetar kasar.</p>
+</details>
+<details>
+<summary><h3>15.D Implementasi loop 100 Hz berbasis timer interrupt dan anti-windup</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 15.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun struktur eksekusi waktu nyata yang deterministik pada mikrokontroler.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Timer interrupt 100 Hz ($T_s = 0,01$ s) untuk baca delta encoder dan hitung PI</li>
+    <li>Batas PWM <code>[-100%, +100%]</code> dengan pemetaan arah <code>DIR</code> dan magnitude <code>PWM</code></li>
+    <li>Anti-windup back-calculation untuk mencegah overshoot saat pengereman mendadak</li>
+    <li>Setpoint ramping saat perubahan arah (maju ke mundur) guna melindungi driver</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Membalik target dari $+200$ RPM ke $-200$ RPM secara mendadak dapat menarik arus lonjakan tinggi yang memicu proteksi driver; pembatasan laju target menjaga umur H-bridge.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Limit perubahan target: $|\Delta r| \le 10$ RPM per siklus $10$ ms ($1000$ RPM/detik).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: perubahan target $+200 \rightarrow -200$ RPM dieksekusi bertahap selama $0,4$ s alih-alih $0$ s, menjaga arus puncak aman di bawah batas $5$ A. Latihan: mengapa perhitungan PID tidak boleh diletakkan bersamaan dengan update layar OLED di satu loop blocking? Jawaban: komunikasi I2C OLED dapat mengganggu ketepatan $T_s = 10$ ms.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kode driver HAL spesifik vendor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Bab 10.D dan Bab 11.A. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan perubahan tanda <code>DIR</code> tanpa menurunkan PWM atau ramping saat motor berputar cepat.</p>
+</details>
+<details>
+<summary><h3>15.E Uji gangguan beban mendadak dan validasi akurasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 15.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguji ketahanan kecepatan motor saat poros diberi beban gesekan atau torsi mendadak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji step setpoint $0 \rightarrow 150$ RPM dan $150 \rightarrow 80$ RPM</li>
+    <li>Uji gangguan beban singkat pada poros selama $0,5$ detik</li>
+    <li>Pemeriksaan pemulihan kecepatan tanpa overshoot berlebihan</li>
+    <li>Pencatatan metrik rise time, settling time, droop maksimum, dan TV</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji beban singkat langsung memperlihatkan kekuatan aksi integral (yang menaikkan duty cycle secara otomatis) dan efektivitas anti-windup saat beban dilepas kembali.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Target kinerja: rise time $< 0,25$ s, overshoot $< 5\%$, droop beban pulih $< 0,3$ s, offset tunak $< 2$ RPM.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: saat beban mendadak ditambahkan, kecepatan turun sementara $18$ RPM lalu pulih ke $150$ RPM dalam $0,22$ s sementara duty cycle naik dari $50\%$ ke $64\%$. Ketika beban dilepas, anti-windup memastikan kecepatan tidak melonjak melewati $156$ RPM. Latihan: jika kecepatan terus-menerus $10$ RPM di bawah target saat beban berat, apa yang pertama diperiksa? Jawaban: periksa apakah PWM sudah mentok di $100\%$ atau suplai daya turun (voltage sag).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pengujian termal jangka panjang lilitan motor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memakai metrik Bab 13.D. Rujukan: Nise (2019), Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menguji motor hanya tanpa beban di meja lalu berharap hasil identik saat terpasang pada roda robot berat.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 16: Ringkasan Lintas Metode dan Panduan Memilih Strategi Penalaan</h2></summary>
+<p><strong>Catatan:</strong> Bab 16 memfokuskan pembahasan pada ringkasan lintas metode dan panduan memilih strategi penalaan sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>16.A Matriks pemilihan metode penalaan berdasarkan sifat proses</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 16.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan Ziegler-Nichols, Cohen-Coon, SIMC, dan Relay Autotuning pada satu tabel keputusan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kapan memakai SIMC/IMC (pilihan awal paling aman untuk mayoritas proses)</li>
+    <li>Kapan memakai Ziegler-Nichols (perbandingan cepat atau plant toleran overshoot)</li>
+    <li>Kapan memakai Cohen-Coon (rasio waktu tunda $L/\tau$ sedang hingga besar)</li>
+    <li>Kapan memakai Relay Autotuning (tidak ingin atau sulit melakukan step test terbuka)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak ada satu aturan penalaan yang terbaik untuk segala kondisi; memilih metode sesuai sifat plant dan toleransi overshoot menghemat jam kerja komisioning.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Panduan cepat: $L/\tau < 0,3 \rightarrow$ SIMC/PI; $0,3 \le L/\tau \le 1 \rightarrow$ SIMC PID atau Cohen-Coon; proses berisiko $\rightarrow$ Relay Autotuning + Tyreus-Luyben.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk ruang inkubator yang tidak boleh melebihi $+1\,^\circ$C dari target, SIMC dengan $\tau_c = 1,5 L$ dipilih alih-alih ZN. Latihan: jika sebuah mesin sudah berjalan stabil dan hanya butuh sedikit perbaikan tanpa mematikan produksi, uji apa yang lebih aman? Jawaban: relay autotuning beramplitudo kecil di sekitar titik kerja.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas algoritma optimasi genetika atau machine learning.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan seluruh Bab 5-7. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan satu rumus penalaan klasik secara membabi buta pada proses berwaktu tunda dominan.</p>
+</details>
+<details>
+<summary><h3>16.B Aturan praktis fine-tuning 3 langkah di lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 16.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyesuaikan parameter PID secara aman ketika respons awal belum memenuhi target.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah 1: bereskan noise dan sinyal D (turunkan $K_d$ atau perbesar $T_f$)</li>
+    <li>Langkah 2: atur ketegasan P dan redaman (overshoot vs rise time)</li>
+    <li>Langkah 3: percepat atau perlambat penghapusan offset lewat $T_i$</li>
+    <li>Prinsip emas: ubah satu parameter sekali waktu sebesar $20\text{--}30\%$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mengubah dua atau tiga parameter sekaligus membuat kita kehilangan jejak sebab-akibat ketika respons membaik atau memburuk.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Siklus: catat log $\rightarrow$ identifikasi 1 gejala utama $\rightarrow$ ubah 1 parameter $\pm 25\%$ $\rightarrow$ ulangi uji langkah yang sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: respons memiliki overshoot $15\%$ namun tidak berisik dan waktu naik sudah cepat. Cukup turunkan $K_p$ sekitar $20\%$ (atau naikkan $T_i$ $25\%$) sambil menyimpan nilai lama sebagai cadangan. Latihan: mengapa mengubah $K_d$ dan $K_p$ bersamaan menyulitkan analisis? Jawaban: jika overshoot turun, kita tidak tahu apakah karena penurunan $K_p$ atau kenaikan $K_d$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas metode autotuning adaptif terus-menerus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pohon keputusan Bab 13.A. Rujukan: Nise (2019), Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah parameter PID secara drastis (misal $10\times$) dalam satu langkah percobaan.</p>
+</details>
+<details>
+<summary><h3>16.C Mengenali batas fisik sebelum menyalahkan algoritma PID</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 16.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan keterbatasan perangkat keras dari kesalahan matematis kontroler.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas laju/daya aktuator (saturasi, slew rate)</li>
+    <li>Batas waktu tunda transportasi murni ($L$)</li>
+    <li>Batas resolusi dan keterlambatan sensor</li>
+    <li>Pengaruh nonlinieritas mekanis (backlash, stiction, deadzone)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak ada algoritma kendali di dunia yang bisa menghilangkan waktu tunda fisik $L$ atau membuat pemanas 100 W mampu menyaingi pemanas 1000 W.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan fundamental: waktu naik terbaik yang aman untuk loop tertutup selalu dibatasi bawah oleh waktu tunda $L$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sensor suhu dipasang 30 cm di hilir pipa pemanas sehingga $L = 12$ s. Menuntut settling time $5$ s secara fisik mustahil; solusi sebenarnya adalah memindahkan sensor lebih dekat ke elemen pemanas. Latihan: jika aktuator sudah 100% tetapi suhu tetap kurang, apa solusinya? Jawaban: perbesar kapasitas aktuator atau kurangi beban panas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas hukum Bode integral secara matematis penuh (lihat Buku 73).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menautkan kembali Buku 74 ke Buku 73. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghabiskan waktu berjam-jam menala PID pada instalasi mekanik yang sensor atau katupnya bermasalah.</p>
+</details>
+<details>
+<summary><h3>16.D Tabel konversi cepat bentuk PID dan satuan lintas perangkat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 16.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memudahkan perpindahan parameter antara buku teks, PLC industri, dan kode C/Python.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konversi ISA ($K_p, T_i, T_d$) ke paralel ($K_p, K_i, K_d$)</li>
+    <li>Konversi proportional band ($PB\%$) ke $K_p = 100/PB$</li>
+    <li>Konversi reset rate (repeats/min) ke $T_i$ (detik)</li>
+    <li>Konversi menit ke detik pada pengendali suhu komersial</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan konversi satuan (menit vs detik, atau $PB\%$ vs $K_p$) merupakan salah satu penyebab paling umum kegagalan komisioning PID saat memindahkan parameter antar merek perangkat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$K_p = 100 / PB$; $T_i\,(\text{s}) = 60 / (\text{repeats/min})$; $K_i = K_p / T_i$; $K_d = K_p T_d$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pengendali suhu komersial menampilkan <code>PB = 20%</code>, <code>Ti = 2 min</code>, <code>Td = 0,5 min</code>. Dalam bentuk paralel per detik: $K_p = 100/20 = 5$, $T_i = 120$ s, $K_i = 5/120 \approx 0,0417\,\text{s}^{-1}$, $T_d = 30$ s, $K_d = 5 \times 30 = 150$ s. Latihan: jika <code>Ti = 0</code> di menu PLC, apakah artinya integral tercepat atau mati? Jawaban: wajib cek manual vendor; pada banyak PLC angka 0 berarti integral dimatikan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencantumkan daftar register Modbus spesifik merek.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 1.B. Rujukan: Ogata (2010), Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan angka $T_i$ dalam satuan menit langsung ke dalam kode C yang menggunakan $T_s$ dalam detik.</p>
+</details>
+<details>
+<summary><h3>16.E Peta jembatan ke materi kendali lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 16.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bagaimana pemahaman PID praktis mempersiapkan pembaca menuju metode kendali modern.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dari PID ke domain frekuensi (Buku 73) untuk membuktikan margin kestabilan</li>
+    <li>Dari PID ke desain kompensator lead-lag dan root locus</li>
+    <li>Dari PID SISO ke state-space LQR dan pengamat (observer)</li>
+    <li>Dari PID ke MPC untuk sistem multi-variabel berkendala ketat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>PID bukan sekadar pengantar menuju metode modern, melainkan fondasi intuisi rekayasa kendali yang tetap dipakai bahkan sebagai pembanding dasar bagi sistem otonom modern.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jalur belajar: Pemodelan & Root Locus $\rightarrow$ Bode/Nyquist (Buku 73) $\rightarrow$ PID Praktis (Buku 74) $\rightarrow$ State-Space/LQR/MPC.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: seorang insinyur yang mahir anti-windup, filter derivatif, dan feedforward akan jauh lebih cepat memahami arsitektur pengatur pesawat nirawak atau kendaraan listrik. Latihan: fitur PID mana yang paling dekat dengan gagasan optimasi prediktif? Jawaban: kombinasi feedforward model terbalik dan setpoint ramping.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kurikulum pascasarjana kontrol adaptif/robust.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup sintesis teori sebelum latihan mandiri Bab 17-18. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap PID tidak lagi relevan karena kemunculan AI dan kontrol modern.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 17: Bank Soal dan Latihan Terpadu PID</h2></summary>
+<p><strong>Catatan:</strong> Bab 17 memfokuskan pembahasan pada bank soal dan latihan terpadu pid sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>17.A Latihan konversi bentuk PID, PB%, dan satuan waktu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 17.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melatih ketelitian aritmetika konversi antar format kontroler tanpa salah skala.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Soal konversi ISA ke paralel dan sebaliknya</li>
+    <li>Soal konversi proportional band ($PB = 12,5\%$) ke $K_p$</li>
+    <li>Soal konversi reset rate ($0,5$ repeats/min) ke $T_i$ (detik) dan $K_i$</li>
+    <li>Soal pembacaan tanda error untuk aksi direct vs reverse</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketelitian konversi satuan adalah keterampilan dasar wajib sebelum memasukkan satu angka pun ke PLC atau kode mikrokontroler.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan $K_p = 100/PB$, $K_i = K_p/T_i$, dan $K_d = K_p T_d$ secara konsisten.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: diberikan <code>PB = 25%</code>, <code>reset = 3 repeats/min</code>, <code>Td = 0,2 min</code>. Hitung $K_p, K_i, K_d$ dalam satuan detik! Jawaban: $K_p = 100/25 = 4$; $T_i = 60/3 = 20$ s sehingga $K_i = 4/20 = 0,2\,\text{s}^{-1}$; $T_d = 12$ s sehingga $K_d = 4 \times 12 = 48$ s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup bentuk seri interacting pada soal tingkat dasar ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji pemahaman Bab 1 dan Bab 16.D. Rujukan: Ogata (2010), Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur satuan menit dan detik dalam satu perhitungan $K_i$.</p>
+</details>
+<details>
+<summary><h3>17.B Latihan ekstraksi FOPDT dan perhitungan penalaan lengkap</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 17.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melatih alur penuh dari data kurva reaksi hingga memperoleh parameter PID awal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Diberikan data step test tangki air: $u: 30\% \rightarrow 40\%$, $y: 50\,^\circ$C $\rightarrow 70\,^\circ$C</li>
+    <li>Data waktu: $t_{28,3\%} = 18$ s, $t_{63,2\%} = 38$ s</li>
+    <li>Hitung $K, \tau, L$ dengan metode dua titik</li>
+    <li>Hitung PI menggunakan SIMC ($\tau_c = L$) dan bandingkan dengan ZN open-loop</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Latihan ini meniru tugas nyata seorang insinyur proses saat pertama kali menerima log CSV dari sebuah tangki pemanas baru.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\tau = 1,5(t_2 - t_1)$, $L = t_2 - \tau$, lalu substitusikan ke rumus SIMC dan ZN.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh (penyelesaian): $K = (70-50)/10 = 2,0\,^\circ$C/%, $\tau = 1,5(38-18) = 30$ s, $L = 38 - 30 = 8$ s. SIMC ($\tau_c = 8$ s): $K_c = 30 / (2,0 \cdot 16) = 0,9375\,\%/^\circ$C, $T_i = \min(30, 64) = 30$ s. ZN open-loop (PI): $K_c = 0,9 \cdot 30 / (2,0 \cdot 8) = 1,6875$, $T_i = 3,33(8) = 26,64$ s. Latihan lanjutan: hitung $K_i$ paralel SIMC! Jawaban: $0,9375/30 = 0,03125$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyertakan derau pengukuran besar pada data sintetis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji pemahaman Bab 5, Bab 6, dan Bab 7. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan $t_1$ dan $t_2$ dari suhu mutlak ($^\circ$C) bukan dari kenaikan $\Delta y$.</p>
+</details>
+<details>
+<summary><h3>17.C Latihan diskretisasi Tustin dan perhitungan manual 3 siklus</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 17.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memastikan pembaca benar-benar memahami pembaruan state di dalam kode PID digital.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Diberikan $K_p = 2, K_i = 1, K_d = 0,5, T_f = 0,1, T_s = 0,1$ s</li>
+    <li>Barisan error dan pengukuran untuk $k = 0, 1, 2$</li>
+    <li>Hitung nilai $P, I, D,$ dan $u$ secara berurutan pada tiap siklus</li>
+    <li>Verifikasi apakah output melewati batas saturasi $[0, 10]$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menghitung 3 siklus pertama dengan tangan adalah cara paling ampuh untuk menemukan bug indeks atau kesalahan tanda saat menulis kode PID pertama kali.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan Tustin untuk $I$ dan backward difference terfilter (derivative-on-measurement) untuk $D$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan $e_0 = 1, e_1 = 2$ dan $I_0 = 0$, kenaikan integral siklus $k=1$ (Tustin) adalah $K_i \frac{T_s}{2}(e_1 + e_0) = 1 \times 0,05 \times (2+1) = 0,15$. Bila $y_0 = 0, y_1 = 0,2$, $D_1 = 0,5(0) - \frac{0,5}{0,2}(0,2) = -0,5$. Latihan: hitung $P_1$ dan total $u_1$! Jawaban: $P_1 = 4,0$; $u_1 = 4,0 + 0,15 - 0,5 = 3,65$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup implementasi assembly fixed-point.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji pemahaman Bab 10 dan Bab 11. Rujukan: Ogata (2010), Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memperbarui <code>prev_y</code> dan <code>prev_e</code> di akhir setiap siklus perhitungan.</p>
+</details>
+<details>
+<summary><h3>17.D Latihan perhitungan back-calculation anti-windup dan bumpless transfer</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 17.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melatih perhitungan stabilisasi akumulator integral pada kondisi batas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Diberikan <code>u_min = 0, u_max = 100</code>, <code>P = 70, I_lama = 50, D = 0</code></li>
+    <li>Hitung <code>u_unsat</code>, <code>u</code>, dan koreksi <code>Kb <em> Ts </em> (u - u_unsat)</code> dengan $K_b = 1, T_s = 0,1$ s</li>
+    <li>Hitung nilai inisialisasi <code>I</code> untuk bumpless transfer bila <code>u_manual = 40, P = 12, D = -2</code></li>
+    <li>Evaluasi dampak anti-windup pada siklus berikutnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan menghitung langsung nilai selisih saturasi $(u - u_{\text{unsat}})$, pembaca melihat dengan jelas bagaimana integral ditarik kembali agar tidak membengkak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Back-calculation: $I_{\text{baru}} = I_{\text{lama}} + K_b T_s (u - u_{\text{unsat}})$. Bumpless: $I = u_{\text{manual}} - P - D$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: <code>u_unsat = 70 + 50 + 0 = 120</code>, sehingga <code>u = 100</code> dan <code>u - u_unsat = -20</code>. Koreksi anti-windup $= 1 \times 0,1 \times (-20) = -2$, sehingga <code>I_baru = 48</code> (berkurang alih-alih naik). Latihan: hitung <code>I</code> untuk bumpless transfer! Jawaban: <code>I = 40 - 12 - (-2) = 30</code>.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas anti-windup untuk struktur multi-variabel MIMO.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji pemahaman Bab 8 dan Bab 9.B. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda pada <code>(u - u_unsat)</code> menjadi <code>(u_unsat - u)</code> sehingga integral justru makin membengkak.</p>
+</details>
+<details>
+<summary><h3>17.E Latihan diagnosis studi kasus gangguan dari tabel gejala</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 17.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melatih pengambilan keputusan cepat saat menghadapi masalah lup PID nyata.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Skenario 1: suhu terus berosilasi lambat namun tenang saat Manual</li>
+    <li>Skenario 2: output <code>u = 100%</code> terus tetapi suhu kurang $15\,^\circ$C dari target</li>
+    <li>Skenario 3: aktuator bergetar cepat di frekuensi tinggi saat $K_d$ dinaikkan</li>
+    <li>Skenario 4: lonjakan tajam terjadi tepat saat operator mengganti $SP$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mampu membaca gejala dengan cepat dan menyarankan satu langkah koreksi paling aman membedakan praktisi berpengalaman dari pemula.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Peta gejala: osilasi di Auto $\rightarrow$ kurangi gain/perbesar $T_i$ atau cek stiction; <code>u=100%</code> kurang panas $\rightarrow$ daya kurang; getar tinggi $\rightarrow$ filter $D$; lonjakan SP $\rightarrow$ turunkan $b$ atau $c=0$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada Skenario 4, log menunjukkan <code>P</code> dan <code>D</code> sama-sama melonjak tepat di detik perubahan setpoint. Akar masalahnya adalah <code>derivative kick</code> ($c = 1$) dan <code>b = 1</code>. Latihan: perbaikan dua baris apa yang paling cepat? Jawaban: ubah derivatif menjadi derivative-on-measurement ($c = 0$) dan turunkan setpoint weight $b$ ke $0,5\text{--}0,7$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas diagnosis kerusakan perangkat keras tingkat komponen elektronika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji pemahaman Bab 13 secara menyeluruh. Rujukan: Nise (2019), Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalahkan kode program untuk kasus Skenario 2 ketika kapasitas daya fisik tidak mencukupi.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 18: Checklist Akhir Penguasaan dan Glosarium Ringkas PID</h2></summary>
+<p><strong>Catatan:</strong> Bab 18 memfokuskan pembahasan pada checklist akhir penguasaan dan glosarium ringkas pid sebagai bagian terpadu dari Buku 74.</p>
+<details>
+<summary><h3>18.A Daftar periksa kesiapan pembaca sebelum memprogram PID mandiri</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 18.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memastikan seluruh konsep inti telah dikuasai secara menyeluruh sebelum produksi perangkat nyata.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Paham tanda error reverse vs direct acting dan risiko umpan balik positif</li>
+    <li>Mampu mengonversi paralel $\leftrightarrow$ ISA $\leftrightarrow$ PB%</li>
+    <li>Mampu mengekstrak FOPDT dari step test dan menghitung penalaan SIMC</li>
+    <li>Sudah menerapkan filter derivatif, derivative-on-measurement, dan anti-windup</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar periksa akhir berfungsi sebagai gerbang kualitas mandiri agar tidak ada aspek keamanan maupun kestabilan penting yang terlewat saat membangun prototipe atau produk.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Minimal 100% butir inti wajib terpenuhi sebelum menyambungkan aktuator berdaya di atas 24 V atau 50 W.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sebelum menyalakan pemanas AC 220 V pertama kali, verifikasi checklist (1) arah tanda error, (2) sensor fail-safe, (3) batas PWM <code>[0, 100%]</code>, dan (4) uji simulasi di PC. Latihan: butir mana yang paling sering dilupakan oleh pemula pada proyek motor? Jawaban: anti-windup dan perlindungan sampling deterministik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan sertifikasi keselamatan listrik resmi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merangkum seluruh Bab 1-17. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompat langsung ke komisioning alat fisik tanpa menyelesaikan uji unit dasar.</p>
+</details>
+<details>
+<summary><h3>18.B Daftar periksa kode PID bebas bug untuk mikrokontroler dan PLC</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 18.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyediakan acuan tinjauan kode (code review) ringkas sebelum deployment.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Seluruh parameter dan state dikemas dalam <code>struct</code>/object (tanpa variabel <code>static</code> global)</li>
+    <li>Pemeriksaan <code>Ts > 0</code> dan <code>isfinite(PV)</code> di awal fungsi</li>
+    <li>Penggunaan <code>double</code> atau <code>float</code> dengan perhatian pada overflow</li>
+    <li>Inisialisasi <code>integrator</code> mulus saat pindah dari mode Manual ke Auto</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan kecil seperti variabel lokal <code>static</code> atau pembagian <code>Ts</code> nol dapat menyebabkan kegagalan fatal hanya ketika perangkat berjalan selama berjam-jam.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Skema ulas: <code>[Struct terisolasi | Validasi NaN & Ts | Filter D aktif | Anti-windup aktif | Bumpless transfer aktif]</code>.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: saat mengulas kode teman yang melayani dua zona ekstruder, ditemukan <code>static float prev_error;</code> di dalam fungsi <code>update_pid()</code>. Memindahkan variabel tersebut ke dalam struct menghilangkan interferensi silang antar zona. Latihan: mengapa <code>dt</code> perlu dijaga batas atasnya? Jawaban: jika debugger menjeda CPU 2 detik lalu lanjut, <code>I</code> tidak boleh melonjak raksasa.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup panduan MISRA-C lengkap.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung kualitas kode Bab 11. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan inisialisasi nilai <code>prev_meas = PV</code> pada pemanggilan pertama sehingga siklus <code>k=0</code> memicu lonjakan D.</p>
+</details>
+<details>
+<summary><h3>18.C Glosarium istilah utama kontroler PID (Indonesia-Inggris)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 18.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyelaraskan istilah teknis lapangan berbahasa Inggris dengan padanan Bahasa Indonesia yang konsisten.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Setpoint (SP), Process Variable (PV), Control Output (CO)</li>
+    <li>Offset / steady-state error, Overshoot, Settling time, Rise time</li>
+    <li>Integrator windup, Anti-windup, Back-calculation, Clamping</li>
+    <li>Derivative kick, Bumpless transfer, Setpoint weighting, Stiction</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Memahami padanan Inggris dan Indonesia memudahkan pembaca membaca lembar data PLC, jurnal akademik, dan panduan operator tanpa salah tafsir.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rujukan notasi: $e = SP - PV$; $u = CO$; $T_i =$ waktu integral; $T_d =$ waktu derivatif; $T_f =$ konstanta waktu filter.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: istilah <code>reset windup</code> pada dokumen PLC Amerika berarti sama dengan <code>integrator windup</code> pada literatur akademik modern. Latihan: apa arti <code>repeats per minute</code> pada menu PLC? Jawaban: kebalikan dari waktu integral $T_i$ dalam satuan menit ($1/T_i$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menjadi kamus teknik kendali ensiklopedis lengkap.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membantu konsistensi terminologi lintas Buku 69-74. Rujukan: Nise (2019), Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur makna <code>reset time</code> (detik) dengan <code>reset rate</code> (1/detik).</p>
+</details>
+<details>
+<summary><h3>18.D Tabel ringkas rumus penting Buku 74 untuk referensi cepat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 18.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengumpulkan seluruh rumus kerja utama dalam satu halaman acuan ringkas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konversi paralel $\leftrightarrow$ ISA dan PB%</li>
+    <li>Metode dua titik FOPDT ($28,3\%$ dan $63,2\%$)</li>
+    <li>Tabel ringkas Ziegler-Nichols, Cohen-Coon, dan SIMC</li>
+    <li>Persamaan diskrit Tustin, derivative-on-measurement, dan back-calculation</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu lembar acuan rumus terpadu mempersingkat waktu komisioning di lapangan tanpa harus membolak-balik ratusan halaman.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Inti: $K_i = K_p/T_i$; $K_d = K_p T_d$; $\tau = 1,5(t_2 - t_1)$; SIMC: $K_c = \frac{\tau}{K(\tau_c + L)}$; $T_i = \min(\tau, 4(\tau_c + L))$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: saat mendapati $K = 2, \tau = 20, L = 5$ di lapangan, pembaca dapat langsung menghitung penalaan SIMC ($\tau_c = 5$ s): $K_c = 20/(2 \cdot 10) = 1,0$ dan $T_i = \min(20, 40) = 20$ s dalam 10 detik. Latihan: tuliskan rumus Total Variation (TV) dari ingatan! Jawaban: $\text{TV} = \sum |u_k - u_{k-1}|$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memuat penurunan transformasi Laplace atau pembuktian teorema.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 1-17. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin rumus tanpa memeriksa apakah bentuk PID yang digunakan paralel atau ISA.</p>
+</details>
+<details>
+<summary><h3>18.E Rencana eksperimen lanjutan dan penutup seri kendali dasar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab 18.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengarahkan pembaca pada proyek praktik mandiri setelah menamatkan seluruh bab Buku 74.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Proyek mini 1: pemanas air/aluminium PID dengan OLED dan log CSV</li>
+    <li>Proyek mini 2: penyeimbang kecepatan dua roda robot diferensial dengan PI+FF</li>
+    <li>Proyek mini 3: uji perbandingan IAE/TV antara ZN, SIMC, dan Relay Autotuning</li>
+    <li>Langkah lanjut ke buku kendali frekuensi (Buku 73) dan kendali modern</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penguasaan PID menjadi permanen hanya ketika pembaca sendiri menjalankan siklus penuh: step test, penalaan awal, pemrograman anti-windup, pengujian gangguan, dan evaluasi metrik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Target mandiri: dokumentasikan 1 grafik respons sebelum dan sesudah fine-tuning lengkap dengan angka overshoot, settling time, IAE, dan TV.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: membandingkan grafik motor DC tanpa feedforward dan dengan feedforward pada target ramp akan langsung membuktikan pengurangan error pelacakan sebesar lebih dari $70\%$. Latihan: mengapa dokumentasi grafik akhir wajib disimpan? Jawaban: sebagai tolok ukur jika di masa depan motor atau catu daya diganti.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup panduan pengadaan komponen elektronik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup keseluruhan Buku 74 dengan orientasi praktik nyata. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti pada pemahaman teori tanpa pernah mencoba satu pun eksperimen simulasi atau perangkat keras.</p>
+</details>
 </details>
