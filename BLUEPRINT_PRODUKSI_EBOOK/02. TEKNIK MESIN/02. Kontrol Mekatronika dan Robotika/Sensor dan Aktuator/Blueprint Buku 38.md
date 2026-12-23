@@ -170,7 +170,7 @@
   <h4>Poin bahasan</h4><p>Arti penandaan elemen (W/F), rentang suhu valid, jumlah kawat, dan kelas toleransi; kode warna standar IEC untuk 2-kawat (merah-putih), 3-kawat (2 merah + 1 putih), dan 4-kawat (2 merah + 2 putih); identifikasi elemen ganda (duplex) dengan kombinasi kawat berbeda.</p>
   <h4>Definisi &amp; notasi</h4><p>Pasangan kawat dengan warna sama pada RTD 3-kawat atau 4-kawat terhubung ke ujung elemen platina yang sama sehingga membentuk jalur kompensasi atau pengukuran arus-tegangan terpisah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi dengan multimeter: (1) ukur resistansi antar dua kawat sewarna (harus sangat kecil, resistansi kabel saja ~0,1-2 Ω); (2) ukur resistansi antar kawat beda warna (harus mendekati R(t_ruang), misalnya ~109,7 Ω pada 25 °C untuk Pt100); (3) pastikan tidak ada hubung singkat ke selubung logam (insulation resistance &gt; 100 MΩ).</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah probe Pt100 3-kawat memiliki 2 kawat merah dan 1 putih. Pengukuran merah-merah terbaca 0,6 Ω, sedangkan merah-putih terbaca 110,3 Ω; maka resistansi elemen murni sekitar 110,3 - 0,3 = 110,0 Ω (~25,7 °C). Latihan: rancang langkah pemeriksaan cepat multimeter untuk probe Pt100 duplex 3-kawat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah probe Pt100 3-kawat memiliki 2 kawat merah dan 1 putih. Pengukuran merah-merah terbaca 0,6 Ω, sedangkan merah-putih terbaca 110,3 Ω; maka resistansi elemen murni sekitar 110,3 - 0,6 = 109,7 Ω (~25,0 °C, karena jalur merah-putih juga melintasi 2 kawat yang nilainya sama dengan loop merah-merah). Latihan: rancang langkah pemeriksaan cepat multimeter untuk probe Pt100 duplex 3-kawat.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas standar pengkodean warna khusus pabrikan non-IEC atau kabel kompensasi termokopel (dibahas pada Bab 8).</p>
   <h4>Keterkaitan</h4><p>Menyiapkan pembaca untuk memasang konfigurasi 2-, 3-, dan 4-kawat pada Bab 4. Sumber: (IEC 60751:2022).</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan dua kawat merah ke terminal input (+) dan (-) secara terbalik sehingga transmitter membaca hubung singkat (suhu di bawah -200 °C).</p>
@@ -509,15 +509,15 @@
   </details>
   <details>
   <summary><h3>F. Konstruksi Sambungan Ukur: Exposed, Ungrounded, dan Grounded</h3></summary>
-  <p><strong>Catatan:</strong> Pengaruh cara pemasangan ujung las terhadap waktu respons dan ketahanan derau.</p>
+  <p><strong>Catatan:</strong> Pengaruh geometri pengelasan ujung sensor terhadap waktu respons termal dan ketahanan mekanik/kimia.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan karakteristik konstruksi ujung sambungan termokopel exposed, ungrounded (insulated), dan grounded terhadap waktu respons, isolasi listrik, dan ketahanan mekanik.</p>
-  <h4>Poin bahasan</h4><p>Exposed junction (respons tercepat, rentan korosi/abrasi/hubung singkat); Grounded junction (las menyatu ke selubung, respons cepat, rentan ground loop); Ungrounded junction (terisolasi serbuk MgO, kebal ground loop, respons paling lambat); dampak pada pemilihan isolasi transmitter.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tipe sambungan menentukan apakah titik las termokopel menyentuh langsung fluida (exposed), menyentuh dinding dalam selubung logam (grounded), atau terpisah oleh lapisan isolator mineral (ungrounded).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan pemilihan: (1) jika mengukur gas cepat/dinamik bersih, pertimbangkan exposed; (2) jika memerlukan kecepatan baik dan memiliki transmitter berisolasi galvanik, gunakan grounded; (3) jika terhubung ke sistem multi-kanal tanpa isolasi tinggi, wajib gunakan ungrounded.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin cetak plastik berisik listrik, penggunaan termokopel grounded tanpa input terisolasi menimbulkan lonjakan pembacaan akibat arus balik heater. Menggantinya ke ungrounded menstabilkan pembacaan. Latihan: pilih jenis sambungan untuk tiga kondisi proses berbeda.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas teknik pengelasan mikro atau penyolderan sambungan las ujung termokopel.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan desain fisik termokopel dengan pencegahan ground loop di Bab 8 dan waktu respons thermowell di Bab 15. Sumber: (Fraden, 2016; Doebelin, 2003).</p>
+  <h4>Tujuan</h4><p>Membandingkan konstruksi fisik ujung las termokopel exposed, grounded, dan ungrounded (insulated) berdasarkan perpindahan panas, ketahanan korosi, dan proteksi mekanik.</p>
+  <h4>Poin bahasan</h4><p>Geometri exposed junction (titik las terbuka langsung ke fluida, respons termal tercepat, tanpa proteksi korosi/abrasi); grounded junction (titik las menyatu dengan dinding dalam selubung logam, respons menengah-cepat, terlindung mekanik); ungrounded junction (titik las tertanam dalam serbuk MgO terkompaksi, terlindung penuh dari fluida, respons paling lambat karena resistansi termal tambahan); pemilihan material selubung untuk tekanan tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konstruksi sambungan ukur adalah tata letak fisik antara titik las termokopel, media isolasi mineral (MgO), dan dinding pelindung logam luar (sheath) yang menentukan kecepatan rambat panas serta daya tahan kimia probe.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kriteria pemilihan fisik: (1) gas bersih berdinamika cepat dan bertekanan rendah -&gt; exposed; (2) fluida korosif atau bertekanan tinggi yang menuntut waktu respons cepat -&gt; grounded (dengan verifikasi isolasi elektrik di Bab 10B); (3) lingkungan getaran/korosif berat atau sistem multi-kanal sensitif -&gt; ungrounded.</p>
+  <h4>Contoh &amp; latihan</h4><p>Probe selubung Inconel 600 diameter 3 mm dengan sambungan grounded mencapai konstanta waktu sekitar beberapa detik di aliran air, sedangkan tipe ungrounded membutuhkan waktu sedikit lebih lama akibat lapisan MgO tipis di antara titik las dan dinding. Latihan: cocokkan ketiga konstruksi fisik tersebut dengan tiga aplikasi: aliran udara bersih berkecepatan tinggi, saluran uap bertekanan tinggi, dan tangki bahan kimia korosif.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik pengelasan mikro ujung kawat. Analisis kelistrikan mengenai ground loop, tegangan common-mode, dan isolasi galvanik diserahkan sepenuhnya ke Bab 10B.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan desain fisik termokopel dengan mitigasi ground loop pada Bab 10B dan dinamika waktu respons thermowell pada Bab 15. Sumber: (Fraden, 2016; Doebelin, 2003).</p>
   <h4>Kesalahan umum</h4><p>Memakai sambungan exposed pada fluida korosif atau bertekanan tinggi hanya demi mendapatkan waktu respons tercepat.</p>
   </details>
 </details>
@@ -679,16 +679,16 @@
   <h4>Kesalahan umum</h4><p>Memakai kabel ekstensi berpenampang sangat tipis untuk jarak ratusan meter tanpa memeriksa efek arus bias masukan dan impedansi loop maksimum transmitter.</p>
   </details>
   <details>
-  <summary><h3>B. Grounded, Ungrounded, dan Exposed Junction serta Risiko Ground Loop</h3></summary>
-  <p><strong>Catatan:</strong> Pemilihan konstruksi sambungan ukur termokopel terhadap kecepatan respons dan isolasi kelistrikan.</p>
+  <summary><h3>B. Eliminasi Ground Loop dan Tegangan Common-Mode pada Input Termokopel</h3></summary>
+  <p><strong>Catatan:</strong> Mitigasi arus sirkulasi bumi dan gangguan potensial common-mode pada rangkaian akuisisi termokopel multi-kanal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan konfigurasi grounded, ungrounded, dan exposed junction serta mencegah munculnya arus sirkulasi ground loop pada instalasi industri.</p>
-  <h4>Poin bahasan</h4><p>Sambungan exposed (respons tercepat, tanpa proteksi kimia/mekanik); sambungan grounded (terhubung ke selubung logam, respons cepat, rentan ground loop); sambungan ungrounded (terisolasi dengan serbuk MgO, tahan gangguan tegangan common-mode, respons lebih lambat); bahaya potensial tanah berbeda antar panel.</p>
-  <h4>Definisi &amp; notasi</h4><p>Ground loop adalah jalur arus tertutup yang terbentuk ketika sambungan ukur termokopel terhubung ke bumi pada titik proses sekaligus terhubung ke referensi bumi yang berbeda potensial di panel PLC/DAQ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>V_cm = V_ground1 - V_ground2. Langkah mitigasi: (1) gunakan probe ungrounded apabila terhubung ke input non-isolated; (2) pakai transmitter/isolator galvanik jika probe grounded wajib digunakan; (3) uji resistansi isolasi elemen terhadap selubung dengan megaohmmeter tegangan rendah sesuai batas sensor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika beda potensial bumi antara struktur boiler dan panel kontrol mencapai 15 mV dan tidak diisolasi, sinyal tipe K dapat melonjak palsu lebih dari 370 °C atau membuat modul analog jenuh. Penggunaan isolated transmitter memutus jalur arus tersebut. Latihan: tentukan pilihan konstruksi sambungan terbaik untuk tiga kondisi: uji angin laboratorium kering, reaktor bertekanan dengan VFD di dekatnya, dan tangki elektrolisis.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas standar pengujian dielektrik tegangan tinggi switchgear atau koordinasi proteksi petir pabrik.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan fisik selubung termokopel pada Bab 9 ke perlindungan derau kabel pada Bab 10C. Sumber: (Doebelin, 2003; Fraden, 2016).</p>
+  <h4>Tujuan</h4><p>Menganalisis mekanisme timbulnya tegangan common-mode dan menerapkan teknik isolasi galvanik serta uji resistansi isolasi untuk mencegah error pembacaan akibat ground loop.</p>
+  <h4>Poin bahasan</h4><p>Sumber perbedaan potensial bumi antar struktur proses dan panel kontrol; kegagalan modul DAQ multi-kanal non-isolated ketika menerima beberapa sensor terhubung bumi; pemilihan isolasi galvanik 2-arah vs 3-arah; verifikasi resistansi isolasi terhadap selubung dengan tegangan uji rendah; dampak arus bocor AC/DC pada sinyal mikrovolt.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ground loop adalah jalur arus tertutup yang terbentuk ketika sambungan ukur termokopel terhubung ke bumi pada titik proses sekaligus terhubung ke referensi bumi yang berbeda potensial di panel PLC/DAQ, memicu tegangan common-mode (V_cm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>V_cm = V_ground1 - V_ground2. Langkah mitigasi: (1) gunakan probe ungrounded apabila terhubung ke input non-isolated; (2) pasang transmitter atau isolator galvanik jika sambungan grounded dari Bab 7F wajib dipakai; (3) lakukan uji resistansi isolasi elemen terhadap selubung menggunakan megaohmmeter tegangan rendah sesuai spesifikasi sensor; (4) terapkan single-point grounding pada perisai kabel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika beda potensial bumi antara struktur boiler dan panel kontrol mencapai 15 mV dan tidak diisolasi, sinyal tipe K dapat melonjak palsu lebih dari 370 °C atau membuat modul analog jenuh. Penggunaan isolated transmitter memutus jalur arus tersebut. Latihan: rancang arsitektur pembumian dan isolasi kanal untuk tiga termokopel yang terpasang di dekat penggerak VFD dan tangki elektrolisis.</p>
+  <h4>Batas Cakupan</h4><p>Definisi fisik konstruksi exposed, grounded, dan ungrounded tidak diulang di sini (merujuk Bab 7F). Tidak membahas pengujian dielektrik tegangan tinggi switchgear atau koordinasi proteksi petir pabrik.</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti konstruksi fisik sambungan ukur pada Bab 7F dan fisik selubung pada Bab 9 menuju perlindungan derau kabel pada Bab 10C. Sumber: (Doebelin, 2003; Fraden, 2016).</p>
   <h4>Kesalahan umum</h4><p>Memasang beberapa termokopel grounded ke satu modul DAQ multi-kanal tanpa isolasi antar-kanal sehingga antar-sensor saling membentuk jalur hubung singkat.</p>
   </details>
   <details>
@@ -1199,12 +1199,12 @@
   <p><strong>Catatan:</strong> Pemeriksaan elektrik cepat untuk menilai kesehatan elemen sebelum dibongkar penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melaksanakan uji kontinuitas, kesamaan resistansi kawat, dan uji resistansi isolasi pada sensor RTD dan thermistor secara aman.</p>
-  <h4>Poin bahasan</h4><p>Pengukuran R antara terminal warna sama (harus ~0-2 Ω untuk loop pendek) dan warna berbeda (mendekati nilai tabel R-T); pemeriksaan isolasi antara elemen dan selubung logam (umumnya &gt;100 MΩ pada suhu ruang); peringatan untuk TIDAK memakai tegangan uji megger tinggi (500-1.000 V) pada sensor elektronik atau thermistor.</p>
-  <h4>Definisi &amp; notasi</h4><p>Resistansi isolasi (R_ins) adalah hambatan listrik antara konduktor internal sensor dan selubung logam luar yang menandakan apakah bubuk isolator MgO masih kering atau sudah kemasukan kelembapan.</p>
+  <h4>Poin bahasan</h4><p>Urutan pengukuran multimeter antara terminal warna sama (loop pendek ~0-2 Ω) dan beda warna (bandingkan ke tabel R-T); verifikasi cepat resistansi isolasi lapangan (merujuk ambang dan teori higroskopisitas MgO pada Bab 3C); prosedur pelepasan transmitter sebelum uji megger agar komponen elektronik tidak rusak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengujian resistansi isolasi lapangan (R_ins) adalah verifikasi hambatan antara konduktor internal dan selubung luar untuk memastikan sensor masih memenuhi batas kelayakan Bab 3C sebelum dihubungkan kembali ke loop kontrol.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan interpretasi RTD 3-kawat: ukur R_{merah-merah} (harus kecil dan simetris) dan R_{merah-putih} (harus sesuai R(t_amb) + R_kabel). Konfirmasi R_ins terhadap selubung menggunakan tegangan uji rendah (&lt;=100 V DC untuk elemen pasif terlepas dari transmitter).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada RTD Pt100 yang terendam lembap, pengukuran resistansi elemen pada suhu ruang terlihat normal (~109 Ω), tetapi resistansi isolasi ke selubung anjlok menjadi 20 kΩ akibat air masuk. Hal ini menimbulkan jalur bocor yang mengacaukan pembacaan transmitter. Latihan: hitung perkiraan resistansi Pt100 pada suhu ruang 25 °C (menggunakan pendekatan linear) untuk verifikasi cepat multimeter.</p>
   <h4>Batas Cakupan</h4><p>Uji multimeter tidak menggantikan kalibrasi akurasi terhadap standar suhu referensi.</p>
-  <h4>Keterkaitan</h4><p>Menindaklanjuti konfigurasi kabel Bab 4 dan kegagalan isolasi pada Bab 14D. Sumber: (IEC 60751:2022; Doebelin, 2003).</p>
+  <h4>Keterkaitan</h4><p>Merujuk standar isolasi MgO Bab 3C, konfigurasi kabel Bab 4, dan kegagalan isolasi Bab 14D. Sumber: (IEC 60751:2022; Doebelin, 2003).</p>
   <h4>Kesalahan umum</h4><p>Melakukan uji isolasi 500 V ketika transmitter masih tersambung sehingga merusak sirkuit input elektronik secara permanen.</p>
   </details>
   <details>
@@ -1295,11 +1295,11 @@
   <p><strong>Catatan:</strong> Mengenali klaim spesifikasi yang ambigu pada dokumen pabrikan sebelum melakukan pemesanan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengekstrak spesifikasi kritis dari lembar data sensor suhu dan mengenali detail tersembunyi seperti kondisi uji atau definisi akurasi.</p>
-  <h4>Poin bahasan</h4><p>Pemeriksaan standar rujukan (IEC 60751:2022 atau IEC 60584-1:2013); verifikasi apakah akurasi berlaku untuk elemen saja atau sistem terintegrasi; suhu ambien maksimum kepala/kabel/transmitter; kode proteksi IP (seperti IP65/IP67); panjang celup, diameter, dan sertifikat material thermowell.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan lintas keluarga sensor (RTD, termokopel, NTC, dan pirometer IR) terhadap standar rujukan masing-masing; verifikasi rentang suhu ambien maksimum kepala/kabel/transmitter dan optik IR; kesesuaian kode proteksi IP (IP65/IP67); kecocokan panjang celup, diameter, dan sertifikat material thermowell.</p>
   <h4>Definisi &amp; notasi</h4><p>Kondisi acuan spesifikasi adalah parameter standar (seperti suhu ruang 23 °C, aliran cairan tertentu, atau eksitasi arus kecil) di mana klaim akurasi lembar data dijamin oleh pabrikan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Daftar verifikasi datasheet 5 butir: (1) pastikan standar IEC/kelas toleransi tertulis eksplisit; (2) periksa arus eksitasi maksimum/disipasi; (3) periksa suhu batas kabel dan konektor; (4) pastikan tipe sambungan mekanik dan kode IP sesuai lingkungan; (5) cek dokumen/sertifikat uji yang disertakan.</p>
   <h4>Contoh &amp; latihan</h4><p>Sebuah lembar data menulis akurasi sensor ±0,1 °C, tetapi catatan kaki kecil menyatakan angka tersebut hanya berlaku pada 0 °C untuk elemen saja (tanpa transmitter dan kabel). Pada suhu 250 °C dengan transmitter terpasang, akurasi sejatinya bisa melampaui ±0,6 °C. Latihan: identifikasi dua informasi penting yang sering hilang dalam katalog penjual umum sensor termokopel.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas standar pengujian EMC/EMI atau sertifikasi area berbahaya ATEX/IECEx secara terperinci.</p>
+  <h4>Batas Cakupan</h4><p>Perbedaan akurasi elemen terhadap rakitan khusus RTD dirujuk langsung ke Bab 3F tanpa diulang. Tidak membahas standar pengujian EMC/EMI atau sertifikasi area berbahaya ATEX/IECEx secara terperinci.</p>
   <h4>Keterkaitan</h4><p>Menyempurnakan tahapan seleksi Bab 18A-18C sebelum penyusunan dokumen pesanan pada Bab 18E. Sumber: (IEC 60751:2022; Fraden, 2016).</p>
   <h4>Kesalahan umum</h4><p>Hanya membaca judul produk atau baris pertama tabel spesifikasi tanpa membaca catatan kaki batas suhu kabel dan kurva derating.</p>
   </details>
@@ -1413,4 +1413,5 @@
   <li>Doebelin, E. O. (2003). <em>Measurement Systems: Application and Design</em> (ed. ke-5). McGraw-Hill. ISBN 978-0-07-243886-4.</li>
   <li>JCGM. (2008). <em>JCGM 100:2008 - Evaluation of measurement data - Guide to the expression of uncertainty in measurement (GUM)</em>. BIPM. https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf.</li>
   <li>JCGM. (2012). <em>JCGM 200:2012 - International vocabulary of metrology - Basic and general concepts and associated terms (VIM)</em> (ed. ke-3). BIPM. DOI: 10.59161/JCGM200-2012.</li>
+  <li>Alciatore, D. G. (2018). <em>Introduction to Mechatronics and Measurement Systems</em> (ed. ke-5). McGraw-Hill Education. ISBN 978-1-259-89234-9.</li>
 </ol>
