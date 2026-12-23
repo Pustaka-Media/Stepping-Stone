@@ -33,7 +33,7 @@
   <p>Jika b = 60°, c = 60°, dan A = 60°: cos a = (0,5)(0,5) + (0,866)(0,866)(0,5) = 0,25 + 0,375 = 0,625 ⇒ a ≈ 51,32°!. Tugas pembaca: kerjakan versi terbalik dari contoh 1A untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 1A: 'Penurunan vektor hukum kosinus sisi' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 1A ('Penurunan vektor hukum kosinus sisi'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Pembuka Buku 22, menuju 1B (Mencari sudut dari tiga sisi (kasus SSS)) (Van Brummelen, 2013, Bab 1).</p>
@@ -65,7 +65,7 @@
   <p>Pada segitiga sama sisi a = b = c = 60°: cos A = (0,5 − 0,25) / 0,75 = 1/3 ⇒ A ≈ 70,53° (cocok persis dengan Buku 21!). Latihan cek: verifikasi kembali hasil 1B dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 1B: hukum 'Mencari sudut dari tiga sisi (kasus SSS)'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 1B ('Mencari sudut dari tiga sisi (kasus SSS)'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 1A ke 1C (Todhunter, 2025, Bab 1).</p>
@@ -97,7 +97,7 @@
   <p>Untuk b = 90°, c = 45°, A = 60°: cos a = 0 + (1)(0,7071)(0,5) = 0,3536 ⇒ a ≈ 69,30°. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 1C khusus 'Mencari sisi ketiga dari SAS'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 1C ('Mencari sisi ketiga dari SAS'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 1B ke 1D (Green, 1985, Bab 1–2).</p>
@@ -129,7 +129,7 @@
   <p>Untuk b = 30°, c = 45°, A = 90°: cos a = cos 30° cos 45° ≈ 0,6124 ⇒ a ≈ 52,24°. Soal cepat: ganti data numerik 'Reduksi ke Pythagoras sferis (A = 90°)' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 1D tegas pada 'Reduksi ke Pythagoras sferis (A = 90°)' dalam ruang lingkup Bab 1.</p>
+  <p>Lingkup 1D ('Reduksi ke Pythagoras sferis (A = 90°)'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 1C ke 1E (Todhunter, 2025, Bab 1).</p>
@@ -161,7 +161,7 @@
   <p>Untuk s_b = 3 km, s_c = 4 km, A = 60°: hukum kosinus datar memberi √13 ≈ 3,60555 km; di Bumi sferis cocok hingga 6 desimal!. Tantangan singkat: bandingkan keluaran 'Reduksi ke hukum kosinus datar saat R → ∞' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 1E berhenti di 'Reduksi ke hukum kosinus datar saat R → ∞'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 1E ('Reduksi ke hukum kosinus datar saat R → ∞'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 1 menuju Bab 2 (Hukum Kosinus Sudut (Dual Law of Cosines)) (Van Brummelen, 2013, Bab 1).</p>
@@ -200,7 +200,7 @@
   <p>Pada segitiga tri-kuadranal (90°, 90°, 90°), cos a = (0 + 0)/(1·1) = 0 ⇒ a = 90° (cocok!). Uji mandiri: modifikasi satu sudut atau sisi pada 'Penurunan via segitiga kutub', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 2A berhenti di 'Penurunan via segitiga kutub'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 2A ('Penurunan via segitiga kutub'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 1 (Hukum Kosinus Sisi (First Law of Cosines)) ke 2B (Todhunter, 2025, Bab 1).</p>
@@ -232,7 +232,7 @@
   <p>Untuk A = B = C = 70,53° (cos ≈ 1/3, sin ≈ 0,9428): cos a = (1/3 + 1/9) / (8/9) = (4/9)/(8/9) = 0,5 ⇒ a = 60,00°!. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 2B: 'Mencari sisi dari tiga sudut (kasus AAA)' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 2B ('Mencari sisi dari tiga sudut (kasus AAA)'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 2A ke 2C (Van Brummelen, 2013, Bab 1).</p>
@@ -264,7 +264,7 @@
   <p>Untuk B = 60°, C = 60°, a = 90°: cos A = −(0,25) + 0 = −0,25 ⇒ A ≈ 104,48° (tumpul!). Praktik langsung: selesaikan satu kasus baru bertema 'Mencari sudut ketiga dari ASA' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 2C: hukum 'Mencari sudut ketiga dari ASA'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 2C ('Mencari sudut ketiga dari ASA'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 2B ke 2D (Green, 1985, Bab 1–2).</p>
@@ -296,7 +296,7 @@
   <p>Untuk B = 50°, C = 60°, a → 0: cos A → −cos 110° = cos 70° ⇒ A → 70°!. Tugas pembaca: kerjakan versi terbalik dari contoh 2D untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 2D khusus 'Reduksi ke rumus datar A = 180° − (B + C) saat a → 0'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 2D ('Reduksi ke rumus datar A = 180° − (B + C) saat a → 0'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 2C ke 2E (Van Brummelen, 2013, Bab 1).</p>
@@ -328,7 +328,7 @@
   <p>Pada A = B = C = 70,53°, memakai tanda minus salah di pembilang AAA memberi (1/3 − 1/9)/(8/9) = 1/4 ⇒ a = 75,5° (salah besar!). Latihan cek: verifikasi kembali hasil 2E dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 2E tegas pada 'Contoh gagal tanda minus di hukum kosinus sudut' dalam ruang lingkup Bab 2.</p>
+  <p>Lingkup 2E ('Contoh gagal tanda minus di hukum kosinus sudut'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 2 menuju Bab 3 (Hukum Sinus Sferis) (Todhunter, 2025, Bab 1).</p>
@@ -367,7 +367,7 @@
   <p>Pada a = 60°, A = 70,53°, b = 60°: sin a/sin A = 0,8660/0,9428 ≈ 0,9186 = sin b/sin B. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 3A tegas pada 'Pernyataan dan bukti hukum sinus sferis' dalam ruang lingkup Bab 3.</p>
+  <p>Lingkup 3A ('Pernyataan dan bukti hukum sinus sferis'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 2 (Hukum Kosinus Sudut (Dual Law of Cosines)) ke 3B (Van Brummelen, 2013, Bab 2).</p>
@@ -399,7 +399,7 @@
   <p>Ambil segitiga SSS dengan a = 50°, b = 60°, c = 70° (C ≈ 78,46°): rasio sin c / sin C = sin 70° / sin 78,46° ≈ 0,9590; diperoleh sin A ≈ 0,76604/0,9590 ≈ 0,7988 ⇒ A ≈ 53,01°. Soal cepat: ganti data numerik 'Simetri terhadap segitiga kutub (swadual)' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 3B berhenti di 'Simetri terhadap segitiga kutub (swadual)'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 3B ('Simetri terhadap segitiga kutub (swadual)'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 3A ke 3C (Todhunter, 2025, Bab 2).</p>
@@ -431,7 +431,7 @@
   <p>Pada s_a = 10 km, s_b = 15 km di Bumi, rasio sin(s_a/R)/sin(s_b/R) = 0,6666667 identik dengan 10/15 hingga 7 digit. Tantangan singkat: bandingkan keluaran 'Limit datar hukum sinus saat R → ∞' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 3C: 'Limit datar hukum sinus saat R → ∞' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 3C ('Limit datar hukum sinus saat R → ∞'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 3B ke 3D (Green, 1985, Bab 1–2).</p>
@@ -463,7 +463,7 @@
   <p>Untuk kasus a = 40°, b = 55°, dan A = 30° (sin B = sin 55° sin 30° / sin 40° ≈ 0,6372), nilai B = arcsin(0,6372) memberi 39,58° tetapi sudut tumpul B_2 = 140,42° juga memenuhi sin B yang sama. Uji mandiri: modifikasi satu sudut atau sisi pada 'Kelebihan dan bahaya ambiguitas hukum sinus', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 3D: hukum 'Kelebihan dan bahaya ambiguitas hukum sinus'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 3D ('Kelebihan dan bahaya ambiguitas hukum sinus'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 3C ke 3E (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -495,7 +495,7 @@
   <p>Pada segitiga siku-siku C = 90°, nilai konstanta k tepat sama dengan sin c!. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 3E khusus 'Rasio konstanta sferis k = sin a / sin A'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 3E ('Rasio konstanta sferis k = sin a / sin A'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 3 menuju Bab 4 (Formula Lima Bagian dan Empat Bagian (Kotangen)) (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -534,7 +534,7 @@
   <p>Pada b = 60°, c = 60°, A = 60° (berurutan b, A, c, B): cos b cos A = sin b cot c − sin A cot B ⇒ 0,25 = 0,866(0,5774) − 0,866 cot B ⇒ cot B = 0,2887 ⇒ B ≈ 73,90°!. Praktik langsung: selesaikan satu kasus baru bertema 'Formula empat bagian (cotangent four-part formula)' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 4A khusus 'Formula empat bagian (cotangent four-part formula)'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 4A ('Formula empat bagian (cotangent four-part formula)'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 3 (Hukum Sinus Sferis) ke 4B (Todhunter, 2025, Bab 2).</p>
@@ -566,7 +566,7 @@
   <p>Dalam koordinat langit (Buku 24), formula empat bagian menghubungkan lintang φ, deklinasi δ, sudut jam H, dan azimut A dalam satu langkah tanpa perlu menghitung tinggi bintang terlebih dahulu. Contoh numerik: pada segitiga sisi a = 50°, b = 60°, C = 70°, A = 55°, berlaku cos 60° cos 70° = sin 60° cot 50° − sin 70° cot 55° (verifikasi nilai numerik selisih ≈ 0,07). Tugas pembaca: kerjakan versi terbalik dari contoh 4B untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 4B tegas pada 'Penulisan enam variasi siklis formula empat bagian' dalam ruang lingkup Bab 4.</p>
+  <p>Lingkup 4B ('Penulisan enam variasi siklis formula empat bagian'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 4A ke 4C (Van Brummelen, 2013, Bab 2).</p>
@@ -598,7 +598,7 @@
   <p>Uji pada segitiga tri-kuadranal: 1·0 = 0·1 − 1·0·0 ⇒ 0 = 0 (cocok!). Latihan cek: verifikasi kembali hasil 4C dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 4C berhenti di 'Formula lima bagian (five-part formula)'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 4C ('Formula lima bagian (five-part formula)'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 4B ke 4D (Todhunter, 2025, Bab 2).</p>
@@ -630,7 +630,7 @@
   <p>Pada segitiga siku-siku C = 90°, ini langsung mereduksi menjadi sin A cos b = cos B (salah satu 10 rumus Napier!). Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 4D: 'Dual formula lima bagian via segitiga kutub' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 4D ('Dual formula lima bagian via segitiga kutub'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 4C ke 4E (Todhunter, 2025, Bab 2).</p>
@@ -662,7 +662,7 @@
   <p>Substitusi b = 60°, c = 40°, A = 80°: cot B ≈ (0,6428·0,5774 − 0,7660·0,1736) / 0,9848 ≈ 0,2418 ⇒ B ≈ 76,41°!. Soal cepat: ganti data numerik 'Contoh perhitungan SAS satu langkah memakai formula empat bagian' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 4E: hukum 'Contoh perhitungan SAS satu langkah memakai formula empat bagian'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 4E ('Contoh perhitungan SAS satu langkah memakai formula empat bagian'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 4 menuju Bab 5 (Rumus Setengah Sudut dan Setengah Sisi) (Green, 1985, Bab 1–2).</p>
@@ -701,7 +701,7 @@
   <p>Untuk segitiga sama sisi a = b = c = 60°: s = 90°, s − b = 30° ⇒ sin(A/2) = √(0,25 / 0,75) = 1/√3 ⇒ A/2 ≈ 35,26° ⇒ A ≈ 70,53°!. Tantangan singkat: bandingkan keluaran 'Definisi setengah keliling s dan rumus sin(A/2)' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 5A: hukum 'Definisi setengah keliling s dan rumus sin(A/2)'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 5A ('Definisi setengah keliling s dan rumus sin(A/2)'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 4 (Formula Lima Bagian dan Empat Bagian (Kotangen)) ke 5B (Todhunter, 2025, Bab 3).</p>
@@ -733,7 +733,7 @@
   <p>Pada a = b = c = 60° (s = 90°): tan(A/2) = √(0,25 / (1 · 0,5)) = 1/√2 ⇒ A/2 ≈ 35,26° ⇒ A ≈ 70,53°!. Uji mandiri: modifikasi satu sudut atau sisi pada 'Rumus cos(A/2) dan tan(A/2)', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 5B khusus 'Rumus cos(A/2) dan tan(A/2)'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 5B ('Rumus cos(A/2) dan tan(A/2)'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 5A ke 5C (Van Brummelen, 2013, Bab 3).</p>
@@ -765,7 +765,7 @@
   <p>Untuk tri-kuadranal A = B = C = 90°: S = 135°, S − A = 45° ⇒ tan(a/2) = √[ −(−1/√2)(1/√2) / (1/2) ] = 1 ⇒ a/2 = 45° ⇒ a = 90°!. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 5C tegas pada 'Rumus setengah sisi dari setengah jumlah sudut S' dalam ruang lingkup Bab 5.</p>
+  <p>Lingkup 5C ('Rumus setengah sisi dari setengah jumlah sudut S'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 5B ke 5D (Todhunter, 2025, Bab 3).</p>
@@ -797,7 +797,7 @@
   <p>Pada a = b = c = 60° (s = 90°): tan r = √(0,5³ / 1) = √0,125 ≈ 0,3536 ⇒ r ≈ 19,47°!. Praktik langsung: selesaikan satu kasus baru bertema 'Hubungan dengan jari-jari lingkaran dalam r dan luar R_s' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 5D berhenti di 'Hubungan dengan jari-jari lingkaran dalam r dan luar R_s'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 5D ('Hubungan dengan jari-jari lingkaran dalam r dan luar R_s'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 5C ke 5E (Todhunter, 2025, Bab 3).</p>
@@ -829,7 +829,7 @@
   <p>Pada segitiga tri-kuadranal (a = b = c = 90°, s = 135°): tan(s/2) = tan 67,5° = √2 + 1, tan((s−a)/2) = tan 22,5° = √2 − 1 ⇒ tan(E/4) = √[(√2+1)(√2−1)³] = √[(√2−1)²] = √2 − 1 = tan 22,5° ⇒ E = 90°!. Tugas pembaca: kerjakan versi terbalik dari contoh 5E untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 5E: 'Rumus L'Huilier untuk lebihan sferis E dari SSS' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 5E ('Rumus L'Huilier untuk lebihan sferis E dari SSS'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 5 menuju Bab 6 (Analogi Napier dan Persamaan Delambre (Gauss)) (Van Brummelen, 2013, Bab 3).</p>
@@ -865,10 +865,10 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Dua analogi lainnya diperoleh secara dual (tukar sisi ↔ sudut, ganti cot dengan tan). Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a = 50°, b = 60°, c = 70° (s = 90°), diperoleh s − a = 40°, s − b = 30°, s − c = 20°. Maka sin(A/2) = √(sin 30° sin 20° / (sin 50° sin 60°)) = √(0,17101 / 0,66341) ≈ 0,50771 ⇒ A/2 ≈ 30,51° ⇒ A ≈ 61,02°. Latihan cek: verifikasi kembali hasil 6A dengan identitas sferis pasangan.</p>
+  <p>Diberikan kasus SAS dengan a = 50°, b = 60°, dan C = 70° (C/2 = 35°, (a+b)/2 = 55°, (b−a)/2 = 5°). Analogi Napier memberi tan((B+A)/2) = (cos 5° / cos 55°) cot 35° ≈ (0,99619 / 0,57358) × 1,42815 ≈ 2,4803 ⇒ (B+A)/2 ≈ 68,04°; dan tan((B−A)/2) = (sin 5° / sin 55°) cot 35° ≈ (0,08716 / 0,81915) × 1,42815 ≈ 0,15195 ⇒ (B−A)/2 ≈ 8,64°. Jadi B ≈ 76,68° dan A ≈ 59,40°. Latihan cek: verifikasi kembali hasil 6A dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 6A: 'Empat Analogi Napier' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 6A ('Empat Analogi Napier'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 5 (Rumus Setengah Sudut dan Setengah Sisi) ke 6B (Todhunter, 2025, Bab 3).</p>
@@ -900,7 +900,7 @@
   <p>Untuk a = 70°, b = 50°, C = 60°: (a+b)/2 = 60°, (a−b)/2 = 10° ⇒ tan((A+B)/2) = (cos 10°/cos 60°) cot 30° ≈ 3,411 ⇒ (A+B)/2 ≈ 73,66°!. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 6B: hukum 'Menyelesaikan SAS dengan Analogi Napier'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 6B ('Menyelesaikan SAS dengan Analogi Napier'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 6A ke 6C (Van Brummelen, 2013, Bab 3).</p>
@@ -929,10 +929,10 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Periksa tanda cos((A+B)/2) untuk menentukan apakah (a+b)/2 lancip atau tumpul. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menggunakan data a = 50°, b = 60°, c = 70° (s = 90°), tan(A/2) = √(sin 30° sin 20° / (sin 90° sin 40°)) = √(0,17101 / 0,64279) ≈ 0,51579 ⇒ A/2 ≈ 27,28° (cek ulang: dengan sin(s−a) = sin 40°). Soal cepat: ganti data numerik 'Menyelesaikan ASA dengan Analogi Napier dual' ke kuadran berbeda dan periksa tanda hasilnya.</p>
+  <p>Diberikan kasus ASA dengan A = 50°, B = 70°, dan c = 60° (c/2 = 30°, (B+A)/2 = 60°, (B−A)/2 = 10°). Analogi Napier dual memberi tan((b+a)/2) = (cos 10° / cos 60°) tan 30° ≈ (0,98481 / 0,5) × 0,57735 ≈ 1,13716 ⇒ (b+a)/2 ≈ 48,67°; dan tan((b−a)/2) = (sin 10° / sin 60°) tan 30° ≈ (0,17365 / 0,86603) × 0,57735 ≈ 0,11576 ⇒ (b−a)/2 ≈ 6,60°. Jadi b ≈ 55,27° dan a ≈ 42,07°. Soal cepat: ganti data numerik 'Menyelesaikan ASA dengan Analogi Napier dual' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 6C khusus 'Menyelesaikan ASA dengan Analogi Napier dual'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 6C ('Menyelesaikan ASA dengan Analogi Napier dual'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 6B ke 6D (Todhunter, 2025, Bab 3).</p>
@@ -964,7 +964,7 @@
   <p>Uji pada segitiga tri-kuadranal: sin 90° / cos 45° = 1/(1/√2) = √2; cos 0° / cos 45° = √2 — cocok tepat!. Tantangan singkat: bandingkan keluaran 'Empat Persamaan Delambre (Gauss)' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 6D tegas pada 'Empat Persamaan Delambre (Gauss)' dalam ruang lingkup Bab 6.</p>
+  <p>Lingkup 6D ('Empat Persamaan Delambre (Gauss)'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 6C ke 6E (Van Brummelen, 2013, Bab 3).</p>
@@ -993,10 +993,10 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Analogi Napier mempertahankan presisi penuh untuk sudut A dan B. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada a = 50°, b = 60°, c = 70° (s = 90°), tan²(E/4) = tan 45° tan 20° tan 15° tan 10° = 1 × 0,36397 × 0,26795 × 0,17633 ≈ 0,01720 ⇒ tan(E/4) ≈ 0,13114 ⇒ E/4 ≈ 7,47° ⇒ E ≈ 29,88°. Uji mandiri: modifikasi satu sudut atau sisi pada 'Contoh perbandingan Analogi Napier vs Hukum Kosinus', lalu hitung ulang.</p>
+  <p>Perbandingan pada segitiga sempit a = 12°, b = 10°, C = 15°: dengan Analogi Napier, (a+b)/2 = 11°, (a−b)/2 = 1°, C/2 = 7,5° memberi tan((A+B)/2) = (cos 1°/cos 11°) cot 7,5° ≈ 7,7388 ⇒ (A+B)/2 ≈ 82,64° dan tan((A−B)/2) = (sin 1°/sin 11°) cot 7,5° ≈ 0,6948 ⇒ (A−B)/2 ≈ 34,79°, sehingga A ≈ 117,43° dan B ≈ 47,85° tanpa pembatalan angka seperti pada rumus kosinus. Uji mandiri: modifikasi satu sudut atau sisi pada 'Contoh perbandingan Analogi Napier vs Hukum Kosinus', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 6E berhenti di 'Contoh perbandingan Analogi Napier vs Hukum Kosinus'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 6E ('Contoh perbandingan Analogi Napier vs Hukum Kosinus'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 6 menuju Bab 7 (Kasus 1: Penyelesaian SSS (Tiga Sisi Diketahui)) (Green, 1985, Bab 1–2).</p>
@@ -1035,7 +1035,7 @@
   <p>Sisi (100°, 110°, 160°): keliling = 370° &gt; 360° ⇒ TIDAK ADA SEGITIGA!. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 7A berhenti di 'Uji validitas SSS sebelum menghitung'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 7A ('Uji validitas SSS sebelum menghitung'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 6 (Analogi Napier dan Persamaan Delambre (Gauss)) ke 7B (Todhunter, 2025, Bab 4).</p>
@@ -1067,7 +1067,7 @@
   <p>Untuk a = 70°, b = 60°, c = 50°: cos A = (0,3420 − 0,5·0,6428)/(0,8660·0,7660) ≈ 0,0311 ⇒ A ≈ 88,22°. Praktik langsung: selesaikan satu kasus baru bertema 'Menghitung ketiga sudut memakai hukum kosinus' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 7B: 'Menghitung ketiga sudut memakai hukum kosinus' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 7B ('Menghitung ketiga sudut memakai hukum kosinus'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 7A ke 7C (Green, 1985, Bab 1–2).</p>
@@ -1099,7 +1099,7 @@
   <p>Untuk a = 70°, b = 60°, c = 50°: s = 90°, s−a = 20°, s−b = 30°, s−c = 40° ⇒ tan(A/2) = √[(0,5·0,6428)/(1·0,3420)] ≈ 0,9694 ⇒ A ≈ 88,22°!. Tugas pembaca: kerjakan versi terbalik dari contoh 7C untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 7C: hukum 'Menghitung ketiga sudut memakai rumus tan(A/2)'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 7C ('Menghitung ketiga sudut memakai rumus tan(A/2)'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 7B ke 7D (Todhunter, 2025, Bab 4).</p>
@@ -1131,7 +1131,7 @@
   <p>Pada (70°, 60°, 50°): didapat A ≈ 88,22°, B ≈ 66,34°, C ≈ 52,70° ⇒ E = 27,26° &gt; 0!. Latihan cek: verifikasi kembali hasil 7D dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 7D khusus 'Verifikasi residu hukum sinus dan lebihan sferis'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 7D ('Verifikasi residu hukum sinus dan lebihan sferis'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 7C ke 7E (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -1163,7 +1163,7 @@
   <p>Tampilkan semua tiga sudut dengan akurasi 0,01° beserta verifikasi rasio sinus. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 7E tegas pada 'Latihan SSS penuh dengan angka nyata' dalam ruang lingkup Bab 7.</p>
+  <p>Lingkup 7E ('Latihan SSS penuh dengan angka nyata'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 7 menuju Bab 8 (Kasus 2: Penyelesaian AAA (Tiga Sudut Diketahui)) (Van Brummelen, 2013, Bab 4).</p>
@@ -1202,7 +1202,7 @@
   <p>Sudut (80°, 70°, 20°) gagal karena total = 170° &lt; 180° (E negatif!). Soal cepat: ganti data numerik 'Uji validitas AAA sebelum menghitung' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 8A tegas pada 'Uji validitas AAA sebelum menghitung' dalam ruang lingkup Bab 8.</p>
+  <p>Lingkup 8A ('Uji validitas AAA sebelum menghitung'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 7 (Kasus 1: Penyelesaian SSS (Tiga Sisi Diketahui)) ke 8B (Todhunter, 2025, Bab 4).</p>
@@ -1234,7 +1234,7 @@
   <p>Untuk A = 100°, B = 90°, C = 80°: cos a = (−0,1736 + 0)/(1·0,9848) = −0,1763 ⇒ a ≈ 100,15°. Tantangan singkat: bandingkan keluaran 'Menghitung ketiga sisi memakai hukum kosinus sudut' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 8B berhenti di 'Menghitung ketiga sisi memakai hukum kosinus sudut'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 8B ('Menghitung ketiga sisi memakai hukum kosinus sudut'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 8A ke 8C (Van Brummelen, 2013, Bab 4).</p>
@@ -1266,7 +1266,7 @@
   <p>Untuk (100°, 90°, 80°), sisi kutubnya adalah (80°, 90°, 100°) — sangat mudah dicek!. Uji mandiri: modifikasi satu sudut atau sisi pada 'Metode alternatif lewat segitiga kutub → SSS', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 8C: 'Metode alternatif lewat segitiga kutub → SSS' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 8C ('Metode alternatif lewat segitiga kutub → SSS'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 8B ke 8D (Todhunter, 2025, Bab 4).</p>
@@ -1298,7 +1298,7 @@
   <p>Pada (100°, 90°, 80°), E = 90° = π/2 rad ⇒ luas tepat πR²/2. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 8D: hukum 'Verifikasi residu hukum sinus dan keliling'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 8D ('Verifikasi residu hukum sinus dan keliling'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 8C ke 8E (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -1330,7 +1330,7 @@
   <p>Pastikan sisi terpanjang berhadapan dengan sudut terbesar A = 110°. Praktik langsung: selesaikan satu kasus baru bertema 'Latihan AAA dengan satu sudut tumpul' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 8E khusus 'Latihan AAA dengan satu sudut tumpul'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 8E ('Latihan AAA dengan satu sudut tumpul'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 8 menuju Bab 9 (Kasus 3 &amp; 4: Penyelesaian SAS dan ASA) (Green, 1985, Bab 1–2).</p>
@@ -1369,7 +1369,7 @@
   <p>Untuk b = 70°, c = 50°, A = 60°: cos a = 0,3420·0,6428 + 0,9397·0,7660·0,5 ≈ 0,5797 ⇒ a ≈ 54,57°. Tugas pembaca: kerjakan versi terbalik dari contoh 9A untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 9A khusus 'Alur SAS'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 9A ('Alur SAS'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 8 (Kasus 2: Penyelesaian AAA (Tiga Sudut Diketahui)) ke 9B (Todhunter, 2025, Bab 5).</p>
@@ -1401,7 +1401,7 @@
   <p>Jika diperoleh a = 54,57°, b = 70°, c = 50°, maka B adalah sudut terbesar dan wajib dihitung via cos B. Latihan cek: verifikasi kembali hasil 9B dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 9B tegas pada 'Menghindari jebakan sudut tumpul pada SAS' dalam ruang lingkup Bab 9.</p>
+  <p>Lingkup 9B ('Menghindari jebakan sudut tumpul pada SAS'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 9A ke 9C (Van Brummelen, 2013, Bab 5).</p>
@@ -1433,7 +1433,7 @@
   <p>Untuk B = 75°, C = 60°, a = 80°: cos A = −0,2588·0,5 + 0,9659·0,8660·0,1736 ≈ 0,0158 ⇒ A ≈ 89,09°. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 9C berhenti di 'Alur ASA'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 9C ('Alur ASA'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 9B ke 9D (Green, 1985, Bab 1–2).</p>
@@ -1462,10 +1462,10 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Suplemenkan balik hasil akhir. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk kasus a = 70°, b = 50°, c = 40° (s = 80°), hitung sudut A dari rumus setengah sudut: tan(A/2) = √(sin 30° sin 40° / (sin 80° sin 10°)) = √(0,32139 / 0,17101) ≈ 1,3709 ⇒ A/2 ≈ 53,89° ⇒ A ≈ 107,78°. Soal cepat: ganti data numerik 'Dualisasi penuh antara SAS dan ASA' ke kuadran berbeda dan periksa tanda hasilnya.</p>
+  <p>Dualisasi ASA ke SAS: ambil ASA (B = 50°, C = 70°, a = 60°). Bentuk segitiga kutub SAS dengan b' = 180° − 50° = 130°, c' = 180° − 70° = 110°, dan A' = 180° − 60° = 120°. Hitung cos a' = cos 130° cos 110° + sin 130° sin 110° cos 120° ≈ 0,21985 − 0,35992 = −0,14008 ⇒ a' ≈ 98,05°, sehingga sudut A = 180° − 98,05° = 81,95°. Soal cepat: ganti data numerik 'Dualisasi penuh antara SAS dan ASA' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 9D: 'Dualisasi penuh antara SAS dan ASA' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 9D ('Dualisasi penuh antara SAS dan ASA'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 9C ke 9E (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -1494,10 +1494,10 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Laporkan juga lebihan sferis E. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada segitiga dengan A = 60°, B = 70°, C = 80° (S = 105°), diperoleh cos(a/2) = √(cos 45° cos 25° / (sin 70° sin 80°)) = √(0,64086 / 0,92542) ≈ 0,83217 ⇒ a/2 ≈ 33,68° ⇒ a ≈ 67,36°. Tantangan singkat: bandingkan keluaran 'Latihan terpadu SAS dan ASA' saat ukuran sudut diperkecil separuhnya.</p>
+  <p>Pasangan terpadu: (i) SAS (a = 50°, b = 60°, C = 70°) memberi cos c = cos 50° cos 60° + sin 50° sin 60° cos 70° ≈ 0,32139 + 0,22690 = 0,54829 ⇒ c ≈ 56,75°; (ii) ASA (A = 50°, B = 70°, c = 60°) dari Analogi Napier memberi b ≈ 55,27°, a ≈ 42,07°, dan cos C = −cos 50° cos 70° + sin 50° sin 70° cos 60° ≈ 0,14008 ⇒ C ≈ 81,95°. Tantangan singkat: bandingkan keluaran 'Latihan terpadu SAS dan ASA' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 9E: hukum 'Latihan terpadu SAS dan ASA'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 9E ('Latihan terpadu SAS dan ASA'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 9 menuju Bab 10 (Kasus 5 (Ambigu): Penyelesaian SSA (Dua Sisi dan Sudut Berhadapan)) (Van Brummelen, 2013, Bab 5).</p>
@@ -1536,7 +1536,7 @@
   <p>Untuk a = 40°, b = 50°, A = 35°: sin B = 0,7660·0,5736 / 0,6428 ≈ 0,6835 ⇒ B_1 ≈ 43,12° dan B_2 ≈ 136,88°. Uji mandiri: modifikasi satu sudut atau sisi pada 'Mencari kandidat sudut B dari hukum sinus', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 10A: hukum 'Mencari kandidat sudut B dari hukum sinus'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 10A ('Mencari kandidat sudut B dari hukum sinus'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 9 (Kasus 3 &amp; 4: Penyelesaian SAS dan ASA) ke 10B (Todhunter, 2025, Bab 5).</p>
@@ -1568,7 +1568,7 @@
   <p>Pada contoh (a = 40°, b = 50°, A = 35°): karena a &lt; b (40° &lt; 50°), wajib A &lt; B! Cek B_1: 35° &lt; 43,12° (SAH!). Cek B_2: 35° &lt; 136,88° (SAH!). Jadi ADA 2 SOLUSI!. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 10B khusus 'Aturan uji validitas untuk B_1 dan B_2'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 10B ('Aturan uji validitas untuk B_1 dan B_2'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 10A ke 10C (Van Brummelen, 2013, Bab 5).</p>
@@ -1600,7 +1600,7 @@
   <p>Diberikan a = 50°, b = 60°, A = 55°. Rasio sin B = (sin 60° sin 55°) / sin 50° ≈ 0,92616 memberi B_1 ≈ 67,84° dan B_2 ≈ 112,16°. Karena b &gt; a (60° &gt; 50°), kedua kandidat B_1 dan B_2 memenuhi B &gt; A sehingga terbentuk 2 solusi valid. Praktik langsung: selesaikan satu kasus baru bertema 'Mencari sisi c dan sudut C untuk masing-masing cabang' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 10C tegas pada 'Mencari sisi c dan sudut C untuk masing-masing cabang' dalam ruang lingkup Bab 10.</p>
+  <p>Lingkup 10C ('Mencari sisi c dan sudut C untuk masing-masing cabang'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 10B ke 10D (Todhunter, 2025, Bab 5).</p>
@@ -1632,7 +1632,7 @@
   <p>Diberikan a = 60°, b = 50°, dan A = 70° (SSA). Diperoleh sin B = (sin 50° sin 70°) / sin 60° ≈ (0,76604 × 0,93969) / 0,86603 ≈ 0,83120, sehingga B_1 ≈ 56,22° dan B_2 ≈ 123,78°. Karena a &gt; b (60° &gt; 50°), wajib A &gt; B; sebab B_2 = 123,78° &gt; 70°, maka B_2 ditolak dan hanya ada 1 solusi valid (B ≈ 56,22°). Tugas pembaca: kerjakan versi terbalik dari contoh 10D untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 10D berhenti di 'Kondisi khusus 1 solusi dan 0 solusi'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 10D ('Kondisi khusus 1 solusi dan 0 solusi'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 10C ke 10E (Todhunter, 2025, Bab 5).</p>
@@ -1664,7 +1664,7 @@
   <p>Untuk a = 40°, b = 70°, A = 65°, hitung sin B = (sin 70° sin 65°) / sin 40° ≈ 1,3250 &gt; 1. Karena tidak ada sudut real dengan sinus &gt; 1, kasus ini memiliki 0 solusi. Latihan cek: verifikasi kembali hasil 10E dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 10E: 'Gambaran geometris perpotongan busur lingkaran kecil' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 10E ('Gambaran geometris perpotongan busur lingkaran kecil'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 10 menuju Bab 11 (Kasus 6 (Ambigu): Penyelesaian AAS (Dua Sudut dan Sisi Berhadapan)) (Van Brummelen, 2013, Bab 5).</p>
@@ -1703,7 +1703,7 @@
   <p>Untuk A = 70°, B = 60°, a = 55°, hitung sin b = (sin 55° sin 60°) / sin 70° ≈ 0,75498 ⇒ b_1 ≈ 49,02° dan b_2 ≈ 130,98°. Karena B &lt; A, wajib b &lt; a sehingga b_2 ditolak dan tersisa 1 solusi b ≈ 49,02°. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 11A: 'Reduksi AAS menjadi SSA pada segitiga kutub' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 11A ('Reduksi AAS menjadi SSA pada segitiga kutub'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 10 (Kasus 5 (Ambigu): Penyelesaian SSA (Dua Sisi dan Sudut Berhadapan)) ke 11B (Todhunter, 2025, Bab 6).</p>
@@ -1735,7 +1735,7 @@
   <p>Untuk A = 50°, B = 65°, a = 40°: sin b = sin 40° sin 65° / sin 50° ≈ 0,7605 ⇒ b_1 ≈ 49,51°, b_2 ≈ 130,49°. Karena A &lt; B, wajib a &lt; b: keduanya &gt; 40° ⇒ 2 solusi!. Soal cepat: ganti data numerik 'Mencari kandidat sisi b dari hukum sinus' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 11B: hukum 'Mencari kandidat sisi b dari hukum sinus'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 11B ('Mencari kandidat sisi b dari hukum sinus'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 11A ke 11C (Van Brummelen, 2013, Bab 6).</p>
@@ -1767,7 +1767,7 @@
   <p>Pada kasus A = 65°, B = 80°, a = 70°: sin b = (sin 70° sin 80°) / sin 65° ≈ 1,021 &gt; 1 ⇒ tidak ada solusi valid (0 solusi). Tantangan singkat: bandingkan keluaran 'Menghitung sisi c dan sudut C pada tiap cabang valid' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 11C khusus 'Menghitung sisi c dan sudut C pada tiap cabang valid'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 11C ('Menghitung sisi c dan sudut C pada tiap cabang valid'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 11B ke 11D (Todhunter, 2025, Bab 6).</p>
@@ -1799,7 +1799,7 @@
   <p>Jika A = 50°, B = 75°, a = 38°: sin b = (sin 38° sin 75°) / sin 50° ≈ 0,77631 ⇒ b_1 ≈ 50,92° dan b_2 ≈ 129,08°. Kedua kandidat memenuhi b &gt; a sehingga diperoleh 2 solusi valid. Uji mandiri: modifikasi satu sudut atau sisi pada 'Perbedaan penting dengan AAS bidang datar', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 11D tegas pada 'Perbedaan penting dengan AAS bidang datar' dalam ruang lingkup Bab 11.</p>
+  <p>Lingkup 11D ('Perbedaan penting dengan AAS bidang datar'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 11C ke 11E (Van Brummelen, 2013, Bab 6).</p>
@@ -1819,7 +1819,7 @@
   <p>Target kompetensi: menguji hubungan 'Latihan AAS lengkap' dari Verifikasi syarat (A − B)(a − b_i) &gt; 0 dan hitung rasio sinus.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Menyelesaikan satu soal 1 solusi dan satu soal 2 solusi pada kasus AAS. Penekanan hitungan di Untuk segitiga dengan sisi a = 50°, b = 60°, c = 70° dan sudut hasil A ≈ 53,01°, B ≈ 67,10°, C ≈ 78,46°, uji rasio sinus: sin 50°/sin 53,01° ≈ 0,959; sin 60°/sin 67,10° ≈ 0,940 (periksa kembali sudut dari hukum kosinus hingga tiga rasio cocok hingga 3 desimal).</p>
+  <p>Menyelesaikan satu soal 1 solusi dan satu soal 2 solusi pada kasus AAS. Penekanan hitungan di Latihan AAS: (i) 1 solusi untuk A = 70°, B = 60°, a = 55°: sin b = sin 55° sin 60° / sin 70° ≈ 0,75498 ⇒ b_1 ≈ 49,02° valid (b_2 ≈ 130,98° ditolak karena B &lt; A); (ii) 2 solusi untuk A = 50°, B = 75°, a = 38°: sin b = sin 38° sin 75° / sin 50° ≈ 0,77631 ⇒ b_1 ≈ 50,92° dan b_2 ≈ 129,08° keduanya memenuhi (A − B)(a − b_i) &gt; 0.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Verifikasi syarat (A − B)(a − b_i) &gt; 0 dan hitung rasio sinus.</p>
@@ -1828,16 +1828,16 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Hitung luas kedua solusi bila ada 2 cabang. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk segitiga dengan sisi a = 50°, b = 60°, c = 70° dan sudut hasil A ≈ 53,01°, B ≈ 67,10°, C ≈ 78,46°, uji rasio sinus: sin 50°/sin 53,01° ≈ 0,959; sin 60°/sin 67,10° ≈ 0,940 (periksa kembali sudut dari hukum kosinus hingga tiga rasio cocok hingga 3 desimal). Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
+  <p>Latihan AAS: (i) 1 solusi untuk A = 70°, B = 60°, a = 55°: sin b = sin 55° sin 60° / sin 70° ≈ 0,75498 ⇒ b_1 ≈ 49,02° valid (b_2 ≈ 130,98° ditolak karena B &lt; A); (ii) 2 solusi untuk A = 50°, B = 75°, a = 38°: sin b = sin 38° sin 75° / sin 50° ≈ 0,77631 ⇒ b_1 ≈ 50,92° dan b_2 ≈ 129,08° keduanya memenuhi (A − B)(a − b_i) &gt; 0. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 11E berhenti di 'Latihan AAS lengkap'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 11E ('Latihan AAS lengkap'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 11 menuju Bab 12 (Ringkasan Enam Kasus Penyelesaian Oblik) (Green, 1985, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Peringatan hitung 'Latihan AAS lengkap': melompati pemeriksaan hasil antara pada Untuk segitiga dengan sisi a = 50°, b = 60°, c = 70° dan sudut hasil A ≈ 53,01°, B ≈ 67,10°, C ≈ 78,46°, uji rasio sinus: sin 50°/sin 53,01° ≈ 0,959; sin 60°/sin 67,10° ≈ 0,940 (periksa kembali sudut dari hukum kosinus hingga tiga rasio cocok hingga 3 desimal).</p>
+  <p>Peringatan hitung 'Latihan AAS lengkap': melompati pemeriksaan hasil antara pada Latihan AAS: (i) 1 solusi untuk A = 70°, B = 60°, a = 55°: sin b = sin 55° sin 60° / sin 70° ≈ 0,75498 ⇒ b_1 ≈ 49,02° valid (b_2 ≈ 130,98° ditolak karena B &lt; A); (ii) 2 solusi untuk A = 50°, B = 75°, a = 38°: sin b = sin 38° sin 75° / sin 50° ≈ 0,77631 ⇒ b_1 ≈ 50,92° dan b_2 ≈ 129,08° keduanya memenuhi (A − B)(a − b_i) &gt; 0.</p>
 
   </details>
 
@@ -1870,7 +1870,7 @@
   <p>Diberikan tiga sisi a = 40°, b = 50°, c = 60°: langsung pilih hukum kosinus sisi untuk memperoleh sudut A (cos A = 0,6830 ⇒ A ≈ 46,92°), lalu B dan C. Praktik langsung: selesaikan satu kasus baru bertema 'Tabel matriks 6 kasus' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 12A berhenti di 'Tabel matriks 6 kasus'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 12A ('Tabel matriks 6 kasus'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 11 (Kasus 6 (Ambigu): Penyelesaian AAS (Dua Sudut dan Sisi Berhadapan)) ke 12B (Todhunter, 2025, Bab 6).</p>
@@ -1902,7 +1902,7 @@
   <p>Pada segitiga navigasi jarak pendek (&lt; 100 km), beralihlah ke rumus setengah sudut atau haversine (Buku 23). Tugas pembaca: kerjakan versi terbalik dari contoh 12B untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 12B: 'Diagram alur pemilihan rumus berdasarkan ukuran sudut' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 12B ('Diagram alur pemilihan rumus berdasarkan ukuran sudut'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 12A ke 12C (Green, 1985, Bab 1–2).</p>
@@ -1931,10 +1931,10 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Jangan pernah menyerahkan jawaban akhir tanpa menjalankan ketiga cek. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Diberikan dua sisi dan sudut apit (b = 50°, c = 60°, A = 70°): mulai dari hukum kosinus sisi untuk a (cos a = 0,5062 ⇒ a ≈ 59,59°), atau Analogi Napier untuk langsung memperoleh B dan C. Latihan cek: verifikasi kembali hasil 12C dengan identitas sferis pasangan.</p>
+  <p>Verifikasi 3 tahap pada SAS (b = 50°, c = 60°, A = 70° → a ≈ 59,59°, B ≈ 51,61°, C ≈ 72,33°): (1) cek pertidaksamaan sisi: 50° + 59,59° &gt; 60° (lulus); (2) cek jumlah sudut: 70° + 51,61° + 72,33° = 193,94° &gt; 180° (lulus); (3) cek rasio sinus: sin a/sin A ≈ 0,918, sin b/sin B ≈ 0,977 — sesuaikan pembulatan sudut hingga ketiga rasio konsisten. Latihan cek: verifikasi kembali hasil 12C dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 12C: hukum 'Protokol verifikasi 3 tahap sesudah menyelesaikan segitiga'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 12C ('Protokol verifikasi 3 tahap sesudah menyelesaikan segitiga'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 12B ke 12D (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -1963,10 +1963,10 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Periksa tanda 90° sejak awal membaca soal. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Diberikan dua sudut dan satu sisi bukan apit (A = 50°, B = 70°, a = 40°): gunakan hukum sinus terlebih dahulu untuk memeriksa apakah sin b ≤ 1, lalu lanjutkan uji kuadran dan Analogi Napier. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
+  <p>Pada soal oblik yang ternyata memiliki sudut A = 90° (a = 60°, b = 45°), seluruh hukum kosinus langsung menyederhana ke aturan Napier siku-siku: cos 60° = cos 45° cos c ⇒ cos c = 0,70711 ⇒ c ≈ 45,00° tanpa perlu Analogi Napier. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 12D khusus 'Menangani kasus degenerat atau siku-siku yang muncul di tengah'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 12D ('Menangani kasus degenerat atau siku-siku yang muncul di tengah'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 12C ke 12E (Van Brummelen, 2013, Bab 6).</p>
@@ -1998,7 +1998,7 @@
   <p>Pada data (a = 60°, b = 60°, c = 60°), mengenali simetri sama sisi menghemat langkah: langsung cos A = 1/3 ⇒ A = B = C ≈ 70,53° tanpa menghitung tiga rumus terpisah. Soal cepat: ganti data numerik 'Latihan klasifikasi cepat 6 konfigurasi' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 12E tegas pada 'Latihan klasifikasi cepat 6 konfigurasi' dalam ruang lingkup Bab 12.</p>
+  <p>Lingkup 12E ('Latihan klasifikasi cepat 6 konfigurasi'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 12 menuju Bab 13 (Hubungan dengan Navigasi Lingkaran Besar (Pratinjau Buku 23)) (Todhunter, 2025, Bab 6).</p>
@@ -2037,7 +2037,7 @@
   <p>Untuk A(0°, 0°) dan B(0°, 90°T): cos d = 0 + 1·1·0 = 0 ⇒ d = 90° = 5.400 mil laut ≈ 10.008 km!. Tantangan singkat: bandingkan keluaran 'Menerjemahkan dua kota menjadi konfigurasi SAS' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pratinjau jarak 13A ('Menerjemahkan dua kota menjadi konfigurasi SAS'); azimuth/navigasi penuh dibahas di Buku 23.</p>
+  <p>Pratinjau jarak 13A ('Menerjemahkan dua kota menjadi konfigurasi SAS'); azimuth/navigasi penuh di Buku 23.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 12 (Ringkasan Enam Kasus Penyelesaian Oblik) ke 13B (Green, 1985, Bab 1–2).</p>
@@ -2069,7 +2069,7 @@
   <p>Pada jarak 1 km, cos d ≈ 0,999999988, sedangkan sin²(d/2) tetap tajam dan bebas kehilangan digit!. Uji mandiri: modifikasi satu sudut atau sisi pada 'Mengapa Buku 23 memerlukan rumus haversine?', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pratinjau jarak 13B ('Mengapa Buku 23 memerlukan rumus haversine?'); azimuth/navigasi penuh dibahas di Buku 23.</p>
+  <p>Pratinjau jarak 13B ('Mengapa Buku 23 memerlukan rumus haversine?'); azimuth/navigasi penuh di Buku 23.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 13A ke 13C (Van Brummelen, 2013, Bab 7).</p>
@@ -2101,7 +2101,7 @@
   <p>Untuk jarak dua titik sangat dekat Δφ = 0,001° dan Δλ = 0,001° di khatulistiwa, rumus kosinus memberi cos d ≈ 0,9999999997 (rawan pembulatan), sedangkan haversine memberi d ≈ 0,001414° ≈ 157 m secara stabil. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pratinjau jarak 13C ('Sudut haluan awal sebagai sudut B pada segitiga kutub'); azimuth/navigasi penuh dibahas di Buku 23.</p>
+  <p>Pratinjau jarak 13C ('Sudut haluan awal sebagai sudut B pada segitiga kutub'); azimuth/navigasi penuh di Buku 23.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 13B ke 13D (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -2133,7 +2133,7 @@
   <p>Rute Jakarta (φ_1 = −6,20°, λ_1 = 106,85°) ke Tokyo (φ_2 = 35,68°, λ_2 = 139,69°, Δλ = 32,84°): sin(−6,20°) sin(35,68°) = (−0,10799)(0,58326) = −0,06299; cos(−6,20°) cos(35,68°) cos(32,84°) = (0,99415)(0,81229)(0,84019) = 0,67848; jumlah cos d = 0,61549 ⇒ d ≈ 52,01° ≈ 0,9078 rad. Jarak lingkaran besar ≈ 6.371 × 0,9078 ≈ 5.783 km. Praktik langsung: selesaikan satu kasus baru bertema 'Perhitungan jarak satu contoh dua kota' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pratinjau jarak 13D ('Perhitungan jarak satu contoh dua kota'); azimuth/navigasi penuh dibahas di Buku 23.</p>
+  <p>Pratinjau jarak 13D ('Perhitungan jarak satu contoh dua kota'); azimuth/navigasi penuh di Buku 23.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 13C ke 13E (Green, 1985, Bab 1–2).</p>
@@ -2165,7 +2165,7 @@
   <p>Jarak lingkaran besar Jakarta–Tokyo (d ≈ 52,01° ≈ 5.783 km) dihitung di Buku 22 dengan hukum kosinus sisi; rincian azimuth awal, titik puncak lintasan, dan waypoints pelayaran dibahas tuntas di Buku 23. Tugas pembaca: kerjakan versi terbalik dari contoh 13E untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pratinjau jarak 13E ('Batas cakupan dengan Buku 23'); azimuth/navigasi penuh dibahas di Buku 23.</p>
+  <p>Pratinjau jarak 13E ('Batas cakupan dengan Buku 23'); azimuth/navigasi penuh di Buku 23.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 13 menuju Bab 14 (Hubungan dengan Astronomi Sferis (Pratinjau Buku 24)) (Van Brummelen, 2013, Bab 7).</p>
@@ -2371,7 +2371,7 @@
   <p>Pada a = 0,01°, cos a = 0,999999985 memerlukan minimal 9 digit angka penting agar akurat. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 15A: hukum 'Pembatalan angka (catastrophic cancellation) pada hukum kosinus'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 15A ('Pembatalan angka (catastrophic cancellation) pada hukum kosinus'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 14 (Hubungan dengan Astronomi Sferis (Pratinjau Buku 24)) ke 15B (Green, 1985, Bab 1–2).</p>
@@ -2400,10 +2400,10 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Gunakan tan(A/2) sebagai pilihan default untuk implementasi perangkat lunak SSS. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ambil a = 40°, b = 50°, c = 60° (s = 75°): rumus L'Huilier memberi tan²(E/4) = tan 37,5° tan 17,5° tan 12,5° tan 7,5° ≈ 0,00707 ⇒ E/4 ≈ 4,81° ⇒ E ≈ 19,24°. Praktik langsung: selesaikan satu kasus baru bertema 'Keunggulan mutlak rumus tan(A/2) pada SSS' memakai tiga desimal.</p>
+  <p>Pada SSS sangat lancip (a = 0,02 rad, b = 0,02 rad, c = 0,03 rad, s = 0,035 rad), hukum kosinus menghasilkan cos A ≈ 0,4375 dengan kehilangan angka berarti, sedangkan rumus setengah sudut tan(A/2) = √(sin(s−b)sin(s−c)/(sin s sin(s−a))) hanya memakai sinus sudut kecil sehingga stabil hingga presisi penuh mesin. Praktik langsung: selesaikan satu kasus baru bertema 'Keunggulan mutlak rumus tan(A/2) pada SSS' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 15B khusus 'Keunggulan mutlak rumus tan(A/2) pada SSS'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 15B ('Keunggulan mutlak rumus tan(A/2) pada SSS'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 15A ke 15C (Todhunter, 2025, Bab 8).</p>
@@ -2435,7 +2435,7 @@
   <p>Inilah sebabnya pada segitiga hampir siku-siku, rumus kosinus jauh lebih dapat dipercaya daripada hukum sinus. Tugas pembaca: kerjakan versi terbalik dari contoh 15C untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 15C tegas pada 'Kapan hukum sinus gagal memberi presisi tinggi?' dalam ruang lingkup Bab 15.</p>
+  <p>Lingkup 15C ('Kapan hukum sinus gagal memberi presisi tinggi?'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 15B ke 15D (Smart &amp; Green, 1977, Bab 1–2).</p>
@@ -2464,10 +2464,10 @@
   <p>Langkah 1: Lakukan clamp hanya jika kelebihan &lt; 10⁻⁶. Langkah 2: bila lebih besar, data input memang tidak valid!.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk segitiga sama sisi bersisi a = 60° (A = 70,53°, E = 31,59°), pada bola bumi R = 6.371 km luasnya adalah L = R² E = (6.371)² × 0,5513 ≈ 22,38 juta km². Latihan cek: verifikasi kembali hasil 15D dengan identitas sferis pasangan.</p>
+  <p>Pada komputer IEEE-754, galat pembulatan dapat menghasilkan argumen cos A = 1,0000002 sehingga memicu galat domain NaN pada arccos(1,0000002). Menerapkan penjepit clamp(x, −1, 1) mengubah nilai menjadi tepat 1,0 sehingga mengembalikan A = 0° secara aman. Latihan cek: verifikasi kembali hasil 15D dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 15D berhenti di 'Menangani pembulatan argumen sedikit di luar [−1, 1]'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 15D ('Menangani pembulatan argumen sedikit di luar [−1, 1]'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 15C ke 15E (Green, 1985, Bab 1–2).</p>
@@ -2499,7 +2499,7 @@
   <p>Untuk segitiga datar hampir tepat, hasil keduanya mendekati nilai kosinus datar 44,42°. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 15E: 'Latihan membandingkan akurasi dua metode' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 15E ('Latihan membandingkan akurasi dua metode'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 15 menuju Bab 16 (Identitas Tambahan dan Dualitas Kompleks) (Van Brummelen, 2013, Bab 8).</p>
@@ -2538,7 +2538,7 @@
   <p>Untuk sisi kecil a = 0,1 rad, b = 0,15 rad, C = 60°, rumus sferis eksak memberi c ≈ 0,13229 rad, selisih tipis dari hukum kosinus datar √(0,01 + 0,0225 − 0,015) = 0,13229 rad hingga 5 desimal. Soal cepat: ganti data numerik 'Aturan sin²(a/2) versi kosinus sisi (fondasi haversine)' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 16A: 'Aturan sin²(a/2) versi kosinus sisi (fondasi haversine)' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 16A ('Aturan sin²(a/2) versi kosinus sisi (fondasi haversine)'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 15 (Stabilitas Numerik dan Pemilihan Rumus Terbaik) ke 16B (Van Brummelen, 2013, Bab 8).</p>
@@ -2567,10 +2567,10 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Ini adalah rumus tertua di seluruh sejarah trigonometri sferis (Menelaus, ~100 M)!. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan pada a = 60°, b = 60°, C = 60°: hukum kosinus datar memberi c = 60°, sedangkan hukum kosinus sferis memberi cos c = 0,25 + 0,75(0,5) = 0,625 ⇒ c ≈ 51,32° (selisih −8,68°). Tantangan singkat: bandingkan keluaran 'Teorema Menelaus sferis (pengantar singkat)' saat ukuran sudut diperkecil separuhnya.</p>
+  <p>Uji Menelaus sferis: ambil segitiga sferis dengan titik potong transversal membagi sisi menjadi pasangan (AD = 30°, DB = 30°), (BE = 40°, EC = 20°), dan perbandingan luar sin CF / sin FA ditentukan tepat oleh (sin 30°/sin 30°) × (sin 40°/sin 20°) × (sin CF/sin FA) = 1 ⇒ sin CF / sin FA = sin 20° / sin 40° ≈ 0,5321. Tantangan singkat: bandingkan keluaran 'Teorema Menelaus sferis (pengantar singkat)' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 16B: hukum 'Teorema Menelaus sferis (pengantar singkat)'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 16B ('Teorema Menelaus sferis (pengantar singkat)'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 16A ke 16C (Todhunter, 2025, Bab 8).</p>
@@ -2599,10 +2599,10 @@
   <p>Langkah 1: Identifikasi besaran dan syarat domain pada rumus. Langkah 2: Berlaku sebagai alat bukti bahwa garis berat dan garis bagi berpotongan di satu titik. Langkah 3: Verifikasi satuan (derajat/radian) serta konsistensi kuadran hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a = 50°, b = 60°, C = 70°: hukum sinus sferis memberi rasio sin a/sin A sama seperti bentuk datar, tetapi saat sisi diperbesar mendekati 180° kelengkungan bola membuat sin a mengecil kembali. Uji mandiri: modifikasi satu sudut atau sisi pada 'Teorema Ceva sferis (konkurensi garis besar)', lalu hitung ulang.</p>
+  <p>Uji Ceva sferis: pada segitiga sferis sama sisi dengan tiga garis besar berat (sudut puncak terbagi sama besar 35° dan 35°), hasil kali rasio sinus ketiga pasangan sudut adalah (sin 35°/sin 35°) × (sin 35°/sin 35°) × (sin 35°/sin 35°) = 1, memverifikasi kekonkurenan secara eksak. Uji mandiri: modifikasi satu sudut atau sisi pada 'Teorema Ceva sferis (konkurensi garis besar)', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 16C khusus 'Teorema Ceva sferis (konkurensi garis besar)'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 16C ('Teorema Ceva sferis (konkurensi garis besar)'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 16B ke 16D (Todhunter, 2025, Bab 8).</p>
@@ -2634,7 +2634,7 @@
   <p>Pada segitiga tri-kuadranal (b = c = 90°, A = 90°): tan(E/2) = 1 / 1 = 1 ⇒ E/2 = 45° ⇒ E = 90°!. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 16D tegas pada 'Rumus Cagnoli untuk luas dari dua sisi dan sudut apit' dalam ruang lingkup Bab 16.</p>
+  <p>Lingkup 16D ('Rumus Cagnoli untuk luas dari dua sisi dan sudut apit'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 16C ke 16E (Todhunter, 2025, Bab 8).</p>
@@ -2666,7 +2666,7 @@
   <p>Pada segitiga dengan a = 50°, b = 60°, c = 70°, jumlah sudut hasil sferis adalah 53,01° + 67,10° + 78,46° ≈ 198,57° &gt; 180°, melampaui batas datar sebesar lebihan sferis E ≈ 18,57°. Praktik langsung: selesaikan satu kasus baru bertema 'Ringkasan identitas turunan untuk referensi cepat' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 16E berhenti di 'Ringkasan identitas turunan untuk referensi cepat'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 16E ('Ringkasan identitas turunan untuk referensi cepat'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 16 menuju Bab 17 (Kesalahan Umum dalam Hukum Trigonometri Sferis) (Van Brummelen, 2013, Bab 8).</p>
@@ -2705,7 +2705,7 @@
   <p>Uji kesalahan tanda: untuk A = 60°, B = 70°, C = 80°, rumus salah cos a = (cos A − cos B cos C)/(sin B sin C) memberi cos a ≈ 0,468 ⇒ a ≈ 62,1°, berbeda jauh dari rumus benar cos a = (cos A + cos B cos C)/(sin B sin C) ≈ 0,605 ⇒ a ≈ 52,8°. Tugas pembaca: kerjakan versi terbalik dari contoh 17A untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 17A berhenti di 'Salah tanda minus pada hukum kosinus sudut'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 17A ('Salah tanda minus pada hukum kosinus sudut'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 16 (Identitas Tambahan dan Dualitas Kompleks) ke 17B (Todhunter, 2025, Bab 8).</p>
@@ -2737,7 +2737,7 @@
   <p>Saat menghitung sin B = 0,8000 pada segitiga dengan sudut tumpul B = 126,87°, menekan arcsin di kalkulator hanya memberi 53,13°; wajib cek pertidaksamaan sisi-sudut untuk menolak atau menerima komplemen 126,87°. Latihan cek: verifikasi kembali hasil 17B dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 17B: 'Menggunakan hukum sinus tanpa mengecek sudut tumpul' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 17B ('Menggunakan hukum sinus tanpa mengecek sudut tumpul'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 17A ke 17C (Van Brummelen, 2013, Bab 9).</p>
@@ -2769,7 +2769,7 @@
   <p>Pada segitiga hampir datar (a = 0,002 rad), pemakaian hukum kosinus langsung memberi 1 − cos a ≈ 2×10⁻⁶ sehingga kalkulator 6 digit kehilangan hampir seluruh angka berarti. Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 17C: hukum 'Mengabaikan cabang kedua pada kasus SSA dan AAS'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 17C ('Mengabaikan cabang kedua pada kasus SSA dan AAS'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 17B ke 17D (Todhunter, 2025, Bab 8).</p>
@@ -2801,7 +2801,7 @@
   <p>Jika suatu soal SSA memberi sin B = 0,7500 dengan a = 50° dan b = 65°, mengabaikan uji b &gt; a membuat solusi sah B_2 = 131,41° hilang sehingga analisis menjadi tidak lengkap. Soal cepat: ganti data numerik 'Menghitung sudut ketiga dengan 180° − (A + B)' ke kuadran berbeda dan periksa tanda hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 17D khusus 'Menghitung sudut ketiga dengan 180° − (A + B)'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 17D ('Menghitung sudut ketiga dengan 180° − (A + B)'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 17C ke 17E (Van Brummelen, 2013, Bab 9).</p>
@@ -2833,7 +2833,7 @@
   <p>Menghitung lebihan sferis E = 30° lalu langsung mengalikannya dengan R² = 6.371² tanpa mengubah 30° ke π/6 rad menghasilkan luas 30 kali lipat terlalu besar (salah satuan fatal). Tantangan singkat: bandingkan keluaran 'Memasukkan kilometer langsung ke sin/cos' saat ukuran sudut diperkecil separuhnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 17E tegas pada 'Memasukkan kilometer langsung ke sin/cos' dalam ruang lingkup Bab 17.</p>
+  <p>Lingkup 17E ('Memasukkan kilometer langsung ke sin/cos'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Bab 17 menuju Bab 18 (Latihan Sintesis Lengkap Enam Kasus) (Green, 1985, Bab 1–2).</p>
@@ -2872,7 +2872,7 @@
   <p>Latihan terpadu SSS: untuk a = 52°, b = 64°, c = 72°, hitung sudut A, B, C dengan hukum kosinus sisi lalu verifikasi silang memakai hukum sinus. Uji mandiri: modifikasi satu sudut atau sisi pada 'Sintesis 1', lalu hitung ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 18A tegas pada 'Sintesis 1' dalam ruang lingkup Bab 18.</p>
+  <p>Lingkup 18A ('Sintesis 1'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Bab 17 (Kesalahan Umum dalam Hukum Trigonometri Sferis) ke 18B (Todhunter, 2025, Bab 8).</p>
@@ -2904,7 +2904,7 @@
   <p>Latihan terpadu SAS: untuk b = 48°, c = 66°, A = 54°, cari a melalui hukum kosinus sisi dan sudut B, C melalui Analogi Napier. Eksperimen kecil: substitusi nilai batas ke rumus di atas dan tafsirkan keluarannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 18B berhenti di 'Sintesis 2'; navigasi rinci di Buku 23.</p>
+  <p>Lingkup 18B ('Sintesis 2'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 18A ke 18C (Van Brummelen, 2013, Bab 9).</p>
@@ -2936,7 +2936,7 @@
   <p>Latihan terpadu ASA: untuk A = 50°, B = 68°, c = 55°, cari C lewat kosinus sudut dan sisi a, b lewat Analogi Napier. Praktik langsung: selesaikan satu kasus baru bertema 'Sintesis 3' memakai tiga desimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Wilayah 18C: 'Sintesis 3' (oblik); aturan Napier tetap milik Buku 21.</p>
+  <p>Lingkup 18C ('Sintesis 3'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 18B ke 18D (Green, 1985, Bab 1–2).</p>
@@ -2968,7 +2968,7 @@
   <p>Latihan terpadu SSA: untuk a = 45°, b = 55°, A = 40°, cek nilai sin B dan tentukan apakah terbentuk 0, 1, atau 2 solusi. Tugas pembaca: kerjakan versi terbalik dari contoh 18D untuk mencari besaran asal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasan 18D: hukum 'Sintesis 4'; astronomi observasi di Buku 24.</p>
+  <p>Lingkup 18D ('Sintesis 4'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 18C ke 18E (Todhunter, 2025, Bab 8).</p>
@@ -3000,7 +3000,7 @@
   <p>Latihan terpadu AAA: untuk A = 72°, B = 64°, C = 80°, tentukan sisi a, b, c dari hukum kosinus sudut serta hitung lebihan sferis E = 36°. Latihan cek: verifikasi kembali hasil 18E dengan identitas sferis pasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Lingkup 18E khusus 'Sintesis 5'; dasar bola berada di Buku 20.</p>
+  <p>Lingkup 18E ('Sintesis 5'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penghubung 18D ke 18F (Van Brummelen, 2013, Bab 9).</p>
@@ -3032,7 +3032,7 @@
   <p>(1) 'Hukum sinus sferis bersifat swadual' (Benar). (2) 'Kasus AAA di bola memiliki banyak solusi sebangun' (Salah, tunggal!). (3) 'Pada bola, AAS dapat memiliki dua solusi valid' (Benar). (4) 'Tanda depan cos B cos C pada hukum kosinus sudut adalah negatif' (Benar). (5) 'Rumus haversine diturunkan langsung dari hukum kosinus sisi' (Benar). Refleksi hitung: hitung ulang dengan pembulatan dua vs empat desimal lalu catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus 18F tegas pada 'Uji diagnostik benar/salah Buku 22' dalam ruang lingkup Bab 18.</p>
+  <p>Lingkup 18F ('Uji diagnostik benar/salah Buku 22'): hukum oblik di Buku 22; Napier di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
   <p>Penutup Buku 22; prasyarat Buku 23 (Navigasi Lingkaran Besar dan Jarak Haversine) (Van Brummelen, 2013, Bab 9).</p>
