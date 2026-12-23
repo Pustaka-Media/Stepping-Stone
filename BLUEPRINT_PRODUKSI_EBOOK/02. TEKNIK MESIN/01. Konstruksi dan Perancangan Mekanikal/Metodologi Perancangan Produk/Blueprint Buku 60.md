@@ -286,9 +286,9 @@
   <h4>Poin bahasan</h4>
   <p>Pertanyaan mengarahkan menyisipkan penilaian atau jawaban yang diharapkan, misalnya “Anda tentu menyukai tutup yang lebih praktis, bukan?” Ubah menjadi pertanyaan netral seperti “Bagaimana pengalaman Anda menggunakan tutup ini?” Bias konfirmasi muncul ketika pewawancara lebih mencatat jawaban yang mendukung dugaan awal daripada jawaban yang bertentangan. Susun pertanyaan sebelum wawancara, ajukan urutan yang sama kepada responden, dan simpan bukti yang tidak sesuai dugaan; proses pengembangan produk memerlukan pengumpulan serta evaluasi kebutuhan secara terstruktur (Ulrich dkk., 2020).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pertanyaan netral adalah pertanyaan yang tidak mengisyaratkan jawaban yang diinginkan. Untuk audit jawaban, P adalah jumlah respons positif, N jumlah respons negatif, dan U jumlah respons tidak pasti; seluruhnya berupa hitungan responden pada pertanyaan yang sama dan P + N + U = jumlah jawaban sah.</p>
+  <p>Pertanyaan netral adalah pertanyaan yang tidak mengisyaratkan jawaban yang diinginkan. Untuk audit jawaban, P adalah jumlah respons positif, N jumlah respons negatif, dan U jumlah respons tidak pasti; seluruhnya berupa hitungan responden pada pertanyaan yang sama dan P + N + U = jumlah jawaban sah. M = total jawaban sah = P + N + U (membedakan dari N sebagai jumlah respons negatif).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Proporsi kategori j dihitung dengan pⱼ = nⱼ ÷ N × 100%, dengan j ∈ {P, N, U}. Langkah: tandai kata penilaian atau asumsi dalam draf; tulis ulang sebagai pertanyaan pengalaman terbuka; uji coba pada satu orang; catat jawaban positif, negatif, dan tidak pasti; periksa bahwa jumlah kategori sama dengan jumlah jawaban sah.</p>
+  <p>Proporsi kategori j dihitung dengan pⱼ = nⱼ ÷ M × 100%, dengan j ∈ {P, N, U}. Langkah: tandai kata penilaian atau asumsi dalam draf; tulis ulang sebagai pertanyaan pengalaman terbuka; uji coba pada satu orang; catat jawaban positif, negatif, dan tidak pasti; periksa bahwa jumlah kategori sama dengan jumlah jawaban sah.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: dari 10 jawaban sah tentang tutup botol, 4 positif, 3 negatif, dan 3 tidak pasti. Proporsinya adalah P = 4 ÷ 10 × 100% = 40%, N = 3 ÷ 10 × 100% = 30%, dan U = 3 ÷ 10 × 100% = 30%; totalnya 100%. Latihan: Dari 12 jawaban sah, terdapat 5 positif, 4 negatif, dan 3 tidak pasti; hitung ketiga proporsi dan tulis ulang pertanyaan “Bukankah tutup ini mudah dibuka?” secara netral.</p>
   <h4>Batas Cakupan</h4>
@@ -296,7 +296,7 @@
   <h4>Keterkaitan</h4>
   <p>Prasyaratnya adalah tujuan wawancara dan pertanyaan draf yang jelas. Pertanyaan netral perlu dipertahankan saat wawancara individual maupun diskusi kelompok terarah pada Subbab D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan hitung terjadi ketika kategori positif, negatif, dan tidak pasti tidak mencakup seluruh jawaban sah; periksa bahwa P + N + U = N. Kesalahan konsep terjadi ketika pewawancara menafsirkan diam sebagai persetujuan; catat diam sebagai tidak ada jawaban sampai responden mengklarifikasi.</p>
+  <p>Kesalahan hitung terjadi ketika kategori positif, negatif, dan tidak pasti tidak mencakup seluruh jawaban sah; periksa bahwa P + N + U = M. Kesalahan konsep terjadi ketika pewawancara menafsirkan diam sebagai persetujuan; catat diam sebagai tidak ada jawaban sampai responden mengklarifikasi.</p>
   </details>
   <details>
   <summary><h3>D. Pelaksanaan diskusi kelompok terarah (focus group) yang produktif</h3></summary>
@@ -1521,7 +1521,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: pilih spesifikasi bagian berprioritas; identifikasi operasi yang membentuk atau memengaruhi setiap spesifikasi; isi Nₖₗ; hitung Dₗ = Σ(BₖNₖₗ); normalisasi dₗ; lalu tentukan parameter proses, sasaran, serta cara pemantauan. Pastikan definisi skor hubungan konsisten di seluruh matriks.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh numerik: bobot dua spesifikasi bagian ialah 486 untuk diameter seal dan 378 untuk kekerasan bahan. Operasi pembentukan dan pemotongan memiliki baris hubungan (9, 1) dan (3, 9). Prioritas pembentukan = 486×9 + 378×3 = 5.490; prioritas pemotongan = 486×1 + 378×9 = 3.888; total 9.378. Prioritas relatifnya 5.490 ÷ 9.378 = 58,54% setelah pembulatan dua desimal, dan 3.888 ÷ 9.378 = 41,46%; jumlahnya 100,00%. Latihan: bobot spesifikasi 300 dan 200, dengan hubungan operasi A (9, 3) dan operasi B (1, 9); hitung prioritas absolut serta relatif.</p>
+  <p>Contoh numerik: bobot dua spesifikasi bagian ialah 486 untuk diameter seal dan 378 untuk kekerasan bahan. Operasi pembentukan dan pemotongan memiliki baris hubungan (9, 1) dan (3, 9). Prioritas pembentukan = 486×9 + 378×3 = 5.508; prioritas pemotongan = 486×1 + 378×9 = 3.888; total 9.396. Prioritas relatifnya 5.508 ÷ 9.396 = 58,62% setelah pembulatan dua desimal, dan 3.888 ÷ 9.396 = 41,38%; jumlahnya 100,00%. Latihan: bobot spesifikasi 300 dan 200, dengan hubungan operasi A (9, 3) dan operasi B (1, 9); hitung prioritas absolut serta relatif.</p>
   <h4>Batas Cakupan</h4>
   <p>Matriks ini tidak menentukan urutan proses optimal, parameter mesin tervalidasi, atau kapasitas fasilitas. Penetapan proses nyata memerlukan data peralatan, material, keselamatan kerja, dan kemampuan proses.</p>
   <h4>Keterkaitan</h4>
@@ -1542,7 +1542,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: pilih operasi prioritas; tentukan karakteristik kendali yang berhubungan; isi Pₗₘ; hitung Eₘ = Σ(DₗPₗₘ); hitung eₘ; kemudian tetapkan metode, frekuensi, dan respons kendali. Jangan menurunkan batas penerimaan dari bobot prioritas; batas itu harus berasal dari spesifikasi yang disetujui.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh numerik: bobot operasi pembentukan dan pemotongan ialah 5.490 dan 3.888. Dua kendali adalah pemeriksaan dimensi dan pemeriksaan visual; baris hubungan masing-masing (9, 3) dan (1, 9). Prioritas dimensi = 5.490×9 + 3.888×1 = 53.298; prioritas visual = 5.490×3 + 3.888×9 = 51.462; total 104.760. Bobot relatifnya 50,877…% dan 49,122…%, yang jumlah eksaknya 100% sebelum pembulatan. Rencana ilustratif: ukur diameter dalam mm setiap 30 menit; batas penerimaan harus mengikuti spesifikasi yang telah disahkan. Latihan: bobot operasi 400 dan 250, dengan hubungan kendali A (9, 3) dan kendali B (1, 9); hitung kedua prioritas dan persentasenya.</p>
+  <p>Contoh: melanjutkan Rumah 3, bobot operasi pembentukan dan pemotongan adalah 5.508 dan 3.888. Jika matriks hubungan terhadap kendali kualitas dimensi dan visual berturut-turut (9, 3) dan (1, 9), maka prioritas kendali dimensi = 5.508 × 9 + 3.888 × 1 = 49.572 + 3.888 = 53.460 dan prioritas kendali visual = 5.508 × 3 + 3.888 × 9 = 16.524 + 34.992 = 51.516. Total skor = 53.460 + 51.516 = 104.976, sehingga bobot relatif kendali dimensi ≈ 50,93% dan visual ≈ 49,07%. Latihan: hitung ulang bobot relatif kendali dimensi dan visual bila hubungan pemotongan ke dimensi berubah dari 1 menjadi 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini tidak menetapkan rencana sampling statistik, kapabilitas proses, atau sistem manajemen mutu tertentu. Frekuensi pemeriksaan dan batas penerimaan pada penerapan nyata harus ditetapkan berdasarkan risiko, standar yang berlaku, serta data proses.</p>
   <h4>Keterkaitan</h4>
@@ -1695,7 +1695,7 @@
   <h4>Poin bahasan</h4>
   <p>Kebutuhan must-be merupakan syarat dasar: pemenuhannya dianggap wajar, sedangkan ketiadaannya dapat menimbulkan ketidakpuasan; kebutuhan one-dimensional cenderung meningkatkan kepuasan seiring peningkatan kinerjanya. Kebutuhan pemikat atau attractive dapat meningkatkan kepuasan saat hadir, walaupun ketiadaannya belum tentu dikeluhkan. Klasifikasi Kano menggunakan pasangan pertanyaan fungsional dan disfungsional, lalu mengodekan kombinasi jawabannya ke kategori, bukan sekadar mengandalkan nilai kepentingan yang dinyatakan langsung (Akao, 1990). Hasil klasifikasi harus dibaca sebagai pola respons kelompok sasaran, bukan sifat universal suatu fitur.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Misalkan n adalah jumlah responden, nₖ adalah jumlah responden yang mengklasifikasikan atribut ke kategori k, dan pₖ = nₖ ÷ n adalah proporsi kategori, dengan n ∈ bilangan bulat positif dan 0 ≤ pₖ ≤ 1. Kategori k ∈ {M, O, A, I, R, Q}, dengan M = must-be, O = one-dimensional, A = attractive, I = indifferent, R = reverse, dan Q = questionable; pₖ tidak bersatuan. Notasi tambahan untuk pengukuran dan toleransi dapat berupa °, ′, ″, π, δ, α, φ, λ, ω, ≤, ≥, ≠, √, dan ² sesuai konteks teknis, tanpa mengubah makna klasifikasi.</p>
+  <p>Misalkan n adalah jumlah responden, nₖ adalah jumlah responden yang mengklasifikasikan atribut ke kategori k, dan pₖ = nₖ ÷ n adalah proporsi kategori, dengan n ∈ bilangan bulat positif dan 0 ≤ pₖ ≤ 1. Kategori k ∈ {M, O, A, I, R, Q}, dengan M = must-be, O = one-dimensional, A = attractive, I = indifferent, R = reverse, dan Q = questionable; pₖ tidak bersatuan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk setiap atribut, berikan pertanyaan fungsional tentang kondisi atribut tersedia dan disfungsional tentang kondisi atribut tidak tersedia. Kodekan pasangan jawaban memakai tabel evaluasi Kano yang konsisten, hitung nₖ untuk setiap kategori, lalu hitung pₖ = nₖ ÷ n dan kategori dominan k* = argmaksₖ(nₖ). Jika terjadi seri atau proporsi jawaban Q tinggi, periksa kembali redaksi pertanyaan dan laporkan ketidakpastian, bukan memaksakan satu kategori.</p>
   <h4>Contoh &amp; latihan</h4>
