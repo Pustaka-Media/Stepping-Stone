@@ -798,7 +798,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$M_{g,\text{steer}} = I_s \omega_s \Omega_{\text{steer}}$, dengan $\Omega_{\text{steer}} = v/R$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rotor turbin kapal ($I_s = 1800\,\text{kg}\cdot\text{m}^2$) berputar $2400\,\text{rpm}$ searah jarum jam dilihat dari buritan. Jika kapal berbelok ke kanan di lintasan $R = 300\,\text{m}$ dengan $v = 12\,\text{m/s}$, hitung $M_{g,\text{steer}}$ dan tentukan apakah haluan terangkat atau menukik → hasil: $M_g=18{,}10\,\text{kN}\cdot\text{m}$ (haluan terangkat).</p>
+  <p>Rotor turbin kapal ($I_s = 1800\,\text{kg}\cdot\text{m}^2$) berputar $2400\,\text{rpm}$ searah jarum jam dilihat dari buritan. Jika kapal berbelok ke kanan di lintasan $R = 300\,\text{m}$ dengan $v = 12\,\text{m/s}$, hitung $M_{g,\text{steer}}$ dan tentukan apakah haluan terangkat atau menukik → hasil: $M_g=18{,}10\,\text{kN}\cdot\text{m}$ (haluan menukik/turun).</p>
   <h4>Batas Cakupan</h4>
   <p>Mengabaikan momen pemulih hidrostatis lambung kapal (metacentric height $GM_L$) yang membatasi sudut trim aktual.</p>
   <h4>Keterkaitan</h4>
