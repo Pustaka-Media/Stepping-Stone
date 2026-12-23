@@ -60,7 +60,7 @@
   </details>
   <details>
   <summary><h3>C. Peta batas terhadap Buku 13 (ISA-95) dan Buku 24 (IIoT)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1C menguraikan fokus pada koneksi data hub/PLC ke MES ringan, OEE, dan energi per unit (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 1C menguraikan fokus pada koneksi data hub/PLC ke MES ringan, OEE, dan energi per unit (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Usai 1C, pembaca dapat memahami posisi Buku 55 di antara teori piramida otomasi dan protokol IIoT lanjut.</p>
@@ -68,12 +68,12 @@
   <ul>
     <li>Fokus pada koneksi data hub/PLC ke MES ringan, OEE, dan energi per unit</li>
     <li>Rujuk struktur level 0–4 ISA-95 pada Buku 13</li>
-    <li>Rujuk detail protokol MQTT/OPC UA lanjutan serta digital twin pada Buku 24 (IEC 62264:2013 (ISA-95))</li>
+    <li>Rujuk detail protokol MQTT/OPC UA lanjutan serta digital twin pada Buku 24 (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Work unit/work center (IEC 62264), data hub lokal, dan batas ruang lingkup.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Rujuk struktur level 0–4 ISA-95 pada Buku 13. 2. Rujuk detail protokol MQTT/OPC UA lanjutan serta digital twin pada Buku 24. 3. Gunakan Buku 55 khusus untuk pengumpulan data OEE, downtime, dan energi di sisi mesin. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Rujuk struktur level 0–4 ISA-95 pada Buku 13. 2. Rujuk detail protokol MQTT/OPC UA lanjutan serta digital twin pada Buku 24. 3. Gunakan Buku 55 khusus untuk pengumpulan data OEE, downtime, dan energi di sisi mesin. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Di dalam Buku 55, satu work unit (mesin pengemas) mengirimkan ringkasan produksi dan kWh tiap siklus/menit ke data hub lokal untuk laporan shift. Latihan: buku mana yang membahas detail protokol IIoT dan digital twin? Jawab: Buku 24.</p>
   <h4>Batas Cakupan</h4>
@@ -110,7 +110,7 @@
   </details>
   <details>
   <summary><h3>E. Tahapan kesiapan mesin (brownfield vs greenfield)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1E menguraikan pendekatan non-invasif memakai gateway baca-saja untuk mesin lama (brownfield) (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 1E menguraikan pendekatan non-invasif memakai gateway baca-saja untuk mesin lama (brownfield) (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Fokus kompetensi 1E: memilih strategi penghubungan sesuai usia dan kemampuan PLC yang sudah terpasang.</p>
@@ -118,12 +118,12 @@
   <ul>
     <li>Pendekatan non-invasif memakai gateway baca-saja untuk mesin lama (brownfield)</li>
     <li>Periksa apakah mesin lama memiliki port komunikasi terbuka</li>
-    <li>Jika tertutup/tua, pasang sensor paralel (CT arus, sensor foto) ke data hub eksternal (IEC 62264:2013 (ISA-95))</li>
+    <li>Jika tertutup/tua, pasang sensor paralel (CT arus, sensor foto) ke data hub eksternal (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Brownfield retrofit, sensor tambahan non-kontak, dan integrasi native.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa apakah mesin lama memiliki port komunikasi terbuka. 2. Jika tertutup/tua, pasang sensor paralel (CT arus, sensor foto) ke data hub eksternal. 3. Pastikan modifikasi tidak mengubah logika keselamatan mesin asli. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Periksa apakah mesin lama memiliki port komunikasi terbuka. 2. Jika tertutup/tua, pasang sensor paralel (CT arus, sensor foto) ke data hub eksternal. 3. Pastikan modifikasi tidak mengubah logika keselamatan mesin asli. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Matriks penilaian pada 10 mesin pabrik menunjukkan 6 unit greenfield (siap koneksi native) dan 4 unit brownfield tanpa port Ethernet (diarahkan ke jalur retrofit eksternal yang dibahas rinci di subbab 11D). Latihan: kriteria utama memisahkan mesin ke jalur native atau retrofit? Jawab: ketersediaan port/protokol komunikasi terbuka dan status dukungan firmware PLC.</p>
   <h4>Batas Cakupan</h4>
@@ -166,7 +166,7 @@
 
   <details>
   <summary><h3>A. Arsitektur jalur data satu arah: PLC → Data Hub → MES ringan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2A menguraikan penggunaan perangkat perantara (data hub/edge collector) sebagai penyangga baca-saja (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 2A menguraikan penggunaan perangkat perantara (data hub/edge collector) sebagai penyangga baca-saja (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembelajar mampu memisahkan beban komunikasi analitik dari siklus kendali real-time PLC.</p>
@@ -174,12 +174,12 @@
   <ul>
     <li>Penggunaan perangkat perantara (data hub/edge collector) sebagai penyangga baca-saja</li>
     <li>Hubungkan PLC mesin ke data hub lokal melalui koneksi baca-saja (read-only)</li>
-    <li>Lakukan penataan satuan dan stempel waktu di data hub (IEC 62264:2013 (ISA-95))</li>
+    <li>Lakukan penataan satuan dan stempel waktu di data hub (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Data hub, read-only polling, store-and-forward, dan beban siklus PLC.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hubungkan PLC mesin ke data hub lokal melalui koneksi baca-saja (read-only). 2. Lakukan penataan satuan dan stempel waktu di data hub. 3. Kirim data ringkas ke historian/dashboard MES ringan. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Hubungkan PLC mesin ke data hub lokal melalui koneksi baca-saja (read-only). 2. Lakukan penataan satuan dan stempel waktu di data hub. 3. Kirim data ringkas ke historian/dashboard MES ringan. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika 5 dasbor berbeda langsung membaca PLC sekaligus, CPU kontroler dapat terbebani; satu data hub mengumpulkan data 1 kali lalu mendistribusikannya ke semua pembaca. Latihan: manfaat utama fitur store-and-forward pada data hub? Jawab: menyimpan data sementara saat jaringan pabrik putus agar tidak hilang.</p>
   <h4>Batas Cakupan</h4>
@@ -191,7 +191,7 @@
   </details>
   <details>
   <summary><h3>B. Konvensi penamaan tag dan hierarki folder data</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2B menguraikan skema `[Area]/[Lini]/[Mesin]/[Subsistem]/[Variabel]_[Satuan]` (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 2B menguraikan skema `[Area]/[Lini]/[Mesin]/[Subsistem]/[Variabel]_[Satuan]` (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Target 2B: merancang struktur nama tag konsisten agar mudah dicari dan diperluas ke mesin baru.</p>
@@ -199,12 +199,12 @@
   <ul>
     <li>Skema `[Area]/[Lini]/[Mesin]/[Subsistem]/[Variabel]_[Satuan]`</li>
     <li>Tetapkan pola penamaan seragam sebelum membuat tag pertama</li>
-    <li>Hindari nama generik seperti `Tag1` atau `DB10_DW4` (IEC 62264:2013 (ISA-95))</li>
+    <li>Hindari nama generik seperti `Tag1` atau `DB10_DW4` (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Namespace tag, metadata satuan, tipe data, dan deskripsi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan pola penamaan seragam sebelum membuat tag pertama. 2. Hindari nama generik seperti `Tag1` atau `DB10_DW4`. 3. Sertakan satuan (`_C`, `_kWh`, `_pcs`, `_rpm`) di ujung nama atau kolom metadata. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Tetapkan pola penamaan seragam sebelum membuat tag pertama. 2. Hindari nama generik seperti `Tag1` atau `DB10_DW4`. 3. Sertakan satuan (`_C`, `_kWh`, `_pcs`, `_rpm`) di ujung nama atau kolom metadata. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Tag `Pabrik1/LiniB/Kemas03/Energi/Total_kWh` langsung menjelaskan lokasi fisik dan satuan tanpa perlu membuka kamus alamat PLC. Latihan: mengapa nama tag berbasis lokasi fisik lebih baik daripada alamat memori? Jawab: tetap bermakna meski perangkat keras atau alamat register PLC diganti.</p>
   <h4>Batas Cakupan</h4>
@@ -256,7 +256,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Simpan data mentah beresolusi detik selama 30–90 hari untuk diagnosis rinci. 2. Lakukan agregasi otomatis menjadi ringkasan jam/shift/hari untuk perbandingan tahunan. 3. Jadwalkan pencadangan rutin basis data historian. (ISO, 2014 (ISO 22400-2:2014)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ringkasan rollup per shift (3 baris/hari × 1.095 hari = 3.285 baris untuk 3 tahun) hanya memakai <1% ruang dibanding data mentah beresolusi detik 30 hari. Latihan: berapa kali lipat penghematan jumlah baris jika 60 catatan per menit diringkas menjadi 1 catatan per shift 8 jam? Jawab: 480 : 1.</p>
+  <p>Ringkasan rollup per shift (3 baris/hari × 1.095 hari = 3.285 baris untuk 3 tahun) hanya memakai <1% ruang dibanding data mentah beresolusi detik 30 hari. Latihan: berapa kali lipat penghematan jumlah baris jika 60 catatan per menit diringkas menjadi 1 catatan per shift 8 jam? Jawab: 28.800 : 1 (60 catatan/menit × 60 menit/jam × 8 jam = 28.800 baris).</p>
   <h4>Batas Cakupan</h4>
   <p>Batas bahasan 2D: konsep historian ringan tingkat pengantar tanpa administrasi basis data lanjut.</p>
   <h4>Keterkaitan</h4>
@@ -952,7 +952,7 @@
 
   <details>
   <summary><h3>A. Perbedaan prioritas antara dunia OT (mesin) dan IT (jaringan kantor)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8A menguraikan mengapa pemindaian atau restart mendadak jaringan kantor dapat menghentikan produksi (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 8A menguraikan mengapa pemindaian atau restart mendadak jaringan kantor dapat menghentikan produksi (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembelajar mampu memahami urutan prioritas CIA (Availability-Integrity-Confidentiality pada OT vs kebalikannya di IT).</p>
@@ -960,12 +960,12 @@
   <ul>
     <li>Mengapa pemindaian atau restart mendadak jaringan kantor dapat menghentikan produksi</li>
     <li>Sepakati peran sejak awal: OT menjaga keamanan/kontinuitas mesin, IT menjaga jaringan kantor dan server</li>
-    <li>Jadwalkan pembaruan patch atau restart switch di luar jam produksi (IEC 62264:2013 (ISA-95))</li>
+    <li>Jadwalkan pembaruan patch atau restart switch di luar jam produksi (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>OT (Operational Technology), IT (Information Technology), dan prioritas ketersediaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Sepakati peran sejak awal: OT menjaga keamanan/kontinuitas mesin, IT menjaga jaringan kantor dan server. 2. Jadwalkan pembaruan patch atau restart switch di luar jam produksi. 3. Dokumentasikan batas tanggung jawab koneksi fisik di panel. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Sepakati peran sejak awal: OT menjaga keamanan/kontinuitas mesin, IT menjaga jaringan kantor dan server. 2. Jadwalkan pembaruan patch atau restart switch di luar jam produksi. 3. Dokumentasikan batas tanggung jawab koneksi fisik di panel. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pembaruan paksa antivirus di PC operator menyebabkan HMI ter-restart dan memutus pemantauan saat batch kritis berjalan; koordinasi jendela perawatan mencegah kejadian ini. Latihan: aspek keamanan mana yang paling diutamakan di lantai produksi OT? Jawab: ketersediaan dan keselamatan operasi mesin (Availability & Safety).</p>
   <h4>Batas Cakupan</h4>
@@ -977,7 +977,7 @@
   </details>
   <details>
   <summary><h3>B. Segmentasi jaringan sederhana dan zona penyangga (DMZ)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8B menguraikan mencegah perangkat tidak dikenal terhubung langsung ke subnet kontroler PLC (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 8B menguraikan mencegah perangkat tidak dikenal terhubung langsung ke subnet kontroler PLC (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Target 8B: memisahkan VLAN jaringan mesin dari jaringan Wi-Fi kantor dan internet publik.</p>
@@ -985,12 +985,12 @@
   <ul>
     <li>Mencegah perangkat tidak dikenal terhubung langsung ke subnet kontroler PLC</li>
     <li>Tempatkan seluruh PLC dan HMI di VLAN OT tertutup</li>
-    <li>Letakkan server historian/data hub perantara di zona penyangga (DMZ) (IEC 62264:2013 (ISA-95))</li>
+    <li>Letakkan server historian/data hub perantara di zona penyangga (DMZ) (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>VLAN terpisah, firewall batas, DMZ (Industrial DMZ), dan arah koneksi keluar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tempatkan seluruh PLC dan HMI di VLAN OT tertutup. 2. Letakkan server historian/data hub perantara di zona penyangga (DMZ). 3. Izinkan dashboard kantor membaca hanya dari DMZ, bukan langsung dari PLC. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Tempatkan seluruh PLC dan HMI di VLAN OT tertutup. 2. Letakkan server historian/data hub perantara di zona penyangga (DMZ). 3. Izinkan dashboard kantor membaca hanya dari DMZ, bukan langsung dari PLC. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika laptop kantor terinfeksi ransomware, segmentasi firewall menahan penyebaran agar tidak melompat ke jaringan PLC lini produksi. Latihan: di mana lokasi paling aman menempatkan server pengumpul data laporan yang dibaca manajemen? Jawab: di zona penyangga (DMZ) di antara jaringan OT dan IT.</p>
   <h4>Batas Cakupan</h4>
@@ -1002,7 +1002,7 @@
   </details>
   <details>
   <summary><h3>C. Prinsip akses baca-saja (read-only) dan hak istimewa minimum</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8C menguraikan pencegahan perubahan setpoint atau penulisan register berbahaya dari server atas (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 8C menguraikan pencegahan perubahan setpoint atau penulisan register berbahaya dari server atas (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Usai 8C, pembaca dapat memastikan akun integrasi MES/dashboard hanya memiliki izin baca data produksi.</p>
@@ -1010,12 +1010,12 @@
   <ul>
     <li>Pencegahan perubahan setpoint atau penulisan register berbahaya dari server atas</li>
     <li>Buat akun khusus integrasi laporan dengan hak baca saja (tanpa izin tulis/download program)</li>
-    <li>Ganti kata sandi bawaan pabrik (default password) pada gateway dan switch (IEC 62264:2013 (ISA-95))</li>
+    <li>Ganti kata sandi bawaan pabrik (default password) pada gateway dan switch (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Akun read-only, least privilege, dan kata sandi unik tiap perangkat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Buat akun khusus integrasi laporan dengan hak baca saja (tanpa izin tulis/download program). 2. Ganti kata sandi bawaan pabrik (default password) pada gateway dan switch. 3. Cabut akun lama bila ada personel yang berpindah tugas. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Buat akun khusus integrasi laporan dengan hak baca saja (tanpa izin tulis/download program). 2. Ganti kata sandi bawaan pabrik (default password) pada gateway dan switch. 3. Cabut akun lama bila ada personel yang berpindah tugas. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Kredensial baca-saja memastikan kesalahan skrip pelaporan pada server analitik tidak akan pernah bisa menulis nilai 0 ke setpoint suhu pemanas. Latihan: mengapa hak tulis wajib ditutup bagi akun pengumpul data OEE? Jawab: OEE dan energi hanya membutuhkan pembacaan data, sehingga izin tulis hanya menambah risiko.</p>
   <h4>Batas Cakupan</h4>
@@ -1027,7 +1027,7 @@
   </details>
   <details>
   <summary><h3>D. Pencatatan perubahan (audit log) dan backup konfigurasi offline</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8D menguraikan aturan menyimpan minimal satu salinan konfigurasi terpisah (offline) di lemari aman (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 8D menguraikan aturan menyimpan minimal satu salinan konfigurasi terpisah (offline) di lemari aman (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Capaian inti 8D adalah menjamin pemulihan cepat jika terjadi kegagalan perangkat lunak gateway atau serangan.</p>
@@ -1035,12 +1035,12 @@
   <ul>
     <li>Aturan menyimpan minimal satu salinan konfigurasi terpisah (offline) di lemari aman</li>
     <li>Simpan backup program PLC, proyek HMI, dan konfigurasi data hub setiap ada revisi</li>
-    <li>Simpan salinan terpisah (tidak selalu terhubung ke jaringan) di media aman (IEC 62264:2013 (ISA-95))</li>
+    <li>Simpan salinan terpisah (tidak selalu terhubung ke jaringan) di media aman (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Audit log, backup offline 3-2-1 ringan, dan uji pemulihan berkala.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Simpan backup program PLC, proyek HMI, dan konfigurasi data hub setiap ada revisi. 2. Simpan salinan terpisah (tidak selalu terhubung ke jaringan) di media aman. 3. Lakukan uji pemulihan sederhana minimal setahun sekali. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Simpan backup program PLC, proyek HMI, dan konfigurasi data hub setiap ada revisi. 2. Simpan salinan terpisah (tidak selalu terhubung ke jaringan) di media aman. 3. Lakukan uji pemulihan sederhana minimal setahun sekali. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Salinan konfigurasi offline memungkinkan tim mengembalikan operasional data hub yang rusak dalam waktu kurang dari 1 jam tanpa harus mengulang pemetaan ratusan tag. Latihan: mengapa seluruh backup sebaiknya tidak hanya disimpan di server jaringan aktif yang sama? Jawab: agar tetap aman bila server utama rusak atau terserang.</p>
   <h4>Batas Cakupan</h4>
@@ -1052,7 +1052,7 @@
   </details>
   <details>
   <summary><h3>E. Kepatuhan akses jarak jauh (remote support) yang terkendali</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8E menguraikan pencatatan siapa, kapan, dan mengapa vendor mengakses mesin dari luar pabrik (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 8E menguraikan pencatatan siapa, kapan, dan mengapa vendor mengakses mesin dari luar pabrik (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Fokus kompetensi 8E: menggantikan modem terbuka dengan akses VPN berbasis persetujuan operator/tim IT.</p>
@@ -1060,12 +1060,12 @@
   <ul>
     <li>Pencatatan siapa, kapan, dan mengapa vendor mengakses mesin dari luar pabrik</li>
     <li>Matikan jalur akses jarak jauh secara bawaan saat mesin beroperasi normal</li>
-    <li>Aktifkan VPN sementara hanya saat dukungan teknis resmi dibutuhkan dan disetujui kepala produksi/IT (IEC 62264:2013 (ISA-95))</li>
+    <li>Aktifkan VPN sementara hanya saat dukungan teknis resmi dibutuhkan dan disetujui kepala produksi/IT (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Remote VPN sementara, persetujuan lokal (on-demand), dan batas waktu sesi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Matikan jalur akses jarak jauh secara bawaan saat mesin beroperasi normal. 2. Aktifkan VPN sementara hanya saat dukungan teknis resmi dibutuhkan dan disetujui kepala produksi/IT. 3. Putus sesi segera sesudah perbaikan selesai dan rekam dalam log. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Matikan jalur akses jarak jauh secara bawaan saat mesin beroperasi normal. 2. Aktifkan VPN sementara hanya saat dukungan teknis resmi dibutuhkan dan disetujui kepala produksi/IT. 3. Putus sesi segera sesudah perbaikan selesai dan rekam dalam log. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sakelar fisik 'Enable Remote Support' di kabinet memberi kendali penuh kepada tim pabrik sebelum teknisi vendor dapat masuk melalui VPN terenkripsi. Latihan: risiko terbesar membiarkan akses remote ke PLC terbuka 24 jam penuh tanpa pengawasan? Jawab: memperluas celah masuk akses tidak sah dan perubahan tak terkendali.</p>
   <h4>Batas Cakupan</h4>
@@ -1345,7 +1345,7 @@
 
   <details>
   <summary><h3>A. Tantangan perbedaan format data dan satuan antar merek mesin</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11A menguraikan normalisasi di lapisan data hub agar basis data selalu menyimpan satuan SI baku (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 11A menguraikan normalisasi di lapisan data hub agar basis data selalu menyimpan satuan SI baku (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembelajar mampu memetakan perbedaan satuan (mm vs inci, bar vs psi, °C vs °F) dan skala integer.</p>
@@ -1353,12 +1353,12 @@
   <ul>
     <li>Normalisasi di lapisan data hub agar basis data selalu menyimpan satuan SI baku</li>
     <li>Catat format data mentah tiap mesin (mis. suhu dikali 10 pada register integer)</li>
-    <li>Terapkan konversi skala dan satuan SI tepat di lapisan pengumpul data (IEC 62264:2013 (ISA-95))</li>
+    <li>Terapkan konversi skala dan satuan SI tepat di lapisan pengumpul data (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Mapping sheet, faktor pengali skala, dan normalisasi satuan SI.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Catat format data mentah tiap mesin (mis. suhu dikali 10 pada register integer). 2. Terapkan konversi skala dan satuan SI tepat di lapisan pengumpul data. 3. Pastikan semua catatan masuk ke historian memakai satu satuan seragam. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Catat format data mentah tiap mesin (mis. suhu dikali 10 pada register integer). 2. Terapkan konversi skala dan satuan SI tepat di lapisan pengumpul data. 3. Pastikan semua catatan masuk ke historian memakai satu satuan seragam. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Mesin A mengirim suhu `1805` (berarti 180,5 °C), sementara Mesin B mengirim float `180.5`; data hub menyamakan keduanya menjadi `180.5` °C. Latihan: di lapisan mana normalisasi satuan paling tepat dilakukan? Jawab: di lapisan data hub/collector sebelum disimpan ke historian.</p>
   <h4>Batas Cakupan</h4>
@@ -1395,7 +1395,7 @@
   </details>
   <details>
   <summary><h3>C. Menggunakan adapter protokol di lapisan data hub (tanpa rincian IIoT lanjut)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11C menguraikan kemudahan mengganti satu merek mesin tanpa merombak dashboard shift (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 11C menguraikan kemudahan mengganti satu merek mesin tanpa merombak dashboard shift (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Usai 11C, pembaca dapat memisahkan pengambilan data driver spesifik vendor dari aplikasi laporan di atasnya.</p>
@@ -1403,12 +1403,12 @@
   <ul>
     <li>Kemudahan mengganti satu merek mesin tanpa merombak dashboard shift</li>
     <li>Gunakan modul driver sesuai kemampuan PLC di sisi bawah data hub</li>
-    <li>Terjemahkan semua data ke model tag standar internal di atasnya (IEC 62264:2013 (ISA-95))</li>
+    <li>Terjemahkan semua data ke model tag standar internal di atasnya (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Decoupling layer, tag abstrak standar, dan antarmuka seragam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan modul driver sesuai kemampuan PLC di sisi bawah data hub. 2. Terjemahkan semua data ke model tag standar internal di atasnya. 3. Rujuk detail protokol MQTT/OPC UA lanjutan ke Buku 24. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Gunakan modul driver sesuai kemampuan PLC di sisi bawah data hub. 2. Terjemahkan semua data ke model tag standar internal di atasnya. 3. Rujuk detail protokol MQTT/OPC UA lanjutan ke Buku 24. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Ketika satu mesin tua diganti mesin baru beda merek, tim cukup memperbarui pemetaan di data hub sementara seluruh grafik OEE dan laporan shift tetap berjalan tanpa diubah. Latihan: keuntungan utama memisahkan driver PLC dari lapisan dashboard? Jawab: mencegah ketergantungan kaku antara perangkat keras mesin dan aplikasi pelaporan.</p>
   <h4>Batas Cakupan</h4>
@@ -1476,7 +1476,7 @@
 
   <details>
   <summary><h3>A. Estimasi volume data harian per mesin dan perencanaan kapasitas</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12A menguraikan menghindari kejutan disk penuh setelah 6 bulan operasi (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 12A menguraikan menghindari kejutan disk penuh setelah 6 bulan operasi (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembelajar mampu menghitung perkiraan konsumsi bandwidth dan ruang penyimpanan data per 100 tag.</p>
@@ -1484,12 +1484,12 @@
   <ul>
     <li>Menghindari kejutan disk penuh setelah 6 bulan operasi</li>
     <li>Hitung jumlah tag × frekuensi kirim/detik × ukuran per titik</li>
-    <li>Kalikan 86.400 detik untuk memperoleh kebutuhan harian (kurangi bila on-change) (IEC 62264:2013 (ISA-95))</li>
+    <li>Kalikan 86.400 detik untuk memperoleh kebutuhan harian (kurangi bila on-change) (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ukuran titik data (~16–32 byte terkompresi), laju tulis/detik, dan kapasitas disk.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung jumlah tag × frekuensi kirim/detik × ukuran per titik. 2. Kalikan 86.400 detik untuk memperoleh kebutuhan harian (kurangi bila on-change). 3. Sediakan cadangan kapasitas minimal 3× lipat untuk pertumbuhan dan buffer gangguan. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Hitung jumlah tag × frekuensi kirim/detik × ukuran per titik. 2. Kalikan 86.400 detik untuk memperoleh kebutuhan harian (kurangi bila on-change). 3. Sediakan cadangan kapasitas minimal 3× lipat untuk pertumbuhan dan buffer gangguan. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>100 tag tercatat rata-rata tiap 10 detik = 864.000 titik/hari; pada ~30 byte/titik dibutuhkan sekitar 26 MB/hari (~0,78 GB/bulan per mesin sebelum kompresi). Latihan: berapa perkiraan ruang mentah per bulan untuk 10 mesin serupa? Jawab: sekitar 7,8 GB/bulan.</p>
   <h4>Batas Cakupan</h4>
@@ -1501,7 +1501,7 @@
   </details>
   <details>
   <summary><h3>B. Mekanisme Store-and-Forward pada data hub lokal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12B menguraikan pengiriman otomatis berurutan ketika jaringan pulih tanpa menimpa data baru (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 12B menguraikan pengiriman otomatis berurutan ketika jaringan pulih tanpa menimpa data baru (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Target 12B: memastikan data produksi dan energi tetap tercatat di memori lokal saat server pusat mati.</p>
@@ -1509,12 +1509,12 @@
   <ul>
     <li>Pengiriman otomatis berurutan ketika jaringan pulih tanpa menimpa data baru</li>
     <li>Ukuran buffer lokal harus sanggup menampung minimal 24–72 jam data offline</li>
-    <li>Kirim kembali data tertunda secara bertahap (rate-limited) saat tautan pulih agar tidak membanjiri jaringan (IEC 62264:2013 (ISA-95))</li>
+    <li>Kirim kembali data tertunda secara bertahap (rate-limited) saat tautan pulih agar tidak membanjiri jaringan (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Local ring buffer, kapasitas jam/hari offline, dan bandwidth throttling saat sync.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ukuran buffer lokal harus sanggup menampung minimal 24–72 jam data offline. 2. Kirim kembali data tertunda secara bertahap (rate-limited) saat tautan pulih agar tidak membanjiri jaringan. 3. Beri alarm pemeliharaan jika buffer lokal >80% penuh. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Ukuran buffer lokal harus sanggup menampung minimal 24–72 jam data offline. 2. Kirim kembali data tertunda secara bertahap (rate-limited) saat tautan pulih agar tidak membanjiri jaringan. 3. Beri alarm pemeliharaan jika buffer lokal >80% penuh. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Saat pemeliharaan switch IT selama 2 jam, data hub menyimpan seluruh hitungan botol secara lokal lalu mengunggahnya kembali dalam 30 detik setelah koneksi normal. Latihan: mengapa pengiriman ulang data tertunda perlu dibatasi lajunya (throttled)? Jawab: mencegah lonjakan trafik mendadak yang mengganggu jaringan pabrik.</p>
   <h4>Batas Cakupan</h4>
@@ -1526,7 +1526,7 @@
   </details>
   <details>
   <summary><h3>C. Pemantauan kesehatan data hub dan alarm koneksi terputus</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12C menguraikan pembedaan tegas antara 'Mesin Mati (0 output)' dan 'Komunikasi Mesin Terputus' (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 12C menguraikan pembedaan tegas antara 'Mesin Mati (0 output)' dan 'Komunikasi Mesin Terputus' (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Usai 12C, pembaca dapat mendeteksi dini mesin yang berhenti melapor sebelum angka laporan shift dianggap nol.</p>
@@ -1534,12 +1534,12 @@
   <ul>
     <li>Pembedaan tegas antara 'Mesin Mati (0 output)' dan 'Komunikasi Mesin Terputus'</li>
     <li>Atur pemeriksaan heartbeat tiap 60 detik dari setiap data hub</li>
-    <li>Jika tidak ada pembaruan >3 menit, ubah warna kotak mesin menjadi abu-abu bertanda 'OFFLINE' (IEC 62264:2013 (ISA-95))</li>
+    <li>Jika tidak ada pembaruan >3 menit, ubah warna kotak mesin menjadi abu-abu bertanda 'OFFLINE' (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Heartbeat mesin, dead-man alert, dan status abu-abu 'Offline'.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Atur pemeriksaan heartbeat tiap 60 detik dari setiap data hub. 2. Jika tidak ada pembaruan >3 menit, ubah warna kotak mesin menjadi abu-abu bertanda 'OFFLINE'. 3. Kirim pemberitahuan ringan ke tim pemeliharaan jaringan. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Atur pemeriksaan heartbeat tiap 60 detik dari setiap data hub. 2. Jika tidak ada pembaruan >3 menit, ubah warna kotak mesin menjadi abu-abu bertanda 'OFFLINE'. 3. Kirim pemberitahuan ringan ke tim pemeliharaan jaringan. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Menandai mesin yang putus kabel sebagai 'OFFLINE' alih-alih 'STOP' mencegah pengawas menyalahkan operator atas gangguan jaringan. Latihan: risiko jika status putus komunikasi dicatat sebagai output nol? Jawab: menurunkan palsu angka Availability dan memicu analisis downtime keliru.</p>
   <h4>Batas Cakupan</h4>
@@ -1551,7 +1551,7 @@
   </details>
   <details>
   <summary><h3>D. Menjaga ketahanan daya data hub dengan UPS mini</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12D menguraikan penggunaan UPS 24 VDC berkapasitas kecil untuk shutdown rapi atau tetap hidup singkat (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 12D menguraikan penggunaan UPS 24 VDC berkapasitas kecil untuk shutdown rapi atau tetap hidup singkat (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Capaian inti 12D adalah mencegah korupsi basis data lokal ketika terjadi kedip listrik (power dip) di panel.</p>
@@ -1559,12 +1559,12 @@
   <ul>
     <li>Penggunaan UPS 24 VDC berkapasitas kecil untuk shutdown rapi atau tetap hidup singkat</li>
     <li>Evaluasi apakah data hub memakai penyimpanan SSD/SD yang rentan korup bila daya putus tiba-tiba</li>
-    <li>Tambahkan UPS mini 24 VDC atau kapasitor penahan agar penulisan file terakhir selalu tuntas (IEC 62264:2013 (ISA-95))</li>
+    <li>Tambahkan UPS mini 24 VDC atau kapasitor penahan agar penulisan file terakhir selalu tuntas (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Mini-UPS 24 VDC, graceful shutdown, dan proteksi sistem berkas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Evaluasi apakah data hub memakai penyimpanan SSD/SD yang rentan korup bila daya putus tiba-tiba. 2. Tambahkan UPS mini 24 VDC atau kapasitor penahan agar penulisan file terakhir selalu tuntas. 3. Uji skenario mati daya mendadak saat komisioning. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Evaluasi apakah data hub memakai penyimpanan SSD/SD yang rentan korup bila daya putus tiba-tiba. 2. Tambahkan UPS mini 24 VDC atau kapasitor penahan agar penulisan file terakhir selalu tuntas. 3. Uji skenario mati daya mendadak saat komisioning. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Setelah memasang UPS 24 VDC kecil di panel gateway, tidak ada lagi kejadian kartu memori rusak akibat pemadaman listrik singkat bulanan. Latihan: manfaat utama UPS mini bagi perangkat pencatat data lokal? Jawab: mencegah kerusakan file database saat listrik padam mendadak.</p>
   <h4>Batas Cakupan</h4>
@@ -1576,7 +1576,7 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan rencana pemulihan bencana (disaster recovery) ringan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12E menguraikan prosedur fallback singkat menggunakan buffer HMI/kertas cadangan terstruktur (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 12E menguraikan prosedur fallback singkat menggunakan buffer HMI/kertas cadangan terstruktur (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Fokus kompetensi 12E: memastikan pencatatan produksi darurat tetap siap saat server MES pusat tidak dapat diakses.</p>
@@ -1584,12 +1584,12 @@
   <ul>
     <li>Prosedur fallback singkat menggunakan buffer HMI/kertas cadangan terstruktur</li>
     <li>Tetapkan prosedur tertulis jika server laporan mati >2 jam</li>
-    <li>Andalkan data buffer HMI/data hub sebagai sumber rekonsiliasi utama setelah server pulih (IEC 62264:2013 (ISA-95))</li>
+    <li>Andalkan data buffer HMI/data hub sebagai sumber rekonsiliasi utama setelah server pulih (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Prosedur fallback, backup eksternal, dan uji pulih tahunan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan prosedur tertulis jika server laporan mati >2 jam. 2. Andalkan data buffer HMI/data hub sebagai sumber rekonsiliasi utama setelah server pulih. 3. Lakukan simulasi pemulihan singkat sekali setahun. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Tetapkan prosedur tertulis jika server laporan mati >2 jam. 2. Andalkan data buffer HMI/data hub sebagai sumber rekonsiliasi utama setelah server pulih. 3. Lakukan simulasi pemulihan singkat sekali setahun. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan prosedur tertulis 1 halaman, operator tetap tenang menjalankan produksi meski server dashboard pusat sedang dalam perbaikan. Latihan: apakah matinya server dashboard OEE boleh langsung menghentikan produksi fisik mesin? Jawab: tidak, sistem kontrol lokal mesin harus tetap independen.</p>
   <h4>Batas Cakupan</h4>
@@ -1657,7 +1657,7 @@
   </details>
   <details>
   <summary><h3>C. Pengaitan nomor batch/order ke catatan OEE dan energi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13C menguraikan kemudahan menelusuri biaya energi dan efisiensi per pesanan pelanggan (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 13C menguraikan kemudahan menelusuri biaya energi dan efisiensi per pesanan pelanggan (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Usai 13C, pembaca dapat menandai setiap interval produksi, reject, dan kWh dengan kode batch yang sedang berjalan.</p>
@@ -1665,12 +1665,12 @@
   <ul>
     <li>Kemudahan menelusuri biaya energi dan efisiensi per pesanan pelanggan</li>
     <li>Masukkan nomor order/batch saat memulai produksi di HMI atau tarik dari MES ringan</li>
-    <li>Simpan nomor batch tersebut bersama setiap baris log output, reject, dan energi (IEC 62264:2013 (ISA-95))</li>
+    <li>Simpan nomor batch tersebut bersama setiap baris log output, reject, dan energi (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Batch_id / work_order_id, waktu mulai/selesai batch, dan laporan per batch.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Masukkan nomor order/batch saat memulai produksi di HMI atau tarik dari MES ringan. 2. Simpan nomor batch tersebut bersama setiap baris log output, reject, dan energi. 3. Buat ringkasan efisiensi otomatis saat batch dinyatakan selesai. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Masukkan nomor order/batch saat memulai produksi di HMI atau tarik dari MES ringan. 2. Simpan nomor batch tersebut bersama setiap baris log output, reject, dan energi. 3. Buat ringkasan efisiensi otomatis saat batch dinyatakan selesai. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan tag batch, pabrik dapat langsung membandingkan konsumsi energi per unit untuk Batch #1042 dibanding batch sejenis bulan sebelumnya. Latihan: manfaat mengaitkan kode batch pada data reject dan energi? Jawab: memungkinkan evaluasi biaya dan mutu spesifik per pesanan atau per bahan baku.</p>
   <h4>Batas Cakupan</h4>
@@ -1869,7 +1869,7 @@
 
   <details>
   <summary><h3>A. Merancang paket pesan JSON/tabel standar untuk status dan produksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15A menguraikan menjaga ukuran pesan kecil dan mudah dibaca lintas platform analitik (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 15A menguraikan menjaga ukuran pesan kecil dan mudah dibaca lintas platform analitik (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembelajar mampu menyusun skema pesan ringkas berisi identitas mesin, status, jumlah unit, dan stempel waktu.</p>
@@ -1877,12 +1877,12 @@
   <ul>
     <li>Menjaga ukuran pesan kecil dan mudah dibaca lintas platform analitik</li>
     <li>Kunci nama field seragam dan format waktu ISO-8601 (UTC atau offset zona waktu jelas)</li>
-    <li>Sertakan tipe data tegas (integer untuk counter, float untuk energi) (IEC 62264:2013 (ISA-95))</li>
+    <li>Sertakan tipe data tegas (integer untuk counter, float untuk energi) (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Skema: `machine_id`, `ts_iso`, `state`, `good_qty`, `scrap_qty`, `kwh_total`.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kunci nama field seragam dan format waktu ISO-8601 (UTC atau offset zona waktu jelas). 2. Sertakan tipe data tegas (integer untuk counter, float untuk energi). 3. Hindari mengubah nama field tanpa penomoran versi skema. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Kunci nama field seragam dan format waktu ISO-8601 (UTC atau offset zona waktu jelas). 2. Sertakan tipe data tegas (integer untuk counter, float untuk energi). 3. Hindari mengubah nama field tanpa penomoran versi skema. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Satu objek ringkas `{ "machine_id": "KMS-03", "ts": "2026-12-24T08:00:00Z", "state": "RUN", "good": 14520, "scrap": 12, "kwh": 412.6 }` sudah cukup menjadi fondasi OEE dan energi. Latihan: mengapa format waktu ISO-8601 dianjurkan? Jawab: tidak ambigu antara format tanggal MM/DD dan DD/MM.</p>
   <h4>Batas Cakupan</h4>
@@ -1894,7 +1894,7 @@
   </details>
   <details>
   <summary><h3>B. Model pengiriman: Snapshot Periodik versus Event Kejadian</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15B menguraikan keseimbangan akurasi waktu henti dan keringanan beban jaringan (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 15B menguraikan keseimbangan akurasi waktu henti dan keringanan beban jaringan (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Target 15B: memilih pengiriman event untuk perubahan status/alarm dan periodik untuk angka kumulatif.</p>
@@ -1902,12 +1902,12 @@
   <ul>
     <li>Keseimbangan akurasi waktu henti dan keringanan beban jaringan</li>
     <li>Kirim pesan event seketika setiap mesin berubah status, berganti batch, atau muncul alarm</li>
-    <li>Kirim snapshot periodik (tiap 1–5 menit) berisi counter kumulatif dan kWh (IEC 62264:2013 (ISA-95))</li>
+    <li>Kirim snapshot periodik (tiap 1–5 menit) berisi counter kumulatif dan kWh (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Event-driven (Start/Stop/Fault/Batch) dan periodic telemetry (1–5 menit).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kirim pesan event seketika setiap mesin berubah status, berganti batch, atau muncul alarm. 2. Kirim snapshot periodik (tiap 1–5 menit) berisi counter kumulatif dan kWh. 3. Pastikan kedua aliran memakai `machine_id` dan waktu sumber yang sama. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Kirim pesan event seketika setiap mesin berubah status, berganti batch, atau muncul alarm. 2. Kirim snapshot periodik (tiap 1–5 menit) berisi counter kumulatif dan kWh. 3. Pastikan kedua aliran memakai `machine_id` dan waktu sumber yang sama. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pendekatan hibrida menangkap detik tepat mesin berhenti (event) sekaligus menjaga grafik tren energi tetap mulus tanpa celah (periodik). Latihan: informasi mana yang lebih tepat dikirim secara event-driven: status berhenti mesin atau kWh kumulatif? Jawab: status berhenti mesin.</p>
   <h4>Batas Cakupan</h4>
@@ -1919,7 +1919,7 @@
   </details>
   <details>
   <summary><h3>C. Mengelola informasi perintah produksi (Work Order) masuk ke mesin</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15C menguraikan menghindari salah ketik nomor order manual oleh operator di lantai produksi (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 15C menguraikan menghindari salah ketik nomor order manual oleh operator di lantai produksi (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Usai 15C, pembaca dapat menyederhanakan pemilihan resep dan nomor batch di HMI agar sinkron dengan jadwal shift.</p>
@@ -1927,12 +1927,12 @@
   <ul>
     <li>Menghindari salah ketik nomor order manual oleh operator di lantai produksi</li>
     <li>Tampilkan daftar singkat 3–5 order aktif shift ini untuk dipilih operator di HMI</li>
-    <li>Ketika operator menekan 'Mulai Order', otomatis tautkan SKU dan PRI yang sesuai (IEC 62264:2013 (ISA-95))</li>
+    <li>Ketika operator menekan 'Mulai Order', otomatis tautkan SKU dan PRI yang sesuai (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Work_order_id, sku_code, target_qty, dan konfirmasi aktif di HMI.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tampilkan daftar singkat 3–5 order aktif shift ini untuk dipilih operator di HMI. 2. Ketika operator menekan 'Mulai Order', otomatis tautkan SKU dan PRI yang sesuai. 3. Kunci perubahan order di tengah produksi tanpa alasan jelas. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Tampilkan daftar singkat 3–5 order aktif shift ini untuk dipilih operator di HMI. 2. Ketika operator menekan 'Mulai Order', otomatis tautkan SKU dan PRI yang sesuai. 3. Kunci perubahan order di tengah produksi tanpa alasan jelas. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Memilih `WO-2026-884` dari daftar singkat menggantikan pengetikan manual yang sering salah huruf dan memecah laporan OEE. Latihan: keuntungan utama memilih Work Order dari daftar dibanding mengetik bebas? Jawab: mengurangi salah ketik kode batch/SKU yang merusak keterlacakan laporan.</p>
   <h4>Batas Cakupan</h4>
@@ -1969,7 +1969,7 @@
   </details>
   <details>
   <summary><h3>E. Daftar periksa kontrak data (Data Contract) antara mesin dan sistem atas</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15E menguraikan mencegah perubahan diam-diam pada program PLC merusak dashboard pabrik (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 15E menguraikan mencegah perubahan diam-diam pada program PLC merusak dashboard pabrik (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Fokus kompetensi 15E: menyepakati satu dokumen singkat berisi daftar tag, tipe data, satuan, dan pemilik tanggung jawab.</p>
@@ -1977,12 +1977,12 @@
   <ul>
     <li>Mencegah perubahan diam-diam pada program PLC merusak dashboard pabrik</li>
     <li>Daftarkan seluruh tag yang diekspos keluar mesin beserta rentang valid dan satuannya</li>
-    <li>Sepakati siapa yang harus diberi tahu sebelum ada perubahan alamat/skala tag (IEC 62264:2013 (ISA-95))</li>
+    <li>Sepakati siapa yang harus diberi tahu sebelum ada perubahan alamat/skala tag (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Data Contract 1–2 halaman, pemilik tag OT/IT, dan notifikasi perubahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Daftarkan seluruh tag yang diekspos keluar mesin beserta rentang valid dan satuannya. 2. Sepakati siapa yang harus diberi tahu sebelum ada perubahan alamat/skala tag. 3. Simpan kontrak data di repositori proyek mesin. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Daftarkan seluruh tag yang diekspos keluar mesin beserta rentang valid dan satuannya. 2. Sepakati siapa yang harus diberi tahu sebelum ada perubahan alamat/skala tag. 3. Simpan kontrak data di repositori proyek mesin. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Saat insinyur PLC harus mengganti tipe data counter, keberadaan kontrak data membuatnya berkoordinasi lebih dulu dengan tim dashboard sebelum mengunggah revisi. Latihan: apa akibatnya jika tim OT mengubah skala register tanpa pemberitahuan? Jawab: angka OEE atau energi di dashboard langsung meleset drastis tanpa error koneksi.</p>
   <h4>Batas Cakupan</h4>
@@ -2075,7 +2075,7 @@
   </details>
   <details>
   <summary><h3>D. Menyusun template standar untuk replikasi cepat ke mesin lain</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16D menguraikan memangkas waktu integrasi mesin ke-2 hingga ke-10 secara drastis (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 16D menguraikan memangkas waktu integrasi mesin ke-2 hingga ke-10 secara drastis (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Capaian inti 16D adalah membungkus konvensi tag, skema status, dan halaman dashboard ke dalam satu template.</p>
@@ -2083,12 +2083,12 @@
   <ul>
     <li>Memangkas waktu integrasi mesin ke-2 hingga ke-10 secara drastis</li>
     <li>Rapikan daftar tag, definisi status, dan pohon alasan hasil pembelajaran pilot</li>
-    <li>Buat template dashboard yang tinggal mengganti parameter `machine_id` (IEC 62264:2013 (ISA-95))</li>
+    <li>Buat template dashboard yang tinggal mengganti parameter `machine_id` (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Template tag, checklist instalasi 1 halaman, dan pustaka dashboard seragam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Rapikan daftar tag, definisi status, dan pohon alasan hasil pembelajaran pilot. 2. Buat template dashboard yang tinggal mengganti parameter `machine_id`. 3. Latih teknisi lokal memasang konfigurasi sesuai checklist standar. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Rapikan daftar tag, definisi status, dan pohon alasan hasil pembelajaran pilot. 2. Buat template dashboard yang tinggal mengganti parameter `machine_id`. 3. Latih teknisi lokal memasang konfigurasi sesuai checklist standar. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Setelah pilot butuh 4 minggu, replikasi mesin pengemas ke-2 dan ke-3 masing-masing hanya memerlukan 3–4 hari kerja memakai template baku. Latihan: manfaat utama membuat template standar pasca-pilot? Jawab: mempercepat replikasi dan menjaga konsistensi definisi KPI lintas mesin.</p>
   <h4>Batas Cakupan</h4>
@@ -2262,7 +2262,7 @@
 
   <details>
   <summary><h3>A. Checklist arsitektur dan akuisisi tag sisi mesin</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18A menguraikan audit akhir sebelum mesin masuk operasi pelaporan penuh (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 18A menguraikan audit akhir sebelum mesin masuk operasi pelaporan penuh (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembelajar mampu memverifikasi pemenuhan syarat koneksi baca-saja, penamaan tag, dan normalisasi satuan.</p>
@@ -2270,12 +2270,12 @@
   <ul>
     <li>Audit akhir sebelum mesin masuk operasi pelaporan penuh</li>
     <li>Pastikan koneksi PLC → data hub bersifat baca-saja dan memakai store-and-forward</li>
-    <li>Verifikasi seluruh tag sudah dinormalisasi ke satuan SI dan punya bendera kualitas (IEC 62264:2013 (ISA-95))</li>
+    <li>Verifikasi seluruh tag sudah dinormalisasi ke satuan SI dan punya bendera kualitas (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Read-only link, konvensi tag baku, NTP sinkron, dan satuan SI.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan koneksi PLC → data hub bersifat baca-saja dan memakai store-and-forward. 2. Verifikasi seluruh tag sudah dinormalisasi ke satuan SI dan punya bendera kualitas. 3. Pastikan jam seluruh perangkat sinkron via NTP. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Pastikan koneksi PLC → data hub bersifat baca-saja dan memakai store-and-forward. 2. Verifikasi seluruh tag sudah dinormalisasi ke satuan SI dan punya bendera kualitas. 3. Pastikan jam seluruh perangkat sinkron via NTP. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pemeriksaan cepat ini memastikan tidak ada lagi data `null`, lonjakan palsu, atau perbedaan zona waktu saat sistem dibuka ke manajemen. Latihan: komponen apa yang wajib ada agar data tetap aman ketika jaringan putus 1 jam? Jawab: buffer store-and-forward lokal pada data hub.</p>
   <h4>Batas Cakupan</h4>
@@ -2362,7 +2362,7 @@
   </details>
   <details>
   <summary><h3>E. Penegasan batas akhir Buku 55 dan peta menuju topik lanjutan seri</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18E menguraikan penyerahan arsitektur pabrik (Buku 13), protokol IIoT/Digital Twin (Buku 24), dan audit energi pabrik (Manajemen Energi) (rujukan IEC 62264:2013 (ISA-95)).</p>
+  <p><strong>Catatan:</strong> Subbab 18E menguraikan penyerahan arsitektur pabrik (Buku 13), protokol IIoT/Digital Twin (Buku 24), dan audit energi pabrik (Manajemen Energi) (rujukan IEC 62264:2016 (ISA-95)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Fokus kompetensi 18E: menutup Buku 55 dengan menyambungkan pembaca ke buku tetangga sesuai kebutuhan lanjutan.</p>
@@ -2370,12 +2370,12 @@
   <ul>
     <li>Penyerahan arsitektur pabrik (Buku 13), protokol IIoT/Digital Twin (Buku 24), dan audit energi pabrik (Manajemen Energi)</li>
     <li>Jika butuh pendalaman hierarki otomasi pabrik dan ISA-95 lengkap, rujuk Buku 13</li>
-    <li>Jika butuh protokol MQTT/OPC UA lanjutan dan digital twin, rujuk Buku 24 (IEC 62264:2013 (ISA-95))</li>
+    <li>Jika butuh protokol MQTT/OPC UA lanjutan dan digital twin, rujuk Buku 24 (IEC 62264:2016 (ISA-95))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tautan ke Buku 13 (ISA-95), Buku 24 (IIoT & Digital Twin), dan Buku 56.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Jika butuh pendalaman hierarki otomasi pabrik dan ISA-95 lengkap, rujuk Buku 13. 2. Jika butuh protokol MQTT/OPC UA lanjutan dan digital twin, rujuk Buku 24. 3. Jika butuh audit utilitas seluruh pabrik (boiler, kompresor, HVAC), rujuk rumpun Manajemen Energi dan Utilitas Pabrik. (IEC 62264:2013 (ISA-95)).</p>
+  <p>1. Jika butuh pendalaman hierarki otomasi pabrik dan ISA-95 lengkap, rujuk Buku 13. 2. Jika butuh protokol MQTT/OPC UA lanjutan dan digital twin, rujuk Buku 24. 3. Jika butuh audit utilitas seluruh pabrik (boiler, kompresor, HVAC), rujuk rumpun Manajemen Energi dan Utilitas Pabrik. (IEC 62264:2016 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan selesainya integrasi data OEE, downtime, dan energi di Buku 55, pembaca siap melanjutkan ke topik keandalan, pemeliharaan prediktif, atau integrasi mesin cerdas berikutnya (Buku 56). Latihan: rumpun mana yang membahas audit energi dan manajemen utilitas seluruh pabrik secara penuh? Jawab: rumpun Manajemen Energi dan Utilitas Pabrik.</p>
   <h4>Batas Cakupan</h4>
