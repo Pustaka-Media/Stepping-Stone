@@ -1,6 +1,6 @@
 <h1>Cam dan Pengikut: Profil Cam dan Hukum Gerak</h1>
 
-<p><strong>Identitas Buku:</strong> Bidang 02. Teknik Mesin — Cabang 01. Konstruksi dan Perancangan Mekanikal — Rumpun Kinematika dan Dinamika Mesin — Blueprint Buku 50 (19 bab, 95 subbab).</p>
+<p><strong>Identitas Buku:</strong> Bidang 02. Teknik Mesin — Cabang 01. Konstruksi dan Perancangan Mekanikal — Rumpun Kinematika dan Dinamika Mesin — Blueprint Buku 50 (19 bab, 99 subbab).</p>
 
 <p><strong>Batas Cakupan:</strong> Jenis cam (radial/pelat, drum, baji) dan jenis pengikut (knife-edge, roller, flat-face); hukum gerak pengikut (gerak harmonik sederhana, simetrikal/parabolik, sikloidal, polinomial tingkat pengantar); diagram perpindahan (displacement, velocity, acceleration); pencetakan profil cam radial dan pengaruhnya terhadap kehalusan gerak; cam jump speed pengantar; kriteria keausan cam. TIDAK membahas manufaktur dan grinding cam (milik rumpun Teknologi Pemesinan dan CNC), dan tidak membahas cam untuk aplikasi katup engine tingkat lanjut (milik rumpun Motor Bakar dan Pembakaran).</p>
 
@@ -1195,9 +1195,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melengkapi 13 baris tabel perpindahan s(θ) dari θ = 0° hingga 360° untuk hukum SHM naik dan turun.</p>
   <h4>Poin bahasan</h4><p>s(θ) pada 0°, 30°, 60°, 90°, 120°: 0; 3,52; 12,00; 20,49; 24,00 mm.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk h = 24 mm dan β = 120°, SHM memberikan s(30°) = 12(1 − cos 45°) = 3,52 mm dan s(90°) = 12(1 − cos 135°) = 20,49 mm (Norton, 2020, Bab 8, §8.3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk h = 24 mm dan β = 120°, SHM memberikan s(30°) = 12(1 − cos 45°) = 3,51 mm dan s(90°) = 12(1 − cos 135°) = 20,49 mm (Norton, 2020, Bab 8, §8.3).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung untuk 5 titik fase naik, salin 24 mm untuk fase diam atas, cerminkan kembali untuk fase turun, lalu tutup dengan 0 mm di diam bawah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jarak pusat rol dari titik O: 0°→45,00; 30°→48,52; 60°→57,00; 90°→65,49; 120°→69,00; 150°→69,00; 180°→69,00 mm! Latihan: Lengkapi enam titik sisa dari θ = 210° hingga 360°.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jarak pusat rol dari titik O: 0°→45,00; 30°→48,51; 60°→57,00; 90°→65,49; 120°→69,00; 150°→69,00; 180°→69,00 mm! Latihan: Lengkapi enam titik sisa dari θ = 210° hingga 360°.</p>
   <h4>Batas Cakupan</h4><p>Data numerik siap plot untuk CAD maupun gambar manual.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 4.A dan 4.D.</p>
   <h4>Kesalahan umum</h4><p>Lupa menyalin s = 24 mm pada θ = 150° dan θ = 180° selama fase diam atas.</p>
