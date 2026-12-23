@@ -1,5514 +1,1416 @@
 <h1>Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi</h1>
 
-<h2>Daftar Bab Buku 52</h2>
+<p><strong>Identitas Buku:</strong> Bidang 02. Teknik Mesin — Cabang 01. Konstruksi dan Perancangan Mekanikal — Rumpun Kinematika dan Dinamika Mesin — Blueprint Buku 52 (20 bab, 100 subbab).</p>
 
 <p><strong>Batas Cakupan:</strong> Kapasitas kerja mesin per siklus; momen puntir poros engkol dan diagram momen puntir (turning moment diagram) untuk analisis usaha; fluktuasi energi maksimum; koefisien fluktuasi kecepatan (Cs) dan energi (Ce); pemilihan dan pemosisian roda gila berbasis inersia dan energi tersimpan; aplikasi pada punch press, mesin pembakaran, dan kompresor. Persamaan gerak multi-silinder penuh dibahas di Buku 55 (penyeimbangan; Konstruksi dan Perancangan Mekanikal) dan Buku 56 (gaya sendi; Konstruksi dan Perancangan Mekanikal). TIDAK membahas teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)).</p>
 
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+<li>Bevan, T. (1984). <em>The Theory of Machines</em> (Ed. 3). Longman.</li>
+<li>Mabie, H. H., &amp; Reinholtz, C. F. (1987). <em>Mechanisms and Dynamics of Machinery</em> (Ed. 4). Wiley.</li>
+<li>Norton, R. L. (2020). <em>Design of Machinery</em> (Ed. 6). McGraw-Hill.</li>
+<li>Rattan, S. S. (2014). <em>Theory of Machines</em> (Ed. 4). McGraw-Hill Education.</li>
+<li>Uicker, J. J., Pennock, G. R., &amp; Shigley, J. E. (2017). <em>Theory of Machines and Mechanisms</em> (Ed. 5). Oxford University Press.</li>
+</ul>
+
+<h2>Daftar Bab Buku 52</h2>
+
 <details>
 <summary><h2>Bab 1: Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol; Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol; Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol; Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menghubungkan daya rata-rata, torsi rata-rata, dan usaha total yang dihasilkan atau diserap dalam satu siklus penuh.</p>
   <details>
-  <summary><h3>A. Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Kerja total satu siklus dari luas di bawah kurva momen puntir</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.1 — A. Kerja total satu siklus dari luas di bawah kurva momen puntir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol. Pada akhir subbab, pembaca sanggup membedakan kapasitas Kerja Mesin per Siklus dari usaha Momen Puntir terhadap Sudut Engkol: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kapasitas Kerja Mesin per Siklus</li>
-    <li>Pokok usaha Momen Puntir terhadap Sudut Engkol pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, ukuran akhir siap gambar, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — kapasitas Kerja Mesin per Siklus; usaha Momen Puntir terhadap Sudut Engkol: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol yang memuat kapasitas Kerja Mesin per Siklus: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapasitas Kerja Mesin per Siklus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol. Ke depan, hasilnya diteruskan ke "Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan mekanisme dihitung dari link dan joint); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung energi kerja mekanis per siklus dari integral torsi terhadap sudut putar poros engkol.</p>
+  <h4>Poin bahasan</h4><p>W_siklus = ∫ T(θ) dθ untuk θ dari 0 sampai θ_siklus (2π atau 4π rad).</p>
+  <h4>Definisi &amp; notasi</h4><p>Usaha yang dihasilkan atau dibutuhkan mesin selama satu siklus kerja lengkap sama dengan luas total di bawah kurva momen puntir terhadap sudut engkol dalam satuan radian (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan sudut siklus θ_s dalam radian: 2π rad (360°) untuk motor 2-tak, kompresor, dan punch press; 4π rad (720°) untuk motor pembakaran 4-tak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika mesin memiliki torsi rata-rata konstan T_mean = 150 N·m pada satu siklus 4-tak (4π = 12,566 rad), usaha per siklus adalah W = 150 × 12,566 = 1.885 J! Latihan: Hitung usaha per siklus bila T_mean = 200 N·m pada mesin 2-tak (θ_s = 2π rad).</p>
+  <h4>Batas Cakupan</h4><p>Hanya kerja poros mekanis eksternal; kerugian panas termodinamika dikecualikan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar penghitungan momen puntir rata-rata pada Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengintegralkan torsi terhadap sudut dalam satuan derajat tanpa mengonversinya ke radian.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Hubungan daya rata-rata P dengan torsi rata-rata T_mean</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.2 — B. Hubungan daya rata-rata P dengan torsi rata-rata T_mean.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kapasitas Kerja Mesin per Siklus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kapasitas Kerja Mesin per Siklus</li>
-    <li>Pokok usaha Momen Puntir terhadap Sudut Engkol pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: satuan kepala kolom, skala sumbu grafik, catatan kaki tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (kapasitas Kerja Mesin per Siklus; usaha Momen Puntir terhadap Sudut Engkol: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapasitas Kerja Mesin per Siklus dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapasitas Kerja Mesin per Siklus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan garis torsi rata-rata T_mean yang dibutuhkan pada diagram momen puntir.</p>
+  <h4>Poin bahasan</h4><p>P = T_mean · ω_mean, dengan ω_mean = 2πN/60 (rad/s).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam kondisi tunak (kecepatan rata-rata tidak berubah dari siklus ke siklus), daya rata-rata keluaran sama dengan daya yang diserap beban, sehingga T_mean = P / ω_mean (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah P ke watt (W) dan putaran N (rpm) ke rad/s; kemudian hitung T_mean = P / ω_mean (N·m).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor 15 kW (15.000 W) berputar N = 1.500 rpm (ω_mean = 157,1 rad/s) menghasilkan torsi rata-rata T_mean = 15.000 / 157,1 = 95,5 N·m. Latihan: Hitung T_mean untuk mesin 22 kW yang berputar 1.000 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada kondisi operasi stasioner tanpa percepatan bersih antar-siklus.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi penjelasan mengapa daya rata-rata berbeda dari torsi puncak pada Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan daya dalam satuan kW langsung ke rumus tanpa mengalikannya 1.000.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Menghitung kerja siklus dari daya dan jumlah siklus per detik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.3 — C. Menghitung kerja siklus dari daya dan jumlah siklus per detik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapasitas Kerja Mesin per Siklus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kapasitas Kerja Mesin per Siklus</li>
-    <li>Pokok usaha Momen Puntir terhadap Sudut Engkol pada subbab ini</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: batas suhu operasi, faktor keamanan beban tak pasti, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (kapasitas Kerja Mesin per Siklus; usaha Momen Puntir terhadap Sudut Engkol: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapasitas Kerja Mesin per Siklus dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapasitas Kerja Mesin per Siklus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung kapasitas kerja satu siklus langsung tanpa menggambar grafik lebih dulu.</p>
+  <h4>Poin bahasan</h4><p>W_siklus = P / n_siklus = P · 60 / N (2-tak) atau P · 120 / N (4-tak).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jumlah siklus kerja per menit untuk mesin 4-tak adalah setengah putaran poros engkol (N/2), sehingga usaha per siklusnya dua kali lipat mesin 2-tak pada daya dan rpm yang sama (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pembagi N/60 untuk siklus 360° dan N/120 untuk siklus 720° agar memperoleh satuan joule per siklus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mesin diesel 4-tak 12 kW pada 600 rpm menghasilkan 5 siklus/detik sehingga kerja satu siklus adalah W = 12.000 / 5 = 2.400 J! Latihan: Hitung W_siklus apabila mesin yang sama bekerja dengan siklus 2-tak pada 600 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup variasi beban mendadak di luar siklus periodik.</p>
+  <h4>Keterkaitan</h4><p>Dipakai untuk menghitung koefisien fluktuasi energi C_e pada Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membagi dua frekuensi siklus saat menghitung mesin pembakaran 4-tak.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Makna keseimbangan energi antara penggerak dan beban</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.4 — D. Makna keseimbangan energi antara penggerak dan beban.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol. Pada akhir subbab, pembaca sanggup membedakan kapasitas Kerja Mesin per Siklus dari usaha Momen Puntir terhadap Sudut Engkol: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kapasitas Kerja Mesin per Siklus</li>
-    <li>Pokok usaha Momen Puntir terhadap Sudut Engkol pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: deformasi permanen, deformasi permanen, keausan berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — kapasitas Kerja Mesin per Siklus; usaha Momen Puntir terhadap Sudut Engkol: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol diambil kasus yang memuat kapasitas Kerja Mesin per Siklus, lalu kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kapasitas Kerja Mesin per Siklus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyadari bahwa setiap kelebihan torsi mempercepat poros dan setiap kekurangan torsi memperlambat poros.</p>
+  <h4>Poin bahasan</h4><p>T(θ) lebih dari T_mean → percepatan sudut α lebih dari 0; T(θ) kurang dari T_mean → perlambatan α kurang dari 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Apabila daya beban diasumsikan konstan sebesar T_mean, selisih torsi (T − T_mean) menjadi torsi percepatan bersih yang seluruhnya diubah menjadi perubahan energi kinetik rotasi poros dan roda gila (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Arsir luasan di atas garis T_mean sebagai surplus energi (+) dan di bawah garis sebagai defisit energi (−); pada kondisi tunak, jumlah seluruh luas (+) harus sama dengan seluruh luas (−).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika selama satu langkah usaha mesin menyumbang surplus +600 J, maka sisa siklus wajib menyerap −600 J agar putaran awal dan akhir siklus tetap sama. Latihan: Apa yang terjadi pada putaran mesin bila surplus energi satu siklus melebihi defisitnya?</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan redaman gesek kecil sesaat di dalam satu siklus.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan metode akumulasi loop energi pada Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kecepatan sudut poros selalu konstan ketika T_mean sama dengan torsi beban rata-rata.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Kaitan antara kapasitas kerja dan kebutuhan inersia awal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.5 — E. Kaitan antara kapasitas kerja dan kebutuhan inersia awal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kapasitas Kerja Mesin per Siklus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kapasitas Kerja Mesin per Siklus</li>
-    <li>Pokok usaha Momen Puntir terhadap Sudut Engkol pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: batas putaran katalog, kode seri katalog, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — kapasitas Kerja Mesin per Siklus; usaha Momen Puntir terhadap Sudut Engkol: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol yang memuat kapasitas Kerja Mesin per Siklus: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapasitas Kerja Mesin per Siklus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memperkenalkan alasan fisik mengapa mesin berdenyut wajib memiliki roda gila (flywheel).</p>
+  <h4>Poin bahasan</h4><p>Fluktuasi energi kecil pada poros ringan menyebabkan ayunan kecepatan yang merusak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Semakin besar porsi kerja siklus yang terkonsentrasi pada satu segmen sudut sempit, semakin besar pula kebutuhan momen inersia roda gila untuk menjaga kecepatan sudut tetap halus (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan profil usaha halus (motor listrik kontinu) terhadap profil usaha berdenyut tajam (punch press atau motor 1 silinder).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor 1 silinder 4-tak hanya menyalurkan daya selama 180° dari total 720° siklus (25% waktu) sehingga butuh roda gila jauh lebih berat dibanding motor 4 silinder berkapasitas sama. Latihan: Mengapa kompresor torak 1 silinder berpotensi tersendat bila dipasang tanpa roda gila?</p>
+  <h4>Batas Cakupan</h4><p>Pengantar konseptual sebelum penurunan grafik Bab 2.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan seluruh tujuan Buku 52 menuju perhitungan roda gila Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap motor listrik yang menghasilkan daya sama otomatis membutuhkan roda gila sama besar.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol. Pada akhir subbab, pembaca sanggup membedakan kapasitas Kerja Mesin per Siklus dari usaha Momen Puntir terhadap Sudut Engkol: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kapasitas Kerja Mesin per Siklus</li>
-    <li>Pokok usaha Momen Puntir terhadap Sudut Engkol pada subbab ini</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: catatan pada lembar hitung, kondisi batas idealisasi, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (kapasitas Kerja Mesin per Siklus; usaha Momen Puntir terhadap Sudut Engkol: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol yang memuat kapasitas Kerja Mesin per Siklus: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapasitas Kerja Mesin per Siklus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol untuk dipakai pada bab berikutnya, "Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kapasitas Kerja Mesin per Siklus dan Usaha Momen Puntir terhadap Sudut Engkol: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan mekanisme dihitung dari link dan joint); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 2: Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder; Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder; Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder; Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Membedah bentuk karakteristik kurva torsi terhadap sudut engkol 0°–720° pada motor pembakaran 4-tak satu silinder.</p>
   <details>
-  <summary><h3>A. Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Empat langkah motor 4-tak pada sumbu sudut engkol</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.1 — A. Empat langkah motor 4-tak pada sumbu sudut engkol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: keausan berlebih, bunyi tidak normal, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder yang memuat diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memetakan zona hisap, kompresi, ekspansi (usaha), dan buang sepanjang 0°–4π rad.</p>
+  <h4>Poin bahasan</h4><p>Hisap (0°–180°), Kompresi (180°–360°), Usaha (360°–540°), Buang (540°–720°).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada mesin satu silinder 4-tak, torsi positif besar hanya muncul pada langkah usaha (ekspansi), sedangkan langkah kompresi menciptakan lembah torsi negatif paling dalam (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambar sumbu horizontal θ dari 0° hingga 720° dan tandai tiap kelipatan 180° dengan fase langkah dan tanda dominan torsinya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di tengah langkah kompresi (~270°–315°), tekanan gas melawan kenaikan torak sehingga torsi jatuh jauh di bawah nol; sesaat setelah 360° (pembakaran), torsi melonjak ke puncak positif. Latihan: Langkah mana yang paling kecil simpangan torsinya dari garis nol?</p>
+  <h4>Batas Cakupan</h4><p>Hanya mesin satu silinder 4-tak; dinamika pembakaran termokimia di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Dibandingkan dengan mesin multi-silinder pada Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan langkah kompresi dan langkah usaha saling meniadakan tanpa menyebabkan perubahan kecepatan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Menggambar garis torsi rata-rata T_mean di atas kurva</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.2 — B. Menggambar garis torsi rata-rata T_mean di atas kurva.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Pada akhir subbab, pembaca sanggup membedakan diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder</li>
-    <li>Kegiatan pokok: memastikan ketersediaan suku cadang selama umur mesin</li>
-    <li>Data kunci: alternatif merek setara, batas putaran katalog, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder diambil kasus yang memuat diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemilihan Komponen dari Katalog Pabrikan, lalu diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menentukan posisi garis mendatar T_mean dari total luas bersih siklus.</p>
+  <h4>Poin bahasan</h4><p>T_mean = (Luas_positif − Luas_negatif) / 4π.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai torsi rata-rata T_mean diperoleh dengan menjumlahkan secara aljabar seluruh luas daerah positif dan negatif lalu membaginya dengan sudut total siklus 4π rad (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan aturan Simpson atau luas segitiga/segi empat aproksimasi untuk memotong diagram menjadi luasan-luasan di atas dan di bawah T_mean.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila luas langkah usaha adalah +3.200 J, kompresi −900 J, buang −250 J, dan hisap −165 J, maka usaha bersih = 1.885 J sehingga T_mean = 1.885 / (4π) = 150 N·m. Latihan: Hitung T_mean jika luas ekspansi naik menjadi +3.600 J dengan kerugian lain tetap.</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi grafis tingkat kinematika dan dinamika mesin.</p>
+  <h4>Keterkaitan</h4><p>Menjadi input langsung penentuan energi maksimum Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan garis T_mean tepat di tengah-tengah antara nilai puncak positif dan puncak negatif.</p>
   </details>
-
   <details>
-  <summary><h3>C. Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Menentukan titik potong nol torsi bersih (kecepatan ekstrem)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.3 — C. Menentukan titik potong nol torsi bersih (kecepatan ekstrem).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: kondisi batas idealisasi, toleransi selisih persen, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder diambil kasus yang memuat diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan, lalu diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali bahwa kecepatan sudut mencapai maksimum dan minimum tepat di perpotongan kurva dengan T_mean.</p>
+  <h4>Poin bahasan</h4><p>Pada T(θ) = T_mean: α = 0 → kandidat ω_max atau ω_min.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan sudut poros mencapai nilai lokal maksimum ketika kurva torsi turun memotong garis T_mean dari atas ke bawah, dan mencapai minimum ketika kurva naik memotong T_mean dari bawah ke atas (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Beri label A, B, C, D pada setiap perpotongan kurva dengan garis T_mean lalu tandai + (surplus) atau − (defisit) pada tiap daerah di antaranya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Setelah puncak pembakaran (sekitar 390°), kecepatan poros terus naik sampai kurva torsi akhirnya turun menyentuh garis T_mean (~500°); di titik inilah ω mencapai puncak maksimumnya! Latihan: Mengapa ω_max tidak terjadi tepat pada puncak torsi maksimum?</p>
+  <h4>Batas Cakupan</h4><p>Asumsi beban rata-rata konstan T_mean.</p>
+  <h4>Keterkaitan</h4><p>Mendasari perhitungan ω_max dan ω_min pada Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan kecepatan sudut maksimum tepat pada puncak tertinggi kurva momen puntir.</p>
   </details>
-
   <details>
-  <summary><h3>D. Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Kontribusi torsi gas dibanding torsi inersia torak</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.4 — D. Kontribusi torsi gas dibanding torsi inersia torak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Pada akhir subbab, pembaca sanggup membedakan diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: baris tabel bergeser, satuan tertukar, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat Grashof menentukan batang yang dapat berputar penuh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membedakan dua sumber utama pembentuk diagram momen puntir.</p>
+  <h4>Poin bahasan</h4><p>T_total(θ) = T_gas(θ) + T_inersia(θ).</p>
+  <h4>Definisi &amp; notasi</h4><p>Momen puntir total pada poros engkol adalah jumlah aljabar antara momen yang ditimbulkan tekanan gas di silinder dan momen yang dibutuhkan untuk mempercepat-memperlambat massa bolak-balik torak (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi mana yang dominan: pada rpm rendah tekanan gas mendominasi, sedangkan pada rpm tinggi torsi inersia (sebanding ω²) dapat menyamai atau melampaui torsi gas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin kecil 600 rpm, torsi inersia mungkin hanya ±15% dari puncak gas; pada 3.600 rpm (6× lebih cepat), gaya inersia melonjak 36 kali lipat sehingga sangat mengubah bentuk diagram! Latihan: Sebutkan satu dampak pada T_total bila piston diganti bahan lebih ringan.</p>
+  <h4>Batas Cakupan</h4><p>Penurunan penuh kinematika slider-crank lintas silinder ada di Buku 55–56.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke pengaruh rasio batang penghubung Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Menggambar diagram momen puntir hanya dari grafik tekanan P-V silinder tanpa memasukkan inersia pada rpm tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Interpretasi cepat area terbesar di atas garis rata-rata</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.5 — E. Interpretasi cepat area terbesar di atas garis rata-rata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: syarat pembatal keputusan, penentu akhir suku cadang, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyadari mengapa satu loop raksasa pada mesin satu silinder mendominasi kebutuhan roda gila.</p>
+  <h4>Poin bahasan</h4><p>Rasio ΔE / W_siklus (C_e) sangat tinggi untuk mesin 1 silinder 4-tak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena hampir seluruh usaha positif ditumpuk pada satu seperempat siklus ekspansi, selisih luas energi maksimum mesin 1 silinder 4-tak dapat melampaui kerja total satu siklusnya sendiri (C_e lebih dari 1,0) (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan luas loop ekspansi di atas T_mean terhadap luas total di bawah T_mean sepanjang 0°–720°.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada contoh motor 1 silinder 4-tak dengan W_siklus = 1.885 J, loop surplus langkah ekspansi di atas T_mean dapat mencapai ΔE = 2.600 J (C_e ≈ 1,38)! Latihan: Mengapa ΔE bisa lebih besar daripada usaha bersih W_siklus?</p>
+  <h4>Batas Cakupan</h4><p>Gambaran orde nilai C_e tipikal.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung ke metode menghitung ΔE Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Mengira fluktuasi energi maksimum ΔE tidak mungkin melebihi usaha bersih satu siklus.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: diameter nominal (mm), tegangan izin (MPa), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder yang memuat diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: rentang putaran operasi, koefisien gesek permukaan kontak, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder untuk dipakai pada bab berikutnya, "Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Momen Puntir (Turning Moment Diagram) Mesin Satu Silinder: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 3: Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan; Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan; Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan; Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Prosedur sistematis menghitung fluktuasi energi maksimum ΔE menggunakan metode energi kumulatif di setiap titik potong.</p>
   <details>
-  <summary><h3>A. Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Definisi energi kumulatif E(θ) di setiap titik perpotongan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.1 — A. Definisi energi kumulatif E(θ) di setiap titik perpotongan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk fluktuasi Energi Maksimum antara Luasan Momen Kelebihan</li>
-    <li>Pokok kekurangan pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: arah beban terbalik, koreksi setempat yang sah, daftar periksa satu halaman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — fluktuasi Energi Maksimum antara Luasan Momen Kelebihan; kekurangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan diambil kasus yang memuat fluktuasi Energi Maksimum antara Luasan Momen Kelebihan, lalu fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan. Ke depan, hasilnya diteruskan ke "Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan kekurangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mencatat saldo energi kinetik poros relatif terhadap satu titik referensi awal E_0.</p>
+  <h4>Poin bahasan</h4><p>E_k = E_0 + Σ a_i (dengan a_i bertanda + untuk surplus dan − untuk defisit).</p>
+  <h4>Definisi &amp; notasi</h4><p>Fluktuasi energi maksimum ΔE dalam satu siklus bukanlah sekadar satu luas loop terbesar, melainkan selisih antara nilai energi kumulatif tertinggi dan terendah sepanjang siklus penuh (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan titik awal A dengan energi E_A = E; tambahkan atau kurangkan setiap luas loop berurutan menuju B, C, D, … hingga kembali ke A (verifikasi kembali tepat ke E).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila luas loop berurutan adalah +200, −350, +520, −410, +180, −140 J, maka energi kumulatifnya: E, E+200, E−150, E+370, E−40, E+140, E → E_max = E+370 dan E_min = E−150, sehingga ΔE = 370 − (−150) = 520 J! Latihan: Cek jumlah aljabar seluruh luas tersebut untuk memastikan kondisi tunak.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk diagram dengan banyak loop positif dan negatif.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan pendekatan satu loop Bab 2.E.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mengambil loop terbesar (+520 atau −410) tanpa menghitung saldo kumulatif lintas beberapa loop.</p>
   </details>
-
   <details>
-  <summary><h3>B. Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Mengidentifikasi kapan E_max dan E_min terjadi dalam satu siklus</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.2 — B. Mengidentifikasi kapan E_max dan E_min terjadi dalam satu siklus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan. Pada akhir subbab, pembaca sanggup membedakan fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dari kekurangan: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk fluktuasi Energi Maksimum antara Luasan Momen Kelebihan</li>
-    <li>Pokok kekurangan pada subbab ini</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: syarat pembatal keputusan, syarat pembatal keputusan, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (fluktuasi Energi Maksimum antara Luasan Momen Kelebihan; kekurangan: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan diambil kasus yang memuat fluktuasi Energi Maksimum antara Luasan Momen Kelebihan, lalu fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan puncak dan lembah saldo energi langsung ke ω_max dan ω_min poros.</p>
+  <h4>Poin bahasan</h4><p>E_max ↔ ω_max; E_min ↔ ω_min; ΔE = E_max − E_min = ½ I (ω_max² − ω_min²).</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena perubahan energi kumulatif sebanding dengan perubahan energi kinetik rotasi, titik saldo E_max selalu bertepatan dengan kecepatan sudut maksimum ω_max dan E_min dengan ω_min (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutkan seluruh nilai E pada tiap titik perpotongan, tandai satu titik terbesar sebagai E_max dan satu terkecil sebagai E_min, lalu kurangkan keduanya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari contoh Subbab 3.A, meskipun loop −410 J cukup besar, kecepatan sudut terendah tetap berada di akhir loop −350 J (saldo E−150) dan tertinggi di akhir loop +520 J (saldo E+370). Latihan: Jika E_max = E+480 J dan E_min = E−220 J, berapakah ΔE?</p>
+  <h4>Batas Cakupan</h4><p>Asumsi momen inersia rotasi sistem konstan.</p>
+  <h4>Keterkaitan</h4><p>Langsung masuk ke rumus pemilihan inersia Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mengira E_max selalu diikuti langsung oleh E_min pada loop yang bersebelahan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Menghitung luas loop sederhana (segitiga, trapesium, setengah sinus)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.3 — C. Menghitung luas loop sederhana (segitiga, trapesium, setengah sinus).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fluktuasi Energi Maksimum antara Luasan Momen Kelebihan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk fluktuasi Energi Maksimum antara Luasan Momen Kelebihan</li>
-    <li>Pokok kekurangan pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: sudut tekan (derajat), jari-jari fillet (mm), sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — fluktuasi Energi Maksimum antara Luasan Momen Kelebihan; kekurangan: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan yang memuat fluktuasi Energi Maksimum antara Luasan Momen Kelebihan: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fluktuasi Energi Maksimum antara Luasan Momen Kelebihan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menguasai rumus cepat luas loop agar diagram momen puntir sederhana dapat dihitung tanpa kalkulus rumit.</p>
+  <h4>Poin bahasan</h4><p>Segitiga: ½·Δθ·ΔT; Trapesium: ½·(ΔT_1+ΔT_2)·Δθ; Setengah sinus: (2/π)·Δθ·T_puncak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diagram momen puntir ideal pada latihan teknik sering disederhanakan menjadi kombinasi bangun datar sederhana sehingga luas surplus-defisit dapat dihitung akurat memakai sudut dalam radian (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversi selalu alas Δθ dari derajat ke radian (× π/180) sebelum dikalikan tinggi torsi (N·m) untuk menghasilkan joule (J).</p>
+  <h4>Contoh &amp; latihan</h4><p>Loop segitiga berlebar Δθ = 60° (1,047 rad) dan tinggi di atas T_mean sebesar ΔT = 400 N·m memiliki energi surplus ½ × 1,047 × 400 = 209,4 J! Latihan: Hitung luas loop setengah sinus berlebar 180° (π rad) dengan amplitudo 300 N·m di atas T_mean.</p>
+  <h4>Batas Cakupan</h4><p>Metode aproksimasi analitis bentuk ideal.</p>
+  <h4>Keterkaitan</h4><p>Menopang latihan segi empat sederhana Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan N·m langsung dengan derajat sehingga angka energi meleset 57,3 kali lipat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Kasus khusus kurva satu puncak simetris (kompresor / mesin sederhana)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.4 — D. Kasus khusus kurva satu puncak simetris (kompresor / mesin sederhana).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan. Pada akhir subbab, pembaca sanggup membedakan fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dari kekurangan: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk fluktuasi Energi Maksimum antara Luasan Momen Kelebihan</li>
-    <li>Pokok kekurangan pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: pengaruh beban kejut, faktor beban aplikasi, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (fluktuasi Energi Maksimum antara Luasan Momen Kelebihan; kekurangan: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan diambil kasus yang memuat fluktuasi Energi Maksimum antara Luasan Momen Kelebihan, lalu fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melihat saat hanya ada satu loop (+) dan satu loop (−) sehingga ΔE langsung sama dengan luas loop tersebut.</p>
+  <h4>Poin bahasan</h4><p>1 loop (+) dan 1 loop (−) → ΔE = Luas(+) = |Luas(−)|.</p>
+  <h4>Definisi &amp; notasi</h4><p>Apabila diagram momen puntir dalam satu siklus hanya memiliki tepat dua perpotongan dengan garis T_mean, fluktuasi energi maksimum langsung sama dengan luas satu loop surplusnya (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan total jumlah loop sepanjang satu siklus hanya dua (satu positif dan satu negatif) sebelum memakai jalan pintas ini.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin penumbuk dengan torsi konstan selama 60° kerja dan nol selama 300° jeda, hanya ada satu loop surplus di atas T_mean sehingga ΔE langsung sama dengan energi yang diambil dari roda gila. Latihan: Mengapa jalan pintas ini gagal pada mesin 4-tak 1 silinder?</p>
+  <h4>Batas Cakupan</h4><p>Khusus diagram dua area sederhana.</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung pada perhitungan punch press Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan mesin multi-silinder selalu bisa memakai luas satu bukit tanpa menjumlahkan kumulatifnya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Pemeriksaan integritas kondisi tunak (loop tertutup)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.5 — E. Pemeriksaan integritas kondisi tunak (loop tertutup).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk fluktuasi Energi Maksimum antara Luasan Momen Kelebihan</li>
-    <li>Pokok kekurangan pada subbab ini</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, pencatatan hasil antara, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — fluktuasi Energi Maksimum antara Luasan Momen Kelebihan; kekurangan: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fluktuasi Energi Maksimum antara Luasan Momen Kelebihan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan untuk dipakai pada bab berikutnya, "Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam fluktuasi Energi Maksimum antara Luasan Momen Kelebihan dan Kekurangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi akurasi perhitungan dengan mengecek apakah energi kembali tepat ke titik awal E.</p>
+  <h4>Poin bahasan</h4><p>ΔE_siklus_penuh = Σ a_i = 0 (toleransi pembulatan kecil).</p>
+  <h4>Definisi &amp; notasi</h4><p>Seluruh energi yang ditimbun selama fase surplus harus dilepas habis selama fase defisit pada operasi kecepatan tunak sehingga selisih saldo awal dan akhir siklus wajib bernilai nol (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jumlahkan seluruh luas positif dan bandingkan mutlaknya terhadap seluruh luas negatif sebelum menuliskan nilai akhir ΔE.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila total luas (+) = +1.450 J dan total luas (−) = −1.450 J, perhitungan Anda konsisten; bila berselisih 120 J, berarti garis T_mean salah posisi atau ada kesalahan konversi sudut. Latihan: Apa arti fisis jika total luas (+) selalu lebih besar dari total luas (−) pada setiap siklus?</p>
+  <h4>Batas Cakupan</h4><p>Verifikasi numerik wajib setiap soal turning moment.</p>
+  <h4>Keterkaitan</h4><p>Menutup prosedur Bab 3 sebelum mendefinisikan koefisien C_s dan C_e Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Melanjutkan menghitung ukuran roda gila padahal saldo energi akhir tidak kembali ke nilai awal.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 4: Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce; Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce; Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce; Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memahami dua bilangan tak berdimensi terpenting yang merangkum tingkat kehalusan putaran dan karakter denyut mesin.</p>
   <details>
-  <summary><h3>A. Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Definisi koefisien fluktuasi kecepatan (C_s)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.1 — A. Definisi koefisien fluktuasi kecepatan (C_s).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai koefisien Fluktuasi Kecepatan Cs — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk koefisien Fluktuasi Kecepatan Cs</li>
-    <li>Pokok koefisien Fluktuasi Energi Ce pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, beban kerja terukur, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — koefisien Fluktuasi Kecepatan Cs; koefisien Fluktuasi Energi Ce: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce diambil kasus yang memuat koefisien Fluktuasi Kecepatan Cs, lalu koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koefisien Fluktuasi Kecepatan Cs dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce. Ke depan, hasilnya diteruskan ke "Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengukur simpangan relatif kecepatan sudut maksimum terhadap minimum dibanding rata-rata.</p>
+  <h4>Poin bahasan</h4><p>C_s = (ω_max − ω_min) / ω_mean = (N_max − N_min) / N_mean.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koefisien fluktuasi kecepatan C_s adalah tolok ukur rekayasa mengenai seberapa stabil kecepatan putar poros yang dituntut suatu mesin dalam satu siklus kerja (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rentang ω_max − ω_min lalu bagi dengan ω_mean (atau langsung dalam rpm karena satuan saling meniadakan); sering pula ditulis sebagai ± persen terhadap rata-rata (±½ C_s).</p>
+  <h4>Contoh &amp; latihan</h4><p>Generator yang berputar antara 1.497 rpm dan 1.503 rpm (N_mean = 1.500 rpm) memiliki C_s = 6/1.500 = 0,004 (atau fluktuasi ±0,2%)! Latihan: Hitung C_s apabila mesin penumbuk turun dari 210 rpm ke 170 rpm dengan rata-rata 190 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Nilai ω_mean biasa didekati sebagai ½(ω_max + ω_min).</p>
+  <h4>Keterkaitan</h4><p>Input wajib persamaan inersia roda gila Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menulis C_s = 2% padahal yang dimaksud soal adalah ±2% (seharusnya rentang total C_s = 0,04).</p>
   </details>
-
   <details>
-  <summary><h3>B. Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Nilai standar C_s untuk berbagai kelas mesin industri</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.2 — B. Nilai standar C_s untuk berbagai kelas mesin industri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce. Pada akhir subbab, pembaca sanggup membedakan koefisien Fluktuasi Kecepatan Cs dari koefisien Fluktuasi Energi Ce: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk koefisien Fluktuasi Kecepatan Cs</li>
-    <li>Pokok koefisien Fluktuasi Energi Ce pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pencatatan hasil antara, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — koefisien Fluktuasi Kecepatan Cs; koefisien Fluktuasi Energi Ce: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce diambil kasus yang memuat koefisien Fluktuasi Kecepatan Cs, lalu koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koefisien Fluktuasi Kecepatan Cs dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara koefisien Fluktuasi Kecepatan Cs dan koefisien Fluktuasi Energi Ce: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali mengapa generator listrik menuntut C_s jauh lebih ketat daripada mesin penumbuk.</p>
+  <h4>Poin bahasan</h4><p>Generator AC: 0,002–0,005; Mesin tekstil/alat presisi: 0,01–0,02; Punch press/pemecah batu: 0,05–0,20.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan batas izin C_s merupakan kompromi langsung antara mutu proses yang dihasilkan mesin dan berat serta biaya roda gila yang harus dipasang (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan jenis mesin ke rentang C_s standar literatur: makin peka proses terhadap variasi frekuensi/putaran, makin kecil C_s yang dipilih.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menetapkan C_s = 0,005 untuk mesin penumbuk pelat logam akan memaksa roda gila menjadi 20–40 kali lebih berat daripada nilai wajar C_s = 0,10–0,20 tanpa manfaat berarti bagi hasil potong! Latihan: Pilih rentang C_s yang wajar untuk mesin bubut bengkel vs generator pembangkit.</p>
+  <h4>Batas Cakupan</h4><p>Angka panduan buku ajar; spesifikasi proyek aktual dapat berbeda.</p>
+  <h4>Keterkaitan</h4><p>Menopang pemilihan mesin punch press Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Memakai C_s super kecil untuk semua mesin demi keamanan tanpa memperhitungkan lonjakan massa roda gila.</p>
   </details>
-
   <details>
-  <summary><h3>C. Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Definisi koefisien fluktuasi energi (C_e)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.3 — C. Definisi koefisien fluktuasi energi (C_e).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce. Pada akhir subbab, pembaca sanggup membedakan koefisien Fluktuasi Kecepatan Cs dari koefisien Fluktuasi Energi Ce: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk koefisien Fluktuasi Kecepatan Cs</li>
-    <li>Pokok koefisien Fluktuasi Energi Ce pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: satuan kepala kolom, satuan kepala kolom, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — koefisien Fluktuasi Kecepatan Cs; koefisien Fluktuasi Energi Ce: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koefisien Fluktuasi Kecepatan Cs dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data koefisien Fluktuasi Kecepatan Cs yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menormalkan fluktuasi energi maksimum terhadap usaha bersih satu siklus penuh.</p>
+  <h4>Poin bahasan</h4><p>C_e = ΔE / W_siklus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koefisien fluktuasi energi C_e menunjukkan seberapa besar porsi kerja satu siklus yang harus disimpan dan dilepas ulang oleh roda gila untuk meratakan denyut torsi (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bagi nilai ΔE (hasil Bab 3) dengan usaha bersih satu siklus W_siklus (hasil Bab 1); semakin banyak jumlah silinder, semakin kecil nilai C_e.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila motor 1 silinder 4-tak memiliki W_siklus = 2.000 J dan ΔE = 2.600 J, maka C_e = 1,30; pada motor 4 silinder sekelas, C_e bisa anjlok ke sekitar 0,08–0,12! Latihan: Hitung C_e bila mesin memiliki W_siklus = 5.000 J dan ΔE = 1.250 J.</p>
+  <h4>Batas Cakupan</h4><p>Sifat khusus pola pembakaran/beban mesin.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar perbandingan multi-silinder Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan C_e (sifat bentuk kurva beban) dengan C_s (target kehalusan kecepatan).</p>
   </details>
-
   <details>
-  <summary><h3>D. Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Menghitung ΔE cepat dari daya mesin dan tabel C_e</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.4 — D. Menghitung ΔE cepat dari daya mesin dan tabel C_e.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koefisien Fluktuasi Kecepatan Cs tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk koefisien Fluktuasi Kecepatan Cs</li>
-    <li>Pokok koefisien Fluktuasi Energi Ce pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: pencatatan angka penentu, kriteria kekakuan, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — koefisien Fluktuasi Kecepatan Cs; koefisien Fluktuasi Energi Ce: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koefisien Fluktuasi Kecepatan Cs dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data koefisien Fluktuasi Kecepatan Cs yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan rumus praktis ΔE = C_e · W_siklus untuk perancangan awal.</p>
+  <h4>Poin bahasan</h4><p>ΔE = C_e · (P · 60 / N_siklus).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada tahap desain awal ketika kurva tekanan silinder belum tersedia, nilai C_e tipikal dari literatur memungkinkan desainer langsung menaksir fluktuasi energi ΔE dan massa awal roda gila (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil W_siklus dari daya dan rpm, lalu kalikan dengan C_e standar sesuai jenis dan jumlah silinder mesin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor 2 silinder 4-tak 20 kW pada 1.200 rpm (600 siklus/menit = 10 siklus/s) memiliki W_siklus = 2.000 J; dengan taksiran C_e = 0,80 diperoleh ΔE ≈ 1.600 J! Latihan: Hitung taksiran ΔE untuk mesin 4 silinder 4-tak 40 kW, 1.800 rpm bila C_e = 0,10.</p>
+  <h4>Batas Cakupan</h4><p>Hanya taksiran tahap awal sebelum diagram aktual tersedia.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung ke hitungan inersia Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Tetap memakai angka taksiran C_e untuk desain akhir mesin berbeban sangat tidak lazim.</p>
   </details>
-
   <details>
-  <summary><h3>E. Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Ringkasan hubungan C_s, C_e, dan sensitivitas massa roda gila</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.5 — E. Ringkasan hubungan C_s, C_e, dan sensitivitas massa roda gila.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai koefisien Fluktuasi Kecepatan Cs — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk koefisien Fluktuasi Kecepatan Cs</li>
-    <li>Pokok koefisien Fluktuasi Energi Ce pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: pitting atau skor, retak permukaan, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — koefisien Fluktuasi Kecepatan Cs; koefisien Fluktuasi Energi Ce: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce yang memuat koefisien Fluktuasi Kecepatan Cs: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koefisien Fluktuasi Kecepatan Cs diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melihat secara langsung bahwa memperkecil C_s separuh akan menggandakan berat roda gila.</p>
+  <h4>Poin bahasan</h4><p>I = ΔE / (ω_mean² · C_s) = (C_e · W_siklus) / (ω_mean² · C_s).</p>
+  <h4>Definisi &amp; notasi</h4><p>Inersia roda gila yang diperlukan berbanding lurus dengan fluktuasi energi ΔE (sehingga sebanding C_e) dan berbanding terbalik terhadap C_s maupun kuadrat kecepatan sudut ω_mean² (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan persamaan rasio sensitivitas untuk menilai apakah lebih ekonomis menambah silinder (mengecilkan C_e), menaikkan putaran (memperbesar ω²), atau melonggarkan C_s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menaikkan putaran kerja roda gila 2 kali lipat (misal dipasang di poros input cepat daripada poros lambat) memangkas kebutuhan momen inersia I hingga 4 kali lipat! Latihan: Jika ω tetap dan C_s diperketat dari 0,04 ke 0,01, berapa kali lipat I harus diperbesar?</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan proporsional sebelum perhitungan dimensi roda gila Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan pemosisian roda gila Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan roda gila di poros keluaran lambat tanpa menyadari penalti kuadratik 1/ω² terhadap inersia.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai koefisien Fluktuasi Kecepatan Cs — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk koefisien Fluktuasi Kecepatan Cs</li>
-    <li>Pokok koefisien Fluktuasi Energi Ce pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ketersediaan suku cadang, alasan kandidat gugur, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (koefisien Fluktuasi Kecepatan Cs; koefisien Fluktuasi Energi Ce: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce yang memuat koefisien Fluktuasi Kecepatan Cs: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koefisien Fluktuasi Kecepatan Cs diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal koefisien Fluktuasi Kecepatan Cs dan Koefisien Fluktuasi Energi Ce untuk dipakai pada bab berikutnya, "Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 5: Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja; Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja; Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja; Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menurunkan dan menerapkan persamaan inti pemilihan momen inersia polar I dan massa rim roda gila.</p>
   <details>
-  <summary><h3>A. Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Penurunan rumus ΔE = I · ω_mean² · C_s dari energi kinetik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.1 — A. Penurunan rumus ΔE = I · ω_mean² · C_s dari energi kinetik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan Inersia Roda Gila dari Energi Fluktuasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pemilihan Inersia Roda Gila dari Energi Fluktuasi</li>
-    <li>Pokok putaran Kerja pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: batas defleksi fungsional, faktor keamanan akibat gagal, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — pemilihan Inersia Roda Gila dari Energi Fluktuasi; putaran Kerja: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja diambil kasus yang memuat pemilihan Inersia Roda Gila dari Energi Fluktuasi, lalu pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan Inersia Roda Gila dari Energi Fluktuasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Ke depan, hasilnya diteruskan ke "Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami asumsi di balik rumus klasik roda gila berbasis perubahan energi kinetik.</p>
+  <h4>Poin bahasan</h4><p>ΔE = ½ I (ω_max² − ω_min²) = I · [(ω_max+ω_min)/2] · (ω_max−ω_min) = I · ω_mean² · C_s.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan menyederhanakan rata-rata kecepatan sudut ω_mean = ½(ω_max + ω_min), hubungan perubahan energi kinetik rotasi terhadap koefisien fluktuasi kecepatan menjadi bentuk linier yang sangat mudah dipakai (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek kelayakan asumsi ω_mean = ½(ω_max+ω_min) (sangat akurat untuk C_s kecil di bawah ~0,15), lalu susun ulang menjadi I = ΔE / (ω_mean² · C_s).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika ΔE = 1.200 J, N_mean = 300 rpm (ω_mean = 31,42 rad/s), dan target C_s = 0,02: I = 1.200 / (31,42² × 0,02) = 1.200 / 19,74 = 60,8 kg·m²! Latihan: Hitung I yang diperlukan bila N_mean naik menjadi 600 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi C_s cukup kecil dan inersia poros/rotor lain diabaikan terlebih dahulu.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan hasil ΔE Bab 3 dan C_s Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengkuadratkan ω_mean dalam penyebut rumus inersia roda gila.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Menghitung massa rim roda gila dari radius girasi k</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.2 — B. Menghitung massa rim roda gila dari radius girasi k.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan Inersia Roda Gila dari Energi Fluktuasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pemilihan Inersia Roda Gila dari Energi Fluktuasi</li>
-    <li>Pokok putaran Kerja pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: panas berlebih, deformasi permanen, pitting atau skor</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — pemilihan Inersia Roda Gila dari Energi Fluktuasi; putaran Kerja: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja yang memuat pemilihan Inersia Roda Gila dari Energi Fluktuasi: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Inersia Roda Gila dari Energi Fluktuasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menerjemahkan kebutuhan inersia I (kg·m²) ke massa nyata roda gila m (kg).</p>
+  <h4>Poin bahasan</h4><p>I = m · k² → m = I / k²; pada roda gila rim tipis k ≈ R_mean.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena momen inersia bergantung pada kuadrat radius girasi k, menempatkan mayoritas massa di lingkar luar (rim) membuat roda gila jauh lebih ringan dibandingkan cakram padat pejal (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih diameter rata-rata rim R sesuai batas ruang mesin dan kecepatan linier aman v = ω·R, lalu hitung m = I / R² (untuk rim; faktor ½R² untuk cakram padat).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk I = 60,8 kg·m² dengan radius girasi rim k = 0,60 m: massa rim m = 60,8 / 0,36 = 168,9 kg! Bila dibuat cakram pejal berjari-jari 0,60 m (k² = ½R² = 0,18), massa melonjak dua kali menjadi 337,8 kg! Latihan: Hitung massa rim jika k diperbesar menjadi 0,80 m.</p>
+  <h4>Batas Cakupan</h4><p>Rincian bentuk jari-jari dan hub ada pada Buku 12 (Elemen Mesin).</p>
+  <h4>Keterkaitan</h4><p>Merujuk silang langsung ke geometri fisik roda gila Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Memakai I = ½ m R² untuk roda gila berbentuk cincin tipis yang sebagian besar massanya di tepi luar.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Memperhitungkan kontribusi inersia rotor dan poros bawaan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.3 — C. Memperhitungkan kontribusi inersia rotor dan poros bawaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Pada akhir subbab, pembaca sanggup membedakan pemilihan Inersia Roda Gila dari Energi Fluktuasi dari putaran Kerja: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pemilihan Inersia Roda Gila dari Energi Fluktuasi</li>
-    <li>Pokok putaran Kerja pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: ukuran pasang dan suaian, kode seri katalog, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — pemilihan Inersia Roda Gila dari Energi Fluktuasi; putaran Kerja: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan Inersia Roda Gila dari Energi Fluktuasi dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan Inersia Roda Gila dari Energi Fluktuasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengurangi beban ukuran roda gila tambahan dengan menghitung inersia komponen berputar lain.</p>
+  <h4>Poin bahasan</h4><p>I_roda_gila = I_total_perlu − I_poros_dan_rotor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada mesin listrik, kompresor, atau motor multi-silinder, bagian berputar seperti rotor motor, puli, dan poros engkol sudah menyediakan sebagian inersia sehingga roda gila terpisah cukup menutupi sisanya (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung kebutuhan total I_total dulu, lalu kurangkan jumlah inersia semua elemen yang terpasang kaku pada poros yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila I_total = 12 kg·m² dan rotor motor ditambah kopling sudah menyumbang I_bawaan = 4,5 kg·m², maka roda gila cukup dirancang sebesar 7,5 kg·m² (hemat 37,5% massa). Latihan: Mengapa komponen di poros rasio gigi berbeda perlu dikonversi dengan kuadrat rasio gigi sebelum dijumlah?</p>
+  <h4>Batas Cakupan</h4><p>Sistem satu poros sederhana; sistem beroda gigi dibahas konseptual.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi evaluasi energi kinetik Bab 5.A.</p>
+  <h4>Kesalahan umum</h4><p>Merancang roda gila penuh tanpa memperhitungkan rotor besar motor penggerak.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Faktor tambahan keamanan dan koreksi jari-jari lengan/hub</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.4 — D. Faktor tambahan keamanan dan koreksi jari-jari lengan/hub.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan Inersia Roda Gila dari Energi Fluktuasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pemilihan Inersia Roda Gila dari Energi Fluktuasi</li>
-    <li>Pokok putaran Kerja pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: toleransi selisih persen, pembanding dua kriteria, pemeriksaan orde besaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — pemilihan Inersia Roda Gila dari Energi Fluktuasi; putaran Kerja: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan Inersia Roda Gila dari Energi Fluktuasi dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan Inersia Roda Gila dari Energi Fluktuasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengingat aturan praktis bahwa jari-jari dan hub menyumbang sekitar 10%–15% inersia roda gila rim.</p>
+  <h4>Poin bahasan</h4><p>Pendekatan praktis: I_rim ≈ 0,85–0,90 · I_total bila menggunakan roda gila berjari-jari.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam rancangan roda gila klasik berjari-jari, rim luar menyumbang sebagian besar inersia (sekitar 85–90%), sehingga hanya porsi tersebut yang dipakai menghitung luas penampang rim (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan I_perlu dengan 0,90 untuk menaksir target massa rim awal, sementara 10% sisanya disumbangkan hub dan jari-jari (spokes).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk target total I = 60 kg·m² dengan asumsi 90% berasal dari rim, rim dirancang menampung 54 kg·m²; pada R = 0,6 m, massa rim m_rim = 54/0,36 = 150 kg. Latihan: Mengapa pendekatan 90% ini tidak akurat bila roda gila berbentuk cakram rata pejal?</p>
+  <h4>Batas Cakupan</h4><p>Panduan proporsi rekayasa awal sebelum gambar detail CAD.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke tegangan rim Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap jari-jari dan hub memiliki massa nol saat menghitung berat total poros.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Memeriksa batas energi kinetik tersimpan total E_mean</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.5 — E. Memeriksa batas energi kinetik tersimpan total E_mean.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan Inersia Roda Gila dari Energi Fluktuasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pemilihan Inersia Roda Gila dari Energi Fluktuasi</li>
-    <li>Pokok putaran Kerja pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: daftar periksa satu halaman, arah beban terbalik, arah beban terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — pemilihan Inersia Roda Gila dari Energi Fluktuasi; putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan Inersia Roda Gila dari Energi Fluktuasi dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan Inersia Roda Gila dari Energi Fluktuasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Melihat rasio sederhana antara fluktuasi energi ΔE dan energi kinetik rata-rata E_mean.</p>
+  <h4>Poin bahasan</h4><p>E_mean = ½ I ω_mean² → ΔE = 2 · C_s · E_mean.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan ΔE = 2·C_s·E_mean menegaskan bahwa untuk membatasi fluktuasi kecepatan hingga 1% (C_s = 0,01), roda gila harus menyimpan energi kinetik rata-rata sebesar 50 kali lipat besar fluktuasi energinya (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan E_mean = ΔE / (2·C_s) untuk memperkirakan besar cadangan energi total yang berputar di poros mesin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk meredam denyut ΔE = 1.000 J hingga C_s = 0,01, energi kinetik rata-rata yang harus berputar adalah E_mean = 1.000 / 0,02 = 50.000 J (50 kJ)! Latihan: Hitung E_mean bila C_s dilonggarkan menjadi 0,10.</p>
+  <h4>Batas Cakupan</h4><p>Membantu pemahaman fisis cadangan energi.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan analisis cadangan beban kejut Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Mengira roda gila hanya perlu menyimpan energi sebesar ΔE saja.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan Inersia Roda Gila dari Energi Fluktuasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pemilihan Inersia Roda Gila dari Energi Fluktuasi</li>
-    <li>Pokok putaran Kerja pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: alasan kandidat gugur, alasan kandidat gugur, kemudahan pasang dan ganti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (pemilihan Inersia Roda Gila dari Energi Fluktuasi; putaran Kerja: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja yang memuat pemilihan Inersia Roda Gila dari Energi Fluktuasi: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Inersia Roda Gila dari Energi Fluktuasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan Inersia Roda Gila dari Energi Fluktuasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pemilihan Inersia Roda Gila dari Energi Fluktuasi</li>
-    <li>Pokok putaran Kerja pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: putaran poros (rpm), modul atau diametral pitch, putaran poros (rpm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — pemilihan Inersia Roda Gila dari Energi Fluktuasi; putaran Kerja: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan Inersia Roda Gila dari Energi Fluktuasi dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan Inersia Roda Gila dari Energi Fluktuasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja untuk dipakai pada bab berikutnya, "Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan Inersia Roda Gila dari Energi Fluktuasi dan Putaran Kerja: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 6: Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor; Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor; Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor; Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menentukan posisi poros terbaik untuk memasang roda gila guna menghemat ukuran, mengurangi torsi kejut gearbox, dan menstabilkan beban.</p>
   <details>
-  <summary><h3>A. Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Aturan emas: pasang sedekat mungkin dengan sumber denyut atau di poros cepat</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.1 — A. Aturan emas: pasang sedekat mungkin dengan sumber denyut atau di poros cepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor. Pada akhir subbab, pembaca sanggup membedakan pemosisian Roda Gila dalam Siklus Mesin Penumbuk dari kompresor: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pemosisian Roda Gila dalam Siklus Mesin Penumbuk</li>
-    <li>Pokok kompresor pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: pembanding dua kriteria, kondisi batas idealisasi, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — pemosisian Roda Gila dalam Siklus Mesin Penumbuk; kompresor: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor yang memuat pemosisian Roda Gila dalam Siklus Mesin Penumbuk: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor. Ke depan, hasilnya diteruskan ke "Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menimbang dua lokasi pemasangan utama: dekat beban kejut vs di poros putaran tinggi.</p>
+  <h4>Poin bahasan</h4><p>I_ekuivalen = I_cepat · (ω_cepat / ω_lambat)² = I_cepat · i².</p>
+  <h4>Definisi &amp; notasi</h4><p>Memasang roda gila pada poros berkecepatan lebih tinggi menurunkan ukuran fisiknya sebesar kuadrat rasio transmisi i², sementara memasangnya dekat beban kejut melindungi roda gigi di belakangnya (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan dua prioritas: (1) lindungi sabuk/gearbox dari lonjakan torsi → pasang di sisi beban kejut; (2) hemat berat roda gila → pasang di sisi poros cepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda gila 1 kg·m² di poros input motor (1.500 rpm) bertindak setara 25 kg·m² di poros output (300 rpm, rasio i = 5), tetapi roda gigi reduksi harus sanggup memikul seluruh torsi kejut beban! Latihan: Hitung rasio penghematan inersia jika rasio sabuk/pulley i = 4.</p>
+  <h4>Batas Cakupan</h4><p>Analisis rasio kecepatan tanpa slip sabuk.</p>
+  <h4>Keterkaitan</h4><p>Langsung diterapkan pada tata letak punch press Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Memasang roda gila kecil hanya di poros motor pada punch press berat sehingga roda gigi reduksinya patah akibat beban kejut.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Tata letak roda gila pada mesin penumbuk (punch press) klasik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.2 — B. Tata letak roda gila pada mesin penumbuk (punch press) klasik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemosisian Roda Gila dalam Siklus Mesin Penumbuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pemosisian Roda Gila dalam Siklus Mesin Penumbuk</li>
-    <li>Pokok kompresor pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, tanda tegangan terbalik, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — pemosisian Roda Gila dalam Siklus Mesin Penumbuk; kompresor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor diambil kasus yang memuat pemosisian Roda Gila dalam Siklus Mesin Penumbuk, lalu pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemosisian Roda Gila dalam Siklus Mesin Penumbuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan kompresor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa punch press berkapasitas besar meletakkan roda gila di poros engkol atau poros antara.</p>
+  <h4>Poin bahasan</h4><p>Motor → sabuk → roda gila (berkopling) → poros engkol → ram penekan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada mesin penumbuk berdaya besar, motor kecil mengisi energi roda gila selama fase jeda panjang; saat kopling aktif, roda gila langsung melepas energinya ke ram tanpa membebani motor (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ikuti aliran energi: fase jeda (motor → roda gila); fase potong (roda gila → ram); cek posisi kopling berada sesudah roda gila agar roda gila tetap berputar penuh setiap siklus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menempatkan kopling sebelum roda gila akan memaksa motor mempercepat dan mengerem roda gila raksasa setiap pukulan — langsung merusak motor dan membakar kopling! Latihan: Mengapa sabuk V sering dipakai di antara motor dan roda gila punch press?</p>
+  <h4>Batas Cakupan</h4><p>Konfigurasi mekanis standar tanpa sistem hidrolik.</p>
+  <h4>Keterkaitan</h4><p>Diperdalam perhitungan angkanya di Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menghentikan putaran roda gila setiap kali operator menekan rem berhenti siklus tunggal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Pemosisian roda gila pada kompresor torak</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.3 — C. Pemosisian roda gila pada kompresor torak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pemosisian Roda Gila dalam Siklus Mesin Penumbuk</li>
-    <li>Pokok kompresor pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: biaya dan ketersediaan, margin keamanan terpilih, syarat pembatal keputusan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — pemosisian Roda Gila dalam Siklus Mesin Penumbuk; kompresor: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor diambil kasus yang memuat pemosisian Roda Gila dalam Siklus Mesin Penumbuk, lalu pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemosisian Roda Gila dalam Siklus Mesin Penumbuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan pemasangan puli-roda gila gabungan di poros engkol kompresor.</p>
+  <h4>Poin bahasan</h4><p>Denyut beban kompresi periodik; puli sabuk sekaligus difungsikan sebagai rim roda gila.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada kompresor torak berkecepatan sedang, roda gila ditempatkan langsung di poros engkol kompresor sehingga fluktuasi torsi kompresi teredam di sumbernya sebelum mencapai sabuk dan motor penggerak (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Desain puli penggerak kompresor dengan rim lebih tebal dan berjari-jari kipas agar berfungsi ganda sebagai roda gila sekaligus pendingin silinder.</p>
+  <h4>Contoh &amp; latihan</h4><p>Puli besi cor Ø450 mm bermassa 18 kg pada kompresor udara 2 HP menyerap lonjakan kompresi langkah naik sehingga arus listrik motor tetap rata tanpa kedipan tajam. Latihan: Sebutkan 2 manfaat menempatkan roda gila sekaligus sebagai puli kipas di kompresor.</p>
+  <h4>Batas Cakupan</h4><p>Konsep desain industri ringan-sedang.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembahasan kompresor dua silinder Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Memasang sabuk tegang berlebih tanpa roda gila yang memadai sehingga sabuk cepat melompat dan aus.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Efek jarak terhadap bantalan dan lendutan poros</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.4 — D. Efek jarak terhadap bantalan dan lendutan poros.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pemosisian Roda Gila dalam Siklus Mesin Penumbuk</li>
-    <li>Pokok kompresor pada subbab ini</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), sudut tekan (derajat), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — pemosisian Roda Gila dalam Siklus Mesin Penumbuk; kompresor: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor yang memuat pemosisian Roda Gila dalam Siklus Mesin Penumbuk: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahaya menggantung roda gila berat terlalu jauh (overhung) di ujung poros.</p>
+  <h4>Poin bahasan</h4><p>Momen lentur M = W · L; sebaiknya diapit dua bantalan atau sedekat mungkin ke bantalan utama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Massa roda gila yang besar menimbulkan beban gravitasi dan getaran giroskopik yang melendutkan poros jika dipasang menggantung jauh dari bantalan terdekat (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Posisikan bidang tengah roda gila sedekat mungkin dengan rumah bantalan; untuk massa ratusan kilogram, apit roda gila di antara dua bantalan penyangga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda gila bermassa 200 kg (1.962 N) yang digantung 0,30 m dari bantalan menciptakan momen lentur konstan 589 N·m yang berulang bolak-balik di setiap putaran poros! Latihan: Mengapa posisi tengah di antara dua bantalan sangat mengurangi defleksi poros?</p>
+  <h4>Batas Cakupan</h4><p>Prinsip tata letak poros; perhitungan fatik poros ada di Elemen Mesin.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan pemeriksaan ruang fisik Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan momen lentur berat roda gila karena mengira poros hanya menerima torsi puntir.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Kebutuhan pelindung (guard) dan arah orientasi roda gila</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.5 — E. Kebutuhan pelindung (guard) dan arah orientasi roda gila.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor. Pada akhir subbab, pembaca sanggup membedakan pemosisian Roda Gila dalam Siklus Mesin Penumbuk dari kompresor: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pemosisian Roda Gila dalam Siklus Mesin Penumbuk</li>
-    <li>Pokok kompresor pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: faktor beban aplikasi, batas tegangan izin, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — pemosisian Roda Gila dalam Siklus Mesin Penumbuk; kompresor: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemosisian Roda Gila dalam Siklus Mesin Penumbuk dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemosisian Roda Gila dalam Siklus Mesin Penumbuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor untuk dipakai pada bab berikutnya, "Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemosisian Roda Gila dalam Siklus Mesin Penumbuk dan Kompresor: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menekankan aspek keselamatan mekanis dasar di sekitar roda gila berputar.</p>
+  <h4>Poin bahasan</h4><p>Selubung pengaman baja, penyelarasan sumbu, hindari risiko pecahan rim.</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi kinetik tersimpan dalam roda gila dapat mencapai puluhan hingga ratusan kilojoule sehingga pelindung mekanis (flywheel guard) wajib dipasang menutup seluruh perimeter putarnya (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa ruang bebas antara guard dan rim luar, pastikan ventilasi panas tidak terhalang, serta beri tanda arah putaran yang jelas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda gila 150 kg berkecepatan linier tepi 25 m/s menyimpan energi kinetik lebih dari 46 kJ — setara energi tumbukan mobil kecil pada kecepatan rendah! Latihan: Mengapa celah pemeliharaan di guard harus memakai sakelar pengaman?</p>
+  <h4>Batas Cakupan</h4><p>Aspek keselamatan dasar tingkat buku ajar.</p>
+  <h4>Keterkaitan</h4><p>Menutup kajian tata letak sebelum melihat perataan multi-silinder Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan mesin uji tanpa memasang penutup roda gila.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 7: Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami; Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami; Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami; Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memperlihatkan bagaimana penumpukan fase pembakaran antar-silinder memangkas fluktuasi energi dan ukuran roda gila.</p>
   <details>
-  <summary><h3>A. Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Prinsip superposisi diagram momen puntir antar-silinder</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.1 — A. Prinsip superposisi diagram momen puntir antar-silinder.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), tegangan izin (MPa), sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami diambil kasus yang memuat diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Notasi, lalu diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjumlahkan kurva torsi silinder tunggal yang digeser fase sudut engkolnya.</p>
+  <h4>Poin bahasan</h4><p>T_total(θ) = Σ T_i(θ − φ_i), dengan jarak sudut pengapian φ = θ_siklus / z_sil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada mesin multi-silinder, setiap silinder memiliki bentuk diagram momen puntir identik yang digeser secara seragam sepanjang siklus sehingga puncak pembakaran satu silinder menutup lembah kompresi silinder lain (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung jarak pengapian: 4-tak = 720° / z_silinder; 2-tak = 360° / z_silinder, lalu jumlahkan ordinat torsinya di setiap sudut θ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor 4 silinder 4-tak memiliki jarak pengapian 720°/4 = 180° (tiap setengah putaran ada satu langkah usaha!); motor 6 silinder berjarak 120° sehingga langkah usaha saling tumpang tindih! Latihan: Hitung jarak sudut pengapian untuk mesin 3 silinder 4-tak dan 8 silinder 4-tak.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan gerak multi-silinder penuh berada di Buku 55–56 sesuai Batas Cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke kompresor dua silinder Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua silinder mesin 4-silinder menembak bersamaan sehingga torsi puncaknya empat kali lipat.</p>
   </details>
-
   <details>
-  <summary><h3>B. Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>B. Penurunan drastis koefisien fluktuasi energi C_e</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.2 — B. Penurunan drastis koefisien fluktuasi energi C_e.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: sifat material pada suhu kerja, asumsi beban statis ekivalen, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan angka orde C_e dari 1 silinder hingga 6 dan 8 silinder.</p>
+  <h4>Poin bahasan</h4><p>4-tak: 1 sil (~1,3–2,0) → 2 sil (~0,6–1,0) → 4 sil (~0,08–0,15) → 6 sil (~0,04–0,08).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penambahan jumlah silinder menurunkan koefisien fluktuasi energi C_e secara jauh lebih cepat dari proporsional karena energi tidak lagi menumpuk pada satu seperempat siklus saja (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai C_e tipikal di atas saat merencanakan berat roda gila untuk dua kandidat arsitektur mesin berdaya sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada daya dan putaran yang sama, beralih dari mesin 1 silinder (C_e ≈ 1,30) ke 4 silinder (C_e ≈ 0,10) memangkas ΔE dan kebutuhan inersia roda gila hingga lebih dari 10 kali lipat! Latihan: Mengapa mesin mobil modern 4–6 silinder memiliki roda gila relatif tipis?</p>
+  <h4>Batas Cakupan</h4><p>Angka panduan perbandingan orde; nilai aktual bergantung geometri pembakaran.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi definisi C_e Bab 4.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan mesin 4 silinder membutuhkan roda gila 4 kali lebih berat daripada mesin 1 silinder.</p>
   </details>
-
   <details>
-  <summary><h3>C. Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>C. Perbedaan motor 2-tak dan 4-tak dalam kehalusan torsi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.3 — C. Perbedaan motor 2-tak dan 4-tak dalam kehalusan torsi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pemeriksaan tegangan yang terjadi, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami yang memuat diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pusat sesaat mempercepat analisis kecepatan mekanisme); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan keuntungan frekuensi langkah usaha motor 2-tak dibanding 4-tak.</p>
+  <h4>Poin bahasan</h4><p>2-tak: 1 usaha setiap 360°; 4-tak: 1 usaha setiap 720°.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan jumlah silinder yang sama, motor 2-tak menghasilkan dua kali lebih banyak pulsa usaha per putaran poros sehingga umumnya memiliki fluktuasi torsi jauh lebih kecil dibanding motor 4-tak (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan interval pengapian: 1 silinder 2-tak (360°) vs 2 silinder 4-tak (360° jika rata) untuk melihat kesetaraan periode pulsa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mesin 3 silinder 2-tak memiliki jarak pengapian 120° — setara dengan kehalusan interval pengapian mesin 6 silinder 4-tak! Latihan: Berapa jumlah silinder motor 4-tak yang dibutuhkan agar interval pengapiannya sama dengan motor 4 silinder 2-tak?</p>
+  <h4>Batas Cakupan</h4><p>Hanya perbandingan interval pulsa torsi tanpa aspek emisi atau efisiensi termal.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan definisi siklus Bab 1.C.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan perbedaan pembagi 360° vs 720° saat membandingkan C_e mesin 2-tak dan 4-tak.</p>
   </details>
-
   <details>
-  <summary><h3>D. Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>D. Peran sisa roda gila pada mesin multi-silinder</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.4 — D. Peran sisa roda gila pada mesin multi-silinder.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami. Pada akhir subbab, pembaca sanggup membedakan diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: daerah larangan ekstrapolasi, kolom putaran atau ukuran, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa mesin 6 silinder pun tetap memasang roda gila ringan.</p>
+  <h4>Poin bahasan</h4><p>Permukaan gesek kopling, cincin gigi starter, peredam transien akselerasi awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Meski perataan alami antar-silinder membuat C_e sangat kecil, mesin multi-silinder tetap mempertahankan roda gila sebagai permukaan gesek kopling, dudukan gigi starter, dan penstabil putaran idle rendah (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa tiga fungsi sekunder: starter ring gear, bidang kopling, dan stabilitas putaran stasioner saat beban AC menyala.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mobil penumpang 4 silinder, roda gila 6–9 kg sudah cukup meredam getaran idle 750 rpm sekaligus berfungsi sebagai bidang tekan kopling kering. Latihan: Mengapa mesin mobil balap memakai roda gila jauh lebih ringan dari mobil harian?</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan praktis aplikasi otomotif sekilas.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke pengaruh arus start motor Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Melepas seluruh roda gila pada mesin 4 silinder berharap mobil lebih responsif tanpa memikirkan kestabilan putaran idle.</p>
   </details>
-
   <details>
-  <summary><h3>E. Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>E. Kaitan dengan penyeimbangan getaran dan batas Buku 52</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.5 — E. Kaitan dengan penyeimbangan getaran dan batas Buku 52.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, kriteria kekakuan, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami yang memuat diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan perataan torsi (flywheel) dari penyeimbangan gaya kocok (counterweight/balancing).</p>
+  <h4>Poin bahasan</h4><p>Roda gila meratakan pulsa torsi rotasi; balancing meratakan gaya inersia translasi/sentrifugal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menambah berat roda gila tidak pernah bisa menghilangkan getaran akibat ketidakseimbangan massa torak bolak-balik; masalah penyeimbangan gaya dan kopel inersia dibahas penuh di Buku 55 (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Diagnosis sumber getaran: pulsa putaran memperlambat/mempercepat → roda gila; getaran mengguncang rangka lurus naik-turun → balancing silinder.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah mesin 1 silinder tetap akan bergetar hebat pada dudukannya meskipun dipasangi roda gila 100 kg apabila bobot penyeimbang (counterweight) poros engkolnya tidak sesuai. Latihan: Sebutkan buku rujukan lanjutan untuk analisis penyeimbangan gaya sendi multi-silinder.</p>
+  <h4>Batas Cakupan</h4><p>Penegasan batas cakupan terhadap Buku 55 dan 56.</p>
+  <h4>Keterkaitan</h4><p>Menjaga kerapian struktur seri Kinematika dan Dinamika Mesin.</p>
+  <h4>Kesalahan umum</h4><p>Memperberat roda gila untuk mengatasi getaran rangka akibat ketidakseimbangan massa piston.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: bunyi tidak normal, bunyi tidak normal, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami yang memuat diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal diagram Momen Puntir Mesin Multi Silinder Sekilas sebagai Perataan Alami untuk dipakai pada bab berikutnya, "Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 8: Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak; Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak; Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak; Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Melihat bagaimana perbandingan panjang connecting rod terhadap radius engkol (λ = l/r) memodifikasi simetri diagram momen puntir.</p>
   <details>
-  <summary><h3>A. Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Definisi rasio batang penghubung n = l/r dan sudut miring φ</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.1 — A. Definisi rasio batang penghubung n = l/r dan sudut miring φ.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: pembulatan ke arah aman, daerah larangan ekstrapolasi, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak diambil kasus yang memuat pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pembacaan Tabel, lalu pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Ke depan, hasilnya diteruskan ke "Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami parameter geometri slider-crank yang menentukan kemiringan batang penghubung.</p>
+  <h4>Poin bahasan</h4><p>n = l / r (biasanya 3,0–4,5 pada mesin torak); sin φ = (sin θ) / n.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio panjang batang penghubung terhadap jari-jari engkol n = l/r mengontrol seberapa miring batang menekan dinding silinder dan seberapa tidak simetris percepatan torak antara TMA dan TMB (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung n = l/r dari gambar poros engkol; makin kecil n (batang makin pendek), makin besar sudut miring maksimum φ_max = sin⁻¹(1/n).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 4,0 (misal l = 200 mm, r = 50 mm): sudut miring maksimum φ_max = asin(0,25) = 14,5°; bila diperpendek menjadi n = 3,0, φ_max melonjak ke 19,5°! Latihan: Hitung φ_max untuk n = 3,5.</p>
+  <h4>Batas Cakupan</h4><p>Analisis kinematika slider-crank satu silinder tanpa eksentrisitas pin.</p>
+  <h4>Keterkaitan</h4><p>Mempengaruhi bentuk diagram momen puntir Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua posisi engkol θ menghasilkan gaya tangensial sebanding sin θ murni.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Persamaan lengan momen efektif torsi torak</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.2 — B. Persamaan lengan momen efektif torsi torak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: faktor keamanan akibat gagal, faktor keamanan akibat gagal, faktor keamanan beban tak pasti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan faktor koreksi rasio batang penghubung pada momen puntir T_gas.</p>
+  <h4>Poin bahasan</h4><p>T_gas(θ) = F_p · r · [sin θ + sin(2θ) / (2√(n² − sin² θ))].</p>
+  <h4>Definisi &amp; notasi</h4><p>Momen puntir yang dihasilkan gaya piston F_p tidak hanya proporsional terhadap sin θ, melainkan memuat suku kedua harmonik ganda yang memiringkan puncak torsi mendekati TMA (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi faktor geometri G(θ) = sin θ + sin(2θ)/(2n) (pendekatan n cukup besar) pada beberapa sudut kunci: 30°, 60°, 90°, 120°.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada θ = 60° dan n = 4: sin 60° = 0,866 dan suku koreksi sin 120°/(8) = 0,108 (+12,5% lebih besar dari pendekatan engkol tak terhingga!). Pada θ = 120°, suku koreksi bernilai −0,108 (lebih kecil). Latihan: Hitung faktor koreksi pada θ = 45° untuk n = 3,5.</p>
+  <h4>Batas Cakupan</h4><p>Pendekatan suku harmonik kedua untuk sudut θ sepanjang satu langkah.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan mengapa puncak diagram T_gas lebih maju dari θ = 90°.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan suku kedua sehingga menaksir puncak torsi gas terlalu rendah di awal langkah ekspansi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Pengaruh n terhadap gaya inersia bolak-balik harmonik kedua</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.3 — C. Pengaruh n terhadap gaya inersia bolak-balik harmonik kedua.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: keausan berlebih, retak permukaan, panas berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak diambil kasus yang memuat pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Mode Gagal yang Harus Dicegah, lalu pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyadari bahwa rasio n lebih kecil memperbesar puncak percepatan torak di TMA.</p>
+  <h4>Poin bahasan</h4><p>a_p ≈ r·ω²·(cos θ + cos(2θ)/n).</p>
+  <h4>Definisi &amp; notasi</h4><p>Di titik mati atas (θ = 0°), percepatan piston adalah r·ω²·(1 + 1/n), sehingga memperpendek batang penghubung (n kecil) memperbesar denyut torsi inersia secara nyata pada putaran tinggi (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio 1/n di TMA dan bandingkan nilainya terhadap percepatan harmonik murni (n → ∞).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan n = 3,5, percepatan di TMA menjadi 28,6% lebih besar daripada gerak harmonik sederhana (1 + 1/3,5 = 1,286), sedangkan di TMB justru turun 28,6% (0,714)! Latihan: Hitung faktor percepatan TMA dan TMB bila n diperpanjang menjadi 4,5.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada komponen percepatan harmonik pertama dan kedua.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembahasan torsi inersia Bab 2.D.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap percepatan piston selalu simetris besarnya antara TMA dan TMB.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Pergeseran sudut puncak torsi dan dampaknya pada C_e</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.4 — D. Pergeseran sudut puncak torsi dan dampaknya pada C_e.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak</li>
-    <li>Kegiatan pokok: memastikan ketersediaan suku cadang selama umur mesin</li>
-    <li>Data kunci: alternatif merek setara, perkakas pemasangan, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak diambil kasus yang memuat pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemilihan Komponen dari Katalog Pabrikan, lalu pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan kemiringan batang pendek ke kenaikan fluktuasi energi maksimum.</p>
+  <h4>Poin bahasan</h4><p>n kecil → torsi lebih tajam terkumpul di awal langkah usaha → C_e cenderung sedikit naik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Semakin pendek batang penghubung, semakin tajam konsentrasi momen puntir di dekat awal langkah ekspansi dan semakin tinggi komponen gaya samping pada dinding silinder (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kurva T(θ) untuk n = 3 dan n = 5 pada grafik yang sama untuk melihat kenaikan puncak awal dan penurunan bagian ekor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memilih n = 3,0 dibanding n = 4,5 menambah kompak tinggi blok mesin, namun mengorbankan kehalusan torsi dan menaikkan gesekan dinding silinder akibat sudut φ lebih lebar. Latihan: Sebutkan 1 keuntungan mekanis bila n diperbesar dari 3,2 menjadi 4,2.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan tren desain mekanis tingkat buku ajar.</p>
+  <h4>Keterkaitan</h4><p>Kembali ke penentuan ΔE pada Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Memilih batang penghubung sependek mungkin semata-mata demi menghemat tinggi rangka tanpa memeriksa sudut φ.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Pedoman praktis memilih rasio batang penghubung pada desain awal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.5 — E. Pedoman praktis memilih rasio batang penghubung pada desain awal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, pemeriksaan orde besaran, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak diambil kasus yang memuat pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan, lalu pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengetahui rentang aman n yang umum dipakai pada mesin industri dan kompresor.</p>
+  <h4>Poin bahasan</h4><p>Kompresor/mesin stasioner: n = 3,5–4,5; mesin kompak berputaran tinggi: n ≈ 3,0–3,5.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam praktik rekayasa mekanikal, rasio batang penghubung dipilih di rentang 3,0 hingga 4,5 guna menyeimbangkan kekompakan tinggi mesin terhadap kehalusan torsi dan rendahnya gaya gesek samping piston (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa bahwa n ≥ 3,0 agar sudut miring φ selalu terjaga di bawah ~19,5° dan tekanan samping torak tetap wajar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kompresor udara stasioner berlangkah 100 mm (r = 50 mm) umumnya memakai batang sepanjang 190–210 mm (n = 3,8–4,2) untuk menekan keausan liner. Latihan: Tentukan rentang panjang batang penghubung ideal untuk engkol berjari-jari r = 40 mm.</p>
+  <h4>Batas Cakupan</h4><p>Panduan proporsi rekayasa awal.</p>
+  <h4>Keterkaitan</h4><p>Menutup pembahasan slider-crank sebelum kasus punch press Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Merancang n = 2,0 yang membuat gaya dorong dinding silinder sangat besar dan berisiko macet.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, tanda tegangan terbalik, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak yang memuat pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, penentu akhir suku cadang, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak untuk dipakai pada bab berikutnya, "Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Rasio Batang Penghubung terhadap Bentuk Momen Puntir Torak: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 9: Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya; Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya; Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya; Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Analisis klasik penentuan roda gila pada mesin potong/tumbuk pelat logam yang menyerap energi sangat besar dalam waktu sangat singkat.</p>
   <details>
-  <summary><h3>A. Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Karakteristik siklus daya punch press: jeda panjang, kerja sekejap</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.1 — A. Karakteristik siklus daya punch press: jeda panjang, kerja sekejap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil roda Gila pada Mesin Penumbuk (Punch Press) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk roda Gila pada Mesin Penumbuk (Punch Press)</li>
-    <li>Pokok siklus Beban Kejutnya pada subbab ini</li>
-    <li>Kegiatan pokok: memastikan ketersediaan suku cadang selama umur mesin</li>
-    <li>Data kunci: kelas toleransi komponen, alternatif merek setara, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — roda Gila pada Mesin Penumbuk (Punch Press); siklus Beban Kejutnya: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya yang memuat roda Gila pada Mesin Penumbuk (Punch Press): diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada roda Gila pada Mesin Penumbuk (Punch Press) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya. Ke depan, hasilnya diteruskan ke "Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan siklus pengisian energi lambat dari motor terhadap pelepasan energi tajam saat melubangi pelat.</p>
+  <h4>Poin bahasan</h4><p>Kerja pelubangan E_punch = ½ · F_max · t (atau faktor k_f · F_max · t), durasi ~10%–20% siklus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Berbeda dengan motor pembakaran yang menghasilkan lonjakan daya positif, mesin penumbuk memiliki beban kejut negatif yang besar dan sangat singkat sehingga roda gila bertindak sebagai baterai energi mekanis (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung energi pelubangan per langkah dari gaya geser maksimum F_max = π·d·t·τ_u dan tebal pelat t (sering didekati energi potong E_p = F_max·t·f_k).</p>
+  <h4>Contoh &amp; latihan</h4><p>Melubangi lubang Ø25 mm pada pelat baja t = 10 mm (τ_u = 350 MPa): luas geser = π×25×10 = 785,4 mm² → F_max = 274,9 kN! Jika energi potong efektif E_p = 0,5×274.900×0,010 = 1.375 J terjadi dalam 0,15 siklus, daya rata-rata motor hanya butuh sebagian kecil dari puncak potong. Latihan: Hitung F_max bila tebal pelat turun menjadi 6 mm.</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi gaya potong segitiga; kurva geser material detail di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan tata letak punch press Bab 6.B.</p>
+  <h4>Kesalahan umum</h4><p>Memilih motor listrik berdasarkan daya puncak saat melubangi pelat (puluhan kW) alih-alih daya rata-rata siklus.</p>
   </details>
-
   <details>
-  <summary><h3>B. Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Menghitung daya motor penggerak rata-rata punch press</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.2 — B. Menghitung daya motor penggerak rata-rata punch press.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya. Pada akhir subbab, pembaca sanggup membedakan roda Gila pada Mesin Penumbuk (Punch Press) dari siklus Beban Kejutnya: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk roda Gila pada Mesin Penumbuk (Punch Press)</li>
-    <li>Pokok siklus Beban Kejutnya pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: catatan pada lembar hitung, catatan pada lembar hitung, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — roda Gila pada Mesin Penumbuk (Punch Press); siklus Beban Kejutnya: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya yang memuat roda Gila pada Mesin Penumbuk (Punch Press): diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada roda Gila pada Mesin Penumbuk (Punch Press) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan daya kontinu minimum motor listrik dari laju pukulan dan efisiensi mekanis.</p>
+  <h4>Poin bahasan</h4><p>P_motor = (E_punch · n_pukulan_per_menit) / (60 · η).</p>
+  <h4>Definisi &amp; notasi</h4><p>Motor penggerak punch press hanya perlu menyediakan daya rata-rata yang cukup untuk mengganti energi hilang per siklus beserta kerugian gesek mekanis η (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah laju pukulan ke pukulan per detik, kalikan dengan energi per pukulan E_p, lalu bagi dengan efisiensi mekanis η (tipikal 0,70–0,85).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila E_p = 1.375 J dilakukan 30 pukulan/menit (0,5 pukulan/s) dengan η = 0,75: daya motor P = (1.375×0,5)/0,75 = 917 W (pilih motor standar 1,1 kW atau 1,5 kW!). Latihan: Hitung daya motor yang dibutuhkan bila laju pukulan dinaikkan menjadi 60 pukulan/menit.</p>
+  <h4>Batas Cakupan</h4><p>Belum termasuk arus start awal beban berat Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke kesalahan memakai daya rata-rata sebagai torsi puncak Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Memakai efisiensi 100% sehingga motor kelebihan beban dan panas.</p>
   </details>
-
   <details>
-  <summary><h3>C. Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Menghitung energi fluktuasi ΔE yang benar-benar diambil dari roda gila</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.3 — C. Menghitung energi fluktuasi ΔE yang benar-benar diambil dari roda gila.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya. Pada akhir subbab, pembaca sanggup membedakan roda Gila pada Mesin Penumbuk (Punch Press) dari siklus Beban Kejutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk roda Gila pada Mesin Penumbuk (Punch Press)</li>
-    <li>Pokok siklus Beban Kejutnya pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: tanda tegangan terbalik, tanda tegangan terbalik, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — roda Gila pada Mesin Penumbuk (Punch Press); siklus Beban Kejutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya diambil kasus yang memuat roda Gila pada Mesin Penumbuk (Punch Press), lalu roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data roda Gila pada Mesin Penumbuk (Punch Press) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara roda Gila pada Mesin Penumbuk (Punch Press) dan siklus Beban Kejutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengurangi energi yang ikut disumbang motor selama durasi pelubangan berlangsung.</p>
+  <h4>Poin bahasan</h4><p>ΔE = E_punch · (1 − θ_potong / 360°).</p>
+  <h4>Definisi &amp; notasi</h4><p>Selama perkakas memotong pelat pada sudut θ_potong, motor tetap ikut mendorong sehingga bagian energi yang wajib dilepas roda gila adalah sisa porsi di luar sumbangan motor (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung fraksi sudut potong f_p = θ_potong/360° (bila mesin bekerja sekali tiap putaran), lalu hitung ΔE = E_punch · (1 − f_p).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk E_p = 1.375 J dan durasi potong mencakup θ_potong = 36° (10% dari satu siklus 360°): motor menyumbang 137,5 J dan roda gila melepas ΔE = 1.375 × 0,90 = 1.237,5 J! Latihan: Hitung ΔE jika sudut potong diperpanjang menjadi 72°.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk motor torsi relatif rata pada satu siklus.</p>
+  <h4>Keterkaitan</h4><p>Memperjelas contoh penentuan ΔE Bab 3.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil seluruh E_punch tanpa memperhatikan apakah sudut potong cukup lebar atau tidak.</p>
   </details>
-
   <details>
-  <summary><h3>D. Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Menghitung ukuran roda gila untuk penurunan kecepatan 10%–20%</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.4 — D. Menghitung ukuran roda gila untuk penurunan kecepatan 10%–20%.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya. Pada akhir subbab, pembaca sanggup membedakan roda Gila pada Mesin Penumbuk (Punch Press) dari siklus Beban Kejutnya: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk roda Gila pada Mesin Penumbuk (Punch Press)</li>
-    <li>Pokok siklus Beban Kejutnya pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: biaya dan ketersediaan, perbandingan antar-kandidat, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — roda Gila pada Mesin Penumbuk (Punch Press); siklus Beban Kejutnya: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya diambil kasus yang memuat roda Gila pada Mesin Penumbuk (Punch Press), lalu roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data roda Gila pada Mesin Penumbuk (Punch Press) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menentukan inersia I dan massa rim dari fluktuasi energi ΔE serta batas penurunan kecepatan C_s.</p>
+  <h4>Poin bahasan</h4><p>I = ΔE / (ω_mean² · C_s); pada punch press C_s tipikal 0,10–0,20.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena mesin penumbuk mengizinkan penurunan kecepatan yang cukup terasa di setiap pukulan, koefisien C_s = 0,10 hingga 0,20 memungkinkan ukuran roda gila tetap kompak dan ekonomis (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung ω_mean (atau nyatakan batas ω_max dan ω_min langsung), hitung I = ΔE/(ω_mean²·C_s), lalu tentukan massa rim m = I/R².</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan ΔE = 1.238 J, putaran roda gila N = 240 rpm (ω_mean = 25,13 rad/s), dan target C_s = 0,12: I = 1.238 / (631,7 × 0,12) = 16,3 kg·m²; pada radius rim R = 0,45 m, massa rim m = 16,3 / 0,2025 = 80,6 kg! Latihan: Berapa massa rim jika roda gila dipasang di poros cepat 480 rpm?</p>
+  <h4>Batas Cakupan</h4><p>Asumsi C_s kecil-sedang cukup akurat memakai rumus ω_mean².</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke contoh cadangan energi Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rumus tepat di N_max (misal 240 rpm dianggap maksimum padahal itu rata-rata) tanpa cek selisih.</p>
   </details>
-
   <details>
-  <summary><h3>E. Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Mengapa mesin penumbuk sering melambat tajam jika pukulan dipercepat</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.5 — E. Mengapa mesin penumbuk sering melambat tajam jika pukulan dipercepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil roda Gila pada Mesin Penumbuk (Punch Press) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk roda Gila pada Mesin Penumbuk (Punch Press)</li>
-    <li>Pokok siklus Beban Kejutnya pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: diameter nominal (mm), modul atau diametral pitch, kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — roda Gila pada Mesin Penumbuk (Punch Press); siklus Beban Kejutnya: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya yang memuat roda Gila pada Mesin Penumbuk (Punch Press): diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada roda Gila pada Mesin Penumbuk (Punch Press) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal roda Gila pada Mesin Penumbuk (Punch Press) dan Siklus Beban Kejutnya untuk dipakai pada bab berikutnya, "Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengecek kecukupan waktu pengisian ulang energi roda gila di antara dua pukulan.</p>
+  <h4>Poin bahasan</h4><p>Waktu jeda minimum t_jeda ≥ ΔE / (P_motor · η).</p>
+  <h4>Definisi &amp; notasi</h4><p>Apabila operator mempercepat frekuensi pukulan melebihi kapasitas pengisian daya motor, kecepatan awal roda gila akan terus turun dari siklus ke siklus hingga akhirnya mesin macet (stalled) di tengah pelubangan (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan energi yang hilang per detik dengan daya bersih yang masuk dari motor untuk memastikan keseimbangan positif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila motor 1,1 kW (daya bersih ~825 W) melayani ΔE = 1.238 J, waktu pengisian minimum adalah 1.238/825 = 1,50 s per pukulan (maksimal 40 pukulan/menit)! Latihan: Apa yang terjadi jika mesin tersebut dipaksa bekerja 50 pukulan/menit terus-menerus?</p>
+  <h4>Batas Cakupan</h4><p>Batas keseimbangan energi makro.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab punch press sebelum koreksi kesalahan daya rata-rata Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Memperbesar massa roda gila berharap bisa menaikkan laju pukulan maksimum padahal motor penggeraknya yang kurang daya.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 10: Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan; Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan; Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan; Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Meluruskan kekeliruan desain umum yang menganggap poros mesin berdenyut hanya menanggung torsi rata-rata T_mean.</p>
   <details>
-  <summary><h3>A. Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Perbandingan besar torsi puncak terhadap torsi rata-rata</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.1 — A. Perbandingan besar torsi puncak terhadap torsi rata-rata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, angka terpilih untuk gambar kerja, biaya dan ketersediaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan diambil kasus yang memuat kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Keputusan Desain Akhir, lalu kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan berapa kali lipat torsi puncak T_max melampaui T_mean pada mesin satu silinder maupun punch press.</p>
+  <h4>Poin bahasan</h4><p>Faktor puncak k_p = T_max / T_mean (bisa mencapai 3× hingga 10×).</p>
+  <h4>Definisi &amp; notasi</h4><p>Meskipun daya rata-rata hanya menentukan konsumsi energi total, kekuatan poros, pasak, kopling, dan baut pengikat wajib dirancang menghadapi torsi puncak T_max yang berulang di setiap siklus (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur rasio k_p = T_max / T_mean langsung dari grafik diagram momen puntir sebelum memulai desain elemen transmisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mesin 1 silinder 4-tak berdaya 10 kW pada 1.500 rpm memiliki T_mean = 63,7 N·m, namun torsi puncak pembakarannya dapat melonjak hingga 250–380 N·m (4–6 kali lipat!)! Latihan: Jika poros hanya didesain untuk T_mean = 63,7 N·m, jelaskan mengapa pasaknya cepat patah.</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan rekayasa beban dinamis dasar.</p>
+  <h4>Keterkaitan</h4><p>Mengoreksi salah tafsir penggunaan rumus Bab 1.B.</p>
+  <h4>Kesalahan umum</h4><p>Memilih kopling dan diameter poros hanya memakai angka torsi katalog dari rumus 9.550·P/N tanpa faktor kejut.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Mengapa arus listrik motor tampak rata padahal torsi beban melonjak</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.2 — B. Mengapa arus listrik motor tampak rata padahal torsi beban melonjak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Pada akhir subbab, pembaca sanggup membedakan kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: putaran poros (rpm), jari-jari fillet (mm), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan yang memuat kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami peran penyangga roda gila yang menyembunyikan denyut beban dari sisi sumber listrik.</p>
+  <h4>Poin bahasan</h4><p>Roda gila menyerap lonjakan tinggi dan menggantinya secara perlahan ke motor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada mesin beroda gila tepat ukuran, daya yang diminta dari jaringan listrik tampak tenang di sekitar P_mean karena puncak kebutuhan mekanis ditutup sementara oleh penurunan energi kinetik roda gila (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pisahkan pemeriksaan dua lokasi berbeda: poros antara motor → roda gila (relatif halus), dan poros antara roda gila → beban tumbuk (penuh torsi puncak tajam!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sabuk motor punch press 1,5 kW hanya menyalurkan torsi ~10 N·m, tetapi poros engkol di belakang roda gila menyalurkan torsi kejut lebih dari 3.000 N·m saat menekan pelat! Latihan: Di sisi mana kopling pembatas beban harus dipasang?</p>
+  <h4>Batas Cakupan</h4><p>Gambaran aliran torsi sebelum dan sesudah roda gila.</p>
+  <h4>Keterkaitan</h4><p>Meneruskan tata letak Bab 6.A–B.</p>
+  <h4>Kesalahan umum</h4><p>Memasang poros tipis yang sama di belakang roda gila hanya karena mengacu pada tenaga kuda motor penggerak.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Contoh fatal pemilihan diameter poros hanya dari T_mean</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.3 — C. Contoh fatal pemilihan diameter poros hanya dari T_mean.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: kondisi tumpuan ujung, faktor beban aplikasi, faktor beban aplikasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan diambil kasus yang memuat kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Persamaan Kerja, lalu kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung selisih tegangan geser puntir nyata terhadap perkiraan salah berbasis torsi rata-rata.</p>
+  <h4>Poin bahasan</h4><p>τ = 16·T / (π·d³) → tegangan naik sebanding lurus dengan faktor puncak T_max/T_mean.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena tegangan puntir maksimum berbanding lurus terhadap torsi puncak, penggunaan T_mean tanpa memperhitungkan bentuk diagram momen puntir menghasilkan kesalahan taksiran keamanan sebesar beberapa ratus persen (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung tegangan puntir menggunakan T_max dari diagram momen puntir (atau kalikan T_mean dengan faktor kejut sesuai jumlah silinder dan tipe beban).</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros baja Ø30 mm (τ = 16·T / (π·30³)) yang menerima T_mean = 100 N·m tampak aman di 18,9 MPa; tetapi saat menerima puncak pembakaran 500 N·m, tegangan melonjak ke 94,3 MPa! Latihan: Berapa diameter poros minimum bila tegangan izin dibatasi 50 MPa pada T_max = 500 N·m?</p>
+  <h4>Batas Cakupan</h4><p>Hitungan torsi murni; beban lentur gabungan dibahas di Elemen Mesin.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan kegagalan fatik komponen poros.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa memperbesar faktor keamanan 1,2 saja sudah cukup untuk mesin 1 silinder.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Dampak denyut torsi terhadap getaran torsional dan kebisingan roda gigi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.4 — D. Dampak denyut torsi terhadap getaran torsional dan kebisingan roda gigi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Pada akhir subbab, pembaca sanggup membedakan kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: pembulatan ukuran ke standar, margin terhadap batas izin, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan diambil kasus yang memuat kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah, lalu kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali mengapa roda gigi cepat aus bila torsi berbalik tanda di setiap siklus.</p>
+  <h4>Poin bahasan</h4><p>Torsi negatif membuat gigi terlepas dan menabrak sisi sebaliknya (gear rattle/hammering).</p>
+  <h4>Definisi &amp; notasi</h4><p>Apabila momen puntir memotong sumbu nol menjadi negatif di setiap siklus, kelonggaran antar-gigi (backlash) pada kotak transmisi akan memicu bunyi tumbukan berulang dan mempercepat kelelahan permukaan gigi (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah grafik T(θ) memiliki area negatif; bila ya, pertimbangkan roda gila memadai, peredam torsi karet, atau kopling fleksibel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kompresor 1 silinder tanpa roda gila memadai menimbulkan suara ketukan keras di gearbox akibat torsi berayun dari +40 N·m ke −15 N·m di setiap putaran. Latihan: Mengapa motor listrik dengan torsi positif rata tidak menimbulkan gear rattle seperti motor 1 silinder?</p>
+  <h4>Batas Cakupan</h4><p>Fenomena getaran torsional pengantar; analisis frekuensi pribadi ada di buku Getaran.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi evaluasi mesin berdenyut Bab 1–2.</p>
+  <h4>Kesalahan umum</h4><p>Mengira bunyi berisik gearbox selalu disebabkan oleh kurangnya oli pelumas.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Daftar periksa membedakan penggunaan P_mean vs T_max</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.5 — E. Daftar periksa membedakan penggunaan P_mean vs T_max.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Pada akhir subbab, pembaca sanggup membedakan kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: daerah larangan ekstrapolasi, kurva faktor koreksi, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan aturan tegas kapan memakai nilai rata-rata dan kapan wajib memakai nilai puncak.</p>
+  <h4>Poin bahasan</h4><p>Daya motor/energi termal → P_mean; Poros/pasak/baut/kopling → T_max.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan emas perancangan transmisi mekanis memisahkan besaran rata-rata untuk evaluasi energi dan motor dari besaran puncak untuk pemeriksaan kekuatan mekanis komponen (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan T_mean untuk menghitung W_siklus, daya listrik, dan posisi garis referensi; gunakan T_max untuk menghitung diameter poros, ukuran pasak, dan kapasitas torsi kopling.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada proyek punch press 1,5 kW, motor dipilih dari P_mean = 1,5 kW, sedangkan pasak poros engkol dirancang menahan lonjakan T_max dari gaya potong pelat. Latihan: Besaran mana (T_mean atau T_max) yang dipakai untuk menentukan arus kabel listrik motor?</p>
+  <h4>Batas Cakupan</h4><p>Aturan praktis desain tingkat dasar.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab klarifikasi sebelum menuju dimensi fisik Buku 12 di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan T_mean dan T_max pada satu lembar hitung perancangan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: syarat diterima atau ditolak, batas defleksi fungsional, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan yang memuat kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Memakai Daya Rata-Rata sebagai Momen Puntir Konstan untuk dipakai pada bab berikutnya, "Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 11: Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12; Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12; Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12; Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menjembatani hasil hitungan dinamika I (kg·m²) dari buku ini ke rancangan geometri fisik rim, jari-jari, dan hub di Elemen Mesin.</p>
   <details>
-  <summary><h3>A. Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Tiga arsitektur fisik roda gila: cakram padat, rim berjari-jari, dan web berlubang</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.1 — A. Tiga arsitektur fisik roda gila: cakram padat, rim berjari-jari, dan web berlubang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: ukuran akhir siap gambar, pembulatan ukuran ke standar, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12 yang memuat hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Ke depan, hasilnya diteruskan ke "Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan efisiensi massa ketiga bentuk fisik roda gila yang umum dibuat.</p>
+  <h4>Poin bahasan</h4><p>Cakram padat: I = ½ m R²; Rim cincin: I ≈ ½ m (R_o² + R_i²).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk fisik roda gila ditentukan oleh kompromi antara kebutuhan momen inersia I, batas ruang diameter luar, kemudahan pengecoran, serta keamanan kecepatan putar tinggi (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio efisiensi inersia I/(m·R_o²): rim tipis mendekati 0,90–0,95, cakram rata tepat 0,50.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk target I = 10 kg·m² dan R_o = 0,50 m: roda gila rim (R_i = 0,40 m) memiliki k² = 0,205 m² sehingga butuh massa 48,8 kg, sedangkan cakram padat butuh 80 kg! Latihan: Hitung radius girasi k dari rim berdiameter luar 0,80 m dan dalam 0,64 m.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar geometri; gambar kerja dan toleransi pasak ada di Buku 12 (Elemen Mesin).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung ke Buku 12 Elemen Mesin.</p>
+  <h4>Kesalahan umum</h4><p>Membuat roda gila pejal tebal untuk kecepatan rendah sehingga boros bahan dan memberatkan bantalan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Menentukan lebar b dan tebal h penampang rim dari massa m_rim</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.2 — B. Menentukan lebar b dan tebal h penampang rim dari massa m_rim.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: pembulatan ke arah aman, daerah larangan ekstrapolasi, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12 yang memuat hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengubah massa rim menjadi ukuran penampang persegi panjang yang siap dicor atau dibubut.</p>
+  <h4>Poin bahasan</h4><p>m_rim = ρ · (2π · R_mean) · (b · h); biasanya rasio b/h antara 0,6 hingga 2,0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setelah massa rim dan radius rata-rata R_mean ditetapkan, luas penampang rim A = b·h langsung ditentukan dari massa jenis material ρ (besi cor kelabu ≈ 7.200 kg/m³, baja ≈ 7.850 kg/m³) (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung volume V = m_rim/ρ, bagi dengan keliling rata-rata 2π·R_mean untuk memperoleh luas A = b·h, lalu pilih proporsi b dan h yang proporsional terhadap ruang rangka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rim besi cor (ρ = 7.200 kg/m³) bermassa 150 kg pada R_mean = 0,60 m (keliling 3,77 m) memiliki luas penampang A = 150 / (7.200×3,77) = 0,00553 m² (55,3 cm²), misal lebar b = 100 mm dan tebal h = 55 mm! Latihan: Hitung tebal h jika lebar dibatasi b = 80 mm.</p>
+  <h4>Batas Cakupan</h4><p>Penampang persegi sederhana sebelum radius sudut coran.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perhitungan massa rim Bab 5.B.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membedakan densitas besi cor (7.200) dengan aluminium (2.700) atau baja (7.850).</p>
   </details>
-
   <details>
-  <summary><h3>C. Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Pemilihan material rim berdasarkan kecepatan linier tepi aman</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.3 — C. Pemilihan material rim berdasarkan kecepatan linier tepi aman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, tegangan luluh material, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12 yang memuat hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12 hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenali mengapa besi cor kelabu dibatasi di kecepatan tepi lebih rendah daripada baja.</p>
+  <h4>Poin bahasan</h4><p>v = ω · R; batas aman tipikal besi cor ≈ 25–30 m/s, baja ≈ 50+ m/s.</p>
+  <h4>Definisi &amp; notasi</h4><p>Walaupun besi cor kelabu sangat ekonomis untuk roda gila berputaran rendah hingga sedang, baja tempa atau baja tuang wajib dipilih pada kecepatan linier tepi tinggi karena ketahanan tariknya jauh melampaui besi cor (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek v = ω_max · R_outer terlebih dahulu; bila melampaui 30 m/s, segera pertimbangkan mengganti besi cor dengan baja atau memperkecil diameter.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda gila Ø1,0 m (R = 0,50 m) yang berputar 600 rpm (ω = 62,8 rad/s) memiliki kecepatan tepi v = 31,4 m/s — sudah menyentuh ambang batas aman besi cor kelabu! Latihan: Hitung kecepatan tepi pada putaran 900 rpm dengan R = 0,40 m.</p>
+  <h4>Batas Cakupan</h4><p>Prinsip dasar seleksi material; perhitungan tegangan rim ringkas dibahas di Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan tegangan rim Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Memakai besi cor kelabu untuk roda gila berkecepatan tepi 60 m/s tanpa menghitung tegangan sentrifugal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Peran jari-jari (spokes) dan hub dalam mengalirkan torsi kejut</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.4 — D. Peran jari-jari (spokes) dan hub dalam mengalirkan torsi kejut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: umur pakai tersisa, pola kegagalan tipikal, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12 yang memuat hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12 hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa jari-jari tidak hanya menggantung rim, tetapi menahan beban lentur torsi puncak.</p>
+  <h4>Poin bahasan</h4><p>Jumlah jari-jari umumnya 4–6 (diameter kecil–sedang), penampang elips atau H.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketika roda gila menyerap atau melepas energi secara tiba-tiba, seluruh torsi T_max melewati jari-jari menuju hub sehingga jari-jari mengalami tegangan lentur berulang di pangkalnya (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan transisi radius (fillet) lebar di pertemuan jari-jari dan hub untuk menekan konsentrasi tegangan serta mencegah retak coran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda gila 6 jari-jari dengan penampang elips memotong hambatan udara (windage loss) lebih rendah dibanding penampang persegi tajam pada kecepatan putar tinggi. Latihan: Mengapa roda gila mesin kecil sering memakai web pelat tertutup daripada jari-jari terbuka?</p>
+  <h4>Batas Cakupan</h4><p>Gambaran fungsional elemen; hitungan lengkap di Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kembali ke Buku 12.</p>
+  <h4>Kesalahan umum</h4><p>Membuat sudut pertemuan jari-jari dan rim siku tajam 90° yang memicu retak saat pengecoran.</p>
   </details>
-
   <details>
-  <summary><h3>E. Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Penyeimbangan statis dan dinamis roda gila hasil produksi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.5 — E. Penyeimbangan statis dan dinamis roda gila hasil produksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Pada akhir subbab, pembaca sanggup membedakan hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: kapasitas beban dinamis, syarat pelumasan awal, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12 yang memuat hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12 hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menegaskan bahwa ketidakseimbangan massa sekecil apa pun menimbulkan gaya sentrifugal besar.</p>
+  <h4>Poin bahasan</h4><p>F_unb = m_e · e · ω².</p>
+  <h4>Definisi &amp; notasi</h4><p>Roda gila yang dicor dan dibubut kasar wajib melalui uji penyeimbangan (balancing) agar pusat massanya berhimpit dengan sumbu putar poros sehingga bantalan tidak cepat rusak (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa bahwa ketidakseimbangan kecil sebesar 20 g pada radius 0,4 m menghasilkan gaya getar F = 0,02×0,4×ω² yang membahayakan pada putaran tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada putaran 1.500 rpm (ω = 157,1 rad/s), selisih massa 50 g saja di radius 0,30 m menimbulkan gaya getar sentrifugal 0,05×0,30×24.674 = 370 N yang mengguncang rangka mesin! Latihan: Mengapa lubang bor penyeimbang sering terlihat pada sisi rim roda gila mobil?</p>
+  <h4>Batas Cakupan</h4><p>Pemahaman mutu perakitan dasar.</p>
+  <h4>Keterkaitan</h4><p>Menutup jembatan menuju Buku 12 sebelum studi penutup Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memasang roda gila hasil coran mentah tanpa proses pembubutan merata dan balancing.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Pada akhir subbab, pembaca sanggup membedakan hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: catatan pada lembar hitung, data ukur lapangan, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12 yang memuat hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: satuan tertukar, daftar periksa satu halaman, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12 untuk dipakai pada bab berikutnya, "Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan Inersia Roda Gila dengan Bentuk Fisik Roda Gila Buku 12. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 12: Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk; Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk; Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk; Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Membandingkan dua kasus nyata dengan sifat denyut berbeda: satu sumber pulsa positif (diesel) dan satu beban tumbuk negatif (gergaji/penumbuk).</p>
   <details>
-  <summary><h3>A. Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Karakter denyut mesin diesel satu silinder berkecepatan rendah</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.1 — A. Karakter denyut mesin diesel satu silinder berkecepatan rendah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Roda Gila Mesin Diesel Satu Silinder dari gergaji Penumbuk: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk studi Penutup: Roda Gila Mesin Diesel Satu Silinder</li>
-    <li>Pokok gergaji Penumbuk pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, perubahan warna permukaan, panas berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Roda Gila Mesin Diesel Satu Silinder; gergaji Penumbuk: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk diambil kasus yang memuat studi Penutup: Roda Gila Mesin Diesel Satu Silinder, lalu studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Roda Gila Mesin Diesel Satu Silinder dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk. Ke depan, hasilnya diteruskan ke "Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melihat mengapa mesin diesel stasioner 1 silinder memiliki dua roda gila besar di kedua sisi engkol.</p>
+  <h4>Poin bahasan</h4><p>Rasio kompresi tinggi → lembah negatif tajam; 4-tak → C_e besar; N rendah → ω² kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mesin diesel satu silinder klasik menuntut roda gila sangat besar karena tiga faktor sekaligus memperberat kebutuhan inersia: rasio kompresi tinggi, satu langkah usaha per 720°, dan putaran kerja rendah (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi faktor pengali I = C_e·W / (ω²·C_s) pada diesel stasioner 600 rpm dibanding mesin bensin 3.000 rpm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada daya sama, putaran 600 rpm memiliki ω² sebesar 25 kali lebih kecil daripada 3.000 rpm — artinya inersia roda gila yang dibutuhkan melonjak 25 kali lipat! Latihan: Sebutkan 2 alasan mengapa mesin diesel kecil pertanian tetap menggunakan satu silinder beroda gila berat.</p>
+  <h4>Batas Cakupan</h4><p>Studi kasus terapan tingkat pengantar.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan seluruh teori Bab 1–5 ke mesin nyata.</p>
+  <h4>Kesalahan umum</h4><p>Mengira mesin diesel stasioner berat semata-mata karena kualitas bahan blok mesin yang tebal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Karakter denyut mesin gergaji/penumbuk beban intermiten</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.2 — B. Karakter denyut mesin gergaji/penumbuk beban intermiten.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Roda Gila Mesin Diesel Satu Silinder tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk studi Penutup: Roda Gila Mesin Diesel Satu Silinder</li>
-    <li>Pokok gergaji Penumbuk pada subbab ini</li>
-    <li>Kegiatan pokok: memastikan ketersediaan suku cadang selama umur mesin</li>
-    <li>Data kunci: perkakas pemasangan, alasan kandidat gugur, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — studi Penutup: Roda Gila Mesin Diesel Satu Silinder; gergaji Penumbuk: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Roda Gila Mesin Diesel Satu Silinder dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Roda Gila Mesin Diesel Satu Silinder yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan pola beban mesin penumbuk atau gergaji besi beroda gila yang terhubung ke motor listrik.</p>
+  <h4>Poin bahasan</h4><p>Motor mengisi merata; beban memotong tajam sesaat → roda gila menyelamatkan motor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada gergaji potong logam atau penumbuk mekanis, roda gila membalik peran dibanding diesel: ia tidak meratakan tenaga penggerak yang berdenyut, melainkan meratakan beban kerja luar yang berdenyut tajam (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambarkan kurva daya masuk motor rata dan kurva daya keluar pemotongan tajam; daerah di atas garis motor adalah defisit yang dibayar roda gila.</p>
+  <h4>Contoh &amp; latihan</h4><p>Selama 20% siklus saat mata potong masuk ke logam keras, kebutuhan daya melonjak 5 kali rata-rata motor; roda gila menyerap defisit tersebut dan diisi ulang pada 80% waktu kosong berikutnya. Latihan: Apa tanda visual dan suara bahwa gergaji potong kekurangan inersia roda gila?</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan kualitatif dan energi makro.</p>
+  <h4>Keterkaitan</h4><p>Memperluas studi punch press Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan ukuran motor listrik hingga 3× lipat padahal menambah massa rim jauh lebih murah.</p>
   </details>
-
   <details>
-  <summary><h3>C. Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Membandingkan angka target C_s dan massa kedua mesin</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.3 — C. Membandingkan angka target C_s dan massa kedua mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Roda Gila Mesin Diesel Satu Silinder — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk studi Penutup: Roda Gila Mesin Diesel Satu Silinder</li>
-    <li>Pokok gergaji Penumbuk pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: data ukur lapangan, kondisi batas idealisasi, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (studi Penutup: Roda Gila Mesin Diesel Satu Silinder; gergaji Penumbuk: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk diambil kasus yang memuat studi Penutup: Roda Gila Mesin Diesel Satu Silinder, lalu studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Roda Gila Mesin Diesel Satu Silinder dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan gergaji Penumbuk: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengkuantifikasi perbedaan ketatnya toleransi kecepatan pada generator diesel vs gergaji potong.</p>
+  <h4>Poin bahasan</h4><p>Diesel generator: C_s ≤ 0,01; Gergaji/penumbuk: C_s ≈ 0,10–0,15.</p>
+  <h4>Definisi &amp; notasi</h4><p>Meskipun sama-sama memiliki energi fluktuasi besar, tuntutan ketenangan kecepatan generator listrik membuat diesel pembangkit memerlukan C_s 10 hingga 15 kali lebih ketat dibanding gergaji potong (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan I kedua mesin dengan memasukkan nilai ΔE dan C_s masing-masing pada satu tabel perbandingan singkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika kedua mesin memiliki ΔE = 1.500 J dan putaran 300 rpm (ω² = 987), diesel (C_s = 0,01) membutuhkan I = 152 kg·m², sedangkan gergaji (C_s = 0,15) hanya butuh I = 10,1 kg·m²! Latihan: Hitung massa rim masing-masing jika radius girasi sama-sama k = 0,50 m.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan terarah untuk intuisi skala.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan ulang tabel C_s Bab 4.B.</p>
+  <h4>Kesalahan umum</h4><p>Memakai ukuran C_s tunggal untuk membandingkan dua kelas mesin berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>D. Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Cara kerja roda gila saat beban berubah dari tanpa beban ke beban penuh</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.4 — D. Cara kerja roda gila saat beban berubah dari tanpa beban ke beban penuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk studi Penutup: Roda Gila Mesin Diesel Satu Silinder</li>
-    <li>Pokok gergaji Penumbuk pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, jejak kesalahan pada angka lain, daftar periksa satu halaman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (studi Penutup: Roda Gila Mesin Diesel Satu Silinder; gergaji Penumbuk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk diambil kasus yang memuat studi Penutup: Roda Gila Mesin Diesel Satu Silinder, lalu studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Roda Gila Mesin Diesel Satu Silinder dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan gergaji Penumbuk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami perbedaan stabilitas sesaat (roda gila) dan stabilitas jangka panjang (governor).</p>
+  <h4>Poin bahasan</h4><p>Roda gila hanya menahan beberapa detik pertama; pengatur kecepatan menambah bahan bakar/daya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada mesin diesel, roda gila tidak dapat mencegah putaran turun permanen saat beban baru masuk; peran itu diemban governor yang menambah pasokan bahan bakar (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Amati respons transien 2 tahap: (1) lonjakan pertama ditahan inersia roda gila agar tidak langsung mati; (2) tuas governor membuka katup bahan bakar lebih lebar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Begitu genset diesel menerima beban lampu tambahan 5 kW, roda gila memberi waktu berharga sekitar 0,5–1 detik bagi governor untuk bereaksi menaikkan suplai solar. Latihan: Mengapa generator tanpa governor tetap melambat terus meskipun roda gilanya sangat berat?</p>
+  <h4>Batas Cakupan</h4><p>Transisi langsung ke pembagian tugas Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke Bab 15 (Roda Gila vs Governor).</p>
+  <h4>Kesalahan umum</h4><p>Mengira memperbesar roda gila dapat menggantikan fungsi governor pengatur rpm.</p>
   </details>
-
   <details>
-  <summary><h3>E. Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Sintesis satu prinsip energi dari dua mesin berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.5 — E. Sintesis satu prinsip energi dari dua mesin berbeda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Roda Gila Mesin Diesel Satu Silinder dari gergaji Penumbuk: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk studi Penutup: Roda Gila Mesin Diesel Satu Silinder</li>
-    <li>Pokok gergaji Penumbuk pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, kemudahan pasang dan ganti, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — studi Penutup: Roda Gila Mesin Diesel Satu Silinder; gergaji Penumbuk: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk diambil kasus yang memuat studi Penutup: Roda Gila Mesin Diesel Satu Silinder, lalu studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Roda Gila Mesin Diesel Satu Silinder dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk untuk dipakai pada bab berikutnya, "Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Roda Gila Mesin Diesel Satu Silinder dan Gergaji Penumbuk dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyimpulkan bahwa semua roda gila mematuhi hukum kekekalan energi mekanis yang sama.</p>
+  <h4>Poin bahasan</h4><p>Surplus energi → akselerasi; defisit energi → deselerasi; ΔE = I·ω²·C_s.</p>
+  <h4>Definisi &amp; notasi</h4><p>Terlepas dari apakah denyut berasal dari pembakaran internal diesel maupun tumbukan pahat mesin potong, perhitungan inersia roda gila selalu berujung pada persamaan keseimbangan energi yang sama (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan sumber denyut → hitung ΔE → tetapkan C_s sesuai kebutuhan → hitung I → periksa batas kecepatan tepi material.</p>
+  <h4>Contoh &amp; latihan</h4><p>Alur 5 langkah tersebut berlaku seragam untuk merancang mesin diesel 1 silinder, mesin jahit industri, pompa piston, hingga mesin tempa berat. Latihan: Sebutkan 1 perbedaan utama arah aliran energi pada diesel vs punch press saat langkah kerja utama.</p>
+  <h4>Batas Cakupan</h4><p>Penutup studi kasus utama.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan latihan hitung terpadu Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menghafal rumus terpisah untuk diesel dan punch press tanpa memahami satu prinsip ΔE yang sama.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 13: Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana; Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana; Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana; Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Latihan terpandu langkah demi langkah mengubah diagram momen puntir berbentuk pulsa segi empat menjadi ukuran roda gila siap buat.</p>
   <details>
-  <summary><h3>A. Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Data soal dan penghitungan torsi rata-rata T_mean</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.1 — A. Data soal dan penghitungan torsi rata-rata T_mean.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: koreksi setempat yang sah, jejak kesalahan pada angka lain, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gaya inersia dinamik lahir dari percepatan tiap batang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan garis torsi rata-rata dari kurva pulsa konstan berdurasi sebagian siklus.</p>
+  <h4>Poin bahasan</h4><p>T_puncak = 600 N·m selama θ = 120° (2π/3 rad), T = 0 N·m selama 240° (4π/3 rad), N = 300 rpm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada diagram berbentuk segi empat ideal, luas usaha satu siklus langsung diperoleh dari perkalian tinggi pulsa torsi terhadap lebar sudut kerjanya dalam radian (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung W_siklus = 600 × (120°/360° × 2π) → bagi dengan 2π untuk mendapatkan T_mean.</p>
+  <h4>Contoh &amp; latihan</h4><p>W_siklus = 600 × 2,094 = 1.256,6 J, sehingga torsi rata-rata T_mean = 1.256,6 / 6,283 = 200 N·m (tepat sepertiga dari 600 N·m!). Latihan: Hitung T_mean bila durasi pulsa 600 N·m diubah menjadi 90°.</p>
+  <h4>Batas Cakupan</h4><p>Contoh terpandu diagram persegi panjang ideal.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung konsep Bab 1.A–B.</p>
+  <h4>Kesalahan umum</h4><p>Membagi 600 N·m dengan 2 (300 N·m) tanpa memperhatikan rasio durasi 120°/360°.</p>
   </details>
-
   <details>
-  <summary><h3>B. Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Menghitung fluktuasi energi maksimum ΔE dari satu loop surplus</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.2 — B. Menghitung fluktuasi energi maksimum ΔE dari satu loop surplus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: rekaman alasan teknis, biaya dan ketersediaan, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana diambil kasus yang memuat latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir, lalu latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir dan alasan Teknisnya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung luas daerah di atas garis T_mean dan memverifikasi keseimbangan dengan daerah di bawah garis.</p>
+  <h4>Poin bahasan</h4><p>Surplus: (600 − 200) × 2π/3; Defisit: (0 − 200) × 4π/3.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena hanya terdapat satu blok surplus di atas garis T_mean dan satu blok defisit di bawahnya, nilai fluktuasi energi maksimum ΔE langsung sama dengan luas blok surplus tersebut (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung kedua luas secara terpisah untuk membuktikan besar mutlak keduanya sama persis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Luas surplus = 400 × 2,0944 = +837,8 J; luas defisit = −200 × 4,1888 = −837,8 J! Terbukti seimbang dan ΔE = 837,8 J (C_e = 837,8 / 1.256,6 = 0,667). Latihan: Hitung ΔE jika pulsa berlangsung 90°.</p>
+  <h4>Batas Cakupan</h4><p>Verifikasi keseimbangan siklus tunak.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 3.D dan 3.E secara konkret.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan tinggi 600 N·m penuh (bukan selisih 600 − 200 = 400 N·m) saat menghitung luas surplus.</p>
   </details>
-
   <details>
-  <summary><h3>C. Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Menentukan inersia perlu I pada target C_s tertentu</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.3 — C. Menentukan inersia perlu I pada target C_s tertentu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: sudut tekan (derajat), tegangan izin (MPa), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana yang memuat latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi, Simbol, dan Satuannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengubah ΔE dan putaran kerja menjadi kebutuhan momen inersia polar I.</p>
+  <h4>Poin bahasan</h4><p>N_mean = 300 rpm → ω_mean = 31,416 rad/s; target C_s = 0,04 (±2%).</p>
+  <h4>Definisi &amp; notasi</h4><p>Substitusi langsung ΔE, ω_mean², dan C_s ke dalam persamaan roda gila memberikan nilai momen inersia minimum yang dibutuhkan sistem rotasi (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung ω_mean = 2π·300/60 = 31,416 rad/s → ω_mean² = 986,96 → I = ΔE / (ω_mean² · C_s).</p>
+  <h4>Contoh &amp; latihan</h4><p>I = 837,8 / (986,96 × 0,04) = 837,8 / 39,48 = 21,22 kg·m²! Latihan: Hitung ulang I jika target fluktuasi kecepatan diperketat menjadi C_s = 0,02.</p>
+  <h4>Batas Cakupan</h4><p>Belum memperhitungkan inersia rotor motor bawaan.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan rumus inti Bab 5.A.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan nilai 0,02 (bukan 0,04) ketika soal menyebutkan variasi ±2%.</p>
   </details>
-
   <details>
-  <summary><h3>D. Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Menghitung massa rim dan kecepatan sudut ekstrem</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.4 — D. Menghitung massa rim dan kecepatan sudut ekstrem.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: sifat material pada suhu kerja, distribusi beban tidak merata, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana yang memuat latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja dan Asumsi Pemakaiannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menerjemahkan I = 21,22 kg·m² ke massa rim besi cor dan memeriksa ω_max serta ω_min.</p>
+  <h4>Poin bahasan</h4><p>Radius girasi k = 0,45 m → m = I/k²; Δω = C_s·ω_mean.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setelah momen inersia ditetapkan, variasi putaran nyata (rpm maksimum dan minimum) langsung dapat diverifikasi dari selisih ±½·C_s·N_mean (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung massa rim m = 21,22 / 0,45² dan rentang putaran N_max = N_mean(1 + C_s/2), N_min = N_mean(1 − C_s/2).</p>
+  <h4>Contoh &amp; latihan</h4><p>m_rim = 21,22 / 0,2025 = 104,8 kg (besi cor); rentang putaran N_max = 306 rpm dan N_min = 294 rpm (selisih total 12 rpm = 4% dari 300 rpm)! Latihan: Tentukan N_max dan N_min jika I diperbesar menjadi 42,4 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi rim tipis.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke Bab 14 (kecepatan sudut ekstrem).</p>
+  <h4>Kesalahan umum</h4><p>Menuliskan N_max = 300 + 12 = 312 rpm padahal 12 rpm adalah rentang total dari minimum ke maksimum.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Pemeriksaan dimensi rim dan kecepatan linier tepi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.5 — E. Pemeriksaan dimensi rim dan kecepatan linier tepi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, ukuran akhir siap gambar, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana diambil kasus yang memuat latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah, lalu latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menutup latihan dengan memastikan roda gila muat secara fisik dan aman dari pecah rim.</p>
+  <h4>Poin bahasan</h4><p>b = 0,09 m, ρ = 7.200 kg/m³, v = ω_max · R_outer.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi terakhir memastikan ukuran penampang rim wajar untuk diproduksi dan kecepatan kelilingnya jauh di bawah batas aman besi cor (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung luas A = m/(ρ·2π·R) dan cek kecepatan linier tepi v = ω_max·R.</p>
+  <h4>Contoh &amp; latihan</h4><p>A = 104,8 / (7.200×2,827) = 0,00515 m² (51,5 cm²) → dengan lebar b = 90 mm, tebal rim h = 57 mm. Kecepatan tepi v = 32,04×0,48 ≈ 15,4 m/s (sangat aman di bawah 25–30 m/s!). Latihan: Cek ulang kecepatan tepi bila putaran kerja dinaikkan menjadi 600 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Verifikasi desain konseptual lengkap.</p>
+  <h4>Keterkaitan</h4><p>Menutup paket latihan utama Buku 52.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti menghitung di angka I (kg·m²) tanpa pernah mengecek ukuran fisik dan kecepatan linier roda gila.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kurva faktor koreksi, kurva faktor koreksi, skala sumbu grafik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana untuk dipakai pada bab berikutnya, "Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana: Pembacaan Tabel dan Grafik Standar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Inersia Perlu dari Diagram Momen Puntir Segi Empat Sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 14: Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi; Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi; Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi; Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menelusuri secara tepat titik waktu terjadinya kecepatan ekstrem dan mengitung perubahannya menggunakan persamaan energi kinetik eksak.</p>
   <details>
-  <summary><h3>A. Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Menggunakan rumus eksak vs rumus pendekatan C_s</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.1 — A. Menggunakan rumus eksak vs rumus pendekatan C_s.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kecepatan Sudut Maksimum dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk kecepatan Sudut Maksimum</li>
-    <li>Pokok minimum dalam Satu Siklus Fluktuasi pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: kondisi tumpuan ujung, asumsi beban statis ekivalen, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — kecepatan Sudut Maksimum; minimum dalam Satu Siklus Fluktuasi: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi diambil kasus yang memuat kecepatan Sudut Maksimum, lalu kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kecepatan Sudut Maksimum dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Ke depan, hasilnya diteruskan ke "Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan akurasi rumus kuadratik penuh terhadap pendekatan linier untuk C_s besar.</p>
+  <h4>Poin bahasan</h4><p>Eksak: ΔE = ½ I (ω_max² − ω_min²); Pendekatan: ΔE = I · ω_mean² · C_s.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus pendekatan ω_mean = ½(ω_max+ω_min) sangat tepat untuk C_s kecil (&lt; 0,10), tetapi pada C_s besar seperti punch press lebih baik mengecek langsung nilai ω_max dan ω_min eksak dari energi kinetik (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Diberikan ω_max, hitung ω_min = √(ω_max² − 2·ΔE/I) secara eksak lalu bandingkan terhadap hasil pendekatan ω_max − C_s·ω_mean.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada roda gila I = 5 kg·m², ω_max = 25 rad/s, dan ΔE = 600 J: ω_min = √(625 − 240) = √385 = 19,62 rad/s (penurunan 5,38 rad/s). Latihan: Hitung selisih persen bila ω_min ditaksir lewat pendekatan C_s = ΔE/(I·ω_max²).</p>
+  <h4>Batas Cakupan</h4><p>Penting khusus pada C_s di atas ~0,15.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan rumus Bab 5.A.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rumus pendekatan linier untuk kasus ekstrem saat kecepatan turun lebih dari 40%.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Menghitung percepatan sudut sesaat dari torsi selisih</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.2 — B. Menghitung percepatan sudut sesaat dari torsi selisih.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kecepatan Sudut Maksimum — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kecepatan Sudut Maksimum</li>
-    <li>Pokok minimum dalam Satu Siklus Fluktuasi pada subbab ini</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan defleksi atau kekakuan, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — kecepatan Sudut Maksimum; minimum dalam Satu Siklus Fluktuasi: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kecepatan Sudut Maksimum dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kecepatan Sudut Maksimum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung laju perubahan kecepatan sudut α di titik puncak torsi kurva.</p>
+  <h4>Poin bahasan</h4><p>α(θ) = [T(θ) − T_mean] / I.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan gerak rotasi Hukum II Newton menghubungkan langsung selisih momen puntir terhadap garis rata-rata dengan percepatan sudut sesaat poros (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Baca tinggi simpangan terbesar ΔT = T_max − T_mean dari diagram momen puntir, lalu bagi dengan inersia polar I.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika T_max − T_mean = 400 N·m dan I = 20 kg·m², percepatan sudut puncak hanya α_max = 400/20 = 20 rad/s²; tanpa roda gila (I = 0,5 kg·m²), α melonjak liar menjadi 800 rad/s²! Latihan: Hitung α_min bila T_min = 0 dan T_mean = 200 N·m pada I = 20 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Poros dianggap kaku sempurna.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke perataan kurva Bab 2.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira α_max selalu kecil apabila C_s kecil padahal itu sangat bergantung pada nilai I dan T_max.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Posisi sudut ω_max dan ω_min dalam siklus berdenyut kompleks</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.3 — C. Posisi sudut ω_max dan ω_min dalam siklus berdenyut kompleks.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kecepatan Sudut Maksimum tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kecepatan Sudut Maksimum</li>
-    <li>Pokok minimum dalam Satu Siklus Fluktuasi pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kurva faktor koreksi, satuan kepala kolom, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — kecepatan Sudut Maksimum; minimum dalam Satu Siklus Fluktuasi: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi diambil kasus yang memuat kecepatan Sudut Maksimum, lalu kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kecepatan Sudut Maksimum dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali mengapa banyak puncak kecil pada diagram tidak berarti puncak kecepatan global.</p>
+  <h4>Poin bahasan</h4><p>Global ω_max berada di E_max tertinggi; global ω_min di E_min terendah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada diagram dengan beberapa perpotongan T_mean, kecepatan sudut naik dan turun berkali-kali secara lokal, namun nilai ekstrem globalnya ditentukan semata oleh saldo kumulatif energi E(θ) (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tandai seluruh titik potong sebagai lokal maksimum (dari + ke −) atau lokal minimum (dari − ke +), lalu pilih satu yang tertinggi dan terendah dari daftar saldo energi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah mesin dua silinder mungkin memiliki 2 puncak lokal kecepatan dalam satu siklus, tetapi sedikit perbedaan gesekan menyebabkan satu puncak 0,5% lebih tinggi sebagai ω_max global. Latihan: Jelaskan apakah ω mungkin terus naik pada daerah di mana T(θ) lebih kecil dari T_mean.</p>
+  <h4>Batas Cakupan</h4><p>Analisis kualitatif dan kuantitatif lintas beberapa loop.</p>
+  <h4>Keterkaitan</h4><p>Mengulang dan memperkuat prosedur Bab 3.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil sembarang titik potong dari + ke − sebagai ω_max global tanpa memeriksa nilai E kumulatif.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Efek variasi beban terhadap pergeseran rata-rata kecepatan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.4 — D. Efek variasi beban terhadap pergeseran rata-rata kecepatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kecepatan Sudut Maksimum tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kecepatan Sudut Maksimum</li>
-    <li>Pokok minimum dalam Satu Siklus Fluktuasi pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: tegangan luluh material, kriteria kekakuan, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (kecepatan Sudut Maksimum; minimum dalam Satu Siklus Fluktuasi: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi diambil kasus yang memuat kecepatan Sudut Maksimum, lalu kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kecepatan Sudut Maksimum dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa menurunkan beban kerja memicu ω_mean naik jika daya penggerak belum dikurangi.</p>
+  <h4>Poin bahasan</h4><p>Surplus bersih antar-siklus menaikkan E_0 secara kumulatif dari putaran ke putaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fluktuasi kecepatan periodik terjadi di sekitar ω_mean selama daya masuk sama dengan daya beban; begitu beban tiba-tiba berkurang, kecepatan rata-rata terus merangkak naik hingga pengatur kecepatan memotong daya (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pisahkan dua gejala: ayunan cepat dalam satu putaran (fluktuasi → roda gila) vs kenaikan/penurunan lambat lintas banyak putaran (pergeseran beban → governor).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sabuk punch press putus saat mesin jalan, motor tanpa beban langsung menaikkan kecepatan rata-rata jauh melampaui N_mean sampai pengaman listrik atau governor memutusnya. Latihan: Apakah roda gila besar dapat menghentikan pergeseran rpm jika torsi beban terus berkurang?</p>
+  <h4>Batas Cakupan</h4><p>Jembatan langsung ke Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke fungsi governor Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan fluktuasi intra-siklus (satu putaran) dengan perubahan kecepatan antar-siklus.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Contoh numerik perhitungan N_max dan N_min lengkap dari ΔE</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.5 — E. Contoh numerik perhitungan N_max dan N_min lengkap dari ΔE.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kecepatan Sudut Maksimum dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kecepatan Sudut Maksimum</li>
-    <li>Pokok minimum dalam Satu Siklus Fluktuasi pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: pola kegagalan tipikal, pola kegagalan tipikal, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — kecepatan Sudut Maksimum; minimum dalam Satu Siklus Fluktuasi: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kecepatan Sudut Maksimum dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kecepatan Sudut Maksimum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Melatih konversi langsung fluktuasi energi ke batas rpm tertinggi dan terendah.</p>
+  <h4>Poin bahasan</h4><p>N_mean = 200 rpm, I = 30 kg·m², ΔE = 800 J.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kemampuan berpindah lancar antara satuan rad/s, rpm, joule, dan kg·m² adalah keterampilan wajib dalam memverifikasi batas operasi roda gila di lapangan (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung ω_mean = 2π·200/60 = 20,94 rad/s → C_s = ΔE/(I·ω_mean²) → hitung N_max dan N_min.</p>
+  <h4>Contoh &amp; latihan</h4><p>ω_mean² = 438,6 → C_s = 800/(30×438,6) = 0,0608 (6,08%); rentang ΔN = 0,0608×200 = 12,16 rpm sehingga N_max ≈ 206,1 rpm dan N_min ≈ 193,9 rpm! Latihan: Hitung ulang C_s, N_max, dan N_min jika I diturunkan menjadi 15 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Contoh verifikasi akhir Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi latihan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan N = 200 rpm langsung sebagai ω ke dalam rumus C_s = ΔE/(I·ω²).</p>
   </details>
-
-  <details>
-  <summary><h3>F. Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kecepatan Sudut Maksimum — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kecepatan Sudut Maksimum</li>
-    <li>Pokok minimum dalam Satu Siklus Fluktuasi pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: syarat pelumasan awal, alternatif merek setara, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (kecepatan Sudut Maksimum; minimum dalam Satu Siklus Fluktuasi: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi yang memuat kecepatan Sudut Maksimum: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kecepatan Sudut Maksimum diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kecepatan Sudut Maksimum — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kecepatan Sudut Maksimum</li>
-    <li>Pokok minimum dalam Satu Siklus Fluktuasi pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: sumber selisih utama, pemeriksaan orde besaran, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — kecepatan Sudut Maksimum; minimum dalam Satu Siklus Fluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kecepatan Sudut Maksimum dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kecepatan Sudut Maksimum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi untuk dipakai pada bab berikutnya, "Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kecepatan Sudut Maksimum dan Minimum dalam Satu Siklus Fluktuasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 15: Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan; Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan; Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan; Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Membedakan secara tajam peran pasif roda gila (skala satu siklus) dan peran aktif governor (skala banyak siklus).</p>
   <details>
-  <summary><h3>A. Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Prinsip dasar perbedaan roda gila dan governor</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.1 — A. Prinsip dasar perbedaan roda gila dan governor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: batas defleksi fungsional, margin terhadap beban puncak, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan diambil kasus yang memuat roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kriteria Batas Aman, lalu roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan. Ke depan, hasilnya diteruskan ke "Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa keduanya mengatur kecepatan tetapi dengan mekanisme dan skala waktu sangat berbeda.</p>
+  <h4>Poin bahasan</h4><p>Roda gila: pasif, menyimpan energi, skala 1 siklus; Governor: aktif, mengatur bahan bakar/daya, skala multi-siklus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Roda gila meredam ketidakseragaman kecepatan yang timbul akibat fluktuasi momen puntir dalam satu siklus kerja, sedangkan pengatur kecepatan (governor) menjaga kecepatan rata-rata saat beban eksternal berubah (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tanyakan dua hal pada setiap gangguan kecepatan: apakah ia berulang setiap 1 putaran? (→ roda gila); apakah ia bertahan beberapa detik/menit akibat beban baru? (→ governor).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah genset diesel membutuhkan roda gila untuk meratakan 4 langkah pembakaran tiap 2 putaran, sekaligus membutuhkan governor sentrifugal/elektronik ketika satu gedung tiba-tiba menyalakan AC sentral. Latihan: Mengapa kedua alat itu tidak saling menggantikan?</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan konseptual tanpa penurunan dinamika bandul Watt penuh.</p>
+  <h4>Keterkaitan</h4><p>Mengembangkan kasus diesel Bab 12.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira governor mampu bereaksi cukup cepat untuk meratakan lonjakan pembakaran di dalam satu putaran mesin.</p>
   </details>
-
   <details>
-  <summary><h3>B. Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Perbandingan skala waktu respons kedua sistem</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.2 — B. Perbandingan skala waktu respons kedua sistem.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: perubahan warna permukaan, retak permukaan, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan yang memuat roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengkuantifikasi selisih milidetik (roda gila) terhadap detik (governor).</p>
+  <h4>Poin bahasan</h4><p>Pada 1.500 rpm: 1 siklus 4-tak = 80 ms (roda gila); respons governor ≈ 200–1.000 ms.</p>
+  <h4>Definisi &amp; notasi</h4><p>Governor mekanis maupun katup bahan bakar memiliki keterlambatan inersia sendiri sehingga tidak mungkin memodulasi torsi pembakaran secara instan di dalam rentang waktu puluhan milidetik satu siklus (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung durasi satu siklus T_s = 120/N (4-tak) untuk melihat betapa cepat pulsa torsi berlangsung dibanding jeda buka-tutup katup governor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada 3.000 rpm, satu putaran hanya 20 ms — mustahil bagi governor mekanis membuka dan menutup katup gas 50 kali per detik; hanya energi kinetik roda gila yang mampu menanganinya seketika! Latihan: Hitung durasi satu siklus pada mesin 4-tak berkecepatan 600 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan orde waktu respons.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke fungsi stabilitas Bab 14.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan pengatur kecepatan elektronik cepat lalu melepas roda gila pada mesin 1 silinder.</p>
   </details>
-
   <details>
-  <summary><h3>C. Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Konsekuensi jika salah satu dari keduanya dihilangkan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.3 — C. Konsekuensi jika salah satu dari keduanya dihilangkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: alasan kandidat gugur, alasan kandidat gugur, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Melihat gejala kegagalan spesifik saat mesin kehilangan roda gila vs kehilangan governor.</p>
+  <h4>Poin bahasan</h4><p>Tanpa roda gila: putaran tersendat-sendat tiap langkah; tanpa governor: ngebut saat tanpa beban / mati saat beban berat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menghilangkan roda gila merusak kestabilan mikro setiap putaran, sementara menghilangkan governor menghilangkan keseimbangan makro antara daya masuk dan beban keluar (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Petakan gejala kerusakan: lampu berkedip cepat tiap putaran → kurang inersia roda gila; frekuensi listrik merosot lama saat mesin pompa menyala → masalah governor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin potong rumput, roda gila magnet tipis menjaga langkah 4-tak tetap berputar lancar, sedangkan tuas pegas governor mencegah mesin berteriak melebihi 3.600 rpm saat rumput tipis. Latihan: Apa yang akan terjadi pada generator jika governor macet pada posisi gas penuh?</p>
+  <h4>Batas Cakupan</h4><p>Diagnosis gejala praktis tingkat dasar.</p>
+  <h4>Keterkaitan</h4><p>Terkait dengan keselamatan operasional mesin.</p>
+  <h4>Kesalahan umum</h4><p>Menyalahkan governor ketika mesin 1 silinder berdenyut kasar di setiap putaran konstan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Interaksi terkoordinasi antara inersia roda gila dan kepekaan governor</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.4 — D. Interaksi terkoordinasi antara inersia roda gila dan kepekaan governor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, pemeriksaan orde besaran, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan diambil kasus yang memuat roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan, lalu roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyadari bahwa roda gila yang terlalu raksasa justru memperlambat respons governor.</p>
+  <h4>Poin bahasan</h4><p>Terlalu besar I → mesin sangat halus sesaat tetapi lambat bereaksi mengejar rpm target baru.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ada titik kompromi antara kehalusan intra-siklus dan kelincahan respons kontrol: memperbesar roda gila secara berlebihan membuat mesin terasa lamban saat kecepatan target perlu diubah cepat (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan batas C_s yang cukup saja (bukan sekecil mungkin) agar roda gila meredam denyut tanpa menghalangi manuver governor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada genset siaga darurat, roda gila harus cukup berat untuk menahan penurunan frekuensi awal tetapi cukup ringan agar mampu berakselerasi penuh mencapai putaran sinkron dalam beberapa detik! Latihan: Mengapa motor kendaraan balap menghindari roda gila terlalu berat?</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan interaksi dinamis kualitatif.</p>
+  <h4>Keterkaitan</h4><p>Menutup analisis fungsi ganda pengatur kecepatan.</p>
+  <h4>Kesalahan umum</h4><p>Memilih inersia roda gila 5 kali lebih besar dari kebutuhan dengan alasan &#x27;makin berat makin baik&#x27;.</p>
   </details>
-
   <details>
-  <summary><h3>E. Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Ringkasan matriks perbandingan Roda Gila vs Governor</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.5 — E. Ringkasan matriks perbandingan Roda Gila vs Governor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan. Pada akhir subbab, pembaca sanggup membedakan roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, pemeriksaan sebelum rakit, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan untuk dipakai pada bab berikutnya, "Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam roda Gila versus Pengatur Kecepatan: Pembagian Tugas terhadap Skala Waktu Gangguan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat Grashof menentukan batang yang dapat berputar penuh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyajikan perbedaan ringkas kedua perangkat dalam 4 parameter utama.</p>
+  <h4>Poin bahasan</h4><p>Sumber energi, besaran yang dikendalikan, skala waktu, dan batas kegagalan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penguasaan batas tugas antara roda gila dan governor memastikan insinyur memilih solusi tepat alih-alih memperberat massa logam untuk masalah pasokan daya (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun 4 baris cek: (1) sifat aksi (pasif vs aktif); (2) target (Δω siklus vs ω_mean beban); (3) laju energi (0 bersih vs mengatur pasokan); (4) contoh (besi cor rim vs governor sentrifugal/ECU).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sebuah kompresor udara 2 silinder melambat dari 900 rpm menjadi 750 rpm selama 10 detik saat tekanan tangki memuncak, masalahnya ada di daya motor/governor, bukan kekurangan berat roda gila. Latihan: Sebutkan apakah penyimpangan frekuensi 50 Hz menjadi 48 Hz selama 5 detik adalah tugas roda gila atau governor.</p>
+  <h4>Batas Cakupan</h4><p>Penutup konseptual Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pemeriksaan tegangan rim Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan istilah governor dan flywheel dalam spesifikasi pengadaan mesin.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 16: Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang; Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang; Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang; Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Cek keselamatan cepat tegangan tarik sentrifugal pada rim roda gila guna memastikan ukuran hasil desain tidak meledak saat berputar.</p>
   <details>
-  <summary><h3>A. Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Penurunan ringkas tegangan tarik cincin (hoop stress) σ = ρ·v²</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.1 — A. Penurunan ringkas tegangan tarik cincin (hoop stress) σ = ρ·v².</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, nama pemeriksa dan tanggal, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Ke depan, hasilnya diteruskan ke "Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa tegangan sentrifugal rim hanya bergantung pada massa jenis dan kecepatan linier tepi.</p>
+  <h4>Poin bahasan</h4><p>σ_t = ρ · v² = ρ · ω² · R² (satuan Pa, dengan ρ dalam kg/m³ dan v dalam m/s).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk roda gila berbentuk cincin bebas tanpa pengaruh jari-jari, gaya sentrifugal menimbulkan tegangan tarik melingkar yang berbanding lurus dengan massa jenis material dan kuadrat kecepatan linier tepi (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan satuan SI murni: ρ (kg/m³) dan v = ω·R (m/s); hasil Pa dibagi 10⁶ menjadi MPa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda gila besi cor (ρ = 7.200 kg/m³) pada kecepatan tepi v = 25 m/s mengalami tegangan rim σ_t = 7.200 × 625 = 4,5 MPa! Pada v = 50 m/s, tegangan melonjak 4× menjadi 18 MPa (belum termasuk lentur jari-jari!). Latihan: Hitung σ_t untuk baja (ρ = 7.850 kg/m³) pada v = 40 m/s.</p>
+  <h4>Batas Cakupan</h4><p>Hanya pemeriksaan silang tegangan hoop rim murni; tegangan lentur jari-jari ada di Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Memverifikasi batas v Bab 11.C secara kuantitatif.</p>
+  <h4>Kesalahan umum</h4><p>Mengira memperbesar tebal penampang rim h akan menurunkan tegangan sentrifugal σ = ρ·v².</p>
   </details>
-
   <details>
-  <summary><h3>B. Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Mengapa menambah massa rim tidak menurunkan tegangan sentrifugal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.2 — B. Mengapa menambah massa rim tidak menurunkan tegangan sentrifugal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: koreksi setempat yang sah, tanda tegangan terbalik, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyadari sifat mengejutkan dari σ = ρ·v² yang bebas dari luas penampang A.</p>
+  <h4>Poin bahasan</h4><p>Gaya sentrifugal ∝ massa ∝ A; penampang penahan juga ∝ A → saling meniadakan!</p>
+  <h4>Definisi &amp; notasi</h4><p>Menebalkan atau melebarkan rim roda gila pada radius dan kecepatan sama tidak mengurangi tegangan tarik hoop karena penambahan luas penampang langsung diikuti penambahan massa penyebab gaya sentrifugal (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan tiga tuas nyata untuk menurunkan tegangan: (1) turunkan kecepatan tepi v (kecilkan R atau ω); (2) pilih material lebih kuat tarik; (3) pakai material rasio kekuatan/densitas tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Melipatgandakan lebar rim dari 80 mm menjadi 160 mm menaikkan inersia 2× lipat, namun tegangan hoop tetap sama persis σ = ρ·v²! Latihan: Mengapa memperkecil radius R dari 0,6 m ke 0,4 m jauh lebih ampuh menekan tegangan rim daripada menebalkan rim?</p>
+  <h4>Batas Cakupan</h4><p>Prinsip fisika penting pada komponen berputar.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan pilihan material Bab 11.C.</p>
+  <h4>Kesalahan umum</h4><p>Menebalkan rim roda gila besi cor berharap kuat menahan kecepatan putar jauh lebih tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Tambahan tegangan lentur akibat jari-jari (spokes)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.3 — C. Tambahan tegangan lentur akibat jari-jari (spokes).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: alasan kandidat gugur, kemudahan pasang dan ganti, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang yang memuat pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyadari bahwa tegangan nyata rim roda gila berjari-jari lebih tinggi daripada rumus hoop murni.</p>
+  <h4>Poin bahasan</h4><p>Pendekatan klasik: σ_total ≈ 0,75·ρ·v² + 0,25·σ_bentur (bergantung jumlah jari-jari n).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jari-jari roda gila menahan pemuaian bebas rim akibat gaya sentrifugal sehingga timbul tegangan lentur lokal di segmen rim di antara dua jari-jari yang dapat memperbesar tegangan gabungan (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk pemeriksaan awal tanpa Buku 12, gunakan faktor keamanan tinggi terhadap kekuatan tarik material (misal besi cor kelabu memiliki kekuatan tarik ~150–250 MPa dengan batas izin rendah ~20–30 MPa).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika σ_hoop = 12 MPa dan tegangan lentur segmen rim menambah 14 MPa, tegangan gabungan 26 MPa sudah mendekati batas kerja aman besi cor kelabu! Latihan: Mengapa menambah jumlah jari-jari dari 4 menjadi 6 membantu menurunkan tegangan lentur di rim?</p>
+  <h4>Batas Cakupan</h4><p>Pengingat silang sekilas; rumus penuh lentur rim berada di Buku 12 (Elemen Mesin).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 11.D.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan roda gila 100% aman hanya karena σ_hoop = 15 MPa tanpa faktor keamanan retak coran.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Menghitung kecepatan batas pecah (burst speed) teoretis</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.4 — D. Menghitung kecepatan batas pecah (burst speed) teoretis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: sudut tekan (derajat), kekasaran permukaan Ra (µm), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang yang memuat pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mencari kecepatan putar kritis di mana tegangan rim mencapai kekuatan tarik patah material.</p>
+  <h4>Poin bahasan</h4><p>v_max = √(σ_izin / ρ); ω_max = v_max / R.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas kecepatan linier tepi maksimum v_max menentukan radius terbesar yang aman dipakai untuk sebuah material sebelum risiko ledakan rim muncul (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Masukkan kekuatan tarik izin σ_izin (dalam Pa) dan massa jenis ρ (kg/m³), lalu tarik akar kuadratnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk besi cor dengan σ_izin = 18 MPa (18×10⁶ Pa) dan ρ = 7.200 kg/m³: v_max = √(2.500) = 50 m/s; dengan faktor tambahan lentur dan keselamatan, batas desain praktis dijaga di ~25–30 m/s! Latihan: Hitung v_max teoretis baja paduan jika σ_izin = 120 MPa dan ρ = 7.850 kg/m³.</p>
+  <h4>Batas Cakupan</h4><p>Estimasi keamanan tingkat pengantar.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan batas keselamatan Bab 6.E.</p>
+  <h4>Kesalahan umum</h4><p>Menguji putaran roda gila jauh melebihi batas desainnya tanpa pelindung baja tertutup.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Ringkasan batas pemeriksaan silang menuju Buku 12</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.5 — E. Ringkasan batas pemeriksaan silang menuju Buku 12.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: rentang putaran operasi, batas tegangan izin, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang yang memuat pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menutup pemeriksaan cepat tegangan rim sebelum masuk ke batas pendekatan energi Bab 17.</p>
+  <h4>Poin bahasan</h4><p>Cek σ_hoop = ρ·v² → bandingkan dengan batas izin material → rinci sambungan di Buku 12.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan silang σ = ρ·v² selalu wajib dilakukan segera setelah dimensi rim didapat agar desainer tidak menyerahkan ukuran roda gila mustahil ke tim perancangan detail (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jadikan baris terakhir lembar hitung roda gila berisi nilai v (m/s) dan σ_hoop (MPa) beserta rasio terhadap batas izin material.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada hasil latihan Bab 13 (besi cor, v = 15,4 m/s), σ_hoop = 7.200 × 15,4² = 1,71 MPa — sangat aman dan layak dilanjutkan ke perancangan detail Buku 12! Latihan: Apa langkah pertama jika pemeriksaan silang menghasilkan σ_hoop = 35 MPa pada besi cor?</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan keamanan ringkas lintas buku.</p>
+  <h4>Keterkaitan</h4><p>Merujuk silang resmi ke Buku 12 Elemen Mesin.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan verifikasi tegangan rim pada roda gila berdiameter lebih dari 1 meter.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, margin terhadap batas izin, ukuran akhir siap gambar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang untuk dipakai pada bab berikutnya, "Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemeriksaan Tegangan Rim Roda Gila Hasil Pemilihan Inersia Sekilas Silang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 17: Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat; Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat; Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat; Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengenali kapan model energi skalar sederhana roda gila mulai kehilangan akurasi dan butuh analisis dinamika getaran.</p>
   <details>
-  <summary><h3>A. Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Asumsi kekakuan poros sempurna (rigid body assumption)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.1 — A. Asumsi kekakuan poros sempurna (rigid body assumption).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: diameter nominal (mm), modul atau diametral pitch, gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat diambil kasus yang memuat batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Notasi, lalu batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Ke depan, hasilnya diteruskan ke "Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa rumus ΔE = I·ω²·C_s menganggap seluruh poros dan roda gila bergerak sebagai satu benda kaku.</p>
+  <h4>Poin bahasan</h4><p>Tidak ada puntiran elastis poros θ_1 ≠ θ_2 di antara beban dan roda gila.</p>
+  <h4>Definisi &amp; notasi</h4><p>Metode turning moment diagram klasik mengasumsikan poros penghubung antara sumber denyut dan roda gila bersifat kaku sempurna sehingga tidak ada energi regangan puntir yang disimpan sementara di poros (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa panjang dan diameter poros: pada poros panjang tipis berputaran tinggi, puntiran elastis dapat mengubah fase dan besaran torsi nyata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika poros penggerak sepanjang 2 meter berdiameter kecil menghubungkan mesin ke roda gila berat, energi yang tersimpan bisa berosilasi bolak-balik di dalam poros sendiri sebagai getaran torsional. Latihan: Mengapa roda gila idealnya diletakkan sedekat mungkin ke poros engkol beban?</p>
+  <h4>Batas Cakupan</h4><p>Menjelaskan batas model benda kaku Buku 52.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke prinsip pemosisian Bab 6.A.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan rumus roda gila tunggal pada sistem poros panjang elastis beresonansi tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>B. Risiko resonansi torsional pada frekuensi denyut tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.2 — B. Risiko resonansi torsional pada frekuensi denyut tinggi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: asumsi beban statis ekivalen, distribusi beban tidak merata, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali bahaya ketika frekuensi pulsa beban cocok dengan frekuensi pribadi puntir poros.</p>
+  <h4>Poin bahasan</h4><p>f_pulsa ≈ f_n,torsional → amplitudo torsi membesar drastis melebihi T_max statis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketika frekuensi denyut momen puntir dari silinder atau mekanisme intermiten bertepatan dengan frekuensi pribadi puntir sistem poros-roda gila, terjadi resonansi torsional yang tidak dapat diprediksi oleh diagram energi statis (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek apakah frekuensi gangguan f_e berada jauh dari perkiraan frekuensi pribadi f_n = (1/2π)√(k_t/I_ek).</p>
+  <h4>Contoh &amp; latihan</h4><p>Beban intermiten 600 denyut/menit (10 Hz) yang terhubung ke poros berfrekuensi pribadi 10,2 Hz dapat mematahkan poros dalam hitungan jam meski perhitungan C_s terlihat aman! Latihan: Sebutkan 2 cara menggeser frekuensi pribadi poros agar menjauhi frekuensi denyut.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar konseptual; analisis penuh resonansi berada di buku Getaran Mekanis.</p>
+  <h4>Keterkaitan</h4><p>Menandai batas keilmuan Buku 52.</p>
+  <h4>Kesalahan umum</h4><p>Menambah massa roda gila secara membabi buta ketika ternyata masalah utamanya adalah resonansi torsional.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>C. Batas aproksimasi ΔE untuk beban acak atau tak periodik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.3 — C. Batas aproksimasi ΔE untuk beban acak atau tak periodik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Pada akhir subbab, pembaca sanggup membedakan batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan tegangan yang terjadi, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat diambil kasus yang memuat batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah, lalu batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyadari bahwa metode turning moment memerlukan siklus kerja berulang periodik.</p>
+  <h4>Poin bahasan</h4><p>Syarat model: T(θ + θ_siklus) = T(θ).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prosedur mencari garis T_mean dan saldo energi kumulatif hanya berlaku pasti pada beban yang berulang periodik; beban tumbukan acak (seperti mesin penghancur batu) menuntut analisis energi tumbukan tunggal (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk beban tak periodik, gunakan batas energi impak terburuk satu kejadian (E_worst) dan pastikan penurunan kecepatan tidak menghentikan mesin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mesin penghancur batu (jaw crusher) mungkin kosong 30 detik lalu menghantam batu sangat keras secara acak sehingga harus dirancang berdasarkan skenario batu terkeras yang diizinkan mulut mesin. Latihan: Mengapa kurva T(θ) periodik murni tidak cukup untuk mendesain mesin pemecah batu?</p>
+  <h4>Batas Cakupan</h4><p>Batas validitas asumsi periodik.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke cadangan energi kejut Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rata-rata beban satu jam penuh untuk menghitung roda gila mesin yang bebannya datang sebagai tumbukan acak.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>D. Dampak redaman elastis dan kopling fleksibel terhadap kurva nyata</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.4 — D. Dampak redaman elastis dan kopling fleksibel terhadap kurva nyata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: catatan kaki tabel, kolom putaran atau ukuran, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat yang memuat batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melihat bagaimana elemen karet atau hidrodinamik menyaring denyut tajam sebelum masuk ke poros.</p>
+  <h4>Poin bahasan</h4><p>Kopling fleksibel menyerap puncak tajam frekuensi tinggi dan sedikit melunakkan bentuk T(θ).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada mesin nyata berdenyut cepat, kopling karet atau peredam getaran torsional (harmonic balancer) sering dipasangkan untuk memutus energi lonjakan tinggi yang tidak efektif diredam hanya dengan menambah massa roda gila (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kombinasi solusi: roda gila untuk energi siklus rendah-menengah + kopling fleksibel/damper untuk kejutan tajam frekuensi tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hampir semua mesin mobil modern memasang torsional damper di ujung depan poros engkol untuk melindungi poros dari lonjakan tajam pembakaran pada putaran tinggi. Latihan: Apa beda tugas flywheel dengan harmonic balancer?</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan kualitatif sistem nyata.</p>
+  <h4>Keterkaitan</h4><p>Menutup kajian batas fisik energi.</p>
+  <h4>Kesalahan umum</h4><p>Menolak pemasangan kopling fleksibel dengan anggapan hubungan baja kaku selalu paling efisien.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>E. Kapan harus beralih ke simulasi dinamika waktu nyata</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.5 — E. Kapan harus beralih ke simulasi dinamika waktu nyata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: faktor keamanan akibat gagal, kriteria kekakuan, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi proyek yang melampaui perhitungan tangan diagram momen puntir sederhana.</p>
+  <h4>Poin bahasan</h4><p>Multi-silinder kompleks, poros bertingkat panjang, kopling non-linier, atau beban acak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk sistem penggerak kompleks berporos panjang dengan banyak massa berputar dan beban berdenyut cepat, perhitungan analitis satu derajat kebebasan Buku 52 berfungsi sebagai validasi awal sebelum simulasi numerik (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan hasil Buku 52 (nilai awal I, T_mean, T_max) sebagai input dan pengecekan kewajaran (sanity check) sebelum menjalankan simulasi perangkat lunak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila sebuah lini pemintal melibatkan 4 roda gigi, 2 sabuk elastis, dan beban kejut 20 Hz, hitungan tangan dipakai menetapkan ukuran dasar roda gila lalu diverifikasi lewat simulasi getaran torsional. Latihan: Sebutkan 1 keuntungan tetap menghitung tangan dulu sebelum simulasi komputer.</p>
+  <h4>Batas Cakupan</h4><p>Pemosisian praktis metode analitis terhadap komputasi.</p>
+  <h4>Keterkaitan</h4><p>Menjaga transparansi batas cakupan buku.</p>
+  <h4>Kesalahan umum</h4><p>Langsung memercayai hasil simulasi tanpa memahami orde besar ΔE dan I secara manual.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, pitting atau skor, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat yang memuat batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Pada akhir subbab, pembaca sanggup membedakan batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: syarat pelumasan awal, batas putaran katalog, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat yang memuat batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas Pendekatan Energi untuk Mesin dengan Beban Luar Berdenyut Cepat untuk dipakai pada bab berikutnya, "Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 18: Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya; Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya; Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya; Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Contoh konkret bagaimana menambahkan satu silinder kedua pada sudut engkol 180° meratakan beban torsi kompresor secara drastis.</p>
   <details>
-  <summary><h3>A. Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Bentuk kurva torsi kompresor satu silinder</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.1 — A. Bentuk kurva torsi kompresor satu silinder.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: nomor tabel dan edisi standar, daerah larangan ekstrapolasi, skala sumbu grafik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya yang memuat diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengingat kembali satu bukit beban tajam pada kompresor tunggal saat langkah kompresi.</p>
+  <h4>Poin bahasan</h4><p>Satu siklus 360°: hisap (~nol beban) 0°–180°, kompresi &amp; buang (puncak beban tinggi) 180°–360°.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kompresor udara satu silinder kerja tunggal menyerap hampir seluruh kerja poros hanya pada setengah putaran kompresi sehingga membutuhkan roda gila relatif besar agar putaran tidak tersendat (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Petakan dua segmen utama dalam 360°: 180° pertama sangat ringan, 180° kedua naik curam hingga katup keluar terbuka lalu jatuh saat TMA terlewati.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika kerja kompresi satu siklus adalah 500 J dalam 360° (2π rad), torsi rata-rata T_mean = 500/6,283 = 79,6 N·m, tetapi puncak torsinya dapat menembus 220–260 N·m! Latihan: Mengapa kurva kompresor berbeda tanda/tujuan dengan motor bakar?</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi tingkat pengantar tanpa termodinamika politropik detail.</p>
+  <h4>Keterkaitan</h4><p>Membandingkan kembali dengan motor 1 silinder Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kompresor menyerap daya merata sepanjang 360° putaran penuh.</p>
   </details>
-
   <details>
-  <summary><h3>B. Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Menggabungkan dua silinder berbeda fase 180°</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.2 — B. Menggabungkan dua silinder berbeda fase 180°.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: batas defleksi fungsional, faktor keamanan akibat gagal, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya diambil kasus yang memuat diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Kriteria Batas Aman, lalu diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan efek perataan langsung saat silinder 1 dan 2 bekerja bergantian setiap setengah putaran.</p>
+  <h4>Poin bahasan</h4><p>T_total(θ) = T_1(θ) + T_1(θ + 180°).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada kompresor dua silinder segaris dengan sudut engkol 180°, ketika silinder pertama sedang menghisap (beban sangat rendah), silinder kedua tepat berada pada langkah kompresi sehingga torsi total jauh lebih merata (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Geser kurva silinder pertama sejauh 180° lalu jumlahkan ordinatnya pada setiap sudut 30° untuk melihat naiknya lembah terendah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kompresor dua silinder berkapasitas total sama (masing-masing 250 J), T_mean tetap 79,6 N·m, namun puncak torsi total anjlok dari ~240 N·m menjadi sekitar ~130 N·m! Latihan: Mengapa dua silinder berengkol 0° (menekan serentak) gagal meratakan torsi?</p>
+  <h4>Batas Cakupan</h4><p>Konsep superposisi fase sederhana.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan prinsip multi-silinder Bab 7.A.</p>
+  <h4>Kesalahan umum</h4><p>Memilih konfigurasi engkol sejajar 0° yang justru menumpuk puncak kedua silinder.</p>
   </details>
-
   <details>
-  <summary><h3>C. Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Penurunan fluktuasi energi ΔE dan pengecilan roda gila</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.3 — C. Penurunan fluktuasi energi ΔE dan pengecilan roda gila.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: retak permukaan, retak permukaan, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya diambil kasus yang memuat diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Mode Gagal yang Harus Dicegah, lalu diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengkuantifikasi penghematan massa roda gila akibat beralih dari 1 silinder ke 2 silinder 180°.</p>
+  <h4>Poin bahasan</h4><p>Jeda kosong 180° hilang → luas surplus di atas T_mean terpangkas tajam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena durasi siklus berulang efektif memendek menjadi 180° (π rad) alih-alih 360°, amplitudo maupun lebar loop energi berkurang drastis sehingga C_e dan ukuran roda gila turun lebih dari separuh (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai C_e kompresor 1 silinder (~0,45–0,65) dengan 2 silinder 180° (~0,15–0,25) pada kapasitas udara total yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila ΔE turun dari 280 J menjadi 100 J pada putaran dan target C_s yang sama, massa roda gila langsung berkurang 64% (lebih ringan hampir dua pertiga)! Latihan: Hitung pengurangan kebutuhan inersia I jika ΔE turun dari 320 J menjadi 120 J.</p>
+  <h4>Batas Cakupan</h4><p>Estimasi orde perbandingan.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan ulang konsep efisiensi C_e Bab 4.C.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung roda gila kompresor dua silinder dengan menjumlahkan dua kali ukuran roda gila satu silinder.</p>
   </details>
-
   <details>
-  <summary><h3>D. Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Manfaat sekunder: pengurangan pulsa aliran udara dan beban sabuk</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.4 — D. Manfaat sekunder: pengurangan pulsa aliran udara dan beban sabuk.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: alasan kandidat gugur, syarat pelumasan awal, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya yang memuat diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melihat keunggulan sistem selain pengurangan berat roda gila.</p>
+  <h4>Poin bahasan</h4><p>Aliran udara lebih kontinu, umur sabuk penggerak lebih panjang, suara kompresor lebih halus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perataan torsi pada kompresor dua silinder sekaligus meredam pulsa tekanan pada pipa keluar dan menurunkan variasi tegangan sabuk penggerak yang sering menimbulkan selip atau bunyi berdecit (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tinjau dampak sistemik ke tiga komponen sekitar: sabuk V, bantalan engkol, dan pipa saluran keluar menuju tangki.</p>
+  <h4>Contoh &amp; latihan</h4><p>Puncak torsi 45% lebih rendah berarti beban tarik dinamis sabuk V juga jauh lebih tenang sehingga interval penggantian sabuk makin panjang. Latihan: Sebutkan satu keuntungan lain bila kompresor 2 silinder memakai sudut engkol V-90° vs segaris 180°.</p>
+  <h4>Batas Cakupan</h4><p>Gambaran sistem mekanis terapan.</p>
+  <h4>Keterkaitan</h4><p>Menyambung ke pembahasan tata letak kompresor Bab 6.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan manfaat perataan aliran pipa saat membandingkan biaya kompresor 1 vs 2 silinder.</p>
   </details>
-
   <details>
-  <summary><h3>E. Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Kapan kompresor dua silinder bertingkat (two-stage) tetap butuh roda gila</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.5 — E. Kapan kompresor dua silinder bertingkat (two-stage) tetap butuh roda gila.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: rumus perkiraan kasar, keputusan terima atau hitung ulang, pembanding dua kriteria</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya untuk dipakai pada bab berikutnya, "Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam diagram Momen Puntir untuk Kompresor Dua Silinder Sekilas Perataannya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengingat perbedaan dua silinder paralel sama besar vs dua silinder bertingkat tekanan.</p>
+  <h4>Poin bahasan</h4><p>Tahap 1 (tekanan rendah besar) vs tahap 2 (tekanan tinggi kecil) → bentuk torsi tidak persis kembar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada kompresor dua tahap (two-stage) dengan pendingin antara (intercooler), distribusi beban torsi kedua silinder diupayakan seimbang tetapi tetap memerlukan roda gila yang memadai akibat fluktuasi kompresi di tiap setengah putaran (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa bahwa beban energi per tahap dibuat mendekati 50%–50% agar pulsa torsi tetap seimbang dan tidak berat sebelah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kompresor industri 8 bar dua tahap, silinder tekanan rendah menaikkan udara ke ~2,8 bar dan silinder kedua dari 2,8 bar ke 8 bar agar beban torsi keduanya hampir identik. Latihan: Mengapa kedua tahap kompresi dirancang memiliki rasio tekanan seimbang?</p>
+  <h4>Batas Cakupan</h4><p>Catatan sekilas terapan kompresor industri.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab kompresor sebelum beralih ke arus start motor Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kompresor dua silinder sama sekali tidak memerlukan puli roda gila berbobot.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 19: Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas; Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas; Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas; Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memahami konsekuensi listrik ketika inersia roda gila diperbesar: waktu start memanjang dan arus lonjakan motor bertahan lebih lama.</p>
   <details>
-  <summary><h3>A. Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Energi kinetik yang wajib disuplai motor saat start dari diam</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.1 — A. Energi kinetik yang wajib disuplai motor saat start dari diam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: syarat pelumasan awal, syarat pelumasan awal, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Ke depan, hasilnya diteruskan ke "Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung energi total yang harus dipompakan ke roda gila untuk membawanya dari 0 rpm ke ω kerja.</p>
+  <h4>Poin bahasan</h4><p>E_start = ½ I · ω².</p>
+  <h4>Definisi &amp; notasi</h4><p>Walaupun roda gila sangat membantu meratakan kerja tunak, ia merupakan beban inersia penuh saat mesin pertama kali dinyalakan sehingga motor wajib menyuplai seluruh energi kinetik ½ I ω² selama fase start (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung E_start = ½ I ω² (joule) dan bagi dengan torsi percepatan bersih rata-rata motor untuk menaksir waktu start t_start.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda gila berinersia I = 40 kg·m² pada 600 rpm (ω = 62,83 rad/s) menyerap energi E_start = 0,5 × 40 × 3.948 = 78.957 J (79 kJ) hanya untuk mulai berputar sebelum satu potong pelat pun diproses! Latihan: Hitung E_start bila putaran kerja naik menjadi 900 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada beban mekanis inersia; rangkaian kelistrikan motor detail di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke energi tersimpan Bab 5.E.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan waktu akselerasi awal saat memilih roda gila super besar untuk mesin ringan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Estimasi waktu start t_start dari inersia total dan torsi motor</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.2 — B. Estimasi waktu start t_start dari inersia total dan torsi motor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, kondisi batas idealisasi, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas diambil kasus yang memuat pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung berapa detik motor berputar keras sebelum mencapai kecepatan nominal.</p>
+  <h4>Poin bahasan</h4><p>t_start = (I_total · ω) / T_acc_mean.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan asumsi torsi percepatan rata-rata T_acc_mean (torsi start motor dikurangi torsi gesek), waktu akselerasi berbanding lurus terhadap momen inersia roda gila I (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus α_avg = T_acc / I → t_start = ω / α_avg = I·ω / T_acc (detik).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika I = 40 kg·m², ω = 62,83 rad/s, dan torsi percepatan rata-rata motor adalah 100 N·m, maka waktu start mencapai t_start = 40×62,83/100 = 25,1 detik! Latihan: Hitung t_start jika I diperkecil setengahnya menjadi 20 kg·m².</p>
+  <h4>Batas Cakupan</h4><p>Pendekatan torsi rata-rata konstan selama start.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan dampak panas arus start di Subbab 19.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua motor listrik langsung mencapai putaran penuh dalam 1 detik tanpa memandang besar roda gila.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Mengapa waktu start terlalu lama memicu panas berlebih &amp; trip proteksi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.3 — C. Mengapa waktu start terlalu lama memicu panas berlebih &amp; trip proteksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: daftar periksa satu halaman, pembacaan alat ukur, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas diambil kasus yang memuat pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali bahaya arus start tinggi (5–7 kali arus nominal) yang bertahan puluhan detik.</p>
+  <h4>Poin bahasan</h4><p>Panas lilitan motor ∝ I_listrik² · t_start.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selama rotor berakselerasi lambat akibat beban roda gila besar, motor induksi AC menarik arus tinggi jauh melampaui arus nominal sehingga panas pada kumparan melonjak tajam dan relai beban lebih (overload relay) mudah memutus arus (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan estimasi t_start dengan batas durasi start maksimum motor dari katalog (lazimnya di bawah 10–15 detik untuk start langsung DOL).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada waktu start 25 detik dengan arus 6× nominal, energi panas lilitan kumparan bisa melampaui batas isolasi termal bila motor tidak dibekali pengaman atau soft-starter! Latihan: Sebutkan 1 gejala yang terjadi di panel listrik saat roda gila punch press terlalu berat bagi motor DOL.</p>
+  <h4>Batas Cakupan</h4><p>Kaitan praktis mekanika terhadap penggerak motor.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pertimbangan motor punch press Bab 9.B.</p>
+  <h4>Kesalahan umum</h4><p>Memilih relai pengaman motor yang lebih besar secara paksa demi menghindari trip saat start.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Solusi rekayasa mengatasi start berat roda gila</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.4 — D. Solusi rekayasa mengatasi start berat roda gila.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: margin keamanan terpilih, margin keamanan terpilih, penentu akhir suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas diambil kasus yang memuat pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Keputusan Desain Akhir, lalu pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenalkan cara umum industri menyalakan roda gila berat tanpa membakar motor.</p>
+  <h4>Poin bahasan</h4><p>Motor high-slip (NEMA D), starter bintang-segitiga, soft starter, VFD, atau kopling sentrifugal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk mesin beroda gila berat seperti punch press dan pemecah batu, insinyur memilih motor ber-torsi awal tinggi atau memanfaatkan soft starter dan kopling terpisah agar arus lonjakan terkendali (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi opsi paling ekonomis: pastikan kopling beban dalam posisi lepas saat start sehingga motor hanya mempercepat roda gila, lalu pertimbangkan VFD atau star-delta bila t_start lebih dari 10 detik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan VFD, frekuensi motor dinaikkan bertahap mengikuti arus aman selama 20–30 detik sehingga roda gila 100 kg berputar penuh dengan arus hanya ~1,2–1,5× nominal tanpa hentakan listrik! Latihan: Mengapa kopling punch press harus selalu terbuka saat motor baru dinyalakan?</p>
+  <h4>Batas Cakupan</h4><p>Gambaran solusi elektro-mekanis pengantar.</p>
+  <h4>Keterkaitan</h4><p>Menutup kajian start-up sebelum analisis cadangan kejut Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menyalakan motor dalam kondisi beban penuh tersambung ke roda gila.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Keseimbangan akhir desain: tidak terlalu ringan, tidak terlalu berat</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.5 — E. Keseimbangan akhir desain: tidak terlalu ringan, tidak terlalu berat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: modul atau diametral pitch, sudut tekan (derajat), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas diambil kasus yang memuat pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Notasi, lalu pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyatukan batas bawah inersia (C_s tunak) dengan batas atas praktis (t_start &amp; biaya).</p>
+  <h4>Poin bahasan</h4><p>I_min ≤ I_desain ≤ I_max_start.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan momen inersia roda gila yang baik selalu berada di dalam jendela kerja: cukup besar untuk meredam fluktuasi energi siklus, namun tidak terlalu besar hingga membebani waktu start, bantalan, dan biaya material (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan dua pemeriksaan berpasangan pada akhir desain: cek C_s saat operasi normal (tidak boleh terlalu besar) dan cek t_start saat awal nyala (tidak boleh melampaui batas motor).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika target C_s = 0,05 sudah memadai, menambah roda gila hingga C_s = 0,01 hanya menggandakan berat dan memperpanjang waktu start 5 kali lipat tanpa nilai tambah nyata. Latihan: Sebutkan 2 kerugian utama bila roda gila dirancang terlalu berat dari kebutuhan.</p>
+  <h4>Batas Cakupan</h4><p>Sintesis kompromi rekayasa menyeluruh.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan bahasan akhir cadangan energi kejut Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Mengoptimalkan hanya satu kriteria (misal C_s terkecil) dan mengabaikan seluruh dampak sampingannya.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: beban kerja terukur, sifat material pada suhu kerja, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas untuk dipakai pada bab berikutnya, "Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Memperbesar Roda Gila terhadap Arus Start Motor Penggerak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 20: Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mesin yang Berdenyut: Diagram Momen Puntir, Roda Gila, dan Fluktuasi Energi" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus; Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus; Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus; Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram momen puntir dan roda gila sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Evaluasi akhir perilaku roda gila sebagai baterai mekanis penolong saat terjadi beban lebih mendadak serta sintesis menuju buku berikutnya.</p>
   <details>
-  <summary><h3>A. Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Energi yang dapat dilepas roda gila pada penurunan kecepatan sementara</h3></summary>
+  <p><strong>Catatan:</strong> Unit 20.1 — A. Energi yang dapat dilepas roda gila pada penurunan kecepatan sementara.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: alasan kandidat gugur, tanggal serta pemberi persetujuan, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus diambil kasus yang memuat cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Keputusan Desain Akhir, lalu cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Ke depan, hasilnya diteruskan ke "Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung berapa joule ekstra yang tersedia bila kecepatan diperbolehkan turun 20% atau 30%.</p>
+  <h4>Poin bahasan</h4><p>E_lepas = ½ I (ω_1² − ω_2²).</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena energi kinetik bergantung pada kuadrat kecepatan sudut, penurunan putaran roda gila sebesar 30% saja sudah melepaskan lebih dari separuh (51%!) seluruh energi kinetik tersimpannya untuk menembus beban kejut (Norton, 2020, Bab 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung fraksi energi lepas f_E = 1 − (ω_2/ω_1)² untuk penurunan kecepatan 10%, 20%, dan 30%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penurunan 10% (ω_2 = 0,9·ω_1) melepas 1 − 0,81 = 19% energi; penurunan 20% melepas 36%; penurunan 30% melepas 51% energi total! Pada roda gila E_1 = 50 kJ, penurunan sesaat 20% menyuntikkan 18 kJ ke beban kejut. Latihan: Berapa persen energi dilepas jika kecepatan roda gila turun hingga setengahnya?</p>
+  <h4>Batas Cakupan</h4><p>Asumsi pasokan motor diabaikan sesaat untuk batas bawah konservatif.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan rumus energi kinetik Bab 5.E.</p>
+  <h4>Kesalahan umum</h4><p>Mengira penurunan kecepatan 20% hanya melepaskan tepat 20% energi kinetik roda gila.</p>
   </details>
-
   <details>
-  <summary><h3>B. Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Menghitung apakah roda gila sanggup melewati satu beban kejut berlebih</h3></summary>
+  <p><strong>Catatan:</strong> Unit 20.2 — B. Menghitung apakah roda gila sanggup melewati satu beban kejut berlebih.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), tegangan izin (MPa), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan putaran minimum setelah satu kejadian pelat terlalu tebal atau beban nyangkut.</p>
+  <h4>Poin bahasan</h4><p>ω_2 = √(ω_1² − 2·E_kejut / I).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika sebuah beban kejut tak terduga datang dengan energi E_kejut lebih besar dari pasokan motor, rumus konservasi energi langsung memprediksi kecepatan akhir poros dan apakah mesin akan berhenti total (Rattan, 2014, Bab 16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa nilai di dalam akar: jika ω_1² lebih dari 2·E_kejut/I, mesin berhasil melewati tumbukan sambil melambat; jika bernilai negatif, roda gila tidak cukup dan mesin akan macet (stall).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada roda gila I = 20 kg·m², ω_1 = 30 rad/s (E_1 = 9.000 J), beban kejut tak terduga E_kejut = 5.400 J meninggalkan E_2 = 3.600 J → ω_2 = √(2×3.600/20) = 18,97 rad/s (turun 36,8%, mesin tetap lolos!). Latihan: Berapa energi kejut maksimum yang sanggup ditembus roda gila tersebut sebelum benar-benar berhenti?</p>
+  <h4>Batas Cakupan</h4><p>Analisis energi skalar satu kejadian kejut.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi batas punch press Bab 9.E.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan motor selalu bisa menyelamatkan mesin dalam kejadian tumbukan singkat milidetik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Pemulihan kecepatan roda gila sesudah beban kejut berlalu</h3></summary>
+  <p><strong>Catatan:</strong> Unit 20.3 — C. Pemulihan kecepatan roda gila sesudah beban kejut berlalu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: rentang putaran operasi, batas tegangan izin, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus diambil kasus yang memuat cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Persamaan Kerja, lalu cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung berapa siklus kosong yang dibutuhkan motor untuk memulihkan putaran ke ω_1.</p>
+  <h4>Poin bahasan</h4><p>t_pulih = E_kejut / (P_motor · η − P_beban_dasar).</p>
+  <h4>Definisi &amp; notasi</h4><p>Setelah melepaskan sebagian besar energi cadangannya untuk melewati satu beban kejut besar, roda gila membutuhkan waktu pemulihan selama beberapa siklus tanpa beban penuh agar kecepatan kembali normal sebelum tumbukan berikutnya tiba (Bevan, 1984, Bab 13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung daya bersih pengisian ulang P_isi = P_motor·η − P_rugi, lalu bagi energi defisit E_kejut dengan P_isi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika E_kejut = 5.400 J dan daya bersih pengisian motor hanya 900 W, maka roda gila memerlukan t_pulih = 5.400 / 900 = 6,0 detik untuk kembali ke putaran penuh ω_1! Latihan: Apa bahaya bila beban kejut berikutnya datang saat baru 2 detik berlalu?</p>
+  <h4>Batas Cakupan</h4><p>Keseimbangan energi makro antar-kejadian.</p>
+  <h4>Keterkaitan</h4><p>Meneruskan analisis waktu jeda Bab 9.E.</p>
+  <h4>Kesalahan umum</h4><p>Melanjutkan memasukkan benda kerja baru ketika putaran roda gila masih jauh di bawah kecepatan kerja.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Peran pengaman geser (shear pin) atau kopling slip saat macet</h3></summary>
+  <p><strong>Catatan:</strong> Unit 20.4 — D. Peran pengaman geser (shear pin) atau kopling slip saat macet.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, pencatatan hasil antara, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Melindungi poros dan rangka dari kehancuran saat energi raksasa roda gila terhenti mendadak.</p>
+  <h4>Poin bahasan</h4><p>Penghenti mendadak melepaskan torsi kejut amat besar → wajib pengaman mekanis pemutus beban.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cadangan energi raksasa roda gila adalah pedang bermata dua: saat beban benar-benar macet (jammed), seluruh energi kinetiknya akan menghancurkan poros engkol atau rangka bila tidak ada shear pin atau kopling pembatas torsi (Mabie dan Reinholtz, 1987, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pasang kopling gesek pembatas torsi atau pin pengaman geser di jalur keluar tenaga roda gila menuju beban kerja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menghentikan 50 kJ energi kinetik dalam jarak sudut hanya 0,05 rad (~3°) berarti menciptakan torsi rata-rata 50.000/0,05 = 1.000.000 N·m (1 MN·m!) yang langsung mematahkan poros baja! Latihan: Mengapa shear pin sengaja dibuat paling lemah daripada komponen poros utama?</p>
+  <h4>Batas Cakupan</h4><p>Keselamatan beban kejut mekanis.</p>
+  <h4>Keterkaitan</h4><p>Menutup kajian cadangan energi dengan kesadaran keselamatan.</p>
+  <h4>Kesalahan umum</h4><p>Memasang pin pengaman pengganti dari baja keras berkekuatan tinggi sehingga merusak poros saat mesin macet.</p>
   </details>
-
   <details>
-  <summary><h3>E. Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Latihan rangkuman akhir Buku 52 dan jembatan menuju topik lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 20.5 — E. Latihan rangkuman akhir Buku 52 dan jembatan menuju topik lanjutan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: catatan kaki tabel, pembulatan ke arah aman, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus diambil kasus yang memuat cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Pembacaan Tabel, lalu cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyelesaikan audit kompetensi Buku 52 dan mengaitkannya ke buku penyeimbangan dan dinamika lanjut.</p>
+  <h4>Poin bahasan</h4><p>Ringkasan W_siklus, T_mean, ΔE, C_s, C_e, I, σ_rim → Buku 55 (Penyeimbangan) &amp; Buku 56 (Gaya Sendi).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan tuntasnya diagram momen puntir, koefisien fluktuasi, dan perancangan inersia roda gila pada Buku 52, pembaca telah siap mendalami penyeimbangan massa berputar/bolak-balik (Buku 55) serta analisis gaya sendi dinamis (Buku 56) (Uicker et al., 2017, Bab 14).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan verifikasi ringkas 3 langkah: (1) hitung I dari ΔE, ω, C_s; (2) cek energi lepas saat turun 20%; (3) cek tegangan rim σ = ρ·v².</p>
+  <h4>Contoh &amp; latihan</h4><p>Misal ΔE = 1.000 J, N = 300 rpm (ω = 31,42 rad/s), C_s = 0,05: I = 1.000/(987×0,05) = 20,26 kg·m²; jika turun 20%, roda gila melepas 36% energi kinetik rata-rata (3.600 J). Jembatan ke Buku 55 &amp; 56: sesudah torsi rotasi diratakan roda gila, langkah berikutnya adalah menyeimbangkan gaya kocok inersia di Buku 55 dan menghitung gaya pada sendi di Buku 56! Latihan: Sebutkan 1 perbedaan pokok antara masalah yang diselesaikan roda gila (Buku 52) dengan counterweight (Buku 55).</p>
+  <h4>Batas Cakupan</h4><p>Penutup resmi Buku 52 (tidak mencakup penyimpanan energi utilitas Buku 34).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 52 ke Buku 55 (Penyeimbangan) dan Buku 56 (Gaya Sendi).</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua getaran mesin dapat dihilangkan dengan memperbesar roda gila tanpa menyeimbangkan massa torak.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Pada akhir subbab, pembaca sanggup membedakan cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, kriteria kekakuan, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus diambil kasus yang memuat cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Kriteria Batas Aman, lalu cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: perubahan warna permukaan, pola kegagalan tipikal, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus. Hal-hal di luar itu, termasuk perluasan ke teori torsi pegas (belum dialokasikan — kandidat buku baru), maupun roda gila untuk penyimpanan energi kontinu tingkat lanjut (milik Buku 34 — Simpan untuk Nanti: Penyimpanan Energi Utilitas (Konversi Energi dan Termofluida)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Kinematika dan Dinamika Mesin. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cadangan Energi Roda Gila saat Beban Kejut Melebihi Pasokan Satu Siklus: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
