@@ -453,7 +453,7 @@
   <h4>Poin bahasan</h4><p>Parabolik (C_a = 4,0; C_j = ∞), SHM (C_a = 4,93; C_j = ∞), Sikloidal (C_a = 6,28; C_j = 39,48), Polinomial 3-4-5 (C_a = 5,77; C_j = 60,0).</p>
   <h4>Definisi &amp; notasi</h4><p>Penggunaan koefisien tak berdimensi C_v, C_a, dan C_j memudahkan desainer membandingkan keempat kurva gerak utama pada nilai h, β, dan ω identik (Uicker et al., 2017, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kalikan C_a dengan h·(ω/β)² untuk memperoleh percepatan puncak dalam m/s² (atau mm/s²).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk h = 20 mm dan (ω/β) = 10 rad/s: parabolik menghasilkan a_max = 8,0 m/s², SHM 9,86 m/s², polinomial 3-4-5 11,54 m/s², dan sikloidal 12,56 m/s². Latihan: Hitung v_max keempat kurva tersebut dengan h = 20 mm dan ω/β = 10 rad/s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk h = 20 mm dan (ω/β) = 10 s⁻¹: parabolik menghasilkan a_max = 8,0 m/s², SHM 9,86 m/s², polinomial 3-4-5 11,54 m/s², dan sikloidal 12,56 m/s². Latihan: Hitung v_max keempat kurva tersebut dengan h = 20 mm dan ω/β = 10 s⁻¹.</p>
   <h4>Batas Cakupan</h4><p>Perbandingan numerik ringkas tanpa mengulang penurunan integral.</p>
   <h4>Keterkaitan</h4><p>Menutup kajian hukum gerak sebelum konstruksi profil Bab 8–10.</p>
   <h4>Kesalahan umum</h4><p>Memilih gerak parabolik hanya karena C_a terkecil tanpa memperhatikan jerk tak terhingga di ujung.</p>
@@ -1194,7 +1194,7 @@
   <p><strong>Catatan:</strong> Unit 17.2 — B. Menghitung tabel perpindahan s(θ) tiap 30°.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melengkapi 13 baris tabel perpindahan s(θ) dari θ = 0° hingga 360° untuk hukum SHM naik dan turun.</p>
-  <h4>Poin bahasan</h4><p>s(θ) pada 0°, 30°, 60°, 90°, 120°: 0; 3,52; 12,00; 20,49; 24,00 mm.</p>
+  <h4>Poin bahasan</h4><p>s(θ) pada 0°, 30°, 60°, 90°, 120°: 0; 3,51; 12,00; 20,49; 24,00 mm.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk h = 24 mm dan β = 120°, SHM memberikan s(30°) = 12(1 − cos 45°) = 3,51 mm dan s(90°) = 12(1 − cos 135°) = 20,49 mm (Norton, 2020, Bab 8, §8.3).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung untuk 5 titik fase naik, salin 24 mm untuk fase diam atas, cerminkan kembali untuk fase turun, lalu tutup dengan 0 mm di diam bawah.</p>
   <h4>Contoh &amp; latihan</h4><p>Jarak pusat rol dari titik O: 0°→45,00; 30°→48,51; 60°→57,00; 90°→65,49; 120°→69,00; 150°→69,00; 180°→69,00 mm! Latihan: Lengkapi enam titik sisa dari θ = 210° hingga 360°.</p>
