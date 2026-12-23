@@ -118,7 +118,8 @@
   <p>Pada $\mathbb{R}^2\setminus\{0\}$, lintasan dalam koordinat polar $(r(s),\theta(s))$ dapat dideformasi terpisah pada komponen jari-jari dan sudut.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tulis $f(s)=(r_1(s),\theta_1(s))$ dan $g(s)=(r_2(s),\theta_2(s))$; 2) Interpolasi linier $r(s,t)=(1-t)r_1(s)+tr_2(s)\gt 0$ dan $\theta(s,t)=(1-t)\theta_1(s)+t\theta_2(s)$; 3) Periksa kekontinuan pada $[0,1]\times[0,1]$.</p>
-  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: pada setengah bidang kanan $x>0$, busur $f(s)=e^{i\pi(s-1/2)}$ ($r_0=1$) dideformasikan secara polar ke $g(s)=2e^{i\pi(s-1/2)}$ ($r_1=2$) lewat $r(s,t)=1+t$ dan $\theta(s,t)=\pi(s-1/2)$, menghindari titik asal. Latihan: konstruksikan homotopi polar antara $f(s)=e^{i\pi s/3}$ dan $g(s)=3e^{i\pi s/2}$ di $x>0$ (kunci singkat: $r(s,t)=1+2t$, $\theta(s,t)=(1-t)\frac{\pi s}{3}+t\frac{\pi s}{2}$).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada setengah bidang kanan $x>0$, busur $f(s)=e^{i\frac{\pi}{2}(s-1/2)}$ ($r_0=1$) dideformasikan secara polar ke $g(s)=2e^{i\frac{\pi}{2}(s-1/2)}$ ($r_1=2$) lewat $r(s,t)=1+t$ dan $\theta(s,t)=\frac{\pi}{2}(s-1/2)$, menghindari titik asal. Latihan: konstruksikan homotopi polar antara $f(s)=e^{i\pi s/4}$ dan $g(s)=3e^{i\pi s/3}$ di $x>0$ (kunci singkat: $r(s,t)=1+2t$, $\theta(s,t)=(1-t)\frac{\pi s}{4}+t\frac{\pi s}{3}$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas lilitan mengelilingi titik asal yang mengubah indeks lilitan.</p>
   <h4>Keterkaitan</h4>
