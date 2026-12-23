@@ -274,8 +274,8 @@
   <h4>Kesalahan umum</h4><p>Mencampur resin plastik daur ulang yang tidak diketahui sumbernya ke komponen penahan panas atau penahan beban jatuh.</p>
   </details>
   <details>
-  <summary><h3>D. Strategi mono-material dan menghindari pelapisan sulitaur ulang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada strategi mono-material dan menghindari pelapisan sulitaur ulang.</p>
+  <summary><h3>D. Strategi mono-material dan menghindari pelapisan sulit daur ulang</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada strategi mono-material dan menghindari pelapisan sulit daur ulang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyederhanakan jenis material dalam satu sub-rakitan agar nilai ekonomis dan teknis daur ulang tetap tinggi.</p>
   <h4>Poin bahasan</h4><p>Masalah polimer multi-lapis, overmolding karet pada plastik keras, cat logam berpelarut tebal, dan elektroplating pada plastik yang menghambat daur ulang; keuntungan penggunaan satu jenis polimer (mis. PP) dengan variasi tekstur permukaan.</p>
@@ -1150,7 +1150,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan batas penggunaan, kapasitas, lingkungan kerja, serta sasaran terukur untuk setiap sumbu DfX mesin pencacah kecil.</p>
   <h4>Poin bahasan</h4><p>Data acuan kasus: mesin pencacah ranting/botol tipis bermotor listrik 1,1 kW (1.500 rpm, transmisi sabuk-V ke poros pisau 500 rpm), kapasitas ~30–50 kg/jam, rangka baja profil &amp; bodi pelat, dipakai di UMKM outdoor beratap.</p>
-  <h4>Definisi &amp; notasi</h4><p>Target awal: DF poros/motor ≥ 0,65–0,70 (rating katalog), MTTR ganti pisau ≤ 30 menit, waktu bongkar utama ≤ 10 menit, dan nol celah tangan menuju pisau saat beroperasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target awal: DF poros/motor ≤ 0,65–0,70 (rating katalog), MTTR ganti pisau ≤ 30 menit, waktu bongkar utama ≤ 10 menit, dan nol celah tangan menuju pisau saat beroperasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Definisikan bahan yang boleh dan dilarang masuk (mis. dilarang logam/batu). 2. Tetapkan profil pengguna (pekerja UMKM non-teknis). 3. Tuliskan batas suhu ruang tropis (hingga 40 °C) dan lingkungan berdebu/lembap (ISO 12100:2010).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: batas kecepatan pisau 500 rpm dipilih agar torsi potong tinggi namun lontaran serpihan tidak seekstrem putaran 3.000 rpm; rasio puli 3:1 menurunkan rpm motor 1.500 menjadi 500 rpm sekaligus memberi efek slip sabuk bila pisau menghantam benda keras. Latihan: tuliskan 2 contoh penyalahgunaan wajar yang harus diantisipasi pada mesin pencacah ini.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan ketebalan dinding corong dan dimensi poros baja detail dilakukan pada tahap Elemen Mesin.</p>
