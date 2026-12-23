@@ -228,7 +228,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Telusuri klaim ke persyaratan ISO 10218-1:2025, cocokkan hasil uji gaya tiap manipulator dengan batas 50 N bila Class I dinyatakan, lalu dokumentasikan selisih, ketidakpastian, dan tindak lanjut.</p>
 <h4>Contoh &amp; latihan</h4><p>Jika laporan robot dua manipulator mencatat 46 N dan 49 N, simpan identitas konfigurasi serta kondisi uji untuk masing-masing hasil sebelum menyimpulkan pemenuhan batas. Latihan: susun enam kolom indeks bukti untuk berkas verifikasi.</p>
 <h4>Batas Cakupan</h4><p>Daftar pemeriksaan ini tidak menggantikan audit kesesuaian, instruksi pabrikan, atau kewajiban hukum yang berlaku. Regulasi Uni Eropa 2023/1230 berlaku mulai 20 Januari 2027; periksa penerapan yurisdiksi dan tanggalnya.</p>
-<h4>Keterkaitan</h4><p>ISO/TS 15066:2016 terbit 4 Februari 2016 dan ber.</p>
+<h4>Keterkaitan</h4><p>ISO/TS 15066:2016 terbit 4 Februari 2016 dan menjadi acuan historis yang materinya diserap ke ISO 10218-2:2025.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan laporan untuk model berbeda, mengabaikan perubahan EOAT, atau menyalin angka tanpa kondisi uji membuat bukti sulit ditelusuri. Jangan memperlakukan tabel ISO/TS 15066:2016 sebagai deklarasi kelas robot.</p>
 </details>
 </details>
@@ -435,7 +435,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Ulangi estimasi untuk setiap bahaya, verifikasi pengendalian dalam kondisi terburuk yang relevan, dan bandingkan hasil dengan kriteria terdokumentasi. Catat metode, instrumen, konfigurasi, hasil, ketidakpastian, serta keputusan; perbaiki rancangan bila bukti menunjukkan risiko belum memadai.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk kontak pada dahi, Annex M ISO 10218-2:2025 mencantumkan 130 N dan 130 N/cm²; hasil ukur aplikasi harus dibandingkan dengan metode serta kondisi kontak yang sesuai. Latihan: tentukan data yang perlu direkam untuk menilai kontak pada lengan atas.</p>
 <h4>Batas Cakupan</h4><p>Nilai biomekanik bukan sasaran desain yang membenarkan kontak pada setiap keadaan, dan tidak menggantikan penilaian risiko. Pengukuran harus menggunakan metode, kondisi kontak, instrumen, dan interpretasi yang sesuai dengan sumber standar resmi.</p>
-<h4>Keterkaitan</h4><p>ISO 10218-2:2025 memuat Annex M untuk tabel biomekanik dan Annex N untuk metode pengukuran. ISO/TS 15066:2016 diterbitkan 4 Februari 2016;.</p>
+<h4>Keterkaitan</h4><p>ISO 10218-2:2025 memuat Annex M untuk tabel biomekanik dan Annex N untuk metode pengukuran. ISO/TS 15066:2016 menjadi rujukan historis bagi ketentuan kolaboratif yang kini masuk ke ISO 10218-2:2025.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyatakan risiko dapat diterima hanya karena satu angka gaya berada di bawah suatu nilai. Nilai puncak, distribusi tekanan, lokasi kontak, kondisi kuasi-statik atau transien, serta ketidakpastian pengukuran turut menentukan interpretasi.</p>
 </details>
 <details>
@@ -693,12 +693,12 @@
 <p><strong>Catatan:</strong> Subbab ini menyusun alur pengujian yang tertelusur terhadap Annex N tanpa menggantikan instruksi standar resminya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menetapkan urutan kerja yang konsisten untuk menguji gaya dan tekanan kontak pada aplikasi robot industri. Pengujian harus merepresentasikan kondisi terburuk yang masuk akal, menggunakan instrumen sesuai metode Annex N ISO 10218-2:2025.</p>
-<h4>Poin bahasan</h4><p>ISO 10218-2:2025, edisi kedua yang. Annex N memuat metode pengukuran, Annex M tabel biomekanik, dan Annex C kaitan kinerja PL serta SIL.</p>
+<h4>Poin bahasan</h4><p>ISO 10218-2:2025 mengatur keselamatan sel dan aplikasi robot industri. Annex N memuat metode pengukuran, Annex M tabel biomekanik, dan Annex C kaitan kinerja PL serta SIL.</p>
 <h4>Definisi &amp; notasi</h4><p>Uji transien merekam kejadian benturan singkat, sedangkan uji kuasi-statik menilai gaya berkelanjutan akibat terjepit atau tertahan. Catat F_peak, gaya puncak, F_s, gaya kuasi-statik, p, tekanan, serta kondisi lintasan dan konfigurasi. (Rujukan: ISO 10218-2:2025 Annex N; ISO/TS 15066:2016.)</p>
 <h4>Rumus &amp; prosedur</h4><p>Identifikasi bahaya dan wilayah tubuh, pilih konfigurasi PFMD yang relevan, verifikasi kalibrasi, lalu jalankan lintasan pada kondisi operasi yang ditetapkan. Rekam kurva waktu-gaya dan tekanan, ulangi pengujian, lalu bandingkan hasil dengan Annex M serta ketidakpastian ukur.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada simulasi kontak dada, PFMD mencatat F_peak 120 N dan F_s 95 N; nilai tersebut perlu dibandingkan dengan batas wilayah yang tepat dan kondisi uji Annex N. Latihan: susun daftar lima informasi konfigurasi yang wajib dicatat untuk uji lengan atas.</p>
 <h4>Batas Cakupan</h4><p>Ringkasan ini tidak menetapkan dimensi alat, laju akuisisi, batas toleransi, atau urutan rinci yang tidak dinyatakan di sini. Laboratorium harus mengikuti teks Annex N resmi, dokumentasi perangkat, dan prosedur mutu yang berlaku.</p>
-<h4>Keterkaitan</h4><p>ISO/TS 15066:2016 terbit 4 Februari 2016 dan menjadi sumber historis materi kolaboratif yang diserap ISO 10218-2:2025., bukan pengganti otomatis edisi 2025.</p>
+<h4>Keterkaitan</h4><p>ISO/TS 15066:2016 terbit 4 Februari 2016 dan menjadi sumber historis materi kolaboratif yang diserap ISO 10218-2:2025, bukan pengganti otomatis edisi 2025.</p>
 <h4>Kesalahan umum</h4><p>Jangan mencampur prosedur dari edisi berbeda tanpa mencatat dasar penerapannya. Mengukur pada kecepatan nominal saja, mengabaikan perubahan alat kerja, atau membandingkan hasil dengan wilayah tubuh yang salah dapat menghasilkan kesimpulan tidak sahih.</p>
 </details>
 <details>
@@ -820,7 +820,7 @@
 <h4>Contoh &amp; latihan</h4><p>Jika zona henti dipantau pada 1.550 mm dan sensor menyatakan area kosong, pengendali hanya boleh memulihkan kecepatan terbatas setelah pemeriksaan kondisi aman serta logika mulai ulang tervalidasi. Latihan: hitung S_p jika S_s terukur menjadi 45 mm.</p>
 <h4>Batas Cakupan</h4><p>Contoh mengasumsikan lintasan pendekatan dan kecepatan robot tertentu; hasil bukan konfigurasi siap pakai. Pengosongan zona tidak membuktikan semua bahaya telah hilang, dan pemulihan tidak boleh menyebabkan gerak tak terduga atau mengalahkan fungsi keselamatan.</p>
 <h4>Keterkaitan</h4><p>ISO 10218-1:2025, edisi ketiga. ISO 10218-2:2025, edisi kedua pada tanggal yang sama, mencakup aplikasi dan sel robot.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memulai ulang hanya karena scanner kosong tanpa memeriksa status keselamatan, atau memakai angka contoh tanpa pengukuran. ISO/TS 15066:2016 terbit 4 Februari 2016 dan ber; gunakan edisi serta sumber yang berlaku.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memulai ulang hanya karena scanner kosong tanpa memeriksa status keselamatan, atau memakai angka contoh tanpa pengukuran. ISO/TS 15066:2016 kini menjadi rujukan historis; gunakan edisi ISO 10218-2:2025 yang berlaku.</p>
 </details>
 </details>
 <details>
@@ -889,7 +889,7 @@
 <h4>Contoh &amp; latihan</h4><p>Operator memandu robot ke posisi inspeksi, menghentikan gerak, melepas perangkat enabling, memeriksa area, lalu memilih otomatis dan memulai siklus melalui prosedur sel. Latihan: tulis urutan transisi balik dari otomatis ke HGC beserta pemeriksaan tiap langkah.</p>
 <h4>Batas Cakupan</h4><p>Urutan tersebut merupakan kerangka operasional, bukan urutan wajib universal atau pengganti petunjuk produsen. Validasi antarmuka, akses kendali, interlock, dan respons keselamatan untuk konfigurasi sel yang sebenarnya.</p>
 <h4>Keterkaitan</h4><p>ISO 10218-1:2025 dan ISO 10218-2:2025. Perhatikan pula keamanan siber keselamatan dalam desain sistem.</p>
-<h4>Kesalahan umum</h4><p>Jangan menganggap pemilihan mode saja menjamin keadaan aman, memulai otomatis saat operator masih dalam zona, atau membiarkan perintah HGC tetap aktif. Periksa pula kepatuhan pasar: Regulation (EU) 2023/1230 berlaku 20 Januari 2027, dan</p>
+<h4>Kesalahan umum</h4><p>Jangan menganggap pemilihan mode saja menjamin keadaan aman, memulai otomatis saat operator masih dalam zona, atau membiarkan perintah HGC tetap aktif. Periksa pula kepatuhan pasar: Regulation (EU) 2023/1230 berlaku 20 Januari 2027 di Uni Eropa, dan ANSI/A3 R15.06-2025 berlaku sebagai adopsi nasional di AS.</p>
 </details>
 </details>
 <details>
@@ -957,7 +957,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Gunakan p = F/A sebagai perkiraan awal, lalu ukur gaya dan tekanan dengan metode yang sesuai. Annex M ISO 10218-2:2025 memuat tabel biomekanik dan Annex N membahas metode ukur; verifikasi kondisi kontak yang mewakili aplikasi.</p>
 <h4>Contoh &amp; latihan</h4><p>Gaya 65 N pada bidang kontak 1 cm² menghasilkan tekanan nominal 65 N/cm², sedangkan bidang 0,25 cm² menghasilkan 260 N/cm². Latihan: bandingkan risiko kontak pada pelat datar dan tepi pelat dengan gaya normal sama.</p>
 <h4>Batas Cakupan</h4><p>Nilai tabel biomekanik bukan izin desain tanpa evaluasi sistem. Contoh perhitungan mengasumsikan tekanan merata, yang jarang tepat pada tepi logam; nilai aktual bergantung pada sensor, geometri, orientasi, dan kondisi uji.</p>
-<h4>Keterkaitan</h4><p>ISO/TS 15066:2016 terbit 4 Februari 2016 dan ber. ISO 10218-2:2025 menyerap isi kolaboratifnya; untuk pasar, perhatikan Regulation (EU) 2023/1230 yang berlaku 20 Januari 2027 dan ANSI/A3 R15.06-2025.</p>
+<h4>Keterkaitan</h4><p>ISO/TS 15066:2016 terbit 4 Februari 2016 dan menjadi acuan historis yang materinya diserap ke ISO 10218-2:2025. ISO 10218-2:2025 menyerap isi kolaboratifnya; untuk pasar, perhatikan Regulation (EU) 2023/1230 yang berlaku 20 Januari 2027 dan ANSI/A3 R15.06-2025.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan batas gaya tanpa memeriksa tekanan, menganggap bidang datar mewakili kontak tepi, atau menerapkan pengali transien 2 kali pada kepala, wajah, dan leher depan adalah kesalahan. Pengali tersebut hanya berlaku untuk wilayah di luar area itu.</p>
 </details>
 </details>
@@ -1051,7 +1051,7 @@
 <p><strong>Catatan:</strong> Subbab ini menghubungkan gangguan siber dengan kemampuan sistem mempertahankan keadaan aman secara fisik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan bahwa keamanan siber menjadi bagian dari perlindungan keselamatan ketika serangan atau perubahan tidak sah dapat mengganggu penghentian aman, pembatasan gerak, atau fungsi pelindung pada robot industri.</p>
-<h4>Poin bahasan</h4><p>ISO 10218-1:2025, edisi ketiga yang. Analisis perlu menelusuri hubungan antara aset, ancaman, perubahan kendali, dan kemungkinan cedera.</p>
+<h4>Poin bahasan</h4><p>ISO 10218-1:2025 memuat persyaratan keamanan siber terkait keselamatan robot industri. Analisis perlu menelusuri hubungan antara aset, ancaman, perubahan kendali, dan kemungkinan cedera.</p>
 <h4>Definisi &amp; notasi</h4><p>Fungsi keselamatan ialah fungsi kendali yang mengurangi risiko dengan membawa atau mempertahankan mesin pada keadaan aman. Keutuhan berarti fungsi tersebut tetap benar, tersedia, dan terlindung dari perubahan tidak berwenang. (Rujukan: ISO 10218-1:2025.)</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan: identifikasi fungsi keselamatan, tentukan aset dan jalur komunikasi, catat ancaman, telusuri dampak terhadap gerak, lalu verifikasi pengendalian risiko. ISO 12100:2010 memberi kerangka umum penilaian dan pengurangan risiko mesin.</p>
 <h4>Contoh &amp; latihan</h4><p>Jika perubahan jaringan menghapus batas gerak terkonfigurasi, robot dapat memasuki area operator; isolasi sumber perubahan, hentikan operasi, dan verifikasi konfigurasi serta fungsi pelindung sebelum mulai kembali. Latihan: petakan tiga ancaman siber yang dapat memengaruhi penghentian aman pada satu sel robot.</p>
@@ -1108,7 +1108,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Ekspor konfigurasi menggunakan prosedur produsen, catat versi serta checksum, simpan salinan terlindung, dan batasi akses. Uji pemulihan pada kondisi terkendali, lalu verifikasi parameter dan fungsi keselamatan sebelum operasi kembali.</p>
 <h4>Contoh &amp; latihan</h4><p>Sel robot memiliki pengendali pada zona OT dan server perencanaan pada IT; hanya aliran yang disetujui melewati firewall. Cadangan bertanggal disimpan terenkripsi dan diuji pemulihannya. Latihan: gambarkan zona, aliran yang diperlukan, dan urutan pemulihan saat pengendali diganti.</p>
 <h4>Batas Cakupan</h4><p>Segmentasi tidak menjamin keamanan apabila aturan salah, kredensial bocor, atau jalur pemeliharaan tidak terkendali. Cadangan juga bukan pengganti validasi; pemulihan dapat memerlukan pemeriksaan ulang sesuai prosedur produsen.</p>
-<h4>Keterkaitan</h4><p>ISO 10218-2:2025 mencakup aplikasi robot dan sel robot serta menyerap isi kolaboratif ISO/TS 15066:2016. Untuk pasar Uni Eropa,</p>
+<h4>Keterkaitan</h4><p>ISO 10218-2:2025 mencakup aplikasi robot dan sel robot serta menyerap isi kolaboratif ISO/TS 15066:2016. Rincian transisi regulasi Uni Eropa dan AS dibahas pada Bab 20.D.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyimpan cadangan tanpa versi, checksum, atau uji pemulihan, serta menghubungkan OT dan IT tanpa pembatasan aliran. Catat perubahan dan validasi hasil pemulihan sebelum mengembalikan robot ke produksi.</p>
 </details>
 </details>
@@ -1329,7 +1329,7 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh lembar persetujuan memuat identitas sel, versi program, hasil ukur, status fungsi, temuan terbuka, nama penguji, penanggung jawab keselamatan, dan tanggal keputusan. Jangan tandatangani kelulusan bila batas gaya atau jarak belum diverifikasi. Perhitungan verifikasi: 3 titik lintasan terburuk × 3 pengulangan = 9 pengujian PFMD; seluruh 9 puncak gaya wajib kurang dari atau sama dengan 280 N (transien) dan kurang dari atau sama dengan 140 N (kuasi-statik) sebelum persetujuan sign-off. Latihan: susun urutan tiga pengujian untuk memastikan scanner menghentikan robot sebelum operator mencapai zona bahaya.</p>
 <h4>Batas Cakupan</h4><p>Rencana ini bukan prosedur laboratorium lengkap atau bukti sertifikasi. Pilih titik ukur, instrumen, dan kriteria penerimaan berdasarkan standar, produsen, penilaian risiko, serta metode Annex N yang sesuai dengan geometri kontak.</p>
 <h4>Keterkaitan</h4><p>Catatan hasil menghubungkan perhitungan PFL dan SSM dengan matriks PL/SIL serta keputusan sign-off. ISO/TS 15066:2016 ber; rujuk edisi dan persyaratan yang berlaku pada tanggal proyek.</p>
-<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menguji hanya satu arah gerak, memakai alat tanpa kalibrasi, atau menandatangani sebelum temuan ditutup. Catat juga konteks pasar: Regulation (EU) 2023/1230 berlaku 20 Januari 2027;</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menguji hanya satu arah gerak, memakai alat tanpa kalibrasi, atau menandatangani sebelum temuan ditutup. Catat juga konteks pasar: Regulation (EU) 2023/1230 berlaku 20 Januari 2027 di Uni Eropa (rincian transisi regulasi dibahas pada Bab 20.D).</p>
 </details>
 </details>
 <details>
@@ -1397,7 +1397,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Tentukan frekuensi inspeksi melalui penilaian risiko dan petunjuk pabrikan, lalu catat tanggal, pemeriksa, hasil, dan tindakan korektif. Setelah perubahan resmi, lakukan tinjauan dampak, validasi fungsi terkait, dan tetapkan checksum baru dengan persetujuan berwenang.</p>
 <h4>Contoh &amp; latihan</h4><p>Jika checksum hasil pembacaan berbeda dari nilai dasar, hentikan penggunaan konfigurasi terkait, lindungi area, dan bandingkan perubahan melalui prosedur pengendalian konfigurasi. Latihan: buat formulir audit yang mencatat checksum, identitas pengendali, tanggal, versi, dan keputusan tindak lanjut.</p>
 <h4>Batas Cakupan</h4><p>Checksum tidak mendeteksi semua kesalahan proses dan tidak menggantikan pemeriksaan fungsi, validasi, atau pengamanan akses. Frekuensi inspeksi tidak dapat ditentukan seragam untuk semua sel; tetapkan berdasarkan risiko, kondisi operasi, dan persyaratan berlaku.</p>
-<h4>Keterkaitan</h4><p>ISO 10218-1:2025 membahas keamanan siber keselamatan; kontrol akses dan pengelolaan perubahan membantu melindungi parameter.06-2025 mengadopsi standar untuk AS, dengan Part 3 bagi pengguna terbit Januari 2026.</p>
+<h4>Keterkaitan</h4><p>ISO 10218-1:2025 membahas keamanan siber keselamatan; kontrol akses dan pengelolaan perubahan membantu melindungi parameter keselamatan robot; rincian adopsi regulasi AS (ANSI/A3 R15.06-2025) dibahas pada Bab 20.D.</p>
 <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyimpan checksum tanpa konfigurasi acuannya, tidak mencatat siapa yang mengubah parameter, dan menerima perbedaan sebagai gangguan administratif. Perubahan yang tidak dapat dijelaskan harus ditangani sebagai persoalan keselamatan sampai ditinjau.</p>
 </details>
 </details>
