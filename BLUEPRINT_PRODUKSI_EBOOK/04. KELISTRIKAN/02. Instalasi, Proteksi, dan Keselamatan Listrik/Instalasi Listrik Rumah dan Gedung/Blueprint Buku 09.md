@@ -31,7 +31,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Inventarisasi semua komponen akhir (stopkontak, sakelar, fitting) lalu cocokkan dengan pasal pemasangan PUIL 2011 dan standar produk SNI.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah rumah daya 2.200 VA memiliki 12 titik lampu, 4 sakelar, dan 8 stopkontak sehingga seluruh 24 aksesori wajib bertanda SNI sebelum penyalaan. Latihan 1.A: Periksa daftar 3 item spesifikasi (kode standar, rating arus/tegangan, dan tanda sertifikasi) dan jelaskan alasan satu item non-standar harus ditolak saat serah terima.</p>
+  <p>Contoh: Sebuah rumah daya 2.200 VA memiliki 12 titik lampu, 4 sakelar, dan 8 stopkontak sehingga seluruh 24 aksesori wajib bertanda SNI sebelum penyalaan. Latihan 1.A: Buat daftar verifikasi 30 detik untuk sebuah rumah baru 1.300 VA (6 lampu, 3 sakelar, 4 stopkontak) dan tentukan berapa total aksesori yang wajib bertanda SNI sebelum penyalaan.</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas aksesori tegangan rendah rumah tangga; tidak membahas smart switch nirkabel (Buku 15).</p>
   <h4>Keterkaitan</h4>
@@ -52,7 +52,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa label cetakan pada bodi komponen: logo SNI, arus pengenal (A), tegangan pengenal (V~), dan kode pabrikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah kotak kontak 16 A 250 V dapat menanggung daya kontinu maksimal 16 × 230 = 3.680 VA pada faktor daya 1,0. Latihan 1.B: Periksa daftar 3 item spesifikasi (kode standar, rating arus/tegangan, dan tanda sertifikasi) dan jelaskan alasan satu item non-standar harus ditolak saat serah terima.</p>
+  <p>Contoh: Sebuah kotak kontak 16 A 250 V dapat menanggung daya kontinu maksimal 16 × 230 = 3.680 VA pada faktor daya 1,0. Latihan 1.B: Sebuah kotak kontak 10 A 250 V dipasang untuk peralatan dapur kecil pada 230 V dengan faktor daya 0,90; hitung daya aktif maksimum kontinu yang diizinkan.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku untuk aksesori listrik rumah tangga pasif dan mekanis.</p>
   <h4>Keterkaitan</h4>
@@ -73,7 +73,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kelompokkan lampu ke MCB 6 A atau 10 A dengan kabel 1,5 mm² dan stopkontak ke MCB 16 A dengan kabel 2,5 mm².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada rumah 2 lantai dengan 2 grup penerangan dan 2 grup stopkontak, gangguan satu lampu koridor hanya memutus 1 grup penerangan sehingga 3 grup lainnya (termasuk kulkas dan ruang kerja) tetap aktif. Latihan 1.C: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Pada rumah 2 lantai dengan 2 grup penerangan dan 2 grup stopkontak, gangguan satu lampu koridor hanya memutus 1 grup penerangan sehingga 3 grup lainnya (termasuk kulkas dan ruang kerja) tetap aktif. Latihan 1.C: Pada rumah 2 lantai, jika satu unit mesin cuci 1.200 W dipisahkan dari grup stopkontak umum ke sirkit khusus, hitung arus nominal mesin cuci pada 230 V dan tentukan alasan pemisahan grup MCB.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan perancangan diagram satu garis lengkap di Buku 08.</p>
   <h4>Keterkaitan</h4>
@@ -94,7 +94,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tetapkan kode IP minimum setiap titik sebelum memilih casing stopkontak, sakelar, atau kap lampu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk teras luar terkena hujan miring, dipilih stopkontak bertutup dengan rating IP55 dibandingkan tipe dalam ruang IP20. Latihan 1.D: Terapkan prosedur Tetapkan kode IP minimum setiap titik sebelum memilih casing stopkontak, sakelar, atau kap lampu pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Kode IP (Ingress Protection): IP20 (kering), IP44 (percikan air), IP55/IP65 (luar ruangan)..</p>
+  <p>Contoh: Untuk teras luar terkena hujan miring, dipilih stopkontak bertutup dengan rating IP55 dibandingkan tipe dalam ruang IP20. Latihan 1.D: Bandingkan pemilihan rating IP untuk stopkontak di bawah kanopi balkon yang terkena tampias angin hujan dengan stopkontak di koridor dalam ruang yang kering.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan detail zona kamar mandi difokuskan kembali di Bab 15.</p>
   <h4>Keterkaitan</h4>
@@ -115,7 +115,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji polaritas setiap kotak kontak dan dudukan lampu dengan tespen atau multimeter terhadap PE sebelum serah terima.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada sistem 230 V, saat sakelar berada di jalur L dan dimatikan, tegangan di terminal fitting terhadap bumi terukur mendekati 0 V. Latihan 1.E: Verifikasi tabel pemetaan terminal (L, N, PE atau COM/L1/L2) untuk 2 titik berbeda dan tunjukkan kondisi tegangan uji yang membuktikan pemasangan tidak tertukar.</p>
+  <p>Contoh: Pada sistem 230 V, saat sakelar berada di jalur L dan dimatikan, tegangan di terminal fitting terhadap bumi terukur mendekati 0 V. Latihan 1.E: Pada pemeriksaan sebuah fitting lampu 230 V, saat sakelar dimatikan tespen tetap menyala di terminal samping; diagnosis jalur mana yang diputus oleh sakelar dan jelaskan risikonya.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pengujian tahanan pentanahan elektroda utama.</p>
   <h4>Keterkaitan</h4>
@@ -141,7 +141,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung daya maksimum aman pada tegangan jala 230 V menggunakan P_max = U × I_max × cos φ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk beban resistif murni (cos φ = 1,0) pada 230 V, stopkontak 16 A mendukung beban maksimum 230 × 16 = 3.680 W. Latihan 2.A: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Untuk beban resistif murni (cos φ = 1,0) pada 230 V, stopkontak 16 A mendukung beban maksimum 230 × 16 = 3.680 W. Latihan 2.A: Hitung daya aktif maksimum stopkontak 2P+E 16 A pada tegangan 230 V jika faktor daya beban cos φ = 0,85, lalu tentukan apakah dua alat masing-masing 1.800 W dapat beroperasi bersamaan.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas stopkontak industri 3P+N+E 32 A/63 A.</p>
   <h4>Keterkaitan</h4>
@@ -162,7 +162,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa daya peranti tetap atau portabel; jika daya melampaui 2.000 W atau arus lebih dari 16 A, gunakan sakelar isolasi tetap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pemanas air 3.500 W pada 230 V menarik arus 3.500 / 230 = 15,22 A dan melebihi 2 kW sehingga wajib memakai sakelar kutub ganda tersendiri. Latihan 2.B: Terapkan prosedur Periksa daya peranti tetap atau portabel pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi KKB = Kotak Kontak Biasa.</p>
+  <p>Contoh: Pemanas air 3.500 W pada 230 V menarik arus 3.500 / 230 = 15,22 A dan melebihi 2 kW sehingga wajib memakai sakelar kutub ganda tersendiri. Latihan 2.B: Sebuah pemanas air instan 2.800 W bekerja pada 230 V; hitung arus nominalnya dan tentukan apakah sakelar isolasi kutub ganda terpisah wajib dipasang.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk instalasi domestik 1 fasa 230 V.</p>
   <h4>Keterkaitan</h4>
@@ -183,7 +183,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung disipasi panas terminal longgar akibat peningkatan resistansi kontak pada arus beban penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika terminal longgar memiliki resistansi kontak 25 mΩ pada arus 12 A, daya panas lokalnya mencapai 12² × 0,025 = 3,6 W yang cukup melelehkan plastik. Latihan 2.C: Terapkan prosedur Hitung disipasi panas terminal longgar akibat peningkatan resistansi kontak pada arus beban penuh pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi R_k = resistansi kontak (mΩ).</p>
+  <p>Contoh: Jika terminal longgar memiliki resistansi kontak 25 mΩ pada arus 12 A, daya panas lokalnya mencapai 12² × 0,025 = 3,6 W yang cukup melelehkan plastik. Latihan 2.C: Jika resistansi kontak terminal stopkontak yang longgar naik menjadi 40 mΩ saat dialiri arus setrika 8 A, hitung daya panas lokal (P = I²R) dalam watt.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada stopkontak 16 A pasangan dinding dan permukaan.</p>
   <h4>Keterkaitan</h4>
@@ -204,7 +204,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji kekuatan pegas shutter dengan memasukkan satu benda tumpul secara tidak serentak—lubang harus tetap tertutup rapat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada ruang bermain anak, penggunaan stopkontak shutter menurunkan risiko kontak tidak sengaja pada ketinggian 0,30 m dari lantai. Latihan 2.D: Terapkan prosedur Uji kekuatan pegas shutter dengan memasukkan satu benda tumpul secara tidak serentak—lubang harus tetap tertutup rapat pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Shutter = penutup lubang kontak otomatis.</p>
+  <p>Contoh: Pada ruang bermain anak, penggunaan stopkontak shutter menurunkan risiko kontak tidak sengaja pada ketinggian 0,30 m dari lantai. Latihan 2.D: Pada kamar anak terdapat 3 stopkontak di ketinggian 0,35 m dan 1 stopkontak di tinggi 1,35 m; tentukan unit mana saja yang wajib dilengkapi penutup rana (shutter).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penutup kedap ledak area berbahaya (Buku 07).</p>
   <h4>Keterkaitan</h4>
@@ -225,7 +225,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jumlahkan seluruh arus beban yang dicolokkan ke blok multi-gang dan pastikan tidak melampaui 16 A atau batas kabel feeder.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pemakaian microwave 1.200 W (5,22 A), ketel listrik 1.800 W (7,83 A), dan pemanggang 900 W (3,91 A) secara bersamaan menghasilkan 16,96 A (overload). Latihan 2.E: Terapkan prosedur Jumlahkan seluruh arus beban yang dicolokkan ke blok multi-gang dan pastikan tidak melampaui 16 A atau batas kabel feeder pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi I_total = jumlah arus semua cabang pada satu grup multi-gang (A)..</p>
+  <p>Contoh: Pemakaian microwave 1.200 W (5,22 A), ketel listrik 1.800 W (7,83 A), dan pemanggang 900 W (3,91 A) secara bersamaan menghasilkan 16,96 A (overload). Latihan 2.E: Hitung arus total pada satu T-cabang yang menyuplai blender 600 W, penanak nasi 400 W, dan setrika 1.100 W sekaligus pada 230 V, lalu bandingkan dengan batas 16 A.</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas instalasi permanen dinding; bukan panduan reparasi rol kabel pabrikan.</p>
   <h4>Keterkaitan</h4>
@@ -246,7 +246,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan arus pengenal steker alat dengan label arus pengenal kotak kontak yang tersedia.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Alat bersteker 16 A Schuko tidak boleh disambung via konverter tipis 6 A karena pada arus 14 A konverter dapat memanas melebihi batas isolasi. Latihan 2.F: Terapkan prosedur Bandingkan arus pengenal steker alat dengan label arus pengenal kotak kontak yang tersedia pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi I_steker ≤ I_stopkontak (untuk keamanan termal)..</p>
+  <p>Contoh: Alat bersteker 16 A Schuko tidak boleh disambung via konverter tipis 6 A karena pada arus 14 A konverter dapat memanas melebihi batas isolasi. Latihan 2.F: Sebuah oven meja bersteker Schuko 16 A (2.200 W) hendak dihubungkan memakai adaptor tipis berating 6 A; hitung arus beban dan buktikan rasio kelebihan arusnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada tegangan 220–230 V rumah tangga.</p>
   <h4>Keterkaitan</h4>
@@ -272,7 +272,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ukur tinggi as kotak dari elevasi lantai jadi (FFL), buat bobokan sedalam 55 mm, pasang inbow doos, lalu adukan semen rata bibir dinding.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk dinding bata tebal 150 mm dengan plesteran 20 mm di kedua sisi, bobokan 55 mm menyisakan 95 mm struktur bata utuh. Latihan 3.A: Hitung dimensi bukaan dinding atau jumlah pengait fischer jika konfigurasi diubah dari contoh menjadi 4 modul sejajar dengan pitch standar 71 mm.</p>
+  <p>Contoh: Untuk dinding bata tebal 150 mm dengan plesteran 20 mm di kedua sisi, bobokan 55 mm menyisakan 95 mm struktur bata utuh. Latihan 3.A: Pada dinding bata merah tebal 120 mm dengan plesteran 15 mm di tiap sisi, hitung sisa ketebalan bata utuh jika dibuat bobokan inbow doos sedalam 50 mm.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik cor beton pracetak bertulang.</p>
   <h4>Keterkaitan</h4>
@@ -293,7 +293,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tentukan titik baut fischer, sejajarkan dengan waterpass, masukkan kabel dalam pipa atau trunking PVC tanpa celah terbuka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Stopkontak outbow IP55 di garasi dipasang menggunakan 4 baut fischer ukuran 6 mm dengan jarak antar-baut horizontal 56 mm. Latihan 3.B: Hitung dimensi bukaan dinding atau jumlah pengait fischer jika konfigurasi diubah dari contoh menjadi 4 modul sejajar dengan pitch standar 71 mm.</p>
+  <p>Contoh: Stopkontak outbow IP55 di garasi dipasang menggunakan 4 baut fischer ukuran 6 mm dengan jarak antar-baut horizontal 56 mm. Latihan 3.B: Stopkontak outbow IP55 dipasang pada dinding garasi beton menggunakan 4 baut fischer 6 mm; tentukan urutan pengeboran dan pengecekan kerataan waterpass sebelum pengencangan.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada bangunan rumah tinggal dan ruko kecil.</p>
   <h4>Keterkaitan</h4>
@@ -314,7 +314,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Letakkan floor box minimal 20 cm dari jalur genangan, pasang gasket karet keliling, dan gunakan pipa konduit tahan tekan di bawah keramik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada ruang keluarga seluas 48 m², penempatan 1 unit floor box berkapasitas 2 stopkontak mengurangi panjang kabel ekstensi lantai dari 6 m menjadi 1,5 m. Latihan 3.C: Hitung dimensi bukaan dinding atau jumlah pengait fischer jika konfigurasi diubah dari contoh menjadi 4 modul sejajar dengan pitch standar 71 mm.</p>
+  <p>Contoh: Pada ruang keluarga seluas 48 m², penempatan 1 unit floor box berkapasitas 2 stopkontak mengurangi panjang kabel ekstensi lantai dari 6 m menjadi 1,5 m. Latihan 3.C: Ruang pertemuan seluas 36 m² membutuhkan daya di tengah lantai tanpa kabel melintang; tentukan penempatan floor box dan hitung penghematan panjang kabel ekstensi dibanding dari dinding terdekat berjarak 4 m.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak berlaku untuk area kamar mandi atau teras terbuka tergenang.</p>
   <h4>Keterkaitan</h4>
@@ -335,7 +335,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Masukkan kabel suplai dari lubang bawah box menggunakan cable gland karet, lalu uji rapat tutup pegas saat tidak digunakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Stopkontak taman dipasang 0,60 m di atas permukaan tanah berumput dengan drip loop sedalam 8 cm di bawah entry gland. Latihan 3.D: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Stopkontak taman dipasang 0,60 m di atas permukaan tanah berumput dengan drip loop sedalam 8 cm di bawah entry gland. Latihan 3.D: Gambarkan secara tekstual ukuran elevasi dan kedalaman drip loop yang Anda terapkan bila stopkontak taman dipasang 0,70 m di atas permukaan tanah berumput.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup instalasi lampu kolam renang tegangan ekstra rendah.</p>
   <h4>Keterkaitan</h4>
@@ -356,7 +356,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan kotak inbow gandeng berpengait atau sekat pemisah bila menempatkan kabel daya berdampingan dengan kabel LAN/TV.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tiga unit stopkontak dalam satu bingkai membutuhkan jarak 2 × 71 = 142 mm antar-as ujung ke ujung (dengan panjang keseluruhan bingkai sekitar 220–230 mm termasuk tepi). Latihan 3.E: Hitung dimensi bukaan dinding atau jumlah pengait fischer jika konfigurasi diubah dari contoh menjadi 4 modul sejajar dengan pitch standar 71 mm.</p>
+  <p>Contoh: Tiga unit stopkontak dalam satu bingkai membutuhkan jarak 2 × 71 = 142 mm antar-as ujung ke ujung (dengan panjang keseluruhan bingkai sekitar 220–230 mm termasuk tepi). Latihan 3.E: Empat unit stopkontak dipasang berjajar dalam satu bingkai standar modular jarak as 71 mm; hitung jarak antar-as dari unit pertama ke unit keempat.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas instalasi kabel serat optik FTTH secara teknis.</p>
   <h4>Keterkaitan</h4>
@@ -382,7 +382,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan tidak ada penukaran fungsi warna di sepanjang jalur dari PHB hingga ke terminal belakang stopkontak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dalam satu tarikan pipa ke stopkontak 1 fasa, digunakan 3 urat kabel NYA 2,5 mm²: 1 hitam (L), 1 biru (N), dan 1 kuning-hijau (PE). Latihan 4.A: Verifikasi tabel pemetaan terminal (L, N, PE atau COM/L1/L2) untuk 2 titik berbeda dan tunjukkan kondisi tegangan uji yang membuktikan pemasangan tidak tertukar.</p>
+  <p>Contoh: Dalam satu tarikan pipa ke stopkontak 1 fasa, digunakan 3 urat kabel NYA 2,5 mm²: 1 hitam (L), 1 biru (N), dan 1 kuning-hijau (PE). Latihan 4.A: Seorang teknisi hanya menarik kabel biru dan hitam ke titik stopkontak tanpa kabel kuning-hijau; sebutkan fungsi yang hilang dan warna kabel wajib yang harus ditambahkan.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada sistem 1 fasa rumah tangga.</p>
   <h4>Keterkaitan</h4>
@@ -403,7 +403,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tandai setiap titik kabel sebelum mengencangkan terminal; gunakan penguji polaritas 3-lampu setelah tegangan masuk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada inspeksi 16 titik stopkontak di satu rumah, seluruh 16 titik harus membaca N di kiri, L di kanan, dan tegangan L-PE ≈ 230 V. Latihan 4.B: Verifikasi tabel pemetaan terminal (L, N, PE atau COM/L1/L2) untuk 2 titik berbeda dan tunjukkan kondisi tegangan uji yang membuktikan pemasangan tidak tertukar.</p>
+  <p>Contoh: Pada inspeksi 16 titik stopkontak di satu rumah, seluruh 16 titik harus membaca N di kiri, L di kanan, dan tegangan L-PE ≈ 230 V. Latihan 4.B: Dari hasil inspeksi 12 stopkontak, ditemukan 2 titik memiliki posisi L di kiri dan N di kanan; jelaskan koreksi terminal yang harus dilakukan agar seragam di seluruh rumah.</p>
   <h4>Batas Cakupan</h4>
   <p>Tipe Schuko bersifat simetris terhadap pin steker, tetapi konsistensi instalasi tetap diutamakan.</p>
   <h4>Keterkaitan</h4>
@@ -424,7 +424,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung jatuh tegangan kabel stopkontak terjauh menggunakan ΔU = 2 × L × I × ρ / A dengan ρ_Cu = 0,0178 Ω·mm²/m.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk jarak 20 m, arus 10 A, dan kabel tembaga 2,5 mm², ΔU = 2 × 20 × 10 × 0,0178 / 2,5 = 2,85 V (1,24% dari 230 V, masih aman). Latihan 4.C: Terapkan prosedur Hitung jatuh tegangan kabel stopkontak terjauh menggunakan ΔU = 2 × L × I × ρ / A dengan ρ_Cu = 0,0178 Ω·mm²/m pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi KHA = Kuat Hantar Arus (A).</p>
+  <p>Contoh: Untuk jarak 20 m, arus 10 A, dan kabel tembaga 2,5 mm², ΔU = 2 × 20 × 10 × 0,0178 / 2,5 = 2,85 V (1,24% dari 230 V, masih aman). Latihan 4.C: Hitung jatuh tegangan ΔU (dalam volt dan persen dari 230 V) untuk jalur stopkontak sepanjang 28 m berarus 12 A memakai kabel tembaga 2,5 mm² (ρ = 0,0178 Ω·mm²/m).</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada sirkit akhir cabang dari PHB rumah.</p>
   <h4>Keterkaitan</h4>
@@ -445,7 +445,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Utamakan metode pigtail atau konektor tahan arus 16 A agar pelepasan satu stopkontak tidak memutus arde titik berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika 4 stopkontak dirangkai dengan pigtail di T-doos menggunakan konektor 32 A, melepas unit ke-2 tetap menjaga kontinuitas PE pada unit ke-3 dan ke-4. Latihan 4.D: Hitung ulang kebutuhan pipa/panjang kabel atau fill factor jika jumlah urat bertambah 1 kabel 2,5 mm² dan pastikan masih memenuhi batas ≤ 40% serta radius tekukan aman.</p>
+  <p>Contoh: Jika 4 stopkontak dirangkai dengan pigtail di T-doos menggunakan konektor 32 A, melepas unit ke-2 tetap menjaga kontinuitas PE pada unit ke-3 dan ke-4. Latihan 4.D: Lima stopkontak disambung memakai metode pigtail dengan konektor tuas 32 A di T-doos; jelaskan apa yang terjadi pada titik 3–5 bila titik 2 dilepas untuk penggantian bingkai.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sambungan bawah tanah dengan resin cor.</p>
   <h4>Keterkaitan</h4>
@@ -466,7 +466,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan ohmmeter berarus uji atau multifunction tester untuk mengukur resistansi antara busbar PE di panel dan klip arde stopkontak terjauh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Selama tahap penarikan kabel titik stopkontak ke-6, konduktor PE tembaga 2,5 mm² sepanjang 25 m diverifikasi bernilai teoretis 25 × 0,0178 / 2,5 = 0,178 Ω (nilai ukur 0,2 Ω lulus; bila 20 Ω ada terminal kendor). Latihan 4.E: Evaluasi dua hasil pengukuran hipotetis (satu lulus jauh di atas ambang, satu mendekati batas kritis) lalu tentukan keputusan lulus atau tindak lanjut perbaikannya.</p>
+  <p>Contoh: Selama tahap penarikan kabel titik stopkontak ke-6, konduktor PE tembaga 2,5 mm² sepanjang 25 m diverifikasi bernilai teoretis 25 × 0,0178 / 2,5 = 0,178 Ω (nilai ukur 0,2 Ω lulus; bila 20 Ω ada terminal kendor). Latihan 4.E: Selama penarikan kabel ke titik stopkontak terjauh sepanjang 35 m dengan konduktor PE tembaga 2,5 mm², hitung nilai resistansi teoretis jalur PE tersebut (ρ = 0,0178 Ω·mm²/m).</p>
   <h4>Batas Cakupan</h4>
   <p>Bukan pengganti pengukuran tahanan tanah elektroda (Earth Tester).</p>
   <h4>Keterkaitan</h4>
@@ -492,7 +492,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung arus total semua lampu dalam satu sakelar lalu bandingkan dengan batas 10 AX (terutama lonjakan arus inrush driver LED).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Delapan unit lampu TL/LED driver berdaya total 400 W memiliki arus tunak 400 / 230 = 1,74 A, namun arus inrush sesaat bisa mencapai 10–15 A sehingga tipe 10 AX lebih awet. Latihan 5.A: Periksa daftar 3 item spesifikasi (kode standar, rating arus/tegangan, dan tanda sertifikasi) dan jelaskan alasan satu item non-standar harus ditolak saat serah terima.</p>
+  <p>Contoh: Delapan unit lampu TL/LED driver berdaya total 400 W memiliki arus tunak 400 / 230 = 1,74 A, namun arus inrush sesaat bisa mencapai 10–15 A sehingga tipe 10 AX lebih awet. Latihan 5.A: Sepuluh buah lampu LED driver total 300 W memiliki arus tunak kecil namun arus inrush sesaat 10 kali arus tunak; hitung kedua nilai arus tersebut pada 230 V.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sakelar sentuh pintar / smart switch Wi-Fi (Buku 15).</p>
   <h4>Keterkaitan</h4>
@@ -513,7 +513,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Masukkan kabel fase langsung dari sumber ke terminal L, lalu tarik kabel keluaran (switched live) ke kontak dasar fitting lampu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk ruangan dengan 3 lampu LED 12 W paralel, arus kerja sakelar tunggal adalah 36 / 230 = 0,16 A dengan tegangan buka penuh 230 V. Latihan 5.B: Verifikasi tabel pemetaan terminal (L, N, PE atau COM/L1/L2) untuk 2 titik berbeda dan tunjukkan kondisi tegangan uji yang membuktikan pemasangan tidak tertukar.</p>
+  <p>Contoh: Untuk ruangan dengan 3 lampu LED 12 W paralel, arus kerja sakelar tunggal adalah 36 / 230 = 0,16 A dengan tegangan buka penuh 230 V. Latihan 5.B: Sebuah ruang makan menggunakan 4 lampu LED 15 W paralel pada satu sakelar tunggal 230 V; hitung arus kerja tunak yang diputus oleh sakelar tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas sakelar manual mekanis; bukan dimmer elektronik.</p>
   <h4>Keterkaitan</h4>
@@ -534,7 +534,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pasang seluruh rangka sakelar pada orientasi tanda panah atau tulisan 'TOP' menghadap ke atas sebelum mengunci sekrup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada deretan 4 sakelar di ruang tamu, seluruh 4 tombol harus berada di posisi atas ketika semua lampu dalam keadaan padam (OFF). Latihan 5.C: Terapkan prosedur Pasang seluruh rangka sakelar pada orientasi tanda panah atau tulisan 'TOP' menghadap ke atas sebelum mengunci sekrup pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Konvensi umum: menekan bagian bawah atau arah yang sama untuk posisi menyala (ON)..</p>
+  <p>Contoh: Pada deretan 4 sakelar di ruang tamu, seluruh 4 tombol harus berada di posisi atas ketika semua lampu dalam keadaan padam (OFF). Latihan 5.C: Pada panel 3 sakelar bersebelahan di pintu ruang tamu, posisi tombol saat semua lampu mati adalah atas–bawah–atas; jelaskan langkah penyetelan agar posisi OFF seragam.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak berlaku untuk sakelar tukar (staircase) yang posisi tuasnya berubah tergantung sakelar pasangan.</p>
   <h4>Keterkaitan</h4>
@@ -555,7 +555,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan sakelar berpegas sehat; segera ganti sakelar yang terasa lembek, macet di tengah, atau mengeluarkan bunyi desis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika kontak sakelar yang kotor menimbulkan percikan berulang dengan daya hilang rata-rata 1,2 W selama 4 jam sehari, energi panas kumulatifnya 4,8 Wh per hari. Latihan 5.D: Terapkan prosedur Gunakan sakelar berpegas sehat pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Arc energy E_arc berkaitan dengan lama waktu bukaan kontak saat berbeban..</p>
+  <p>Contoh: Jika kontak sakelar yang kotor menimbulkan percikan berulang dengan daya hilang rata-rata 1,2 W selama 4 jam sehari, energi panas kumulatifnya 4,8 Wh per hari. Latihan 5.D: Kontak sakelar yang aus menghasilkan daya panas rata-rata 1,8 W selama 5 jam operasi harian; hitung energi panas kumulatif per minggu (dalam Wh).</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada pemeliharaan dan pemilihan kualitas produk.</p>
   <h4>Keterkaitan</h4>
@@ -576,7 +576,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hubungkan L dan N suplai ke terminal IN (1/3) serta L dan N beban ke terminal OUT (2/4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk pemanas air 1.500 W (6,52 A), dipilih sakelar DPST 20 A lengkap dengan lampu indikator neon agar status isolasi jelas terlihat. Latihan 5.E: Terapkan prosedur Hubungkan L dan N suplai ke terminal IN (1/3) serta L dan N beban ke terminal OUT (2/4) pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi DPST = Double Pole Single Throw (memutus kedua kutub aktif)..</p>
+  <p>Contoh: Untuk pemanas air 1.500 W (6,52 A), dipilih sakelar DPST 20 A lengkap dengan lampu indikator neon agar status isolasi jelas terlihat. Latihan 5.E: Untuk mesin pompa air 1.100 W pada 230 V, hitung arus nominalnya dan tentukan alasan pemilihan sakelar DPST 16 A dengan lampu indikator dibanding sakelar tunggal 10 A.</p>
   <h4>Batas Cakupan</h4>
   <p>Bukan pengganti MCB atau RCD untuk proteksi arus lebih dan bocor.</p>
   <h4>Keterkaitan</h4>
@@ -597,7 +597,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pasang sakelar tarik di plafon kamar mandi dengan tali non-konduktif sepanjang jangkauan tangan tanpa menyentuh area semprotan shower.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Konstruksi pull-cord switch memisahkan mekanisme kontak pegas di rumah plafon (tinggi 2,7 m) dari pengguna melalui tali isolator nilon sepanjang 1,25 m sehingga bebas kontak langsung pada bodi sakelar. Latihan 5.F: Hitung dimensi bukaan dinding atau jumlah pengait fischer jika konfigurasi diubah dari contoh menjadi 4 modul sejajar dengan pitch standar 71 mm.</p>
+  <p>Contoh: Konstruksi pull-cord switch memisahkan mekanisme kontak pegas di rumah plafon (tinggi 2,7 m) dari pengguna melalui tali isolator nilon sepanjang 1,25 m sehingga bebas kontak langsung pada bodi sakelar. Latihan 5.F: Pada ruang dengan tinggi plafon 2,8 m, tentukan panjang tali isolator nilon pull-cord switch agar ujung tarik berada pada ketinggian ergonomis 1,6 m dari lantai.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sakelar sensor gerak inframerah (PIR).</p>
   <h4>Keterkaitan</h4>
@@ -623,7 +623,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tarik 1 kabel fase (L) ke input utama, pasang jembatan ke input kedua bila tidak terhubung internal, lalu keluarkan 2 kabel fasa lampu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sakelar seri ruang keluarga mengatur Grup A (4 lampu LED 9 W = 36 W) dan Grup B (2 lampu aksen 7 W = 14 W) dengan arus gabungan 0,22 A. Latihan 6.A: Verifikasi tabel pemetaan terminal (L, N, PE atau COM/L1/L2) untuk 2 titik berbeda dan tunjukkan kondisi tegangan uji yang membuktikan pemasangan tidak tertukar.</p>
+  <p>Contoh: Sakelar seri ruang keluarga mengatur Grup A (4 lampu LED 9 W = 36 W) dan Grup B (2 lampu aksen 7 W = 14 W) dengan arus gabungan 0,22 A. Latihan 6.A: Sakelar seri mengontrol Grup A (3 lampu LED 11 W) dan Grup B (4 lampu aksen 6 W) pada 230 V; hitung daya total dan arus gabungan kedua grup.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak berlaku untuk pengendalian dua lokasi berbeda (sakelar tukar).</p>
   <h4>Keterkaitan</h4>
@@ -644,7 +644,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan label nomor pada ujung kabel keluaran di belakang sakelar dan di T-doos plafon untuk memudahkan perawatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk sakelar 3 tombol dengan 4 urat kabel NYA 1,5 mm² (diameter luar ±3,0 mm), luas penampang total kabel ≈ 28,3 mm² sehingga pipa konduit 20 mm masih sangat lega. Latihan 6.B: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Untuk sakelar 3 tombol dengan 4 urat kabel NYA 1,5 mm² (diameter luar ±3,0 mm), luas penampang total kabel ≈ 28,3 mm² sehingga pipa konduit 20 mm masih sangat lega. Latihan 6.B: Untuk sakelar 4 tombol yang memerlukan 5 urat kabel NYA 1,5 mm² (diameter luar ±3,0 mm), hitung luas penampang total kabel dan periksa kelayakannya di pipa konduit 20 mm (luas dalam 213,8 mm²).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup sistem panel otomasi pencahayaan.</p>
   <h4>Keterkaitan</h4>
@@ -665,7 +665,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Apabila modul kombinasi disuplai dua grup berbeda, beri label peringatan di belakang bingkai dan pastikan jembatan (jumper) dilepas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Unit kombinasi 1 sakelar (lampu 20 W = 0,09 A) dan 1 stopkontak (setrika 1.200 W = 5,22 A) idealnya memakai suplai 2,5 mm² berproteksi RCD jika satu grup. Latihan 6.C: Terapkan prosedur Apabila modul kombinasi disuplai dua grup berbeda, beri label peringatan di belakang bingkai dan pastikan jembatan (jumper) dilepas pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi I_stopkontak ≠ I_lampu.</p>
+  <p>Contoh: Unit kombinasi 1 sakelar (lampu 20 W = 0,09 A) dan 1 stopkontak (setrika 1.200 W = 5,22 A) idealnya memakai suplai 2,5 mm² berproteksi RCD jika satu grup. Latihan 6.C: Sebuah unit kombinasi sakelar–stopkontak melayani lampu 25 W dan pemanggang roti 1.000 W; hitung arus total gabungan pada 230 V dan tentukan ukuran kabel suplai yang aman.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya untuk kebutuhan rumah tangga sederhana.</p>
   <h4>Keterkaitan</h4>
@@ -675,18 +675,18 @@
   </details>
   <details>
   <summary><h3>D. Pengaturan zonasi lampu untuk efisiensi daya harian</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengelompokkan titik lampu menurut aktivitas agar penghuni tidak menyalakan seluruh ruangan sekaligus. Acuan utama: Praktik Perancangan Pencahayaan Hunian & Panduan Ditjen Gatrik ESDM.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengelompokkan titik lampu menurut aktivitas agar penghuni tidak menyalakan seluruh ruangan sekaligus. Acuan utama: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengelompokkan titik lampu menurut aktivitas agar penghuni tidak menyalakan seluruh ruangan sekaligus.</p>
   <h4>Poin bahasan</h4>
-  <p>Zonasi penerangan umum (ambient), tugas (task), dan aksen (accent) pada satu sakelar seri. Sumber: Praktik Perancangan Pencahayaan Hunian & Panduan Ditjen Gatrik ESDM.</p>
+  <p>Zonasi penerangan umum (ambient), tugas (task), dan aksen (accent) pada satu sakelar seri. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Penghematan energi ΔE = (P_total − P_aktif) × t.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kelompokkan lampu kerja di atas meja dan lampu tengah secara terpisah pada tombol sakelar yang berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika ruang belajar punya 60 W lampu total namun malam santai hanya butuh 15 W selama 4 jam, penghematannya mencapai (60 − 15) × 4 = 180 Wh/hari (5,4 kWh/bulan). Latihan 6.D: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Jika ruang belajar punya 60 W lampu total namun malam santai hanya butuh 15 W selama 4 jam, penghematannya mencapai (60 − 15) × 4 = 180 Wh/hari (5,4 kWh/bulan). Latihan 6.D: Jika ruang kerja memiliki total daya lampu 80 W namun pada mode santai hanya dinyalakan 20 W selama 5 jam setiap malam, hitung penghematan energi dalam kWh per 30 hari.</p>
   <h4>Batas Cakupan</h4>
   <p>Pendekatan desain praktis, bukan sistem peredup elektronik.</p>
   <h4>Keterkaitan</h4>
@@ -707,7 +707,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aktifkan MCB, tekan tiap tombol satu per satu, cocokkan zona lampu yang menyala, lalu rapikan urutan bila tertukar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada koridor menuju dapur, tombol 1 menyalakan lampu ruang makan (24 W) dan tombol 2 menyalakan lampu dapur (36 W) secara berurutan. Latihan 6.E: Terapkan prosedur Aktifkan MCB, tekan tiap tombol satu per satu, cocokkan zona lampu yang menyala, lalu rapikan urutan bila tertukar pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Prosedur uji coba urutan switching sebelum pemasangan frame akhir..</p>
+  <p>Contoh: Pada koridor menuju dapur, tombol 1 menyalakan lampu ruang makan (24 W) dan tombol 2 menyalakan lampu dapur (36 W) secara berurutan. Latihan 6.E: Rancang penugasan 2 tombol sakelar seri pada koridor menuju taman belakang agar lampu teras (18 W) dan lampu taman (30 W) dapat dinyalakan terpisah, lalu hitung arus masing-masing tombol.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penamaan sirkuit SCADA gedung.</p>
   <h4>Keterkaitan</h4>
@@ -733,7 +733,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hubungkan fase (L) ke COM sakelar pertama, sambungkan L1–L1 dan L2–L2 antar-kedua sakelar, lalu tarik COM sakelar kedua ke kontak dasar fitting lampu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Lampu tangga 18 W yang dikendalikan dua sakelar tukar berjarak 12 m memerlukan 2 kabel traveler NYA 1,5 mm² sepanjang total 2 × 12 = 24 m. Latihan 7.A: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Lampu tangga 18 W yang dikendalikan dua sakelar tukar berjarak 12 m memerlukan 2 kabel traveler NYA 1,5 mm² sepanjang total 2 × 12 = 24 m. Latihan 7.A: Sebuah lampu koridor dikendalikan 2 sakelar tukar dengan jarak jalur konduit antar-sakelar 16 m; hitung total panjang 2 kabel traveler NYA 1,5 mm² yang diperlukan.</p>
   <h4>Batas Cakupan</h4>
   <p>Rangkaian mekanis murni tanpa modul relay pintar.</p>
   <h4>Keterkaitan</h4>
@@ -754,7 +754,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tempatkan sakelar tukar di ujung awal dan akhir, lalu sisipkan satu atau lebih sakelar silang di tengah kedua kabel traveler.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pengendalian 1 lampu koridor dari 4 titik pintu membutuhkan 2 unit sakelar tukar di ujung dan 2 unit sakelar silang di bagian tengah. Latihan 7.B: Terapkan prosedur Tempatkan sakelar tukar di ujung awal dan akhir, lalu sisipkan satu atau lebih sakelar silang di tengah kedua kabel traveler pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Sakelar silang = DPDT terkonfigurasi pembalik jalur (crossover switch)..</p>
+  <p>Contoh: Pengendalian 1 lampu koridor dari 4 titik pintu membutuhkan 2 unit sakelar tukar di ujung dan 2 unit sakelar silang di bagian tengah. Latihan 7.B: Sebuah lorong memiliki 5 titik pintu akses untuk mengendalikan 1 grup lampu; tentukan jumlah tepat sakelar tukar dan sakelar silang yang harus dipasang.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup sistem impulse relay atau PLC rumah pintar.</p>
   <h4>Keterkaitan</h4>
@@ -775,7 +775,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan kedua kabel traveler hanya membawa potensial fase yang dialihkan, bukan netral langsung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika terjadi kekeliruan metode Carter, saat lampu padam tespen tetap menyala di kedua terminal fitting dengan beda potensial 230 V ke bumi. Latihan 7.C: Hitung elevasi penandaan pada lantai beton kasar (SFL) jika tebal spesi+keramik adalah 5,5 cm untuk memastikan titik akhir tetap memenuhi target ketinggian pada contoh.</p>
+  <p>Contoh: Jika terjadi kekeliruan metode Carter, saat lampu padam tespen tetap menyala di kedua terminal fitting dengan beda potensial 230 V ke bumi. Latihan 7.C: Saat memeriksa fitting lampu yang padam, tespen menyala pada kedua terminal ulir dan pusat fitting (230 V terhadap bumi); identifikasi kekeliruan pengawatan dan langkah perbaikan ke skema sakelar tukar standar.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada keselamatan instalasi rumah tinggal.</p>
   <h4>Keterkaitan</h4>
@@ -796,7 +796,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan dua kabel cokelat/abu-abu atau beri pita penanda angka 'T1' dan 'T2' di kedua ujung kotak sakelar tukar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada pipa sepanjang 10 m antar-lantai, identifikasi T1 dan T2 memangkas waktu pelacakan gangguan dari 30 menit menjadi kurang dari 3 menit. Latihan 7.D: Verifikasi tabel pemetaan terminal (L, N, PE atau COM/L1/L2) untuk 2 titik berbeda dan tunjukkan kondisi tegangan uji yang membuktikan pemasangan tidak tertukar.</p>
+  <p>Contoh: Pada pipa sepanjang 10 m antar-lantai, identifikasi T1 dan T2 memangkas waktu pelacakan gangguan dari 30 menit menjadi kurang dari 3 menit. Latihan 7.D: Tuliskan format penandaan label untuk 2 kabel traveler (T1 dan T2) serta kabel fase beban di dalam pipa antar-lantai sepanjang 12 m agar mudah ditelusuri teknisi berikutnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Menyesuaikan dengan konvensi warna PUIL 2011.</p>
   <h4>Keterkaitan</h4>
@@ -817,7 +817,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rinci jumlah urat per segmen pipa (segmen sumber, segmen antar-sakelar, segmen ke lampu) lalu hitung total panjang tiap warna.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika jarak jalur sakelar lantai 1 ke lantai 2 adalah 3,2 m vertikal + 4,8 m horizontal = 8 m, maka kebutuhan 2 kabel traveler adalah 2 × 8 × 1,15 = 18,4 m. Latihan 7.E: Hitung ulang kebutuhan pipa/panjang kabel atau fill factor jika jumlah urat bertambah 1 kabel 2,5 mm² dan pastikan masih memenuhi batas ≤ 40% serta radius tekukan aman.</p>
+  <p>Contoh: Jika jarak jalur sakelar lantai 1 ke lantai 2 adalah 3,2 m vertikal + 4,8 m horizontal = 8 m, maka kebutuhan 2 kabel traveler adalah 2 × 8 × 1,15 = 18,4 m. Latihan 7.E: Jika jalur antar-sakelar lantai 1 dan lantai 2 terdiri atas segmen vertikal 3,5 m dan horizontal 6,5 m, hitung total panjang 2 kabel traveler yang harus disiapkan (tanpa cadangan).</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan khusus penerangan tangga rumah tinggal.</p>
   <h4>Keterkaitan</h4>
@@ -843,7 +843,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan daya lampu yang dipasang tidak melampaui rating panas dan arus tertulis pada badan fitting.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Fitting E14 berating 2 A pada 230 V secara elektris menanggung 460 VA, namun batas termal plastik biasanya membatasi lampu pijar hingga maksimal 40 W (atau LED setara ≤ 12 W). Latihan 8.A: Terapkan prosedur Pastikan daya lampu yang dipasang tidak melampaui rating panas dan arus tertulis pada badan fitting pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi E27: Ø ≈ 27 mm, P_rating tipikal ≤ 100 W pijar/maks 4 A.</p>
+  <p>Contoh: Fitting E14 berating 2 A pada 230 V secara elektris menanggung 460 VA, namun batas termal plastik biasanya membatasi lampu pijar hingga maksimal 40 W (atau LED setara ≤ 12 W). Latihan 8.A: Sebuah fitting E14 memiliki rating elektrik 2 A 230 V tetapi label bodinya membatasi daya lampu pijar maksimal 40 W; jelaskan perbedaan batas elektrik dan batas termal tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas fitting industri E40 atau soket bayonet B22.</p>
   <h4>Keterkaitan</h4>
@@ -864,7 +864,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Buka penutup fitting, identifikasi terminal tengah vs terminal samping, pasang fase ke tengah dan netral ke samping, lalu uji dengan tespen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Saat sakelar mati dan lampu terpasang benar, menyentuh selongsong ulir samping yang terhubung netral menghasilkan tegangan terukur mendekati 0 V terhadap bumi. Latihan 8.B: Verifikasi tabel pemetaan terminal (L, N, PE atau COM/L1/L2) untuk 2 titik berbeda dan tunjukkan kondisi tegangan uji yang membuktikan pemasangan tidak tertukar.</p>
+  <p>Contoh: Saat sakelar mati dan lampu terpasang benar, menyentuh selongsong ulir samping yang terhubung netral menghasilkan tegangan terukur mendekati 0 V terhadap bumi. Latihan 8.B: Uraikan pemeriksaan multimeter saat sakelar mati untuk membuktikan bahwa selongsong ulir samping fitting E27 terhubung ke netral dan kontak pusat terputus dari fase.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku mutlak untuk seluruh fitting ulir E14, E27, dan E40 sesuai PUIL.</p>
   <h4>Keterkaitan</h4>
@@ -885,7 +885,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pilih fitting keramik/porselen untuk armatur tertutup rapat atau lampu halogen, serta termoplastik tahan api (glow-wire) untuk LED plafon.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Lampu dalam kap tertutup rapat dapat menaikkan suhu udara lokal 35–45 °C di atas suhu ruang 30 °C (total 65–75 °C), sehingga fitting berlabel T120 wajib dipilih. Latihan 8.C: Terapkan prosedur Pilih fitting keramik/porselen untuk armatur tertutup rapat atau lampu halogen, serta termoplastik tahan api (glow-wire) untuk LED plafon pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Kelas suhu kerja fitting (T120, T180, T210 dalam °C)..</p>
+  <p>Contoh: Lampu dalam kap tertutup rapat dapat menaikkan suhu udara lokal 35–45 °C di atas suhu ruang 30 °C (total 65–75 °C), sehingga fitting berlabel T120 wajib dipilih. Latihan 8.C: Jika suhu udara lokal dalam kap kaca tertutup meningkat 40 °C di atas suhu ruang 32 °C, hitung suhu kerja total di sekitar fitting dan pilih bahan fitting yang sesuai (bakelit vs keramik).</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada aplikasi penerangan hunian.</p>
   <h4>Keterkaitan</h4>
@@ -906,7 +906,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan daya mati sebelum membersihkan oksidasi ringan; periksa keelastisan pin tengah dan ganti fitting jika pegas sudah melesak permanen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ulir E27 yang longgar dengan resistansi kontak 0,8 Ω pada lampu pijar 100 W (I = 0,43 A) menghasilkan panas lokal tambahan 0,43² × 0,8 = 0,15 W yang mempercepat karbonisasi. Latihan 8.D: Terapkan prosedur Pastikan daya mati sebelum membersihkan oksidasi ringan pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Gaya kontak pegas menjaga resistansi rendah dan mencegah busur api..</p>
+  <p>Contoh: Ulir E27 yang longgar dengan resistansi kontak 0,8 Ω pada lampu pijar 100 W (I = 0,43 A) menghasilkan panas lokal tambahan 0,43² × 0,8 = 0,15 W yang mempercepat karbonisasi. Latihan 8.D: Fitting E27 yang longgar memiliki resistansi kontak 0,6 Ω saat digunakan lampu pijar 75 W pada 230 V; hitung arus beban dan disipasi panas tambahan (P = I²R) di titik ulir.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas fitting tahan ledak Ex.</p>
   <h4>Keterkaitan</h4>
@@ -927,7 +927,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu pasang pengait gantungan khusus di rangka plafon untuk lampu hias berbobot lebih dari 1 kg.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Lampu gantung ruang makan seberat 3,5 kg menimbulkan gaya gravitasi 3,5 × 9,81 = 34,3 N yang wajib ditopang rantai baja, bukan kabel NYMHY 2×0,75 mm². Latihan 8.E: Terapkan prosedur Selalu pasang pengait gantungan khusus di rangka plafon untuk lampu hias berbobot lebih dari 1 kg pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi F_tarik ditanggung klem/rantai penggantung, bukan terminal baut kabel..</p>
+  <p>Contoh: Lampu gantung ruang makan seberat 3,5 kg menimbulkan gaya gravitasi 3,5 × 9,81 = 34,3 N yang wajib ditopang rantai baja, bukan kabel NYMHY 2×0,75 mm². Latihan 8.E: Lampu gantung ruang tamu bermassa 4,2 kg hendak dipasang di plafon; hitung gaya gravitasi (N) dengan g = 9,81 m/s² dan jelaskan elemen penopang mekanis yang wajib dipakai.</p>
   <h4>Batas Cakupan</h4>
   <p>Membahas standar pemasangan aman di rumah tinggal.</p>
   <h4>Keterkaitan</h4>
@@ -948,7 +948,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung arus nyata menggunakan faktor daya terukur lampu LED, bukan sekadar membagi watt dengan 230 V.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bohlam LED 18 W dengan faktor daya 0,55 pada 230 V menarik arus 18 / (230 × 0,55) = 0,14 A, jauh di atas arus teoretis PF=1 sebesar 0,078 A. Latihan 8.F: Terapkan prosedur Hitung arus nyata menggunakan faktor daya terukur lampu LED, bukan sekadar membagi watt dengan 230 V pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi I_LED = P_LED / (U × PF) dengan PF driver non-koreksi sekitar 0,5–0,7..</p>
+  <p>Contoh: Bohlam LED 18 W dengan faktor daya 0,55 pada 230 V menarik arus 18 / (230 × 0,55) = 0,14 A, jauh di atas arus teoretis PF=1 sebesar 0,078 A. Latihan 8.F: Hitung arus yang ditarik oleh bohlam LED 24 W dengan faktor daya 0,50 pada 230 V, lalu bandingkan dengan arus teoretis jika faktor dayanya 1,0.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas driver LED arus konstan terpisah (DC).</p>
   <h4>Keterkaitan</h4>
@@ -974,7 +974,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cari rangka besi hollow plafon bila tersedia; jika di bidang kosong, gunakan fisher toggle/kupu-kupu dan tutup sambungan di dalam mangkuk rosette.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Fitting plafon E27 keramik berdiameter 100 mm dipasang dengan 2 sekrup berjarak 64 mm tepat di atas lubang kabel plafon diameter 20 mm. Latihan 9.A: Terapkan prosedur Cari rangka besi hollow plafon bila tersedia pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Beban tarik sekrup pada gypsum 9 mm dibatasi menggunakan hollow anchor atau rangka hollow..</p>
+  <p>Contoh: Fitting plafon E27 keramik berdiameter 100 mm dipasang dengan 2 sekrup berjarak 64 mm tepat di atas lubang kabel plafon diameter 20 mm. Latihan 9.A: Sebuah fitting plafon keramik E27 berdiameter 110 mm memiliki 2 lubang sekrup; tentukan cara memastikan kedua sekrup menumpu kuat pada rangka plafon dan bukan hanya papan gipsum.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pemasangan lampu gantung tinggi void aula.</p>
   <h4>Keterkaitan</h4>
@@ -995,7 +995,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Potong kabel fleksibel gantung setelah mengukur elevasi akhir, pasang cord grip di kap plafon dan di leher fitting.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk plafon 3,0 m dan meja makan setinggi 0,75 m, tinggi kap bawah lampu gantung idealnya 0,75 + 0,80 = 1,55 m dari lantai sehingga panjang turun kabel sekitar 1,45 m. Latihan 9.B: Terapkan prosedur Potong kabel fleksibel gantung setelah mengukur elevasi akhir, pasang cord grip di kap plafon dan di leher fitting pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi H_bebas = tinggi lantai ke titik terbawah kap lampu (m)..</p>
+  <p>Contoh: Untuk plafon 3,0 m dan meja makan setinggi 0,75 m, tinggi kap bawah lampu gantung idealnya 0,75 + 0,80 = 1,55 m dari lantai sehingga panjang turun kabel sekitar 1,45 m. Latihan 9.B: Jika tinggi plafon ruang makan 3,2 m dan tinggi permukaan meja makan 0,75 m, hitung elevasi ideal bagian bawah kap lampu gantung (0,80 m di atas meja) dan panjang turun kabel dari plafon.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk lampu gantung ruang kering rumah tinggal.</p>
   <h4>Keterkaitan</h4>
@@ -1016,7 +1016,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tarik pipa hingga ke braket dengan sisa kabel 15–20 cm, pasang sealant silikon di sekeliling braket bila berada di dinding luar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dua buah lampu dinding pengapit cermin rias lebar 80 cm dipasang simetris pada jarak 10 cm dari tepi cermin dengan elevasi pusat 1,65 m dari lantai. Latihan 9.C: Terapkan prosedur Tarik pipa hingga ke braket dengan sisa kabel 15–20 cm, pasang sealant silikon di sekeliling braket bila berada di dinding luar pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Braket pemasangan harus menutupi penuh lubang pipa konduit dinding..</p>
+  <p>Contoh: Dua buah lampu dinding pengapit cermin rias lebar 80 cm dipasang simetris pada jarak 10 cm dari tepi cermin dengan elevasi pusat 1,65 m dari lantai. Latihan 9.C: Cermin rias lebar 100 cm akan diapit 2 lampu dinding simetris berjarak 12 cm dari masing-masing tepi; hitung jarak antar-as kedua lampu dinding tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas lampu sorot fasad tegangan tinggi gedung bertingkat.</p>
   <h4>Keterkaitan</h4>
@@ -1037,7 +1037,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ukur diameter cut-out di kotak produk, potong gypsum dengan hole saw, sambung terminal di kotak junction terisolasi, lalu jepit pegas perlahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rumah downlight 4 inci memiliki cut-out Ø 105 mm dan membutuhkan ruang kosong vertikal minimal 140 mm di atas permukaan plafon untuk sirkulasi panas. Latihan 9.D: Terapkan prosedur Ukur diameter cut-out di kotak produk, potong gypsum dengan hole saw, sambung terminal di kotak junction terisolasi, lalu jepit pegas perlahan pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi IC-rated vs Non-IC-rated (jarak aman bahan mudah terbakar di atas plafon)..</p>
+  <p>Contoh: Rumah downlight 4 inci memiliki cut-out Ø 105 mm dan membutuhkan ruang kosong vertikal minimal 140 mm di atas permukaan plafon untuk sirkulasi panas. Latihan 9.D: Downlight LED 5 inci memiliki diameter lubang potong (cut-out) 125 mm dan tinggi bodi 110 mm; tentukan ruang kosong vertikal minimum di atas plafon agar pelepasan panas tetap aman.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada downlight rumah berfitting E27.</p>
   <h4>Keterkaitan</h4>
@@ -1058,7 +1058,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pasang kabel masuk dengan loop bawah bila ada kemungkinan embun mengalir di dalam pipa atap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk teras terbuka 3 × 5 m, tiga lampu plafon tertutup IP44 E27 dipasang berjarak 1,5 m satu sama lain dengan bohlam LED 10 W warm white. Latihan 9.E: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Untuk teras terbuka 3 × 5 m, tiga lampu plafon tertutup IP44 E27 dipasang berjarak 1,5 m satu sama lain dengan bohlam LED 10 W warm white. Latihan 9.E: Untuk koridor luar sepanjang 6 m, tiga lampu plafon tertutup IP44 dipasang dengan jarak seragam 2 m di tengah koridor; tentukan posisi titik pertama dan ketiga dari ujung dinding.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup lampu jalan raya tiang tinggi.</p>
   <h4>Keterkaitan</h4>
@@ -1084,7 +1084,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tetapkan target lux sesuai fungsi ruang (ruang tamu 150 lux, kamar tidur 100 lux, dapur/belajar 250–300 lux), lalu hitung jumlah lampu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kamar kerja seluas 12 m² dengan target 250 lux memakai lampu LED E27 1.000 lm (UF=0,6; MF=0,8) membutuhkan N = (250 × 12) / (1.000 × 0,6 × 0,8) = 6,25 (dibulatkan 6 titik). Latihan 10.A: Evaluasi skenario ruangan dengan mengubah luas lantai menjadi 16 m² atau jenis kap tertutup, lalu tentukan apakah pilihan lampu dan sakelar pada contoh masih memadai.</p>
+  <p>Contoh: Kamar kerja seluas 12 m² dengan target 250 lux memakai lampu LED E27 1.000 lm (UF=0,6; MF=0,8) membutuhkan N = (250 × 12) / (1.000 × 0,6 × 0,8) = 6,25 (dibulatkan 6 titik). Latihan 10.A: Ruang belajar seluas 15 m² menargetkan pencahayaan 300 lux memakai lampu LED E27 1.100 lm (UF = 0,6; MF = 0,8); hitung jumlah minimum titik lampu yang dibutuhkan.</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan awal untuk tata letak hunian, bukan audit pencahayaan stadion.</p>
   <h4>Keterkaitan</h4>
@@ -1105,7 +1105,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan 2.700–3.000 K di kamar tidur, 4.000 K di dapur/ruang makan, dan 4.000–5.000 K di meja belajar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah lampu meja belajar E14 dengan CCT 4.000 K dan CRI 85 menghasilkan reproduksi warna buku dan catatan jauh lebih nyaman daripada 6.500 K CRI 70. Latihan 10.B: Verifikasi tabel pemetaan terminal (L, N, PE atau COM/L1/L2) untuk 2 titik berbeda dan tunjukkan kondisi tegangan uji yang membuktikan pemasangan tidak tertukar.</p>
+  <p>Contoh: Sebuah lampu meja belajar E14 dengan CCT 4.000 K dan CRI 85 menghasilkan reproduksi warna buku dan catatan jauh lebih nyaman daripada 6.500 K CRI 70. Latihan 10.B: Untuk ruang makan santai, dapur persiapan bahan, dan meja belajar anak, tentukan kombinasi suhu warna (CCT dalam Kelvin) dan nilai CRI minimum yang tepat bagi ketiga ruang tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Menyesuaikan dengan preferensi desain interior penghuni.</p>
   <h4>Keterkaitan</h4>
@@ -1126,7 +1126,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cocokkan posisi fisik titik lampu/stopkontak dengan tabel proteksi IP minimum yang relevan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kap lampu luar taman terkena semprotan selang wajib menggunakan minimal IP65, berbeda dari plafon kamar tamu yang cukup IP20. Latihan 10.C: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Kap lampu luar taman terkena semprotan selang wajib menggunakan minimal IP65, berbeda dari plafon kamar tamu yang cukup IP20. Latihan 10.C: Bandingkan tingkat perlindungan IP minimum antara lampu taman tanpa naungan yang terpapar semprotan air selang dan lampu gantung ruang keluarga di dalam ruangan.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas area atmosfer eksplosif (Buku 07).</p>
   <h4>Keterkaitan</h4>
@@ -1147,7 +1147,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pilih bohlam yang memang diizinkan untuk kap tertutup atau gunakan armatur berventilasi atas-bawah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dalam kap kaca bola tertutup rapat dengan bohlam 15 W, suhu base dapat naik hingga 95 °C dibandingkan 62 °C pada kap terbuka. Latihan 10.D: Evaluasi skenario ruangan dengan mengubah luas lantai menjadi 16 m² atau jenis kap tertutup, lalu tentukan apakah pilihan lampu dan sakelar pada contoh masih memadai.</p>
+  <p>Contoh: Dalam kap kaca bola tertutup rapat dengan bohlam 15 W, suhu base dapat naik hingga 95 °C dibandingkan 62 °C pada kap terbuka. Latihan 10.D: Sebuah kap bola kaca tertutup rapat memicu kenaikan suhu base bohlam LED dari 60 °C menjadi 92 °C; sebutkan 2 dampak langsung terhadap umur driver LED dan tindakan pencegahannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada aplikasi fitting E27 dan E14.</p>
   <h4>Keterkaitan</h4>
@@ -1168,7 +1168,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Batasi jumlah driver LED berdaya besar pada satu sakelar 10 AX atau pecah ke dua tombol pada sakelar seri.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika 12 lampu sorot LED masing-masing memiliki arus inrush puncak 5 A, penyalaan serentak bisa memicu arus kejut 60 A yang berisiko melas kontak sakelar murah. Latihan 10.E: Evaluasi skenario ruangan dengan mengubah luas lantai menjadi 16 m² atau jenis kap tertutup, lalu tentukan apakah pilihan lampu dan sakelar pada contoh masih memadai.</p>
+  <p>Contoh: Jika 12 lampu sorot LED masing-masing memiliki arus inrush puncak 5 A, penyalaan serentak bisa memicu arus kejut 60 A yang berisiko melas kontak sakelar murah. Latihan 10.E: Jika 15 lampu sorot LED masing-masing menimbulkan arus inrush puncak 4 A saat dinyalakan bersamaan, hitung arus kejut total dan usulkan strategi pembagian sakelar.</p>
   <h4>Batas Cakupan</h4>
   <p>Alternatif kendali kontaktor besar berada di luar lingkup rumah sederhana.</p>
   <h4>Keterkaitan</h4>
@@ -1194,7 +1194,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tentukan tipe stopkontak terlebih dahulu: jika desain interior meminta tinggi 0,30 m, wajib gunakan model bertutup/shutter pengaman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada kamar tidur dengan stopkontak samping nakas di ketinggian 0,60 m (di bawah 1,25 m), dipasang unit 2P+E 16 A dengan penutup rana pengaman. Latihan 11.A: Hitung elevasi penandaan pada lantai beton kasar (SFL) jika tebal spesi+keramik adalah 5,5 cm untuk memastikan titik akhir tetap memenuhi target ketinggian pada contoh.</p>
+  <p>Contoh: Pada kamar tidur dengan stopkontak samping nakas di ketinggian 0,60 m (di bawah 1,25 m), dipasang unit 2P+E 16 A dengan penutup rana pengaman. Latihan 11.A: Pada ruang keluarga terdapat 5 stopkontak di elevasi 0,40 m dan 2 stopkontak untuk TV gantung di elevasi 1,30 m; identifikasi mana yang wajib memakai penutup shutter.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk instalasi rumah tangga tegangan rendah.</p>
   <h4>Keterkaitan</h4>
@@ -1215,7 +1215,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tentukan satu elevasi seragam (misal 1,35 m) untuk semua sakelar ruangan sebelum pekerjaan pembobokan dimulai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika pintu dibuka ke dalam ke arah kanan, sakelar dipasang di dinding sebelah kiri pintu pada jarak 0,18 m dari kusen dan tinggi 1,35 m dari lantai. Latihan 11.B: Hitung elevasi penandaan pada lantai beton kasar (SFL) jika tebal spesi+keramik adalah 5,5 cm untuk memastikan titik akhir tetap memenuhi target ketinggian pada contoh.</p>
+  <p>Contoh: Jika pintu dibuka ke dalam ke arah kanan, sakelar dipasang di dinding sebelah kiri pintu pada jarak 0,18 m dari kusen dan tinggi 1,35 m dari lantai. Latihan 11.B: Jika sebuah pintu kamar tidur membuka ke dalam ke arah kiri, tentukan di sisi mana (kiri atau kanan kusen) sakelar tunggal dipasang serta jarak idealnya dari tepi kusen.</p>
   <h4>Batas Cakupan</h4>
   <p>Pengecualian untuk aksesibilitas kursi roda dapat menurunkan sakelar ke kisaran 0,90–1,10 m.</p>
   <h4>Keterkaitan</h4>
@@ -1236,7 +1236,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Geser stopkontak meja dapur minimal 0,50 m secara horizontal dari tepi bak cuci piring (sink).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk meja dapur setinggi 0,85 m, stopkontak dipasang di dinding backsplash pada elevasi 0,85 + 0,25 = 1,10 m dari lantai jadi. Latihan 11.C: Hitung elevasi penandaan pada lantai beton kasar (SFL) jika tebal spesi+keramik adalah 5,5 cm untuk memastikan titik akhir tetap memenuhi target ketinggian pada contoh.</p>
+  <p>Contoh: Untuk meja dapur setinggi 0,85 m, stopkontak dipasang di dinding backsplash pada elevasi 0,85 + 0,25 = 1,10 m dari lantai jadi. Latihan 11.C: Untuk meja dapur (kitchen island) setinggi 0,90 m, hitung elevasi pemasangan stopkontak backsplash 0,25 m di atas permukaan meja dari lantai jadi (FFL).</p>
   <h4>Batas Cakupan</h4>
   <p>Detail proteksi zona lembap diulas pada Bab 15.</p>
   <h4>Keterkaitan</h4>
@@ -1257,7 +1257,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Koordinasikan gambar kerja teknisi AC sebelum pembobokan agar posisi stopkontak tidak tertutup bodi unit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Unit indoor AC dipasang pada elevasi bawah 2,20 m dari lantai, sedangkan stopkontak 16 A khusus AC ditempatkan 15 cm di sebelah kanannya pada tinggi 2,15 m. Latihan 11.D: Hitung elevasi penandaan pada lantai beton kasar (SFL) jika tebal spesi+keramik adalah 5,5 cm untuk memastikan titik akhir tetap memenuhi target ketinggian pada contoh.</p>
+  <p>Contoh: Unit indoor AC dipasang pada elevasi bawah 2,20 m dari lantai, sedangkan stopkontak 16 A khusus AC ditempatkan 15 cm di sebelah kanannya pada tinggi 2,15 m. Latihan 11.D: Unit indoor AC dipasang dengan tepi bawah 2,15 m dari lantai jadi; tentukan lokasi dan ketinggian ideal stopkontak khusus 16 A di samping unit agar kabel steker tidak melintang.</p>
   <h4>Batas Cakupan</h4>
   <p>Pemanas air &gt; 2 kW tetap wajib menggunakan sakelar isolasi tetap sesuai Bab 2.</p>
   <h4>Keterkaitan</h4>
@@ -1278,7 +1278,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tarik garis referensi waterpass +1,00 m FFL di semua dinding ruangan, lalu ukur seluruh tinggi sakelar dan stopkontak dari garis tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika lantai beton kasar (SFL) masih kurang keramik 5 cm, target tinggi sakelar 1,35 m FFL diukur setinggi 1,40 m dari lantai kasar SFL. Latihan 11.E: Hitung elevasi penandaan pada lantai beton kasar (SFL) jika tebal spesi+keramik adalah 5,5 cm untuk memastikan titik akhir tetap memenuhi target ketinggian pada contoh.</p>
+  <p>Contoh: Jika lantai beton kasar (SFL) masih kurang keramik 5 cm, target tinggi sakelar 1,35 m FFL diukur setinggi 1,40 m dari lantai kasar SFL. Latihan 11.E: Lantai beton kasar (SFL) masih menunggu pemasangan granit dan perekat setebal 6,5 cm; hitung ketinggian penandaan dari SFL bila target tinggi sakelar adalah 1,35 m FFL.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada pekerjaan instalasi bangunan baru dan renovasi total.</p>
   <h4>Keterkaitan</h4>
@@ -1304,7 +1304,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan tidak ada MCB lebih besar daripada KHA efektif kabel pada suhu ruang dan metode pemasangan di dalam pipa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Satu grup penerangan dengan 12 lampu LED 12 W memiliki I_b = 144 / 230 = 0,63 A sehingga aman dilindungi MCB 6 A dan kabel NYM 1,5 mm². Latihan 12.A: Terapkan prosedur Pastikan tidak ada MCB lebih besar daripada KHA efektif kabel pada suhu ruang dan metode pemasangan di dalam pipa pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi I_b ≤ I_n ≤ I_z (arus beban ≤ arus MCB ≤ KHA kabel)..</p>
+  <p>Contoh: Satu grup penerangan dengan 12 lampu LED 12 W memiliki I_b = 144 / 230 = 0,63 A sehingga aman dilindungi MCB 6 A dan kabel NYM 1,5 mm². Latihan 12.A: Satu grup penerangan melayani 16 lampu LED masing-masing 10 W pada 230 V; hitung arus beban total I_b dan periksa kesesuaiannya dengan MCB 6 A dan kabel NYM 1,5 mm².</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan kalkulasi koordinasi selektivitas panel utama (Buku 08).</p>
   <h4>Keterkaitan</h4>
@@ -1325,7 +1325,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Alokasikan 100–200 VA per stopkontak umum untuk estimasi beban serentak dan 10–25 W per titik lampu LED modern.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika 6 stopkontak umum masing-masing diasumsikan beban rata-rata 200 VA, daya grup adalah 1.200 VA (5,22 A) sehingga masih memberi ruang aman pada MCB 16 A (3.680 VA). Latihan 12.B: Terapkan prosedur Alokasikan 100–200 VA per stopkontak umum untuk estimasi beban serentak dan 10–25 W per titik lampu LED modern pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi S_grup = jumlah daya estimasi tiap titik pada satu sirkit akhir..</p>
+  <p>Contoh: Jika 6 stopkontak umum masing-masing diasumsikan beban rata-rata 200 VA, daya grup adalah 1.200 VA (5,22 A) sehingga masih memberi ruang aman pada MCB 16 A (3.680 VA). Latihan 12.B: Sebuah grup stopkontak umum memiliki 8 titik dengan asumsi beban rata-rata 180 VA per titik pada 230 V; hitung daya total grup dan arus kerjanya terhadap MCB 16 A.</p>
   <h4>Batas Cakupan</h4>
   <p>Stopkontak AC, pompa air, dan pemanas air wajib memiliki sirkit tersendiri.</p>
   <h4>Keterkaitan</h4>
@@ -1346,7 +1346,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tarik kabel langsung dari MCB khusus di PHB menuju titik stopkontak atau sakelar isolasi beban besar tanpa cabang ke lampu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah oven listrik 2.400 W menarik arus 2.400 / 230 = 10,43 A sehingga wajib memakai sirkit terdedikasi kabel NYM 3×2,5 mm² dengan MCB 16 A. Latihan 12.C: Terapkan prosedur Tarik kabel langsung dari MCB khusus di PHB menuju titik stopkontak atau sakelar isolasi beban besar tanpa cabang ke lampu pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Kabel 2,5 mm² atau 4 mm² sesuai daya dan panjang lintasan..</p>
+  <p>Contoh: Sebuah oven listrik 2.400 W menarik arus 2.400 / 230 = 10,43 A sehingga wajib memakai sirkit terdedikasi kabel NYM 3×2,5 mm² dengan MCB 16 A. Latihan 12.C: Kompor listrik induksi berdaya 2.800 W dipasang pada tegangan 230 V; hitung arus nominalnya dan tentukan apakah kabel NYM 3×2,5 mm² dengan MCB 16 A mencukupi.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas instalasi kompor induksi 3 fasa industri.</p>
   <h4>Keterkaitan</h4>
@@ -1367,7 +1367,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung jatuh tegangan dari PHB ke titik terjauh saat arus beban maksimum diperkirakan mengalir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada stopkontak garasi berjarak 32 m dengan arus beban 12 A memakai kabel 2,5 mm², ΔU = 2 × 32 × 12 × 0,0178 / 2,5 = 5,47 V (2,38%, masih di bawah 3%). Latihan 12.D: Terapkan prosedur Hitung jatuh tegangan dari PHB ke titik terjauh saat arus beban maksimum diperkirakan mengalir pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi ΔU = (2 × L × I × ρ) / A, dengan ρ_Cu ≈ 0,0178 Ω·mm²/m..</p>
+  <p>Contoh: Pada stopkontak garasi berjarak 32 m dengan arus beban 12 A memakai kabel 2,5 mm², ΔU = 2 × 32 × 12 × 0,0178 / 2,5 = 5,47 V (2,38%, masih di bawah 3%). Latihan 12.D: Hitung jatuh tegangan ΔU (volt dan persen terhadap 230 V) pada jalur stopkontak taman sepanjang 40 m dengan beban 10 A menggunakan kabel tembaga 2,5 mm² (ρ = 0,0178 Ω·mm²/m).</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan untuk sistem 1 fasa arus searah/beban resistif pendekatan awal.</p>
   <h4>Keterkaitan</h4>
@@ -1388,7 +1388,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pasang RCD tipe A/AC 30 mA (atau RCBO per sirkit) di PHB untuk mengamankan stopkontak kamar mandi, dapur, dan luar ruang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Apabila bocor arus ke tanah mencapai 40 mA pada casing mesin cuci, RCD 30 mA harus trip memutus suplai dalam waktu kurang dari 300 ms. Latihan 12.E: Terapkan prosedur Pasang RCD tipe A/AC 30 mA (atau RCBO per sirkit) di PHB untuk mengamankan stopkontak kamar mandi, dapur, dan luar ruang pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi I_Δn = 30 mA.</p>
+  <p>Contoh: Apabila bocor arus ke tanah mencapai 40 mA pada casing mesin cuci, RCD 30 mA harus trip memutus suplai dalam waktu kurang dari 300 ms. Latihan 12.E: Bila kebocoran arus ke tanah pada pemanas air mencapai 35 mA, jelaskan respons yang wajib diberikan oleh RCD 30 mA serta estimasi batas waktu trip maksimumnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Detail pemilihan tipe RCD A vs F vs B dibahas di buku proteksi terpisah.</p>
   <h4>Keterkaitan</h4>
@@ -1409,7 +1409,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cocokkan setiap MCB dengan menyalakan-mematikan secara langsung, lalu tempel stiker tercetak nama ruang dan beban.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Daftar label memuat: MCB 1 (6 A) Lampu Lt.1, MCB 2 (16 A) Stopkontak Ruang Tamu/Kamar, MCB 3 (16 A) Dapur, MCB 4 (16 A) AC Kamar Utama. Latihan 12.F: Susun format entri rekaman lapangan untuk 3 titik berbeda (ruang, jenis komponen, kode grup MCB, dan jarak dari sudut dinding) agar mudah dilacak saat pemeliharaan.</p>
+  <p>Contoh: Daftar label memuat: MCB 1 (6 A) Lampu Lt.1, MCB 2 (16 A) Stopkontak Ruang Tamu/Kamar, MCB 3 (16 A) Dapur, MCB 4 (16 A) AC Kamar Utama. Latihan 12.F: Susun contoh tabel label 4 grup MCB di PHB rumah tipe 54 (1 grup lampu, 2 grup stopkontak umum, 1 grup AC) lengkap dengan rating arus MCB dan luas penampang kabelnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada sisi akhir PHB rumah tinggal.</p>
   <h4>Keterkaitan</h4>
@@ -1435,7 +1435,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung luas penampang luar seluruh kabel lalu bagi dengan luas dalam pipa; jangan melebihi 40% agar kabel tidak macet dan panas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pipa 20 mm (diameter dalam ≈ 16,5 mm, luas 213,8 mm²) menampung 4 urat NYA 2,5 mm² (Ø luar ≈ 3,6 mm, luas total 40,7 mm²) dengan fill factor 19,0%. Latihan 13.A: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Pipa 20 mm (diameter dalam ≈ 16,5 mm, luas 213,8 mm²) menampung 4 urat NYA 2,5 mm² (Ø luar ≈ 3,6 mm, luas total 40,7 mm²) dengan fill factor 19,0%. Latihan 13.A: Hitung persentase fill factor pipa konduit 20 mm (luas dalam 213,8 mm²) apabila diisi 5 urat kabel NYA 2,5 mm² (Ø luar ±3,6 mm per urat), lalu bandingkan dengan batas 40%.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada konduit PVC instalasi hunian; bukan conduit galvanis Ex.</p>
   <h4>Keterkaitan</h4>
@@ -1456,7 +1456,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Posisikan seluruh sambungan di dalam T-doos bertutup dan ikat pipa konduit dengan klem jarak teratur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada percabangan plafon ruang tamu, 1 buah cross-doos menampung masuknya 1 jalur feeder dari PHB dan membagi ke 3 arah: sakelar, lampu tengah, dan lampu teras. Latihan 13.B: Hitung ulang kebutuhan pipa/panjang kabel atau fill factor jika jumlah urat bertambah 1 kabel 2,5 mm² dan pastikan masih memenuhi batas ≤ 40% serta radius tekukan aman.</p>
+  <p>Contoh: Pada percabangan plafon ruang tamu, 1 buah cross-doos menampung masuknya 1 jalur feeder dari PHB dan membagi ke 3 arah: sakelar, lampu tengah, dan lampu teras. Latihan 13.B: Sebuah percabangan plafon menerima 1 jalur feeder dari PHB lalu bercabang ke 2 lampu dan 1 sakelar; tentukan jenis kotak sambung yang tepat (T-doos vs cross-doos) dan alasannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak berlaku untuk kotak bawah tanah tahan air IP68.</p>
   <h4>Keterkaitan</h4>
@@ -1477,7 +1477,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kupas isolasi sepanjang 10–12 mm sesuai strip panduan konektor, masukkan hingga kandas, lalu tarik ringan untuk uji jepitan mekanis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sambungan menggunakan konektor tuas berating 450 V / 32 A menjaga suhu stabil pada beban 16 A lebih konsisten dibanding lilitan manual longgar. Latihan 13.C: Hitung ulang kebutuhan pipa/panjang kabel atau fill factor jika jumlah urat bertambah 1 kabel 2,5 mm² dan pastikan masih memenuhi batas ≤ 40% serta radius tekukan aman.</p>
+  <p>Contoh: Sambungan menggunakan konektor tuas berating 450 V / 32 A menjaga suhu stabil pada beban 16 A lebih konsisten dibanding lilitan manual longgar. Latihan 13.C: Pada kotak sambung stopkontak dapur berbeban 14 A, bandingkan kestabilan suhu sambungan memakai konektor tuas 32 A dengan sambungan lilitan tangan yang hanya ditutup isolasi tipis.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada kawat tembaga tunggal (solid) dan serabut ber-ferrule.</p>
   <h4>Keterkaitan</h4>
@@ -1498,7 +1498,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan NYA dalam konduit untuk jalur tertanam dinding, dan NYM berklem jarak 50–80 cm untuk jalur terstruktur di atas dak atau rangka plafon.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk bentangan plafon sepanjang 6 m, kabel NYM 3×1,5 mm² diikat dengan klem tiap 0,6 m memerlukan 11 titik klem rapi tanpa melengkung. Latihan 13.D: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Untuk bentangan plafon sepanjang 6 m, kabel NYM 3×1,5 mm² diikat dengan klem tiap 0,6 m memerlukan 11 titik klem rapi tanpa melengkung. Latihan 13.D: Untuk bentangan lurus kabel NYM 3×2,5 mm² di atas plafon sepanjang 9 m, hitung jumlah titik klem yang diperlukan bila jarak pemasangan antar-klem ditetapkan setiap 0,6 m.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kabel NYY tanam tanah langsung.</p>
   <h4>Keterkaitan</h4>
@@ -1519,7 +1519,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan per bending (spring bender) untuk menekuk pipa perlahan; sisipkan kotak tarik jika lintasan memiliki lebih dari 3 belokan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pipa konduit 20 mm ditekuk dengan radius 100 mm memungkinkan kawat pancing (fish tape) melewati sudut dinding-plafon dengan mulus tanpa menjepit kabel. Latihan 13.E: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Pipa konduit 20 mm ditekuk dengan radius 100 mm memungkinkan kawat pancing (fish tape) melewati sudut dinding-plafon dengan mulus tanpa menjepit kabel. Latihan 13.E: Pipa konduit berdiameter luar 25 mm hendak dibelokkan pada sudut dinding; hitung radius tekukan minimum yang aman (5 × diameter luar) agar kawat pancing mudah melewatinya.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada konduit PVC ringan-sedang instalasi rumah.</p>
   <h4>Keterkaitan</h4>
@@ -1545,7 +1545,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gambar dulu posisi sofa dan kabinet TV agar stopkontak tidak tertutup furnitur berat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ruang tamu ukuran 4 × 5 m (keliling 18 m) dilengkapi 4 titik lampu E27 downlight (10 W), 1 lampu gantung tengah (12 W), 1 sakelar seri, dan 5 stopkontak 2P+E 16 A. Latihan 14.A: Terapkan prosedur Gambar dulu posisi sofa dan kabinet TV agar stopkontak tidak tertutup furnitur berat pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Estimasi praktis: 1 stopkontak tiap 3–4 m panjang dinding aktif..</p>
+  <p>Contoh: Ruang tamu ukuran 4 × 5 m (keliling 18 m) dilengkapi 4 titik lampu E27 downlight (10 W), 1 lampu gantung tengah (12 W), 1 sakelar seri, dan 5 stopkontak 2P+E 16 A. Latihan 14.A: Pada ruang tamu ukuran 4 × 6 m, evaluasi apakah 4 titik downlight E27 dan 2 stopkontak dinding sudah memadai untuk keliling 20 m, lalu usulkan tambahan titik yang logis.</p>
   <h4>Batas Cakupan</h4>
   <p>Desain rumah tinggal tipe menengah.</p>
   <h4>Keterkaitan</h4>
@@ -1566,7 +1566,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Posisikan stopkontak nakas dan sakelar tukar di tinggi 0,60–0,70 m (menggunakan unit ber-shutter/tertutup sesuai pengecualian PUIL 2011).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kamar tidur 3,5 × 4 m memiliki 2 lampu E27 plafon (9 W), 2 lampu dinding baca E14 (5 W), 2 sakelar tukar, dan 4 stopkontak 2P+E 16 A (2 nakas, 1 meja rias, 1 AC). Latihan 14.B: Terapkan prosedur Posisikan stopkontak nakas dan sakelar tukar di tinggi 0,60–0,70 m (menggunakan unit ber-shutter/tertutup sesuai pengecualian PUIL 2011) pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Jarak antar-nakas standar kasur queen/king: 1,6–1,8 m + celah 0,5 m..</p>
+  <p>Contoh: Kamar tidur 3,5 × 4 m memiliki 2 lampu E27 plafon (9 W), 2 lampu dinding baca E14 (5 W), 2 sakelar tukar, dan 4 stopkontak 2P+E 16 A (2 nakas, 1 meja rias, 1 AC). Latihan 14.B: Kamar tidur 4 × 4 m memakai 2 sakelar tukar (di dekat pintu dan samping tempat tidur); hitung minimal berapa titik lampu dan stopkontak 2P+E yang sebaiknya disediakan.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup instalasi lampu tidur pintar otomatis.</p>
   <h4>Keterkaitan</h4>
@@ -1587,7 +1587,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sediakan titik stopkontak khusus kulkas agar tetap menyala saat pemeliharaan peralatan kecil, dan titik terpisah untuk oven/microwave.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dapur ukuran 3 × 3 m memerlukan 2 lampu LED E27 neutral white (15 W), 1 stopkontak khusus kulkas (200 W), 1 khusus microwave (1.200 W), dan 2 titik meja dapur. Latihan 14.C: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Dapur ukuran 3 × 3 m memerlukan 2 lampu LED E27 neutral white (15 W), 1 stopkontak khusus kulkas (200 W), 1 khusus microwave (1.200 W), dan 2 titik meja dapur. Latihan 14.C: Dapur 3 × 4 m memiliki kulkas (250 W), penanak nasi (400 W), dan ketel listrik (1.800 W); hitung arus total bila ketiganya menyala bersamaan dan tentukan pembagian sirkitnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas instalasi gas dapur.</p>
   <h4>Keterkaitan</h4>
@@ -1608,7 +1608,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pasang titik lampu dinding di atas anak tangga atau plafon bordes agar tiap pijakan terlihat jelas kontrasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tangga rumah 2 lantai sepanjang 4,5 m dilengkapi 2 lampu dinding E14 (7 W), 1 lampu plafon bordes E27 (12 W), dan sepasang sakelar tukar 10 AX di ujung bawah-atas. Latihan 14.D: Terapkan prosedur Pasang titik lampu dinding di atas anak tangga atau plafon bordes agar tiap pijakan terlihat jelas kontrasnya pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Target pencahayaan jalur tangga aman minimal 100–150 lux..</p>
+  <p>Contoh: Tangga rumah 2 lantai sepanjang 4,5 m dilengkapi 2 lampu dinding E14 (7 W), 1 lampu plafon bordes E27 (12 W), dan sepasang sakelar tukar 10 AX di ujung bawah-atas. Latihan 14.D: Pada tangga 2 lantai setinggi vertikal 3,6 m, rancang penempatan lampu dinding bordes dan sepasang sakelar tukar agar seluruh anak tangga terang tanpa bayangan gelap.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada rumah tinggal 2–3 lantai.</p>
   <h4>Keterkaitan</h4>
@@ -1629,7 +1629,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan jalur pipa outbow rapi di dinding bata ekspos dan pastikan seluruh titik terhubung ke RCD 30 mA.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Garasi 3,5 × 5,5 m menggunakan 2 lampu plafon E27 IP44 (15 W), 1 sakelar seri (dalam + teras), dan 2 stopkontak outbow IP55 16 A. Latihan 14.E: Terapkan prosedur Gunakan jalur pipa outbow rapi di dinding bata ekspos dan pastikan seluruh titik terhubung ke RCD 30 mA pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Tinggi pemasangan stopkontak garasi dianjurkan 1,25–1,40 m untuk mencegah cipratan air cucian lantai..</p>
+  <p>Contoh: Garasi 3,5 × 5,5 m menggunakan 2 lampu plafon E27 IP44 (15 W), 1 sakelar seri (dalam + teras), dan 2 stopkontak outbow IP55 16 A. Latihan 14.E: Garasi 4 × 6 m membutuhkan 2 stopkontak dinding untuk vacuum cleaner (1.200 W) dan kompresor kecil (750 W); tentukan rating IP minimum stopkontak dan tinggi pemasangannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pengisi daya mobil listrik EVSE (membutuhkan standar terpisah).</p>
   <h4>Keterkaitan</h4>
@@ -1655,7 +1655,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tandai secara visual batas 0,60 m dari tepi pancuran pada gambar kerja sebelum menentukan titik lampu, exhaust, dan sakelar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kamar mandi sempit 1,8 × 2,0 m dengan area shower 0,9 × 0,9 m menyisakan hanya sebagian kecil dinding luar Zona 2 sehingga stopkontak umum dilarang dipasang di dalam. Latihan 15.A: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Kamar mandi sempit 1,8 × 2,0 m dengan area shower 0,9 × 0,9 m menyisakan hanya sebagian kecil dinding luar Zona 2 sehingga stopkontak umum dilarang dipasang di dalam. Latihan 15.A: Kamar mandi berukuran 1,6 × 2,2 m dilengkapi area shower 0,8 × 0,8 m; tentukan zona mana yang melarang keras pemasangan stopkontak 230 V dan di mana batas Zona 2 berakhir.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas instalasi sauna atau kolam renang umum.</p>
   <h4>Keterkaitan</h4>
@@ -1676,7 +1676,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pindahkan seluruh sakelar lampu dan exhaust ke dinding koridor luar tepat di sebelah pintu masuk kamar mandi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk kamar mandi berukuran 1,5 × 2 m, menempatkan sakelar seri 2 tombol (lampu + exhaust) di luar pintu tinggi 1,35 m menghilangkan risiko sentuhan tangan basah. Latihan 15.B: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Untuk kamar mandi berukuran 1,5 × 2 m, menempatkan sakelar seri 2 tombol (lampu + exhaust) di luar pintu tinggi 1,35 m menghilangkan risiko sentuhan tangan basah. Latihan 15.B: Pada kamar mandi ukuran 1,8 × 2,0 m, jelaskan keuntungan penempatan sakelar lampu dan exhaust fan di dinding luar pintu (tinggi 1,35 m) dibandingkan di dalam ruang basah.</p>
   <h4>Batas Cakupan</h4>
   <p>Menjaga kepatuhan terhadap prinsip keselamatan PUIL 2011.</p>
   <h4>Keterkaitan</h4>
@@ -1697,7 +1697,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan baut pengunci kaca penutup dilengkapi ring silikon dan tidak ada celah terbuka di bagian belakang plafon.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Lampu plafon kamar mandi dengan tinggi plafon 2,6 m berada di atas batas 2,25 m namun tetap terpapar uap panas sehingga digunakan unit tertutup E27 IP44. Latihan 15.C: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Lampu plafon kamar mandi dengan tinggi plafon 2,6 m berada di atas batas 2,25 m namun tetap terpapar uap panas sehingga digunakan unit tertutup E27 IP44. Latihan 15.C: Lampu plafon kamar mandi terpasang pada ketinggian 2,45 m di atas area mandi yang beruap hangat; tentukan rating IP minimum yang disyaratkan untuk kap lampu tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada luminer rumah tinggal tegangan 230 V.</p>
   <h4>Keterkaitan</h4>
@@ -1718,7 +1718,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hubungkan pemanas air, exhaust fan, dan lampu kamar mandi di bawah RCD 30 mA (ideal RCBO terpisah agar tidak memadamkan seluruh rumah saat trip).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan resistansi tubuh basah 1.000 Ω pada tegangan 230 V, arus kejut berpotensi mencapai 230 / 1.000 = 230 mA yang mematikan tanpa RCD 30 mA. Latihan 15.D: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Dengan resistansi tubuh basah 1.000 Ω pada tegangan 230 V, arus kejut berpotensi mencapai 230 / 1.000 = 230 mA yang mematikan tanpa RCD 30 mA. Latihan 15.D: Jika resistansi tubuh seseorang yang berkeringat di lantai kamar mandi basah turun menjadi 800 Ω pada tegangan 230 V, hitung arus kejut teoretis (dalam mA) yang mengalir bila tanpa RCD.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan persyaratan penyamaan potensial tambahan (equipotential bonding) pada pipa logam.</p>
   <h4>Keterkaitan</h4>
@@ -1739,7 +1739,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Letakkan sakelar DPST berlampu indikator di luar kamar mandi setinggi 1,35 m sehingga status aktif water heater mudah dipantau.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pemanas air 2.400 W menarik arus 10,43 A, dihubungkan melalui sakelar DPST 20 A dan kabel NYM 3×2,5 mm² terlindung RCBO 16 A / 30 mA. Latihan 15.E: Terapkan prosedur Letakkan sakelar DPST berlampu indikator di luar kamar mandi setinggi 1,35 m sehingga status aktif water heater mudah dipantau pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi DPST ≥ 20 A untuk pemanas air 1.500–3.500 W..</p>
+  <p>Contoh: Pemanas air 2.400 W menarik arus 10,43 A, dihubungkan melalui sakelar DPST 20 A dan kabel NYM 3×2,5 mm² terlindung RCBO 16 A / 30 mA. Latihan 15.E: Pemanas air listrik 3.000 W dipasang di kamar mandi pada tegangan 230 V; hitung arus kerjanya dan tentukan ukuran kabel NYM serta spesifikasi RCBO yang tepat.</p>
   <h4>Batas Cakupan</h4>
   <p>Pemanas air instan berdaya di atas 4.000 W membutuhkan evaluasi ulang ukuran kabel.</p>
   <h4>Keterkaitan</h4>
@@ -1765,7 +1765,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa kondisi isolasi gagang obeng dan kabel alat bor; pastikan tidak ada robekan tembaga terbuka sebelum digunakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Satu set peralatan teknisi rumah tinggal mencakup 1 pasang sarung tangan kulit/kerja, kacamata pelindung debu bobokan, dan tespen indikator 100–500 V. Latihan 16.A: Urutkan 4 langkah pemeriksaan keselamatan dan verifikasi kondisi sebelum menyentuh terminal kerja pada skenario di atas, lalu tandai satu kelalaian paling berisiko.</p>
+  <p>Contoh: Satu set peralatan teknisi rumah tinggal mencakup 1 pasang sarung tangan kulit/kerja, kacamata pelindung debu bobokan, dan tespen indikator 100–500 V. Latihan 16.A: Pilih 4 alat pelindung diri dan instrumen uji wajib dari daftar perkakas dasar sebelum seorang teknisi memulai bobokan dinding dan pengecekan tegangan hidup.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada keselamatan kerja instalasi tegangan rendah.</p>
   <h4>Keterkaitan</h4>
@@ -1786,7 +1786,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan gerinda potong ganda (wall chaser) untuk celah lurus rapi sebelum dipahat, hindari memotong tulangan kolom beton.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bobokan untuk 1 jalur pipa konduit 20 mm dibuat selebar 30 mm dan sedalam 30 mm agar tertutup adukan plester minimal 10 mm di atas permukaan pipa. Latihan 16.B: Hitung elevasi penandaan pada lantai beton kasar (SFL) jika tebal spesi+keramik adalah 5,5 cm untuk memastikan titik akhir tetap memenuhi target ketinggian pada contoh.</p>
+  <p>Contoh: Bobokan untuk 1 jalur pipa konduit 20 mm dibuat selebar 30 mm dan sedalam 30 mm agar tertutup adukan plester minimal 10 mm di atas permukaan pipa. Latihan 16.B: Bila dua jalur pipa konduit 20 mm diletakkan sejajar di dalam satu jalur bobokan vertikal, hitung lebar dan kedalaman minimum bobokan agar tertutup plester minimal 10 mm.</p>
   <h4>Batas Cakupan</h4>
   <p>Koordinasi struktur penting untuk dinding pemikul beban.</p>
   <h4>Keterkaitan</h4>
@@ -1807,7 +1807,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pegang tegak kotak memakai waterpass sumbu X-Y saat menempel adukan semen cepat kering agar sekrup modul tidak miring.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dua inbow doos sakelar-stopkontak ganda dipasang terhubung klem samping pada jarak as 71 mm sehingga bingkai ganda menutup presisi tanpa celah. Latihan 16.C: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Dua inbow doos sakelar-stopkontak ganda dipasang terhubung klem samping pada jarak as 71 mm sehingga bingkai ganda menutup presisi tanpa celah. Latihan 16.C: Tiga unit inbow doos dipasang berjajar mendatar untuk sakelar ganda dan 2 stopkontak; hitung total jarak antar-as dari unit pertama sampai ketiga (jarak antar-as 71 mm).</p>
   <h4>Batas Cakupan</h4>
   <p>Selesai sebelum pekerjaan pengecatan dinding dimulai.</p>
   <h4>Keterkaitan</h4>
@@ -1828,7 +1828,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ikat kuat ujung kabel ke kawat pancing (fish tape), tarik bertahap berdua (satu mengulur, satu menarik), lalu rapikan sambungan T-doos.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan panjang tail 18 cm di tiap 8 stopkontak, kebutuhan tambahan kabel cadangan adalah 8 × 0,18 = 1,44 m per warna (total 8 × 3 × 0,18 = 4,32 m untuk 3 warna). Latihan 16.D: Hitung ulang kebutuhan pipa/panjang kabel atau fill factor jika jumlah urat bertambah 1 kabel 2,5 mm² dan pastikan masih memenuhi batas ≤ 40% serta radius tekukan aman.</p>
+  <p>Contoh: Dengan panjang tail 18 cm di tiap 8 stopkontak, kebutuhan tambahan kabel cadangan adalah 8 × 0,18 = 1,44 m per warna (total 8 × 3 × 0,18 = 4,32 m untuk 3 warna). Latihan 16.D: Jika 10 titik stopkontak masing-masing diberi panjang ekor kabel (tail) 20 cm untuk 3 warna (L, N, PE), hitung kebutuhan kabel cadangan per warna dan total keseluruhan (dalam meter).</p>
   <h4>Batas Cakupan</h4>
   <p>Pastikan kabel dalam keadaan tanpa tegangan selama seluruh proses penarikan.</p>
   <h4>Keterkaitan</h4>
@@ -1849,7 +1849,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lipat kabel sisa berbentuk huruf S rapi di belakang bodi modul agar tidak menekan terminal, kencangkan sekrup cakar/baut, lalu pasang pelat penutup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Setelah seluruh 12 modul terpasang, dilakukan uji tarik perlahan gaya sekitar 20 N pada masing-masing urat kabel sebelum menutup ke dalam kotak. Latihan 16.E: Terapkan prosedur Lipat kabel sisa berbentuk huruf S rapi di belakang bodi modul agar tidak menekan terminal, kencangkan sekrup cakar/baut, lalu pasang pelat penutup pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Torsi terlalu lemah menyebabkan panas.</p>
+  <p>Contoh: Setelah seluruh 12 modul terpasang, dilakukan uji tarik perlahan gaya sekitar 20 N pada masing-masing urat kabel sebelum menutup ke dalam kotak. Latihan 16.E: Setelah memasang 8 unit stopkontak, teknisi melakukan uji tarik manual sekitar 20 N pada tiap urat kabel; jelaskan apa yang terjadi bila satu urat terlepas dan langkah pencegahannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Lakukan pemasangan frame penutup luar setelah cat dinding mengering sempurna.</p>
   <h4>Keterkaitan</h4>
@@ -1870,7 +1870,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lepas bingkai luar bila tukang cat bekerja di dekat titik listrik atau tutupi menggunakan selotip kertas tanpa lem kuat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Waktu pembersihan dan pengecekan visual 24 titik aksesori memakan waktu sekitar 20–30 menit sebelum fase penyalaan perdana. Latihan 16.F: Urutkan 4 langkah pemeriksaan keselamatan dan verifikasi kondisi sebelum menyentuh terminal kerja pada skenario di atas, lalu tandai satu kelalaian paling berisiko.</p>
+  <p>Contoh: Waktu pembersihan dan pengecekan visual 24 titik aksesori memakan waktu sekitar 20–30 menit sebelum fase penyalaan perdana. Latihan 16.F: Estimasi durasi pembersihan debu plester, perapihan label, dan pengecekan visual untuk instalasi rumah dengan 32 titik aksesori (asumsi rata-rata 1 menit per titik).</p>
   <h4>Batas Cakupan</h4>
   <p>Prosedur akhir pengerjaan lapangan.</p>
   <h4>Keterkaitan</h4>
@@ -1896,7 +1896,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lakukan pemeriksaan suhu (atau penciuman bau plastik terbakar / tanda gosong cokelat) pada stopkontak yang sering melayani beban besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Terminal longgar dengan R_kontak = 0,4 Ω pada arus setrika 6 A tetap tampak normal bagi MCB 16 A, namun menghasilkan panas 6² × 0,4 = 14,4 W di satu titik kecil. Latihan 17.A: Hitung ulang kebutuhan pipa/panjang kabel atau fill factor jika jumlah urat bertambah 1 kabel 2,5 mm² dan pastikan masih memenuhi batas ≤ 40% serta radius tekukan aman.</p>
+  <p>Contoh: Terminal longgar dengan R_kontak = 0,4 Ω pada arus setrika 6 A tetap tampak normal bagi MCB 16 A, namun menghasilkan panas 6² × 0,4 = 14,4 W di satu titik kecil. Latihan 17.A: Pada terminal stopkontak yang kendur dengan R_kontak = 0,6 Ω, hitung disipasi panas lokal (P = I²R) jika arus beban dinaikkan dari 6 A menjadi 10 A.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas proteksi busur api AFDD industri secara mendalam.</p>
   <h4>Keterkaitan</h4>
@@ -1917,7 +1917,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu ulur penuh kabel ekstensi ketika melayani beban di atas 1.000 W dan batasi daya total di bawah rating terendah sepanjang jalur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kabel rol berlabel 16 A terulur (3.680 W) sering kali hanya mampu menanggung 1.200–1.500 W saat masih tergulung rapat karena panas tidak terbuang. Latihan 17.B: Hitung disipasi panas lokal (P = I²R) atau arus kejut pada skenario arus dinaikkan 2 A dari contoh, lalu jelaskan alasan MCB mungkin belum memutus gangguan tersebut.</p>
+  <p>Contoh: Kabel rol berlabel 16 A terulur (3.680 W) sering kali hanya mampu menanggung 1.200–1.500 W saat masih tergulung rapat karena panas tidak terbuang. Latihan 17.B: Sebuah kabel rol tergulung rapat berkapasitas aman 1.200 W pada kondisi tergulung dipakai untuk pemanas 1.800 W; hitung kelebihan bebannya (dalam watt dan persen) dan jelaskan risiko termalnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Sebagai panduan edukasi bagi penghuni rumah.</p>
   <h4>Keterkaitan</h4>
@@ -1938,7 +1938,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan setiap stopkontak 2P+E benar-benar tersambung kabel kuning-hijau hingga ke terminal PE panel dan elektroda tanah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika bodi logam mesin cuci terhubung fase tanpa arde dan seseorang berdiri di lantai lembap (R_total = 1.500 Ω), arus kejutnya mencapai 230 / 1.500 = 153 mA. Latihan 17.C: Hitung disipasi panas lokal (P = I²R) atau arus kejut pada skenario arus dinaikkan 2 A dari contoh, lalu jelaskan alasan MCB mungkin belum memutus gangguan tersebut.</p>
+  <p>Contoh: Jika bodi logam mesin cuci terhubung fase tanpa arde dan seseorang berdiri di lantai lembap (R_total = 1.500 Ω), arus kejutnya mencapai 230 / 1.500 = 153 mA. Latihan 17.C: Jika bodi logam kulkas tersambung fase tanpa arde dan seseorang di lantai keramik lembap memiliki R_total = 1.200 Ω pada 230 V, hitung arus kejut dalam mA.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada kesadaran keselamatan rumah tangga.</p>
   <h4>Keterkaitan</h4>
@@ -1959,7 +1959,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Segera matikan MCB grup terkait bila menemukan bunyi desis, bau hangus, atau lelehan ringan pada stopkontak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Permukaan luar stopkontak normal umumnya di bawah 40 °C; bila terasa di atas 60 °C (sakit disentuh terus) menandakan sambungan bermasalah atau overload. Latihan 17.D: Hitung disipasi panas lokal (P = I²R) atau arus kejut pada skenario arus dinaikkan 2 A dari contoh, lalu jelaskan alasan MCB mungkin belum memutus gangguan tersebut.</p>
+  <p>Contoh: Permukaan luar stopkontak normal umumnya di bawah 40 °C; bila terasa di atas 60 °C (sakit disentuh terus) menandakan sambungan bermasalah atau overload. Latihan 17.D: Sebuah stopkontak dapur terasa panas mencapai 68 °C saat microwave menyala (normal < 40 °C); sebutkan 3 langkah pemeriksaan awal yang aman tanpa menyentuh bagian bertegangan.</p>
   <h4>Batas Cakupan</h4>
   <p>Tindakan darurat sementara sebelum teknisi memeriksa secara menyeluruh.</p>
   <h4>Keterkaitan</h4>
@@ -1980,7 +1980,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji alat ukur Anda pada sumber hidup dulu (prove), ukur titik kerja (dead), lalu uji ulang alat ukur (re-prove) sebelum menyentuh kabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dalam perbaikan 1 stopkontak kamar tidur, memutus MCB grup 2 dan memasang label kertas peringatan mencegah penghuni lain menghidupkannya saat tidak terlihat. Latihan 17.E: Urutkan 4 langkah pemeriksaan keselamatan dan verifikasi kondisi sebelum menyentuh terminal kerja pada skenario di atas, lalu tandai satu kelalaian paling berisiko.</p>
+  <p>Contoh: Dalam perbaikan 1 stopkontak kamar tidur, memutus MCB grup 2 dan memasang label kertas peringatan mencegah penghuni lain menghidupkannya saat tidak terlihat. Latihan 17.E: Tuliskan 3 informasi wajib yang harus dicantumkan pada label lockout/tagout (LOTO) kertas saat MCB grup 3 dimatikan untuk penggantian stopkontak rusak.</p>
   <h4>Batas Cakupan</h4>
   <p>Adaptasi praktis LOTO untuk skala hunian.</p>
   <h4>Keterkaitan</h4>
@@ -2006,7 +2006,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Telusuri satu per satu setiap ruangan dengan lembar ceklis dan tandai ketidaksesuaian agar segera diperbaiki.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dalam audit instalasi rumah tipe 70 (36 titik total), ditemukan 2 stopkontak di ketinggian 0,40 m belum bertutup shutter sehingga dicatat untuk diganti sebelum penyalaan. Latihan 18.A: Terapkan prosedur Telusuri satu per satu setiap ruangan dengan lembar ceklis dan tandai ketidaksesuaian agar segera diperbaiki pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Pemeriksaan visual wajib dilakukan lebih dahulu sebelum uji elektris..</p>
+  <p>Contoh: Dalam audit instalasi rumah tipe 70 (36 titik total), ditemukan 2 stopkontak di ketinggian 0,40 m belum bertutup shutter sehingga dicatat untuk diganti sebelum penyalaan. Latihan 18.A: Pada audit rumah 40 titik, ditemukan 3 stopkontak di ketinggian 0,35 m tanpa penutup shutter dan 1 sakelar miring; kategorikan mana yang cacat kritis dan mana cacat minor.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan aksesori titik akhir rumah tinggal.</p>
   <h4>Keterkaitan</h4>
@@ -2027,7 +2027,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lepas semua lampu dan cabut seluruh alat dari stopkontak, posisikan sakelar ON, matikan MCB utama, lalu ukur tahanan isolasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Hasil uji megger jalur stopkontak ruang keluarga menunjukkan 120 MΩ (L–N), 145 MΩ (L–PE), dan 110 MΩ (N–PE) sehingga dinyatakan lulus jauh di atas 1 MΩ. Latihan 18.B: Evaluasi dua hasil pengukuran hipotetis (satu lulus jauh di atas ambang, satu mendekati batas kritis) lalu tentukan keputusan lulus atau tindak lanjut perbaikannya.</p>
+  <p>Contoh: Hasil uji megger jalur stopkontak ruang keluarga menunjukkan 120 MΩ (L–N), 145 MΩ (L–PE), dan 110 MΩ (N–PE) sehingga dinyatakan lulus jauh di atas 1 MΩ. Latihan 18.B: Hasil uji tahanan isolasi (megger) pada sirkit baru terbaca 85 MΩ (L–N), 0,8 MΩ (L–PE), dan 90 MΩ (N–PE); tentukan apakah instalasi lulus uji dan bagian mana yang harus diperiksa.</p>
   <h4>Batas Cakupan</h4>
   <p>Peralatan elektronik sensitif (charger, LED, dimmer) wajib dilepas agar tidak rusak tegangan uji 500 V DC.</p>
   <h4>Keterkaitan</h4>
@@ -2048,7 +2048,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Colokkan socket tester di setiap stopkontak dan uji tiap sakelar lampu apakah benar memutus fase pada kontak tengah fitting.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dari pengujian 14 titik stopkontak, 13 titik membaca 'Correct' dan 1 titik terbaca 'Open Ground'; pelacakan segera menemukan kabel PE lepas di T-doos terdekat. Latihan 18.C: Verifikasi tabel pemetaan terminal (L, N, PE atau COM/L1/L2) untuk 2 titik berbeda dan tunjukkan kondisi tegangan uji yang membuktikan pemasangan tidak tertukar.</p>
+  <p>Contoh: Dari pengujian 14 titik stopkontak, 13 titik membaca 'Correct' dan 1 titik terbaca 'Open Ground'; pelacakan segera menemukan kabel PE lepas di T-doos terdekat. Latihan 18.C: Sebuah socket tester menampilkan kode 'Hot/Neutral Reverse' pada 2 stopkontak ruang keluarga; jelaskan kesalahan penyambungan yang terjadi dan cara mengujinya kembali.</p>
   <h4>Batas Cakupan</h4>
   <p>Lakukan uji setelah tegangan suplai dinyatakan aman oleh uji megger.</p>
   <h4>Keterkaitan</h4>
@@ -2069,7 +2069,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Catat resistansi kontinuitas PE tiap stopkontak dan pastikan tombol T pada RCD langsung memutuskan suplai dengan tegas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uji instrumen RCD pada stopkontak dapur menunjukkan trip pada arus 24 mA dalam waktu 28 ms (lulus standar). Latihan 18.D: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Uji instrumen RCD pada stopkontak dapur menunjukkan trip pada arus 24 mA dalam waktu 28 ms (lulus standar). Latihan 18.D: Pada pengujian RCD 30 mA di stopkontak kamar mandi, alat ukur mencatat trip pada arus 22 mA dalam waktu 35 ms; tentukan status kelulusannya terhadap batas standar.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan uji tahanan pembumian tanah elektroda eksternal.</p>
   <h4>Keterkaitan</h4>
@@ -2090,7 +2090,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Simpan salinan berita acara bersama denah akhir di dekat PHB untuk memudahkan pemeliharaan jangka panjang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Setelah beban simulasi lampu 100% menyala (total 260 W), tegangan di ujung terjauh terukur 227,5 V dibanding 228,8 V di PHB (jatuh tegangan 1,3 V atau 0,57%). Latihan 18.E: Evaluasi dua hasil pengukuran hipotetis (satu lulus jauh di atas ambang, satu mendekati batas kritis) lalu tentukan keputusan lulus atau tindak lanjut perbaikannya.</p>
+  <p>Contoh: Setelah beban simulasi lampu 100% menyala (total 260 W), tegangan di ujung terjauh terukur 227,5 V dibanding 228,8 V di PHB (jatuh tegangan 1,3 V atau 0,57%). Latihan 18.E: Saat beban simulasi penuh dinyalakan, tegangan terukur di PHB adalah 229,0 V dan di stopkontak terjauh 221,5 V; hitung jatuh tegangan (volt dan persen) serta evaluasi batas aman PUIL.</p>
   <h4>Batas Cakupan</h4>
   <p>Prosedur akhir instalasi rumah tinggal.</p>
   <h4>Keterkaitan</h4>
@@ -2105,18 +2105,18 @@
 <p><strong>Catatan:</strong> Bab ini membantu menghitung volume stopkontak, sakelar, fitting, kabel, konduit, serta menyusun anggaran yang realistis tanpa salah beli.</p>
   <details>
   <summary><h3>A. Menyusun daftar kebutuhan titik (take-off) dari denah instalasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung jumlah eksak stopkontak, sakelar tunggal/seri/tukar/silang, dan fitting per ruangan. Acuan utama: Praktik Estimasi Instalasi (BoQ, RAB, As-Built) & Panduan Ditjen Gatrik ESDM.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung jumlah eksak stopkontak, sakelar tunggal/seri/tukar/silang, dan fitting per ruangan. Acuan utama: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghitung jumlah eksak stopkontak, sakelar tunggal/seri/tukar/silang, dan fitting per ruangan.</p>
   <h4>Poin bahasan</h4>
-  <p>Rekapitulasi berbasis tabel ruangan agar tidak ada titik yang terlewat atau terhitung ganda. Sumber: Praktik Estimasi Instalasi (BoQ, RAB, As-Built) & Panduan Ditjen Gatrik ESDM.</p>
+  <p>Rekapitulasi berbasis tabel ruangan agar tidak ada titik yang terlewat atau terhitung ganda. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Total titik = penjumlahan titik lampu + stopkontak + sakelar.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung satu ruangan sampai tuntas lalu beri tanda centang berwarna pada denah sebelum pindah ke ruangan berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rekap rumah 1 lantai tipe 60 menghasilkan: 14 fitting E27, 4 fitting E14, 4 sakelar tunggal, 3 sakelar seri, 2 sakelar tukar, dan 12 stopkontak 2P+E 16 A. Latihan 19.A: Perbarui rincian volume material dan anggaran apabila jumlah ruangan bertipe sama bertambah 1 ruang serta faktor cadangan potong ditetapkan 12%.</p>
+  <p>Contoh: Rekap rumah 1 lantai tipe 60 menghasilkan: 14 fitting E27, 4 fitting E14, 4 sakelar tunggal, 3 sakelar seri, 2 sakelar tukar, dan 12 stopkontak 2P+E 16 A. Latihan 19.A: Dari denah ruang kerja 3 titik lampu E27, 1 sakelar tunggal, dan 4 stopkontak 2P+E, susun rekap kebutuhan unit (BoQ) lengkap beserta kotak inbow doos dan klem pipa.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada material titik akhir.</p>
   <h4>Keterkaitan</h4>
@@ -2126,18 +2126,18 @@
   </details>
   <details>
   <summary><h3>B. Menghitung panjang kabel NYM/NYA, pipa konduit, dan aksesori bantu</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menambahkan faktor cadangan (waste/allowance) untuk tekukan, vertikal dinding, dan tail kotak. Acuan utama: Praktik Estimasi Instalasi (BoQ, RAB, As-Built) & Panduan Ditjen Gatrik ESDM.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menambahkan faktor cadangan (waste/allowance) untuk tekukan, vertikal dinding, dan tail kotak. Acuan utama: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menambahkan faktor cadangan (waste/allowance) untuk tekukan, vertikal dinding, dan tail kotak.</p>
   <h4>Poin bahasan</h4>
-  <p>Pipa konduit per batang (umumnya 2,9–3,0 m), kabel per rol (50/100 m), klem, inbow doos, T-doos, dan konektor. Sumber: Praktik Estimasi Instalasi (BoQ, RAB, As-Built) & Panduan Ditjen Gatrik ESDM.</p>
+  <p>Pipa konduit per batang (umumnya 2,9–3,0 m), kabel per rol (50/100 m), klem, inbow doos, T-doos, dan konektor. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kebutuhan beli = (panjang denah + jalur vertikal) × 1,10 sampai 1,15.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pisahkan pembelian kabel berdasarkan ukuran dan warna (biru, kuning-hijau, hitam/cokelat) agar mudah dibedakan di lapangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika jalur horizontal 80 m dan total vertikal naik-turun 35 m, panjang dasar adalah 115 m; ditambah allowance 12% menjadi 128,8 m sehingga dibeli 2 rol @100 m atau 1 rol + potongan. Latihan 19.B: Tentukan rating IP minimum dan kebutuhan RCD 30 mA untuk satu titik baru yang digeser 0,4 m lebih dekat ke area percikan air dibandingkan contoh.</p>
+  <p>Contoh: Jika jalur horizontal 80 m dan total vertikal naik-turun 35 m, panjang dasar adalah 115 m; ditambah allowance 12% menjadi 128,8 m sehingga dibeli 2 rol @100 m atau 1 rol + potongan. Latihan 19.B: Jalur kabel horizontal terukur 95 m dan total naik-turun vertikal 40 m; hitung panjang kabel akhir yang wajib dibeli setelah ditambah allowance cadangan 15%.</p>
   <h4>Batas Cakupan</h4>
   <p>Estimasi praktis skala hunian.</p>
   <h4>Keterkaitan</h4>
@@ -2147,18 +2147,18 @@
   </details>
   <details>
   <summary><h3>C. Perhitungan biaya material, jasa pemasangan, dan cadangan tak terduga</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyusun struktur Rencana Anggaran Biaya (RAB) per titik atau per item lengkap. Acuan utama: Praktik Estimasi Instalasi (BoQ, RAB, As-Built) & Panduan Ditjen Gatrik ESDM.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyusun struktur Rencana Anggaran Biaya (RAB) per titik atau per item lengkap. Acuan utama: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menyusun struktur Rencana Anggaran Biaya (RAB) per titik atau per item lengkap.</p>
   <h4>Poin bahasan</h4>
-  <p>Membandingkan estimasi borongan per titik vs rincian satuan material + ongkos kerja harian/borongan jasa. Sumber: Praktik Estimasi Instalasi (BoQ, RAB, As-Built) & Panduan Ditjen Gatrik ESDM.</p>
+  <p>Membandingkan estimasi borongan per titik vs rincian satuan material + ongkos kerja harian/borongan jasa. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>RAB_total = Biaya Material + Biaya Jasa + Cadangan (5–10%).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Masukkan biaya material wajib SNI (sakelar, stopkontak, kabel) tanpa memangkas kualitas ke produk tiruan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Contoh simulasi: 36 titik dengan rata-rata material + jasa terukur Rp185.000/titik menghasilkan Rp6.660.000, ditambah cadangan 10% (Rp666.000) menjadi Rp7.326.000. Latihan 19.C: Perbarui rincian volume material dan anggaran apabila jumlah ruangan bertipe sama bertambah 1 ruang serta faktor cadangan potong ditetapkan 12%.</p>
+  <p>Contoh: Contoh simulasi: 36 titik dengan rata-rata material + jasa terukur Rp185.000/titik menghasilkan Rp6.660.000, ditambah cadangan 10% (Rp666.000) menjadi Rp7.326.000. Latihan 19.C: Sebuah renovasi memiliki 28 titik instalasi dengan estimasi material dan jasa Rp195.000 per titik; hitung total biaya dasar dan total anggaran setelah cadangan tak terduga 10%.</p>
   <h4>Batas Cakupan</h4>
   <p>Angka biaya bersifat ilustratif; harga aktual mengikuti kota dan merek SNI.</p>
   <h4>Keterkaitan</h4>
@@ -2168,18 +2168,18 @@
   </details>
   <details>
   <summary><h3>D. Menyusun catatan perbedaan material terpasang (as-built drawing)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memperbarui denah jika posisi sakelar atau stopkontak bergeser saat pengerjaan konstruksi. Acuan utama: Praktik Estimasi Instalasi (BoQ, RAB, As-Built) & Panduan Ditjen Gatrik ESDM.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Memperbarui denah jika posisi sakelar atau stopkontak bergeser saat pengerjaan konstruksi. Acuan utama: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memperbarui denah jika posisi sakelar atau stopkontak bergeser saat pengerjaan konstruksi.</p>
   <h4>Poin bahasan</h4>
-  <p>Pencatatan letak aktual jalur pipa tanam di balik dinding serta penomoran grup MCB terbaru. Sumber: Praktik Estimasi Instalasi (BoQ, RAB, As-Built) & Panduan Ditjen Gatrik ESDM.</p>
+  <p>Pencatatan letak aktual jalur pipa tanam di balik dinding serta penomoran grup MCB terbaru. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>As-built = gambar rekaman kondisi akhir yang benar-benar terpasang.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Foto jalur pipa tanam di setiap dinding sebelum ditutup adukan semen sebagai arsip visual rumah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Arsip 12 foto jalur pipa sebelum plester memudahkan pemilik mengetahui letak pipa vertikal saat memasang rak dinding 3 tahun kemudian. Latihan 19.D: Susun format entri rekaman lapangan untuk 3 titik berbeda (ruang, jenis komponen, kode grup MCB, dan jarak dari sudut dinding) agar mudah dilacak saat pemeliharaan.</p>
+  <p>Contoh: Arsip 12 foto jalur pipa sebelum plester memudahkan pemilik mengetahui letak pipa vertikal saat memasang rak dinding 3 tahun kemudian. Latihan 19.D: Sebutkan 3 titik penting yang wajib difoto sebelum plesteran dinding ditutup agar memudahkan pemilik saat mengebor dinding untuk rak atau TV 5 tahun kemudian.</p>
   <h4>Batas Cakupan</h4>
   <p>Dokumentasi sederhana namun berdampak jangka panjang.</p>
   <h4>Keterkaitan</h4>
@@ -2189,18 +2189,18 @@
   </details>
   <details>
   <summary><h3>E. Seleksi mutu produk di toko: ciri barang SNI asli vs tiruan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghindari peredaran aksesori listrik palsu yang mudah meleleh atau berbahan kuningan tipis. Acuan utama: Praktik Estimasi Instalasi (BoQ, RAB, As-Built) & Panduan Ditjen Gatrik ESDM.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghindari peredaran aksesori listrik palsu yang mudah meleleh atau berbahan kuningan tipis. Acuan utama: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghindari peredaran aksesori listrik palsu yang mudah meleleh atau berbahan kuningan tipis.</p>
   <h4>Poin bahasan</h4>
-  <p>Cek cetakan embos SNI dan nomor LSPro, bobot produk, kerapian ulir tembaga/kuningan, dan kelengkapan brosur spesifikasi. Sumber: Praktik Estimasi Instalasi (BoQ, RAB, As-Built) & Panduan Ditjen Gatrik ESDM.</p>
+  <p>Cek cetakan embos SNI dan nomor LSPro, bobot produk, kerapian ulir tembaga/kuningan, dan kelengkapan brosur spesifikasi. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pastikan label resmi 16 A 250 V~ (stopkontak) atau 10 AX 250 V~ (sakelar) tercetak permanen bukan stiker lepas.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Beli dari distributor resmi merek terdaftar SNI; bandingkan ketebalan pelat kontak internal jika ragu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kotak kontak asli SNI IEC 60884-1 memiliki pelat kontak tembaga/kuningan tebal yang tidak berubah bentuk setelah 10 kali uji tancap-cabut steker. Latihan 19.E: Periksa daftar 3 item spesifikasi (kode standar, rating arus/tegangan, dan tanda sertifikasi) dan jelaskan alasan satu item non-standar harus ditolak saat serah terima.</p>
+  <p>Contoh: Kotak kontak asli SNI IEC 60884-1 memiliki pelat kontak tembaga/kuningan tebal yang tidak berubah bentuk setelah 10 kali uji tancap-cabut steker. Latihan 19.E: Susun 3 kriteria penerimaan fisik kotak kontak saat barang tiba di lokasi proyek untuk membedakan produk asli SNI IEC 60884-1 dari tiruan tipis.</p>
   <h4>Batas Cakupan</h4>
   <p>Edukasi pembelian aman konsumen.</p>
   <h4>Keterkaitan</h4>
@@ -2226,7 +2226,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Matikan beban, ukur L-N pada stopkontak sebelumnya yang masih menyala, lalu buka T-doos atau stopkontak mati untuk cek kawat putus/lepas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada deretan 5 stopkontak, jika titik 1–2 hidup dan 3–5 mati, maka lokasi kerusakan hampir pasti berada di terminal keluar titik 2 atau terminal masuk titik 3. Latihan 20.A: Susun urutan diagnosis 3 langkah (alat ukur yang dipakai, titik uji pertama, dan kriteria lulus/gagal) untuk memastikan akar gangguan sebelum mengganti komponen.</p>
+  <p>Contoh: Pada deretan 5 stopkontak, jika titik 1–2 hidup dan 3–5 mati, maka lokasi kerusakan hampir pasti berada di terminal keluar titik 2 atau terminal masuk titik 3. Latihan 20.A: Pada deretan 6 stopkontak yang dirangkai paralel, titik 1–3 normal sedangkan titik 4–6 mati total; persempit 2 titik sambungan paling mungkin sebagai sumber putusnya jalur.</p>
   <h4>Batas Cakupan</h4>
   <p>Pastikan prosedur aman dan isolasi sebelum menyentuh bagian bertegangan.</p>
   <h4>Keterkaitan</h4>
@@ -2247,7 +2247,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ganti sementara bohlam yang berkedip ke fitting lain yang normal untuk mengisolasi apakah masalah di bohlam atau di instalasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila tegangan terukur di terminal fitting goyang antara 185–228 V saat lampu berkedip, artinya terdapat kontak longgar di sakelar atau sambungan T-doos. Latihan 20.B: Susun urutan diagnosis 3 langkah (alat ukur yang dipakai, titik uji pertama, dan kriteria lulus/gagal) untuk memastikan akar gangguan sebelum mengganti komponen.</p>
+  <p>Contoh: Bila tegangan terukur di terminal fitting goyang antara 185–228 V saat lampu berkedip, artinya terdapat kontak longgar di sakelar atau sambungan T-doos. Latihan 20.B: Lampu plafon ruang tamu berkedip dan multimeter di terminal fitting naik-turun antara 190–229 V; urutkan 3 langkah pemeriksaan dari titik paling aman hingga kotak sambung.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kedipan akibat dimmer elektronik tidak kompatibel.</p>
   <h4>Keterkaitan</h4>
@@ -2268,7 +2268,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan sakelar benar memutus fase (L); jika kabel traveler sangat panjang menyebabkan induksi, pertimbangkan pemasangan kapasitor snubber resmi sesuai standar atau ganti tipe sakelar tanpa lampu indikator seri.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada rangkaian sakelar yang tidak sengaja memutus netral, bohlam LED 9 W masih menerima potensial fase terus-menerus sehingga berpotensi menyala redup di ruangan gelap. Latihan 20.C: Susun urutan diagnosis 3 langkah (alat ukur yang dipakai, titik uji pertama, dan kriteria lulus/gagal) untuk memastikan akar gangguan sebelum mengganti komponen.</p>
+  <p>Contoh: Pada rangkaian sakelar yang tidak sengaja memutus netral, bohlam LED 9 W masih menerima potensial fase terus-menerus sehingga berpotensi menyala redup di ruangan gelap. Latihan 20.C: Sebuah bohlam LED 7 W tetap menyala redup (ghosting) meski sakelar sudah diposisikan OFF; jelaskan penyebab utama di jalur netral/fase dan metode verifikasi dengan tespen.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada bohlam LED tertentu; bukan kerusakan fatal selama polaritas sudah diperbaiki.</p>
   <h4>Keterkaitan</h4>
@@ -2289,7 +2289,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Matikan seluruh sakelar lampu dan cabut semua steker pada grup RCD tersebut, naikkan RCD, lalu aktifkan satu per satu hingga titik penyebab ditemukan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika RCD trip tepat saat sakelar lampu teras dinyalakan usai hujan deras, kemungkinan besar air masuk ke rumah lampu luar dan menjembatani fase ke bodi logam/arde. Latihan 20.D: Susun urutan diagnosis 3 langkah (alat ukur yang dipakai, titik uji pertama, dan kriteria lulus/gagal) untuk memastikan akar gangguan sebelum mengganti komponen.</p>
+  <p>Contoh: Jika RCD trip tepat saat sakelar lampu teras dinyalakan usai hujan deras, kemungkinan besar air masuk ke rumah lampu luar dan menjembatani fase ke bodi logam/arde. Latihan 20.D: RCD utama langsung trip hanya saat lampu teras depan dinyalakan setelah hujan lebat; sebutkan 2 bagian fisik pada fitting atau konduit luar yang paling pertama harus dikeringkan dan diperiksa.</p>
   <h4>Batas Cakupan</h4>
   <p>Jangan pernah mem-bypass RCD sebagai 'solusi'.</p>
   <h4>Keterkaitan</h4>
@@ -2310,7 +2310,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Matikan MCB, lepas kedua sakelar tukar, cari dua urat kabel yang terhubung ujung ke ujung (traveler) memakai ohmmeter, lalu pasang ke L1 dan L2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika sakelar 1 menukar kabel COM dan L1 secara tidak sengaja, lampu hanya menyala saat sakelar 2 berada di posisi tertentu dan mati permanen di posisi sebaliknya. Latihan 20.E: Susun urutan diagnosis 3 langkah (alat ukur yang dipakai, titik uji pertama, dan kriteria lulus/gagal) untuk memastikan akar gangguan sebelum mengganti komponen.</p>
+  <p>Contoh: Jika sakelar 1 menukar kabel COM dan L1 secara tidak sengaja, lampu hanya menyala saat sakelar 2 berada di posisi tertentu dan mati permanen di posisi sebaliknya. Latihan 20.E: Dua sakelar tukar hanya bisa menghidupkan lampu jika salah satu tombol berada di posisi bawah; simpulkan pasangan kabel mana yang tertukar pada terminal COM dan L1/L2.</p>
   <h4>Batas Cakupan</h4>
   <p>Lakukan uji kontinuitas hanya dalam kondisi instalasi padam total.</p>
   <h4>Keterkaitan</h4>
@@ -2336,7 +2336,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Catat tanggal uji tombol RCD dan pembersihan debu pada pintu dalam PHB sebagai pengingat rutin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menekan tombol T pada RCD setiap 3 bulan sekali (4 kali setahun) hanya memerlukan waktu 10 detik namun memastikan pegas mekanis tidak macet akibat debu. Latihan 21.A: Tetapkan prioritas tindakan dan jadwal inspeksi tahunan berdasarkan kondisi komponen pada contoh agar memenuhi standar keselamatan PUIL 2011.</p>
+  <p>Contoh: Menekan tombol T pada RCD setiap 3 bulan sekali (4 kali setahun) hanya memerlukan waktu 10 detik namun memastikan pegas mekanis tidak macet akibat debu. Latihan 21.A: Hitung berapa kali tombol uji (T) pada RCD perlu ditekan dalam kurun 2 tahun jika jadwal pengujian berkala dilakukan tiap 3 bulan sekali, dan jelaskan tindakan jika tuas gagal turun.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk rumah tinggal berpenghuni.</p>
   <h4>Keterkaitan</h4>
@@ -2357,7 +2357,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prioritaskan penggantian jalur stopkontak dapur dan kamar mandi ke kabel 2,5 mm² lengkap dengan arde dan RCD terlebih dahulu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah rumah tahun 1995 yang hanya memiliki 1 grup MCB 10 A tanpa arde kini menanggung tambahan beban modern 2.800 W (12,17 A) sehingga sangat mendesak untuk diremajakan. Latihan 21.B: Terapkan prosedur Prioritaskan penggantian jalur stopkontak dapur dan kamar mandi ke kabel 2,5 mm² lengkap dengan arde dan RCD terlebih dahulu pada kasus modifikasi dengan menambah 1 beban/titik setara dan verifikasi kesesuaiannya terhadap notasi Umur pakai ekonomis isolasi kabel PVC rumah tangga umumnya berkisar 20–30 tahun tergantung suhu kerja..</p>
+  <p>Contoh: Sebuah rumah tahun 1995 yang hanya memiliki 1 grup MCB 10 A tanpa arde kini menanggung tambahan beban modern 2.800 W (12,17 A) sehingga sangat mendesak untuk diremajakan. Latihan 21.B: Rumah lama berdaya 1 grup MCB 10 A tanpa kabel arde kini ditambah beban peralatan dapur 2.500 W (230 V); hitung arus beban barunya dan jelaskan urgensi pemecahan grup MCB.</p>
   <h4>Batas Cakupan</h4>
   <p>Evaluasi dilakukan bertahap atau menyeluruh sesuai kondisi dinding.</p>
   <h4>Keterkaitan</h4>
@@ -2378,7 +2378,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek ruang kosong pipa konduit eksisting dengan fish tape; jika pipa tersumbat, gunakan trunking PVC permukaan yang rapi untuk menarik kabel PE tambahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika pipa 20 mm lama berisi 2 urat NYA 2,5 mm² (fill factor 9,5%), masih sangat lega menambah 1 urat kabel PE 2,5 mm² (fill factor naik menjadi 14,3%). Latihan 21.C: Tetapkan prioritas tindakan dan jadwal inspeksi tahunan berdasarkan kondisi komponen pada contoh agar memenuhi standar keselamatan PUIL 2011.</p>
+  <p>Contoh: Jika pipa 20 mm lama berisi 2 urat NYA 2,5 mm² (fill factor 9,5%), masih sangat lega menambah 1 urat kabel PE 2,5 mm² (fill factor naik menjadi 14,3%). Latihan 21.C: Pipa konduit lama 20 mm (luas dalam 213,8 mm²) berisi 2 kabel NYA 2,5 mm²; hitung fill factor baru setelah ditambahkan 1 urat kabel PE 2,5 mm² (luas per urat ±10,18 mm²).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak diizinkan melakukan jumper lokal N ke PE.</p>
   <h4>Keterkaitan</h4>
@@ -2399,7 +2399,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Saat merenovasi total, gunakan inbow doos dalam 50 mm agar nanti bila diperlukan penambahan modul tidak perlu membobok ulang tembok.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Penambahan 1 urat kabel netral biru 1,5 mm² di dalam pipa sakelar tunggal hanya menambah sekitar 7 mm² luas penampang kabel dan siap digunakan di masa depan. Latihan 21.D: Tetapkan prioritas tindakan dan jadwal inspeksi tahunan berdasarkan kondisi komponen pada contoh agar memenuhi standar keselamatan PUIL 2011.</p>
+  <p>Contoh: Penambahan 1 urat kabel netral biru 1,5 mm² di dalam pipa sakelar tunggal hanya menambah sekitar 7 mm² luas penampang kabel dan siap digunakan di masa depan. Latihan 21.D: Hitung luas penampang tambahan (mm²) saat 1 urat kabel netral biru 1,5 mm² (diameter luar ±3,0 mm) ditarik masuk ke dalam pipa sakelar untuk persiapan perangkat masa depan.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas konfigurasi jaringan, protokol nirkabel, atau pemrograman smart switch (Buku 15).</p>
   <h4>Keterkaitan</h4>
@@ -2420,7 +2420,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lakukan tinjauan final bersama pemilik rumah sambil mempraktikkan cara mematikan MCB saat darurat dan menguji tombol RCD.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dari total 111 standar pemeriksaan dan poin teknis buku ini, satu saja pelanggaran kritis (misalnya ulir luar fitting bertegangan fase) wajib ditunda serah terimanya hingga tuntas. Latihan 21.E: Periksa daftar 3 item spesifikasi (kode standar, rating arus/tegangan, dan tanda sertifikasi) dan jelaskan alasan satu item non-standar harus ditolak saat serah terima.</p>
+  <p>Contoh: Dari total 111 standar pemeriksaan dan poin teknis buku ini, satu saja pelanggaran kritis (misalnya ulir luar fitting bertegangan fase) wajib ditunda serah terimanya hingga tuntas. Latihan 21.E: Dalam pemeriksaan serah terima 1 rumah, semua titik berfungsi tetapi 1 fitting E27 memiliki ulir samping bertegangan fase; tentukan putusan lulus/tidak lulus dan alasannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Penutup komprehensif untuk seluruh rangkaian Buku 09.</p>
   <h4>Keterkaitan</h4>
@@ -2441,7 +2441,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cetak satu halaman ringkasan nilai kunci ini dan laminating untuk ditempel di dekat lemari peralatan atau PHB rumah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan mengacu lembar kunci, verifikasi cepat satu kamar (1,5 mm² lampu, 2,5 mm² stopkontak, 1,25 m tinggi, 230 V polaritas benar, R_insulasi ≥ 1 MΩ) selesai dalam 5 menit. Latihan 21.F: Periksa daftar 3 item spesifikasi (kode standar, rating arus/tegangan, dan tanda sertifikasi) dan jelaskan alasan satu item non-standar harus ditolak saat serah terima.</p>
+  <p>Contoh: Dengan mengacu lembar kunci, verifikasi cepat satu kamar (1,5 mm² lampu, 2,5 mm² stopkontak, 1,25 m tinggi, 230 V polaritas benar, R_insulasi ≥ 1 MΩ) selesai dalam 5 menit. Latihan 21.F: Terapkan lembar periksa cepat pada 1 ruang kantor kecil (kabel lampu 1,5 mm², stopkontak 2,5 mm², tinggi sakelar 1,35 m, polaritas benar, RCD trip 25 mA) dan simpulkan status kelayakannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Merupakan sintesis rujukan praktis dari standar resmi yang tercantum di awal dokumen.</p>
   <h4>Keterkaitan</h4>
