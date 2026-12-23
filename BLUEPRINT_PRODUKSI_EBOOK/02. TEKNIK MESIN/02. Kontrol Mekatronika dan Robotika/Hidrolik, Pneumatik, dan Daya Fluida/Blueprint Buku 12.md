@@ -26,7 +26,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan fokus bahaya utama antara sistem hidrolik bertekanan tinggi dan sistem pneumatik kompresibel.</p>
   <h4>Poin bahasan</h4><p>ISO 4413:2010 menetapkan aturan umum dan syarat keselamatan bagi mesin yang memakai daya hidrolik, termasuk bahaya semburan cairan bertekanan tinggi dan panas oli. ISO 4414:2010 mengatur sistem pneumatik dengan penekanan pada ekspansi energi udara tersimpan dan kebisingan buang.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kedua standar berlaku sebagai standar keselamatan tipe B2/C untuk perancangan, perakitan, dan modifikasi sistem daya fluida (ISO 4413:2010; ISO 4414:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kedua standar berlaku sebagai standar keselamatan tipe B2/C untuk perancangan, perakitan, dan modifikasi sistem daya fluida (ISO 4413:2010; ISO 4414:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Fokus bahaya: Hidrolik = injeksi kulit &amp; kebakaran oli; Pneumatik = gerak cambuk selang &amp; ekspansi gas.</p>
   <h4>Contoh &amp; latihan</h4><p>Sebuah mesin press hibrida yang memakai unit daya 180 bar dan penjepit udara 6 bar wajib diaudit terhadap ISO 4413:2010 untuk sisi oli serta ISO 4414:2010 untuk sisi udara. Latihan: sebutkan dua bahaya spesifik yang tidak ada pada pneumatik tetapi kritis pada hidrolik.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada penerapan operasional dan rincian standar; pengantar awal ada di Buku 01.</p>
@@ -39,7 +39,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan hierarki mitigasi bahaya: desain inheren aman, pelindung teknis, dan informasi penggunaan.</p>
   <h4>Poin bahasan</h4><p>Standar keselamatan menuntut risiko dihilangkan sejak pemilihan komponen (misalnya memilih selang berating tekanan cukup dan membatasi tekanan relief). Jika bahaya belum hilang, tambahkan pelindung fisik dan katup isolasi, baru terakhir label peringatan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Metode tiga langkah ISO 12100 dirujuk langsung oleh klausul persyaratan keselamatan ISO 4413:2010 dan ISO 4414:2010.</p>
+  <h4>Definisi &amp; notasi</h4><p>Metode tiga langkah ISO 12100 dirujuk langsung oleh klausul persyaratan keselamatan ISO 4413:2010 dan ISO 4414:2010 (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutan prioritas: 1. Desain inheren aman → 2. Safeguard teknis → 3. Informasi/label/SOP.</p>
   <h4>Contoh &amp; latihan</h4><p>Menempelkan stiker &#x27;Awas Selang Panas&#x27; saja tidak cukup bila selang bertekanan 200 bar bisa dipasang di dekat wajah operator; solusi utama adalah memindahkan rute atau memasang sleeve pelindung. Latihan: berikan contoh penerapan ketiga langkah untuk risiko ledakan tangki akumulator.</p>
   <h4>Batas Cakupan</h4><p>Penerapan praktis tingkat rekayasa daya fluida; penilaian risiko formal pabrik dibahas di K3.</p>
@@ -65,7 +65,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi skenario berbahaya ketika listrik padam, selang pecah, atau tekanan turun mendadak.</p>
   <h4>Poin bahasan</h4><p>Ketika pasokan listrik atau tekanan udara terputus tiba-tiba, beban vertikal dapat jatuh karena gravitasi sementara katup bistabil dapat menahan energi sisa di sisi lain. Perancangan wajib menentukan kondisi aman (fail-safe state) setiap aktuator.</p>
-  <h4>Definisi &amp; notasi</h4><p>ISO 4413:2010 dan ISO 4414:2010 mewajibkan hilangnya atau pulihnya energi tidak menimbulkan bahaya gerak tak terkendali.</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO 4413:2010 dan ISO 4414:2010 mewajibkan hilangnya atau pulihnya energi tidak menimbulkan bahaya gerak tak terkendali (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Analisis wajib: periksa perilaku setiap silinder pada 3 kejadian: daya putus, tekanan turun, dan daya pulih.</p>
   <h4>Contoh &amp; latihan</h4><p>Silinder angkat cetakan vertikal 250 kg dilengkapi pilot-operated check valve atau rem mekanis sehingga cetakan tidak meluncur turun saat listrik pabrik padam. Latihan: sebutkan dampak bahaya bila katup 5/2 monostabil dipakai tanpa analisis posisi aman saat listrik mati.</p>
   <h4>Batas Cakupan</h4><p>Analisis fungsional komponen pengaman dasar; perhitungan SIL/PL ISO 13849-1:2023 ada di Buku 22.</p>
@@ -78,7 +78,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun kelengkapan diagram skematik, pelabelan batas tekanan, dan instruksi perawatan sesuai standar.</p>
   <h4>Poin bahasan</h4><p>Setiap unit daya fluida wajib memiliki diagram sirkuit lengkap yang diperbarui sesuai instalasi fisik (as-built), daftar komponen bersertifikat, penandaan titik isolasi energi, dan batas tekanan operasi maksimum pada pelat nama mesin.</p>
-  <h4>Definisi &amp; notasi</h4><p>ISO 4413:2010 dan ISO 4414:2010 mensyaratkan penandaan permanen untuk nilai tekanan maksimum dan arah putar pompa.</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO 4413:2010 dan ISO 4414:2010 mensyaratkan penandaan permanen untuk nilai tekanan maksimum dan arah putar pompa (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Isi label wajib unit daya: Tekanan kerja nominal, Tekanan relief maks, Jenis fluida/viskositas, Tahun uji bejana.</p>
   <h4>Contoh &amp; latihan</h4><p>Penandaan &#x27;MAX 180 BAR — ISO VG 46&#x27; yang dicetak tahan minyak mencegah teknisi mengisi oli roda gigi kental yang bisa merusak pompa piston. Latihan: sebutkan tiga risiko bila pelat batas tekanan tangki udara hilang.</p>
   <h4>Batas Cakupan</h4><p>Standar administrasi teknis unit mesin.</p>
@@ -109,7 +109,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bahaya spesifik akumulator bladder/piston berisi gas nitrogen dan prosedur pengosongan aman.</p>
   <h4>Poin bahasan</h4><p>Akumulator hidrolik menyimpan oli bertekanan tinggi menggunakan bantalan gas nitrogen. Bila saluran pembuang (bleed valve) tidak dibuka setelah pompa mati, akumulator tetap siap melontarkan aliran oli berbahaya meskipun unit daya tidak berdengung.</p>
-  <h4>Definisi &amp; notasi</h4><p>ISO 4413:2010 mewajibkan alat pelepas tekanan otomatis atau manual yang aman serta penandaan &#x27;Hanya isi Nitrogen&#x27; pada akumulator.</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO 4413:2010 mewajibkan alat pelepas tekanan otomatis atau manual yang aman serta penandaan &#x27;Hanya isi Nitrogen&#x27; pada akumulator (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan mutlak: dilarang mengisi akumulator dengan udara terkompresi atau oksigen (risiko ledakan diesel).</p>
   <h4>Contoh &amp; latihan</h4><p>Mencampur oksigen murni atau udara bertekanan dengan kabut oli hidrolik di dalam akumulator dapat memicu ledakan spontan saat tekanan naik cepat. Latihan: sebutkan mengapa katup pembuang akumulator harus dicek lewat manometer lokal sebelum membongkar selang.</p>
   <h4>Batas Cakupan</h4><p>Keselamatan operasional akumulator; pemilihan ukuran kapasitas akumulator ada di buku hidrolik.</p>
@@ -122,7 +122,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali bahaya pecahnya tangki udara akibat korosi dalam dan katup pengaman (safety relief) macet.</p>
   <h4>Poin bahasan</h4><p>Kondensat air di dasar tangki receiver memicu korosi dinding baja dari dalam yang tidak terlihat mata. Selain itu, bila safety relief valve macet tertutup karena karat, kenaikan tekanan berlebih dapat menyebabkan tangki meledak hebat.</p>
-  <h4>Definisi &amp; notasi</h4><p>ISO 4414:2010 mensyaratkan relief valve pengaman bersegel dengan kapasitas buang melebihi aliran maksimum kompresor.</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO 4414:2010 mensyaratkan relief valve pengaman bersegel dengan kapasitas buang melebihi aliran maksimum kompresor (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pemeriksaan rutin: tarik tuas uji relief valve berkala dan pastikan drain kondensat otomatis aktif.</p>
   <h4>Contoh &amp; latihan</h4><p>Tangki 500 L bertekanan 8 bar yang kehilangan 2 mm ketebalan dinding akibat karat bawah berisiko gagal getas saat uji beban puncak. Latihan: sebutkan dua tanda awal adanya korosi internal parah pada tangki udara.</p>
   <h4>Batas Cakupan</h4><p>Pengelolaan keselamatan operasional receiver; uji hidrostatik resmi dilakukan inspektur berlisensi.</p>
@@ -135,7 +135,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengamankan beban angkat vertikal dan silinder berpegas kuat agar tidak jatuh atau memantul saat tekanan dibuang.</p>
   <h4>Poin bahasan</h4><p>Sebelum melepas selang silinder vertikal atau membuka cetakan berat, beban wajib diturunkan ke landasan bawah atau ditopang menggunakan balok pengaman mekanis (safety block/pin). Energi pegas silinder kerja tunggal juga harus dibebaskan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Penopang mekanis fisik menahan beban gravitasi secara independen dari integritas seal atau katup (ISO 4413:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penopang mekanis fisik menahan beban gravitasi secara independen dari integritas seal atau katup (ISO 4413:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah aman: Turunkan beban ke posisi energi terendah → Pasang pin/balok pengaman → Baru buang tekanan fluida.</p>
   <h4>Contoh &amp; latihan</h4><p>Saat mengganti seal silinder tekan atas bermassa 800 kg, teknisi memasang dua balok baja berkapasitas beban 2 ton di bawah meja press sebelum melepas selang. Latihan: mengapa membuang tekanan dulu sebelum mengganjal beban sangat berbahaya?</p>
   <h4>Batas Cakupan</h4><p>Mitigasi bahaya gravitasi saat perawatan mesin.</p>
@@ -148,7 +148,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendeteksi kantong tekanan sisa di antara katup 5/3 closed center, check valve, dan silinder kerja.</p>
   <h4>Poin bahasan</h4><p>Membuang tekanan di manifold sumber tidak selalu mengosongkan udara atau oli di antara port katup tertutup dan silinder. Kantong fluida terperangkap inilah yang paling sering menyemburkan oli ke wajah teknisi saat fitting mulai diputar kendur.</p>
-  <h4>Definisi &amp; notasi</h4><p>Verifikasi energi nol wajib dilakukan melalui pembacaan manometer lokal tepat di cabang yang akan dibuka (ISO 4414:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi energi nol wajib dilakukan melalui pembacaan manometer lokal tepat di cabang yang akan dibuka (ISO 4414:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Teknik buka fitting aman: tutupi mur dengan kain tebal, kendurkan setengah putaran perlahan untuk memeriksa desis sisa.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada unit press yang memakai PO check valve, jalur sumber sudah 0 bar tetapi sisi belakang silinder masih menyimpan 120 bar oli. Latihan: sebutkan dua cara memastikan sisi terkunci benar-benar kosong sebelum dibongkar.</p>
   <h4>Batas Cakupan</h4><p>Keselamatan pembongkaran komponen harian.</p>
@@ -166,7 +166,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami standar internasional penghentian dan isolasi mesin agar tidak aktif kembali selama perawatan.</p>
   <h4>Poin bahasan</h4><p>ISO 14118:2017 menjelaskan langkah teknis dan manajerial guna mencegah mesin menyala secara tidak sengaja saat teknisi berada di zona bahaya. Pemutusan daya hanya aman apabila diikuti pembuangan energi sisa dan penguncian fisik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Standar EN ISO 14118:2018 (adopsi identik ISO 14118:2017) berlaku untuk mencegah start-up tak terduga dari listrik, hidrolik, maupun pneumatik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Standar EN ISO 14118:2018 (adopsi identik ISO 14118:2017) berlaku untuk mencegah start-up tak terduga dari listrik, hidrolik, maupun pneumatik (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tiga syarat utama ISO 14118:2017: 1. Isolasi suplai; 2. Disipasi energi sisa; 3. Penguncian/pengamanan agar tak dapat diaktifkan kembali.</p>
   <h4>Contoh &amp; latihan</h4><p>Katup isolasi bola (ball valve) tipe lockable 3/2 di hulu FRL memenuhi syarat isolasi sekaligus pembuangan udara sisa ke atmosfer. Latihan: mengapa katup 2/2 biasa tidak memenuhi syarat penuh ISO 14118:2017 untuk pneumatik?</p>
   <h4>Batas Cakupan</h4><p>Penerapan prinsip isolasi tingkat daya fluida; pengembangan SOP LOTO perusahaan lengkap ada di rumpun K3.</p>
@@ -192,7 +192,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memasang ball valve 3/2 berkunci untuk pneumatik dan blok isolator akumulator untuk hidrolik.</p>
   <h4>Poin bahasan</h4><p>Katup isolasi pneumatik ideal berbentuk ball valve 3/2 dengan lubang gembok yang saat posisi OFF sekaligus membuang udara hilir lewat muffler buang. Di sisi hidrolik, blok isolasi otomatis atau manual membuka jalur oli dari akumulator ke tangki (tank).</p>
-  <h4>Definisi &amp; notasi</h4><p>ISO 4414:2010 menuntut perangkat isolasi udara mudah dijangkau, jelas terlihat status buka-tutupnya, dan dapat dikunci posisi tertutup.</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO 4414:2010 menuntut perangkat isolasi udara mudah dijangkau, jelas terlihat status buka-tutupnya, dan dapat dikunci posisi tertutup (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Posisi aman: handle tegak lurus pipa (OFF/Buang), dipasang gembok personal pada braket pengunci.</p>
   <h4>Contoh &amp; latihan</h4><p>Mengganti keran gerbang lama yang tidak punya lubang gembok dengan ball valve 3/2 lockable memangkas waktu persiapan servis dari 10 menit menjadi 1 menit. Latihan: jelaskan perbedaan status handle terbuka dan tertutup pada valve isolasi standar.</p>
   <h4>Batas Cakupan</h4><p>Pemilihan perangkat keras isolasi dasar.</p>
@@ -218,7 +218,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan area kerja bersih dari peralatan dan personel sebelum melepas gembok dan mengembalikan tekanan kerja.</p>
   <h4>Poin bahasan</h4><p>Sebelum melepas gembok, periksa semua pelindung mesin sudah terpasang kembali, tidak ada kunci inggris tertinggal di jalur silinder, dan seluruh teknisi sudah keluar dari zona bahaya. Pengisian udara atau oli dimulai secara perlahan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Restorasi energi bertahap memakai soft-start valve pneumatik atau relief minimum hidrolik mencegah benturan awal (ISO 4413:2010; ISO 4414:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Restorasi energi bertahap memakai soft-start valve pneumatik atau relief minimum hidrolik mencegah benturan awal (ISO 4413:2010; ISO 4414:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutan rilis: Cek area &amp; alat → Pasang guard → Lepas gembok pribadi → Buka katup perlahan → Pantau tekanan &amp; bocor.</p>
   <h4>Contoh &amp; latihan</h4><p>Ketika sistem hidrolik baru diisi kembali setelah penggantian selang, pompa dijalankan tanpa beban (relief rendah) untuk membuang udara terjebak sebelum tekanan kerja 150 bar dipasang penuh. Latihan: mengapa masing-masing teknisi wajib memasang dan melepas gemboknya sendiri pada kerja tim?</p>
   <h4>Batas Cakupan</h4><p>Prosedur penutupan isolasi dasar.</p>
@@ -231,7 +231,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengatur pengamanan energi fluida ketika beberapa teknisi dari divisi berbeda bekerja bersama pada satu mesin.</p>
   <h4>Poin bahasan</h4><p>Ketika tim mekanik, listrik, dan hidrolik bekerja serentak pada satu unit press besar, setiap personel tetap wajib memasang gembok pribadinya. Semua kunci gembok titik isolasi utama disimpan dalam satu kotak terkunci bersama (group lockbox).</p>
-  <h4>Definisi &amp; notasi</h4><p>Prinsip satu orang satu gembok menjamin energi tidak dapat dipulihkan sebelum seluruh personel selesai (ISO 14118:2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip satu orang satu gembok menjamin energi tidak dapat dipulihkan sebelum seluruh personel selesai (ISO 14118:2017; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Alur group lockout: Isolasi utama dikunci → Kunci dimasukkan ke lockbox → Tiap teknisi memasang gembok pribadi di lockbox.</p>
   <h4>Contoh &amp; latihan</h4><p>Saat teknisi hidrolik selesai terlebih dahulu dan melepas gemboknya, katup isolasi tetap terkunci aman karena gembok teknisi listrik masih menempel di kotak bersama. Latihan: mengapa prosedur ini tidak boleh digantikan oleh satu mandor saja yang memegang gembok?</p>
   <h4>Batas Cakupan</h4><p>Koordinasi teknis dasar tim servis; SOP K3 group lockout perusahaan lengkap ada di rumpun K3.</p>
@@ -249,7 +249,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali akar penyebab kerusakan selang seperti abrasi gesek, radius tekuk sempit, panas berlebih, dan penuaan.</p>
   <h4>Poin bahasan</h4><p>Mayoritas kegagalan selang bukan akibat cacat pabrik melainkan pemasangan yang salah: selang bergesekan dengan tepi tajam rangka mesin, terpelintir saat dikencangkan, ditekuk melebihi radius minimum, atau melebihi batas temperatur fluida.</p>
-  <h4>Definisi &amp; notasi</h4><p>Standar instalasi ISO 4413:2010 melarang selang terpelintir (torsional twist) saat diberi tekanan kerja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Standar instalasi ISO 4413:2010 melarang selang terpelintir (torsional twist) saat diberi tekanan kerja (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan umur pakai umum: periksa berkala setiap 6 bulan; pertimbangkan ganti preventif tiap 4–6 tahun pada aplikasi berat.</p>
   <h4>Contoh &amp; latihan</h4><p>Selang hidrolik bertekuk tajam di dekat ferrule cepat mengalami kelelahan kawat baja penguat (wire braid) sehingga pecah tepat 2 cm dari sambungan. Latihan: sebutkan dampak membiarkan selang tekanan tinggi terus bergesekan dengan pelat baja bergetar.</p>
   <h4>Batas Cakupan</h4><p>Inspeksi dan pencegahan kegagalan mekanis selang.</p>
@@ -262,7 +262,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengamankan sambungan selang udara dan oli besar agar tidak melesat liar saat fitting terlepas.</p>
   <h4>Poin bahasan</h4><p>Ketika selang bertekanan terlepas dari sambungan, gaya reaksi semburan fluida mendorong ujung selang bergerak liar berkecepatan sangat tinggi (efek cambuk) yang sanggup mematahkan tulang atau memecahkan kaca.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gaya reaksi semburan awal mendekati F_reaksi ≈ p · A_selang (untuk aliran bebas bisa melampaui gaya statis) (Esposito, 2014).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya reaksi semburan awal mendekati F_reaksi ≈ p · A_selang (untuk aliran bebas bisa melampaui gaya statis; Esposito, 2014).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada selang ID 25 mm bertekanan 7 bar, gaya dorong ujung lepas mencapai sekitar 344 N dan berayun tak terkendali.</p>
   <h4>Contoh &amp; latihan</h4><p>Selang udara utama berdiameter 1 inci antar manifold wajib dipasang kabel penahan whip-check baja atau rantai pengaman yang ditambatkan ke rangka kokoh. Latihan: sebutkan bahaya whip-check yang dipasang kendur melampaui panjang selang.</p>
   <h4>Batas Cakupan</h4><p>Mitigasi mekanis sambungan bertekanan.</p>
@@ -275,7 +275,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih sarung pelindung tahan abrasi dan peredam semburan untuk selang yang berdekatan dengan operator.</p>
   <h4>Poin bahasan</h4><p>Protective sleeve berbahan nilon tenun padat dipasang menyelubungi selang hidrolik di area dekat operator. Bila selang pecah, sleeve menahan pancaran tajam oli sehingga tekanan hilang perlahan menjadi tetesan aman alih-alih menyembur.</p>
-  <h4>Definisi &amp; notasi</h4><p>ISO 4413:2010 mewajibkan pelindung selang bila jaraknya kurang dari 1 m dari posisi operator dan berisiko pecah.</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO 4413:2010 mewajibkan pelindung selang bila jaraknya kurang dari 1 m dari posisi operator dan berisiko pecah (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jenis pelindung: spiral wrap (anti-gesek), sleeve nilon (anti-burst), fire sleeve (tahan panas).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada mesin injeksi plastik di dekat posisi tangan operator, selang cetakan 140 bar dibungkus sleeve nilon anti-burst dan diikat klem setiap 50 cm. Latihan: kapan pelindung spiral plastik biasa tidak memadai untuk menggantikan burst sleeve?</p>
   <h4>Batas Cakupan</h4><p>Perlindungan teknis selang sesuai standar.</p>
@@ -319,7 +319,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi penyumbang derau utama mulai dari kavitasi pompa, semburan buang udara, hingga getaran pipa.</p>
   <h4>Poin bahasan</h4><p>Pada pneumatik, penyumbang bising terbesar adalah udara buang cepat dari katup dan pistol angin pembersih (sering melampaui 95 dB(A)). Pada hidrolik, kebisingan berasal dari getaran mekanis pompa, kavitasi udara masuk, dan denyut tekanan pipa.</p>
-  <h4>Definisi &amp; notasi</h4><p>Paparan kebisingan kerja rata-rata harian 8 jam lazim dibatasi 85 dB(A) untuk mencegah gangguan pendengaran permanen (ISO 4413:2010; ISO 4414:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Paparan kebisingan kerja rata-rata harian 8 jam lazim dibatasi 85 dB(A) untuk mencegah gangguan pendengaran permanen (ISO 4413:2010; ISO 4414:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Energi suara berlipat dua setiap kenaikan 3 dB(A); pengurangan 10 dB(A) terasa separuh lebih pelan.</p>
   <h4>Contoh &amp; latihan</h4><p>Menurunkan bising buang katup dari 94 dB(A) menjadi 76 dB(A) dengan muffler menurunkan energi akustik lebih dari 60 kali lipat. Latihan: sebutkan dua gejala bunyi khas pompa hidrolik yang mengalami kavitasi.</p>
   <h4>Batas Cakupan</h4><p>Pengenalan sumber bising mesin; survei dosimetri K3 pabrik dibahas di rumpun K3.</p>
@@ -332,7 +332,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan bising pembuangan udara tanpa mencekik laju aliran balik silinder.</p>
   <h4>Poin bahasan</h4><p>Muffler sintered bronze atau polietilen memecah aliran jet udara cepat menjadi pancaran mikro yang jauh lebih tenang. Untuk pistol tiup pembersih, gunakan nosel multi-lubang bertipe air-entrainment sesuai standar keselamatan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Air-entrainment nozzle menghasilkan gaya tiup efektif dengan tekanan keluar rendah dan bising jauh di bawah 85 dB(A) (Parr, 2011).</p>
+  <h4>Definisi &amp; notasi</h4><p>Air-entrainment nozzle menghasilkan gaya tiup efektif dengan tekanan keluar rendah dan bising jauh di bawah 85 dB(A; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa kondisi muffler secara rutin: muffler yang tersumbat oli meningkatkan tekanan balik dan merusak gerak silinder.</p>
   <h4>Contoh &amp; latihan</h4><p>Mengganti pipa terbuka tiup serbuk dengan nosel keselamatan berperedam menurunkan bising dari 102 dB(A) ke 79 dB(A) sekaligus menghemat pemakaian udara. Latihan: sebutkan dampak membiarkan sumbat muffler retak terbuka.</p>
   <h4>Batas Cakupan</h4><p>Mitigasi kebisingan lokal pneumatik.</p>
@@ -358,7 +358,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menempatkan manometer, gelas ukur oli, keran drain, dan katup isolasi di ketinggian yang mudah dijangkau aman.</p>
   <h4>Poin bahasan</h4><p>Desain mesin yang ergonomis memastikan teknisi tidak perlu memanjat rangka licin atau membungkuk di bawah bagian bergerak hanya untuk membaca level oli atau menekan tombol darurat. Akses mudah juga mempercepat kepatuhan inspeksi harian.</p>
-  <h4>Definisi &amp; notasi</h4><p>ISO 4413:2010 dan ISO 4414:2010 menganjurkan penempatan titik penyetelan rutin dalam jangkauan operator berdiri normal.</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO 4413:2010 dan ISO 4414:2010 menganjurkan penempatan titik penyetelan rutin dalam jangkauan operator berdiri normal (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rentang ketinggian nyaman pembacaan &amp; operasi katup manual: sekitar 0,9 m hingga 1,6 m dari lantai kerja.</p>
   <h4>Contoh &amp; latihan</h4><p>Memindahkan gelas ukur level oli dan termometer ke sisi luar tangki setinggi 1,2 m membuat operator dapat memeriksa kondisi setiap pergantian shift dalam 5 detik. Latihan: sebutkan bahaya menempatkan ball valve isolasi LOTO tepat di atas pipa uap panas setinggi 2,5 m.</p>
   <h4>Batas Cakupan</h4><p>Ergonomi dasar peralatan daya fluida; antropometri menyeluruh dibahas di rumpun K3.</p>
@@ -441,7 +441,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan kelas partikel, titik embun, dan kandungan oli udara tekan bagi katup dan silinder industri.</p>
   <h4>Poin bahasan</h4><p>Sama seperti hidrolik, pneumatik menuntut udara kering dan bersih. Standar ISO 8573-1 mengkodekan kualitas udara dalam tiga digit [Partikel : Air : Oli]; mayoritas sistem katup pabrik umum mensyaratkan kelas 4:4:3 atau 4:4:4.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kode ISO 8573-1 memisahkan batas massa/jumlah partikel, titik embun tekanan (PDP), dan uap oli (mg/m^3) (ISO 4414:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kode ISO 8573-1 memisahkan batas massa/jumlah partikel, titik embun tekanan (PDP), dan uap oli (mg/m^3) (ISO 4414:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Digit tengah kelas 4 = PDP ≤ +3 C; kelas 3 = PDP ≤ -20 C (untuk area dingin/luar ruang).</p>
   <h4>Contoh &amp; latihan</h4><p>Ruang produksi makanan tanpa pengering membiarkan kelas air jatuh ke 7 sehingga embun menetes di lubang muffler katup 5/2. Latihan: mengapa katup presisi berudara bersih modern rusak bila dicampur udara berminyak kental dari kompresor lama?</p>
   <h4>Batas Cakupan</h4><p>Ringkasan kualitas udara operasional.</p>
@@ -485,7 +485,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali perbedaan suara, gejala, dan penyebab antara terbentuknya gelembung uap (kavitasi) dan masuknya udara luar (aerasi).</p>
   <h4>Poin bahasan</h4><p>Kavitasi terjadi saat tekanan di jalur isap pompa turun di bawah tekanan uap oli sehingga terbentuk gelembung uap yang meledak ganas saat masuk zona tekan tinggi. Aerasi terjadi bila udara luar tersedot masuk lewat klem kendor atau level oli terlalu rendah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Suara kavitasi terdengar seperti kerikil beradu di dalam logam pompa dan menggerus permukaan metal (pitting) (Esposito, 2014).</p>
+  <h4>Definisi &amp; notasi</h4><p>Suara kavitasi terdengar seperti kerikil beradu di dalam logam pompa dan menggerus permukaan metal (pitting; Esposito, 2014).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kavitasi: cek strainer isap mampet, viskositas terlalu kental, atau pipa isap terlalu sempit. Aerasi: cek oli berbusa di tangki dan seal poros pompa.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika bunyi berisik muncul hanya 5 menit saat pagi dingin lalu hilang saat oli hangat, penyebab utamanya kavitasi akibat viskositas oli dingin terlalu kental melewati strainer isap sempit. Latihan: sebutkan gejala visual pada kaca level tangki yang menandakan aerasi.</p>
   <h4>Batas Cakupan</h4><p>Diagnostik dasar gejala pompa.</p>
@@ -511,7 +511,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menambahkan pengaman otomatis pemati motor pompa bila level oli terlalu rendah atau temperatur melampaui batas.</p>
   <h4>Poin bahasan</h4><p>Sakelar level minimum (low-level float switch) mencegah pompa berjalan kering jika terjadi kebocoran selang besar. Sakelar temperatur tinggi menghentikan motor saat pendingin mati atau kotor sebelum oli teroksidasi parah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Proteksi interlock tangki menghentikan sumber energi secara dini untuk menghindari kerusakan berantai mahal (ISO 4413:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Proteksi interlock tangki menghentikan sumber energi secara dini untuk menghindari kerusakan berantai mahal (ISO 4413:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rangkaian proteksi: Level_OK AND Temp_OK wajib seri pada sirkuit pengaktifan motor pompa.</p>
   <h4>Contoh &amp; latihan</h4><p>Saat selang balik lepas di tengah malam, float switch langsung mematikan motor pompa dalam 10 s sehingga tersisa 70% oli dan pompa selamat dari rusak total. Latihan: mengapa alarm peringatan suhu sebaiknya diset 5–10 C lebih rendah daripada batas henti otomatis?</p>
   <h4>Batas Cakupan</h4><p>Proteksi perangkat keras tangki dasar.</p>
@@ -555,7 +555,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melakukan penyisiran visual seluruh jalur selang, fitting, seal batang silinder, dan mangkuk FRL.</p>
   <h4>Poin bahasan</h4><p>Cari genangan baru di bawah manifold, noda lembap minyak di sekitar batang silinder, atau bunyi desis udara sebelum mesin diberi beban penuh. Pemeriksaan singkat di bawah 2 menit mampu mencegah henti lini darurat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rembesan basah di seal batang menandakan awal keausan wiper atau seal utama yang harus dijadwalkan ganti (ISO 4413:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rembesan basah di seal batang menandakan awal keausan wiper atau seal utama yang harus dijadwalkan ganti (ISO 4413:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Area fokus: fitting pompa, selang bergerak, seal rod silinder, dan drain mangkuk filter udara.</p>
   <h4>Contoh &amp; latihan</h4><p>Ditemukannya tetesan ringan 1 tetes per 10 detik di fitting tangki saat start pagi dapat diperbaiki saat jeda istirahat sebelum menjadi kebocoran besar. Latihan: ingat aturan Bab 1 — alat bantu apa yang dipakai untuk memeriksa semburan halus bertekanan?</p>
   <h4>Batas Cakupan</h4><p>Inspeksi visual pra-operasi.</p>
@@ -581,7 +581,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan seluruh penutup pengaman terpasang, keran suplai udara terbuka mulus, dan manometer tidak rusak.</p>
   <h4>Poin bahasan</h4><p>Sebelum memulai operasi, pastikan semua pintu pengaman terkunci, tidak ada balok pengganjal tertinggal di bawah press, jarum manometer berada di nol saat sistem kosong, dan tombol E-stop dalam posisi terlepas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Inspeksi integritas fisik perangkat keselamatan memastikan tidak ada pelepasan sementara yang terlupa (ISO 4414:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Inspeksi integritas fisik perangkat keselamatan memastikan tidak ada pelepasan sementara yang terlupa (ISO 4414:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek cepat: 1. Guard tertutup; 2. E-stop siap; 3. Jarum manometer normal (tanpa cairan bocor); 4. Drain filter kering.</p>
   <h4>Contoh &amp; latihan</h4><p>Jarum manometer yang membeku di angka 3 bar saat mesin mati menandakan tabung Bourdon rusak dan harus segera diganti agar tidak menipu verifikasi nol energi. Latihan: sebutkan tiga hal yang langsung membatalkan izin start mesin pada pemeriksaan pagi.</p>
   <h4>Batas Cakupan</h4><p>Penutup pemeriksaan pra-start-up.</p>
@@ -599,7 +599,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan disiplin berpikir runtut agar teknisi tidak terjebak menebak dan mengganti komponen sehat.</p>
   <h4>Poin bahasan</h4><p>Troubleshooting terstruktur dimulai dari mengamati fakta (gejala terukur, kapan muncul, apa yang baru berubah), menyusun daftar kemungkinan penyebab paling mudah diuji, melakukan isolasi langkah demi langkah, memperbaiki akar masalah, lalu memverifikasi perbaikan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pendekatan berbasis bukti mencegah penggantian suku cadang mahal secara acak (parts cannon) (Parr, 2011).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pendekatan berbasis bukti mencegah penggantian suku cadang mahal secara acak (parts cannon; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>6 langkah: 1. Kumpulkan data; 2. Pastikan aman (LOTO bila bongkar); 3. Isolasi cabang; 4. Uji terukur; 5. Perbaiki akar; 6. Catat &amp; uji ulang.</p>
   <h4>Contoh &amp; latihan</h4><p>Sebelum membongkar pompa hidrolik seharga puluhan juta karena tekanan rendah, teknisi mengecek setelan relief dan tegangan solenoid unloading terlebih dulu — ternyata hanya katup unloading yang macet kotoran. Latihan: mengapa pertanyaan &#x27;apa yang terakhir berubah?&#x27; sangat efektif pada kasus mendadak?</p>
   <h4>Batas Cakupan</h4><p>Kerangka berpikir umum; metode FMEA mendalam ada di rumpun Analisis Kegagalan.</p>
@@ -651,7 +651,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghindari bahaya fatal menaikkan tekanan relief untuk menutupi keausan pompa atau kebocoran silinder.</p>
   <h4>Poin bahasan</h4><p>Kesalahan paling sering di lapangan adalah memutar baut relief valve ke kanan (menaikkan tekanan) setiap kali silinder terasa lemah. Tindakan ini dapat melampaui rating pipa, memecahkan selang, dan membahayakan keselamatan operator.</p>
-  <h4>Definisi &amp; notasi</h4><p>Relief valve adalah alat pengaman batas atas, bukan kompensator komponen aus atau bocor (ISO 4413:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Relief valve adalah alat pengaman batas atas, bukan kompensator komponen aus atau bocor (ISO 4413:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tandai posisi awal sekrup relief dengan spidol cat sebelum melakukan kalibrasi resmi yang terukur.</p>
   <h4>Contoh &amp; latihan</h4><p>Memaksa tekanan kerja naik dari 160 bar ke 220 bar demi mengompensasi seal silinder bocor menyebabkan selang tua di mesin pecah seketika. Latihan: kapan satu-satunya waktu yang dibenarkan untuk menyetel ulang relief valve?</p>
   <h4>Batas Cakupan</h4><p>Aturan keselamatan utama troubleshooting.</p>
@@ -695,7 +695,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendiagnosis turunnya tekanan kerja jaringan udara dari 6 bar menjadi 4 bar saat beberapa silinder bergerak serentak.</p>
   <h4>Poin bahasan</h4><p>Penurunan tekanan dinamis (pressure droop) menandakan kapasitas suplai tercekik di salah satu titik: filter FRL kotor, selang suplai terlalu kecil, kopling cepat (quick coupler) sempit, atau kompresor pabrik sudah kurang kapasitas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bandingkan pembacaan manometer saat diam (statis) vs saat bergerak cepat (dinamis) di hulu dan hilir FRL (ISO 4414:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bandingkan pembacaan manometer saat diam (statis) vs saat bergerak cepat (dinamis) di hulu dan hilir FRL (ISO 4414:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Delta_p_FRL dinamis lebih dari 0,5 bar menandakan elemen filter tersumbat atau ukuran port FRL kekecilan.</p>
   <h4>Contoh &amp; latihan</h4><p>Manometer sebelum FRL tetap 6,5 bar tetapi sesudah FRL jatuh ke 4,1 bar ketika silinder besar maju; penggantian elemen filter kotor langsung memulihkan tekanan kerja. Latihan: sebutkan dampak memasang tiga quick coupler mini seri di jalur suplai.</p>
   <h4>Batas Cakupan</h4><p>Diagnostik penurunan tekanan pneumatik.</p>
@@ -809,7 +809,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan rembesan lembap (sweating), tetesan berkala, hingga aliran kontinu untuk prioritas perbaikan.</p>
   <h4>Poin bahasan</h4><p>Tidak semua kebocoran menuntut henti lini seketika, tetapi semua wajib dicatat dan dijadwalkan. Rembesan tipis dipantau, tetesan reguler diperbaiki saat jeda shift, dan semburan aktif wajib langsung dihentikan demi keselamatan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Prioritas perbaikan menggabungkan risiko keselamatan (injeksi/terpeleset), dampak lingkungan, dan biaya energi (ISO 4413:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prioritas perbaikan menggabungkan risiko keselamatan (injeksi/terpeleset), dampak lingkungan, dan biaya energi (ISO 4413:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Skala lapangan: Kelas 1 (lembap), Kelas 2 (tetesan menumpuk), Kelas 3 (menetes jatuh), Kelas 4 (mengalir/menyembur).</p>
   <h4>Contoh &amp; latihan</h4><p>Kebocoran Kelas 3 di selang manifold 180 bar dapat menghabiskan puluhan liter oli per minggu dan langsung dinaikkan status menjadi perbaikan segera. Latihan: mengapa kebocoran udara Kelas 3 tidak meninggalkan noda tetapi tetap merugikan besar?</p>
   <h4>Batas Cakupan</h4><p>Klasifikasi prioritas pemeliharaan dasar.</p>
@@ -1001,7 +1001,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali bunyi dengung 50/60 Hz pada solenoid AC yang kotor dan desis bocor di port buang.</p>
   <h4>Poin bahasan</h4><p>Pada solenoid AC, jika inti besi tidak dapat menutup rapat karena debu atau tegangan turun, arus naik drastis dan timbul suara dengung keras. Di sisi udara, muffler yang lepas atau pecah menimbulkan ledakan bising setiap kali silinder berpindah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dengung solenoid AC menandakan celah udara tersisa pada inti magnet yang berisiko membakar lilitan koil (ISO 4414:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengung solenoid AC menandakan celah udara tersisa pada inti magnet yang berisiko membakar lilitan koil (ISO 4414:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tindakan: matikan daya, bongkar dan bersihkan inti plunger dari sisa oli/debu; pastikan muffler utuh terpasang.</p>
   <h4>Contoh &amp; latihan</h4><p>Mengganti satu muffler G1/4 pecah dan membersihkan plunger solenoid 220 VAC menghilangkan suara bising mengganggu sekaligus menurunkan suhu koil dari 88 C ke 49 C. Latihan: sebutkan mengapa solenoid DC tidak menimbulkan suara dengung 50 Hz.</p>
   <h4>Batas Cakupan</h4><p>Diagnostik bising komponen pneumatik dan solenoid.</p>
@@ -1045,7 +1045,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan secara aman apakah kehilangan gaya jepit berasal dari seal silinder, PO check, atau katup 4/3.</p>
   <h4>Poin bahasan</h4><p>Gejala: setelah menjepit benda selama 20 detik, gaya jepit turun drastis dan jarum manometer cabang merosot dari 120 bar ke 60 bar. Penutup mesin aman sudah terpasang dan uji kebocoran luar tidak menemukan tetesan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Metode isolasi bertahap memisahkan bocor eksternal, bocor seal piston, dan bocor dudukan katup (ISO 4413:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Metode isolasi bertahap memisahkan bocor eksternal, bocor seal piston, dan bocor dudukan katup (ISO 4413:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tindakan uji: tutup keran isolasi antara PO check dan silinder; amati penurunan jarum manometer.</p>
   <h4>Contoh &amp; latihan</h4><p>Jarum tekanan tetap turun cepat meski jalur ke PO check tertutup, sehingga silinder dipastikan bocor bypass internal; pembongkaran menemukan satu cincin O-ring cadangan terpotong saat servis sebelumnya. Latihan: alat pengaman apa yang wajib dipasang sebelum membongkar silinder beban berat?</p>
   <h4>Batas Cakupan</h4><p>Studi kasus isolasi kebocoran dalam.</p>
@@ -1115,7 +1115,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merinci tugas pembersihan sirip pendingin, cek kondisi selang, indikator clogging, dan uji fungsi E-stop.</p>
   <h4>Poin bahasan</h4><p>Secara mingguan hingga bulanan, teknisi memeriksa indikator filter, membersihkan kisi radiator udara/oli, menguji pengoperasian drain otomatis, memeriksa tegangan klem pipa, dan mendengarkan kebocoran udara saat jam istirahat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Inspeksi bulanan menjaga efisiensi pendinginan dan kebersihan fluida sesuai target ISO 4406 dan ISO 8573-1 (ISO 4413:2010; ISO 4414:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Inspeksi bulanan menjaga efisiensi pendinginan dan kebersihan fluida sesuai target ISO 4406 dan ISO 8573-1 (ISO 4413:2010; ISO 4414:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Item bulanan: 1. Uji proof-test E-stop &amp; guard; 2. Cek seluruh muffler; 3. Audit selang aus; 4. Cek gas pre-charge akumulator.</p>
   <h4>Contoh &amp; latihan</h4><p>Pemeriksaan bulanan menemukan satu selang fleksibel mulai bergesekan dengan baut rangka dan segera dilapisi spiral wrap sebelum pecah. Latihan: mengapa pemeriksaan pre-charge nitrogen akumulator wajib memakai alat charging kit resmi?</p>
   <h4>Batas Cakupan</h4><p>Rencana PM bulanan praktis.</p>
@@ -1154,7 +1154,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyimpan karet seal, elemen filter, dan selang cadangan dengan benar agar tidak mengeras rusak di gudang.</p>
   <h4>Poin bahasan</h4><p>Komponen elastomer (O-ring, seal piston, bladder akumulator, dan selang karet) mengalami penuaan oleh ozon, cahaya UV, panas tinggi, dan tekanan tindihan. Simpan di plastik gelap sejuk menurut aturan masa simpan ISO 2230 (FIFO).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sistem FIFO (First In First Out) mencegah pemasangan seal tua yang elastisitasnya sudah menurun (ISO 4413:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sistem FIFO (First In First Out) mencegah pemasangan seal tua yang elastisitasnya sudah menurun (ISO 4413:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kondisi simpan ideal: suhu 15–25 C, gelap, bebas motor listrik penghasil ozon, tidak digantung pada paku tajam.</p>
   <h4>Contoh &amp; latihan</h4><p>Seal nitril (NBR) yang disimpan 7 tahun di dekat jendela kaca terbuka ditemukan kaku dan retak saat dipasang ke silinder. Latihan: sebutkan empat suku cadang pneumatik yang wajib selalu tersedia di stok bengkel.</p>
   <h4>Batas Cakupan</h4><p>Manajemen dasar suku cadang daya fluida.</p>
@@ -1211,7 +1211,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membaca pergeseran perlahan pada grafik waktu siklus, temperatur oli, dan arus motor pompa.</p>
   <h4>Poin bahasan</h4><p>Kegagalan komponen jarang terjadi tanpa tanda. Kenaikan bertahap arus motor pompa, temperatur kerja tangki yang naik 1 C setiap bulan, atau waktu langkah melambat 0,2 s adalah alarm awal keausan yang memberi waktu persiapan perbaikan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pemantauan tren (trend monitoring) mendeteksi degradasi komponen jauh sebelum melampaui ambang alarm keras (ISO 4413:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemantauan tren (trend monitoring) mendeteksi degradasi komponen jauh sebelum melampaui ambang alarm keras (ISO 4413:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan angka operasional bulanan terhadap nilai acuan dasar (baseline) saat commissioning.</p>
   <h4>Contoh &amp; latihan</h4><p>Temperatur stabil unit hidrolik yang perlahan naik dari 49 C (Januari) ke 61 C (Mei) pada beban sama memicu pembersihan pendingin dan pemeriksaan relief sebelum musim panas. Latihan: mengapa nilai baseline commissioning wajib disimpan di berkas mesin?</p>
   <h4>Batas Cakupan</h4><p>Dasar pemantauan prediktif sederhana.</p>
@@ -1224,7 +1224,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membangun kesadaran seluruh tim mengenai bahaya energi tersimpan, injeksi oli, dan pelaporan dini.</p>
   <h4>Poin bahasan</h4><p>Teknologi pengaman paling canggih tetap bisa dikalahkan apabila pekerja mengikat tombol pengaman atau melepas pelindung demi mengejar target. Pelatihan singkat praktis tentang risiko injeksi kulit, LOTO, dan kebisingan membangun budaya kerja aman.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kompetensi personel merupakan syarat wajib untuk keselamatan pengoperasian dan perawatan dalam ISO 4413:2010 dan ISO 4414:2010.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kompetensi personel merupakan syarat wajib untuk keselamatan pengoperasian dan perawatan dalam ISO 4413:2010 dan ISO 4414:2010 (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Materi pelatihan inti: 1. Bahaya injeksi &amp; whipping; 2. Penggunaan LOTO 6 langkah; 3. Cek harian; 4. Cara lapor dini.</p>
   <h4>Contoh &amp; latihan</h4><p>Demonstrasi visual potongan karton tertembus semburan bertekanan membuat operator jauh lebih sadar untuk tidak pernah meraba selang bocor dengan tangan. Latihan: sebutkan dua topik keselamatan yang wajib disampaikan kepada teknisi baru.</p>
   <h4>Batas Cakupan</h4><p>Penguatan faktor manusia dasar.</p>
@@ -1242,7 +1242,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghindari pembiaran selang pintas, sumbat pengaman, atau bypass interlock setelah perbaikan darurat selesai.</p>
   <h4>Poin bahasan</h4><p>Modifikasi sementara yang dimaksudkan hanya 1 jam saat shift malam sering kali terlupa dan bertahan bertahun-tahun hingga memicu kecelakaan. Setiap perubahan sementara wajib diberi label merah bertanggal dan batas waktu pencabutan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Aturan keselamatan melarang penghilangan atau pemintasan perangkat pengaman tanpa penilaian ulang risiko (ISO 4413:2010; ISO 4414:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan keselamatan melarang penghilangan atau pemintasan perangkat pengaman tanpa penilaian ulang risiko (ISO 4413:2010; ISO 4414:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prinsip MOC (Management of Change): tidak ada modifikasi fungsi permanen tanpa persetujuan teknis dan pembaruan gambar.</p>
   <h4>Contoh &amp; latihan</h4><p>Mengganti sementara sakelar pintu interlock yang rusak dengan kawat jumper pada mesin potong pernah mengakibatkan cedera berat tiga hari kemudian. Latihan: sebutkan prosedur aman bila komponen pengganti identik belum tersedia malam itu.</p>
   <h4>Batas Cakupan</h4><p>Pengendalian risiko modifikasi dasar.</p>
@@ -1281,7 +1281,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan gambar skematik, tabel I/O, dan tanda peringatan pada mesin selalu mencerminkan kondisi terbaru.</p>
   <h4>Poin bahasan</h4><p>Skema yang usang jauh lebih berbahaya daripada tidak ada skema karena menyesatkan teknisi saat isolasi energi LOTO. Setiap komponen baru yang dipasang wajib diberi kode ISO 1219-2 yang selaras dengan dokumen terbaru.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kesesuaian dokumen as-built dengan kondisi fisik adalah syarat kepatuhan ISO 4413:2010 dan ISO 4414:2010.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesesuaian dokumen as-built dengan kondisi fisik adalah syarat kepatuhan ISO 4413:2010 dan ISO 4414:2010 (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat revisi: tanggal, nomor revisi, nama pengubah, dan alasan perubahan pada blok judul gambar.</p>
   <h4>Contoh &amp; latihan</h4><p>Ketika tangki akumulator kedua ditambahkan untuk kecepatan tinggi, pembaruan skema dan label LOTO memastikan teknisi berikutnya tahu ada dua titik energi tersimpan yang wajib dikosongkan. Latihan: siapa pihak yang wajib diberitahu setelah skema mesin direvisi?</p>
   <h4>Batas Cakupan</h4><p>Tata kelola dokumentasi teknis mesin.</p>
@@ -1294,7 +1294,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali kapan modifikasi mesin menuntut evaluasi ulang analisis risiko K3, FMEA, atau sertifikasi SIL/PL.</p>
   <h4>Poin bahasan</h4><p>Penggantian komponen setara (like-for-like) cukup dikelola oleh tim pemeliharaan internal. Namun penambahan kecepatan tinggi, pengubahan fungsi pengaman, atau desain ulang mesin baru wajib melibatkan spesialis keselamatan mesin dan kajian K3.</p>
-  <h4>Definisi &amp; notasi</h4><p>Perubahan signifikan fungsi atau tingkat bahaya mesin memicu kewajiban penilaian risiko ulang (ISO 4413:2010; ISO 4414:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Perubahan signifikan fungsi atau tingkat bahaya mesin memicu kewajiban penilaian risiko ulang (ISO 4413:2010; ISO 4414:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rujukan lintas buku: SIL/PL ISO 13849-1:2023 di Buku 22; LOTO perusahaan di K3; FMEA di Analisis Kegagalan.</p>
   <h4>Contoh &amp; latihan</h4><p>Menaikkan tekanan mesin press dari 120 bar ke 200 bar dan mengubah kontrol tombol menjadi sensor otomatis wajib melalui penilaian risiko ulang menyeluruh. Latihan: sebutkan perbedaan antara perawatan rutin dan modifikasi signifikan mesin.</p>
   <h4>Batas Cakupan</h4><p>Penjelasan batas kewenangan dan cakupan antar disiplin.</p>
@@ -1325,7 +1325,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menaikkan tekanan sistem secara bertingkat sambil memeriksa seluruh sambungan, klem, dan keutuhan pengelasan.</p>
   <h4>Poin bahasan</h4><p>Setelah sistem terisi penuh dan udara dibuang, tekanan uji dinaikkan bertahap (misal 25%, 50%, 75%, hingga 100% tekanan kerja) sambil menahan beberapa menit di tiap tahap untuk mengamati tetesan atau desis bocor.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pengujian bertahap memberi waktu aman menghentikan uji sebelum terjadi kegagalan katastropik pada sambungan cacat (ISO 4413:2010; ISO 4414:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengujian bertahap memberi waktu aman menghentikan uji sebelum terjadi kegagalan katastropik pada sambungan cacat (ISO 4413:2010; ISO 4414:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selama uji tekanan, personel non-esensial dilarang berada di dekat jalur selang atau di garis semburan fitting.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada tahap 50% (80 bar), ditemukan satu sambungan las flange mulai menetes tipis; tekanan langsung dinolkan dengan LOTO untuk perbaikan las sebelum melanjutkan ke 160 bar. Latihan: sebutkan mengapa uji pneumatik tekanan sangat tinggi jauh lebih berbahaya daripada uji hidrolik.</p>
   <h4>Batas Cakupan</h4><p>Prosedur keselamatan pengujian awal.</p>
@@ -1351,7 +1351,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan secara nyata bahwa seluruh fitur keselamatan bekerja benar saat kondisi gangguan disimulasikan.</p>
   <h4>Poin bahasan</h4><p>Jangan pernah mengasumsikan pengaman bekerja hanya dari gambar. Uji setiap tombol E-stop, buka setiap pintu pengaman saat siklus berjalan, simulasi listrik padam, dan simulasi tekanan udara turun guna memverifikasi posisi aman setiap aktuator.</p>
-  <h4>Definisi &amp; notasi</h4><p>Validasi fungsi pengaman adalah syarat wajib sebelum mesin boleh diserahkan kepada operator produksi (ISO 4413:2010; ISO 4414:2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Validasi fungsi pengaman adalah syarat wajib sebelum mesin boleh diserahkan kepada operator produksi (ISO 4413:2010; ISO 4414:2010; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Checklist uji: E-stop (waktu henti &amp; buang tekanan), Guard open, Power loss, Low pressure, Two-hand anti-tie-down.</p>
   <h4>Contoh &amp; latihan</h4><p>Saat simulasi putus listrik dilakukan pada mesin baru, teknisi menemukan silinder penjepit atas turun perlahan karena kebocoran pilot check valve; perbaikan segera diselesaikan sebelum berita acara diteken. Latihan: sebutkan dua kondisi pengujian yang sering terlewat pada commissioning terburu-buru.</p>
   <h4>Batas Cakupan</h4><p>Uji penerimaan keselamatan lapangan.</p>
@@ -1382,7 +1382,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatukan sepuluh kebiasaan paling kritis yang menjaga operator dan teknisi selamat setiap hari.</p>
   <h4>Poin bahasan</h4><p>Keselamatan daya fluida bertumpu pada kebiasaan konsisten: tidak pernah meraba selang bertekanan, selalu mengunci dan membuang energi tersimpan (ISO 14118:2017) sebelum servis, memakai pelindung selang, menjaga kebersihan oli/udara, dan tidak pernah memutar relief valve sembarangan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Disiplin harian kepatuhan ISO 4413:2010 dan ISO 4414:2010 secara drastis menurunkan kecelakaan kerja dan kerusakan mahal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Disiplin harian kepatuhan ISO 4413:2010 dan ISO 4414:2010 secara drastis menurunkan kecelakaan kerja dan kerusakan mahal (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>5 aturan mutlak: 1. Zero-energy check; 2. No hand leak check; 3. Block hanging loads; 4. Never bypass guards; 5. Follow relief limits.</p>
   <h4>Contoh &amp; latihan</h4><p>Menempelkan ringkasan 5 aturan mutlak tahan minyak tepat di pintu ruang unit hidrolik mengingatkan setiap teknisi sebelum memulai pekerjaan servis mendadak. Latihan: sebutkan satu aturan tambahan spesifik untuk tim Anda yang bekerja di area bising.</p>
   <h4>Batas Cakupan</h4><p>Sintesis operasional Buku 12.</p>
@@ -1395,7 +1395,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami batas antara persyaratan daya fluida dasar (ISO 4413/4414) dengan perhitungan Performance Level (PL/SIL).</p>
   <h4>Poin bahasan</h4><p>Buku ini membahas aturan keselamatan teknis dan prosedural komponen daya fluida. Untuk menentukan kategori arsitektur, MTTF_d, cakupan diagnostik (DC), dan target PL/SIL bagi rangkaian pengaman kompleks, rujuk Buku 22 (Kontrol Mekatronika dan Robotika).</p>
-  <h4>Definisi &amp; notasi</h4><p>ISO 4413:2010 dan ISO 4414:2010 mengacu pada ISO 13849-1 untuk keandalan bagian terkait keselamatan sistem kendali.</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO 4413:2010 dan ISO 4414:2010 mengacu pada ISO 13849-1 untuk keandalan bagian terkait keselamatan sistem kendali (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Peta rujukan: Buku 12 (teknis komponen, LOTO, troubleshooting) → Buku 22 (PL/SIL ISO 13849-1:2023).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika mesin press mewajibkan target PL d atau PL e karena risiko amputasi tinggi, desain katup dump ganda berpemantau posisi divalidasi menggunakan metode Buku 22. Latihan: mengapa katup tunggal standar biasanya tidak memadai untuk fungsi keselamatan PL e?</p>
   <h4>Batas Cakupan</h4><p>Batas cakupan lintas buku seri.</p>
@@ -1421,7 +1421,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan isolasi energi lokal mesin dari tata kelola program K3, izin kerja (PTW), dan audit keselamatan pabrik.</p>
   <h4>Poin bahasan</h4><p>Penerapan ISO 14118:2017 di buku ini fokus pada isolasi energi fluida pada level mesin. Penyusunan kebijakan LOTO tingkat perusahaan, sistem gembok kelompok (group lockbox), izin kerja ruang terbatas, dan audit K3 resmi dikupas di rumpun K3 dan Ergonomi Industri.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sinergi desain teknis mesin dan prosedur manajerial K3 menciptakan sistem perlindungan berlapis (ISO 14118:2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sinergi desain teknis mesin dan prosedur manajerial K3 menciptakan sistem perlindungan berlapis (ISO 14118:2017; Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cakupan buku ini: teknis katup isolasi &amp; depressurize. Cakupan K3: kebijakan PTW, ergonomi pabrik, dan pelatihan legalitas.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada perbaikan tangki udara besar yang melibatkan tim listrik, mekanik, dan pembersih, gembok individual semua tim disatukan dalam group lockbox sesuai prosedur K3 pabrik. Latihan: sebutkan satu risiko bila prosedur tertulis K3 tidak mencantumkan titik isolasi energi tersimpan hidrolik.</p>
   <h4>Batas Cakupan</h4><p>Batas cakupan ke rumpun K3.</p>
