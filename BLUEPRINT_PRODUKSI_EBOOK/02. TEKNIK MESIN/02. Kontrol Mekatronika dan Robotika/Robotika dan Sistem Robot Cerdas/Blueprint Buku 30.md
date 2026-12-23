@@ -32,132 +32,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Model statis: tau = J(q)^T F. Model dinamis penuh: tau = M(q) q_ddot + C(q, q_dot) q_dot + G(q) + J(q)^T F_ext, dengan M matriks inersia, C istilah Coriolis/sentrifugal, dan G vektor gravitasi.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>c</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li>p</li>
-    <li> </li>
-    <li>k</li>
-    <li>u</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>a</li>
-    <li>m</li>
-    <li> </li>
-    <li>o</li>
-    <li>t</li>
-    <li>o</li>
-    <li>m</li>
-    <li>a</li>
-    <li>t</li>
-    <li>i</li>
-    <li>s</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>m</li>
-    <li>p</li>
-    <li>u</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>d</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>p</li>
-    <li>r</li>
-    <li>o</li>
-    <li>f</li>
-    <li>i</li>
-    <li>l</li>
-    <li> </li>
-    <li>w</li>
-    <li>a</li>
-    <li>k</li>
-    <li>t</li>
-    <li>u</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li>t</li>
-    <li>.</li>
+    <li>Identifikasi apakah kecepatan dan percepatan operasi dapat diabaikan dibanding gaya gravitasi.</li>
+    <li>Hitung rasio torsi statis terhadap torsi percepatan maksimum pada profil lintasan kerja.</li>
+    <li>Tentukan apakah pemilihan motor membutuhkan model dinamis penuh.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Identifikasi apakah kecepatan dan percepatan operasi dapat diabaikan dibanding gaya gravitasi.', 'Hitung rasio torsi statis terhadap torsi percepatan maksimum pada profil lintasan kerja.', 'Tentukan apakah pemilihan motor membutuhkan model dinamis penuh.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Sebuah tautan tunggal bermassa m = 2 kg, panjang L = 0,5 m (pusat massa di L/2) diputar horizontal (tanpa gravitasi) dengan percepatan sudut q_ddot = 10 rad/s^2. Hitung torsi minimum bila I = (1/3) m L^2. Kunci jawaban: I = (1/3)(2)(0,25) = 0,1667 kg m^2; torsi tau = I * q_ddot = 1,667 N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Hanya memperkenalkan kebutuhan analisis dinamika tanpa menurunkan persamaan energi atau rekursi Newton-Euler.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menghubungkan hasil torsi statis Buku 29 dengan kebutuhan kontrol gerak dinamis yang dibahas tuntas pada Buku 33.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap motor yang cukup kuat menahan beban diam otomatis mampu mempercepat beban dengan profil waktu singkat.</p>
   </details>
 
   <details>
@@ -183,143 +73,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dinamika maju: q_ddot = M(q)^(-1) [tau - C(q, q_dot) q_dot - G(q)]. Dinamika mundur: tau = M(q) q_ddot + C(q, q_dot) q_dot + G(q).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>u</li>
-    <li>k</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>i</li>
-    <li>n</li>
-    <li>p</li>
-    <li>u</li>
-    <li>t</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>o</li>
-    <li>u</li>
-    <li>t</li>
-    <li>p</li>
-    <li>u</li>
-    <li>t</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>c</li>
-    <li>o</li>
-    <li>b</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>i</li>
-    <li>n</li>
-    <li>v</li>
-    <li>e</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>t</li>
-    <li>r</li>
-    <li>i</li>
-    <li>k</li>
-    <li>s</li>
-    <li> </li>
-    <li>i</li>
-    <li>n</li>
-    <li>e</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li>h</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>b</li>
-    <li>u</li>
-    <li>t</li>
-    <li>u</li>
-    <li>h</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>l</li>
-    <li>i</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>n</li>
-    <li>.</li>
+    <li>Tentukan variabel yang diketahui dari sensor atau rencana lintasan.</li>
+    <li>Pilih formulasi mundur bila lintasan q(t), q_dot(t), q_ddot(t) sudah dirancang.</li>
+    <li>Pilih formulasi maju bila torsi motor diterapkan dan respons gerak ingin disimulasikan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tentukan variabel yang diketahui dari sensor atau rencana lintasan.', 'Pilih formulasi mundur bila lintasan q(t), q_dot(t), q_ddot(t) sudah dirancang.', 'Pilih formulasi maju bila torsi motor diterapkan dan respons gerak ingin disimulasikan.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika M = 0,5 kg m^2, C*q_dot = 0,4 N m, G = 1,6 N m, dan torsi terpasang tau = 3,5 N m, hitung percepatan sudut pada masalah dinamika maju. Kunci jawaban: q_ddot = (3,5 - 0,4 - 1,6) / 0,5 = 3,0 rad/s^2.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma integrasi numerik Runge-Kutta secara rinci.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi kerangka pemakaian bagi metode Newton-Euler (Bab 6-7) dan Lagrange (Bab 8-9).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menukar arah input dan output sehingga mencoba menginversikan matriks inersia padahal yang dibutuhkan adalah torsi lintasan.</p>
   </details>
 
   <details>
@@ -345,135 +114,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>M(q) q_ddot + c(q, q_dot) + g(q) + tau_f(q_dot) = tau - J(q)^T F_ext, dengan M(q) berukuran n x n.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>i</li>
-    <li>r</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>C</li>
-    <li>o</li>
-    <li>r</li>
-    <li>i</li>
-    <li>o</li>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li> </li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>u</li>
-    <li>n</li>
-    <li>c</li>
-    <li>u</li>
-    <li>l</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>r</li>
-    <li>o</li>
-    <li>b</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>o</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>u</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>b</li>
-    <li>u</li>
-    <li>m</li>
-    <li>i</li>
-    <li>,</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li>h</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>l</li>
-    <li>a</li>
-    <li>l</li>
-    <li>u</li>
-    <li> </li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>l</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>m</li>
-    <li>u</li>
-    <li>l</li>
-    <li>t</li>
-    <li>i</li>
-    <li>-</li>
-    <li>s</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>i</li>
-    <li>.</li>
+    <li>Periksa dimensi setiap matriks dan vektor agar cocok dengan derajat kebebasan n.</li>
+    <li>Verifikasi bahwa M(q) simetris dan seluruh nilai eigennya positif.</li>
+    <li>Pisahkan suku yang bergantung pada percepatan, kecepatan kuadratik, dan posisi saja.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Periksa dimensi setiap matriks dan vektor agar cocok dengan derajat kebebasan n.', 'Verifikasi bahwa M(q) simetris dan seluruh nilai eigennya positif.', 'Pisahkan suku yang bergantung pada percepatan, kecepatan kuadratik, dan posisi saja.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pada lengan 2R dengan q_dot_1 = 2 rad/s, q_dot_2 = 0, dan q_ddot = 0, suku kecepatan manakah yang tetap muncul? Kunci jawaban: Suku sentrifugal proportional terhadap q_dot_1^2 pada persamaan sendi 2, bukan suku Coriolis karena q_dot_2 = 0.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Belum menurunkan ekspresi eksplisit elemen M, C, dan G untuk tautan multi-derajat.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Dipakai sebagai format keluaran seragam sepanjang Bab 8 sampai Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira suku Coriolis hanya muncul pada robot beroda atau kerangka bumi, padahal selalu ada pada lengan multi-sendi.</p>
   </details>
 
   <details>
@@ -499,127 +155,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1 kg m^2 = 10^6 kg mm^2 = 10^4 kg cm^2. 1 rpm = 2*pi/60 rad/s. 1 deg/s = pi/180 rad/s.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>n</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>I</li>
-    <li>_</li>
-    <li>z</li>
-    <li>z</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>m</li>
-    <li> </li>
-    <li>k</li>
-    <li>g</li>
-    <li> </li>
-    <li>m</li>
-    <li>m</li>
-    <li>^</li>
-    <li>2</li>
-    <li> </li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>s</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li> </li>
-    <li>r</li>
-    <li>u</li>
-    <li>m</li>
-    <li>u</li>
-    <li>s</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>N</li>
-    <li> </li>
-    <li>m</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>h</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li>l</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>l</li>
-    <li>e</li>
-    <li>s</li>
-    <li>e</li>
-    <li>t</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>t</li>
-    <li>u</li>
-    <li> </li>
-    <li>j</li>
-    <li>u</li>
-    <li>t</li>
-    <li>a</li>
-    <li> </li>
-    <li>k</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li> </li>
-    <li>l</li>
-    <li>i</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>.</li>
+    <li>Ubah seluruh dimensi geometri ke meter sebelum menghitung volume atau inersia.</li>
+    <li>Konversi tabel massa dan tensor inersia dari CAD ke kg dan kg m^2.</li>
+    <li>Uji satu angka acak dengan analisis dimensi N m = kg m^2 / s^2.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Ubah seluruh dimensi geometri ke meter sebelum menghitung volume atau inersia.', 'Konversi tabel massa dan tensor inersia dari CAD ke kg dan kg m^2.', 'Uji satu angka acak dengan analisis dimensi N m = kg m^2 / s^2.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Data CAD menunjukkan I_zz = 4500 kg mm^2. Hitung nilainya dalam kg m^2. Kunci jawaban: 4500 * 10^(-6) = 0,0045 kg m^2.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas standar toleransi manufaktur atau pemilihan material logam.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi daftar periksa awal sebelum memasukkan angka ke contoh tensor inersia Bab 3 dan perhitungan aktuator Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan nilai I_zz dalam kg mm^2 langsung ke rumus torsi N m sehingga hasil meleset satu juta kali lipat.</p>
   </details>
 
   <details>
@@ -645,131 +196,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rasio dominasi inersia terhadap gravitasi: r_IG = ||M q_ddot|| / ||G||. Jika r_IG >> 1, percepatan mendominasi; jika r_IG << 1, gravitasi mendominasi.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>n</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>u</li>
-    <li>n</li>
-    <li>c</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>j</li>
-    <li>a</li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>r</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>-</li>
-    <li>r</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>b</li>
-    <li>a</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>b</li>
-    <li>u</li>
-    <li>t</li>
-    <li>u</li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>f</li>
-    <li>a</li>
-    <li>s</li>
-    <li>e</li>
-    <li> </li>
-    <li>a</li>
-    <li>k</li>
-    <li>s</li>
-    <li>e</li>
-    <li>l</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li>.</li>
+    <li>Evaluasi q, q_dot, dan q_ddot pada tiap fase lintasan.</li>
+    <li>Bandingkan torsi masing-masing komponen secara terpisah.</li>
+    <li>Tandai momen torsi puncak untuk pemilihan kapasitas aktuator.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Evaluasi q, q_dot, dan q_ddot pada tiap fase lintasan.', 'Bandingkan torsi masing-masing komponen secara terpisah.', 'Tandai momen torsi puncak untuk pemilihan kapasitas aktuator.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Robot menahan beban 5 kg diam horizontal di lengan 0,6 m dengan g = 9,81 m/s^2. Suku mana yang aktif dan berapa besarnya? Kunci jawaban: Hanya gravitasi G = 5 * 9,81 * 0,6 = 29,43 N m; suku inersia dan Coriolis nol.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Terbatas pada estimasi awal satu dimensi tanpa perhitungan tensor inersia penuh.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Mempersiapkan intuisi fisik sebelum mempelajari kinematika percepatan di Bab 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Meratakan nilai torsi puncak menjadi rata-rata sehingga mengabaikan kebutuhan torsi sesaat pada fase akselerasi.</p>
   </details>
 
 </details>
@@ -802,110 +244,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(dp/dt)_A = (dp/dt)_B + omega x p. Turunan kedua: (d^2p/dt^2)_A = (d^2p/dt^2)_B + 2 omega x (dp/dt)_B + alpha x p + omega x (omega x p).</p>
   <ul>
-    <li>L</li>
-    <li>u</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>y</li>
-    <li>e</li>
-    <li>r</li>
-    <li>t</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>2</li>
-    <li> </li>
-    <li>o</li>
-    <li>m</li>
-    <li>e</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>x</li>
-    <li> </li>
-    <li>v</li>
-    <li>_</li>
-    <li>r</li>
-    <li>e</li>
-    <li>l</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>n</li>
-    <li>j</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>u</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>j</li>
-    <li>u</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>u</li>
-    <li>b</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>(</li>
-    <li>s</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>r</li>
-    <li>i</li>
-    <li>s</li>
-    <li>m</li>
-    <li>a</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li>)</li>
-    <li>.</li>
+    <li>Identifikasi vektor posisi p dan kecepatan sudut kerangka omega.</li>
+    <li>Nyatakan seluruh vektor dalam kerangka yang sama sebelum melakukan perkalian silang.</li>
+    <li>Jumlahkan laju lokal dengan suku akibat rotasi kerangka.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Identifikasi vektor posisi p dan kecepatan sudut kerangka omega.', 'Nyatakan seluruh vektor dalam kerangka yang sama sebelum melakukan perkalian silang.', 'Jumlahkan laju lokal dengan suku akibat rotasi kerangka.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Sebuah vektor p = (1, 0, 0)^T m diam dalam kerangka yang berputar omega = (0, 0, 2)^T rad/s tanpa percepatan sudut. Hitung kecepatan dan percepatannya. Kunci jawaban: v = omega x p = (0, 2, 0)^T m/s; a = omega x v = (-4, 0, 0)^T m/s^2.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas dinamika quaternion atau parameter Euler untuk rotasi umum.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi dasar penurunan rekursi percepatan maju pada Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan suku 2 omega x v_rel ketika panjang tautan juga berubah (sendi prismatik).</p>
   </details>
 
   <details>
@@ -931,109 +285,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sendi revolut: ^{i+1}omega_{i+1} = ^{i+1}_i R ^i omega_i + q_dot_{i+1} ^{i+1}Z_{i+1}; ^{i+1}v_{i+1} = ^{i+1}_i R (^i v_i + ^i omega_i x ^i P_{i+1}).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>^</li>
-    <li>i</li>
-    <li> </li>
-    <li>o</li>
-    <li>m</li>
-    <li>e</li>
-    <li>g</li>
-    <li>a</li>
-    <li>_</li>
-    <li>i</li>
-    <li> </li>
-    <li>d</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>v</li>
-    <li>e</li>
-    <li>k</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>p</li>
-    <li>o</li>
-    <li>s</li>
-    <li>i</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>{</li>
-    <li>i</li>
-    <li>+</li>
-    <li>1</li>
-    <li>}</li>
-    <li>.</li>
+    <li>Tetapkan ^0 omega_0 = 0 dan ^0 v_0 = 0 untuk basis diam.</li>
+    <li>Terapkan rotasi ^{i+1}_i R untuk menyamakan basis vektor.</li>
+    <li>Tambahkan suku kecepatan sendi sesuai jenis revolut atau prismatik.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tetapkan ^0 omega_0 = 0 dan ^0 v_0 = 0 untuk basis diam.', 'Terapkan rotasi ^{i+1}_i R untuk menyamakan basis vektor.', 'Tambahkan suku kecepatan sendi sesuai jenis revolut atau prismatik.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Lengan planar 2R, L1 = 0,5 m, q_dot_1 = 3 rad/s, q_dot_2 = 1 rad/s. Hitung kecepatan sudut tautan 2 terhadap basis. Kunci jawaban: omega_2 = q_dot_1 + q_dot_2 = 4 rad/s searah sumbu z.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Berfokus pada kinematika rantai terbuka serial tanpa loop tertutup.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi versi rekursif yang setara dengan Jacobian kecepatan pada Buku 29.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan silang ^i omega_i dengan vektor posisi yang masih dinyatakan di kerangka {i+1}.</p>
   </details>
 
   <details>
@@ -1059,117 +326,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Revolut: ^{i+1}alpha_{i+1} = R (^i alpha_i) + (R ^i omega_i) x q_dot_{i+1} z + q_ddot_{i+1} z; ^{i+1}a_{i+1} = R (^i alpha_i x ^i P + ^i omega_i x (^i omega_i x ^i P) + ^i a_i).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>n</li>
-    <li>e</li>
-    <li>g</li>
-    <li>a</li>
-    <li>t</li>
-    <li>i</li>
-    <li>f</li>
-    <li> </li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>v</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>v</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>l</li>
-    <li>a</li>
-    <li>w</li>
-    <li>a</li>
-    <li>n</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>d</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>f</li>
-    <li>i</li>
-    <li>s</li>
-    <li>i</li>
-    <li>k</li>
-    <li>.</li>
+    <li>Atur ^0 alpha_0 = 0 dan ^0 a_0 = -g (dengan g = (0, 0, -9,81)^T bila z ke atas).</li>
+    <li>Hitung percepatan sudut sebelum percepatan linier pada tiap indeks i.</li>
+    <li>Simpan nilai ^{i+1}alpha_{i+1}, ^{i+1}omega_{i+1}, dan ^{i+1}a_{i+1}.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Atur ^0 alpha_0 = 0 dan ^0 a_0 = -g (dengan g = (0, 0, -9,81)^T bila z ke atas).', 'Hitung percepatan sudut sebelum percepatan linier pada tiap indeks i.', 'Simpan nilai ^{i+1}alpha_{i+1}, ^{i+1}omega_{i+1}, dan ^{i+1}a_{i+1}.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Bila sumbu z mengarah vertikal ke atas dan g = 9,81 m/s^2 ke bawah, berapa nilai awal ^0 a_0 pada trik Newton-Euler? Kunci jawaban: ^0 a_0 = (0, 0, +9,81)^T m/s^2 untuk meniru gaya berat seolah basis dipercepat ke atas.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas fleksibilitas elastis tautan atau getaran struktur.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Langsung digunakan sebagai langkah pertama dalam Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang tanda negatif ganda pada gravitasi sehingga arah torsi gravitasi berlawanan dengan fisik.</p>
   </details>
 
   <details>
@@ -1195,130 +367,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>^i a_{C_i} = ^i alpha_i x ^i P_{C_i} + ^i omega_i x (^i omega_i x ^i P_{C_i}) + ^i a_i.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>h</li>
-    <li>i</li>
-    <li>t</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>g</li>
-    <li>a</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>i</li>
-    <li>n</li>
-    <li>e</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>i</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li> </li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>^</li>
-    <li>i</li>
-    <li> </li>
-    <li>a</li>
-    <li>_</li>
-    <li>i</li>
-    <li> </li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li>-</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>p</li>
-    <li>u</li>
-    <li>s</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>^</li>
-    <li>i</li>
-    <li> </li>
-    <li>a</li>
-    <li>_</li>
-    <li>{</li>
-    <li>C</li>
-    <li>_</li>
-    <li>i</li>
-    <li>}</li>
-    <li>.</li>
+    <li>Baca koordinat pusat massa ^i P_{C_i} dari data CAD pada kerangka lokal {i}.</li>
+    <li>Hitung suku tangensial dan sentripetal dengan ^i omega_i dan ^i alpha_i.</li>
+    <li>Jumlahkan dengan ^i a_i untuk memperoleh vektor gaya inersia.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Baca koordinat pusat massa ^i P_{C_i} dari data CAD pada kerangka lokal {i}.', 'Hitung suku tangensial dan sentripetal dengan ^i omega_i dan ^i alpha_i.', 'Jumlahkan dengan ^i a_i untuk memperoleh vektor gaya inersia.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Sebuah tautan diam pada pangkal (^i a_i = 0) berputar omega = (0,0,2)^T rad/s, alpha = (0,0,0)^T, pusat massa di P_C = (0,3, 0, 0)^T m. Hitung a_C. Kunci jawaban: a_C = omega x (omega x P_C) = (-1,2, 0, 0)^T m/s^2.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Terbatas pada benda tegar dengan pusat massa tetap di kerangka lokal.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Dipakai langsung untuk membentuk gaya neto F_i = m_i a_{C_i} pada Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung gaya inersia memakai percepatan titik asal sendi ^i a_i alih-alih percepatan pusat massa ^i a_{C_i}.</p>
   </details>
 
   <details>
@@ -1344,109 +408,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada posisi q1 = 0, q2 = 0 (lurus horizontal), dengan z ke atas dan gravitasi ke arah -y: ^0 a_0 = (0, +g, 0)^T.</p>
   <ul>
-    <li>S</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>e</li>
-    <li>t</li>
-    <li>a</li>
-    <li>p</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>v</li>
-    <li>e</li>
-    <li>k</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>v</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>e</li>
-    <li>s</li>
-    <li>e</li>
-    <li>r</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>m</li>
-    <li>b</li>
-    <li>u</li>
-    <li> </li>
-    <li>Y</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>Z</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>a</li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>m</li>
-    <li> </li>
-    <li>p</li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>a</li>
-    <li>r</li>
-    <li>.</li>
+    <li>Tetapkan nilai L1, L2, P_C1, P_C2, q, q_dot, q_ddot.</li>
+    <li>Jalankan perambatan i = 0 ke 1, lalu i = 1 ke 2.</li>
+    <li>Bandingkan nilai ^2 a_{C2} terhadap proyeksi turunan kedua posisi global.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tetapkan nilai L1, L2, P_C1, P_C2, q, q_dot, q_ddot.', 'Jalankan perambatan i = 0 ke 1, lalu i = 1 ke 2.', 'Bandingkan nilai ^2 a_{C2} terhadap proyeksi turunan kedua posisi global.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Untuk L1 = 1 m, P_C1 = (0,5, 0, 0)^T m, q1 = 0, q_dot_1 = 0, q_ddot_1 = 2 rad/s^2, tanpa gravitasi, hitung ^1 a_{C1}. Kunci jawaban: ^1 a_{C1} = (0, 1,0, 0)^T m/s^2.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Hanya untuk dua sendi revolut sebidang.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi data uji standar sebelum menyelesaikan torsi lengkap di Bab 6 dan Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menetapkan arah vektor gravitasi ketika menggeser sumbu Y dan Z pada diagram planar.</p>
   </details>
 
 </details>
@@ -1479,138 +456,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>I_xx = integral (y^2 + z^2) dm; I_xy = -integral (x y) dm (konvensi tanda negatif di luar diagonal mengikuti Craig dan Siciliano).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>b</li>
-    <li>a</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>n</li>
-    <li>e</li>
-    <li>g</li>
-    <li>a</li>
-    <li>t</li>
-    <li>i</li>
-    <li>f</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>e</li>
-    <li>l</li>
-    <li>e</li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li> </li>
-    <li>l</li>
-    <li>u</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>a</li>
-    <li>g</li>
-    <li>o</li>
-    <li>n</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>t</li>
-    <li>r</li>
-    <li>i</li>
-    <li>k</li>
-    <li>s</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>n</li>
-    <li>s</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>i</li>
-    <li>n</li>
-    <li>e</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>t</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>s</li>
-    <li>f</li>
-    <li>o</li>
-    <li>r</li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li>.</li>
+    <li>Tentukan kerangka koordinat tepat di pusat massa benda.</li>
+    <li>Evaluasi atau baca dari CAD elemen diagonal dan produk inersia.</li>
+    <li>Periksa konvensi tanda produk inersia perangkat lunak CAD sebelum menyalinnya.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tentukan kerangka koordinat tepat di pusat massa benda.', 'Evaluasi atau baca dari CAD elemen diagonal dan produk inersia.', 'Periksa konvensi tanda produk inersia perangkat lunak CAD sebelum menyalinnya.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Sebuah benda berbentuk balok seragam homogen berdimensi a x b x c dengan pusat massa di asal. Elemen luar diagonal manakah yang tidak nol? Kunci jawaban: Semua produk inersia nol karena ketiga bidang koordinat adalah bidang simetri balok.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas benda lunak atau fluida di dalam wadah.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Digunakan langsung pada persamaan Euler N_i = I alpha + omega x (I omega) di Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan tanda negatif pada elemen luar diagonal sehingga matriks tensor inersia salah tanda saat ditransformasikan.</p>
   </details>
 
   <details>
@@ -1636,99 +497,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>I_O = I_C + m [ (r^T r) E_3 - r r^T ], dengan E_3 matriks identitas 3 x 3.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>i</li>
-    <li> </li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li>-</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>m</li>
-    <li> </li>
-    <li>d</li>
-    <li>^</li>
-    <li>2</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>g</li>
-    <li>e</li>
-    <li>s</li>
-    <li>e</li>
-    <li>r</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>j</li>
-    <li>a</li>
-    <li>u</li>
-    <li>h</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>u</li>
-    <li>s</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>s</li>
-    <li>a</li>
-    <li>.</li>
+    <li>Pastikan I_C dan vektor offset r dinyatakan pada orientasi kerangka yang sama.</li>
+    <li>Hitung r^T r (kuadrat jarak) dan matriks r r^T.</li>
+    <li>Tambahkan suku translasi m [(r^T r) E_3 - r r^T] ke I_C.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Pastikan I_C dan vektor offset r dinyatakan pada orientasi kerangka yang sama.', 'Hitung r^T r (kuadrat jarak) dan matriks r r^T.', 'Tambahkan suku translasi m [(r^T r) E_3 - r r^T] ke I_C.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Batang ramping m = 3 kg, L = 1 m, I_zz,C = (1/12) m L^2 = 0,25 kg m^2 digeser r = (0,5, 0, 0)^T m. Hitung I_zz,O. Kunci jawaban: I_zz,O = 0,25 + 3*(0,25 - 0) = 1,0 kg m^2 (sesuai rumus ujung batang (1/3) m L^2).</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Hanya berlaku untuk translasi kerangka tanpa rotasi sumbu.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Sering dipakai saat menggabungkan inersia tautan dan beban ujung efektor di Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengurangi alih-alih menambah suku m d^2 saat bergeser menjauh dari pusat massa.</p>
   </details>
 
   <details>
@@ -1754,93 +538,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>^A I = ^A_B R (^B I) (^A_B R)^T.</p>
   <ul>
-    <li>S</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>l</li>
-    <li>e</li>
-    <li>t</li>
-    <li>a</li>
-    <li>k</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>s</li>
-    <li>p</li>
-    <li>o</li>
-    <li>s</li>
-    <li>e</li>
-    <li> </li>
-    <li>(</li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>u</li>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li> </li>
-    <li>R</li>
-    <li>^</li>
-    <li>T</li>
-    <li> </li>
-    <li>I</li>
-    <li> </li>
-    <li>R</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>b</li>
-    <li>u</li>
-    <li>t</li>
-    <li>u</li>
-    <li>h</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>R</li>
-    <li> </li>
-    <li>I</li>
-    <li> </li>
-    <li>R</li>
-    <li>^</li>
-    <li>T</li>
-    <li>)</li>
-    <li>.</li>
+    <li>Pastikan matriks R adalah rotasi yang memetakan vektor dari kerangka {B} ke {A}.</li>
+    <li>Kalikan R dengan I_B lalu kalikan hasilnya dari kanan dengan R^T.</li>
+    <li>Uji simetri dan nilai trace matriks hasil untuk memastikan tidak ada kesalahan urutan perkalian.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Pastikan matriks R adalah rotasi yang memetakan vektor dari kerangka {B} ke {A}.', 'Kalikan R dengan I_B lalu kalikan hasilnya dari kanan dengan R^T.', 'Uji simetri dan nilai trace matriks hasil untuk memastikan tidak ada kesalahan urutan perkalian.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika tensor diagonal I_B = diag(1, 4, 5) diputar 90 derajat mengelilingi sumbu z, tentukan I_A. Kunci jawaban: Sumbu x dan y bertukar peran sehingga I_A = diag(4, 1, 5) kg m^2.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas optimasi bentuk mekanik untuk meminimalkan inersia.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Wajib dikuasai saat menggabungkan model 3D ke tabel parameter dinamika pada Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah meletakkan transpose (menulis R^T I R saat yang dibutuhkan R I R^T).</p>
   </details>
 
   <details>
@@ -1866,122 +579,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Silinder pejal (jari-jari r, tinggi h sepanjang z): I_zz = 0,5 m r^2; I_xx = I_yy = (1/12) m (3 r^2 + h^2). Balok (a x b x c): I_xx = (1/12) m (b^2 + c^2).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>j</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li>-</li>
-    <li>j</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li> </li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li>-</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>a</li>
-    <li>m</li>
-    <li>e</li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li> </li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>u</li>
-    <li> </li>
-    <li>l</li>
-    <li>u</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>g</li>
-    <li>i</li>
-    <li> </li>
-    <li>1</li>
-    <li>2</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>r</li>
-    <li>u</li>
-    <li>m</li>
-    <li>u</li>
-    <li>s</li>
-    <li> </li>
-    <li>b</li>
-    <li>a</li>
-    <li>l</li>
-    <li>o</li>
-    <li>k</li>
-    <li>/</li>
-    <li>b</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>h</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>p</li>
-    <li>u</li>
-    <li>s</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>s</li>
-    <li>a</li>
-    <li>.</li>
+    <li>Ubah setiap tautan kompleks menjadi gabungan primitif balok/silinder.</li>
+    <li>Hitung massa dan tensor lokal setiap komponen.</li>
+    <li>Geser dan jumlahkan semua komponen pada pusat massa gabungan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Ubah setiap tautan kompleks menjadi gabungan primitif balok/silinder.', 'Hitung massa dan tensor lokal setiap komponen.', 'Geser dan jumlahkan semua komponen pada pusat massa gabungan.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Sebuah silinder aluminium pejal m = 2 kg, jari-jari r = 0,05 m, tinggi h = 0,4 m sepanjang sumbu z. Hitung I_zz dan I_xx terhadap pusat massa. Kunci jawaban: I_zz = 0,5(2)(0,0025) = 0,0025 kg m^2; I_xx = (2/12)(0,0075 + 0,16) = 0,0279 kg m^2.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Terbatas pada benda pejal homogen berdensitas konstan.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyediakan data numerik bagi contoh dinamika pada Bab 8 dan Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai jari-jari alih-alih diameter atau lupa membagi 12 pada rumus balok/batang terhadap pusat massa.</p>
   </details>
 
   <details>
@@ -2007,115 +620,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Syarat fisis wajib tensor utama (I1, I2, I3): I1 > 0, I2 > 0, I3 > 0 serta I1 + I2 >= I3, I2 + I3 >= I1, dan I3 + I1 >= I2.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>n</li>
-    <li> </li>
-    <li>n</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>i</li>
-    <li>n</li>
-    <li>e</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li>a</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>i</li>
-    <li>l</li>
-    <li> </li>
-    <li>C</li>
-    <li>A</li>
-    <li>D</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>h</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>t</li>
-    <li>i</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li> </li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>g</li>
-    <li>l</li>
-    <li>o</li>
-    <li>b</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li>-</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>p</li>
-    <li>u</li>
-    <li>s</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>u</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>.</li>
+    <li>Ekspor massa, P_C, dan I_C dalam satuan SI.</li>
+    <li>Hitung nilai eigen I_C dan periksa ketiganya positif.</li>
+    <li>Verifikasi ketidaksamaan segitiga pada ketiga nilai eigen.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Ekspor massa, P_C, dan I_C dalam satuan SI.', 'Hitung nilai eigen I_C dan periksa ketiganya positif.', 'Verifikasi ketidaksamaan segitiga pada ketiga nilai eigen.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Seorang insinyur melaporkan nilai eigen tensor I_C = (0,02, 0,03, 0,08) kg m^2. Apakah tensor ini valid secara fisis? Kunci jawaban: Tidak valid, karena 0,02 + 0,03 = 0,05 < 0,08 melanggar ketidaksamaan segitiga.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak mencakup eksperimen identifikasi parameter inersia dari data motor nyata.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi prasyarat kualitas data sebelum membangun model penuh pada Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin nilai inersia yang diambil CAD terhadap titik asal global alih-alih pusat massa tautan.</p>
   </details>
 
 </details>
@@ -2148,122 +668,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>K_i = (1/2) m_i v_{C_i}^T v_{C_i} + (1/2) omega_i^T I_{C_i} omega_i; K = sum_{i=1}^n K_i = (1/2) q_dot^T M(q) q_dot.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>h</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>t</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>s</li>
-    <li>l</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>i</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li> </li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li>-</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>p</li>
-    <li>u</li>
-    <li>s</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>I</li>
-    <li>_</li>
-    <li>C</li>
-    <li>.</li>
+    <li>Tentukan v_{C_i} dan omega_i memakai Jacobian pusat massa J_{vi} dan J_{wi}.</li>
+    <li>Substitusikan ke ekspresi energi kinetik tiap tautan.</li>
+    <li>Jumlahkan kontribusi seluruh tautan untuk memperoleh K total.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tentukan v_{C_i} dan omega_i memakai Jacobian pusat massa J_{vi} dan J_{wi}.', 'Substitusikan ke ekspresi energi kinetik tiap tautan.', 'Jumlahkan kontribusi seluruh tautan untuk memperoleh K total.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Tautan m = 2 kg memiliki v_C = (1, 0, 0)^T m/s, omega = (0, 0, 3)^T rad/s, dan I_zz,C = 0,1 kg m^2. Hitung K. Kunci jawaban: K = 0,5(2)(1) + 0,5(0,1)(9) = 1,0 + 0,45 = 1,45 J.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Mengabaikan energi kinetik rotor motor kecuali dimodelkan terpisah pada Bab 15.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Langsung digunakan untuk menyusun matriks inersia M(q) di Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan suku translasi memakai kecepatan titik asal sendi alih-alih pusat massa ketika memakai I_C.</p>
   </details>
 
   <details>
@@ -2289,113 +709,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>M(q) = sum_{i=1}^n [ m_i J_{vi}(q)^T J_{vi}(q) + J_{wi}(q)^T R_i(q) I_{C_i} R_i(q)^T J_{wi}(q) ].</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>c</li>
-    <li>a</li>
-    <li>m</li>
-    <li>p</li>
-    <li>u</li>
-    <li>r</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>J</li>
-    <li>_</li>
-    <li>{</li>
-    <li>w</li>
-    <li>i</li>
-    <li>}</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>m</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>b</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li>s</li>
-    <li> </li>
-    <li>d</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>I</li>
-    <li>_</li>
-    <li>{</li>
-    <li>C</li>
-    <li>_</li>
-    <li>i</li>
-    <li>}</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>m</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>l</li>
-    <li>o</li>
-    <li>k</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>r</li>
-    <li>o</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>R</li>
-    <li>_</li>
-    <li>i</li>
-    <li>.</li>
+    <li>Hitung Jacobian parsial J_{vi} dan J_{wi} untuk tiap pusat massa (kolom > i bernilai nol).</li>
+    <li>Putar tensor I_{C_i} ke kerangka basis dengan R_i.</li>
+    <li>Evaluasi jumlah kedua suku atas seluruh tautan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Hitung Jacobian parsial J_{vi} dan J_{wi} untuk tiap pusat massa (kolom > i bernilai nol).', 'Putar tensor I_{C_i} ke kerangka basis dengan R_i.', 'Evaluasi jumlah kedua suku atas seluruh tautan.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Mengapa kolom ke-j pada J_{vi} bernilai nol untuk semua j > i? Kunci jawaban: Karena gerak sendi hilir (j > i) tidak menggerakkan tautan hulu i pada rantai serial terbuka.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Berlaku pada rantai serial terbuka dengan tautan tegar.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjembatani materi Jacobian Buku 29 langsung ke matriks massa M(q) Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampurkan J_{wi} dalam kerangka basis dengan I_{C_i} dalam kerangka lokal tanpa rotasi R_i.</p>
   </details>
 
   <details>
@@ -2421,108 +750,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>U(q) = -sum_{i=1}^n m_i g^T p_{C_i}(q). Bila g = (0, 0, -9,81)^T, maka U_i = m_i g z_{C_i}.</p>
   <ul>
-    <li>S</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>k</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>-</li>
-    <li>g</li>
-    <li>^</li>
-    <li>T</li>
-    <li> </li>
-    <li>p</li>
-    <li>_</li>
-    <li>C</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>v</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li>k</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li> </li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>l</li>
-    <li>i</li>
-    <li>r</li>
-    <li>u</li>
-    <li>.</li>
+    <li>Tetapkan arah vektor gravitasi g dalam kerangka basis {0}.</li>
+    <li>Tentukan koordinat pusat massa p_{C_i}(q) dalam kerangka basis.</li>
+    <li>Jumlahkan -m_i g^T p_{C_i} untuk seluruh tautan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tetapkan arah vektor gravitasi g dalam kerangka basis {0}.', 'Tentukan koordinat pusat massa p_{C_i}(q) dalam kerangka basis.', 'Jumlahkan -m_i g^T p_{C_i} untuk seluruh tautan.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Lengan 1R m = 2 kg, panjang pusat massa 0,4 m diukur sudut q dari sumbu horizontal (g = 9,81 m/s^2). Hitung U(q) dan dU/dq. Kunci jawaban: U(q) = 2(9,81)(0,4) sin q = 7,848 sin q J; torsi gravitasi G(q) = dU/dq = 7,848 cos q N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak memasukkan energi potensial pegas atau counterbalance elastis kecuali sebagai ekstensi.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Dipakai pada pembentukan Lagrangian L = K - U di Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda pada perkalian -g^T p_C sehingga torsi gravitasi menarik ke arah yang keliru.</p>
   </details>
 
   <details>
@@ -2548,106 +791,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>U_total(q) = U_grav(q) + sum (1/2) k_s (q_s - q_{s0})^2.</p>
   <ul>
-    <li>L</li>
-    <li>u</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>p</li>
-    <li>o</li>
-    <li>s</li>
-    <li>i</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>s</li>
-    <li>e</li>
-    <li>t</li>
-    <li>i</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>a</li>
-    <li>w</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>g</li>
-    <li>a</li>
-    <li>s</li>
-    <li> </li>
-    <li>q</li>
-    <li>0</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>h</li>
-    <li>i</li>
-    <li>t</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>y</li>
-    <li>e</li>
-    <li>i</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>.</li>
+    <li>Identifikasi lokasi dan kekakuan setiap pegas terpasang.</li>
+    <li>Nyatakan simpangan pegas dalam variabel sendi q.</li>
+    <li>Tambahkan turunan dU_pegas/dq ke vektor gaya potensial.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Identifikasi lokasi dan kekakuan setiap pegas terpasang.', 'Nyatakan simpangan pegas dalam variabel sendi q.', 'Tambahkan turunan dU_pegas/dq ke vektor gaya potensial.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pegas torsi k_t = 10 N m/rad disetel q0 = 0. Pada posisi q = 0,5 rad, berapa energi tersimpan dan torsi pegas? Kunci jawaban: U = 0,5(10)(0,25) = 1,25 J; torsi pemulih k_t q = 5 N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas dinamika getaran fleksibel frekuensi tinggi pada tautan.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Mendukung perancangan robot hemat energi dan analisis lengan industri berat di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengurangkan posisi kesetimbangan awal pegas q0 saat menghitung torsi penyeimbang.</p>
   </details>
 
   <details>
@@ -2673,112 +832,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk massa titik m1, m2 di ujung L1, L2: K = 0,5(m1+m2)L1^2 q_dot_1^2 + 0,5 m2 L2^2 (q_dot_1+q_dot_2)^2 + m2 L1 L2 cos(q2) q_dot_1 (q_dot_1+q_dot_2).</p>
   <ul>
-    <li>L</li>
-    <li>u</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>b</li>
-    <li>a</li>
-    <li>h</li>
-    <li>w</li>
-    <li>a</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>d</li>
-    <li>u</li>
-    <li>t</li>
-    <li> </li>
-    <li>a</li>
-    <li>b</li>
-    <li>s</li>
-    <li>o</li>
-    <li>l</li>
-    <li>u</li>
-    <li>t</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>u</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>d</li>
-    <li>u</li>
-    <li>a</li>
-    <li> </li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>q</li>
-    <li>_</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li>_</li>
-    <li>1</li>
-    <li> </li>
-    <li>+</li>
-    <li> </li>
-    <li>q</li>
-    <li>_</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li>_</li>
-    <li>2</li>
-    <li>,</li>
-    <li> </li>
-    <li>b</li>
-    <li>u</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>q</li>
-    <li>_</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li>_</li>
-    <li>2</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>j</li>
-    <li>a</li>
-    <li>.</li>
+    <li>Tuliskan x1, y1, x2, y2 sebagai fungsi q1 dan q2.</li>
+    <li>Diferensialkan terhadap waktu lalu hitung x_dot^2 + y_dot^2.</li>
+    <li>Sederhanakan dengan identitas cos^2 + sin^2 = 1 dan cos(q1)cos(q1+q2)+sin(q1)sin(q1+q2)=cos(q2).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tuliskan x1, y1, x2, y2 sebagai fungsi q1 dan q2.', 'Diferensialkan terhadap waktu lalu hitung x_dot^2 + y_dot^2.', 'Sederhanakan dengan identitas cos^2 + sin^2 = 1 dan cos(q1)cos(q1+q2)+sin(q1)sin(q1+q2)=cos(q2).']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Cek nilai K saat q2 = 0 (lengan lurus) dan q_dot_2 = 0, m1 = 0, m2 = 1 kg, L1 = L2 = 1 m, q_dot_1 = 1 rad/s. Kunci jawaban: Jarak massa m2 adalah 2 m sehingga kecepatan 2 m/s dan K = 0,5(1)(4) = 2 J. Rumus memberikan 0,5(1)(1)+0,5(1)(1)+1(1)(1)(1)(1) = 2 J.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Menggunakan model massa titik terpusat agar aljabar ringkas sebelum ekspansi tautan penuh di Bab 8.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi titik masuk langsung menuju persamaan Euler-Lagrange pada Bab 8 dan Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa kecepatan sudut absolut tautan kedua adalah q_dot_1 + q_dot_2, bukan q_dot_2 saja.</p>
   </details>
 
 </details>
@@ -2811,96 +880,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>F_i = m_i a_{C_i}.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>d</li>
-    <li>u</li>
-    <li>a</li>
-    <li> </li>
-    <li>k</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>v</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>d</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>s</li>
-    <li>u</li>
-    <li>n</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li> </li>
-    <li>^</li>
-    <li>0</li>
-    <li> </li>
-    <li>a</li>
-    <li>_</li>
-    <li>0</li>
-    <li>.</li>
+    <li>Nyatakan percepatan pusat massa ^i a_{C_i} dalam kerangka {i}.</li>
+    <li>Kalikan dengan massa skalar m_i.</li>
+    <li>Gunakan vektor ^i F_i dalam keseimbangan gaya tautan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Nyatakan percepatan pusat massa ^i a_{C_i} dalam kerangka {i}.', 'Kalikan dengan massa skalar m_i.', 'Gunakan vektor ^i F_i dalam keseimbangan gaya tautan.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Tautan m = 4 kg memiliki ^i a_{C_i} = (2, -1, 9,81)^T m/s^2. Hitung gaya neto ^i F_i. Kunci jawaban: ^i F_i = (8, -4, 39,24)^T N.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Berlaku pada benda tegar tunggal bermassa konstan.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Dipakai pada langkah perambatan dalam Bab 7 untuk menghitung gaya sendi f_i.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan berat benda dua kali ketika gravitasi sudah disuntikkan ke ^0 a_0.</p>
   </details>
 
   <details>
@@ -2926,134 +921,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>^i N_i = ^i I_{C_i} ^i alpha_i + ^i omega_i x (^i I_{C_i} ^i omega_i).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>h</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>o</li>
-    <li>m</li>
-    <li>e</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>x</li>
-    <li> </li>
-    <li>(</li>
-    <li>I</li>
-    <li> </li>
-    <li>o</li>
-    <li>m</li>
-    <li>e</li>
-    <li>g</li>
-    <li>a</li>
-    <li>)</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>l</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>3</li>
-    <li>D</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>i</li>
-    <li>l</li>
-    <li>i</li>
-    <li>k</li>
-    <li>i</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>d</li>
-    <li>u</li>
-    <li>t</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>m</li>
-    <li>u</li>
-    <li>l</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>d</li>
-    <li>u</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>m</li>
-    <li>b</li>
-    <li>u</li>
-    <li> </li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>u</li>
-    <li> </li>
-    <li>l</li>
-    <li>e</li>
-    <li>b</li>
-    <li>i</li>
-    <li>h</li>
-    <li>.</li>
+    <li>Pastikan ^i I_{C_i} dinyatakan di kerangka {i} yang menempel pada benda sehingga nilainya konstan.</li>
+    <li>Hitung momentum sudut L = I omega.</li>
+    <li>Evaluasi I alpha + omega x L.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Pastikan ^i I_{C_i} dinyatakan di kerangka {i} yang menempel pada benda sehingga nilainya konstan.', 'Hitung momentum sudut L = I omega.', 'Evaluasi I alpha + omega x L.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Sebuah tautan planar berputar di bidang xy sehingga omega = (0, 0, 5)^T rad/s dan alpha = (0, 0, 2)^T rad/s^2, dengan sumbu z sebagai sumbu utama (I_xz = I_yz = 0). Hitung N_i bila I_zz = 0,4 kg m^2. Kunci jawaban: omega x (I omega) = 0; N_i = (0, 0, 0,8)^T N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Asumsi I_{C_i} berada di pusat massa agar tidak muncul suku silang tambahan.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi inti komputasi torsi rotasi pada algoritma Newton-Euler Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan suku omega x (I omega) pada lengan 3D yang memiliki kecepatan sudut simultan di dua sumbu atau lebih.</p>
   </details>
 
   <details>
@@ -3079,115 +962,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>f_i - f_{i+1} = F_i; n_i - n_{i+1} - P_{C_i} x f_i + (P_{i+1} - P_{C_i}) x f_{i+1} = N_i (terhadap pusat massa), yang disederhanakan terhadap titik asal sendi {i}.</p>
   <ul>
-    <li>S</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>g</li>
-    <li>a</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>r</li>
-    <li>e</li>
-    <li>a</li>
-    <li>k</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>f</li>
-    <li>_</li>
-    <li>{</li>
-    <li>i</li>
-    <li>+</li>
-    <li>1</li>
-    <li>}</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>u</li>
-    <li>j</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>j</li>
-    <li>u</li>
-    <li>s</li>
-    <li>t</li>
-    <li>r</li>
-    <li>u</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li>l</li>
-    <li>.</li>
+    <li>Gambarkan arah positif f_i dan n_i pada sendi masuk.</li>
+    <li>Gambarkan gaya reaksi berlawanan arah pada sendi keluar.</li>
+    <li>Susun kesetimbangan translasi dan rotasi di kerangka {i}.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Gambarkan arah positif f_i dan n_i pada sendi masuk.', 'Gambarkan gaya reaksi berlawanan arah pada sendi keluar.', 'Susun kesetimbangan translasi dan rotasi di kerangka {i}.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pada tautan ujung efektor (tautan n) yang menyentuh lingkungan dengan gaya luar f_{n+1} yang menekan balik ujung, bagaimana hubungan f_n? Kunci jawaban: f_n = F_n + R_{n+1} f_{n+1} (gaya dari tautan n-1 harus mengatasi inersia plus gaya kontak).</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Berfokus pada sambungan ideal tanpa kelonggaran (backlash).</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Langsung dirangkai menjadi rekursi mundur pada Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda pada gaya reaksi f_{i+1} sehingga beban ujung justru mengurangi torsi sendi pangkal.</p>
   </details>
 
   <details>
@@ -3213,103 +1003,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>^i n_i = ^i N_i + ^{i}_{i+1} R ^{i+1} n_{i+1} + ^i P_{C_i} x ^i F_i + ^i P_{i+1} x (^{i}_{i+1} R ^{i+1} f_{i+1}).</p>
   <ul>
-    <li>L</li>
-    <li>u</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>u</li>
-    <li>t</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>^</li>
-    <li>{</li>
-    <li>i</li>
-    <li>+</li>
-    <li>1</li>
-    <li>}</li>
-    <li> </li>
-    <li>f</li>
-    <li>_</li>
-    <li>{</li>
-    <li>i</li>
-    <li>+</li>
-    <li>1</li>
-    <li>}</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>^</li>
-    <li>{</li>
-    <li>i</li>
-    <li>+</li>
-    <li>1</li>
-    <li>}</li>
-    <li> </li>
-    <li>n</li>
-    <li>_</li>
-    <li>{</li>
-    <li>i</li>
-    <li>+</li>
-    <li>1</li>
-    <li>}</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>{</li>
-    <li>i</li>
-    <li>}</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>b</li>
-    <li>e</li>
-    <li>l</li>
-    <li>u</li>
-    <li>m</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>j</li>
-    <li>u</li>
-    <li>m</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li>.</li>
+    <li>Putar gaya dan momen dari kerangka {i+1} ke kerangka {i} memakai ^{i}_{i+1} R.</li>
+    <li>Hitung momen inersia tambahan ^i P_{C_i} x ^i F_i.</li>
+    <li>Jumlahkan seluruh suku untuk mendapatkan ^i n_i.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Putar gaya dan momen dari kerangka {i+1} ke kerangka {i} memakai ^{i}_{i+1} R.', 'Hitung momen inersia tambahan ^i P_{C_i} x ^i F_i.', 'Jumlahkan seluruh suku untuk mendapatkan ^i n_i.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Bila P_{C_i} = (0,5, 0, 0)^T m dan F_i = (0, 10, 0)^T N, berapa kontribusi ^i P_{C_i} x ^i F_i? Kunci jawaban: (0, 0, 5)^T N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Hanya berlaku bila P_{C_i} dan P_{i+1} diukur dari asal kerangka {i}.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Rumus inti langkah perambatan dalam Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memutar ^{i+1} f_{i+1} dan ^{i+1} n_{i+1} ke kerangka {i} sebelum menjumlahkan.</p>
   </details>
 
   <details>
@@ -3335,96 +1044,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Torsi sendi revolut: tau_i = (^i n_i)^T (^i Z_i). Untuk sendi prismatik: tau_i = (^i f_i)^T (^i Z_i).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>m</li>
-    <li>a</li>
-    <li> </li>
-    <li>d</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>N</li>
-    <li>_</li>
-    <li>1</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>j</li>
-    <li>a</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>h</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>P</li>
-    <li>_</li>
-    <li>C</li>
-    <li> </li>
-    <li>x</li>
-    <li> </li>
-    <li>F</li>
-    <li>_</li>
-    <li>1</li>
-    <li>.</li>
+    <li>Hitung F_1 = m a_{C1} dan N_1 = I_C alpha.</li>
+    <li>Evaluasi n_1 = N_1 + P_C x F_1 + P_2 x f_2.</li>
+    <li>Ambil komponen sumbu z sebagai torsi penggerak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Hitung F_1 = m a_{C1} dan N_1 = I_C alpha.', 'Evaluasi n_1 = N_1 + P_C x F_1 + P_2 x f_2.', 'Ambil komponen sumbu z sebagai torsi penggerak.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Batang seragam m = 2 kg, L = 1 m (P_C = 0,5 m, I_C = 1/6 kg m^2) berputar q_ddot = 3 rad/s^2 tanpa gaya luar atau gravitasi. Hitung F_1, N_1, dan tau_1. Kunci jawaban: a_C = 1,5 m/s^2 -> F_1 = 3 N; N_1 = 0,5 N m; tau_1 = 0,5 + 0,5*3 = 2,0 N m (cek: I_O * 3 = (2/3)*3 = 2,0 N m).</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Berlaku pada tautan tunggal berbidang datar.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi batu loncatan sebelum menerapkan rekursi multi-tautan Bab 6 dan 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap torsi motor sama dengan N_1 saja tanpa menambahkan suku P_C x F_1.</p>
   </details>
 
 </details>
@@ -3457,111 +1092,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lintasan keluar (i = 0..n-1): hitung omega, alpha, a, a_C, F, N. Lintasan masuk (i = n..1): hitung f, n, dan tau.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>h</li>
-    <li>i</li>
-    <li>t</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>l</li>
-    <li>i</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>l</li>
-    <li>u</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li>h</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>u</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>h</li>
-    <li>i</li>
-    <li>l</li>
-    <li>i</li>
-    <li>r</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>l</li>
-    <li>u</li>
-    <li>m</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>k</li>
-    <li>e</li>
-    <li>t</li>
-    <li>a</li>
-    <li>h</li>
-    <li>u</li>
-    <li>i</li>
-    <li>.</li>
+    <li>Tetapkan kondisi awal basis diam (^0 omega_0 = 0, ^0 alpha_0 = 0, ^0 a_0 = -g).</li>
+    <li>Jalankan perulangan luar ke ujung efektor.</li>
+    <li>Tetapkan gaya/momen luar pada ujung efektor lalu jalankan perulangan ke pangkal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tetapkan kondisi awal basis diam (^0 omega_0 = 0, ^0 alpha_0 = 0, ^0 a_0 = -g).', 'Jalankan perulangan luar ke ujung efektor.', 'Tetapkan gaya/momen luar pada ujung efektor lalu jalankan perulangan ke pangkal.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika robot 6 derajat kebebasan membutuhkan sekitar 150 operasi kali-tambah per tautan dalam Newton-Euler, berapa orde total operasinya per siklus kendali? Kunci jawaban: Sekitar 900 operasi per siklus, sangat cepat bagi mikroprosesor modern pada frekuensi 1 kHz.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas varian algoritma Articulate-Body (ABA) untuk dinamika maju.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyiapkan gambaran menyeluruh bagi Bab 6 (lintasan keluar) dan Bab 7 (lintasan masuk).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung torsi sendi pada saat lintasan keluar padahal beban tautan hilir belum diketahui.</p>
   </details>
 
   <details>
@@ -3587,124 +1133,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika sumbu Z_0 menghadap vertikal ke atas, maka g = (0, 0, -9,81)^T m/s^2 dan ^0 a_0 = (0, 0, +9,81)^T m/s^2.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>-</li>
-    <li>g</li>
-    <li> </li>
-    <li>l</li>
-    <li>a</li>
-    <li>l</li>
-    <li>u</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>t</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>h</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>_</li>
-    <li>i</li>
-    <li> </li>
-    <li>g</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>F</li>
-    <li>_</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>e</li>
-    <li>f</li>
-    <li>e</li>
-    <li>k</li>
-    <li> </li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>v</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>j</li>
-    <li>a</li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>d</li>
-    <li>u</li>
-    <li>a</li>
-    <li> </li>
-    <li>k</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li> </li>
-    <li>l</li>
-    <li>i</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>.</li>
+    <li>Tentukan arah vektor gravitasi nyata relatif terhadap kerangka basis {0}.</li>
+    <li>Balik tandanya untuk memperoleh ^0 a_0.</li>
+    <li>Masukkan ke awal perulangan rekursi keluar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tentukan arah vektor gravitasi nyata relatif terhadap kerangka basis {0}.', 'Balik tandanya untuk memperoleh ^0 a_0.', 'Masukkan ke awal perulangan rekursi keluar.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Robot dipasang terbalik di langit-langit sehingga sumbu Z_0 mengarah ke lantai. Berapa ^0 a_0? Kunci jawaban: Gravitasi searah +Z_0 (0, 0, +9,81)^T, maka ^0 a_0 = (0, 0, -9,81)^T m/s^2.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Asumsi basis terpasang pada kerangka inersial diam.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Memastikan nilai G(q) yang diperoleh dari Newton-Euler cocok dengan dU/dq di Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan -g lalu tetap menambahkan berat m_i g pada F_i sehingga efek gravitasi menjadi dua kali lipat.</p>
   </details>
 
   <details>
@@ -3730,123 +1174,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>^{i+1}omega_{i+1} = R ^i omega_i + q_dot z; ^{i+1}alpha_{i+1} = R ^i alpha_i + (R ^i omega_i) x q_dot z + q_ddot z.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>u</li>
-    <li>n</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li>m</li>
-    <li>e</li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li> </li>
-    <li>r</li>
-    <li>o</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>^</li>
-    <li>{</li>
-    <li>i</li>
-    <li>}</li>
-    <li>_</li>
-    <li>{</li>
-    <li>i</li>
-    <li>+</li>
-    <li>1</li>
-    <li>}</li>
-    <li> </li>
-    <li>R</li>
-    <li> </li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li>-</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>i</li>
-    <li>n</li>
-    <li>v</li>
-    <li>e</li>
-    <li>r</li>
-    <li>s</li>
-    <li>/</li>
-    <li>t</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>s</li>
-    <li>p</li>
-    <li>o</li>
-    <li>s</li>
-    <li>e</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>^</li>
-    <li>{</li>
-    <li>i</li>
-    <li>+</li>
-    <li>1</li>
-    <li>}</li>
-    <li>_</li>
-    <li>i</li>
-    <li> </li>
-    <li>R</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>l</li>
-    <li>i</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>l</li>
-    <li>u</li>
-    <li>a</li>
-    <li>r</li>
-    <li>.</li>
+    <li>Bangun matriks rotasi ^{i+1}_i R dari sudut sendi dan parameter twist alpha.</li>
+    <li>Evaluasi kecepatan sudut dan percepatan sudut.</li>
+    <li>Hitung percepatan asal, percepatan pusat massa, F, dan N.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Bangun matriks rotasi ^{i+1}_i R dari sudut sendi dan parameter twist alpha.', 'Evaluasi kecepatan sudut dan percepatan sudut.', 'Hitung percepatan asal, percepatan pusat massa, F, dan N.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pada sendi revolut dengan ^i omega_i sejajar sumbu z tautan i+1, apakah suku (R ^i omega_i) x q_dot z bernilai nol? Kunci jawaban: Ya, karena perkalian silang dua vektor sejajar bernilai nol.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Mengikuti konvensi DH termodifikasi Craig (sumbu i di kerangka i).</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Berpasangan langsung dengan versi sendi prismatik di subbab D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan parameter rotasi ^{i}_{i+1} R alih-alih invers/transposenya ^{i+1}_i R pada lintasan keluar.</p>
   </details>
 
   <details>
@@ -3872,78 +1215,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>^{i+1}omega_{i+1} = R ^i omega_i; ^{i+1}a_{i+1} = R (alpha x P + omega x (omega x P) + a) + 2 ^{i+1}omega_{i+1} x (d_dot z) + d_ddot z.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>h</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>f</li>
-    <li>a</li>
-    <li>k</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>2</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>C</li>
-    <li>o</li>
-    <li>r</li>
-    <li>i</li>
-    <li>o</li>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li>.</li>
+    <li>Perbarui omega dan alpha tanpa penambahan q_dot atau q_ddot.</li>
+    <li>Hitung percepatan asal seperti sendi kaku.</li>
+    <li>Tambahkan suku Coriolis dan percepatan geser d_ddot z.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Perbarui omega dan alpha tanpa penambahan q_dot atau q_ddot.', 'Hitung percepatan asal seperti sendi kaku.', 'Tambahkan suku Coriolis dan percepatan geser d_ddot z.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Lengan berputar omega = (0, 0, 2)^T rad/s sembari sendi prismatik memanjang d_dot = 0,5 m/s ke arah sumbu x lokal (z sendi di x). Hitung percepatan Coriolis. Kunci jawaban: 2 omega x v_rel = 2 (0,0,2)^T x (0,5,0,0)^T = (0, 2,0, 0)^T m/s^2.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas gesekan luncur rel pemandu (dibahas pada Bab 12).</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Melengkapi dukungan untuk robot PRR, RRP (SCARA), dan silindris.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan faktor angka 2 pada suku percepatan Coriolis.</p>
   </details>
 
   <details>
@@ -3969,97 +1256,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk setiap tautan i = 1, 2 catat: [omega_i, alpha_i, a_i, a_{Ci}, F_i, N_i] dalam kerangka lokal {i}.</p>
   <ul>
-    <li>T</li>
-    <li>i</li>
-    <li>d</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>u</li>
-    <li>t</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>^</li>
-    <li>1</li>
-    <li> </li>
-    <li>a</li>
-    <li>_</li>
-    <li>1</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>h</li>
-    <li>i</li>
-    <li>t</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>^</li>
-    <li>2</li>
-    <li> </li>
-    <li>a</li>
-    <li>_</li>
-    <li>2</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>o</li>
-    <li>s</li>
-    <li>i</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>q</li>
-    <li>2</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>n</li>
-    <li>o</li>
-    <li>l</li>
-    <li>.</li>
+    <li>Buat kolom tautan 1 dan tautan 2.</li>
+    <li>Hitung secara berurutan dari atas ke bawah untuk tautan 1 terlebih dahulu.</li>
+    <li>Gunakan keluaran tautan 1 sebagai masukan tautan 2.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Buat kolom tautan 1 dan tautan 2.', 'Hitung secara berurutan dari atas ke bawah untuk tautan 1 terlebih dahulu.', 'Gunakan keluaran tautan 1 sebagai masukan tautan 2.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Bila pada posisi q1 = 0, q2 = 0 semua kecepatan dan percepatan nol dengan g ke arah -y, tentukan arah dan nilai ^1 F_1 untuk m1 = 2 kg. Kunci jawaban: ^0 a_0 = (0, 9,81, 0)^T m/s^2; ^1 F_1 = (0, 19,62, 0)^T N.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Terbatas pada perhitungan satu sampel waktu sesaat.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Data tabel ini langsung dipakai sebagai masukan lintasan masuk pada Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tidak memutar percepatan ^1 a_1 saat menghitung ^2 a_2 pada posisi q2 tak nol.</p>
   </details>
 
 </details>
@@ -4092,144 +1304,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>f_{n+1} = gaya yang diberikan robot ke lingkungan (reaksi lingkungan ke robot adalah -f_{n+1}, sudah dimasukkan ke konvensi tanda persamaan masuk).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>h</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>g</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li>m</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>b</li>
-    <li>a</li>
-    <li>i</li>
-    <li>k</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>l</li>
-    <li>a</li>
-    <li>l</li>
-    <li>u</li>
-    <li>i</li>
-    <li> </li>
-    <li>f</li>
-    <li>_</li>
-    <li>{</li>
-    <li>n</li>
-    <li>+</li>
-    <li>1</li>
-    <li>}</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>u</li>
-    <li>p</li>
-    <li>u</li>
-    <li>n</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>l</li>
-    <li>a</li>
-    <li>l</li>
-    <li>u</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>_</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>h</li>
-    <li>i</li>
-    <li>t</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li>.</li>
+    <li>Tentukan apakah ujung efektor bergerak bebas atau berkontak.</li>
+    <li>Nyatakan gaya dan momen kontak dalam kerangka {n+1}.</li>
+    <li>Verifikasi bahwa tanda gaya searah dengan dorongan yang harus dilawan motor.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tentukan apakah ujung efektor bergerak bebas atau berkontak.', 'Nyatakan gaya dan momen kontak dalam kerangka {n+1}.', 'Verifikasi bahwa tanda gaya searah dengan dorongan yang harus dilawan motor.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Robot menggenggam kotak seberat 10 N tanpa akselerasi. Jika dihitung memakai trik gravitasi di basis, berapa f_{n+1}? Kunci jawaban: Cukup tambahkan massa kotak ke massa tautan n (atau setel f_{n+1} = beban ke bawah sebesar 10 N dalam kerangka {n+1} tanpa menambah massa tautan n).</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Asumsi beban dipegang kaku tanpa selip di penjepit.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menutup keterkaitan antara gaya kontak statis Buku 29 dan dinamika penuh.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan berat benda di genggaman baik melalui f_{n+1} maupun melalui penambahan massa m_n sehingga beban terhitung ganda.</p>
   </details>
 
   <details>
@@ -4255,104 +1345,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>^i f_i = ^{i}_{i+1} R ^{i+1} f_{i+1} + ^i F_i; ^i n_i = ^i N_i + ^{i}_{i+1} R ^{i+1} n_{i+1} + ^i P_{C_i} x ^i F_i + ^i P_{i+1} x (^{i}_{i+1} R ^{i+1} f_{i+1}).</p>
   <ul>
-    <li>S</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>i</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>v</li>
-    <li>e</li>
-    <li>k</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>p</li>
-    <li>o</li>
-    <li>s</li>
-    <li>i</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>h</li>
-    <li>i</li>
-    <li>t</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li> </li>
-    <li>g</li>
-    <li>a</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>h</li>
-    <li>i</li>
-    <li>l</li>
-    <li>i</li>
-    <li>r</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>h</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>t</li>
-    <li>i</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li> </li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>{</li>
-    <li>i</li>
-    <li>}</li>
-    <li>.</li>
+    <li>Mulai dari indeks i = n dan evaluasi f_n serta n_n.</li>
+    <li>Putar hasil ke kerangka i-1 memakai ^{i-1}_i R.</li>
+    <li>Ulangi hingga mencapai sendi pangkal i = 1.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Mulai dari indeks i = n dan evaluasi f_n serta n_n.', 'Putar hasil ke kerangka i-1 memakai ^{i-1}_i R.', 'Ulangi hingga mencapai sendi pangkal i = 1.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika seluruh kecepatan dan percepatan nol serta g = 0, persamaan masuk tereduksi menjadi apa? Kunci jawaban: f_i = R f_{i+1} dan n_i = R n_{i+1} + P_{i+1} x (R f_{i+1}), identik dengan perambatan gaya statis tau = J^T F dari Buku 29.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak memasukkan rugi-rugi gesekan bantalan dan transmisi (dibahas pada Bab 12).</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Melengkapi siklus algoritma dari Bab 6 menjadi torsi terhitung.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah memilih vektor posisi saat menghitung momen gaya hilir terhadap titik asal {i}.</p>
   </details>
 
   <details>
@@ -4378,119 +1386,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sendi revolut: tau_i = (^i n_i)^T (^i Z_i). Sendi prismatik: tau_i = (^i f_i)^T (^i Z_i).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>i</li>
-    <li>l</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>g</li>
-    <li>n</li>
-    <li>i</li>
-    <li>t</li>
-    <li>u</li>
-    <li>d</li>
-    <li>o</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>u</li>
-    <li>h</li>
-    <li> </li>
-    <li>|</li>
-    <li>|</li>
-    <li>n</li>
-    <li>_</li>
-    <li>i</li>
-    <li>|</li>
-    <li>|</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>b</li>
-    <li>a</li>
-    <li>g</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li>h</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>l</li>
-    <li>a</li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li>/</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>.</li>
+    <li>Evaluasi vektor ^i n_i dan ^i f_i.</li>
+    <li>Lakukan produk titik (dot product) dengan vektor sumbu sendi (0, 0, 1)^T.</li>
+    <li>Catat komponen tersisa sebagai gaya reaksi untuk analisis kekuatan mekanik.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Evaluasi vektor ^i n_i dan ^i f_i.', 'Lakukan produk titik (dot product) dengan vektor sumbu sendi (0, 0, 1)^T.', 'Catat komponen tersisa sebagai gaya reaksi untuk analisis kekuatan mekanik.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pada suatu sendi revolut diperoleh ^i n_i = (12, -5, 18)^T N m. Berapa torsi yang harus dikeluarkan aktuator? Kunci jawaban: 18 N m; komponen 12 N m dan -5 N m adalah momen lentur yang ditahan bantalan.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak memasukkan efisiensi gearbox atau gesekan internal.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi data utama untuk pemilihan motor dan peredam di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil magnitudo penuh ||n_i|| sebagai torsi motor padahal beban lateral ditahan rangka/bantalan.</p>
   </details>
 
   <details>
@@ -4516,132 +1427,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>G(q) = RNEA(q, 0, 0, g); C(q, q_dot) q_dot = RNEA(q, q_dot, 0, 0); M_{:,j}(q) = RNEA(q, 0, e_j, 0).</p>
   <ul>
-    <li>L</li>
-    <li>u</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>v</li>
-    <li>e</li>
-    <li>k</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>v</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>e</li>
-    <li>k</li>
-    <li>s</li>
-    <li>t</li>
-    <li>r</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>k</li>
-    <li>o</li>
-    <li>l</li>
-    <li>o</li>
-    <li>m</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>t</li>
-    <li>r</li>
-    <li>i</li>
-    <li>k</li>
-    <li>s</li>
-    <li> </li>
-    <li>M</li>
-    <li>(</li>
-    <li>q</li>
-    <li>)</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>n</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>v</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>i</li>
-    <li>k</li>
-    <li>u</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li> </li>
-    <li>k</li>
-    <li>o</li>
-    <li>l</li>
-    <li>o</li>
-    <li>m</li>
-    <li>.</li>
+    <li>Panggil RNEA dengan q_dot = 0, q_ddot = 0, g aktif untuk memperoleh G(q).</li>
+    <li>Matikan g, jalankan dengan q_dot aktif dan q_ddot = 0 untuk memperoleh suku Coriolis/sentrifugal.</li>
+    <li>Matikan g dan q_dot, nyalakan q_ddot = e_j satu per satu untuk mengisi setiap kolom M(q).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Panggil RNEA dengan q_dot = 0, q_ddot = 0, g aktif untuk memperoleh G(q).', 'Matikan g, jalankan dengan q_dot aktif dan q_ddot = 0 untuk memperoleh suku Coriolis/sentrifugal.', 'Matikan g dan q_dot, nyalakan q_ddot = e_j satu per satu untuk mengisi setiap kolom M(q).']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Untuk robot 3 DOF, berapa kali pemanggilan RNEA yang dibutuhkan guna membangun G(q) dan seluruh kolom matriks M(q)? Kunci jawaban: 1 kali untuk G(q) dan 3 kali untuk M(q) (total 4 kali; 5 kali bila termasuk suku C).</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Metode ekstraksi numerik untuk evaluasi di satu titik q, bukan ekspresi simbolik tertutup.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Sangat praktis untuk memecahkan dinamika maju pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mematikan vektor gravitasi saat mengekstrak kolom matriks M(q) sehingga nilai gravitasi ikut masuk ke kolom.</p>
   </details>
 
   <details>
@@ -4667,106 +1468,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk lengan 2R planar di posisi horizontal q1 = q2 = 0, diam, massa m1, m2 di ujung L1, L2: tau_2 = m2 g L2 dan tau_1 = (m1 + m2) g L1 + m2 g L2.</p>
   <ul>
-    <li>L</li>
-    <li>u</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>y</li>
-    <li>e</li>
-    <li>r</li>
-    <li>t</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>l</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li> </li>
-    <li>L</li>
-    <li>1</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>e</li>
-    <li>s</li>
-    <li>e</li>
-    <li>r</li>
-    <li> </li>
-    <li>g</li>
-    <li>a</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>f</li>
-    <li>_</li>
-    <li>2</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>2</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>1</li>
-    <li>.</li>
+    <li>Masukkan f_3 = 0 dan n_3 = 0.</li>
+    <li>Hitung ^2 f_2 = ^2 F_2 dan ^2 n_2 = P_{C2} x ^2 F_2; baca tau_2.</li>
+    <li>Hitung ^1 f_1 dan ^1 n_1; baca tau_1 lalu cocokkan dengan statika.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Masukkan f_3 = 0 dan n_3 = 0.', 'Hitung ^2 f_2 = ^2 F_2 dan ^2 n_2 = P_{C2} x ^2 F_2; baca tau_2.', 'Hitung ^1 f_1 dan ^1 n_1; baca tau_1 lalu cocokkan dengan statika.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Diberikan m1 = m2 = 1 kg, L1 = L2 = 0,5 m, g = 9,81 m/s^2, posisi horizontal diam. Hitung tau_2 dan tau_1. Kunci jawaban: tau_2 = 1(9,81)(0,5) = 4,905 N m; tau_1 = 2(9,81)(0,5) + 4,905 = 14,715 N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Menguji konfigurasi diam atau percepatan tunggal sederhana untuk keterbacaan hitungan.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Hasil tau_1 dan tau_2 ini akan diuji ulang memakai formulasi Lagrange di Bab 8 dan Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan lengan momen L1 saat menggeser gaya f_2 dari kerangka 2 ke kerangka 1.</p>
   </details>
 
 </details>
@@ -4799,87 +1516,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>d/dt (dL / dq_dot_i) - dL / dq_i = tau_i, untuk setiap i = 1, ..., n.</p>
   <ul>
-    <li>S</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>d</li>
-    <li>u</li>
-    <li>a</li>
-    <li> </li>
-    <li>(</li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>u</li>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li> </li>
-    <li>+</li>
-    <li> </li>
-    <li>d</li>
-    <li>L</li>
-    <li>/</li>
-    <li>d</li>
-    <li>q</li>
-    <li>_</li>
-    <li>i</li>
-    <li> </li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li>-</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>-</li>
-    <li> </li>
-    <li>d</li>
-    <li>L</li>
-    <li>/</li>
-    <li>d</li>
-    <li>q</li>
-    <li>_</li>
-    <li>i</li>
-    <li>)</li>
-    <li>.</li>
+    <li>Bentuk fungsi skalar energi kinetik K dan energi potensial U.</li>
+    <li>Hitung L = K - U.</li>
+    <li>Terapkan operator turunan Euler-Lagrange untuk masing-masing koordinat q_i.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Bentuk fungsi skalar energi kinetik K dan energi potensial U.', 'Hitung L = K - U.', 'Terapkan operator turunan Euler-Lagrange untuk masing-masing koordinat q_i.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Untuk bandul sederhana satu sendi dengan L = (1/2) m l^2 q_dot^2 - m g l (1 - cos q), turunkan persamaan geraknya. Kunci jawaban: d/dt(m l^2 q_dot) - (-m g l sin q) = m l^2 q_ddot + m g l sin q = tau.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan kalkulus variasi secara formal dari nol.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi pelengkap analitis yang menghasilkan hasil identik dengan Newton-Euler di Bab 6-7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda pada suku kedua (menulis + dL/dq_i alih-alih - dL/dq_i).</p>
   </details>
 
   <details>
@@ -4905,101 +1557,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>sum_j M_{ij}(q) q_ddot_j + sum_{j,k} [ dM_{ij}/dq_k - 0,5 dM_{jk}/dq_i ] q_dot_j q_dot_k + dU/dq_i = tau_i.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>d</li>
-    <li>/</li>
-    <li>d</li>
-    <li>t</li>
-    <li>(</li>
-    <li>M</li>
-    <li> </li>
-    <li>q</li>
-    <li>_</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li>)</li>
-    <li> </li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>m</li>
-    <li>a</li>
-    <li> </li>
-    <li>d</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>M</li>
-    <li> </li>
-    <li>q</li>
-    <li>_</li>
-    <li>d</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>h</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>M</li>
-    <li>_</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>q</li>
-    <li>_</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li>.</li>
+    <li>Hitung turunan parsial dL/dq_dot_i = sum_j M_{ij} q_dot_j.</li>
+    <li>Ambil turunan waktu d/dt dari suku tersebut.</li>
+    <li>Kurangkan dengan dK/dq_i - dU/dq_i dan kelompokkan suku.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Hitung turunan parsial dL/dq_dot_i = sum_j M_{ij} q_dot_j.', 'Ambil turunan waktu d/dt dari suku tersebut.', 'Kurangkan dengan dK/dq_i - dU/dq_i dan kelompokkan suku.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Bila semua elemen matriks M(q) bernilai konstan (tidak bergantung posisi q), apa yang terjadi pada suku Coriolis dan sentrifugal? Kunci jawaban: Semua turunan parsial dM/dq bernilai nol sehingga suku Coriolis dan sentrifugal hilang seluruhnya.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Terbatas pada sistem mekanis tanpa kendala non-holonomik.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Langsung dirapikan memakai simbol Christoffel pada subbab berikutnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap d/dt(M q_dot) hanya sama dengan M q_ddot tanpa menambahkan M_dot q_dot.</p>
   </details>
 
   <details>
@@ -5025,109 +1598,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>c_{ijk}(q) = (1/2) ( dM_{ij}/dq_k + dM_{ik}/dq_j - dM_{jk}/dq_i ); C_{ij}(q, q_dot) = sum_{k=1}^n c_{ijk}(q) q_dot_k.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>u</li>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>b</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>k</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>-</li>
-    <li>d</li>
-    <li>M</li>
-    <li>_</li>
-    <li>{</li>
-    <li>j</li>
-    <li>k</li>
-    <li>}</li>
-    <li>/</li>
-    <li>d</li>
-    <li>q</li>
-    <li>_</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>f</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>e</li>
-    <li>n</li>
-    <li>e</li>
-    <li>r</li>
-    <li>g</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>i</li>
-    <li>d</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>u</li>
-    <li>h</li>
-    <li>i</li>
-    <li>.</li>
+    <li>Daftar semua turunan parsial dM_{ij}/dq_k yang tidak nol.</li>
+    <li>Evaluasi koefisien Christoffel c_{ijk} untuk tiap kombinasi indeks.</li>
+    <li>Susun matriks C dengan mengalikan setiap c_{ijk} terhadap q_dot_k.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Daftar semua turunan parsial dM_{ij}/dq_k yang tidak nol.', 'Evaluasi koefisien Christoffel c_{ijk} untuk tiap kombinasi indeks.', 'Susun matriks C dengan mengalikan setiap c_{ijk} terhadap q_dot_k.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Diketahui pada lengan 2R, M_{11} = a + 2 b cos q2, M_{12} = d + b cos q2, M_{22} = d. Hitung c_{112}. Kunci jawaban: c_{112} = 0,5 (dM_{11}/dq2 + dM_{12}/dq1 - dM_{12}/dq1) = 0,5 (-2 b sin q2) = -b sin q2.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas geometri diferensial Riemannian di luar simbol Christoffel praktis.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi kunci pembuktian sifat miring-simetri M_dot - 2C di Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis tanda yang terbalik pada suku -dM_{jk}/dq_i sehingga sifat energi tidak terpenuhi.</p>
   </details>
 
   <details>
@@ -5153,101 +1639,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>M(q) q_ddot + C(q, q_dot) q_dot + G(q) = tau - B q_dot - J(q)^T F_ext.</p>
   <ul>
-    <li>S</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>g</li>
-    <li>e</li>
-    <li>s</li>
-    <li>e</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>j</li>
-    <li>u</li>
-    <li>s</li>
-    <li>t</li>
-    <li>r</li>
-    <li>u</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>e</li>
-    <li>n</li>
-    <li>e</li>
-    <li>r</li>
-    <li>g</li>
-    <li>i</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>s</li>
-    <li>t</li>
-    <li>e</li>
-    <li>m</li>
-    <li>.</li>
+    <li>Tentukan mana gaya konservatif (gravitasi, pegas) dan masukkan ke U.</li>
+    <li>Evaluasi torsi disipasi dD/dq_dot untuk redaman viskos.</li>
+    <li>Kurangkan proyeksi gaya kontak lingkungan J^T F_ext.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tentukan mana gaya konservatif (gravitasi, pegas) dan masukkan ke U.', 'Evaluasi torsi disipasi dD/dq_dot untuk redaman viskos.', 'Kurangkan proyeksi gaya kontak lingkungan J^T F_ext.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Sebuah sendi memiliki koefisien redaman viskos b = 0,2 N m s/rad dan berputar q_dot = 5 rad/s. Berapa torsi tambahan yang harus diatasi motor? Kunci jawaban: tau_d = b q_dot = 0,2 * 5 = 1,0 N m melawan arah gerak.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Model gesekan kering Coulomb dibahas terpisah pada Bab 12.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Memadukan dinamika internal dengan interaksi lingkungan dari Buku 29.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda pada torsi gesekan sehingga justru terlihat menambah energi ke sistem.</p>
   </details>
 
   <details>
@@ -5273,105 +1680,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>tau_Lagrange(q, q_dot, q_ddot) === tau_NewtonEuler(q, q_dot, q_ddot) pada semua konfigurasi q.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>i</li>
-    <li>r</li>
-    <li>a</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>d</li>
-    <li>u</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>t</li>
-    <li>o</li>
-    <li>d</li>
-    <li>e</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>n</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>b</li>
-    <li>e</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>k</li>
-    <li>a</li>
-    <li>r</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li> </li>
-    <li>j</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>u</li>
-    <li>r</li>
-    <li>u</li>
-    <li>n</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>b</li>
-    <li>e</li>
-    <li>d</li>
-    <li>a</li>
-    <li>.</li>
+    <li>Gunakan Lagrange untuk analisis struktural, pembuktian kestabilan, dan robot berderajat rendah.</li>
+    <li>Gunakan Newton-Euler untuk implementasi waktu nyata di pengendali robot n >= 6.</li>
+    <li>Jalankan pengujian silang numerik pada 10 konfigurasi acak untuk memastikan selisih mendekati nol.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Gunakan Lagrange untuk analisis struktural, pembuktian kestabilan, dan robot berderajat rendah.', 'Gunakan Newton-Euler untuk implementasi waktu nyata di pengendali robot n >= 6.', 'Jalankan pengujian silang numerik pada 10 konfigurasi acak untuk memastikan selisih mendekati nol.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika Anda sedang merancang bantalan bola sendi siku robot 6 DOF, metode mana yang lebih tepat dan mengapa? Kunci jawaban: Newton-Euler, karena secara langsung menghitung gaya reaksi f_i dan momen lentur n_i pada setiap sambungan.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Terbatas pada rantai manipulator serial tegar.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi pengantar sebelum membedah manipulator 2R lengkap di Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kedua metode memberikan nilai torsi berbeda karena jalannya penurunan berbeda.</p>
   </details>
 
 </details>
@@ -5404,108 +1728,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>M11 = I1 + I2 + m1 lc1^2 + m2 (L1^2 + lc2^2 + 2 L1 lc2 cos q2); M12 = M21 = I2 + m2 (lc2^2 + L1 lc2 cos q2); M22 = I2 + m2 lc2^2.</p>
   <ul>
-    <li>L</li>
-    <li>u</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>g</li>
-    <li>i</li>
-    <li> </li>
-    <li>d</li>
-    <li>u</li>
-    <li>a</li>
-    <li> </li>
-    <li>k</li>
-    <li>o</li>
-    <li>e</li>
-    <li>f</li>
-    <li>i</li>
-    <li>s</li>
-    <li>i</li>
-    <li>e</li>
-    <li>n</li>
-    <li> </li>
-    <li>q</li>
-    <li>_</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li>_</li>
-    <li>1</li>
-    <li> </li>
-    <li>q</li>
-    <li>_</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li>_</li>
-    <li>2</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>i</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>e</li>
-    <li>l</li>
-    <li>e</li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li> </li>
-    <li>l</li>
-    <li>u</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>a</li>
-    <li>g</li>
-    <li>o</li>
-    <li>n</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>M</li>
-    <li>1</li>
-    <li>2</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>M</li>
-    <li>2</li>
-    <li>1</li>
-    <li>.</li>
+    <li>Masukkan posisi pusat massa kedua tautan ke energi kinetik.</li>
+    <li>Kelompokkan koefisien q_dot_1^2, q_dot_1 q_dot_2, dan q_dot_2^2.</li>
+    <li>Kalikan koefisien suku silang dengan setengah untuk mendapatkan M12 dan M21.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Masukkan posisi pusat massa kedua tautan ke energi kinetik.', 'Kelompokkan koefisien q_dot_1^2, q_dot_1 q_dot_2, dan q_dot_2^2.', 'Kalikan koefisien suku silang dengan setengah untuk mendapatkan M12 dan M21.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Untuk lengan dengan m1=m2=1 kg, L1=L2=1 m, lc1=lc2=0,5 m, I1=I2=0,1 kg m^2, hitung M11 saat lengan lurus (q2=0) dan terlipat penuh (q2=pi). Kunci jawaban: M11(0) = 0,2 + 0,25 + 1(1+0,25+1) = 2,7 kg m^2; M11(pi) = 0,2 + 0,25 + 1(1+0,25-1) = 0,7 kg m^2.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Hanya untuk dua tautan planar dalam bidang vertikal atau horizontal.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi tolok ukur numerik yang dirujuk oleh bab kontrol pada Buku 33.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi dua koefisien q_dot_1 q_dot_2 saat mengisi elemen luar diagonal M12 dan M21.</p>
   </details>
 
   <details>
@@ -5531,123 +1769,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dengan h = -m2 L1 lc2 sin(q2), C = [[h q_dot_2, h (q_dot_1 + q_dot_2)], [-h q_dot_1, 0]].</p>
   <ul>
-    <li>S</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>n</li>
-    <li>t</li>
-    <li>r</li>
-    <li>i</li>
-    <li>f</li>
-    <li>u</li>
-    <li>g</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>2</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>o</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>l</li>
-    <li>i</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>i</li>
-    <li>r</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>b</li>
-    <li>a</li>
-    <li>h</li>
-    <li>u</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>p</li>
-    <li>u</li>
-    <li>t</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>.</li>
+    <li>Hitung turunan parsial dM11/dq2 = -2 m2 L1 lc2 sin(q2) = 2h dan dM12/dq2 = h.</li>
+    <li>Substitusikan ke rumus simbol Christoffel.</li>
+    <li>Evaluasi hasil kali C q_dot.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Hitung turunan parsial dM11/dq2 = -2 m2 L1 lc2 sin(q2) = 2h dan dM12/dq2 = h.', 'Substitusikan ke rumus simbol Christoffel.', 'Evaluasi hasil kali C q_dot.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pada q2 = pi/2, m2 = 1 kg, L1 = 1 m, lc2 = 0,5 m, q_dot_1 = 2 rad/s, q_dot_2 = 0, hitung torsi sentrifugal pada sendi 2. Kunci jawaban: h = -0,5; C2 q_dot = -h q_dot_1^2 = +0,5 * 4 = +2,0 N m (cenderung meluruskan siku).</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Khusus lengan 2R planar tanpa efek giroskopik luar bidang.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi bukti konkret sifat miring-simetri M_dot - 2C di Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda pada suku sentrifugal sendi 2 sehingga siku seolah melipat sendiri saat bahu berputar cepat.</p>
   </details>
 
   <details>
@@ -5673,109 +1810,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>G1 = (m1 lc1 + m2 L1) g cos(q1) + m2 g lc2 cos(q1 + q2); G2 = m2 g lc2 cos(q1 + q2).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li>r</li>
-    <li> </li>
-    <li>q</li>
-    <li>1</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>m</li>
-    <li>b</li>
-    <li>u</li>
-    <li> </li>
-    <li>v</li>
-    <li>e</li>
-    <li>r</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>b</li>
-    <li>a</li>
-    <li>w</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>t</li>
-    <li>a</li>
-    <li>p</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>t</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>f</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>c</li>
-    <li>o</li>
-    <li>s</li>
-    <li>i</li>
-    <li>n</li>
-    <li>u</li>
-    <li>s</li>
-    <li> </li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li>-</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>n</li>
-    <li>u</li>
-    <li>s</li>
-    <li>.</li>
+    <li>Hitung ketinggian pusat massa y_C1 dan y_C2 terhadap titik pangkal.</li>
+    <li>Bentuk U(q1, q2) = m1 g y_C1 + m2 g y_C2.</li>
+    <li>Diferensialkan secara parsial terhadap q1 dan q2.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Hitung ketinggian pusat massa y_C1 dan y_C2 terhadap titik pangkal.', 'Bentuk U(q1, q2) = m1 g y_C1 + m2 g y_C2.', 'Diferensialkan secara parsial terhadap q1 dan q2.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Dengan m1=m2=1 kg, L1=1 m, lc1=lc2=0,5 m, g=9,81 m/s^2, hitung G1 dan G2 saat lengan horizontal lurus (q1=q2=0). Kunci jawaban: G2 = 4,905 N m; G1 = (0,5+1)(9,81) + 4,905 = 19,62 N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Asumsi vektor gravitasi sejajar sumbu -y bidang gerak.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Langsung digunakan untuk perancangan kompensasi gravitasi di Buku 33.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur q1 dari sumbu vertikal bawah tetapi tetap memakai fungsi cosinus alih-alih sinus.</p>
   </details>
 
   <details>
@@ -5801,112 +1851,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>M_dot = [[2h q_dot_2, h q_dot_2], [h q_dot_2, 0]]; 2C = [[2h q_dot_2, 2h(q_dot_1+q_dot_2)], [-2h q_dot_1, 0]]; M_dot - 2C = [[0, -2h q_dot_1 - h q_dot_2], [2h q_dot_1 + h q_dot_2, 0]].</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>c</li>
-    <li>o</li>
-    <li>b</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>j</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>i</li>
-    <li>r</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>-</li>
-    <li>s</li>
-    <li>i</li>
-    <li>m</li>
-    <li>e</li>
-    <li>t</li>
-    <li>r</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>t</li>
-    <li>r</li>
-    <li>i</li>
-    <li>k</li>
-    <li>s</li>
-    <li> </li>
-    <li>C</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>p</li>
-    <li>i</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>g</li>
-    <li>a</li>
-    <li>g</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>n</li>
-    <li>o</li>
-    <li>l</li>
-    <li>.</li>
+    <li>Hitung turunan waktu setiap elemen matriks M.</li>
+    <li>Kalikan matriks C dengan skalar 2.</li>
+    <li>Kurangkan dan periksa apakah A^T = -A.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Hitung turunan waktu setiap elemen matriks M.', 'Kalikan matriks C dengan skalar 2.', 'Kurangkan dan periksa apakah A^T = -A.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Cek apakah entri (1,2) dan (2,1) dari M_dot - 2C saling meniadakan saat dijumlahkan. Kunci jawaban: (-2h q_dot_1 - h q_dot_2) + (2h q_dot_1 + h q_dot_2) = 0, terbukti miring-simetris.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Sifat berlaku pada pilihan C berbasis simbol Christoffel baku.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Digunakan sebagai dasar pembuktian kestabilan Lyapunov pada Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menguji miring-simetri memakai matriks C yang dipilih sembarangan sehingga gagal nol.</p>
   </details>
 
   <details>
@@ -5932,101 +1892,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>tau = M q_ddot + C q_dot + G; uji balik: q_ddot_cek = M^(-1) (tau - C q_dot - G).</p>
   <ul>
-    <li>L</li>
-    <li>u</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>k</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>d</li>
-    <li>e</li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>m</li>
-    <li>i</li>
-    <li>n</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>h</li>
-    <li>i</li>
-    <li>t</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>i</li>
-    <li>n</li>
-    <li>v</li>
-    <li>e</li>
-    <li>r</li>
-    <li>s</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>t</li>
-    <li>r</li>
-    <li>i</li>
-    <li>k</li>
-    <li>s</li>
-    <li> </li>
-    <li>2</li>
-    <li> </li>
-    <li>x</li>
-    <li> </li>
-    <li>2</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>c</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>n</li>
-    <li>u</li>
-    <li>a</li>
-    <li>l</li>
-    <li>.</li>
+    <li>Evaluasi M, C q_dot, dan G pada konfigurasi uji.</li>
+    <li>Hitung vektor tau.</li>
+    <li>Inversikan M berukuran 2 x 2 lalu hitung kembali q_ddot_cek.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Evaluasi M, C q_dot, dan G pada konfigurasi uji.', 'Hitung vektor tau.', 'Inversikan M berukuran 2 x 2 lalu hitung kembali q_ddot_cek.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Gunakan M = [[1,5, 0,5], [0,5, 0,35]], C q_dot = [-1, 0,5]^T, G = [10, 4]^T, q_ddot = [2, -1]^T. Hitung tau. Kunci jawaban: M q_ddot = [2,5, 0,65]^T; tau = [11,5, 5,15]^T N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Satu langkah aljabar statis waktu sebelum integrasi numerik penuh di Bab 16.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menutup paruh pertama buku sebelum beralih ke dinamika 3D dan sifat struktural pada Bab 10-18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membalik tanda determinan saat menghitung invers matriks 2 x 2 secara manual.</p>
   </details>
 
 </details>
@@ -6059,121 +1940,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Inersia efektif sumbu basis: M_{11}(q2, q3) = I_{1z} + I_{2eff}(q2) + I_{3eff}(q2, q3) dengan ketergantungan cos^2 pada sudut elevasi.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>b</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li>s</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>l</li>
-    <li>a</li>
-    <li>l</li>
-    <li>u</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>c</li>
-    <li>i</li>
-    <li>l</li>
-    <li> </li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>k</li>
-    <li>a</li>
-    <li>r</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>v</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>i</li>
-    <li>d</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>b</li>
-    <li>e</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>m</li>
-    <li>b</li>
-    <li>u</li>
-    <li> </li>
-    <li>v</li>
-    <li>e</li>
-    <li>r</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>l</li>
-    <li>.</li>
+    <li>Identifikasi konfigurasi dengan jangkauan horizontal maksimum untuk mencari beban inersia puncak basis.</li>
+    <li>Evaluasi perubahan M_{11} saat lengan memanjang vs mendekat ke tiang basis.</li>
+    <li>Periksa kopling suku dM_{11}/dq2 yang memicu torsi sentrifugal pada motor bahu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Identifikasi konfigurasi dengan jangkauan horizontal maksimum untuk mencari beban inersia puncak basis.', 'Evaluasi perubahan M_{11} saat lengan memanjang vs mendekat ke tiang basis.', 'Periksa kopling suku dM_{11}/dq2 yang memicu torsi sentrifugal pada motor bahu.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Sebuah beban 5 kg digeser menjauh dari sumbu basis dari radius r = 0,3 m menjadi r = 0,9 m. Berapa kali lipat inersia beban terhadap sumbu basis meningkat? Kunci jawaban: I = m r^2 meningkat sebesar (0,9/0,3)^2 = 9 kali lipat (dari 0,45 menjadi 4,05 kg m^2).</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan seluruh suku tertutup 6 derajat kebebasan secara simbolik.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menerapkan metode Newton-Euler Bab 6-7 dan Lagrange Bab 8 pada robot industri nyata.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap torsi motor basis selalu kecil hanya karena beban gravitasi tidak membebani sumbu vertikal.</p>
   </details>
 
   <details>
@@ -6199,83 +1981,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>G1 = 0, G2 = 0, G3 = (m3 + m_load) g; bagian horizontal mengikuti persamaan 2R planar tanpa suku gravitasi.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>h</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>v</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>b</li>
-    <li>a</li>
-    <li>h</li>
-    <li>u</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>r</li>
-    <li>o</li>
-    <li>b</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>S</li>
-    <li>C</li>
-    <li>A</li>
-    <li>R</li>
-    <li>A</li>
-    <li>.</li>
+    <li>Pisahkan variabel posisi horizontal (q1, q2) dari ketinggian vertikal d3.</li>
+    <li>Hitung torsi motor bahu dan siku dari dinamika 2R murni.</li>
+    <li>Hitung gaya dorong motor vertikal dari massa total dan percepatan z.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Pisahkan variabel posisi horizontal (q1, q2) dari ketinggian vertikal d3.', 'Hitung torsi motor bahu dan siku dari dinamika 2R murni.', 'Hitung gaya dorong motor vertikal dari massa total dan percepatan z.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Robot SCARA mengangkat beban total (termasuk poros z) m = 4 kg dengan percepatan vertikal ke atas a_z = 5 m/s^2 (g = 9,81 m/s^2). Hitung gaya dorong aktuator vertikal. Kunci jawaban: F3 = 4 * (9,81 + 5) = 59,24 N.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Mengabaikan kekakuan lentur kolom vertikal terhadap momen guling.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menunjukkan dampak langsung pemilihan arsitektur mekanik terhadap persamaan gerak Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan suku gravitasi pada torsi bahu dan siku robot SCARA.</p>
   </details>
 
   <details>
@@ -6301,111 +2022,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Torsi beban statis pada flens pergelangan: tau_wrist = r_offset x (m_tool g + m_tool a_tool).</p>
   <ul>
-    <li>H</li>
-    <li>a</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>e</li>
-    <li>r</li>
-    <li>i</li>
-    <li>k</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>t</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>h</li>
-    <li>i</li>
-    <li>t</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>j</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>o</li>
-    <li>f</li>
-    <li>f</li>
-    <li>s</li>
-    <li>e</li>
-    <li>t</li>
-    <li> </li>
-    <li>p</li>
-    <li>u</li>
-    <li>s</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li> </li>
-    <li>f</li>
-    <li>l</li>
-    <li>e</li>
-    <li>n</li>
-    <li>s</li>
-    <li>.</li>
+    <li>Ukur massa dan koordinat pusat massa alat beserta benda kerja terhadap flens.</li>
+    <li>Hitung tambahan torsi gravitasi dan torsi inersia akibat offset.</li>
+    <li>Bandingkan dengan batas torsi kontinu dan puncak sendi 4-6 pada datasheet robot.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Ukur massa dan koordinat pusat massa alat beserta benda kerja terhadap flens.', 'Hitung tambahan torsi gravitasi dan torsi inersia akibat offset.', 'Bandingkan dengan batas torsi kontinu dan puncak sendi 4-6 pada datasheet robot.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Alat las bermassa 3 kg memiliki pusat massa 0,25 m di depan flens pergelangan. Berapa torsi gravitasi statis maksimum pada sendi pitch pergelangan? Kunci jawaban: 3 * 9,81 * 0,25 = 7,36 N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Asumsi alat terpasang kaku pada flens tanpa kabel selang elastis.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menghubungkan pemodelan beban ujung Buku 29 dengan seleksi motor Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memeriksa massa total beban tanpa memperhitungkan jarak offset pusat massa dari flens.</p>
   </details>
 
   <details>
@@ -6431,115 +2063,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>tau = M(q) q_ddot + C(q, q_dot) q_dot + G(q) + J(q)^T F_ext + tau_base(a_0, omega_0).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>b</li>
-    <li>a</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li> </li>
-    <li>g</li>
-    <li>a</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>l</li>
-    <li>u</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>k</li>
-    <li>o</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>k</li>
-    <li>e</li>
-    <li>r</li>
-    <li>j</li>
-    <li>a</li>
-    <li> </li>
-    <li>t</li>
-    <li>i</li>
-    <li>d</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>t</li>
-    <li>i</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li> </li>
-    <li>k</li>
-    <li>o</li>
-    <li>n</li>
-    <li>t</li>
-    <li>r</li>
-    <li>o</li>
-    <li>l</li>
-    <li> </li>
-    <li>u</li>
-    <li>j</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>t</li>
-    <li>.</li>
+    <li>Nyatakan gaya kontak dalam kerangka yang sama dengan Jacobian J(q).</li>
+    <li>Tambahkan vektor percepatan kendaraan pada inisialisasi Newton-Euler.</li>
+    <li>Hitung amplifikasi torsi di dekat konfigurasi lengan terentang penuh.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Nyatakan gaya kontak dalam kerangka yang sama dengan Jacobian J(q).', 'Tambahkan vektor percepatan kendaraan pada inisialisasi Newton-Euler.', 'Hitung amplifikasi torsi di dekat konfigurasi lengan terentang penuh.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Ujung efektor robot menekan dinding dengan gaya 40 N tegak lurus ke bawah; Jacobian posisi memberikan baris J_z = (0,4, 0,2)^T m/rad. Berapa tambahan torsi statis pada kedua sendi? Kunci jawaban: tau_ext = J^T F_ext = (16, 8)^T N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas dinamika stabilitas penuh kendaraan mobile (dibahas pada Buku 31).</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi jembatan ke aplikasi pemesinan dan manipulasi bergerak di industri.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan momen gaya luar saat beban kontak bekerja tidak tepat pada titik kontrol ujung alat.</p>
   </details>
 
   <details>
@@ -6565,117 +2104,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Galat pemodelan relatif: e_rel = ||tau_full - tau_simple|| / ||tau_full||.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>h</li>
-    <li>a</li>
-    <li>p</li>
-    <li>u</li>
-    <li>s</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>C</li>
-    <li>o</li>
-    <li>r</li>
-    <li>i</li>
-    <li>o</li>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>d</li>
-    <li>e</li>
-    <li>l</li>
-    <li> </li>
-    <li>r</li>
-    <li>o</li>
-    <li>b</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>i</li>
-    <li> </li>
-    <li>l</li>
-    <li>a</li>
-    <li>l</li>
-    <li>u</li>
-    <li> </li>
-    <li>g</li>
-    <li>a</li>
-    <li>g</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>l</li>
-    <li>a</li>
-    <li>c</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>l</li>
-    <li>i</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>d</li>
-    <li>u</li>
-    <li>t</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>j</li>
-    <li>a</li>
-    <li>m</li>
-    <li>.</li>
+    <li>Bangun profil uji kecepatan maksimum dan minimum.</li>
+    <li>Hitung nilai torsi dengan model penuh dan model tanpa suku Coriolis.</li>
+    <li>Periksa apakah galat relatif berada di bawah ambang toleransi kendali.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Bangun profil uji kecepatan maksimum dan minimum.', 'Hitung nilai torsi dengan model penuh dan model tanpa suku Coriolis.', 'Periksa apakah galat relatif berada di bawah ambang toleransi kendali.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika tau_full = 40 N m dan suku Coriolis menyumbang 1,2 N m, apakah penghilangan suku Coriolis mengubah kebutuhan torsi di atas 5 persen? Kunci jawaban: 1,2 / 40 = 3 persen, sehingga masih di bawah ambang 5 persen untuk estimasi awal motor.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Hanya berlaku pada profil uji yang dievaluasi; kecepatan lebih tinggi membutuhkan uji ulang.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengarahkan pemilihan kompleksitas pengendali umpan maju pada Buku 33.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus suku Coriolis dari model robot kecepatan tinggi lalu gagal melacak lintasan sudut tajam.</p>
   </details>
 
 </details>
@@ -6708,119 +2152,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>K = (1/2) q_dot^T M(q) q_dot > 0 untuk semua q_dot != 0; oleh karena itu M(q) = M(q)^T > 0.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>t</li>
-    <li>r</li>
-    <li>i</li>
-    <li>k</li>
-    <li>s</li>
-    <li> </li>
-    <li>M</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>l</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>o</li>
-    <li>s</li>
-    <li>i</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>l</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li> </li>
-    <li>k</li>
-    <li>i</li>
-    <li>n</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>t</li>
-    <li>i</li>
-    <li>s</li>
-    <li>;</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li>h</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>M</li>
-    <li>(</li>
-    <li>q</li>
-    <li>)</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>t</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>i</li>
-    <li>n</li>
-    <li>v</li>
-    <li>e</li>
-    <li>r</li>
-    <li>t</li>
-    <li>i</li>
-    <li>b</li>
-    <li>e</li>
-    <li>l</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>u</li>
-    <li>h</li>
-    <li>.</li>
+    <li>Uji simetri dengan memeriksa ||M - M^T|| mendekati nol.</li>
+    <li>Hitung seluruh nilai eigen M(q) pada sampel konfigurasi.</li>
+    <li>Pastikan semua nilai eigen positif dan terbatas.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Uji simetri dengan memeriksa ||M - M^T|| mendekati nol.', 'Hitung seluruh nilai eigen M(q) pada sampel konfigurasi.', 'Pastikan semua nilai eigen positif dan terbatas.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Untuk M = [[2,0, 0,5], [0,5, 0,4]], apakah matriks ini definit positif menurut kriteria minor utama? Kunci jawaban: M_{11} = 2,0 > 0 dan det(M) = 0,8 - 0,25 = 0,55 > 0; ya, definit positif.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Berlaku pada mekanisme rantai terbuka dengan tautan bermassa positif.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi syarat mutlak agar dinamika maju q_ddot = M^(-1)(...) selalu terdefinisi di Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap matriks M singular di posisi singularitas kinematis; padahal M(q) tetap invertibel penuh.</p>
   </details>
 
   <details>
@@ -6846,96 +2193,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>d/dt (0,5 q_dot^T M q_dot + U) = q_dot^T tau + 0,5 q_dot^T (M_dot - 2 C) q_dot = q_dot^T tau.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>i</li>
-    <li>r</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>f</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>i</li>
-    <li>r</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>-</li>
-    <li>s</li>
-    <li>i</li>
-    <li>m</li>
-    <li>e</li>
-    <li>t</li>
-    <li>r</li>
-    <li>i</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>r</li>
-    <li>t</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>t</li>
-    <li>r</li>
-    <li>i</li>
-    <li>k</li>
-    <li>s</li>
-    <li> </li>
-    <li>C</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>i</li>
-    <li>r</li>
-    <li>i</li>
-    <li> </li>
-    <li>h</li>
-    <li>a</li>
-    <li>r</li>
-    <li>u</li>
-    <li>s</li>
-    <li> </li>
-    <li>m</li>
-    <li>i</li>
-    <li>r</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>-</li>
-    <li>s</li>
-    <li>i</li>
-    <li>m</li>
-    <li>e</li>
-    <li>t</li>
-    <li>r</li>
-    <li>i</li>
-    <li>s</li>
-    <li>.</li>
+    <li>Bentuk C menggunakan simbol Christoffel jenis pertama.</li>
+    <li>Hitung N = M_dot - 2C.</li>
+    <li>Verifikasi bahwa N^T + N = 0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Bentuk C menggunakan simbol Christoffel jenis pertama.', 'Hitung N = M_dot - 2C.', 'Verifikasi bahwa N^T + N = 0.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Diketahui matriks A = [[0, -3], [3, 0]]. Hitung nilai q_dot^T A q_dot untuk q_dot = (2, 5)^T. Kunci jawaban: (2, 5) * (-15, 6)^T = -30 + 30 = 0.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Sifat miring-simetri gagal bila C dibangun dari dekomposisi sembarangan di luar Christoffel.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi landasan kestabilan global pengendali PD dengan kompensasi gravitasi pada Buku 33.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sifat miring-simetri berarti matriks C sendiri harus miring-simetris.</p>
   </details>
 
   <details>
@@ -6961,153 +2234,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>M(q) q_ddot + C(q, q_dot) q_dot + G(q) = Y(q, q_dot, q_ddot) phi.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>c</li>
-    <li>o</li>
-    <li>b</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>i</li>
-    <li>d</li>
-    <li>e</li>
-    <li>n</li>
-    <li>t</li>
-    <li>i</li>
-    <li>f</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>j</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>p</li>
-    <li>u</li>
-    <li>s</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>l</li>
-    <li>c</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>c</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>p</li>
-    <li>i</li>
-    <li>s</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>s</li>
-    <li>a</li>
-    <li>m</li>
-    <li>a</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>1</li>
-    <li>R</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li>h</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>m</li>
-    <li>u</li>
-    <li>n</li>
-    <li>c</li>
-    <li>u</li>
-    <li>l</li>
-    <li> </li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>h</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li>l</li>
-    <li> </li>
-    <li>k</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li> </li>
-    <li>l</li>
-    <li>c</li>
-    <li>.</li>
+    <li>Pisahkan fungsi trigonometri (q, q_dot, q_ddot) dari konstanta fisik (m, m lc, I).</li>
+    <li>Susun kolom matriks Y untuk setiap parameter gabungan.</li>
+    <li>Kumpulkan parameter independen ke dalam vektor kolom phi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Pisahkan fungsi trigonometri (q, q_dot, q_ddot) dari konstanta fisik (m, m lc, I).', 'Susun kolom matriks Y untuk setiap parameter gabungan.', 'Kumpulkan parameter independen ke dalam vektor kolom phi.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Untuk lengan 1R dengan tau = I q_ddot + m g lc cos(q), tuliskan bentuk regressor Y phi. Kunci jawaban: Y = [q_ddot, g cos(q)] dan phi = [I, m lc]^T.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas optimasi lintasan eksitasi (exciting trajectory) untuk identifikasi penuh.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyiapkan dasar identifikasi parameter di Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mengidentifikasi massa m dan jarak pusat massa lc secara terpisah pada persamaan 1R padahal yang muncul hanya hasil kali m lc.</p>
   </details>
 
   <details>
@@ -7133,120 +2275,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>E(t) = K(t) + U(t) = konstan bila tau = 0 dan b = 0.</p>
   <ul>
-    <li>L</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>s</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>j</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>u</li>
-    <li>j</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>l</li>
-    <li>a</li>
-    <li>c</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>P</li>
-    <li>I</li>
-    <li>D</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>l</li>
-    <li>e</li>
-    <li>b</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>h</li>
-    <li>u</li>
-    <li>l</li>
-    <li>u</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>j</li>
-    <li>i</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>k</li>
-    <li>e</li>
-    <li>k</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>e</li>
-    <li>n</li>
-    <li>e</li>
-    <li>r</li>
-    <li>g</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>s</li>
-    <li>t</li>
-    <li>e</li>
-    <li>m</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>b</li>
-    <li>u</li>
-    <li>k</li>
-    <li>a</li>
-    <li>.</li>
+    <li>Matikan torsi kontrol dan koefisien gesekan dalam simulator.</li>
+    <li>Jalankan simulasi gerak jatuh bebas selama beberapa detik.</li>
+    <li>Plot E(t) terhadap waktu dan periksa deviasi relatif |E(t) - E(0)| / E(0).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Matikan torsi kontrol dan koefisien gesekan dalam simulator.', 'Jalankan simulasi gerak jatuh bebas selama beberapa detik.', 'Plot E(t) terhadap waktu dan periksa deviasi relatif |E(t) - E(0)| / E(0).']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pada uji jatuh bebas 5 detik, energi awal E(0) = 10,0 J dan pada t = 5 s tercatat E(5) = 11,2 J. Apa kesimpulan utama? Kunci jawaban: Terjadi kesalahan numerik atau bug model (misalnya salah tanda C atau langkah waktu dt terlalu besar) karena energi seharusnya tetap 10,0 J.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Hanya berlaku untuk pengujian sistem konservatif (tanpa input energi luar dan tanpa disipasi).</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi uji wajib dalam validasi simulator pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menjalankan uji pelacakan PID tanpa terlebih dahulu menguji kekekalan energi sistem terbuka.</p>
   </details>
 
   <details>
@@ -7272,126 +2316,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dengan phi1 = I1 + I2 + m1 lc1^2 + m2(L1^2 + lc2^2), phi2 = m2 L1 lc2, phi3 = I2 + m2 lc2^2, phi4 = m1 lc1 + m2 L1, phi5 = m2 lc2, seluruh persamaan gerak 2R linier terhadap phi.</p>
   <ul>
-    <li>S</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>e</li>
-    <li>l</li>
-    <li>o</li>
-    <li>m</li>
-    <li>p</li>
-    <li>o</li>
-    <li>k</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>c</li>
-    <li>o</li>
-    <li>s</li>
-    <li>(</li>
-    <li>q</li>
-    <li>2</li>
-    <li>)</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>h</li>
-    <li>i</li>
-    <li>2</li>
-    <li> </li>
-    <li>m</li>
-    <li>u</li>
-    <li>n</li>
-    <li>c</li>
-    <li>u</li>
-    <li>l</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>p</li>
-    <li>i</li>
-    <li>s</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>t</li>
-    <li>i</li>
-    <li>d</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>k</li>
-    <li>o</li>
-    <li>n</li>
-    <li>s</li>
-    <li>i</li>
-    <li>s</li>
-    <li>t</li>
-    <li>e</li>
-    <li>n</li>
-    <li> </li>
-    <li>a</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li> </li>
-    <li>b</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li>s</li>
-    <li> </li>
-    <li>1</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>b</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li>s</li>
-    <li> </li>
-    <li>2</li>
-    <li>.</li>
+    <li>Ganti seluruh kombinasi massa-inersia pada persamaan Bab 9 dengan simbol phi1..phi5.</li>
+    <li>Pisahkan koefisien setiap phi_k ke kolom k matriks Y.</li>
+    <li>Uji kesamaan nilai numerik Y phi terhadap tau langsung pada satu titik acak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Ganti seluruh kombinasi massa-inersia pada persamaan Bab 9 dengan simbol phi1..phi5.', 'Pisahkan koefisien setiap phi_k ke kolom k matriks Y.', 'Uji kesamaan nilai numerik Y phi terhadap tau langsung pada satu titik acak.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Bila robot 2R bekerja di bidang horizontal tanpa gravitasi, elemen phi mana saja yang dapat dihilangkan dari identifikasi? Kunci jawaban: phi4 dan phi5 hanya mengalikan faktor gravitasi g, sehingga keduanya tidak muncul di bidang horizontal.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Khusus lengan 2R planar tanpa gesekan.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Langsung dipakai untuk eksperimen estimasi parameter di Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah mengelompokkan suku cos(q2) sehingga phi2 muncul terpisah tidak konsisten antara baris 1 dan baris 2.</p>
   </details>
 
 </details>
@@ -7424,122 +2364,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>tau_v = B q_dot, dengan B matriks diagonal koefisien redaman viskos positif.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>b</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>n</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>k</li>
-    <li>o</li>
-    <li>n</li>
-    <li>s</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>n</li>
-    <li>j</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>h</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>u</li>
-    <li>r</li>
-    <li>u</li>
-    <li>n</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>v</li>
-    <li>i</li>
-    <li>s</li>
-    <li>k</li>
-    <li>o</li>
-    <li>s</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>l</li>
-    <li>u</li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>n</li>
-    <li>a</li>
-    <li>s</li>
-    <li>.</li>
+    <li>Ukur torsi steady-state pada beberapa kecepatan konstan q_dot.</li>
+    <li>Tentukan kemiringan garis lurus tau terhadap q_dot sebagai estimasi b.</li>
+    <li>Tambahkan B q_dot ke sisi kiri persamaan gerak manipulator.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Ukur torsi steady-state pada beberapa kecepatan konstan q_dot.', 'Tentukan kemiringan garis lurus tau terhadap q_dot sebagai estimasi b.', 'Tambahkan B q_dot ke sisi kiri persamaan gerak manipulator.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Motor sendi menunjukkan torsi gesekan 1,2 N m pada kecepatan 2 rad/s dan 2,0 N m pada 6 rad/s. Estimasi nilai b viskos. Kunci jawaban: b = (2,0 - 1,2) / (6 - 2) = 0,2 N m s/rad.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Hanya memodelkan komponen viskos linier tanpa gesekan statis saat mulai bergerak.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Melengkapi model ideal dari Bab 8 agar hasil simulasi mendekati robot fisik.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap b bernilai konstan sepanjang hari tanpa menyadari penurunan viskositas saat pelumas memanas.</p>
   </details>
 
   <details>
@@ -7565,131 +2405,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>tau_c = f_c sgn(q_dot), atau pendekatan mulus tau_c = f_c tanh(q_dot / v_eps).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>u</li>
-    <li>n</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>f</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>g</li>
-    <li>n</li>
-    <li>(</li>
-    <li>)</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>j</li>
-    <li>a</li>
-    <li>m</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>m</li>
-    <li> </li>
-    <li>i</li>
-    <li>n</li>
-    <li>t</li>
-    <li>e</li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>t</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>o</li>
-    <li>s</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>h</li>
-    <li>e</li>
-    <li>b</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>k</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>n</li>
-    <li>o</li>
-    <li>l</li>
-    <li>.</li>
+    <li>Jalankan uji kecepatan konstan pada arah positif dan negatif.</li>
+    <li>Ambil titik potong sumbu torsi di q_dot -> 0 sebagai estimasi f_c.</li>
+    <li>Gunakan aproksimasi tanh pada simulator agar solver tidak terjebak osilasi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Jalankan uji kecepatan konstan pada arah positif dan negatif.', 'Ambil titik potong sumbu torsi di q_dot -> 0 sebagai estimasi f_c.', 'Gunakan aproksimasi tanh pada simulator agar solver tidak terjebak osilasi.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Dari data latihan sebelumnya (1,2 N m di 2 rad/s; b = 0,2 N m s/rad), berapa nilai gesekan Coulomb f_c? Kunci jawaban: f_c = 1,2 - 0,2(2) = 0,8 N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas dinamika micro-slip kompleks seperti model LuGre.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Langsung digunakan untuk analisis kapasitas motor Bab 15 dan identifikasi Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan fungsi sgn() tajam di dalam integrator langkah tetap sehingga torsi berosilasi hebat di sekitar nol.</p>
   </details>
 
   <details>
@@ -7715,142 +2446,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Model Stribeck: tau_f(v) = [f_c + (f_s - f_c) exp(-(v / v_s)^2)] sgn(v) + b v.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>y</li>
-    <li>e</li>
-    <li>t</li>
-    <li>e</li>
-    <li>l</li>
-    <li> </li>
-    <li>u</li>
-    <li>m</li>
-    <li>p</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>j</li>
-    <li>u</li>
-    <li> </li>
-    <li>g</li>
-    <li>e</li>
-    <li>s</li>
-    <li>e</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>f</li>
-    <li>_</li>
-    <li>s</li>
-    <li> </li>
-    <li>t</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>u</li>
-    <li>s</li>
-    <li>-</li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>e</li>
-    <li>r</li>
-    <li>u</li>
-    <li>s</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>r</li>
-    <li>o</li>
-    <li>b</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>j</li>
-    <li>u</li>
-    <li>s</li>
-    <li>t</li>
-    <li>r</li>
-    <li>u</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>l</li>
-    <li>o</li>
-    <li>m</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>l</li>
-    <li>e</li>
-    <li>b</li>
-    <li>i</li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>d</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>g</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>k</li>
-    <li>.</li>
+    <li>Amati torsi minimum tepat sebelum sendi mulai bergeser dari posisi diam.</li>
+    <li>Bandingkan nilai puncak tersebut dengan f_c pada kecepatan sedang.</li>
+    <li>Periksa risiko stick-slip pada tugas penyusunan presisi rendah kecepatan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Amati torsi minimum tepat sebelum sendi mulai bergeser dari posisi diam.', 'Bandingkan nilai puncak tersebut dengan f_c pada kecepatan sedang.', 'Periksa risiko stick-slip pada tugas penyusunan presisi rendah kecepatan.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Sebuah sendi membutuhkan 1,5 N m untuk mulai berputar, lalu turun menjadi 0,9 N m saat bergerak stabil pelan. Berapa lonjakan stiction (f_s - f_c)? Kunci jawaban: 1,5 - 0,9 = 0,6 N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Berfokus pada pengenalan fenomenologis dan model statis kecepatan.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjelaskan penyebab praktis mengapa pelacakan lintasan sangat lambat sering mengalami lonjakan posisi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyetel umpan maju gesekan memakai f_s tinggi terus-menerus sehingga robot justru melompat berlebihan saat sudah bergerak.</p>
   </details>
 
   <details>
@@ -7876,110 +2487,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Inersia efektif di sisi sendi: M_eff,ii = M_link,ii(q) + N_i^2 I_{m,i}.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>I</li>
-    <li>_</li>
-    <li>m</li>
-    <li> </li>
-    <li>d</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>N</li>
-    <li> </li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li>-</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>N</li>
-    <li>^</li>
-    <li>2</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>r</li>
-    <li>e</li>
-    <li>m</li>
-    <li>e</li>
-    <li>h</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>b</li>
-    <li>u</li>
-    <li>t</li>
-    <li>u</li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>.</li>
+    <li>Ambil nilai inersia rotor I_m dari datasheet motor dan rasio gir N.</li>
+    <li>Hitung suku pantulan N^2 I_m.</li>
+    <li>Tambahkan langsung ke elemen diagonal M_{ii}(q) dan periksa rasio beban terhadap rotor.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Ambil nilai inersia rotor I_m dari datasheet motor dan rasio gir N.', 'Hitung suku pantulan N^2 I_m.', 'Tambahkan langsung ke elemen diagonal M_{ii}(q) dan periksa rasio beban terhadap rotor.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Motor memiliki inersia rotor I_m = 5e-5 kg m^2 dengan gearbox rasio N = 100. Hitung inersia rotor terpantul di sisi sendi. Kunci jawaban: N^2 I_m = 10.000 * 5e-5 = 0,5 kg m^2.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Asumsi gearbox kaku tanpa kelonggaran (backlash) dan torsi elastis puntir.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Sangat penting dalam mencocokkan model dinamika dengan perhitungan pemilihan motor di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan I_m dengan N alih-alih N^2 sehingga meremehkan kebutuhan torsi percepatan motor.</p>
   </details>
 
   <details>
@@ -8005,105 +2528,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Estimasi frekuensi resonansi torsional dasar: omega_n = sqrt(k_j / I_load) (dalam rad/s).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li>t</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>k</li>
-    <li>o</li>
-    <li>n</li>
-    <li>t</li>
-    <li>r</li>
-    <li>o</li>
-    <li>l</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>b</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li> </li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>i</li>
-    <li>c</li>
-    <li>u</li>
-    <li> </li>
-    <li>r</li>
-    <li>e</li>
-    <li>s</li>
-    <li>o</li>
-    <li>n</li>
-    <li>a</li>
-    <li>n</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>t</li>
-    <li>r</li>
-    <li>u</li>
-    <li>k</li>
-    <li>t</li>
-    <li>u</li>
-    <li>r</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>g</li>
-    <li>e</li>
-    <li>a</li>
-    <li>r</li>
-    <li>b</li>
-    <li>o</li>
-    <li>x</li>
-    <li>.</li>
+    <li>Periksa data kekakuan puntir k_j dari katalog gearbox.</li>
+    <li>Hitung estimasi frekuensi alami f_n = omega_n / (2 pi).</li>
+    <li>Jaga bandwidth kendali di bawah sepertiga hingga seperempat frekuensi alami mekanis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Periksa data kekakuan puntir k_j dari katalog gearbox.', 'Hitung estimasi frekuensi alami f_n = omega_n / (2 pi).', 'Jaga bandwidth kendali di bawah sepertiga hingga seperempat frekuensi alami mekanis.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Sebuah gearbox memiliki kekakuan k_j = 10.000 N m/rad dengan inersia beban I_load = 1,0 kg m^2. Hitung frekuensi resonansi f_n dalam Hz. Kunci jawaban: omega_n = sqrt(10.000) = 100 rad/s; f_n = 100 / (2 pi) = 15,92 Hz.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Hanya pengenalan tingkat konseptual dan estimasi resonansi tunggal.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Memberikan batas berlakunya model dinamika benda tegar sepanjang Buku 30.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Meningkatkan penguatan kontrol tanpa batas hingga memicu resonansi struktural gearbox.</p>
   </details>
 
 </details>
@@ -8136,128 +2576,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>x_ddot = J(q) q_ddot + J_dot(q, q_dot) q_dot; sehingga q_ddot = J^(-1) (x_ddot - J_dot q_dot).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>h</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>J</li>
-    <li>_</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>q</li>
-    <li>_</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>e</li>
-    <li>t</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>r</li>
-    <li>o</li>
-    <li>b</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>l</li>
-    <li>e</li>
-    <li>s</li>
-    <li>e</li>
-    <li>t</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>l</li>
-    <li>i</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>l</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>.</li>
+    <li>Turunkan setiap elemen matriks Jacobian J(q) terhadap waktu memakai aturan rantai.</li>
+    <li>Kalikan J_dot dengan vektor kecepatan sendi q_dot.</li>
+    <li>Substitusikan q_ddot ke dalam persamaan gerak sendi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Turunkan setiap elemen matriks Jacobian J(q) terhadap waktu memakai aturan rantai.', 'Kalikan J_dot dengan vektor kecepatan sendi q_dot.', 'Substitusikan q_ddot ke dalam persamaan gerak sendi.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pada lengan 1R panjang L = 1 m, posisi x = L cos q, kecepatan x_dot = -L sin(q) q_dot. Tentukan J dan J_dot. Kunci jawaban: J = -L sin q; J_dot = -L cos(q) q_dot (suku J_dot q_dot adalah komponen percepatan sentripetal -L cos q q_dot^2).</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Berlaku pada konfigurasi di luar singularitas kinematis.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyambungkan Jacobian kecepatan Buku 29 dengan percepatan dinamis Buku 30.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan suku J_dot q_dot saat memetakan percepatan sehingga robot meleset di lintasan melengkung cepat.</p>
   </details>
 
   <details>
@@ -8283,103 +2617,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lambda(q) = ( J(q) M(q)^(-1) J(q)^T )^(-1); untuk J persegi tak singular: Lambda = J^(-T) M J^(-1).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>u</li>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li> </li>
-    <li>J</li>
-    <li> </li>
-    <li>M</li>
-    <li> </li>
-    <li>J</li>
-    <li>^</li>
-    <li>T</li>
-    <li> </li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li>-</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>(</li>
-    <li>J</li>
-    <li> </li>
-    <li>M</li>
-    <li>^</li>
-    <li>(</li>
-    <li>-</li>
-    <li>1</li>
-    <li>)</li>
-    <li> </li>
-    <li>J</li>
-    <li>^</li>
-    <li>T</li>
-    <li>)</li>
-    <li>^</li>
-    <li>(</li>
-    <li>-</li>
-    <li>1</li>
-    <li>)</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>h</li>
-    <li>i</li>
-    <li>t</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>i</li>
-    <li>n</li>
-    <li>e</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li>a</li>
-    <li> </li>
-    <li>r</li>
-    <li>u</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>t</li>
-    <li>u</li>
-    <li>g</li>
-    <li>a</li>
-    <li>s</li>
-    <li>.</li>
+    <li>Evaluasi M(q) dan J(q) pada konfigurasi saat ini.</li>
+    <li>Hitung J M^(-1) J^T lalu inversikan untuk mendapatkan Lambda.</li>
+    <li>Periksa sifat simetri dan nilai eigen Lambda.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Evaluasi M(q) dan J(q) pada konfigurasi saat ini.', 'Hitung J M^(-1) J^T lalu inversikan untuk mendapatkan Lambda.', 'Periksa sifat simetri dan nilai eigen Lambda.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika pada suatu konfigurasi 1D diketahui M = 2 kg m^2 dan J = 0,5 m/rad, berapa inersia linier efektif Lambda di ujung efektor? Kunci jawaban: Lambda = M / J^2 = 2 / 0,25 = 8 kg.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Bentuk langsung non-redundant berlaku selama J memiliki rank penuh.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi fondasi formulasi operasional Khatib untuk kendali gaya dan impedansi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis J M J^T alih-alih (J M^(-1) J^T)^(-1) ketika menghitung inersia ruang tugas.</p>
   </details>
 
   <details>
@@ -8405,79 +2658,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lambda x_ddot + mu(q, q_dot) + p(q) = F, dengan mu = J^(-T) C q_dot - Lambda J_dot q_dot dan p = J^(-T) G.</p>
   <ul>
-    <li>L</li>
-    <li>u</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>L</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>J</li>
-    <li>_</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>q</li>
-    <li>_</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>b</li>
-    <li>e</li>
-    <li>n</li>
-    <li>t</li>
-    <li>u</li>
-    <li>k</li>
-    <li> </li>
-    <li>m</li>
-    <li>u</li>
-    <li>.</li>
+    <li>Kalikan persamaan gerak sendi dengan J^(-T) dari kiri.</li>
+    <li>Substitusikan q_ddot = J^(-1)(x_ddot - J_dot q_dot).</li>
+    <li>Kelompokkan koefisien x_ddot sebagai Lambda dan sisa suku sebagai mu dan p.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Kalikan persamaan gerak sendi dengan J^(-T) dari kiri.', 'Substitusikan q_ddot = J^(-1)(x_ddot - J_dot q_dot).', 'Kelompokkan koefisien x_ddot sebagai Lambda dan sisa suku sebagai mu dan p.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika robot diam tanpa kecepatan (q_dot = 0) dan percepatan (x_ddot = 0), berapa gaya statis p yang diperlukan di ujung? Kunci jawaban: p = J^(-T) G(q), identik dengan pemetaan statika G = J^T p pada Buku 29.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Mengasumsikan manipulator persegi non-singular.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Digunakan langsung dalam rancangan kendali gaya/impedansi pada Buku 33.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengurangkan suku Lambda J_dot q_dot saat membentuk mu.</p>
   </details>
 
   <details>
@@ -8503,98 +2699,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Massa efektif sepanjang vektor satuan u: m_eff(u) = (u^T Lambda^(-1) u)^(-1) = (u^T J M^(-1) J^T u)^(-1).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>e</li>
-    <li>f</li>
-    <li>e</li>
-    <li>k</li>
-    <li>t</li>
-    <li>i</li>
-    <li>f</li>
-    <li> </li>
-    <li>t</li>
-    <li>u</li>
-    <li>m</li>
-    <li>b</li>
-    <li>u</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>m</li>
-    <li>a</li>
-    <li> </li>
-    <li>d</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>t</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>l</li>
-    <li>u</li>
-    <li>r</li>
-    <li>u</li>
-    <li>h</li>
-    <li> </li>
-    <li>l</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>r</li>
-    <li>o</li>
-    <li>b</li>
-    <li>o</li>
-    <li>t</li>
-    <li>.</li>
+    <li>Tetapkan vektor arah satuan u di ruang tugas.</li>
+    <li>Hitung nilai u^T J M^(-1) J^T u.</li>
+    <li>Ambil kebalikannya untuk mendapatkan massa efektif m_eff.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tetapkan vektor arah satuan u di ruang tugas.', 'Hitung nilai u^T J M^(-1) J^T u.', 'Ambil kebalikannya untuk mendapatkan massa efektif m_eff.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pada arah gerak yang memiliki Lambda = diag(4, 9) kg, hitung massa efektif searah sumbu x dan sumbu y. Kunci jawaban: Searah x: 4 kg; searah y: 9 kg.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Hanya mengevaluasi komponen linier 3D tanpa rotasi.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Penting bagi standar keselamatan robot kolaboratif (ISO/TS 15066).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap massa efektif tumbukan sama dengan total berat seluruh lengan robot.</p>
   </details>
 
   <details>
@@ -8620,81 +2740,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek silang: tau = J^T F harus identik dengan M J^(-1)(x_ddot - J_dot q_dot) + C q_dot + G.</p>
   <ul>
-    <li>S</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>l</li>
-    <li>e</li>
-    <li>t</li>
-    <li>a</li>
-    <li>k</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>u</li>
-    <li>r</li>
-    <li>u</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>s</li>
-    <li>p</li>
-    <li>o</li>
-    <li>s</li>
-    <li>e</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>k</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>J</li>
-    <li> </li>
-    <li>M</li>
-    <li>^</li>
-    <li>(</li>
-    <li>-</li>
-    <li>1</li>
-    <li>)</li>
-    <li> </li>
-    <li>J</li>
-    <li>^</li>
-    <li>T</li>
-    <li>.</li>
+    <li>Hitung M dan J pada konfigurasi uji.</li>
+    <li>Evaluasi Lambda dan gaya F yang dibutuhkan saat diam dipercepat.</li>
+    <li>Kalikan J^T F dan bandingkan dengan perhitungan langsung ruang sendi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Hitung M dan J pada konfigurasi uji.', 'Evaluasi Lambda dan gaya F yang dibutuhkan saat diam dipercepat.', 'Kalikan J^T F dan bandingkan dengan perhitungan langsung ruang sendi.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika M = diag(1, 0,5) dan J = [[0, -1], [1, 0]] (rotasi 90 derajat), hitung Lambda. Kunci jawaban: Lambda = J^(-T) M J^(-1) = diag(0,5, 1,0) kg.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pengujian dilakukan pada konfigurasi jauh dari singularitas.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi jembatan langsung ke materi kendali operasional pada Buku 33.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah meletakkan urutan transpose pada perkalian J M^(-1) J^T.</p>
   </details>
 
 </details>
@@ -8727,111 +2788,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>^DH P_C = ^DH_CAD R (^CAD P_C) + ^DH p_CAD_origin; ^DH I_C = R (^CAD I_C) R^T.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>b</li>
-    <li>a</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>b</li>
-    <li>e</li>
-    <li>d</li>
-    <li>a</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>a</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li> </li>
-    <li>k</li>
-    <li>o</li>
-    <li>n</li>
-    <li>v</li>
-    <li>e</li>
-    <li>n</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>r</li>
-    <li>o</li>
-    <li>d</li>
-    <li>u</li>
-    <li>k</li>
-    <li> </li>
-    <li>i</li>
-    <li>n</li>
-    <li>e</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>o</li>
-    <li>s</li>
-    <li>i</li>
-    <li>t</li>
-    <li>i</li>
-    <li>f</li>
-    <li> </li>
-    <li>v</li>
-    <li>s</li>
-    <li> </li>
-    <li>n</li>
-    <li>e</li>
-    <li>g</li>
-    <li>a</li>
-    <li>t</li>
-    <li>i</li>
-    <li>f</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>e</li>
-    <li>k</li>
-    <li>s</li>
-    <li>p</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>C</li>
-    <li>A</li>
-    <li>D</li>
-    <li>.</li>
+    <li>Buat sistem koordinat bantu (mate frame) tepat pada sumbu tiap sendi DH di CAD.</li>
+    <li>Ekspor massa, pusat massa, dan tensor inersia terhadap sistem koordinat bantu tersebut.</li>
+    <li>Lakukan transformasi rotasi/translasi tambahan bila kerangka masih berbeda.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Buat sistem koordinat bantu (mate frame) tepat pada sumbu tiap sendi DH di CAD.', 'Ekspor massa, pusat massa, dan tensor inersia terhadap sistem koordinat bantu tersebut.', 'Lakukan transformasi rotasi/translasi tambahan bila kerangka masih berbeda.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pusat massa di CAD berada di (0, 200, 0) mm dan sumbu DH diputar +90 derajat sekitar z relatif terhadap CAD. Ubah ke meter di kerangka DH. Kunci jawaban: P_C_CAD = (0, 0,2, 0)^T m; diputar balik -90 derajat menjadi (0,2, 0, 0)^T m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas instruksi klik antarmuka spesifik satu merek perangkat lunak CAD.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengaplikasikan teorema Steiner dan rotasi tensor dari Bab 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan antara konvensi tanda produk inersia positif vs negatif di ekspor CAD.</p>
   </details>
 
   <details>
@@ -8857,138 +2829,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>ixx = integral(y^2 + z^2) dm, ..., ixy = -integral(x y) dm (sebagian alat ekspor otomatis tidak membalik tanda sehingga wajib diverifikasi).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>i</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>n</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>i</li>
-    <li>x</li>
-    <li>x</li>
-    <li>,</li>
-    <li> </li>
-    <li>i</li>
-    <li>y</li>
-    <li>y</li>
-    <li>,</li>
-    <li> </li>
-    <li>i</li>
-    <li>z</li>
-    <li>z</li>
-    <li> </li>
-    <li>n</li>
-    <li>o</li>
-    <li>l</li>
-    <li> </li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>u</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>c</li>
-    <li>i</li>
-    <li>l</li>
-    <li> </li>
-    <li>u</li>
-    <li>n</li>
-    <li>t</li>
-    <li>u</li>
-    <li>k</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>u</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li> </li>
-    <li>(</li>
-    <li>d</li>
-    <li>u</li>
-    <li>m</li>
-    <li>m</li>
-    <li>y</li>
-    <li> </li>
-    <li>l</li>
-    <li>i</li>
-    <li>n</li>
-    <li>k</li>
-    <li>)</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>e</li>
-    <li>c</li>
-    <li>e</li>
-    <li>k</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>s</li>
-    <li>t</li>
-    <li>a</li>
-    <li>b</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>o</li>
-    <li>l</li>
-    <li>v</li>
-    <li>e</li>
-    <li>r</li>
-    <li>.</li>
+    <li>Konversi semua nilai ke kg, m, dan kg m^2.</li>
+    <li>Pastikan origin tag inertial menunjuk ke pusat massa, bukan ujung tautan.</li>
+    <li>Jalankan skrip pemeriksa definit positif dan ketidaksamaan segitiga.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Konversi semua nilai ke kg, m, dan kg m^2.', 'Pastikan origin tag inertial menunjuk ke pusat massa, bukan ujung tautan.', 'Jalankan skrip pemeriksa definit positif dan ketidaksamaan segitiga.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika sebuah tautan memiliki massa 0,0 kg akibat lupa diisi di URDF, apa yang terjadi pada simulator dinamika maju? Kunci jawaban: Matriks M(q) menjadi singular atau tidak definit positif sehingga invers M^(-1) gagal (muncul NaN).</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Terbatas pada spesifikasi parameter inersia, tidak membahas tag collision atau visual mesh.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi sumber data terstandar bagi simulator pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengisi nilai ixx, iyy, izz nol atau sangat kecil untuk tautan perantara (dummy link) tanpa mengecek kestabilan solver.</p>
   </details>
 
   <details>
@@ -9014,119 +2870,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>P_C_tot = (sum m_k P_Ck) / m_tot; I_C_tot = sum [ I_Ck + m_k ( (d_k^T d_k) E_3 - d_k d_k^T ) ], dengan d_k = P_Ck - P_C_tot.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>j</li>
-    <li>u</li>
-    <li>m</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>n</li>
-    <li>s</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>I</li>
-    <li>_</li>
-    <li>C</li>
-    <li>k</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>c</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li> </li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>s</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>e</li>
-    <li>s</li>
-    <li>e</li>
-    <li>r</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li> </li>
-    <li>p</li>
-    <li>u</li>
-    <li>s</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>g</li>
-    <li>a</li>
-    <li>b</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>l</li>
-    <li>e</li>
-    <li>b</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>h</li>
-    <li>u</li>
-    <li>l</li>
-    <li>u</li>
-    <li>.</li>
+    <li>Daftar massa dan posisi pusat massa tiap sub-komponen.</li>
+    <li>Hitung massa total dan titik pusat massa gabungan.</li>
+    <li>Geser tensor tiap sub-komponen ke pusat massa gabungan lalu jumlahkan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Daftar massa dan posisi pusat massa tiap sub-komponen.', 'Hitung massa total dan titik pusat massa gabungan.', 'Geser tensor tiap sub-komponen ke pusat massa gabungan lalu jumlahkan.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Tautan alumunium 1,5 kg berpusat massa di x = 0,2 m dipasangi motor 0,5 kg di x = 0,0 m. Hitung pusat massa gabungan. Kunci jawaban: (1,5*0,2 + 0,5*0,0) / 2,0 = 0,15 m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Mengasumsikan kabel tidak memberikan torsi pegas signifikan.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Memperbaiki akurasi model CAD sebelum masuk tahap pemilihan aktuator Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan tensor I_Ck secara langsung tanpa menggesernya ke pusat massa gabungan terlebih dahulu.</p>
   </details>
 
   <details>
@@ -9152,131 +2911,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>tau_grav_ukur = 0,5 (tau_naik + tau_turun) pada posisi diam yang sama.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>i</li>
-    <li>l</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>t</li>
-    <li>u</li>
-    <li> </li>
-    <li>k</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>j</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>l</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>a</li>
-    <li>m</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>n</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>v</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>k</li>
-    <li>o</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>m</li>
-    <li>i</li>
-    <li>n</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>u</li>
-    <li>h</li>
-    <li> </li>
-    <li>o</li>
-    <li>l</li>
-    <li>e</li>
-    <li>h</li>
-    <li> </li>
-    <li>g</li>
-    <li>e</li>
-    <li>s</li>
-    <li>e</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li>.</li>
+    <li>Gerakkan sendi perlahan ke sudut uji dari bawah, catat torsi tahanan.</li>
+    <li>Ulangi dari arah atas, catat torsi tahanan.</li>
+    <li>Reratakan kedua nilai untuk menghilangkan gesekan statis lalu bandingkan dengan G(q).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Gerakkan sendi perlahan ke sudut uji dari bawah, catat torsi tahanan.', 'Ulangi dari arah atas, catat torsi tahanan.', 'Reratakan kedua nilai untuk menghilangkan gesekan statis lalu bandingkan dengan G(q).']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pada sudut horizontal tercatat torsi motor naik 18,4 N m dan turun 15,6 N m. Berapa estimasi torsi gravitasi murni dan gesekan statis? Kunci jawaban: G = 0,5(18,4 + 15,6) = 17,0 N m; gesekan = 0,5(18,4 - 15,6) = 1,4 N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Hanya memvalidasi parameter gravitasi (m dan lc), bukan momen inersia I.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Melengkapi validasi sebelum identifikasi dinamis penuh pada Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil satu kali pengukuran saja saat lengan diam sehingga nilai gravitasi terkontaminasi penuh oleh gesekan.</p>
   </details>
 
   <details>
@@ -9302,115 +2952,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kriteria lolos: 100 persen tautan memenuhi lambda(I_C) > 0 dan I1 + I2 >= I3.</p>
   <ul>
-    <li>L</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>s</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>j</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>o</li>
-    <li>p</li>
-    <li>t</li>
-    <li>i</li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>d</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li> </li>
-    <li>C</li>
-    <li>A</li>
-    <li>D</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>l</li>
-    <li>u</li>
-    <li>m</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>v</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>d</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>h</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>a</li>
-    <li>k</li>
-    <li>t</li>
-    <li>u</li>
-    <li>a</li>
-    <li>l</li>
-    <li>.</li>
+    <li>Cetak ringkasan massa total dan lokasi pusat massa tiap tautan.</li>
+    <li>Jalankan skrip pemeriksa otomatis nilai eigen tensor inersia.</li>
+    <li>Simpan salinan tabel yang sudah tervalidasi dalam kontrol versi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Cetak ringkasan massa total dan lokasi pusat massa tiap tautan.', 'Jalankan skrip pemeriksa otomatis nilai eigen tensor inersia.', 'Simpan salinan tabel yang sudah tervalidasi dalam kontrol versi.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Spesifikasi katalog robot menyatakan berat total 25 kg. Jumlah massa tautan dalam tabel Anda 18,5 kg. Apa langkah yang harus dilakukan? Kunci jawaban: Cari komponen hilang (misalnya basis, motor internal, girboks, kabel) sebelum melanjutkan perhitungan torsi.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Daftar periksa prasimulasi perangkat lunak.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi gerbang masuk ke perancangan aktuator (Bab 15) dan simulator (Bab 16).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menjalankan optimasi motor dengan data CAD yang belum divalidasi terhadap berat aktual.</p>
   </details>
 
 </details>
@@ -9443,110 +3000,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>omega_motor(t) = N q_dot(t); tau_motor(t) = tau_joint(t) / (N eta) + I_m N q_ddot(t).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>c</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>u</li>
-    <li>n</li>
-    <li>t</li>
-    <li>u</li>
-    <li>k</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>p</li>
-    <li>u</li>
-    <li>n</li>
-    <li>c</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>s</li>
-    <li>t</li>
-    <li>a</li>
-    <li>t</li>
-    <li>i</li>
-    <li>s</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>h</li>
-    <li>i</li>
-    <li>t</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>b</li>
-    <li>u</li>
-    <li>t</li>
-    <li>u</li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>a</li>
-    <li>k</li>
-    <li>s</li>
-    <li>e</li>
-    <li>l</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li>.</li>
+    <li>Tentukan lintasan siklus kerja terberat beserta beban ujung maksimum.</li>
+    <li>Jalankan algoritma Newton-Euler di seluruh titik waktu t_k.</li>
+    <li>Transformasikan keluaran ke poros motor.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tentukan lintasan siklus kerja terberat beserta beban ujung maksimum.', 'Jalankan algoritma Newton-Euler di seluruh titik waktu t_k.', 'Transformasikan keluaran ke poros motor.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika torsi sendi puncak 45 N m, rasio gir N = 50, efisiensi eta = 0,8, dan abaikan I_m sementara, hitung torsi motor minimum. Kunci jawaban: tau_motor = 45 / (50 * 0,8) = 1,125 N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemilihan jenis kabel daya atau sirkuit driver inverter.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Memanfaatkan langsung algoritma Newton-Euler dari Bab 6 dan 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Merancang motor hanya untuk beban puncak statis tanpa memperhitungkan kebutuhan akselerasi.</p>
   </details>
 
   <details>
@@ -9572,114 +3041,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>tau_RMS = sqrt( (1 / T_cycle) * integral_0^{T_cycle} tau_motor(t)^2 dt ).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>r</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>-</li>
-    <li>r</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li> </li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li>t</li>
-    <li>m</li>
-    <li>e</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>b</li>
-    <li>i</li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li>-</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>R</li>
-    <li>M</li>
-    <li>S</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>r</li>
-    <li>e</li>
-    <li>m</li>
-    <li>e</li>
-    <li>h</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>n</li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>k</li>
-    <li>u</li>
-    <li>m</li>
-    <li>p</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>.</li>
+    <li>Bagi siklus kerja menjadi segmen akselerasi, jelajah, deselerasi, dan istirahat.</li>
+    <li>Hitung jumlah integral kuadrat torsi kali durasi tiap segmen.</li>
+    <li>Bagi dengan total durasi siklus lalu tarik akar kuadrat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Bagi siklus kerja menjadi segmen akselerasi, jelajah, deselerasi, dan istirahat.', 'Hitung jumlah integral kuadrat torsi kali durasi tiap segmen.', 'Bagi dengan total durasi siklus lalu tarik akar kuadrat.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Motor menghasilkan 4 N m selama 1 s (akselerasi), 1 N m selama 2 s (jelajah), 3 N m selama 1 s (deselerasi), dan 0 N m selama 1 s (diam). Hitung tau_RMS. Kunci jawaban: sqrt((16 + 2 + 9 + 0) / 5) = sqrt(5,4) = 2,32 N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Asumsi suhu lingkungan standar katalog (biasanya 25 atau 40 derajat C).</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi tolok ukur kelayakan termal dari profil dinamika subbab A.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rata-rata aritmetika biasa alih-alih RMS sehingga sangat meremehkan pemanasan kumparan.</p>
   </details>
 
   <details>
@@ -9705,135 +3082,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pencocokan inersia ideal untuk beban percepatan murni: N_opt = sqrt(I_load / I_m).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>m</li>
-    <li>i</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>r</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li>o</li>
-    <li> </li>
-    <li>g</li>
-    <li>i</li>
-    <li>r</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>l</li>
-    <li>a</li>
-    <li>l</li>
-    <li>u</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>s</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>a</li>
-    <li>k</li>
-    <li>s</li>
-    <li>e</li>
-    <li>l</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>h</li>
-    <li>a</li>
-    <li>b</li>
-    <li>i</li>
-    <li>s</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>u</li>
-    <li>n</li>
-    <li>t</li>
-    <li>u</li>
-    <li>k</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>u</li>
-    <li>t</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>r</li>
-    <li>o</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>i</li>
-    <li>r</li>
-    <li>i</li>
-    <li>.</li>
+    <li>Hitung inersia beban efektif I_load terhadap sumbu sendi.</li>
+    <li>Hitung estimasi rasio optimal N_opt = sqrt(I_load / I_m).</li>
+    <li>Periksa apakah omega_motor_max = N * q_dot_max masih di bawah batas kecepatan motor.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Hitung inersia beban efektif I_load terhadap sumbu sendi.', 'Hitung estimasi rasio optimal N_opt = sqrt(I_load / I_m).', 'Periksa apakah omega_motor_max = N * q_dot_max masih di bawah batas kecepatan motor.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Inersia beban I_load = 0,2 kg m^2 dan inersia rotor motor I_m = 5e-5 kg m^2. Hitung rasio pencocokan inersia ideal. Kunci jawaban: N_opt = sqrt(0,2 / 5e-5) = sqrt(4000) = 63,2 (pilih rasio standar terdekat seperti 50 atau 64).</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pendekatan ideal berlaku bila gesekan dan gravitasi tidak mendominasi penuh.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menerapkan konsep inersia pantul N^2 I_m dari Bab 12 D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih rasio gir terlalu besar sehingga saat akselerasi motor habis tenaganya hanya untuk memutar rotornya sendiri.</p>
   </details>
 
   <details>
@@ -9859,115 +3123,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>P(t) = tau_motor(t) * omega_motor(t) (dalam Watt).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>u</li>
-    <li>n</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>t</li>
-    <li>u</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>R</li>
-    <li>P</li>
-    <li>M</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>b</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li> </li>
-    <li>r</li>
-    <li>a</li>
-    <li>d</li>
-    <li>/</li>
-    <li>s</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>N</li>
-    <li> </li>
-    <li>m</li>
-    <li> </li>
-    <li>u</li>
-    <li>n</li>
-    <li>t</li>
-    <li>u</li>
-    <li>k</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>W</li>
-    <li>a</li>
-    <li>t</li>
-    <li>t</li>
-    <li>.</li>
+    <li>Kalikan kurva torsi motor dengan kecepatan sudut motor (dalam rad/s).</li>
+    <li>Tandai nilai positif maksimum sebagai daya penggerak puncak.</li>
+    <li>Tandai nilai negatif maksimum untuk merancang penyerapan energi regeneratif.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Kalikan kurva torsi motor dengan kecepatan sudut motor (dalam rad/s).', 'Tandai nilai positif maksimum sebagai daya penggerak puncak.', 'Tandai nilai negatif maksimum untuk merancang penyerapan energi regeneratif.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Saat menurunkan beban berat, motor berputar -100 rad/s sambil menahan torsi +2,5 N m. Berapa daya mekanisnya dan apa artinya? Kunci jawaban: P = -250 W (daya negatif artinya robot mengembalikan 250 W energi regeneratif ke driver).</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak menghitung rugi daya elektronik switching pada inverter.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Melengkapi verifikasi kelayakan elektrikal dari pemilihan torsi Bab 15 A-C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan satuan RPM tanpa mengubah ke rad/s saat mengalikan torsi N m untuk mendapatkan Watt.</p>
   </details>
 
   <details>
@@ -9993,120 +3164,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rasio mismatch inersia: r_I = (I_load / N^2) / I_m.</p>
   <ul>
-    <li>L</li>
-    <li>u</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>e</li>
-    <li>r</li>
-    <li>i</li>
-    <li>k</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>b</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li> </li>
-    <li>g</li>
-    <li>e</li>
-    <li>a</li>
-    <li>r</li>
-    <li>b</li>
-    <li>o</li>
-    <li>x</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>k</li>
-    <li>u</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>n</li>
-    <li>a</li>
-    <li>m</li>
-    <li>u</li>
-    <li>n</li>
-    <li> </li>
-    <li>r</li>
-    <li>o</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>g</li>
-    <li>i</li>
-    <li>g</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>e</li>
-    <li>r</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>r</li>
-    <li>u</li>
-    <li>r</li>
-    <li>a</li>
-    <li>t</li>
-    <li>.</li>
+    <li>Bandingkan empat angka proyeksi terhadap kolom spesifikasi datasheet.</li>
+    <li>Tandai setiap kriteria yang berada dekat batas aman.</li>
+    <li>Catat keputusan lolos atau perlunya naik satu ukuran frame motor.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Bandingkan empat angka proyeksi terhadap kolom spesifikasi datasheet.', 'Tandai setiap kriteria yang berada dekat batas aman.', 'Catat keputusan lolos atau perlunya naik satu ukuran frame motor.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Kandidat motor memiliki rated 2,0 N m, peak 6,0 N m, N = 50, I_m = 1e-4 kg m^2. Hasil proyeksi: tau_RMS = 1,8 N m, tau_peak = 5,5 N m, I_load = 0,4 kg m^2. Kriteria mana yang rawan? Kunci jawaban: Margin torsi puncak hanya 6,0/5,5 = 1,09 (kurang dari 1,2), dan rasio inersia = (0,4/2500)/1e-4 = 1,6 (aman).</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Studi kasus pemilihan satu sumbu sendi independen.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi keluaran rekayasa praktis utama dari seluruh perhitungan dinamika buku ini.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa torsi batas gearbox sehingga motor kuat namun roda gigi patah saat pengereman darurat.</p>
   </details>
 
   <details>
@@ -10132,160 +3205,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>tau_design = k_s * tau_nominal, dengan k_s lazim bernilai 1,25 sampai 1,5 untuk robot industri.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>f</li>
-    <li>a</li>
-    <li>k</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>a</li>
-    <li>m</li>
-    <li>a</li>
-    <li>n</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>u</li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>(</li>
-    <li>m</li>
-    <li>i</li>
-    <li>s</li>
-    <li>a</li>
-    <li>l</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>s</li>
-    <li>a</li>
-    <li>,</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>,</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>r</li>
-    <li>a</li>
-    <li>t</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li>)</li>
-    <li> </li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>r</li>
-    <li>o</li>
-    <li>b</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>j</li>
-    <li>a</li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>l</li>
-    <li>a</li>
-    <li>l</li>
-    <li>u</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>h</li>
-    <li>a</li>
-    <li>l</li>
-    <li>.</li>
+    <li>Identifikasi parameter paling tidak pasti pada siklus kerja.</li>
+    <li>Terapkan margin konservatif di sendi ujung terlebih dahulu lalu hitung ulang massa ke pangkal.</li>
+    <li>Uji sensitivitas torsi puncak terhadap perubahan massa beban plus 15 persen.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Identifikasi parameter paling tidak pasti pada siklus kerja.', 'Terapkan margin konservatif di sendi ujung terlebih dahulu lalu hitung ulang massa ke pangkal.', 'Uji sensitivitas torsi puncak terhadap perubahan massa beban plus 15 persen.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Torsi nominal kontinu sebuah sendi adalah 1,6 N m. Dengan faktor keamanan 1,25, berapa torsi kontinu minimum motor yang dipilih? Kunci jawaban: 1,6 * 1,25 = 2,0 N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pedoman rekayasa awal sebelum pengujian prototipe.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Melengkapi penentuan spesifikasi akhir motor pada subbab E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang faktor keamanan ganda berulang (misalnya di massa, di percepatan, dan di rating motor) hingga robot menjadi terlalu berat dan mahal.</p>
   </details>
 
 </details>
@@ -10318,146 +3253,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>x_1 = q, x_2 = q_dot; x_1_dot = x_2, x_2_dot = M(x_1)^(-1) [tau(t) - C(x_1, x_2) x_2 - G(x_1)].</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>h</li>
-    <li>i</li>
-    <li>t</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>i</li>
-    <li>n</li>
-    <li>v</li>
-    <li>e</li>
-    <li>r</li>
-    <li>s</li>
-    <li> </li>
-    <li>e</li>
-    <li>k</li>
-    <li>s</li>
-    <li>p</li>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li>i</li>
-    <li>t</li>
-    <li> </li>
-    <li>i</li>
-    <li>n</li>
-    <li>v</li>
-    <li>(</li>
-    <li>M</li>
-    <li>)</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>m</li>
-    <li> </li>
-    <li>l</li>
-    <li>o</li>
-    <li>o</li>
-    <li>p</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>m</li>
-    <li>u</li>
-    <li>l</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li>h</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>s</li>
-    <li>o</li>
-    <li>l</li>
-    <li>u</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>l</li>
-    <li>i</li>
-    <li>n</li>
-    <li>i</li>
-    <li>e</li>
-    <li>r</li>
-    <li> </li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>s</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>l</li>
-    <li>e</li>
-    <li>b</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>t</li>
-    <li>a</li>
-    <li>b</li>
-    <li>i</li>
-    <li>l</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>c</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li> </li>
-    <li>n</li>
-    <li>u</li>
-    <li>m</li>
-    <li>e</li>
-    <li>r</li>
-    <li>i</li>
-    <li>k</li>
-    <li>.</li>
+    <li>Definisikan vektor keadaan x berdimensi 2n.</li>
+    <li>Di dalam fungsi f(t, x), evaluasi M, C q_dot, dan G.</li>
+    <li>Selesaikan sistem linier M q_ddot = rhs menggunakan dekomposisi Cholesky atau LU.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Definisikan vektor keadaan x berdimensi 2n.', 'Di dalam fungsi f(t, x), evaluasi M, C q_dot, dan G.', 'Selesaikan sistem linier M q_ddot = rhs menggunakan dekomposisi Cholesky atau LU.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Untuk robot manipulator 6 derajat kebebasan, berapa dimensi vektor keadaan ruang gerak orde satunya? Kunci jawaban: 2 * 6 = 12 elemen (6 posisi sendi dan 6 kecepatan sendi).</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Terbatas pada model benda tegar tanpa keadaan fleksibel atau dinamika elektrikal motor.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi struktur kode standar simulator robot pada Buku 33.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung invers eksplisit inv(M) di dalam loop simulasi padahal solusi linier langsung lebih cepat dan stabil secara numerik.</p>
   </details>
 
   <details>
@@ -10483,139 +3294,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>x_{k+1} = x_k + (dt / 6) (k1 + 2 k2 + 2 k3 + k4).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>m</li>
-    <li>i</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>w</li>
-    <li>a</li>
-    <li>k</li>
-    <li>t</li>
-    <li>u</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>l</li>
-    <li>a</li>
-    <li>l</li>
-    <li>u</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>s</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>r</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>d</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>g</li>
-    <li>e</li>
-    <li>s</li>
-    <li>e</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>k</li>
-    <li>a</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>m</li>
-    <li>u</li>
-    <li>l</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>l</li>
-    <li>e</li>
-    <li>d</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li> </li>
-    <li>n</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li>.</li>
+    <li>Tentukan langkah waktu simulasi dt (misalnya 0,001 s untuk sistem kendali 1 kHz).</li>
+    <li>Evaluasi empat turunan ruang keadaan k1 sampai k4.</li>
+    <li>Perbarui keadaan x_{k+1} dan simpan riwayat waktu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tentukan langkah waktu simulasi dt (misalnya 0,001 s untuk sistem kendali 1 kHz).', 'Evaluasi empat turunan ruang keadaan k1 sampai k4.', 'Perbarui keadaan x_{k+1} dan simpan riwayat waktu.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika Anda memperkecil langkah waktu dt menjadi setengahnya, kira-kira seberapa besar galat global metode RK4 berkurang? Kunci jawaban: Karena orde empat, galat turun sekitar (1/2)^4 = 1/16 kali semula.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode implisit untuk sistem kaku ekstrem (stiff ODE).</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyediakan mesin simulasi untuk menguji sifat kekekalan energi Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih langkah waktu terlalu besar pada sendi ringan dengan gesekan kaku sehingga simulasi meledak ke nilai tak hingga.</p>
   </details>
 
   <details>
@@ -10641,82 +3335,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>b = RNEA(q, q_dot, 0, g); M_{:,j} = RNEA(q, 0, e_j, 0); q_ddot = solve(M, tau - b).</p>
   <ul>
-    <li>L</li>
-    <li>u</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>i</li>
-    <li>s</li>
-    <li>a</li>
-    <li>h</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>v</li>
-    <li>e</li>
-    <li>k</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>b</li>
-    <li>i</li>
-    <li>a</li>
-    <li>s</li>
-    <li> </li>
-    <li>b</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li> </li>
-    <li>g</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>b</li>
-    <li>e</li>
-    <li>n</li>
-    <li>t</li>
-    <li>u</li>
-    <li>k</li>
-    <li> </li>
-    <li>k</li>
-    <li>o</li>
-    <li>l</li>
-    <li>o</li>
-    <li>m</li>
-    <li> </li>
-    <li>M</li>
-    <li>(</li>
-    <li>q</li>
-    <li>)</li>
-    <li>.</li>
+    <li>Implementasikan satu fungsi RNEA teruji dari Bab 6-7.</li>
+    <li>Gunakan untuk mengekstrak b dan kolom-kolom M.</li>
+    <li>Simetri-paksa 0,5*(M + M^T) bila perlu untuk mengatasi galat pembulatan mesin.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Implementasikan satu fungsi RNEA teruji dari Bab 6-7.', 'Gunakan untuk mengekstrak b dan kolom-kolom M.', 'Simetri-paksa 0,5*(M + M^T) bila perlu untuk mengatasi galat pembulatan mesin.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pada satu langkah RK4 untuk robot 4 DOF, berapa kali pemanggilan fungsi RNEA dilakukan (1 untuk b + 4 untuk M)? Kunci jawaban: 5 kali per evaluasi turunan, sehingga 20 kali pemanggilan RNEA untuk satu langkah penuh RK4.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Untuk robot bercabang sangat besar (n > 20), metode ABA O(n) lebih efisien.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Langsung memanfaatkan hasil Bab 7 D di dalam simulator nyata.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memisahkan vektor bias b dari g saat membentuk kolom M(q).</p>
   </details>
 
   <details>
@@ -10742,104 +3376,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periode osilasi sudut kecil 1R: T = 2 pi sqrt(I_O / (m g lc)).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li>p</li>
-    <li> </li>
-    <li>a</li>
-    <li>n</li>
-    <li>i</li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>w</li>
-    <li>a</li>
-    <li>j</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>d</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>c</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li>p</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>e</li>
-    <li>r</li>
-    <li>i</li>
-    <li>k</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>k</li>
-    <li>e</li>
-    <li>k</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>e</li>
-    <li>n</li>
-    <li>e</li>
-    <li>r</li>
-    <li>g</li>
-    <li>i</li>
-    <li>.</li>
+    <li>Jalankan skenario tanpa torsi dan periksa selisih energi E(t) - E(0).</li>
+    <li>Berikan simpangan awal kecil (5 derajat) dan cocokkan periode osilasi hasil simulasi.</li>
+    <li>Catat hasil validasi sebagai dasar pengujian model kontrol.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Jalankan skenario tanpa torsi dan periksa selisih energi E(t) - E(0).', 'Berikan simpangan awal kecil (5 derajat) dan cocokkan periode osilasi hasil simulasi.', 'Catat hasil validasi sebagai dasar pengujian model kontrol.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Lengan tunggal m = 1 kg, L = 1 m (lc = 0,5 m, I_O = 1/3 kg m^2) berayun kecil di bawah g = 9,81 m/s^2. Hitung periode teoritis T. Kunci jawaban: T = 2 pi sqrt((1/3) / 4,905) = 2 pi sqrt(0,06796) = 1,638 s.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Khusus pengujian model kinematika dan dinamika internal.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi prasyarat kualitas sebelum simulator dipakai pada Buku 33.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap animasi terlihat wajar sudah cukup tanpa memeriksa angka kekekalan energi.</p>
   </details>
 
   <details>
@@ -10865,82 +3417,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>f([q, q_dot]) = [q_dot, -(g/L) sin q].</p>
   <ul>
-    <li>L</li>
-    <li>u</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>0</li>
-    <li>,</li>
-    <li>5</li>
-    <li>*</li>
-    <li>d</li>
-    <li>t</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>b</li>
-    <li>e</li>
-    <li>n</li>
-    <li>t</li>
-    <li>u</li>
-    <li>k</li>
-    <li> </li>
-    <li>t</li>
-    <li>i</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li> </li>
-    <li>e</li>
-    <li>v</li>
-    <li>a</li>
-    <li>l</li>
-    <li>u</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>k</li>
-    <li>2</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>k</li>
-    <li>3</li>
-    <li>.</li>
+    <li>Tetapkan g/L = 10 s^(-2), q(0) = 0,1 rad, q_dot(0) = 0, dan dt = 0,1 s.</li>
+    <li>Hitung vektor k1, k2, k3, k4 berturut-turut.</li>
+    <li>Hitung nilai posisi dan kecepatan baru.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tetapkan g/L = 10 s^(-2), q(0) = 0,1 rad, q_dot(0) = 0, dan dt = 0,1 s.', 'Hitung vektor k1, k2, k3, k4 berturut-turut.', 'Hitung nilai posisi dan kecepatan baru.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Dengan data di atas (sin 0,1 = 0,09983), hitung nilai k1. Kunci jawaban: k1 = [0, -10 * 0,09983]^T = [0, -0,9983]^T.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Satu langkah ilustratif menggunakan kalkulator biasa.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menutup pembahasan numerik sebelum beralih ke identifikasi eksperimental di Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan 0,5*dt saat membentuk titik evaluasi k2 dan k3.</p>
   </details>
 
   <details>
@@ -10966,125 +3458,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bila q > q_max: tau_limit = -k_c (q - q_max) - c_c q_dot (diambil hanya saat mendorong kembali).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>k</li>
-    <li>_</li>
-    <li>c</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>t</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>y</li>
-    <li>e</li>
-    <li>s</li>
-    <li>u</li>
-    <li>a</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>d</li>
-    <li>t</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>m</li>
-    <li>u</li>
-    <li>l</li>
-    <li>a</li>
-    <li>t</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>s</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>l</li>
-    <li>e</li>
-    <li>d</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>y</li>
-    <li>e</li>
-    <li>n</li>
-    <li>t</li>
-    <li>u</li>
-    <li>h</li>
-    <li> </li>
-    <li>b</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>.</li>
+    <li>Deteksi apakah posisi melewati batas q_max atau q_min.</li>
+    <li>Terapkan gaya/torsi pemulih elastis beredam.</li>
+    <li>Perkecil langkah waktu dt jika osilasi kontak muncul.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Deteksi apakah posisi melewati batas q_max atau q_min.', 'Terapkan gaya/torsi pemulih elastis beredam.', 'Perkecil langkah waktu dt jika osilasi kontak muncul.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Batas sendi q_max = 1,50 rad dilanggar ke q = 1,52 rad saat q_dot = 0. Dengan k_c = 500 N m/rad, berapa torsi pemulih? Kunci jawaban: -500 * 0,02 = -10 N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pengenalan praktis metode penalti tanpa detail solver komplemen linier.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Melengkapi stabilitas simulasi pada skenario operasi penuh.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang k_c sangat tinggi tanpa menyesuaikan dt sehingga simulator langsung meledak saat menyentuh batas.</p>
   </details>
 
 </details>
@@ -11117,116 +3506,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>tau_joint = N * k_t * i_motor (sebelum dikoreksi efisiensi gearbox).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>i</li>
-    <li>l</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>l</li>
-    <li>i</li>
-    <li>s</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>j</li>
-    <li>u</li>
-    <li> </li>
-    <li>e</li>
-    <li>n</li>
-    <li>c</li>
-    <li>o</li>
-    <li>d</li>
-    <li>e</li>
-    <li>r</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>b</li>
-    <li>a</li>
-    <li>g</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>q</li>
-    <li>_</li>
-    <li>d</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>d</li>
-    <li>o</li>
-    <li>m</li>
-    <li>i</li>
-    <li>n</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>d</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>u</li>
-    <li> </li>
-    <li>k</li>
-    <li>u</li>
-    <li>a</li>
-    <li>n</li>
-    <li>t</li>
-    <li>i</li>
-    <li>s</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li>.</li>
+    <li>Rekam data pada laju sampel seragam (misalnya 500 Hz atau 1 kHz).</li>
+    <li>Saring posisi q(t) memakai filter lolos rendah dua arah (filtfilt).</li>
+    <li>Hitung estimasi kecepatan dan percepatan dari sinyal tersaring.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Rekam data pada laju sampel seragam (misalnya 500 Hz atau 1 kHz).', 'Saring posisi q(t) memakai filter lolos rendah dua arah (filtfilt).', 'Hitung estimasi kecepatan dan percepatan dari sinyal tersaring.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Motor servo memiliki konstanta torsi k_t = 0,4 N m/A, rasio gir N = 40, dan arus rata-rata 1,5 A. Estimasi torsi di sisi sendi sebelum gesekan. Kunci jawaban: 40 * 0,4 * 1,5 = 24,0 N m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas identifikasi konstanta k_t motor secara terpisah.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Mempersiapkan data masukan untuk regresi linier kuadrat terkecil di subbab B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil selisih maju encoder mentah sebagai q_ddot sehingga sinyal didominasi derau kuantisasi.</p>
   </details>
 
   <details>
@@ -11252,111 +3547,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>phi_hat = argmin ||W phi - T||_2^2 = (W^T W)^(-1) W^T T, dengan T tumpukan vektor torsi.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>j</li>
-    <li>i</li>
-    <li> </li>
-    <li>a</li>
-    <li>k</li>
-    <li>u</li>
-    <li>r</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>m</li>
-    <li>o</li>
-    <li>d</li>
-    <li>e</li>
-    <li>l</li>
-    <li> </li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li> </li>
-    <li>l</li>
-    <li>a</li>
-    <li>t</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>m</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>t</li>
-    <li>i</li>
-    <li>d</li>
-    <li>a</li>
-    <li>k</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>e</li>
-    <li>t</li>
-    <li>e</li>
-    <li>k</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>o</li>
-    <li>v</li>
-    <li>e</li>
-    <li>r</li>
-    <li>f</li>
-    <li>i</li>
-    <li>t</li>
-    <li>t</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>.</li>
+    <li>Susun matriks W dengan menumpuk Y(q_k, q_dot_k, q_ddot_k) pada tiap sampel k.</li>
+    <li>Hitung bilangan kondisi matriks W untuk memastikan semua kolom tereksitasi.</li>
+    <li>Selesaikan sistem linier dan bandingkan hasil prediksi dengan data validasi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Susun matriks W dengan menumpuk Y(q_k, q_dot_k, q_ddot_k) pada tiap sampel k.', 'Hitung bilangan kondisi matriks W untuk memastikan semua kolom tereksitasi.', 'Selesaikan sistem linier dan bandingkan hasil prediksi dengan data validasi.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika Anda menguji robot 2R dengan 5 parameter dasar dan merekam 1000 titik sampel waktu, berapa ukuran matriks W? Kunci jawaban: (2 * 1000) x 5 = 2000 x 5.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Fokus pada kuadrat terkecil dasar tanpa pembobotan kovarians derau kompleks.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Memanfaatkan langsung bentuk regressor Y phi yang diturunkan pada Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menguji akurasi model hanya pada data latih yang sama sehingga tidak mendeteksi overfitting.</p>
   </details>
 
   <details>
@@ -11382,114 +3588,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>q_i(t) = q_{i0} + sum_{l=1}^L [ (a_{il} / omega l) sin(omega l t) - (b_{il} / omega l) cos(omega l t) ].</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>t</li>
-    <li>u</li>
-    <li> </li>
-    <li>l</li>
-    <li>i</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>g</li>
-    <li>a</li>
-    <li>r</li>
-    <li>i</li>
-    <li>s</li>
-    <li> </li>
-    <li>l</li>
-    <li>u</li>
-    <li>r</li>
-    <li>u</li>
-    <li>s</li>
-    <li> </li>
-    <li>l</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>u</li>
-    <li>n</li>
-    <li>t</li>
-    <li>u</li>
-    <li>k</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>c</li>
-    <li>o</li>
-    <li>b</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>e</li>
-    <li>s</li>
-    <li>t</li>
-    <li>i</li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>l</li>
-    <li>u</li>
-    <li>r</li>
-    <li>u</li>
-    <li>h</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li>m</li>
-    <li>e</li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li>n</li>
-    <li>a</li>
-    <li>m</li>
-    <li>i</li>
-    <li>k</li>
-    <li>a</li>
-    <li>.</li>
+    <li>Kombinasikan gerak rendah, sedang, dan cepat agar G, C, M, dan gesekan terpisah.</li>
+    <li>Simulasikan terlebih dahulu untuk memastikan torsi puncak masih aman.</li>
+    <li>Evaluasi bilangan kondisi matriks W sebelum menjalankan di robot fisik.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Kombinasikan gerak rendah, sedang, dan cepat agar G, C, M, dan gesekan terpisah.', 'Simulasikan terlebih dahulu untuk memastikan torsi puncak masih aman.', 'Evaluasi bilangan kondisi matriks W sebelum menjalankan di robot fisik.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Mengapa uji pergerakan satu sendi pada kecepatan konstan saja tidak mampu mengidentifikasi momen inersia I? Kunci jawaban: Karena q_ddot = 0 sehingga kolom pengali percepatan pada matriks regressor bernilai nol.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma optimasi non-linier penuh untuk perancangan lintasan Fourier.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi panduan eksperimen bagi tahap validasi parameter nyata.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu lintasan garis lurus lambat untuk mencoba mengestimasi seluruh parameter dinamika.</p>
   </details>
 
   <details>
@@ -11515,124 +3629,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>RMSE = sqrt( (1/N) sum (tau_ukur - tau_pred)^2 ).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>e</li>
-    <li>r</li>
-    <li>i</li>
-    <li>m</li>
-    <li>a</li>
-    <li> </li>
-    <li>h</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li>l</li>
-    <li> </li>
-    <li>e</li>
-    <li>s</li>
-    <li>t</li>
-    <li>i</li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li>m</li>
-    <li>e</li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>i</li>
-    <li>l</li>
-    <li>i</li>
-    <li>k</li>
-    <li>i</li>
-    <li> </li>
-    <li>n</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>i</li>
-    <li>n</li>
-    <li>e</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li>a</li>
-    <li> </li>
-    <li>n</li>
-    <li>e</li>
-    <li>g</li>
-    <li>a</li>
-    <li>t</li>
-    <li>i</li>
-    <li>f</li>
-    <li> </li>
-    <li>h</li>
-    <li>a</li>
-    <li>n</li>
-    <li>y</li>
-    <li>a</li>
-    <li> </li>
-    <li>k</li>
-    <li>a</li>
-    <li>r</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li> </li>
-    <li>R</li>
-    <li>M</li>
-    <li>S</li>
-    <li>E</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li> </li>
-    <li>l</li>
-    <li>a</li>
-    <li>t</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>c</li>
-    <li>i</li>
-    <li>l</li>
-    <li>.</li>
+    <li>Evaluasi prediksi torsi memakai phi_hat pada lintasan uji berbeda.</li>
+    <li>Hitung RMSE dan bandingkan dengan torsi puncak sendi.</li>
+    <li>Plot selisih residual terhadap waktu, posisi, dan kecepatan untuk mencari efek gesekan belum termodelkan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Evaluasi prediksi torsi memakai phi_hat pada lintasan uji berbeda.', 'Hitung RMSE dan bandingkan dengan torsi puncak sendi.', 'Plot selisih residual terhadap waktu, posisi, dan kecepatan untuk mencari efek gesekan belum termodelkan.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika residual torsi berpola gelombang kotak yang selalu berganti tanda tiap kecepatan melintasi nol, efek fisik apa yang kemungkinan belum masuk model? Kunci jawaban: Gesekan kering Coulomb f_c sgn(q_dot).</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Berfokus pada diagnostik residual praktis.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Melengkapi siklus verifikasi data dari Bab 14 dan 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil estimasi parameter yang memiliki nilai inersia negatif hanya karena RMSE data latih kecil.</p>
   </details>
 
   <details>
@@ -11658,108 +3670,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Baris k matriks W: [q_ddot_k, g cos(q_k), q_dot_k].</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>i</li>
-    <li>l</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>d</li>
-    <li>u</li>
-    <li>t</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>i</li>
-    <li>d</li>
-    <li>e</li>
-    <li>n</li>
-    <li>t</li>
-    <li>i</li>
-    <li>k</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>a</li>
-    <li>t</li>
-    <li>r</li>
-    <li>i</li>
-    <li>k</li>
-    <li>s</li>
-    <li> </li>
-    <li>W</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>j</li>
-    <li>a</li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>l</li>
-    <li>a</li>
-    <li>r</li>
-    <li>.</li>
+    <li>Susun baris untuk tiap pengamatan.</li>
+    <li>Gunakan eliminasi atau invers matriks kecil 3 x 3.</li>
+    <li>Periksa hasil seluruh nilai parameter bernilai positif.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Susun baris untuk tiap pengamatan.', 'Gunakan eliminasi atau invers matriks kecil 3 x 3.', 'Periksa hasil seluruh nilai parameter bernilai positif.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Tiga data pengamatan (g = 10 m/s^2): (1) q=0, q_dot=0, q_ddot=2, tau=11; (2) q=pi/2, q_dot=0, q_ddot=1, tau=0,5; (3) q=pi/2, q_dot=2, q_ddot=0, tau=0,4. Hitung I, m lc, dan b. Kunci jawaban: Dari (2) I = 0,5 kg m^2; dari (3) b = 0,2 N m s/rad; dari (1) 0,5(2) + 10(m lc) = 11 sehingga m lc = 1,0 kg m.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Contoh bersih tanpa derau pengukuran.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Meringkas seluruh konsep identifikasi parameter buku ini.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil data pada sudut dan kecepatan yang identik sehingga matriks W menjadi singular.</p>
   </details>
 
 </details>
@@ -11792,123 +3718,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>tau_PID = K_p e + K_d e_dot + K_i integral(e dt) tidak mengompensasi variasi M(q) maupun kopling C(q, q_dot).</p>
   <ul>
-    <li>T</li>
-    <li>e</li>
-    <li>r</li>
-    <li>u</li>
-    <li>s</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li>i</li>
-    <li>k</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>u</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>p</li>
-    <li>r</li>
-    <li>o</li>
-    <li>p</li>
-    <li>o</li>
-    <li>r</li>
-    <li>s</li>
-    <li>i</li>
-    <li>o</li>
-    <li>n</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>K</li>
-    <li>_</li>
-    <li>p</li>
-    <li> </li>
-    <li>u</li>
-    <li>n</li>
-    <li>t</li>
-    <li>u</li>
-    <li>k</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>e</li>
-    <li>j</li>
-    <li>a</li>
-    <li>r</li>
-    <li> </li>
-    <li>g</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>v</li>
-    <li>i</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>i</li>
-    <li>c</li>
-    <li>u</li>
-    <li> </li>
-    <li>g</li>
-    <li>e</li>
-    <li>t</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>g</li>
-    <li>e</li>
-    <li>a</li>
-    <li>r</li>
-    <li>b</li>
-    <li>o</li>
-    <li>x</li>
-    <li>.</li>
+    <li>Identifikasi situasi ketika variasi rasio M_max / M_min melampaui 2 kali lipat.</li>
+    <li>Amati munculnya overshoot atau kelambanan di ujung ruang kerja.</li>
+    <li>Siapkan strategi penambahan kompensasi gravitasi dan umpan maju dinamika.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Identifikasi situasi ketika variasi rasio M_max / M_min melampaui 2 kali lipat.', 'Amati munculnya overshoot atau kelambanan di ujung ruang kerja.', 'Siapkan strategi penambahan kompensasi gravitasi dan umpan maju dinamika.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pada lengan 2R di Bab 9, M_{11} berubah dari 0,7 menjadi 2,7 kg m^2. Berapa kali lipat variasi inersia yang dirasakan motor bahu? Kunci jawaban: 2,7 / 0,7 = 3,86 kali lipat, membuat satu setel gain PID tunggal sulit optimal di kedua posisi.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Menjembatani ke pembahasan kontrol lengkap di Buku 33 tanpa menurunkan desain PID.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menghubungkan secara langsung seluruh hasil Bab 1-17 dengan kebutuhan kontrol gerak.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Terus menaikkan penguatan proporsional K_p untuk mengejar galat gravitasi hingga memicu getaran gearbox.</p>
   </details>
 
   <details>
@@ -11934,137 +3759,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Computed torque: tau = M(q) (q_ddot_d + K_d e_dot + K_p e) + C(q, q_dot) q_dot + G(q).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>n</li>
-    <li>i</li>
-    <li>l</li>
-    <li>a</li>
-    <li>i</li>
-    <li> </li>
-    <li>q</li>
-    <li>_</li>
-    <li>d</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>n</li>
-    <li>s</li>
-    <li>o</li>
-    <li>r</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>h</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>b</li>
-    <li>e</li>
-    <li>r</li>
-    <li>d</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>u</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li> </li>
-    <li>h</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li>m</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>n</li>
-    <li>d</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li> </li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li>-</li>
-    <li>a</li>
-    <li>l</li>
-    <li>i</li>
-    <li>h</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>c</li>
-    <li>e</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>l</li>
-    <li>i</li>
-    <li>n</li>
-    <li>t</li>
-    <li>a</li>
-    <li>s</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>e</li>
-    <li>n</li>
-    <li>c</li>
-    <li>a</li>
-    <li>n</li>
-    <li>a</li>
-    <li> </li>
-    <li>q</li>
-    <li>_</li>
-    <li>d</li>
-    <li>d</li>
-    <li>o</li>
-    <li>t</li>
-    <li>_</li>
-    <li>d</li>
-    <li>.</li>
+    <li>Hitung torsi lintasan ideal memakai dinamika mundur.</li>
+    <li>Tambahkan suku koreksi kesalahan posisi dan kecepatan PD.</li>
+    <li>Pantau stabilitas sistem bila model memiliki sedikit ketidakpastian parameter.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Hitung torsi lintasan ideal memakai dinamika mundur.', 'Tambahkan suku koreksi kesalahan posisi dan kecepatan PD.', 'Pantau stabilitas sistem bila model memiliki sedikit ketidakpastian parameter.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pada sistem computed torque ideal tanpa galat model, persamaan galat e = q_d - q tereduksi menjadi apa? Kunci jawaban: e_ddot + K_d e_dot + K_p e = 0, sebuah sistem pegas-peredam linier terdekoupel di semua sendi.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Hanya pengenalan konseptual; penalaan gain dan analisis ketahanan dibahas di Buku 33.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menunjukkan nilai guna praktis utama dari seluruh buku dinamika ini.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan nilai q_ddot sensor mentah yang berderau ke hukum kendali alih-alih percepatan lintasan terencana q_ddot_d.</p>
   </details>
 
   <details>
@@ -12090,118 +3800,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sinyal deteksi tumbukan sederhana: r_col = tau_ukur - tau_model(q, q_dot, q_ddot).</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>n</li>
-    <li>e</li>
-    <li>t</li>
-    <li>a</li>
-    <li>p</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>a</li>
-    <li>m</li>
-    <li>b</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>d</li>
-    <li>e</li>
-    <li>t</li>
-    <li>e</li>
-    <li>k</li>
-    <li>s</li>
-    <li>i</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>b</li>
-    <li>r</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li>l</li>
-    <li>a</li>
-    <li>l</li>
-    <li>u</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>c</li>
-    <li>i</li>
-    <li>l</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>l</li>
-    <li>o</li>
-    <li>n</li>
-    <li>j</li>
-    <li>a</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>g</li>
-    <li>e</li>
-    <li>s</li>
-    <li>e</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>a</li>
-    <li>w</li>
-    <li>a</li>
-    <li>l</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>m</li>
-    <li>i</li>
-    <li>c</li>
-    <li>u</li>
-    <li> </li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>r</li>
-    <li>m</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>l</li>
-    <li>s</li>
-    <li>u</li>
-    <li>.</li>
+    <li>Evaluasi prediksi torsi dari model terkalibrasi secara waktu nyata.</li>
+    <li>Bandingkan dengan torsi terukur dari arus atau sensor torsi sendi.</li>
+    <li>Picu penghentian aman bila selisih melampaui ambang toleransi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Evaluasi prediksi torsi dari model terkalibrasi secara waktu nyata.', 'Bandingkan dengan torsi terukur dari arus atau sensor torsi sendi.', 'Picu penghentian aman bila selisih melampaui ambang toleransi.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Jika torsi model memprediksi 12 N m tetapi motor menarik arus setara 20 N m dengan ambang batas 5 N m, apa tindakan sistem keselamatan? Kunci jawaban: Selisih 8 N m melampaui ambang 5 N m sehingga sistem memicu deteksi tumbukan/hambatan.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak membahas implementasi perangkat lunak sertifikasi keselamatan industri.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengarahkan penerapan dinamika ke desain mekanik generasi baru.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan ambang deteksi tabrakan terlalu kecil sehingga lonjakan gesekan awal memicu alarm palsu.</p>
   </details>
 
   <details>
@@ -12227,139 +3841,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>RNEA: O(n) | Lagrange: analisis M, C, G eksplisit | Operasional: F = Lambda x_ddot + mu + p.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>m</li>
-    <li>a</li>
-    <li>k</li>
-    <li>s</li>
-    <li>a</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>u</li>
-    <li>r</li>
-    <li>u</li>
-    <li>n</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>i</li>
-    <li>m</li>
-    <li>b</li>
-    <li>o</li>
-    <li>l</li>
-    <li>i</li>
-    <li>k</li>
-    <li> </li>
-    <li>L</li>
-    <li>a</li>
-    <li>g</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>e</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>u</li>
-    <li>h</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>d</li>
-    <li>a</li>
-    <li> </li>
-    <li>r</li>
-    <li>o</li>
-    <li>b</li>
-    <li>o</li>
-    <li>t</li>
-    <li> </li>
-    <li>7</li>
-    <li> </li>
-    <li>D</li>
-    <li>O</li>
-    <li>F</li>
-    <li> </li>
-    <li>s</li>
-    <li>e</li>
-    <li>h</li>
-    <li>i</li>
-    <li>n</li>
-    <li>g</li>
-    <li>g</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>n</li>
-    <li>g</li>
-    <li>h</li>
-    <li>a</li>
-    <li>s</li>
-    <li>i</li>
-    <li>l</li>
-    <li>k</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>s</li>
-    <li>a</li>
-    <li>m</li>
-    <li>a</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>r</li>
-    <li>i</li>
-    <li>b</li>
-    <li>u</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>u</li>
-    <li>k</li>
-    <li>u</li>
-    <li> </li>
-    <li>y</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>r</li>
-    <li>a</li>
-    <li>w</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>s</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>h</li>
-    <li>.</li>
+    <li>Pilih Lagrange saat menurunkan persamaan robot sederhana atau membuktikan pasivitas.</li>
+    <li>Pilih Newton-Euler saat menulis kode umpan maju torsi di pengendali tertanam.</li>
+    <li>Pilih Ruang Tugas saat robot berinteraksi fisik dengan permukaan kerja.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Pilih Lagrange saat menurunkan persamaan robot sederhana atau membuktikan pasivitas.', 'Pilih Newton-Euler saat menulis kode umpan maju torsi di pengendali tertanam.', 'Pilih Ruang Tugas saat robot berinteraksi fisik dengan permukaan kerja.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Untuk menghitung beban benturan saat robot kolaboratif menyentuh meja kerja, besaran dari formulasi mana yang paling langsung digunakan? Kunci jawaban: Matriks inersia operasional Lambda(q) dari ruang tugas untuk memperoleh massa efektif tumbukan.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Sintesis komparatif atas seluruh Bab 1 sampai Bab 17.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Menutup Buku 30 dan memandu pembaca menuju Buku 31 dan Buku 33.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa penurunan simbolik Lagrange penuh pada robot 7 DOF sehingga menghasilkan persamaan ribuan suku yang rawan salah.</p>
   </details>
 
   <details>
@@ -12385,132 +3882,22 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Alur lengkap: CAD -> Audit Tensor -> RNEA/Lagrange -> Sizing Motor -> Simulator RK4 -> Identifikasi -> Kontrol.</p>
   <ul>
-    <li>M</li>
-    <li>e</li>
-    <li>l</li>
-    <li>o</li>
-    <li>m</li>
-    <li>p</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>s</li>
-    <li>u</li>
-    <li>n</li>
-    <li>g</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>n</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>k</li>
-    <li>o</li>
-    <li>n</li>
-    <li>t</li>
-    <li>r</li>
-    <li>o</li>
-    <li>l</li>
-    <li> </li>
-    <li>d</li>
-    <li>i</li>
-    <li> </li>
-    <li>p</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>n</li>
-    <li>g</li>
-    <li>k</li>
-    <li>a</li>
-    <li>t</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>r</li>
-    <li>a</li>
-    <li>s</li>
-    <li> </li>
-    <li>t</li>
-    <li>a</li>
-    <li>n</li>
-    <li>p</li>
-    <li>a</li>
-    <li> </li>
-    <li>m</li>
-    <li>e</li>
-    <li>l</li>
-    <li>e</li>
-    <li>w</li>
-    <li>a</li>
-    <li>t</li>
-    <li>i</li>
-    <li> </li>
-    <li>a</li>
-    <li>u</li>
-    <li>d</li>
-    <li>i</li>
-    <li>t</li>
-    <li> </li>
-    <li>p</li>
-    <li>a</li>
-    <li>r</li>
-    <li>a</li>
-    <li>m</li>
-    <li>e</li>
-    <li>t</li>
-    <li>e</li>
-    <li>r</li>
-    <li> </li>
-    <li>d</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>u</li>
-    <li>j</li>
-    <li>i</li>
-    <li> </li>
-    <li>k</li>
-    <li>e</li>
-    <li>k</li>
-    <li>e</li>
-    <li>k</li>
-    <li>a</li>
-    <li>l</li>
-    <li>a</li>
-    <li>n</li>
-    <li> </li>
-    <li>e</li>
-    <li>n</li>
-    <li>e</li>
-    <li>r</li>
-    <li>g</li>
-    <li>i</li>
-    <li>.</li>
+    <li>Tandai keluaran tiap tahap sebagai gerbang kualitas sebelum lanjut.</li>
+    <li>Dokumentasikan seluruh asumsi penyederhanaan model.</li>
+    <li>Serahkan tabel parameter dan fungsi RNEA teruji ke tim kendali gerak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>['Tandai keluaran tiap tahap sebagai gerbang kualitas sebelum lanjut.', 'Dokumentasikan seluruh asumsi penyederhanaan model.', 'Serahkan tabel parameter dan fungsi RNEA teruji ke tim kendali gerak.']</p>
-
-  <h4>Batas Cakupan</h4>
   <p>Latihan: Pada tahap mana kesalahan tanda produk inersia CAD paling awal bisa ditangkap? Kunci jawaban: Pada Tahap 2 saat menguji nilai eigen tensor inersia dan ketidaksamaan segitiga.</p>
 
-  <h4>Keterkaitan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Panduan manajemen teknis ringkas untuk proyek rekayasa robot.</p>
 
-  <h4>Kesalahan umum</h4>
+  <h4>Keterkaitan</h4>
   <p>Penutup menyeluruh Buku 30.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melompat langsung ke penalaan kontrol di perangkat keras tanpa melewati audit parameter dan uji kekekalan energi.</p>
   </details>
 
 </details>
