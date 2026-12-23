@@ -685,7 +685,7 @@
   <h4>Poin bahasan</h4><p>Lebar kerucut pancar (<em>beam angle</em>), zona mati dekat, pantulan spekular pada permukaan miring, dan efek suhu terhadap kecepatan suara [S1].</p>
   <h4>Definisi &amp; notasi</h4><p>$c(T) \approx 331{,}3 + 0{,}606\,T\;(\text{m/s})$ dengan $T$ dalam °C; jarak satu arah $d = \frac{c(T)\cdot \Delta t}{2}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Terapkan koreksi suhu otomatis memakai sensor suhu sekitar; hindari menembakkan dua unit ultrasonik berdekatan pada waktu bersamaan (pakai penjadwalan gilir/<em>firing schedule</em>) [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada suhu $20^\circ$C ($c = 343{,}4$ m/s), waktu tempuh pergi-pulang $\Delta t = 5{,}82$ ms menghasilkan jarak $d = 1{,}000$ m. Latihan: hitung galat pembacaan jarak jika suhu ruang naik ke $40^\circ$C namun program tetap memakai nilai $c$ pada $20^\circ$C (kunci: jarak terbaca ~3,4% lebih besar dari sebenarnya).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada suhu $20^\circ$C ($c = 343{,}4$ m/s), waktu tempuh pergi-pulang $\Delta t = 5{,}82$ ms menghasilkan jarak $d = 1{,}000$ m. Latihan: hitung galat pembacaan jarak jika suhu ruang naik ke $40^\circ$C namun program tetap memakai nilai $c$ pada $20^\circ$C (kunci: jarak terbaca ~3,4% lebih kecil dari sebenarnya).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas desain rangkaian pengemudi transduser piezoelektrik 40 kHz secara elektronik.</p>
   <h4>Keterkaitan</h4><p>Dipasangkan dengan IR dan LiDAR dalam strategi deteksi rintangan jarak dekat Bab 10E dan Bab 14C.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan ultrasonik untuk mengukur jarak akurat ke sudut tiang tipis atau tirai kain berpori yang menyerap gelombang suara.</p>
@@ -1144,7 +1144,7 @@
   <h4>Poin bahasan</h4><p>Format perekaman ber-timestamp (misalnya rosbag/MCAP), kompresi citra lossless vs lossy, serta pemicu <em>rolling ring buffer</em> saat terjadi kesalahan [S1].</p>
   <h4>Definisi &amp; notasi</h4><p>Laju data perkiraan: $R_{\text{data}} = W \times H \times C \times f_s$ byte/s (sebelum kompresi) untuk aliran citra.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aktifkan <em>ring buffer</em> di memori/SSD yang otomatis menyimpan 30 detik sebelum dan 10 detik sesudah alarm kegagalan terjadi; gunakan rekaman yang sama untuk uji regresi setiap pembaruan parameter [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: satu kamera RGB $1280 \times 720$ 8-bit 3 kanal pada 30 Hz tanpa kompresi menghasilkan sekitar $83$ MB/detik ($pprox 5$ GB/menit), sehingga kompresi H.264/PNG atau pemilihan frame penting wajib direncanakan. Latihan: hitung laju data mentah citra grayscale $640 \times 480$ 8-bit pada 20 Hz (kunci: $6{,}14$ MB/detik).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: satu kamera RGB $1280 \times 720$ 8-bit 3 kanal pada 30 Hz tanpa kompresi menghasilkan sekitar $83$ MB/detik ($\approx 5$ GB/menit), sehingga kompresi H.264/PNG atau pemilihan frame penting wajib direncanakan. Latihan: hitung laju data mentah citra grayscale $640 \times 480$ 8-bit pada 20 Hz (kunci: $6{,}14$ MB/detik).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas arsitektur penyimpanan cloud/data lake untuk armada ratusan robot.</p>
   <h4>Keterkaitan</h4><p>Mendukung investigasi anomali pada pipa waktu-nyata Bab 17E.</p>
   <h4>Kesalahan umum</h4><p>Hanya merekam keluaran akhir estimasi posisi tanpa merekam data mentah sensor sehingga sumber kesalahan tidak dapat direkonstruksi.</p>
